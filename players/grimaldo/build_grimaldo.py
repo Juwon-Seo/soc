@@ -244,7 +244,7 @@ for b, (oe, om) in OTHERS.items():
     if b.startswith("peer:"): continue
     for x in oe: BYDATE[x[9]].append((b, x))
 STOP = {"fc", "cf", "ac", "sc", "club", "de", "futebol", "clube", "the", "afc", "football", "united", "city", "real", "sporting",
-        "esporte", "ec", "foot", "ball", "atletico", "associacao", "calcio", "sport", "sociedade", "esportiva", "olympique", "cd", "ud", "rcd", "sv", "as", "ss",
+        "esporte", "saint", "st", "ec", "foot", "ball", "atletico", "associacao", "calcio", "sport", "sociedade", "esportiva", "olympique", "cd", "ud", "rcd", "sv", "as", "ss",
         "athletic", "wanderers", "rangers", "town", "county", "albion", "rovers", "milan", "inter", "madrid", "fk", "vfl", "bv", "vfb", "tsv", "fsv", "spvgg",
         "hotspur", "palace", "villa", "ham", "manchester", "sheffield", "bristol", "birmingham", "nottingham", "queens", "park", "west", "aston",
         "borussia", "werder", "bayer", "eintracht", "hertha", "al", "sfc", "hilal", "crystal", "norwich", "swansea", "southampton", "stoke", "hull",
