@@ -412,7 +412,7 @@ from note_grealish import make_note
 NG, NGo, NA = len(M), sum(r[0] == "g" for r in E), sum(r[0] == "a" for r in E)
 NPK = sum(r[8] for r in E); MIN_TOT = sum(m[3] for m in M)
 NTIE = sum(1 for r in E if len(r) > 14); NTIEG = len({r[9] for r in E if len(r) > 14})
-N_TM_A = sum(1 for e in EVENTS if e["gameId"] in G and e["grealish_assist_other"] == "1")
+N_TM_A = sum(1 for e in EVENTS if e["gameId"] in G and e["grealish_assist_other"] == "1") - len(PASSIVE)   # 79 = performance-game 도움 수
 NOTE = make_note(dict(M=M, E=E, ST=ST, CLUB_KO=CLUB_KO, NG=NG, NGo=NGo, NA=NA, NPK=NPK, MIN_TOT=MIN_TOT, NTIE=NTIE, NTIEG=NTIEG,
                       N_TM_A=N_TM_A, EXCL_CNT=EXCL_CNT, EXCL_LIST=EXCL_LIST, SRC=ELO_SRC, A_STATUS=A_STATUS, OWN=OWN_GOALS))
 for badw in ["dc", "dk", "dsf", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "TM "]:
