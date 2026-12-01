@@ -263,9 +263,13 @@ STOP = {"fc", "cf", "ac", "sc", "club", "de", "the", "afc", "calcio", "sport", "
 def toks(n): return {t for t in norm(n).split() if t not in STOP and len(t) > 2}
 def same_match(o, d, cid):
     cand = [(b, x) for b, x in BYDATE.get(d, []) if key(x[1]) == key(o)]
-    if not cand:
-        cand = [(b, x) for b, x in BYDATE.get(d, []) if toks(x[1]) and toks(x[1]) == toks(o)]
+    if not cand:   # 표기만 다른 같은 팀(토큰 비교). 두 이름이 같은 시즌의 서로 다른 팀으로 표에 있으면 쓰지 않음(예: Real Madrid / Atlético de Madrid)
+        s_ = eu(d)
+        cand = [(b, x) for b, x in BYDATE.get(d, []) if toks(x[1]) and toks(x[1]) == toks(o)
+                and not ((key(x[1]), s_) in TABLE and (key(o), s_) in TABLE)]
+        if cand: SAME_FALLBACK.append((o, d, sorted({x[1] for b, x in cand})))
     return cand, {(x[2], x[12]) for b, x in cand}
+SAME_FALLBACK = []
 
 # ---------------------------------------------------------------- 순위 라벨 → Elo (tools/league_rank_apply.py)
 _LRA = {"__file__": os.path.join(ROOT, "tools", "league_rank_apply.py"), "__name__": "lra"}
@@ -383,6 +387,7 @@ def cmp_rows(a, b):
     return d
 def same_team(a, b, d):
     if key(a) == key(b): return True
+    if (key(a), eu(d)) in TABLE and (key(b), eu(d)) in TABLE: return False   # 서로 다른 두 팀(예: Real Madrid / Atlético de Madrid)
     return bool(toks(a)) and toks(a) == toks(b)
 CROSS = []
 VRE = re.compile(r"Hasselbaink|하셀바잉크")
@@ -444,7 +449,7 @@ if "--stat" in sys.argv:
         if not a[4].startswith("2014.8 이전"): print(a)
     print("TM 단독 유지", sum(1 for a in A_STATUS if a[4].startswith("2014.8 이전")))
     for c in CROSS: print(c)
-    print("ESPN", ESPN_N, ESPN_GAMES)
+    print("ESPN", ESPN_N, ESPN_GAMES); print("SAME_FALLBACK", SAME_FALLBACK)
     for (o, s), (e, lv) in sorted(NEW_TS.items(), key=lambda kv: kv[0][1]): print("NEW", o, s, e, lv)
     print("TABLE_DIFF", TABLE_DIFF); print("MAPNEED", sorted(set(MAPNEED))); print("SHARED", SHARED.most_common())
     sys.exit(0)

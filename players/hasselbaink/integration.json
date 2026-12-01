@@ -1,0 +1,149 @@
+{
+ "preset": "hasselbaink",
+ "name": "지미 플로이드 하셀바잉크",
+ "prefix": "JFH",
+ "clubs": [
+  {
+   "key": "teljfh",
+   "name": "텔스타",
+   "short": "텔스타",
+   "years": "1990",
+   "until": "1991-01-01"
+  },
+  {
+   "key": "azjfh",
+   "name": "AZ",
+   "short": "AZ",
+   "years": "1991~1993",
+   "until": "1995-07-01"
+  },
+  {
+   "key": "camjfh",
+   "name": "캄포마이오렌스",
+   "short": "캄포마이오렌스",
+   "years": "1995~1996",
+   "until": "1996-07-01"
+  },
+  {
+   "key": "boajfh",
+   "name": "보아비스타",
+   "short": "보아비스타",
+   "years": "1996~1997",
+   "until": "1997-07-01"
+  },
+  {
+   "key": "leejfh",
+   "name": "리즈 유나이티드",
+   "short": "리즈",
+   "years": "1997~1999",
+   "until": "1999-08-01"
+  },
+  {
+   "key": "atmjfh",
+   "name": "아틀레티코 마드리드",
+   "short": "아틀레티코",
+   "years": "1999~2000",
+   "until": "2000-07-01"
+  },
+  {
+   "key": "chejfh",
+   "name": "첼시",
+   "short": "첼시",
+   "years": "2000~2004",
+   "until": "2004-07-01"
+  },
+  {
+   "key": "mbojfh",
+   "name": "미들즈브러",
+   "short": "미들즈브러",
+   "years": "2004~2006",
+   "until": "2006-07-01"
+  },
+  {
+   "key": "chajfh",
+   "name": "찰턴 애슬레틱",
+   "short": "찰턴",
+   "years": "2006~2007",
+   "until": "2007-07-01"
+  },
+  {
+   "key": "carjfh",
+   "name": "카디프 시티",
+   "short": "카디프",
+   "years": "2007~2008",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CF",
+ "flag": "NL",
+ "retired": true,
+ "hon": {
+  "t": {
+   "DC": [
+    "96/97 보아비스타"
+   ],
+   "SC": [
+    "00/01 첼시"
+   ]
+  },
+  "o": [],
+  "a": {
+   "TOP": [
+    "00/01 프리미어리그 23골",
+    "99/00 코파 델 레이 4골",
+    "98/99 프리미어리그 18골"
+   ]
+  }
+ },
+ "colors": {
+  "teljfh": [
+   "#FFFFFF",
+   "#000000"
+  ],
+  "azjfh": [
+   "#FF0000",
+   "#FFFFFF"
+  ],
+  "camjfh": [
+   "#008000",
+   "#000000",
+   "#FFFFFF"
+  ],
+  "boajfh": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "leejfh": [
+   "#FFFFFF",
+   "#1D428A",
+   "#FFCD00"
+  ],
+  "atmjfh": [
+   "#CB3524",
+   "#FFFFFF",
+   "#272E61"
+  ],
+  "chejfh": [
+   "#034694",
+   "#FFFFFF",
+   "#DBA111"
+  ],
+  "mbojfh": [
+   "#FF0000",
+   "#FFFFFF"
+  ],
+  "chajfh": [
+   "#FF0000",
+   "#FFFFFF"
+  ],
+  "carjfh": [
+   "#0000FF",
+   "#FFFFFF"
+  ]
+ }
+}
