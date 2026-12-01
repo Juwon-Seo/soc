@@ -3,7 +3,7 @@ first, last = M[0], M[-1]
 N_PRE = sum(1 for x in A_STATUS if x[4].startswith("2014.8 전"))
 N_BLANK = sum(1 for x in A_STATUS if x[4].startswith("2014.8 전") and "빈칸" in x[4])
 N_ADD = sum(len(a["goals"]) for a in ADD_GAMES)
-N_POST_ = [x for x in A_STATUS if not x[4].startswith('2014.8 전') and not x[4].startswith('뺌')]
+N_POST_ = [x for x in A_STATUS if x[0] >= '2014-08-01' and not x[4].startswith('뺌')]
 NA_POST = len(N_POST_)
 N_EST_MIN = sum(1 for m in M if len(m) > 4)
 NOTE_LINES = [
