@@ -2,7 +2,14 @@
 
 - Transfermarkt **13507**. 프리셋 `baines`, 접두어 `LBA` (lba.js; src/data에 lba.js·LBA_ 상수 없음, index.html에 `wiglba`·`evelba` 키 없음 확인). final_scores 인자 `baines:LBA:13507`.
 - 빌드: `python3 players/baines/build_baines.py` (→ players/baines/lba.js·baines.json), `--root=<복사본>`(복사본 src/data/lba.js), `--debug`·`--cross`·`--mapneed`. 설명 `note_baines.py`. 새 팀-시즌 값 `man_values.json`(복사본에서 map 줄 추가 + league_rank_apply --apply로 정해진 값).
-- 스크래치 검증(v1.320, 340명, 앵커 grealish): add_players → seasonOf 수동 패치(아래 7절) → 승점 표 map 1줄 → league_rank_apply --apply(베인스 4행만 바뀜, 다시 돌리면 0) → 네 리그 도구 이동량 0(베인스 관련; 0이 아닌 것은 세군다 1997-98·네덜란드 2부·포르투갈 2부 기존 자료) → elo_table 값이 여럿인 팀-시즌 0 → build → verify check (결과는 아래 '검증').
+- 스크래치 검증(v1.320, 340명, 앵커 grealish): add_players → seasonOf 수동 패치(아래 7절) → 승점 표 map 1줄 → league_rank_apply --apply(베인스 4행만 바뀜, 다시 돌리면 0) → 네 리그 도구 이동량 0(베인스 관련; 0이 아닌 것은 세군다 1997-98·네덜란드 2부·포르투갈 2부 기존 자료) → elo_table 값이 여럿인 팀-시즌 0 → build → verify check **통과(기존 340명 동일, 베인스 추가, 콘솔 오류 없음)**.
+- SOC 109.83, 3-peak 14.57, 5-peak 12.95, SOC-CAR 82.44. 최고 시즌: 2010-11 18.18 · 2009-10 14.37 · 2012-13 11.15 · 2013-14 10.87 · 2014-15 10.19.
+
+| 클럽(키) | 경기 | 골 | 도움 | 분 | SOC |
+|---|---|---|---|---|---|
+| 위건 애슬레틱 wiglba (2002-07) | 162 | 4 | 1 | 13,735 | 6.53 |
+| 에버턴 evelba (2007-20) | 420 | 39 | 61 | 35,410 | 103.30 |
+
 - 결과: **582경기 43골(PK 26) 62도움, 49,145분**, 기록 105행(합산 3행/3경기). 은퇴(Transfermarkt 2020.7.27), 마지막 경기 2020.7.26 에버턴–본머스 19분.
 
 ## 1. 범위
