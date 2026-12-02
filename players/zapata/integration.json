@@ -1,0 +1,119 @@
+{
+ "preset": "zapata",
+ "name": "두반 사파타",
+ "prefix": "DZA",
+ "clubs": [
+  {
+   "key": "amedza",
+   "name": "아메리카 데 칼리",
+   "short": "아메리카",
+   "years": "2008~2011",
+   "until": "2011-07-01"
+  },
+  {
+   "key": "estdza",
+   "name": "에스투디안테스",
+   "short": "에스투디안테스",
+   "years": "2011~2013",
+   "until": "2013-08-25"
+  },
+  {
+   "key": "napdza",
+   "name": "나폴리",
+   "short": "나폴리",
+   "years": "2013~2015",
+   "until": "2015-07-22"
+  },
+  {
+   "key": "udidza",
+   "name": "우디네세 (임대)",
+   "short": "우디네세",
+   "years": "2015~2017",
+   "until": "2017-08-31"
+  },
+  {
+   "key": "samdza",
+   "name": "삼프도리아",
+   "short": "삼프도리아",
+   "years": "2017~2018",
+   "until": "2018-07-12"
+  },
+  {
+   "key": "atadza",
+   "name": "아탈란타",
+   "short": "아탈란타",
+   "years": "2018~2023",
+   "until": "2023-09-01"
+  },
+  {
+   "key": "tordza",
+   "name": "토리노",
+   "short": "토리노",
+   "years": "2023~",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "amedza"
+  ],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CF",
+ "flag": "CO",
+ "retired": false,
+ "colors": {
+  "amedza": [
+   "#D7141A",
+   "#FFFFFF"
+  ],
+  "estdza": [
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "napdza": [
+   "#1E8EC9",
+   "#FFFFFF"
+  ],
+  "udidza": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "samdza": [
+   "#2345C0",
+   "#FFFFFF",
+   "#E2001A"
+  ],
+  "atadza": [
+   "#1E71B8",
+   "#000000"
+  ],
+  "tordza": [
+   "#65001B",
+   "#FFFFFF"
+  ]
+ },
+ "hon": {
+  "t": {
+   "LG": [
+    "2008 아메리카 데 칼리(피날리사시온)"
+   ],
+   "DC": [
+    "13/14 나폴리"
+   ],
+   "SC": [
+    "14/15 나폴리"
+   ],
+   "UEL": [
+    "23/24 아탈란타"
+   ]
+  },
+  "o": [],
+  "a": {
+   "XI": [
+    "18/19 세리에A · AIC(선수협회)"
+   ]
+  }
+ }
+}
