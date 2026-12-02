@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""안드레이 크라마리치 (Andrej Kramarić, Transfermarkt 46580): raw/ -> kramaric.json + players/kramaric/akr.js (판정 근거는 judgments.md)
+"""다니 올모 (Dani Olmo, Transfermarkt 293385): raw/ -> olmo.json + players/olmo/dol.js (판정 근거는 judgments.md)
 
-  python3 players/kramaric/build_kramaric.py [--out <data 폴더>]   # 파일 쓰기(기본 players/kramaric/akr.js; 스크래치 검증 때 --out <복사본>/src/data)
-  python3 players/kramaric/build_kramaric.py --debug               # Elo 출처 로그
-  python3 players/kramaric/build_kramaric.py --stat                # 요약·판정·동료 대조
-  python3 players/kramaric/build_kramaric.py --ties                # 합산 행
+  python3 players/olmo/build_olmo.py [--out <data 폴더>]   # 파일 쓰기(기본 players/olmo/dol.js; 스크래치 검증 때 --out <복사본>/src/data)
+  python3 players/olmo/build_olmo.py --debug               # Elo 출처 로그
+  python3 players/olmo/build_olmo.py --stat                # 요약·판정·동료 대조
+  python3 players/olmo/build_olmo.py --ties                # 합산 행
 
-아센시오(players/asensio/build_asensio.py) build 스크립트를 바탕으로 함(같은 수집 형식). FotMob 대신 ESPN 경기 기록(raw/espn_events.csv)을 둘째 출처로 씀
-(ESPN에는 크로아티아 리그·컵 경기가 없음). 상대 Elo: 같은 경기가 다른 선수 자료에 있으면 그 값, 같은 팀×시즌이 elo/opponent_elo_by_team_season.csv에
-있으면 그 값, 없으면 raw/ranks.txt(Transfermarkt·RSSSF 최종 순위표)로 순위 라벨을 만들고 값은 tools/league_rank_apply.py 규칙. 스크래치 복사본에서는 SOC_ROOT=<복사본>.
-Transfermarkt에 없는 크로아티아 컵 경기 중 경기 기사로 골 시각·순서가 확인되는 경기만 EXTRA로 더함(만주키치 선례).
-보조: assist_checks.py(도움 판정 근거), note_kramaric.py(설명).
+크라마리치(players/kramaric/build_kramaric.py) build 스크립트를 바탕으로 함(같은 수집 형식). 둘째 출처는 ESPN 경기 기록(raw/espn_events.csv;
+크로아티아 리그·컵 경기는 ESPN 자료 없음). 상대 Elo: 같은 경기가 다른 선수 자료에 있으면 그 값, 같은 팀×시즌이 elo/opponent_elo_by_team_season.csv에
+있으면 그 값, 없으면 raw/ranks.txt(Transfermarkt 최종 순위표)로 순위 라벨을 만들고 값은 tools/league_rank_apply.py 규칙. 스크래치 복사본에서는 SOC_ROOT=<복사본>.
+보조: assist_checks.py(도움 판정 근거), note_olmo.py(설명).
 """
 import csv, json, os, re, sys, unicodedata, collections, glob, subprocess, io, contextlib
 
@@ -19,10 +18,10 @@ RAW = os.path.join(HERE, "raw")
 ROOT = os.environ.get("SOC_ROOT") or os.path.dirname(os.path.dirname(HERE))
 ELO = os.path.join(ROOT, "elo")
 OUT_DIR = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else HERE
-OUT_JS = os.path.join(OUT_DIR, "akr.js")
-OUT_JSON = os.path.join(HERE, "kramaric.json")
-ME = "46580"
-ME_KO = "안드레이 크라마리치"
+OUT_JS = os.path.join(OUT_DIR, "dol.js")
+OUT_JSON = os.path.join(HERE, "olmo.json")
+ME = "293385"
+ME_KO = "다니 올모"
 
 def rd(n):
     with open(os.path.join(RAW, n), encoding="utf-8") as f:
@@ -33,27 +32,11 @@ MI = {r["gameId"]: r for r in rd("tm_match_info.csv")}
 EVS = collections.defaultdict(list)
 for e in rd("tm_events.csv"): EVS[e["gameId"]].append(e)
 
-# ---------------------------------------------------------------- Transfermarkt에 없는 크로아티아 컵 경기(경기 기사로 골 시각·순서 확인된 것만)
-# 만주키치(players/mandzukic) 선례: 경기 단위 출처가 크라마리치 골을 적은 경기만, 출전 90분 추정(est). TM 성적에는 디나모 컵 경기가 하나도 없음.
-#  - 2009.10.28 크로아티아 컵 16강(2라운드) 비노그라다르 1-4 디나모(디나모가 홈 추첨이었으나 므라디나 원정): tportal 2009.10.28 'Dinamo bezbolno prošao Vinogradar'
-#    (슬레피치카 11'·21', 로브레코비치 85', 크라마리치 89'·90'), index.hr 2009.10.28 'Slepička i Kramarić riješili Vinogradar'(슬레피치카 2골, 90분 만회골 뒤
-#    크라마리치 추가시간 2골). 분은 tportal(89·90) → 골 전 2-1, 3-1. 영어 위키백과 2009-10 디나모 시즌 문서도 슬레피치카 2·크라마리치 2.
-#  - 2011.9.20 크로아티아 컵 1라운드(32강) 라도보이 0-5 디나모: 디나모 구단 경기 기사(검색 요약: 크라마리치 선발, 초반 기회 뒤 1-0 선제골, 시티치 31'에 2-0,
-#    모랄레스·시무니치 2골, 전반 0-2) + 영어 위키백과 2011-12 디나모 시즌 문서(득점자 크라마리치). 골 분은 기사에 없음 → 1~30분 가운데 15분 추정(골 전 0-0).
-#    INCLUDE_RADOBOJ=False로 뺄 수 있음(사용자 확인 필요).
-INCLUDE_EXTRA, INCLUDE_RADOBOJ = True, True
-EXTRA = [
-    dict(gameId="X20091028", date_local="2009-10-28", competitionId="KRC", round="Second Round", clubId="419", venue="A", opponent="NK Vinogradar",
-         home="NK Vinogradar", home_id="X1", away="GNK Dinamo Zagreb", away_id="419", final="1-4", minutes=90,
-         seq=[("a", "11", ""), ("a", "21", ""), ("h", "85", ""), ("a", "89", ME), ("a", "90", ME)]),
-    dict(gameId="X20110920", date_local="2011-09-20", competitionId="KRC", round="First Round", clubId="419", venue="A", opponent="NK Radoboj",
-         home="NK Radoboj", home_id="X2", away="GNK Dinamo Zagreb", away_id="419", final="0-5", minutes=90,
-         seq=[("a", "15", ME), ("a", "31", ""), ("a", "60", ""), ("a", "80", ""), ("a", "85", "")]),   # 둘째 골 시티치 31', 나머지 세 골 분은 크라마리치 골과 무관(순서만)
-]
+INCLUDE_EXTRA = False
+EXTRA = []
 EXTRA_IDS = set()
 if INCLUDE_EXTRA:
     for x in EXTRA:
-        if x["gameId"] == "X20110920" and not INCLUDE_RADOBOJ: continue
         EXTRA_IDS.add(x["gameId"])
         GAMES.append(dict(gameId=x["gameId"], date_local=x["date_local"], competitionId=x["competitionId"], round=x["round"], clubId=x["clubId"],
                           venue=x["venue"], opponent=x["opponent"], playedMinutes=str(x["minutes"]), goals=str(sum(1 for t in x["seq"] if t[2] == ME)),
@@ -61,12 +44,12 @@ if INCLUDE_EXTRA:
         MI[x["gameId"]] = dict(gameId=x["gameId"], home_id=x["home_id"], away_id=x["away_id"], final=x["final"], other_leg_id="", round=x["round"])
         for sd, mn, who in x["seq"]:
             EVS[x["gameId"]].append(dict(gameId=x["gameId"], minute=mn, side="home" if sd == "h" else "away", scorer_id=who, assist_id="", own_goal="0",
-                                          goal_desc="", assist_type="", penalty="0", scorer="Andrej Kramaric" if who == ME else "?"))
+                                          goal_desc="", assist_type="", penalty="0", scorer="Dani Olmo" if who == ME else "?"))
 G = {g["gameId"]: g for g in GAMES}
 ESP = collections.defaultdict(list)
 for r in rd("espn_events.csv"):
-    r["k_scorer"] = "1" if "Kramari" in r["scorer"] else "0"
-    r["k_assister"] = "1" if "Kramari" in r["assister"] else "0"
+    r["k_scorer"] = "1" if "Olmo" in r["scorer"] else "0"
+    r["k_assister"] = "1" if "Olmo" in r["assister"] else "0"
     ESP[r["tm_gameId"]].append(r)
 
 # ---------------------------------------------------------------- 날짜
@@ -78,9 +61,9 @@ def opp(g): return OPP_NAME.get(g["gameId"]) or re.sub(r"\s*\(\s*-\s*\d{4}\)", "
 GAP = "2014-08-01"   # 이 전 도움은 TM 단일 출처 허용(정상 유형)
 
 # ---------------------------------------------------------------- 대회 코드
-LEAGUE = {"KR1", "GB1", "L1"}
-CUPS = {"KRC", "FAC", "CGB", "DFB"}   # 크로아티아 컵·FA컵·리그컵·DFB 포칼(16강까지 국내컵, 8강 이후 단계별)
-SUPER = {"HRSC"}   # 크로아티아 슈퍼컵(단판) = 국내컵 결승 비중(만주키치·모드리치 자료와 같음)
+LEAGUE = {"KR1", "L1", "ES1"}
+CUPS = {"KRC", "DFB", "CDR"}   # 크로아티아 컵·DFB 포칼·코파 델 레이(16강까지 국내컵, 8강 이후 단계별)
+SUPER = {"DFL", "SUC"}   # DFL 슈퍼컵(단판 결승)·수페르코파(4팀: 준결승 = 국내컵 준결승, 결승 = 국내컵 결승; 다른 라이프치히·바르셀로나 선수 자료 같은 경기)
 
 def comp_of(cid, rnd):
     r = rnd.lower()
@@ -97,6 +80,7 @@ def comp_of(cid, rnd):
     if cid == "EL":   # 2025-26 리그 페이즈 = 조별, 녹아웃 플레이오프('intermediate stage') = 토너먼트
         if r.startswith("group"): return "elg"
         if r.startswith("intermediate") or r.startswith("last 16") or r.startswith("quarter"): return "elk"
+        if r.startswith("semi"): return "elsf"
     if cid == "CL":   # 2024-25부터 리그 페이즈 = 조별, 녹아웃 플레이오프('intermediate stage') = 16강 비중(뎀벨레·바르콜라 자료)
         if r.startswith("group"): return "clg"
         if r.startswith("last 16") or r.startswith("intermediate"): return "cl16"
@@ -123,7 +107,7 @@ def tie_rule(cid, d, rnd):
     if cid == "ELQ": return (1, 1) if d < "2021-08-01" else (0, 1)
     if cid == "CLQ": return (1, 1) if d < "2021-08-01" else (0, 1)
     if cid == "EL": return (1, 1) if d < "2021-08-01" else (0, 1)
-    if cid == "SUC": return (1, 1)   # 수페르코파 2017 두 경기 결승: 원정 다득점·연장 표시(벤제마·호날두·이스코·마르셀루 자료 같은 경기 tie 배열과 같게)
+    if cid == "CDR": return (1, 1) if d < "2019-08-01" else (0, 1)   # 코파 델 레이 준결승 두 경기: 2019-20부터 원정 다득점 없음, 연장(아센시오·레반도프스키 자료와 같음)
     sys.exit("합산 규칙 없음 " + cid)
 
 def side_of(gid):
@@ -143,6 +127,9 @@ def other_leg(gid):
         if o["home_id"] == club: return (fh, fa)
         if o["away_id"] == club: return (fa, fh)
         sys.exit("다른 차전 편 판정 실패 " + gid)
+    if gid in TIESX:   # 올모가 뛰지 않은 다른 차전: 수집본의 '(club-opp)' 스코어(TM 경기 JSON)
+        mm_ = re.search(r" (\d+)-(\d+) \(club-opp\)", TIESX[gid]["other_leg"])
+        if mm_: return (int(mm_.group(1)), int(mm_.group(2)))
     sys.exit("다른 차전 없음 " + gid)
 
 def tie_of(gid):
@@ -199,7 +186,10 @@ def assist_reason(e, d, gid):
     if is_og(e): return "상대 자책골 유도"
     if t.startswith("Penalty"): return "PK 유도"
     if t.startswith("Handball"): return "PK 유도(핸드볼)"
-    if t == "Shot on goal": return A_CHECK[k][1] if k in A_CHECK else "슈팅 리바운드('Shot on goal')"
+    if t == "Shot on goal":
+        if k in A_CHECK and A_CHECK[k][0]:   # 동료가 올모 슈팅의 방향만 바꾼 골(사용자 결정 2026.11.26 (a))
+            A_STATUS.append((d, gid, e["minute"], e["scorer"], "넣음: " + A_CHECK[k][1])); return None
+        return A_CHECK[k][1] if k in A_CHECK else "슈팅 리바운드('Shot on goal')"
     if t == "Deflected": return "굴절"
     if k in A_CHECK and not A_CHECK[k][0]:
         A_STATUS.append((d, gid, e["minute"], e["scorer"], "뺌: " + A_CHECK[k][1])); return A_CHECK[k][1]
@@ -216,7 +206,7 @@ def assist_reason(e, d, gid):
 
 MIN_FIX = {}
 # 2014.10.2 유로파리그 리예카 2-2 세비야 53분 골: TM 골 유형 빈칸(PK 표시 없음), ESPN 'Penalty - Scored'·maxifoot '53e, pen.'·Público(콜로지에이차크 반칙·퇴장 뒤 PK) → PK
-PK_FIX = {("2492434", "53")}
+PK_FIX = set()
 raw_rows, judg = [], []
 for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
     if gid not in G: continue
@@ -230,7 +220,7 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
         if e["scorer_id"] == ME and e["assist_id"] == ME:
             judg.append(("도움 아님(본인 PK 골의 본인 도움 표기)", ldate(g), opp(g), e["minute"], e["assist_type"]))
         if e["scorer_id"] == ME and is_og(e):
-            judg.append(("골 아님(크라마리치 자책골)", ldate(g), opp(g), e["minute"])); continue
+            judg.append(("골 아님(올모 자책골)", ldate(g), opp(g), e["minute"])); continue
         if not (is_g or is_a): continue
         gf, ga = (before[0], before[1]) if side == "h" else (before[1], before[0])
         mi, dm = mins(MIN_FIX.get((gid, e["minute"]), e["minute"]))
@@ -278,7 +268,7 @@ with open(os.path.join(ELO, "aliases.csv"), encoding="utf-8-sig") as f:
         if not row or row[0].startswith("팀"): continue
         for part in row[1].split(" / "):
             ALIAS[norm(part.rsplit(":", 1)[0])] = norm(row[0])
-MANUAL_ALIAS = {"nk inker": "nk inter zapresic"}   # TM 경기 기록의 2009~2013 이름 'NK Inker'(후원사 이름) = 인테르 자프레시치(순위표 이름)
+MANUAL_ALIAS = {"nk inker": "nk inter zapresic", "iberia 1999 tbilisi": "fc saburtalo"}   # TM 경기 기록의 'NK Inker'(후원사 이름) = 인테르 자프레시치, TM 현재 이름 'Iberia 1999 Tbilisi' = 경기 당시 이름 FC 사부르탈로(TM 2019 순위표 이름)
 def key(n):
     k = norm(n); k = MANUAL_ALIAS.get(k, k)
     return ALIAS.get(k, k)
@@ -299,10 +289,10 @@ def load_js(fn):
 OTHERS = {}
 for fn in sorted(glob.glob(os.path.join(ROOT, "src", "data", "*.js"))):
     b = os.path.basename(fn)
-    if b in ("hon.js", "clubcolors.js", "finals.js", "akr.js") or "src/data/" + b not in TRACKED: continue
+    if b in ("hon.js", "clubcolors.js", "finals.js", "dol.js") or "src/data/" + b not in TRACKED: continue
     P, oe, om = load_js(fn)
     OTHERS[b] = (oe, om)
-PEERS = ("asensio/mas.js", "luisfabiano/lfb.js", "zapata/dza.js", "milinkovic/smk.js")   # 같은 라운드 다른 심판 자료: 대조만(값을 가져오지 않음)
+PEERS = ("gerardmoreno/gmr.js", "gabrieljesus/gjs.js", "pazzini/gpz.js", "grafite/grf.js")   # 같은 라운드 다른 심판 자료: 대조만(값을 가져오지 않음)
 PEER_D = {}
 for b in PEERS:
     fn = os.path.join(os.path.dirname(HERE), b)
@@ -363,12 +353,16 @@ for ln in open(os.path.join(RAW, "ranks.txt"), encoding="utf-8"):
     f_ = ln.rstrip("\n").split("|")
     if len(f_) == 5 and f_[2].isdigit():
         RANKS_TXT[(f_[0], f_[1])][f_[4]] = (int(f_[2]), int(f_[3])); RANKS[(f_[0], f_[1])][key(f_[4])] = (int(f_[2]), int(f_[3]))
+LGNAME = {"KR1": ("크로아티아 1부", ""), "KR2": ("크로아티아 2부", " (Druga HNL, 리그 수준 추정)"), "NO1": ("노르웨이 1부", " (Eliteserien)"),
+          "ALB1": ("알바니아 1부", " (Kategoria Superiore)"), "ISR1": ("이스라엘 1부", " (Israeli Premier League, 플레이오프·스플릿 뒤 최종 순위)"),
+          "UNG1": ("헝가리 1부", " (Nemzeti Bajnokság I)"), "GE1N": ("조지아 1부", " (Erovnuli Liga)")}
 def make_label(lg, season, v):
-    if lg == "KR1": return f"크로아티아 1부 {season} {v[0]}위/{v[1]}팀"
-    return None
+    if lg not in LGNAME: return None
+    nm, sfx = LGNAME[lg]
+    return f"{nm} {season.split(' ')[0]} {v[0]}위/{v[1]}팀{sfx}"
 
-# 상대 시즌: 8월 1일 기준(2020년 7·8월 코로나 연장 시즌 경기는 2019-20). 크로아티아 리그·컵·슈퍼컵은 7월 중순에 새 시즌이 시작 → 7월 1일 기준.
-CRO = {"KR1", "KRC", "HRSC"}
+# 상대 시즌: 8월 1일 기준(2020년 7·8월 코로나 연장 시즌 경기는 2019-20). 크로아티아 리그·컵은 7월 중순에 새 시즌이 시작 → 7월 1일 기준.
+CRO = {"KR1", "KRC"}
 def season_of(d, cid):
     y, m = int(d[:4]), int(d[5:7])
     if cid in CRO: s_ = y if m >= 7 else y - 1
@@ -376,32 +370,22 @@ def season_of(d, cid):
     else: s_ = y if m >= 8 else y - 1
     return f"{s_}-{str(s_ + 1)[2:]}"
 def seasons_for(cid, d, o, g):
-    return [season_of(d, cid), d[:4]]   # 달력 연도 리그(페로 제도 등)는 그 해
+    return [season_of(d, cid), d[:4]]   # 달력 연도 리그(노르웨이·조지아 등)는 그 해
 def lg_cands(cid, d, o, g):
-    if cid in CRO: return [("KR1", season_of(d, cid))]
-    return []
+    s = season_of(d, cid)
+    if cid in CRO: return [("KR1", s), ("KR2", s)]
+    return [(lg, ss) for (lg, ss) in RANKS if lg not in ("KR1", "KR2") and ss in (s, d[:4] + " (calendar year)")]
 
 MAN = {}
 def man(o, s, lv): MAN[(key(o), s)] = lv
-# 표에 없는 팀×시즌(raw/ranks.txt의 Transfermarkt·위키백과 표, RSSSF 크로아티아 하부 리그 표, 영어 위키백과 시즌 문서로 순위 확인)
+# 표에 없는 팀×시즌(출처는 judgments.md)
 for _o, _s, _lv in [
-    ("NK Vinogradar", "2009-10", "크로아티아 2부 2009-10 6위/14팀 (Druga HNL, 리그 수준 추정)"),        # RSSSF kroa2010 2. HNL 최종 표(비노그라다르 로코신 돌 6위)
-    ("NK Radoboj", "2011-12", "크로아티아 5부 2011-12 4위/14팀 (1. ŽNL Krapinsko-zagorska, 리그 수준 추정)"),   # RSSSF kroa2012 '5th level' 크라피나-자고레 주 리그 표
-    ("BSK Zmaj Blato", "2013-14", "크로아티아 3부 2013-14 8위/18팀 (3. HNL 남부, 리그 수준 추정)"),   # RSSSF kroa2014 3. HNL 남부(Jug) 최종 표(45점 5팀 중 RSSSF 순서)
-    ("CS Fola Esch", "2012-13", "룩셈부르크 1부 2012-13 1위/14팀 (National Division)"),   # 7월 예선 = 막 끝난 시즌, 영어 위키백과 2012–13 Luxembourg National Division 우승
-    ("Víkingur Gøta", "2014", "페로 제도 1부 2014 3위/10팀 (Effodeildin)"),   # 달력 연도 리그, Transfermarkt FARO 2014 최종 표
-    ("FC Sheriff Tiraspol", "2014-15", "몰도바 1부 2014-15 3위/11팀 (Moldovan National Division)"),   # 영어 위키백과 2014–15 시즌 표(밀삼·다치아·셰리프 55점, 셰리프 3위)
-    ("Bury FC", "2015-16", "잉글랜드 3부 2015-16 16위/24팀 (Football League One)"),
-    ("1.FC Germania Egestorf/Langreder", "2016-17", "독일 4부 2016-17 10위/18팀 (Regionalliga Nord, 리그 수준 추정)"),   # 독일어 위키백과 Regionalliga Nord 2016/17
-    ("Chemnitzer FC", "2020-21", "독일 4부 2020-21 9위/20팀 (Regionalliga Nordost, 시즌 중단 시점 순위, 리그 수준 추정)"),   # 독일어 위키백과 Regionalliga Nordost 2020/21(코로나로 중단)
-    ("FC Slovan Liberec", "2020-21", "체코 1부 2020-21 6위/18팀 (Czech First League)"),
-    ("KAA Gent", "2020-21", "벨기에 1부 2020-21 5위/18팀 (Belgian First Division A, 플레이오프·스플릿 뒤 최종 순위)"),   # 정규 단계 7위, 플레이오프 II 1위 = 최종 5위
-    ("SpVgg Greuther Fürth", "2020-21", "2. 분데스리가 2020-21 2위/18팀"),
-    ("FC Viktoria Köln", "2021-22", "독일 3부 2021-22 13위/20팀 (3. Liga)"),
-    ("VfB Lübeck", "2023-24", "독일 3부 2023-24 19위/20팀 (3. Liga)"),
-    ("FC Hansa Rostock", "2025-26", "독일 3부 2025-26 5위/20팀 (3. Liga)"),
+    ("NK Ostrc Zlatar", "2015-16", "크로아티아 6부 2015-16 2위/12팀 (2. ŽNL Krapinsko-zagorska, 리그 수준 추정)"),   # RSSSF kroa2016 'Sixth Level (2nd county leagues)' 크라피나-자고레 주 2부 최종 표(2위, 승격)
+    ("NK Veli Vrh", "2016-17", "크로아티아 5부 2016-17 11위/13팀 (1. ŽNL Istarska, 리그 수준 추정)"),   # RSSSF kroa2017 'Fifth Level (1st county leagues)' 이스트라 주 리그 최종 표(Veli vrh Pula 11위)
+    ("NK Borac Imbriovec", "2017-18", "크로아티아 5부 2017-18 1위/14팀 (1. ŽNL Koprivničko-križevačka, 리그 수준 추정)"),   # RSSSF kroa2018 'Fifth Level' 코프리브니차-크리제브치 주 리그 최종 표(1위)
+    ("Hapoel Beer Sheva", "2017-18", "이스라엘 1부 2017-18 1위/14팀 (Israeli Premier League, 플레이오프·스플릿 뒤 최종 순위)"),   # 2018.7 예선 = 막 끝난 2017-18 시즌(2018-19 리그는 8월 개막), 영어 위키백과 2017–18 Israeli Premier League 우승
 ]: man(_o, _s, _lv)
-NO_MAP = {("독일 4부 2016-17", "1.FC Germania Egestorf/Langreder"), ("독일 4부 2020-21", "Chemnitzer FC")}   # 승점 표에 그 지역 리그(Nord 2016-17·Nordost 2020-21) 표가 없음 → 순위 곡선
+NO_MAP = set()
 FORCE = {}
 ELO_SRC = collections.Counter(); ELO_LOG = {}; MISS = []; NEW_TS = {}; TABLE_DIFF = []
 
@@ -492,17 +476,17 @@ def cmp_rows(a, b):
     return d
 G_BYDATE = {ldate(g): g["competitionId"] for g in GAMES}
 CROSS = []
-JRE = re.compile(r"Kramari|크라마리치", re.I)
+JRE = re.compile(r"Olmo|올모", re.I)
 ALL_OTHERS = dict(OTHERS); ALL_OTHERS.update(PEER_D)
 for b, (oe, om) in ALL_OTHERS.items():
     for x in oe:
         if x[0] == "a" and JRE.search(str(x[13] or "")) and x[9] in G_BYDATE:
             hit = [r for r in E if r[0] == "g" and r[9] == x[9] and abs(r[4] - x[4]) <= 2]
-            CROSS.append(("타인 도움(크라마리치 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
+            CROSS.append(("타인 도움(올모 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
     for r in E:
         if r[0] == "a":
             hit = [x for x in oe if x[0] == "g" and x[9] == r[9] and abs(x[4] - r[4]) <= 2 and same_team(x[1], r[1])]
-            if hit: CROSS.append(("크라마리치 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
+            if hit: CROSS.append(("올모 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
     for r in E:
         for x in oe:
             if x[9] == r[9] and same_team(x[1], r[1]):
@@ -518,19 +502,20 @@ for b, (oe, om) in ALL_OTHERS.items():
         if x[0] == "g":
             for j in judg:
                 if j[0] == "도움 제외" and j[1] == x[9] and abs(mins(j[3])[0] - x[4]) <= 2 and same_team(x[1], j[2]):
-                    CROSS.append(("TM 크라마리치 도움을 뺀 타인 골", b, x[9], x[4], j[5]))
+                    CROSS.append(("TM 올모 도움을 뺀 타인 골", b, x[9], x[4], j[5]))
 _seen = set(); CROSS = [c for c in CROSS if not (str(c) in _seen or _seen.add(str(c)))]
 
 # ---------------------------------------------------------------- 클럽·시즌
 # 클럽 구분: Transfermarkt 이적일(디나모 자그레브 → 로코모티바 임대 2012.2.10, 디나모 복귀 2013.7.1, 리예카 2013.8.30, 레스터 2015.1.16, 호펜하임 임대 2016.1.20(2016.7.1 완전 이적))
-STINTS = [("디나모 자그레브", "2012-02-10"), ("로코모티바", "2013-07-01"), ("디나모 자그레브", "2013-08-30"), ("리예카", "2015-01-16"), ("레스터", "2016-01-20"), ("호펜하임", "9999")]
-TM_CLUB = {"419": "디나모 자그레브", "11194": "로코모티바", "144": "리예카", "1003": "레스터", "533": "호펜하임"}
+# 클럽 구분: 영어 위키백과·구단 발표 이적일(라이프치히 2020.1.25, 바르셀로나 2024.8.9)
+STINTS = [("디나모 자그레브", "2020-01-25"), ("라이프치히", "2024-08-09"), ("바르셀로나", "9999")]
+TM_CLUB = {"419": "디나모 자그레브", "23826": "라이프치히", "131": "바르셀로나"}
 def stint(d):
     for n, u in STINTS:
         if d < u: return n
 for g in GAMES:
     if stint(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"])
-ORDER = ["디나모 자그레브", "로코모티바", "리예카", "레스터", "호펜하임"]
+ORDER = ["디나모 자그레브", "라이프치히", "바르셀로나"]
 ST = collections.OrderedDict((n, [0, 0, 0, 0]) for n in ORDER)
 for m in M: ST[stint(m[0])][0] += 1; ST[stint(m[0])][3] += m[3]
 for r in E: ST[stint(r[9])][1 if r[0] == "g" else 2] += 1
@@ -557,7 +542,7 @@ if "--stat" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- 설명(NOTE)
-exec(open(os.path.join(HERE, "note_kramaric.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "note_olmo.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
 for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "csa", "lib", "elk", "elq", "cwc", "acl", "mlp", "lcg", "lck", "ccc"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
@@ -591,7 +576,7 @@ for m in M:
 
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
 if __name__ == "__main__":
-    open(OUT_JS, "w", encoding="utf-8").write(f"const AKR_E={J(E)};\nconst AKR_M={J(M)};\nconst AKR_NOTE={J(NOTE)};\n")
+    open(OUT_JS, "w", encoding="utf-8").write(f"const DOL_E={J(E)};\nconst DOL_M={J(M)};\nconst DOL_NOTE={J(NOTE)};\n")
     keys = ["type", "opp", "elo", "comp", "min", "gf", "ga", "ko", "pk", "date", "et", "dm", "lv", "note", "tie"]
     json.dump({"E": [dict(zip(keys, r)) for r in E], "M": M, "note": NOTE, "judgments": judg, "assist_status": A_STATUS, "espn_only_assists": ES_ONLY,
                "cross_check": CROSS, "espn_goal_diffs": ES_CMP, "elo_sources": ELO_SRC,

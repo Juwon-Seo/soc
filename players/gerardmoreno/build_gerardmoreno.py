@@ -314,12 +314,14 @@ def lv_value(lv, d, o=None):
         if vp is not None: v = vp
     return v
 MAP_NEED = {}
+MAP_SKIP = {("스페인 3부 2014-15", "Cádiz CF"), ("스페인 3부 2019-20", "Orihuela CF")}   # 표에 그 조(Grupo IV·III)가 없음 → 순위 곡선
 def map_check(lv, o):
     head = lv.split(" (")[0]; mm = re.match(r"^(.*?) (\d+)위", head)
     if not mm: return
     E_ = PTS.O["seasons"].get(mm.group(1))
     if not E_ or "skip" in E_ or E_.get("ongoing") or "tables" not in E_: return
     if PTS.other_score(lv, o) is not None: return
+    if (mm.group(1), o) in MAP_SKIP: return
     rk = int(mm.group(2)); R = E_["tables"][0]["rows"]
     MAP_NEED[(mm.group(1), o)] = (R[rk - 1][0] if rk <= len(R) else "?", rk - 1)
 
