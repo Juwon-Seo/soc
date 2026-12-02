@@ -81,7 +81,8 @@ def main():
         uniq = []
         for c in sp["clubs"]:
             u = next((x for x in uniq if x["key"] == c["key"]), None)
-            if u: u["years"] += ", " + c["years"]
+            if u:
+                if c["years"] not in u["years"]: u["years"] += ", " + c["years"]  # 같은 기간 문구 반복 방지
             else: uniq.append(dict(c))
         for k in ks:
             if re.search(r'[,{]' + k + r':\[', s) or re.search(r'"' + k + r'"', s):
