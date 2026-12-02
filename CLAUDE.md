@@ -15,6 +15,7 @@ tools/add_players.py  새 선수를 index.html·hon.js 에 넣는 패치(integra
 tools/final_scores.py  경기 최종 스코어 수집(TM performance-game API) → src/data/finals.js. 선수별 인자는 tools/final_scores_specs.txt(프리셋id:접두어:TM선수id, 360명)
 tools/league_points.py  승점·득실 간격(5대 리그 elo/league_points_big5.json, 다른 리그 elo/league_points_other.json, league_rank_apply가 불러 씀, v1.288·v1.290)
 tools/elo_table.js  src/data 에서 상대 Elo 팀×시즌 통합표 만들기(npm run elo → elo/)
+tools/analysis/     분석 페이지(https://claude.ai/artifact/YJYbRydMGiNMkv6JNUMLRn) 데이터 만들기(extract.js → make_files.py → calib5.py, README 참고)
 elo/                상대 Elo 팀×시즌 통합표·별칭·충돌 목록(ents.json 덤프는 git 제외)
 tests/baseline-latest.json   기존 선수 수치 기준 스냅숏(작업이 끝나면 갱신)
 docs/               인수인계 문서(아래 '문서' 절)
