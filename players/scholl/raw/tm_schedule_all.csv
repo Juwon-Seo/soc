@@ -1,0 +1,937 @@
+club,seasonId,gameId,competition,competition_name,round,date_tm,venue,opponent,opponent_id,result_home_away
+27,1992,16012,L1,Bundesliga,1,Sat 15/08/1992,A,Bayer 05 Uerdingen,95,0:3
+27,1992,16023,L1,Bundesliga,2,Sat 22/08/1992,H,1.FC Kaiserslautern,2,1:0
+27,1992,16034,L1,Bundesliga,3,Tue 27/10/1992,A,Eintracht Frankfurt,24,1:1
+27,1992,16041,L1,Bundesliga,4,Sat 29/08/1992,H,SG Dynamo Dresden,129,3:1
+27,1992,16051,L1,Bundesliga,5,Wed 02/09/1992,A,1.FC Köln,3,1:3
+27,1992,16059,L1,Bundesliga,6,Sat 05/09/1992,H,Hamburger SV,41,4:0
+27,1992,16069,L1,Bundesliga,7,Sat 19/09/1992,H,SG Wattenscheid 09,97,1:1
+27,1992,16071,L1,Bundesliga,8,Fri 25/09/1992,A,Borussia Dortmund,16,1:2
+27,1992,16085,L1,Bundesliga,9,Sat 03/10/1992,H,Borussia Mönchengladbach,18,2:2
+27,1992,16093,L1,Bundesliga,10,Sat 17/10/1992,A,1.FC Saarbrücken,1,1:1
+27,1992,16105,L1,Bundesliga,11,Sat 24/10/1992,H,SV Werder Bremen,86,1:3
+27,1992,16110,L1,Bundesliga,12,Sat 31/10/1992,A,VfB Stuttgart,79,2:3
+27,1992,16122,L1,Bundesliga,13,Sat 14/11/1992,H,1.FC Nuremberg,4,1:0
+27,1992,16132,L1,Bundesliga,14,Sat 21/11/1992,A,Bayer 04 Leverkusen,15,2:4
+27,1992,16141,L1,Bundesliga,15,Sat 28/11/1992,H,Karlsruher SC,48,3:3
+27,1992,16148,L1,Bundesliga,16,Sat 05/12/1992,A,VfL Bochum,80,2:2
+27,1992,16157,L1,Bundesliga,17,Sat 12/12/1992,H,FC Schalke 04,33,1:1
+27,1992,16165,L1,Bundesliga,18,Sat 20/02/1993,H,Bayer 05 Uerdingen,95,2:0
+27,1992,16175,L1,Bundesliga,19,Sat 27/02/1993,A,1.FC Kaiserslautern,2,1:3
+27,1992,16181,L1,Bundesliga,20,Sat 06/03/1993,H,Eintracht Frankfurt,24,1:0
+27,1992,16194,L1,Bundesliga,21,Sat 13/03/1993,A,SG Dynamo Dresden,129,0:0
+27,1992,16203,L1,Bundesliga,22,Sat 20/03/1993,H,1.FC Köln,3,3:0
+27,1992,16214,L1,Bundesliga,23,Sun 28/03/1993,A,Hamburger SV,41,3:1
+27,1992,16216,L1,Bundesliga,24,Fri 02/04/1993,A,SG Wattenscheid 09,97,2:0
+27,1992,16229,L1,Bundesliga,25,Sat 10/04/1993,H,Borussia Dortmund,16,2:0
+27,1992,16240,L1,Bundesliga,26,Sat 17/04/1993,A,Borussia Mönchengladbach,18,2:2
+27,1992,16242,L1,Bundesliga,27,Fri 23/04/1993,H,1.FC Saarbrücken,1,6:0
+27,1992,16251,L1,Bundesliga,28,Mon 26/04/1993,A,SV Werder Bremen,86,4:1
+27,1992,16260,L1,Bundesliga,29,Fri 30/04/1993,H,VfB Stuttgart,79,5:3
+27,1992,16275,L1,Bundesliga,30,Sat 08/05/1993,A,1.FC Nuremberg,4,0:0
+27,1992,16285,L1,Bundesliga,31,Sat 15/05/1993,H,Bayer 04 Leverkusen,15,4:1
+27,1992,16295,L1,Bundesliga,32,Sun 23/05/1993,A,Karlsruher SC,48,4:2
+27,1992,16300,L1,Bundesliga,33,Sat 29/05/1993,H,VfL Bochum,80,3:1
+27,1992,16306,L1,Bundesliga,34,Sat 05/06/1993,A,FC Schalke 04,33,3:3
+27,1992,1105110,DFB,DFB-Pokal,First Round,Tue 25/08/1992,A,Borussia Neunkirchen,328,0:6
+27,1992,1105136,DFB,DFB-Pokal,Second Round,Sat 12/09/1992,A,Borussia Dortmund,16,7:6 on pens
+27,1993,16317,L1,Bundesliga,1,Sat 07/08/1993,H,SC Freiburg,60,3:1
+27,1993,16325,L1,Bundesliga,2,Sat 14/08/1993,A,Bayer 04 Leverkusen,15,2:1
+27,1993,16340,L1,Bundesliga,3,Sun 22/08/1993,H,SG Dynamo Dresden,129,5:0
+27,1993,16349,L1,Bundesliga,4,Sun 29/08/1993,A,VfB Stuttgart,79,2:2
+27,1993,16354,L1,Bundesliga,5,Wed 01/09/1993,H,VfB Leipzig,497,3:0
+27,1993,16361,L1,Bundesliga,6,Sat 04/09/1993,A,MSV Duisburg,52,2:2
+27,1993,16376,L1,Bundesliga,7,Thu 09/09/1993,A,SV Werder Bremen,86,1:0
+27,1993,16380,L1,Bundesliga,8,Sat 18/09/1993,H,SG Wattenscheid 09,97,3:3
+27,1993,16389,L1,Bundesliga,9,Sat 25/09/1993,A,Borussia Dortmund,16,1:1
+27,1993,16397,L1,Bundesliga,10,Sat 02/10/1993,H,Hamburger SV,41,4:0
+27,1993,16407,L1,Bundesliga,11,Sat 09/10/1993,A,1.FC Köln,3,0:4
+27,1993,16416,L1,Bundesliga,12,Sat 16/10/1993,H,Borussia Mönchengladbach,18,3:1
+27,1993,16425,L1,Bundesliga,13,Sat 23/10/1993,A,Eintracht Frankfurt,24,2:2
+27,1993,16433,L1,Bundesliga,14,Sat 30/10/1993,H,1.FC Kaiserslautern,2,4:0
+27,1993,16443,L1,Bundesliga,15,Sat 06/11/1993,A,1.FC Nuremberg,4,2:0
+27,1993,16452,L1,Bundesliga,16,Sat 13/11/1993,H,Karlsruher SC,48,1:0
+27,1993,16461,L1,Bundesliga,17,Sat 20/11/1993,A,FC Schalke 04,33,1:1
+27,1993,16470,L1,Bundesliga,18,Sat 27/11/1993,A,SC Freiburg,60,3:1
+27,1993,16478,L1,Bundesliga,19,Sat 04/12/1993,H,Bayer 04 Leverkusen,15,1:1
+27,1993,16485,L1,Bundesliga,20,Fri 10/12/1993,A,SG Dynamo Dresden,129,1:1
+27,1993,16501,L1,Bundesliga,21,Sun 13/02/1994,H,VfB Stuttgart,79,1:3
+27,1993,16506,L1,Bundesliga,22,Sat 19/02/1994,A,VfB Leipzig,497,1:3
+27,1993,16513,L1,Bundesliga,23,Sat 26/02/1994,H,MSV Duisburg,52,4:0
+27,1993,16523,L1,Bundesliga,24,Sat 05/03/1994,H,SV Werder Bremen,86,2:0
+27,1993,16532,L1,Bundesliga,25,Sat 12/03/1994,A,SG Wattenscheid 09,97,1:3
+27,1993,16546,L1,Bundesliga,26,Sun 20/03/1994,H,Borussia Dortmund,16,0:0
+27,1993,16556,L1,Bundesliga,27,Sun 27/03/1994,A,Hamburger SV,41,1:2
+27,1993,16561,L1,Bundesliga,28,Sat 02/04/1994,H,1.FC Köln,3,1:0
+27,1993,16566,L1,Bundesliga,29,Tue 05/04/1994,A,Borussia Mönchengladbach,18,2:0
+27,1993,16577,L1,Bundesliga,30,Sat 09/04/1994,H,Eintracht Frankfurt,24,2:1
+27,1993,16584,L1,Bundesliga,31,Thu 14/04/1994,A,1.FC Kaiserslautern,2,4:0
+27,1993,16601,L1,Bundesliga,32,Tue 03/05/1994,H,1.FC Nuremberg,4,5:0
+27,1993,16602,L1,Bundesliga,33,Sat 30/04/1994,A,Karlsruher SC,48,1:1
+27,1993,16611,L1,Bundesliga,34,Sat 07/05/1994,H,FC Schalke 04,33,2:0
+27,1993,1083137,DFB,DFB-Pokal,First Round,Mon 02/08/1993,A,SV Werder Bremen Reserve,87,1:5
+27,1993,1083138,DFB,DFB-Pokal,Second Round,Wed 25/08/1993,A,FC Carl Zeiss Jena II,7081,0:2
+27,1993,1083139,DFB,DFB-Pokal,Third Round,Sun 12/09/1993,A,FC Schalke 04,33,2:3 AET
+27,1993,1083140,DFB,DFB-Pokal,Round of 16,Tue 09/11/1993,A,SG Dynamo Dresden,129,2:1
+27,1993,1167987,UEFA,UEFA-Cup (- 2009),First Round 1st leg,Wed 15/09/1993,A,FC Twente Enschede,317,3:4
+27,1993,1167988,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,Wed 29/09/1993,H,FC Twente Enschede,317,3:0
+27,1993,1168053,UEFA,UEFA-Cup (- 2009),Second Round 1st leg,Tue 19/10/1993,H,Norwich City,1123,1:2
+27,1993,1168100,UEFA,UEFA-Cup (- 2009),Second Round 2nd leg,Wed 03/11/1993,A,Norwich City,1123,1:1
+27,1994,16626,L1,Bundesliga,1,Sat 20/08/1994,H,VfL Bochum,80,3:1
+27,1994,16630,L1,Bundesliga,2,Tue 23/08/1994,A,SC Freiburg,60,5:1
+27,1994,16641,L1,Bundesliga,3,Sat 27/08/1994,H,Borussia Mönchengladbach,18,3:0
+27,1994,16649,L1,Bundesliga,4,Fri 02/09/1994,A,MSV Duisburg,52,0:3
+27,1994,16661,L1,Bundesliga,5,Sat 17/09/1994,H,Hamburger SV,41,1:1
+27,1994,16665,L1,Bundesliga,6,Wed 21/09/1994,A,TSV 1860 Munich,72,1:3
+27,1994,16678,L1,Bundesliga,7,Sat 01/10/1994,H,1.FC Köln,3,2:2
+27,1994,16683,L1,Bundesliga,8,Wed 05/10/1994,A,1.FC Kaiserslautern,2,1:1
+27,1994,16698,L1,Bundesliga,9,Sat 15/10/1994,H,Eintracht Frankfurt,24,3:3
+27,1994,16703,L1,Bundesliga,10,Sat 22/10/1994,A,Borussia Dortmund,16,1:0
+27,1994,16716,L1,Bundesliga,11,Sat 29/10/1994,H,VfB Stuttgart,79,2:2
+27,1994,16723,L1,Bundesliga,12,Sat 05/11/1994,A,Bayer 05 Uerdingen,95,1:1
+27,1994,16732,L1,Bundesliga,13,Sat 12/11/1994,H,FC Schalke 04,33,2:0
+27,1994,16743,L1,Bundesliga,14,Sat 19/11/1994,A,Karlsruher SC,48,2:2
+27,1994,16751,L1,Bundesliga,15,Sat 26/11/1994,H,Bayer 04 Leverkusen,15,2:1
+27,1994,16760,L1,Bundesliga,16,Sat 03/12/1994,H,SG Dynamo Dresden,129,2:1
+27,1994,16769,L1,Bundesliga,17,Sat 10/12/1994,A,SV Werder Bremen,86,0:0
+27,1994,16780,L1,Bundesliga,18,Sat 18/02/1995,A,VfL Bochum,80,1:2
+27,1994,16786,L1,Bundesliga,19,Sat 25/02/1995,H,SC Freiburg,60,2:2
+27,1994,16795,L1,Bundesliga,20,Sat 04/03/1995,A,Borussia Mönchengladbach,18,2:2
+27,1994,16801,L1,Bundesliga,21,Fri 10/03/1995,H,MSV Duisburg,52,1:1
+27,1994,16813,L1,Bundesliga,22,Sat 18/03/1995,A,Hamburger SV,41,1:1
+27,1994,16824,L1,Bundesliga,23,Sat 25/03/1995,H,TSV 1860 Munich,72,1:0
+27,1994,16832,L1,Bundesliga,24,Sat 01/04/1995,A,1.FC Köln,3,3:1
+27,1994,16840,L1,Bundesliga,25,Sat 08/04/1995,H,1.FC Kaiserslautern,2,1:1
+27,1994,16851,L1,Bundesliga,26,Sat 15/04/1995,A,Eintracht Frankfurt,24,2:0
+27,1994,16857,L1,Bundesliga,27,Sat 22/04/1995,H,Borussia Dortmund,16,2:1
+27,1994,16868,L1,Bundesliga,28,Sat 29/04/1995,A,VfB Stuttgart,79,0:2
+27,1994,16875,L1,Bundesliga,29,Sat 06/05/1995,H,Bayer 05 Uerdingen,95,2:1
+27,1994,16889,L1,Bundesliga,30,Sun 14/05/1995,A,FC Schalke 04,33,0:3
+27,1994,16895,L1,Bundesliga,31,Sat 20/05/1995,H,Karlsruher SC,48,0:1
+27,1994,16903,L1,Bundesliga,32,Sat 27/05/1995,A,Bayer 04 Leverkusen,15,2:0
+27,1994,16913,L1,Bundesliga,33,Sat 10/06/1995,A,SG Dynamo Dresden,129,0:1
+27,1994,16918,L1,Bundesliga,34,Sat 17/06/1995,H,SV Werder Bremen,86,3:1
+27,1994,1019749,CL,UEFA Champions League,Group B,Wed 14/09/1994,A,Paris Saint-Germain,583,2:0
+27,1994,1019756,CL,UEFA Champions League,Group B,Wed 28/09/1994,H,Dynamo Kyiv,338,1:0
+27,1994,1019765,CL,UEFA Champions League,Group B,Wed 19/10/1994,A,Spartak Moscow,232,1:1
+27,1994,1019773,CL,UEFA Champions League,Group B,Wed 02/11/1994,H,Spartak Moscow,232,2:2
+27,1994,1019781,CL,UEFA Champions League,Group B,Wed 23/11/1994,H,Paris Saint-Germain,583,0:1
+27,1994,1019788,CL,UEFA Champions League,Group B,Wed 07/12/1994,A,Dynamo Kyiv,338,1:4
+27,1994,1019795,CL,UEFA Champions League,Quarter-Finals 1st Leg,Wed 01/03/1995,H,IFK Göteborg,801,0:0
+27,1994,1019799,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Wed 15/03/1995,A,IFK Göteborg,801,2:2
+27,1994,1019802,CL,UEFA Champions League,Semi-Finals 1st Leg,Wed 05/04/1995,H,Ajax Amsterdam,610,0:0
+27,1994,1019804,CL,UEFA Champions League,Semi-Finals 2nd Leg,Wed 19/04/1995,A,Ajax Amsterdam,610,5:2
+27,1994,1061176,DFB,DFB-Pokal,First Round,Sun 14/08/1994,A,TSV Vestenbergsgreuth,674,1:0
+27,1994,988869,DSC,DFB-SuperCup,Final,Sun 07/08/1994,H,SV Werder Bremen,86,1:3 AET
+27,1995,16931,L1,Bundesliga,1,Sat 12/08/1995,H,Hamburger SV,41,3:2
+27,1995,16941,L1,Bundesliga,2,Sat 19/08/1995,A,Karlsruher SC,48,2:6
+27,1995,16950,L1,Bundesliga,3,Wed 30/08/1995,H,KFC Uerdingen 05,95,2:0
+27,1995,16961,L1,Bundesliga,4,Sat 02/09/1995,A,TSV 1860 Munich,72,0:2
+27,1995,16965,L1,Bundesliga,5,Sat 09/09/1995,H,SC Freiburg,60,2:0
+27,1995,16971,L1,Bundesliga,6,Fri 15/09/1995,A,1.FC Kaiserslautern,2,2:3
+27,1995,16983,L1,Bundesliga,7,Sat 23/09/1995,H,Bayer 04 Leverkusen,15,1:0
+27,1995,16996,L1,Bundesliga,8,Sun 01/10/1995,A,Borussia Dortmund,16,3:1
+27,1995,17001,L1,Bundesliga,9,Sat 14/10/1995,H,Borussia Mönchengladbach,18,1:2
+27,1995,17011,L1,Bundesliga,10,Sat 21/10/1995,A,FC St. Pauli,35,0:1
+27,1995,17018,L1,Bundesliga,11,Sat 28/10/1995,H,VfB Stuttgart,79,5:3
+27,1995,17029,L1,Bundesliga,12,Sat 04/11/1995,A,Eintracht Frankfurt,24,4:1
+27,1995,17034,L1,Bundesliga,13,Fri 10/11/1995,A,FC Hansa Rostock,30,0:0
+27,1995,17049,L1,Bundesliga,14,Sat 18/11/1995,H,SV Werder Bremen,86,2:0
+27,1995,17060,L1,Bundesliga,15,Sun 26/11/1995,A,1.FC Köln,3,0:0
+27,1995,17066,L1,Bundesliga,16,Sat 02/12/1995,H,FC Schalke 04,33,4:0
+27,1995,17074,L1,Bundesliga,17,Sat 09/12/1995,A,Fortuna Düsseldorf,38,0:2
+27,1995,17083,L1,Bundesliga,18,Sun 11/02/1996,A,Hamburger SV,41,2:1
+27,1995,17090,L1,Bundesliga,19,Sat 17/02/1996,H,Karlsruher SC,48,1:4
+27,1995,17104,L1,Bundesliga,20,Sun 25/02/1996,A,KFC Uerdingen 05,95,1:6
+27,1995,17110,L1,Bundesliga,21,Sat 02/03/1996,H,TSV 1860 Munich,72,4:2
+27,1995,17121,L1,Bundesliga,22,Sat 09/03/1996,A,SC Freiburg,60,3:1
+27,1995,17127,L1,Bundesliga,23,Sat 16/03/1996,H,1.FC Kaiserslautern,2,2:0
+27,1995,17136,L1,Bundesliga,24,Sat 23/03/1996,A,Bayer 04 Leverkusen,15,1:2
+27,1995,17145,L1,Bundesliga,25,Sat 30/03/1996,H,Borussia Dortmund,16,1:0
+27,1995,17159,L1,Bundesliga,26,Sun 07/04/1996,A,Borussia Mönchengladbach,18,3:1
+27,1995,17165,L1,Bundesliga,27,Wed 10/04/1996,H,FC St. Pauli,35,1:1
+27,1995,17176,L1,Bundesliga,28,Sat 13/04/1996,A,VfB Stuttgart,79,0:1
+27,1995,17181,L1,Bundesliga,29,Sat 20/04/1996,H,Eintracht Frankfurt,24,1:1
+27,1995,17192,L1,Bundesliga,30,Sat 27/04/1996,H,FC Hansa Rostock,30,0:1
+27,1995,17203,L1,Bundesliga,31,Tue 07/05/1996,A,SV Werder Bremen,86,3:2
+27,1995,17210,L1,Bundesliga,32,Sat 04/05/1996,H,1.FC Köln,3,3:2
+27,1995,17216,L1,Bundesliga,33,Sat 11/05/1996,A,FC Schalke 04,33,2:1
+27,1995,17227,L1,Bundesliga,34,Sat 18/05/1996,H,Fortuna Düsseldorf,38,2:2
+27,1995,1061154,DFB,DFB-Pokal,First Round,Sun 27/08/1995,A,Stuttgarter Kickers,71,0:1
+27,1995,1061155,DFB,DFB-Pokal,Second Round,Mon 18/09/1995,A,Fortuna Düsseldorf,38,3:1
+27,1995,1061156,UEFA,UEFA-Cup (- 2009),First Round 1st leg,Tue 12/09/1995,H,Lokomotiv Moskau,932,0:1
+27,1995,1061157,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,Tue 26/09/1995,A,Lokomotiv Moskau,932,0:5
+27,1995,1061158,UEFA,UEFA-Cup (- 2009),Second Round 1st leg,Tue 17/10/1995,A,Raith Rovers FC,2795,0:2
+27,1995,1061159,UEFA,UEFA-Cup (- 2009),Second Round 2nd leg,Tue 31/10/1995,H,Raith Rovers FC,2795,2:1
+27,1995,1061160,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,Tue 21/11/1995,H,SL Benfica,294,4:1
+27,1995,1061161,UEFA,UEFA-Cup (- 2009),Last 16 2nd Leg,Tue 05/12/1995,A,SL Benfica,294,1:3
+27,1995,1061162,UEFA,UEFA-Cup (- 2009),Quarter-Finals 1st Leg,Tue 05/03/1996,H,Nottingham Forest,703,2:1
+27,1995,1061163,UEFA,UEFA-Cup (- 2009),Quarter-Finals 2nd Leg,Tue 19/03/1996,A,Nottingham Forest,703,1:5
+27,1995,1061164,UEFA,UEFA-Cup (- 2009),Semi-Finals 1st Leg,Mon 01/04/1996,H,FC Barcelona,131,2:2
+27,1995,1061165,UEFA,UEFA-Cup (- 2009),Semi-Finals 2nd Leg,Tue 16/04/1996,A,FC Barcelona,131,1:2
+27,1995,1061166,UEFA,UEFA-Cup (- 2009),Final 1st Leg,Wed 01/05/1996,H,FC Girondins Bordeaux,40,2:0
+27,1995,1061167,UEFA,UEFA-Cup (- 2009),Final 2nd Leg,Wed 15/05/1996,A,FC Girondins Bordeaux,40,1:3
+27,1996,17233,L1,Bundesliga,1,Fri 16/08/1996,A,FC St. Pauli,35,1:2
+27,1996,17247,L1,Bundesliga,2,Wed 21/08/1996,H,VfL Bochum,80,1:1
+27,1996,17258,L1,Bundesliga,3,Sun 25/08/1996,A,MSV Duisburg,52,0:4
+27,1996,17265,L1,Bundesliga,4,Wed 28/08/1996,H,Bayer 04 Leverkusen,15,4:2
+27,1996,17271,L1,Bundesliga,5,Sat 07/09/1996,H,Arminia Bielefeld,10,1:0
+27,1996,17282,L1,Bundesliga,6,Sat 14/09/1996,A,FC Schalke 04,33,1:1
+27,1996,17290,L1,Bundesliga,7,Sat 21/09/1996,H,Karlsruher SC,48,1:0
+27,1996,17301,L1,Bundesliga,8,Sat 28/09/1996,A,SV Werder Bremen,86,3:0
+27,1996,17309,L1,Bundesliga,9,Sat 05/10/1996,H,Hamburger SV,41,2:1
+27,1996,17315,L1,Bundesliga,10,Sat 12/10/1996,A,1.FC Köln,3,2:4
+27,1996,17330,L1,Bundesliga,11,Sun 20/10/1996,H,Borussia Dortmund,16,0:0
+27,1996,17335,L1,Bundesliga,12,Sat 26/10/1996,A,Fortuna Düsseldorf,38,0:2
+27,1996,17340,L1,Bundesliga,13,Fri 01/11/1996,H,TSV 1860 Munich,72,1:1
+27,1996,17354,L1,Bundesliga,14,Sat 16/11/1996,A,SC Freiburg,60,0:0
+27,1996,17362,L1,Bundesliga,15,Sat 23/11/1996,H,FC Hansa Rostock,30,2:1
+27,1996,17374,L1,Bundesliga,16,Sun 01/12/1996,A,VfB Stuttgart,79,1:1
+27,1996,17382,L1,Bundesliga,17,Sat 07/12/1996,H,Borussia Mönchengladbach,18,1:0
+27,1996,17387,L1,Bundesliga,18,Sat 15/02/1997,H,FC St. Pauli,35,3:0
+27,1996,17402,L1,Bundesliga,19,Sat 22/02/1997,A,VfL Bochum,80,1:1
+27,1996,17407,L1,Bundesliga,20,Sat 01/03/1997,H,MSV Duisburg,52,5:2
+27,1996,17420,L1,Bundesliga,21,Sun 09/03/1997,A,Bayer 04 Leverkusen,15,5:2
+27,1996,17427,L1,Bundesliga,22,Wed 12/03/1997,A,Arminia Bielefeld,10,2:0
+27,1996,17434,L1,Bundesliga,23,Sat 15/03/1997,H,FC Schalke 04,33,3:0
+27,1996,17447,L1,Bundesliga,24,Sun 23/03/1997,A,Karlsruher SC,48,0:2
+27,1996,17455,L1,Bundesliga,25,Sat 29/03/1997,H,SV Werder Bremen,86,1:0
+27,1996,17462,L1,Bundesliga,26,Sat 05/04/1997,A,Hamburger SV,41,0:3
+27,1996,17469,L1,Bundesliga,27,Sat 12/04/1997,H,1.FC Köln,3,3:2
+27,1996,17478,L1,Bundesliga,28,Sat 19/04/1997,A,Borussia Dortmund,16,1:1
+27,1996,17489,L1,Bundesliga,29,Sat 26/04/1997,H,Fortuna Düsseldorf,38,5:0
+27,1996,17501,L1,Bundesliga,30,Sun 04/05/1997,A,TSV 1860 Munich,72,3:3
+27,1996,17505,L1,Bundesliga,31,Sat 10/05/1997,H,SC Freiburg,60,0:0
+27,1996,17511,L1,Bundesliga,32,Fri 16/05/1997,A,FC Hansa Rostock,30,0:3
+27,1996,17522,L1,Bundesliga,33,Sat 24/05/1997,H,VfB Stuttgart,79,4:2
+27,1996,17531,L1,Bundesliga,34,Sat 31/05/1997,A,Borussia Mönchengladbach,18,2:2
+27,1996,1061142,DFB,DFB-Pokal,First Round,Sat 10/08/1996,A,Tennis Borussia Berlin,101,0:3
+27,1996,1061143,DFB,DFB-Pokal,Second Round,Wed 02/10/1996,A,Borussia Mönchengladbach,18,1:2
+27,1996,941517,DFB,DFB-Pokal,Round of 16,Tue 12/11/1996,H,SV Werder Bremen,86,3:1
+27,1996,1061144,DFB,DFB-Pokal,Quarter-Finals,Wed 19/02/1997,A,Karlsruher SC,48,1:0
+27,1996,988704,UEFA,UEFA-Cup (- 2009),First Round 1st leg,Tue 10/09/1996,A,Valencia CF,1049,3:0
+27,1996,988709,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,Tue 24/09/1996,H,Valencia CF,1049,1:0
+27,1997,17541,L1,Bundesliga,1,Sat 02/08/1997,H,1.FC Kaiserslautern,2,0:1
+27,1997,17554,L1,Bundesliga,2,Wed 06/08/1997,A,Borussia Mönchengladbach,18,1:1
+27,1997,17560,L1,Bundesliga,3,Sat 09/08/1997,H,VfL Wolfsburg,82,5:2
+27,1997,17573,L1,Bundesliga,4,Sun 24/08/1997,A,Hamburger SV,41,0:2
+27,1997,17578,L1,Bundesliga,5,Sat 30/08/1997,A,FC Hansa Rostock,30,1:3
+27,1997,17588,L1,Bundesliga,6,Sat 13/09/1997,H,Hertha BSC,44,3:0
+27,1997,17594,L1,Bundesliga,7,Sat 20/09/1997,A,1.FC Köln,3,1:3
+27,1997,17601,L1,Bundesliga,8,Fri 26/09/1997,H,FC Schalke 04,33,1:1
+27,1997,17617,L1,Bundesliga,9,Sat 04/10/1997,A,VfL Bochum,80,2:3
+27,1997,17626,L1,Bundesliga,10,Wed 15/10/1997,H,VfB Stuttgart,79,3:3
+27,1997,17632,L1,Bundesliga,11,Sat 18/10/1997,A,Karlsruher SC,48,1:1
+27,1997,17641,L1,Bundesliga,12,Sat 25/10/1997,H,SV Werder Bremen,86,2:0
+27,1997,17652,L1,Bundesliga,13,Sat 01/11/1997,A,TSV 1860 Munich,72,2:2
+27,1997,17660,L1,Bundesliga,14,Sat 08/11/1997,H,Arminia Bielefeld,10,1:0
+27,1997,17672,L1,Bundesliga,15,Sun 30/11/1997,A,Bayer 04 Leverkusen,15,4:2
+27,1997,17677,L1,Bundesliga,16,Sat 22/11/1997,H,MSV Duisburg,52,3:0
+27,1997,17683,L1,Bundesliga,17,Tue 11/11/1997,A,Borussia Dortmund,16,0:2
+27,1997,17691,L1,Bundesliga,18,Fri 05/12/1997,A,1.FC Kaiserslautern,2,2:0
+27,1997,17704,L1,Bundesliga,19,Sat 13/12/1997,H,Borussia Mönchengladbach,18,3:2
+27,1997,17716,L1,Bundesliga,20,Sat 20/12/1997,A,VfL Wolfsburg,82,2:3
+27,1997,17722,L1,Bundesliga,21,Sat 31/01/1998,H,Hamburger SV,41,3:0
+27,1997,17733,L1,Bundesliga,22,Sat 07/02/1998,H,FC Hansa Rostock,30,2:0
+27,1997,17741,L1,Bundesliga,23,Sat 14/02/1998,A,Hertha BSC,44,2:1
+27,1997,17749,L1,Bundesliga,24,Sat 28/02/1998,H,1.FC Köln,3,0:2
+27,1997,17761,L1,Bundesliga,25,Sun 08/03/1998,A,FC Schalke 04,33,1:0
+27,1997,17768,L1,Bundesliga,26,Sat 14/03/1998,H,VfL Bochum,80,0:0
+27,1997,17776,L1,Bundesliga,27,Sun 22/03/1998,A,VfB Stuttgart,79,0:3
+27,1997,17787,L1,Bundesliga,28,Sat 28/03/1998,H,Karlsruher SC,48,1:1
+27,1997,17795,L1,Bundesliga,29,Sat 04/04/1998,A,SV Werder Bremen,86,0:3
+27,1997,17803,L1,Bundesliga,30,Sat 11/04/1998,H,TSV 1860 Munich,72,3:1
+27,1997,17810,L1,Bundesliga,31,Sat 18/04/1998,A,Arminia Bielefeld,10,4:4
+27,1997,17825,L1,Bundesliga,32,Sun 26/04/1998,H,Bayer 04 Leverkusen,15,2:1
+27,1997,17832,L1,Bundesliga,33,Sat 02/05/1998,A,MSV Duisburg,52,0:0
+27,1997,17837,L1,Bundesliga,34,Sat 09/05/1998,H,Borussia Dortmund,16,4:0
+27,1997,1057682,CL,UEFA Champions League,Group E,Wed 17/09/1997,H,Beşiktaş JK,114,2:0
+27,1997,1057683,CL,UEFA Champions League,Group E,Wed 01/10/1997,A,IFK Göteborg,801,1:3
+27,1997,1057684,CL,UEFA Champions League,Group E,Wed 22/10/1997,H,Paris Saint-Germain,583,5:1
+27,1997,1057685,CL,UEFA Champions League,Group E,Wed 05/11/1997,A,Paris Saint-Germain,583,3:1
+27,1997,1057686,CL,UEFA Champions League,Group E,Wed 26/11/1997,A,Beşiktaş JK,114,0:2
+27,1997,1057687,CL,UEFA Champions League,Group E,Wed 10/12/1997,H,IFK Göteborg,801,0:1
+27,1997,1057688,CL,UEFA Champions League,Quarter-Finals 1st Leg,Wed 04/03/1998,H,Borussia Dortmund,16,0:0
+27,1997,1057689,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Wed 18/03/1998,A,Borussia Dortmund,16,1:0 AET
+27,1997,980817,DFB,DFB-Pokal,First Round,Fri 15/08/1997,A,DJK Waldberg,3941,1:16
+27,1997,980915,DFB,DFB-Pokal,Second Round,Tue 23/09/1997,A,VfL Wolfsburg,82,6:7 on pens
+27,1997,980929,DFB,DFB-Pokal,Round of 16,Tue 28/10/1997,A,1.FC Kaiserslautern,2,1:2
+27,1997,980940,DFB,DFB-Pokal,Quarter-Finals,Wed 17/12/1997,H,Bayer 04 Leverkusen,15,2:0
+27,1997,980941,DFB,DFB-Pokal,Semi-Finals,Tue 17/02/1998,H,VfB Stuttgart,79,3:0
+27,1997,942164,DFB,DFB-Pokal,Final,Sat 16/05/1998,H,MSV Duisburg,52,2:1
+27,1997,980842,LPO,Ligapokal,Semi-Finals,Wed 23/07/1997,H,Borussia Dortmund,16,2:0
+27,1997,980843,LPO,Ligapokal,Final,Sat 26/07/1997,H,VfB Stuttgart,79,2:0
+27,1998,17851,L1,Bundesliga,1,Sat 15/08/1998,A,VfL Wolfsburg,82,0:1
+27,1998,17859,L1,Bundesliga,2,Sat 22/08/1998,H,MSV Duisburg,52,3:1
+27,1998,17869,L1,Bundesliga,3,Wed 09/09/1998,H,FC Hansa Rostock,30,6:1
+27,1998,17877,L1,Bundesliga,4,Sat 12/09/1998,A,SC Freiburg,60,0:2
+27,1998,17887,L1,Bundesliga,5,Sun 20/09/1998,H,Hamburger SV,41,5:3
+27,1998,17896,L1,Bundesliga,6,Sat 26/09/1998,A,SV Werder Bremen,86,0:1
+27,1998,17905,L1,Bundesliga,7,Sun 04/10/1998,H,Borussia Dortmund,16,2:2
+27,1998,17911,L1,Bundesliga,8,Sat 17/10/1998,A,FC Schalke 04,33,1:3
+27,1998,17919,L1,Bundesliga,9,Sat 24/10/1998,H,1.FC Kaiserslautern,2,4:0
+27,1998,17927,L1,Bundesliga,10,Sat 31/10/1998,A,Eintracht Frankfurt,24,1:0
+27,1998,17936,L1,Bundesliga,11,Sat 07/11/1998,H,TSV 1860 Munich,72,3:1
+27,1998,17951,L1,Bundesliga,12,Wed 16/12/1998,A,Borussia Mönchengladbach,18,0:2
+27,1998,17956,L1,Bundesliga,13,Sat 14/11/1998,H,VfB Stuttgart,79,2:0
+27,1998,17965,L1,Bundesliga,14,Sat 21/11/1998,A,Hertha BSC,44,1:0
+27,1998,17973,L1,Bundesliga,15,Sat 28/11/1998,H,1.FC Nuremberg,4,2:0
+27,1998,17980,L1,Bundesliga,16,Fri 04/12/1998,A,VfL Bochum,80,2:2
+27,1998,17996,L1,Bundesliga,17,Sun 13/12/1998,H,Bayer 04 Leverkusen,15,2:0
+27,1998,18002,L1,Bundesliga,18,Sat 19/12/1998,H,VfL Wolfsburg,82,3:0
+27,1998,18010,L1,Bundesliga,19,Sat 20/02/1999,A,MSV Duisburg,52,0:3
+27,1998,18020,L1,Bundesliga,20,Sat 27/02/1999,A,FC Hansa Rostock,30,0:4
+27,1998,18027,L1,Bundesliga,21,Sat 06/03/1999,H,SC Freiburg,60,2:0
+27,1998,18038,L1,Bundesliga,22,Sat 13/03/1999,A,Hamburger SV,41,0:2
+27,1998,18045,L1,Bundesliga,23,Sat 20/03/1999,H,SV Werder Bremen,86,1:0
+27,1998,18052,L1,Bundesliga,24,Sat 03/04/1999,A,Borussia Dortmund,16,2:2
+27,1998,18064,L1,Bundesliga,25,Sat 10/04/1999,H,FC Schalke 04,33,1:1
+27,1998,18069,L1,Bundesliga,26,Tue 13/04/1999,A,1.FC Kaiserslautern,2,2:1
+27,1998,18078,L1,Bundesliga,27,Fri 16/04/1999,H,Eintracht Frankfurt,24,3:1
+27,1998,18095,L1,Bundesliga,28,Sun 25/04/1999,A,TSV 1860 Munich,72,1:1
+27,1998,18099,L1,Bundesliga,29,Sat 01/05/1999,H,Borussia Mönchengladbach,18,4:2
+27,1998,18108,L1,Bundesliga,30,Tue 04/05/1999,A,VfB Stuttgart,79,0:2
+27,1998,18117,L1,Bundesliga,31,Sun 09/05/1999,H,Hertha BSC,44,1:1
+27,1998,18125,L1,Bundesliga,32,Sat 15/05/1999,A,1.FC Nuremberg,4,2:0
+27,1998,18135,L1,Bundesliga,33,Sat 22/05/1999,H,VfL Bochum,80,4:2
+27,1998,18142,L1,Bundesliga,34,Sat 29/05/1999,A,Bayer 04 Leverkusen,15,1:2
+27,1998,984713,CL,UEFA Champions League,Group D,Wed 16/09/1998,A,Bröndby IF,206,2:1
+27,1998,984857,CL,UEFA Champions League,Group D,Wed 30/09/1998,H,Manchester United,985,2:2
+27,1998,984865,CL,UEFA Champions League,Group D,Wed 21/10/1998,H,FC Barcelona,131,1:0
+27,1998,984873,CL,UEFA Champions League,Group D,Wed 04/11/1998,A,FC Barcelona,131,1:2
+27,1998,984894,CL,UEFA Champions League,Group D,Wed 25/11/1998,H,Bröndby IF,206,2:0
+27,1998,984902,CL,UEFA Champions League,Group D,Wed 09/12/1998,A,Manchester United,985,1:1
+27,1998,984701,CL,UEFA Champions League,Quarter-Finals 1st Leg,Wed 03/03/1999,H,1.FC Kaiserslautern,2,2:0
+27,1998,984704,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Wed 17/03/1999,A,1.FC Kaiserslautern,2,0:4
+27,1998,983042,CL,UEFA Champions League,Semi-Finals 1st Leg,Wed 07/04/1999,A,Dynamo Kyiv,338,3:3
+27,1998,983043,CL,UEFA Champions League,Semi-Finals 2nd Leg,Wed 21/04/1999,H,Dynamo Kyiv,338,1:0
+27,1998,983044,CL,UEFA Champions League,Final,Wed 26/05/1999,A,Manchester United,985,2:1
+27,1998,974833,DFB,DFB-Pokal,First Round,Sun 30/08/1998,A,LR Ahlen,50,0:5
+27,1998,974847,DFB,DFB-Pokal,Second Round,Wed 23/09/1998,A,SpVgg Greuther Fürth,65,3:4 on pens
+27,1998,974854,DFB,DFB-Pokal,Round of 16,Wed 28/10/1998,A,MSV Duisburg,52,2:4
+27,1998,974856,DFB,DFB-Pokal,Quarter-Finals,Tue 01/12/1998,H,VfB Stuttgart,79,3:0
+27,1998,974859,DFB,DFB-Pokal,Semi-Finals,Wed 10/03/1999,A,Rot-Weiß Oberhausen,57,1:3
+27,1998,940886,DFB,DFB-Pokal,Final,Sat 12/06/1999,H,SV Werder Bremen,86,5:6 on pens
+27,1998,1058261,CLQ,UEFA Champions League Qualifying,Second Round 1st leg,Wed 12/08/1998,H,FK Obilic (- 2015),37,4:0
+27,1998,1058262,CLQ,UEFA Champions League Qualifying,Second Round 2nd leg,Wed 26/08/1998,A,FK Obilic (- 2015),37,1:1
+27,1998,980846,LPO,Ligapokal,Semi-Finals,Mon 03/08/1998,A,Bayer 04 Leverkusen,15,0:1
+27,1998,980848,LPO,Ligapokal,Final,Sat 08/08/1998,H,VfB Stuttgart,79,4:0
+27,1999,18156,L1,Bundesliga,1,Sat 14/08/1999,H,Hamburger SV,41,2:2
+27,1999,18166,L1,Bundesliga,2,Sun 22/08/1999,A,Bayer 04 Leverkusen,15,2:0
+27,1999,18170,L1,Bundesliga,3,Sat 28/08/1999,H,SpVgg Unterhaching,66,1:0
+27,1999,18182,L1,Bundesliga,4,Sat 11/09/1999,A,MSV Duisburg,52,1:2
+27,1999,18189,L1,Bundesliga,5,Sat 18/09/1999,A,Eintracht Frankfurt,24,1:2
+27,1999,18195,L1,Bundesliga,6,Fri 24/09/1999,H,VfB Stuttgart,79,0:1
+27,1999,18207,L1,Bundesliga,7,Sat 02/10/1999,A,FC Schalke 04,33,1:1
+27,1999,18215,L1,Bundesliga,8,Sat 16/10/1999,H,Hertha BSC,44,3:1
+27,1999,18224,L1,Bundesliga,9,Sat 23/10/1999,A,1.FC Kaiserslautern,2,0:2
+27,1999,18235,L1,Bundesliga,10,Sat 30/10/1999,H,VfL Wolfsburg,82,5:0
+27,1999,18244,L1,Bundesliga,11,Sat 06/11/1999,A,SSV Ulm 1846,69,0:1
+27,1999,18252,L1,Bundesliga,12,Sat 20/11/1999,H,SC Freiburg,60,6:1
+27,1999,18263,L1,Bundesliga,13,Sat 27/11/1999,A,TSV 1860 Munich,72,1:0
+27,1999,18271,L1,Bundesliga,14,Sat 04/12/1999,H,Borussia Dortmund,16,1:1
+27,1999,18279,L1,Bundesliga,15,Sat 11/12/1999,A,FC Hansa Rostock,30,0:3
+27,1999,18285,L1,Bundesliga,16,Tue 14/12/1999,H,Arminia Bielefeld,10,2:1
+27,1999,18295,L1,Bundesliga,17,Fri 17/12/1999,A,SV Werder Bremen,86,0:2
+27,1999,18306,L1,Bundesliga,18,Sun 06/02/2000,A,Hamburger SV,41,0:0
+27,1999,18317,L1,Bundesliga,19,Wed 09/02/2000,H,Bayer 04 Leverkusen,15,4:1
+27,1999,18327,L1,Bundesliga,20,Sat 12/02/2000,A,SpVgg Unterhaching,66,0:2
+27,1999,18335,L1,Bundesliga,21,Sat 19/02/2000,H,MSV Duisburg,52,4:1
+27,1999,18341,L1,Bundesliga,22,Sat 26/02/2000,H,Eintracht Frankfurt,24,4:1
+27,1999,18354,L1,Bundesliga,23,Sat 04/03/2000,A,VfB Stuttgart,79,2:0
+27,1999,18361,L1,Bundesliga,24,Sat 11/03/2000,H,FC Schalke 04,33,4:1
+27,1999,18370,L1,Bundesliga,25,Sat 18/03/2000,A,Hertha BSC,44,1:1
+27,1999,18378,L1,Bundesliga,26,Sat 25/03/2000,H,1.FC Kaiserslautern,2,2:2
+27,1999,18390,L1,Bundesliga,27,Sat 01/04/2000,A,VfL Wolfsburg,82,1:1
+27,1999,18397,L1,Bundesliga,28,Sat 08/04/2000,H,SSV Ulm 1846,69,4:0
+27,1999,18409,L1,Bundesliga,29,Wed 12/04/2000,A,SC Freiburg,60,1:2
+27,1999,18414,L1,Bundesliga,30,Sat 15/04/2000,H,TSV 1860 Munich,72,1:2
+27,1999,18427,L1,Bundesliga,31,Sun 23/04/2000,A,Borussia Dortmund,16,0:1
+27,1999,18434,L1,Bundesliga,32,Sat 29/04/2000,H,FC Hansa Rostock,30,4:1
+27,1999,18438,L1,Bundesliga,33,Sat 13/05/2000,A,Arminia Bielefeld,10,0:3
+27,1999,18450,L1,Bundesliga,34,Sat 20/05/2000,H,SV Werder Bremen,86,3:1
+27,1999,984677,CL,UEFA Champions League,Group F,Wed 15/09/1999,H,PSV Eindhoven,383,2:1
+27,1999,985149,CL,UEFA Champions League,Group F,Tue 21/09/1999,A,Rangers FC,124,1:1
+27,1999,985146,CL,UEFA Champions League,Group F,Tue 28/09/1999,H,Valencia CF,1049,1:1
+27,1999,985144,CL,UEFA Champions League,Group F,Wed 20/10/1999,A,Valencia CF,1049,1:1
+27,1999,985143,CL,UEFA Champions League,Group F,Tue 26/10/1999,A,PSV Eindhoven,383,2:1
+27,1999,985141,CL,UEFA Champions League,Group F,Wed 03/11/1999,H,Rangers FC,124,1:0
+27,1999,984682,CL,UEFA Champions League,Group 3,Wed 24/11/1999,A,Rosenborg BK,195,1:1
+27,1999,984922,CL,UEFA Champions League,Group 3,Tue 07/12/1999,H,Dynamo Kyiv,338,2:1
+27,1999,984938,CL,UEFA Champions League,Group 3,Tue 29/02/2000,A,Real Madrid,418,2:4
+27,1999,984943,CL,UEFA Champions League,Group 3,Wed 08/03/2000,H,Real Madrid,418,4:1
+27,1999,984949,CL,UEFA Champions League,Group 3,Tue 14/03/2000,H,Rosenborg BK,195,2:1
+27,1999,984955,CL,UEFA Champions League,Group 3,Wed 22/03/2000,A,Dynamo Kyiv,338,2:0
+27,1999,984687,CL,UEFA Champions League,Quarter-Finals 1st Leg,Tue 04/04/2000,A,FC Porto,720,1:1
+27,1999,984691,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Wed 19/04/2000,H,FC Porto,720,2:1
+27,1999,984695,CL,UEFA Champions League,Semi-Finals 1st Leg,Wed 03/05/2000,A,Real Madrid,418,2:0
+27,1999,984697,CL,UEFA Champions League,Semi-Finals 2nd Leg,Tue 09/05/2000,H,Real Madrid,418,2:1
+27,1999,950672,DFB,DFB-Pokal,Third Round,Wed 13/10/1999,A,SV Meppen,247,1:4
+27,1999,950678,DFB,DFB-Pokal,Round of 16,Wed 01/12/1999,A,SV Waldhof Mannheim,85,0:3
+27,1999,950681,DFB,DFB-Pokal,Quarter-Finals,Wed 22/12/1999,H,1.FSV Mainz 05,39,3:0
+27,1999,950683,DFB,DFB-Pokal,Semi-Finals,Wed 16/02/2000,H,FC Hansa Rostock,30,3:2
+27,1999,940824,DFB,DFB-Pokal,Final,Sat 06/05/2000,H,SV Werder Bremen,86,3:0
+27,1999,956021,LPO,Ligapokal,Semi-Finals,Wed 14/07/1999,H,Borussia Dortmund,16,1:0
+27,1999,940932,LPO,Ligapokal,Final,Sat 17/07/1999,A,SV Werder Bremen,86,1:2
+27,2000,18458,L1,Bundesliga,1,Sat 12/08/2000,H,Hertha BSC,44,4:1
+27,2000,18466,L1,Bundesliga,2,Sat 19/08/2000,A,VfL Bochum,80,0:3
+27,2000,18478,L1,Bundesliga,3,Wed 06/09/2000,H,VfL Wolfsburg,82,3:1
+27,2000,18484,L1,Bundesliga,4,Sat 09/09/2000,A,VfB Stuttgart,79,2:1
+27,2000,18493,L1,Bundesliga,5,Sat 16/09/2000,H,SpVgg Unterhaching,66,3:1
+27,2000,18502,L1,Bundesliga,6,Sat 23/09/2000,A,1.FC Köln,3,1:2
+27,2000,18511,L1,Bundesliga,7,Sat 30/09/2000,H,FC Hansa Rostock,30,0:1
+27,2000,18520,L1,Bundesliga,8,Sat 14/10/2000,A,FC Energie Cottbus,25,1:0
+27,2000,18529,L1,Bundesliga,9,Sat 21/10/2000,H,TSV 1860 Munich,72,3:1
+27,2000,18538,L1,Bundesliga,10,Sat 28/10/2000,A,SV Werder Bremen,86,1:1
+27,2000,18547,L1,Bundesliga,11,Sat 04/11/2000,H,Borussia Dortmund,16,6:2
+27,2000,18556,L1,Bundesliga,12,Sat 11/11/2000,A,FC Schalke 04,33,3:2
+27,2000,18565,L1,Bundesliga,13,Sat 18/11/2000,H,Eintracht Frankfurt,24,1:2
+27,2000,18574,L1,Bundesliga,14,Sat 25/11/2000,A,SC Freiburg,60,1:1
+27,2000,18582,L1,Bundesliga,15,Sat 02/12/2000,H,Bayer 04 Leverkusen,15,2:0
+27,2000,18592,L1,Bundesliga,16,Sat 09/12/2000,A,1.FC Kaiserslautern,2,0:0
+27,2000,18604,L1,Bundesliga,17,Wed 13/12/2000,H,Hamburger SV,41,2:1
+27,2000,18616,L1,Bundesliga,18,Sun 17/12/2000,A,Hertha BSC,44,1:3
+27,2000,18619,L1,Bundesliga,19,Sat 27/01/2001,H,VfL Bochum,80,3:2
+27,2000,18628,L1,Bundesliga,20,Sat 03/02/2001,A,VfL Wolfsburg,82,1:3
+27,2000,18637,L1,Bundesliga,21,Sat 10/02/2001,H,VfB Stuttgart,79,1:0
+27,2000,18646,L1,Bundesliga,22,Sat 17/02/2001,A,SpVgg Unterhaching,66,1:0
+27,2000,18655,L1,Bundesliga,23,Sat 24/02/2001,H,1.FC Köln,3,1:1
+27,2000,18664,L1,Bundesliga,24,Sat 03/03/2001,A,FC Hansa Rostock,30,3:2
+27,2000,18673,L1,Bundesliga,25,Sat 10/03/2001,H,FC Energie Cottbus,25,2:0
+27,2000,18682,L1,Bundesliga,26,Sat 17/03/2001,A,TSV 1860 Munich,72,0:2
+27,2000,18691,L1,Bundesliga,27,Sat 31/03/2001,H,SV Werder Bremen,86,2:3
+27,2000,18705,L1,Bundesliga,28,Sat 07/04/2001,A,Borussia Dortmund,16,1:1
+27,2000,18709,L1,Bundesliga,29,Sat 14/04/2001,H,FC Schalke 04,33,1:3
+27,2000,18718,L1,Bundesliga,30,Sat 21/04/2001,A,Eintracht Frankfurt,24,0:2
+27,2000,18727,L1,Bundesliga,31,Sat 28/04/2001,H,SC Freiburg,60,1:0
+27,2000,18736,L1,Bundesliga,32,Sat 05/05/2001,A,Bayer 04 Leverkusen,15,0:1
+27,2000,18744,L1,Bundesliga,33,Sat 12/05/2001,H,1.FC Kaiserslautern,2,2:1
+27,2000,18753,L1,Bundesliga,34,Sat 19/05/2001,A,Hamburger SV,41,1:1
+27,2000,990062,CL,UEFA Champions League,Group F,Wed 13/09/2000,A,Helsingborgs IF,699,1:3
+27,2000,990086,CL,UEFA Champions League,Group F,Tue 19/09/2000,H,Rosenborg BK,195,3:1
+27,2000,990109,CL,UEFA Champions League,Group F,Tue 26/09/2000,A,Paris Saint-Germain,583,1:0
+27,2000,990123,CL,UEFA Champions League,Group F,Wed 18/10/2000,H,Paris Saint-Germain,583,2:0
+27,2000,990137,CL,UEFA Champions League,Group F,Tue 24/10/2000,H,Helsingborgs IF,699,0:0
+27,2000,990151,CL,UEFA Champions League,Group F,Wed 08/11/2000,A,Rosenborg BK,195,1:1
+27,2000,990169,CL,UEFA Champions League,Group 3,Wed 22/11/2000,H,Olympique Lyon,1041,1:0
+27,2000,990185,CL,UEFA Champions League,Group 3,Thu 07/12/2000,A,Arsenal FC,11,2:2
+27,2000,990201,CL,UEFA Champions League,Group 3,Tue 13/02/2001,H,Spartak Moscow,232,1:0
+27,2000,990208,CL,UEFA Champions League,Group 3,Wed 21/02/2001,A,Spartak Moscow,232,0:3
+27,2000,990216,CL,UEFA Champions League,Group 3,Tue 06/03/2001,A,Olympique Lyon,1041,3:0
+27,2000,990225,CL,UEFA Champions League,Group 3,Wed 14/03/2001,H,Arsenal FC,11,1:0
+27,2000,990228,CL,UEFA Champions League,Quarter-Finals 1st Leg,Tue 03/04/2001,A,Manchester United,985,0:1
+27,2000,990232,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Wed 18/04/2001,H,Manchester United,985,2:1
+27,2000,990236,CL,UEFA Champions League,Semi-Finals 1st Leg,Tue 01/05/2001,A,Real Madrid,418,0:1
+27,2000,990238,CL,UEFA Champions League,Semi-Finals 2nd Leg,Wed 09/05/2001,H,Real Madrid,418,2:1
+27,2000,990248,CL,UEFA Champions League,Final,Wed 23/05/2001,H,Valencia CF,1049,5:4 on pens
+27,2000,950558,DFB,DFB-Pokal,First Round,Sat 26/08/2000,A,FC Schönberg 95,546,0:4
+27,2000,950590,DFB,DFB-Pokal,Second Round,Wed 01/11/2000,A,1.FC Magdeburg,187,5:3 on pens
+27,2000,1169665,WEPO,Intercontinental Cup,Final,Wed 28/11/2001,H,CA Boca Juniors,189,1:0 AET
+27,2000,956022,LPO,Ligapokal,Semi-Finals,Sun 30/07/2000,H,1.FC Kaiserslautern,2,4:1
+27,2000,943952,LPO,Ligapokal,Final,Tue 01/08/2000,A,Hertha BSC,44,1:5
+27,2001,18768,L1,Bundesliga,1,Sat 28/07/2001,A,Borussia Mönchengladbach,18,1:0
+27,2001,18771,L1,Bundesliga,2,Sat 04/08/2001,H,FC Schalke 04,33,3:0
+27,2001,18785,L1,Bundesliga,3,Sat 11/08/2001,A,Bayer 04 Leverkusen,15,1:1
+27,2001,18795,L1,Bundesliga,4,Sat 18/08/2001,H,FC St. Pauli,35,2:0
+27,2001,18804,L1,Bundesliga,5,Sat 08/09/2001,A,Borussia Dortmund,16,0:2
+27,2001,18813,L1,Bundesliga,6,Sat 15/09/2001,H,SC Freiburg,60,1:0
+27,2001,18821,L1,Bundesliga,7,Sat 22/09/2001,A,FC Energie Cottbus,25,0:3
+27,2001,18833,L1,Bundesliga,8,Sun 30/09/2001,H,VfB Stuttgart,79,4:0
+27,2001,18840,L1,Bundesliga,9,Sat 13/10/2001,A,TSV 1860 Munich,72,1:5
+27,2001,18849,L1,Bundesliga,10,Sat 20/10/2001,H,1.FC Kaiserslautern,2,4:1
+27,2001,18858,L1,Bundesliga,11,Sat 27/10/2001,A,1.FC Köln,3,0:2
+27,2001,18867,L1,Bundesliga,12,Sat 03/11/2001,H,Hamburger SV,41,3:0
+27,2001,18876,L1,Bundesliga,13,Sat 17/11/2001,A,SV Werder Bremen,86,1:0
+27,2001,18885,L1,Bundesliga,14,Sat 24/11/2001,H,1.FC Nuremberg,4,0:0
+27,2001,18896,L1,Bundesliga,15,Sun 02/12/2001,A,Hertha BSC,44,2:1
+27,2001,18903,L1,Bundesliga,16,Sat 08/12/2001,H,VfL Wolfsburg,82,3:3
+27,2001,18912,L1,Bundesliga,17,Sat 15/12/2001,A,FC Hansa Rostock,30,1:0
+27,2001,18919,L1,Bundesliga,18,Tue 18/12/2001,H,Borussia Mönchengladbach,18,0:0
+27,2001,18930,L1,Bundesliga,19,Sat 26/01/2002,A,FC Schalke 04,33,5:1
+27,2001,18941,L1,Bundesliga,20,Sun 03/02/2002,H,Bayer 04 Leverkusen,15,2:0
+27,2001,18949,L1,Bundesliga,21,Wed 06/02/2002,A,FC St. Pauli,35,2:1
+27,2001,18955,L1,Bundesliga,22,Sat 09/02/2002,H,Borussia Dortmund,16,1:1
+27,2001,18964,L1,Bundesliga,23,Sat 16/02/2002,A,SC Freiburg,60,0:2
+27,2001,18973,L1,Bundesliga,24,Sat 23/02/2002,H,FC Energie Cottbus,25,6:0
+27,2001,18979,L1,Bundesliga,25,Sat 02/03/2002,A,VfB Stuttgart,79,0:2
+27,2001,18987,L1,Bundesliga,26,Sat 09/03/2002,H,TSV 1860 Munich,72,2:1
+27,2001,18996,L1,Bundesliga,27,Sat 16/03/2002,A,1.FC Kaiserslautern,2,0:0
+27,2001,19008,L1,Bundesliga,28,Sat 23/03/2002,H,1.FC Köln,3,3:0
+27,2001,19018,L1,Bundesliga,29,Sat 30/03/2002,A,Hamburger SV,41,0:0
+27,2001,19027,L1,Bundesliga,30,Sat 06/04/2002,H,SV Werder Bremen,86,2:2
+27,2001,19036,L1,Bundesliga,31,Sat 13/04/2002,A,1.FC Nuremberg,4,1:2
+27,2001,19046,L1,Bundesliga,32,Sat 20/04/2002,H,Hertha BSC,44,3:0
+27,2001,19057,L1,Bundesliga,33,Sat 27/04/2002,A,VfL Wolfsburg,82,0:1
+27,2001,19067,L1,Bundesliga,34,Sat 04/05/2002,H,FC Hansa Rostock,30,3:2
+27,2001,1023467,CL,UEFA Champions League,Group H,Wed 10/10/2001,A,Feyenoord Rotterdam,234,2:2
+27,2001,1023476,CL,UEFA Champions League,Group H,Tue 18/09/2001,H,AC Sparta Praha,197,0:0
+27,2001,1023491,CL,UEFA Champions League,Group H,Tue 25/09/2001,A,Spartak Moscow,232,1:3
+27,2001,1023515,CL,UEFA Champions League,Group H,Wed 17/10/2001,H,Spartak Moscow,232,5:1
+27,2001,1023524,CL,UEFA Champions League,Group H,Tue 23/10/2001,H,Feyenoord Rotterdam,234,3:1
+27,2001,1023547,CL,UEFA Champions League,Group H,Wed 31/10/2001,A,AC Sparta Praha,197,0:1
+27,2001,1023556,CL,UEFA Champions League,Group 1,Tue 20/11/2001,H,Manchester United,985,1:1
+27,2001,1023568,CL,UEFA Champions League,Group 1,Wed 05/12/2001,A,FC Nantes,995,0:1
+27,2001,1023577,CL,UEFA Champions League,Group 1,Wed 20/02/2002,A,Boavista FC,2503,0:0
+27,2001,1023579,CL,UEFA Champions League,Group 1,Tue 26/02/2002,H,Boavista FC,2503,1:0
+27,2001,1023591,CL,UEFA Champions League,Group 1,Wed 13/03/2002,A,Manchester United,985,0:0
+27,2001,1023595,CL,UEFA Champions League,Group 1,Tue 19/03/2002,H,FC Nantes,995,2:1
+27,2001,1023604,CL,UEFA Champions League,Quarter-Finals 1st Leg,Tue 02/04/2002,H,Real Madrid,418,2:1
+27,2001,1023610,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Wed 10/04/2002,A,Real Madrid,418,2:0
+27,2001,986535,USC,UEFA Super Cup,Final,Fri 24/08/2001,H,Liverpool FC,31,2:3
+27,2001,938457,DFB,DFB-Pokal,First Round,Mon 27/08/2001,A,SC Paderborn 07,127,1:5
+27,2001,938462,DFB,DFB-Pokal,Second Round,Wed 12/12/2001,A,VfL Osnabrück,81,0:2
+27,2001,938478,DFB,DFB-Pokal,Round of 16,Wed 23/01/2002,H,VfL Wolfsburg,82,2:1
+27,2001,938481,DFB,DFB-Pokal,Quarter-Finals,Wed 30/01/2002,A,1.FC Kaiserslautern,2,3:5 on pens
+27,2001,938483,DFB,DFB-Pokal,Semi-Finals,Wed 06/03/2002,A,FC Schalke 04,33,2:0 AET
+27,2001,943954,LPO,Ligapokal,Semi-Finals,Wed 18/07/2001,H,Hertha BSC,44,0:1
+27,2002,19071,L1,Bundesliga,1,Sat 10/08/2002,A,Borussia Mönchengladbach,18,0:0
+27,2002,19078,L1,Bundesliga,2,Sat 17/08/2002,H,Arminia Bielefeld,10,6:2
+27,2002,19088,L1,Bundesliga,3,Sat 24/08/2002,A,Hamburger SV,41,0:3
+27,2002,19097,L1,Bundesliga,4,Tue 10/09/2002,H,TSV 1860 Munich,72,3:1
+27,2002,19106,L1,Bundesliga,5,Sat 14/09/2002,A,1.FC Nuremberg,4,1:2
+27,2002,19113,L1,Bundesliga,6,Sat 21/09/2002,H,FC Energie Cottbus,25,3:1
+27,2002,19123,L1,Bundesliga,7,Sat 28/09/2002,A,Bayer 04 Leverkusen,15,2:1
+27,2002,19134,L1,Bundesliga,8,Sat 05/10/2002,H,VfL Bochum,80,4:1
+27,2002,19143,L1,Bundesliga,9,Sat 19/10/2002,A,FC Hansa Rostock,30,0:1
+27,2002,19154,L1,Bundesliga,10,Sat 26/10/2002,H,Hannover 96,42,3:3
+27,2002,19165,L1,Bundesliga,11,Sun 03/11/2002,A,SV Werder Bremen,86,2:0
+27,2002,19171,L1,Bundesliga,12,Sat 09/11/2002,H,Borussia Dortmund,16,2:1
+27,2002,19181,L1,Bundesliga,13,Sat 16/11/2002,H,VfL Wolfsburg,82,1:0
+27,2002,19190,L1,Bundesliga,14,Sat 23/11/2002,A,1.FC Kaiserslautern,2,0:2
+27,2002,19200,L1,Bundesliga,15,Sat 30/11/2002,H,Hertha BSC,44,2:0
+27,2002,19207,L1,Bundesliga,16,Sat 07/12/2002,A,VfB Stuttgart,79,0:3
+27,2002,19218,L1,Bundesliga,17,Sat 14/12/2002,H,FC Schalke 04,33,0:0
+27,2002,19229,L1,Bundesliga,18,Sun 26/01/2003,H,Borussia Mönchengladbach,18,3:0
+27,2002,19233,L1,Bundesliga,19,Sat 01/02/2003,A,Arminia Bielefeld,10,0:0
+27,2002,19246,L1,Bundesliga,20,Sun 09/02/2003,H,Hamburger SV,41,1:1
+27,2002,19251,L1,Bundesliga,21,Sat 15/02/2003,A,TSV 1860 Munich,72,0:5
+27,2002,19259,L1,Bundesliga,22,Sat 22/02/2003,H,1.FC Nuremberg,4,2:0
+27,2002,19266,L1,Bundesliga,23,Sat 01/03/2003,A,FC Energie Cottbus,25,0:2
+27,2002,19276,L1,Bundesliga,24,Sat 08/03/2003,H,Bayer 04 Leverkusen,15,3:0
+27,2002,19286,L1,Bundesliga,25,Sat 15/03/2003,A,VfL Bochum,80,1:4
+27,2002,19296,L1,Bundesliga,26,Sat 22/03/2003,H,FC Hansa Rostock,30,1:0
+27,2002,19307,L1,Bundesliga,27,Sat 05/04/2003,A,Hannover 96,42,2:2
+27,2002,19317,L1,Bundesliga,28,Sat 12/04/2003,H,SV Werder Bremen,86,0:1
+27,2002,19326,L1,Bundesliga,29,Sat 19/04/2003,A,Borussia Dortmund,16,1:0
+27,2002,19335,L1,Bundesliga,30,Sat 26/04/2003,A,VfL Wolfsburg,82,0:2
+27,2002,19343,L1,Bundesliga,31,Sat 03/05/2003,H,1.FC Kaiserslautern,2,1:0
+27,2002,19352,L1,Bundesliga,32,Sat 10/05/2003,A,Hertha BSC,44,3:6
+27,2002,19362,L1,Bundesliga,33,Sat 17/05/2003,H,VfB Stuttgart,79,2:1
+27,2002,19371,L1,Bundesliga,34,Sat 24/05/2003,A,FC Schalke 04,33,1:0
+27,2002,942384,CL,UEFA Champions League,Group G,Wed 18/09/2002,H,Deportivo de La Coruña,897,2:3
+27,2002,942385,CL,UEFA Champions League,Group G,Tue 24/09/2002,A,RC Lens,826,1:1
+27,2002,942386,CL,UEFA Champions League,Group G,Tue 01/10/2002,H,AC Milan,5,1:2
+27,2002,942387,CL,UEFA Champions League,Group G,Wed 23/10/2002,A,AC Milan,5,2:1
+27,2002,942388,CL,UEFA Champions League,Group G,Tue 29/10/2002,A,Deportivo de La Coruña,897,2:1
+27,2002,942389,CL,UEFA Champions League,Group G,Wed 13/11/2002,H,RC Lens,826,3:3
+27,2002,938335,DFB,DFB-Pokal,First Round,Sat 31/08/2002,A,SV Werder Bremen Reserve,87,0:3
+27,2002,938356,DFB,DFB-Pokal,Second Round,Wed 06/11/2002,H,Hannover 96,42,2:1
+27,2002,938366,DFB,DFB-Pokal,Round of 16,Wed 04/12/2002,H,FC Schalke 04,33,5:4 on pens
+27,2002,938367,DFB,DFB-Pokal,Quarter-Finals,Tue 04/02/2003,H,1.FC Köln,3,8:0
+27,2002,938369,DFB,DFB-Pokal,Semi-Finals,Wed 05/03/2003,H,Bayer 04 Leverkusen,15,3:1
+27,2002,937869,DFB,DFB-Pokal,Final,Sat 31/05/2003,H,1.FC Kaiserslautern,2,3:1
+27,2002,1160230,CLQ,UEFA Champions League Qualifying,3rd round 1st leg,Wed 14/08/2002,A,FK Partizan Belgrade,669,0:3
+27,2002,1160242,CLQ,UEFA Champions League Qualifying,3rd round 2nd leg,Tue 27/08/2002,H,FK Partizan Belgrade,669,3:1
+27,2002,943966,LPO,Ligapokal,intermediate stage,Thu 25/07/2002,H,Hertha BSC,44,5:6 on pens
+27,2003,331,L1,Bundesliga,1,Fri 01/08/2003,H,Eintracht Frankfurt,24,3:1
+27,2003,559,L1,Bundesliga,2,Sat 09/08/2003,A,Hannover 96,42,3:3
+27,2003,778,L1,Bundesliga,3,Sat 16/08/2003,H,VfL Bochum,80,2:0
+27,2003,1008,L1,Bundesliga,4,Sun 24/08/2003,A,Hamburger SV,41,0:2
+27,2003,1230,L1,Bundesliga,5,Sat 13/09/2003,A,VfL Wolfsburg,82,3:2
+27,2003,1434,L1,Bundesliga,6,Sat 20/09/2003,H,Bayer 04 Leverkusen,15,3:3
+27,2003,1635,L1,Bundesliga,7,Sat 27/09/2003,A,FC Hansa Rostock,30,1:2
+27,2003,1831,L1,Bundesliga,8,Sat 04/10/2003,H,Hertha BSC,44,4:1
+27,2003,2045,L1,Bundesliga,9,Sat 18/10/2003,A,Borussia Mönchengladbach,18,0:0
+27,2003,2248,L1,Bundesliga,10,Sat 25/10/2003,H,1.FC Kaiserslautern,2,4:1
+27,2003,2449,L1,Bundesliga,11,Sat 01/11/2003,A,FC Schalke 04,33,2:0
+27,2003,2669,L1,Bundesliga,12,Sun 09/11/2003,H,Borussia Dortmund,16,4:1
+27,2003,2847,L1,Bundesliga,13,Sat 22/11/2003,A,TSV 1860 Munich,72,0:1
+27,2003,3044,L1,Bundesliga,14,Sat 29/11/2003,H,1.FC Köln,3,2:2
+27,2003,3240,L1,Bundesliga,15,Sat 06/12/2003,A,SV Werder Bremen,86,1:1
+27,2003,3440,L1,Bundesliga,16,Sat 13/12/2003,H,VfB Stuttgart,79,1:0
+27,2003,3639,L1,Bundesliga,17,Tue 16/12/2003,A,SC Freiburg,60,0:6
+27,2003,3871,L1,Bundesliga,18,Sat 31/01/2004,A,Eintracht Frankfurt,24,1:1
+27,2003,4056,L1,Bundesliga,19,Sun 08/02/2004,H,Hannover 96,42,3:1
+27,2003,4242,L1,Bundesliga,20,Sat 14/02/2004,A,VfL Bochum,80,1:0
+27,2003,4444,L1,Bundesliga,21,Sat 21/02/2004,H,Hamburger SV,41,1:0
+27,2003,4602,L1,Bundesliga,22,Sat 28/02/2004,H,VfL Wolfsburg,82,2:0
+27,2003,4812,L1,Bundesliga,23,Sat 06/03/2004,A,Bayer 04 Leverkusen,15,1:3
+27,2003,5014,L1,Bundesliga,24,Sat 13/03/2004,H,FC Hansa Rostock,30,3:3
+27,2003,5225,L1,Bundesliga,25,Sat 20/03/2004,A,Hertha BSC,44,1:1
+27,2003,5416,L1,Bundesliga,26,Sat 27/03/2004,H,Borussia Mönchengladbach,18,5:2
+27,2003,5634,L1,Bundesliga,27,Sat 03/04/2004,A,1.FC Kaiserslautern,2,0:2
+27,2003,5862,L1,Bundesliga,28,Sat 10/04/2004,H,FC Schalke 04,33,2:1
+27,2003,6037,L1,Bundesliga,29,Sat 17/04/2004,A,Borussia Dortmund,16,2:0
+27,2003,6270,L1,Bundesliga,30,Sun 25/04/2004,H,TSV 1860 Munich,72,1:0
+27,2003,6454,L1,Bundesliga,31,Sat 01/05/2004,A,1.FC Köln,3,1:2
+27,2003,6663,L1,Bundesliga,32,Sat 08/05/2004,H,SV Werder Bremen,86,1:3
+27,2003,6861,L1,Bundesliga,33,Sat 15/05/2004,A,VfB Stuttgart,79,3:1
+27,2003,7074,L1,Bundesliga,34,Sat 22/05/2004,H,SC Freiburg,60,2:0
+27,2003,1,CL,UEFA Champions League,Group A,Wed 17/09/2003,H,Celtic FC,371,2:1
+27,2003,45,CL,UEFA Champions League,Group A,Tue 30/09/2003,A,RSC Anderlecht,58,1:1
+27,2003,46,CL,UEFA Champions League,Group A,Tue 21/10/2003,A,Olympique Lyon,1041,1:1
+27,2003,49,CL,UEFA Champions League,Group A,Wed 05/11/2003,H,Olympique Lyon,1041,1:2
+27,2003,50,CL,UEFA Champions League,Group A,Tue 25/11/2003,A,Celtic FC,371,0:0
+27,2003,53,CL,UEFA Champions League,Group A,Wed 10/12/2003,H,RSC Anderlecht,58,1:0
+27,2003,272,CL,UEFA Champions League,Last 16 1st Leg,Tue 24/02/2004,H,Real Madrid,418,1:1
+27,2003,277,CL,UEFA Champions League,Last 16 2nd Leg,Wed 10/03/2004,A,Real Madrid,418,1:0
+27,2003,938209,DFB,DFB-Pokal,First Round,Sat 30/08/2003,A,Borussia Neunkirchen,328,0:5
+27,2003,938228,DFB,DFB-Pokal,Second Round,Tue 28/10/2003,H,1.FC Nuremberg,4,8:7 on pens
+27,2003,938246,DFB,DFB-Pokal,Round of 16,Wed 03/12/2003,H,Hamburger SV,41,3:0
+27,2003,938249,DFB,DFB-Pokal,Quarter-Finals,Wed 04/02/2004,A,Alemannia Aachen,8,2:1
+27,2003,956028,LPO,Ligapokal,Semi-Finals,Tue 22/07/2003,H,Hamburger SV,41,4:7 on pens
+27,2004,21348,L1,Bundesliga,1,Sat 07/08/2004,A,Hamburger SV,41,0:2
+27,2004,21352,L1,Bundesliga,2,Sat 14/08/2004,H,Hertha BSC,44,1:1
+27,2004,21364,L1,Bundesliga,3,Sat 28/08/2004,A,Bayer 04 Leverkusen,15,4:1
+27,2004,21370,L1,Bundesliga,4,Sat 11/09/2004,H,Arminia Bielefeld,10,1:0
+27,2004,21380,L1,Bundesliga,5,Sat 18/09/2004,A,Borussia Dortmund,16,2:2
+27,2004,21388,L1,Bundesliga,6,Sat 25/09/2004,H,SC Freiburg,60,3:1
+27,2004,21404,L1,Bundesliga,7,Sat 02/10/2004,A,SV Werder Bremen,86,1:2
+27,2004,21406,L1,Bundesliga,8,Sat 16/10/2004,H,FC Schalke 04,33,0:1
+27,2004,21420,L1,Bundesliga,9,Sat 23/10/2004,A,FC Hansa Rostock,30,0:2
+27,2004,21424,L1,Bundesliga,10,Tue 26/10/2004,H,VfL Wolfsburg,82,2:0
+27,2004,21436,L1,Bundesliga,11,Sat 30/10/2004,A,Borussia Mönchengladbach,18,2:0
+27,2004,21442,L1,Bundesliga,12,Sat 06/11/2004,H,Hannover 96,42,3:0
+27,2004,21452,L1,Bundesliga,13,Sun 14/11/2004,A,VfL Bochum,80,1:3
+27,2004,21460,L1,Bundesliga,14,Sat 20/11/2004,H,1.FC Kaiserslautern,2,3:1
+27,2004,21469,L1,Bundesliga,15,Sat 27/11/2004,H,1.FSV Mainz 05,39,4:2
+27,2004,21485,L1,Bundesliga,16,Sat 04/12/2004,A,1.FC Nuremberg,4,2:2
+27,2004,21487,L1,Bundesliga,17,Sat 11/12/2004,H,VfB Stuttgart,79,2:2
+27,2004,21501,L1,Bundesliga,18,Fri 21/01/2005,H,Hamburger SV,41,3:0
+27,2004,21505,L1,Bundesliga,19,Sun 30/01/2005,A,Hertha BSC,44,0:0
+27,2004,21517,L1,Bundesliga,20,Sat 05/02/2005,H,Bayer 04 Leverkusen,15,2:0
+27,2004,21523,L1,Bundesliga,21,Sun 13/02/2005,A,Arminia Bielefeld,10,3:1
+27,2004,21533,L1,Bundesliga,22,Sat 19/02/2005,H,Borussia Dortmund,16,5:0
+27,2004,21541,L1,Bundesliga,23,Sat 26/02/2005,A,SC Freiburg,60,0:1
+27,2004,21557,L1,Bundesliga,24,Sat 05/03/2005,H,SV Werder Bremen,86,1:0
+27,2004,21559,L1,Bundesliga,25,Sun 13/03/2005,A,FC Schalke 04,33,1:0
+27,2004,21573,L1,Bundesliga,26,Sat 19/03/2005,H,FC Hansa Rostock,30,3:1
+27,2004,21577,L1,Bundesliga,27,Sat 02/04/2005,A,VfL Wolfsburg,82,0:3
+27,2004,21589,L1,Bundesliga,28,Sat 09/04/2005,H,Borussia Mönchengladbach,18,2:1
+27,2004,21595,L1,Bundesliga,29,Sat 16/04/2005,A,Hannover 96,42,0:1
+27,2004,21605,L1,Bundesliga,30,Sat 23/04/2005,H,VfL Bochum,80,3:1
+27,2004,21613,L1,Bundesliga,31,Sat 30/04/2005,A,1.FC Kaiserslautern,2,0:4
+27,2004,21622,L1,Bundesliga,32,Sat 07/05/2005,A,1.FSV Mainz 05,39,2:4
+27,2004,21638,L1,Bundesliga,33,Sat 14/05/2005,H,1.FC Nuremberg,4,6:3
+27,2004,21640,L1,Bundesliga,34,Sat 21/05/2005,A,VfB Stuttgart,79,1:3
+27,2004,27407,CL,UEFA Champions League,Group C,Wed 15/09/2004,A,Maccabi Tel Aviv,119,0:1
+27,2004,27408,CL,UEFA Champions League,Group C,Tue 28/09/2004,H,Ajax Amsterdam,610,4:0
+27,2004,27411,CL,UEFA Champions League,Group C,Tue 19/10/2004,A,Juventus FC,506,1:0
+27,2004,27412,CL,UEFA Champions League,Group C,Wed 03/11/2004,H,Juventus FC,506,0:1
+27,2004,27414,CL,UEFA Champions League,Group C,Tue 23/11/2004,H,Maccabi Tel Aviv,119,5:1
+27,2004,27416,CL,UEFA Champions League,Group C,Wed 08/12/2004,A,Ajax Amsterdam,610,2:2
+27,2004,30837,CL,UEFA Champions League,Last 16 1st Leg,Tue 22/02/2005,H,Arsenal FC,11,3:1
+27,2004,30853,CL,UEFA Champions League,Last 16 2nd Leg,Wed 09/03/2005,A,Arsenal FC,11,1:0
+27,2004,31089,CL,UEFA Champions League,Quarter-Finals 1st Leg,Wed 06/04/2005,A,Chelsea FC,631,4:2
+27,2004,31093,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Tue 12/04/2005,H,Chelsea FC,631,3:2
+27,2004,27341,DFB,DFB-Pokal,First Round,Sat 21/08/2004,A,TSV Völpke,5671,0:6
+27,2004,27387,DFB,DFB-Pokal,Second Round,Tue 21/09/2004,A,VfL Osnabrück,81,2:3
+27,2004,27955,DFB,DFB-Pokal,Round of 16,Wed 10/11/2004,H,VfB Stuttgart,79,3:0
+27,2004,30196,DFB,DFB-Pokal,Quarter-Finals,Wed 02/03/2005,A,SC Freiburg,60,0:7
+27,2004,31049,DFB,DFB-Pokal,Semi-Finals,Wed 20/04/2005,A,Arminia Bielefeld,10,0:2
+27,2004,31197,DFB,DFB-Pokal,Final,Sat 28/05/2005,A,FC Schalke 04,33,1:2
+27,2004,980837,LPO,Ligapokal,Semi-Finals,Wed 28/07/2004,H,Bayer 04 Leverkusen,15,3:0
+27,2004,24389,LPO,Ligapokal,Final,Mon 02/08/2004,H,SV Werder Bremen,86,3:2
+27,2005,31204,L1,Bundesliga,1,Fri 05/08/2005,H,Borussia Mönchengladbach,18,3:0
+27,2005,31231,L1,Bundesliga,2,Sat 13/08/2005,A,Bayer 04 Leverkusen,15,2:5
+27,2005,31255,L1,Bundesliga,3,Sat 27/08/2005,H,Hertha BSC,44,3:0
+27,2005,31263,L1,Bundesliga,4,Sat 10/09/2005,A,1.FC Nuremberg,4,1:2
+27,2005,31282,L1,Bundesliga,5,Sat 17/09/2005,H,Hannover 96,42,1:0
+27,2005,31301,L1,Bundesliga,6,Tue 20/09/2005,A,Eintracht Frankfurt,24,0:1
+27,2005,31315,L1,Bundesliga,7,Sat 24/09/2005,A,Hamburger SV,41,2:0
+27,2005,31334,L1,Bundesliga,8,Sat 01/10/2005,H,VfL Wolfsburg,82,2:0
+27,2005,31350,L1,Bundesliga,9,Sat 15/10/2005,A,FC Schalke 04,33,1:1
+27,2005,31372,L1,Bundesliga,10,Sat 22/10/2005,H,MSV Duisburg,52,4:0
+27,2005,31384,L1,Bundesliga,11,Sat 29/10/2005,A,1.FC Köln,3,1:2
+27,2005,31406,L1,Bundesliga,12,Sat 05/11/2005,H,SV Werder Bremen,86,3:1
+27,2005,31428,L1,Bundesliga,13,Sat 19/11/2005,A,Arminia Bielefeld,10,1:2
+27,2005,31442,L1,Bundesliga,14,Sat 26/11/2005,H,1.FSV Mainz 05,39,2:1
+27,2005,31460,L1,Bundesliga,15,Sat 03/12/2005,A,VfB Stuttgart,79,0:0
+27,2005,31480,L1,Bundesliga,16,Sun 11/12/2005,H,1.FC Kaiserslautern,2,2:1
+27,2005,31494,L1,Bundesliga,17,Sat 17/12/2005,A,Borussia Dortmund,16,1:2
+27,2005,31516,L1,Bundesliga,18,Fri 27/01/2006,A,Borussia Mönchengladbach,18,1:3
+27,2005,31528,L1,Bundesliga,19,Sat 04/02/2006,H,Bayer 04 Leverkusen,15,1:0
+27,2005,31552,L1,Bundesliga,20,Tue 07/02/2006,A,Hertha BSC,44,0:0
+27,2005,31572,L1,Bundesliga,21,Sun 12/02/2006,H,1.FC Nuremberg,4,2:1
+27,2005,31588,L1,Bundesliga,22,Sat 18/02/2006,A,Hannover 96,42,1:1
+27,2005,31596,L1,Bundesliga,23,Sat 25/02/2006,H,Eintracht Frankfurt,24,5:2
+27,2005,31625,L1,Bundesliga,24,Sat 04/03/2006,H,Hamburger SV,41,1:2
+27,2005,31633,L1,Bundesliga,25,Sat 11/03/2006,A,VfL Wolfsburg,82,0:0
+27,2005,31647,L1,Bundesliga,26,Sun 19/03/2006,H,FC Schalke 04,33,3:0
+27,2005,31669,L1,Bundesliga,27,Sat 25/03/2006,A,MSV Duisburg,52,1:3
+27,2005,31681,L1,Bundesliga,28,Sat 01/04/2006,H,1.FC Köln,3,2:2
+27,2005,31705,L1,Bundesliga,29,Sat 08/04/2006,A,SV Werder Bremen,86,3:0
+27,2005,31723,L1,Bundesliga,30,Sat 15/04/2006,H,Arminia Bielefeld,10,2:0
+27,2005,31741,L1,Bundesliga,31,Sun 23/04/2006,A,1.FSV Mainz 05,39,2:2
+27,2005,31766,L1,Bundesliga,32,Wed 03/05/2006,H,VfB Stuttgart,79,3:1
+27,2005,31802,L1,Bundesliga,33,Sat 06/05/2006,A,1.FC Kaiserslautern,2,1:1
+27,2005,31809,L1,Bundesliga,34,Sat 13/05/2006,H,Borussia Dortmund,16,3:3
+27,2005,35575,CL,UEFA Champions League,Group A,Wed 14/09/2005,A,Rapid Vienna,170,0:1
+27,2005,35592,CL,UEFA Champions League,Group A,Tue 27/09/2005,H,Club Brugge KV,2282,1:0
+27,2005,35594,CL,UEFA Champions League,Group A,Tue 18/10/2005,H,Juventus FC,506,2:1
+27,2005,35595,CL,UEFA Champions League,Group A,Wed 02/11/2005,A,Juventus FC,506,2:1
+27,2005,35598,CL,UEFA Champions League,Group A,Tue 22/11/2005,H,Rapid Vienna,170,4:0
+27,2005,35600,CL,UEFA Champions League,Group A,Wed 07/12/2005,A,Club Brugge KV,2282,1:1
+27,2005,49844,CL,UEFA Champions League,Last 16 1st Leg,Tue 21/02/2006,H,AC Milan,5,1:1
+27,2005,49852,CL,UEFA Champions League,Last 16 2nd Leg,Wed 08/03/2006,A,AC Milan,5,4:1
+27,2005,35306,DFB,DFB-Pokal,First Round,Sun 21/08/2005,A,MSV 1919 Neuruppin,580,0:4
+27,2005,38131,DFB,DFB-Pokal,Second Round,Wed 26/10/2005,A,FC Erzgebirge Aue,94,0:1
+27,2005,49131,DFB,DFB-Pokal,Round of 16,Wed 21/12/2005,H,Hamburger SV,41,1:0 AET
+27,2005,49595,DFB,DFB-Pokal,Quarter-Finals,Tue 24/01/2006,H,1.FSV Mainz 05,39,3:2 AET
+27,2005,49841,DFB,DFB-Pokal,Semi-Finals,Wed 12/04/2006,A,FC St. Pauli,35,0:3
+27,2005,53464,DFB,DFB-Pokal,Final,Sat 29/04/2006,A,Eintracht Frankfurt,24,0:1
+27,2005,34532,LPO,Ligapokal,Semi-Finals,Tue 26/07/2005,H,VfB Stuttgart,79,1:2
+27,2006,53492,L1,Bundesliga,1,Fri 11/08/2006,H,Borussia Dortmund,16,2:0
+27,2006,53509,L1,Bundesliga,2,Sun 20/08/2006,A,VfL Bochum,80,1:2
+27,2006,53511,L1,Bundesliga,3,Sat 26/08/2006,H,1.FC Nuremberg,4,0:0
+27,2006,53523,L1,Bundesliga,4,Sat 16/09/2006,A,Arminia Bielefeld,10,2:1
+27,2006,53529,L1,Bundesliga,5,Sat 23/09/2006,H,Alemannia Aachen,8,2:1
+27,2006,53544,L1,Bundesliga,6,Sat 30/09/2006,A,VfL Wolfsburg,82,1:0
+27,2006,53546,L1,Bundesliga,7,Sat 14/10/2006,H,Hertha BSC,44,4:2
+27,2006,53555,L1,Bundesliga,8,Sat 21/10/2006,A,SV Werder Bremen,86,3:1
+27,2006,53564,L1,Bundesliga,9,Sat 28/10/2006,H,Eintracht Frankfurt,24,2:0
+27,2006,53574,L1,Bundesliga,10,Sun 05/11/2006,A,FC Schalke 04,33,2:2
+27,2006,53582,L1,Bundesliga,11,Wed 08/11/2006,H,Hannover 96,42,0:1
+27,2006,53594,L1,Bundesliga,12,Sat 11/11/2006,A,Bayer 04 Leverkusen,15,2:3
+27,2006,53600,L1,Bundesliga,13,Sat 18/11/2006,H,VfB Stuttgart,79,2:1
+27,2006,53610,L1,Bundesliga,14,Sat 25/11/2006,A,Hamburger SV,41,1:2
+27,2006,53618,L1,Bundesliga,15,Sat 02/12/2006,H,Borussia Mönchengladbach,18,1:1
+27,2006,53627,L1,Bundesliga,16,Sat 09/12/2006,H,FC Energie Cottbus,25,2:1
+27,2006,53640,L1,Bundesliga,17,Sat 16/12/2006,A,1.FSV Mainz 05,39,0:4
+27,2006,53645,L1,Bundesliga,18,Fri 26/01/2007,A,Borussia Dortmund,16,3:2
+27,2006,53660,L1,Bundesliga,19,Tue 30/01/2007,H,VfL Bochum,80,0:0
+27,2006,53663,L1,Bundesliga,20,Fri 02/02/2007,A,1.FC Nuremberg,4,3:0
+27,2006,53676,L1,Bundesliga,21,Sun 11/02/2007,H,Arminia Bielefeld,10,1:0
+27,2006,53681,L1,Bundesliga,22,Sat 17/02/2007,A,Alemannia Aachen,8,1:0
+27,2006,53697,L1,Bundesliga,23,Sat 24/02/2007,H,VfL Wolfsburg,82,2:1
+27,2006,53699,L1,Bundesliga,24,Sat 03/03/2007,A,Hertha BSC,44,2:3
+27,2006,53708,L1,Bundesliga,25,Sun 11/03/2007,H,SV Werder Bremen,86,1:1
+27,2006,53717,L1,Bundesliga,26,Sat 17/03/2007,A,Eintracht Frankfurt,24,1:0
+27,2006,53727,L1,Bundesliga,27,Sat 31/03/2007,H,FC Schalke 04,33,2:0
+27,2006,53735,L1,Bundesliga,28,Sat 07/04/2007,A,Hannover 96,42,1:2
+27,2006,53747,L1,Bundesliga,29,Sun 15/04/2007,H,Bayer 04 Leverkusen,15,2:1
+27,2006,53753,L1,Bundesliga,30,Sat 21/04/2007,A,VfB Stuttgart,79,2:0
+27,2006,53763,L1,Bundesliga,31,Sat 28/04/2007,H,Hamburger SV,41,1:2
+27,2006,53771,L1,Bundesliga,32,Sat 05/05/2007,A,Borussia Mönchengladbach,18,1:1
+27,2006,53780,L1,Bundesliga,33,Sat 12/05/2007,A,FC Energie Cottbus,25,0:3
+27,2006,53793,L1,Bundesliga,34,Sat 19/05/2007,H,1.FSV Mainz 05,39,5:2
+27,2006,64817,CL,UEFA Champions League,Group B,Tue 12/09/2006,H,Spartak Moscow,232,4:0
+27,2006,64834,CL,UEFA Champions League,Group B,Wed 27/09/2006,A,Inter Milan,46,0:2
+27,2006,66328,CL,UEFA Champions League,Group B,Wed 18/10/2006,A,Sporting CP,336,0:1
+27,2006,66330,CL,UEFA Champions League,Group B,Tue 31/10/2006,H,Sporting CP,336,0:0
+27,2006,66331,CL,UEFA Champions League,Group B,Wed 22/11/2006,A,Spartak Moscow,232,2:2
+27,2006,66334,CL,UEFA Champions League,Group B,Tue 05/12/2006,H,Inter Milan,46,1:1
+27,2006,66500,CL,UEFA Champions League,Last 16 1st Leg,Tue 20/02/2007,A,Real Madrid,418,3:2
+27,2006,67337,CL,UEFA Champions League,Last 16 2nd Leg,Wed 07/03/2007,H,Real Madrid,418,2:1
+27,2006,67385,CL,UEFA Champions League,Quarter-Finals 1st Leg,Tue 03/04/2007,A,AC Milan,5,2:2
+27,2006,67389,CL,UEFA Champions League,Quarter-Finals 2nd Leg,Wed 11/04/2007,H,AC Milan,5,0:2
+27,2006,54792,DFB,DFB-Pokal,First Round,Sat 09/09/2006,A,FC St. Pauli,35,1:2 AET
+27,2006,66102,DFB,DFB-Pokal,Second Round,Wed 25/10/2006,H,1.FC Kaiserslautern,2,1:0
+27,2006,66406,DFB,DFB-Pokal,Round of 16,Wed 20/12/2006,A,Alemannia Aachen,8,4:2
+27,2006,55129,LPO,Ligapokal,Semi-Finals,Wed 02/08/2006,H,FC Schalke 04,33,4:1 on pens
+27,2006,55132,LPO,Ligapokal,Final,Sat 05/08/2006,A,SV Werder Bremen,86,2:0
+28,2003,351,RS,Regionalliga Süd (94/95 - 07/08),1,Sat 02/08/2003,H,Rot-Weiß Erfurt,111,2:0
+28,2003,548,RS,Regionalliga Süd (94/95 - 07/08),2,Fri 08/08/2003,A,1.FC Schweinfurt 05,103,0:2
+28,2003,814,RS,Regionalliga Süd (94/95 - 07/08),3,Sun 17/08/2003,H,1.FC Saarbrücken,1,1:1
+28,2003,967,RS,Regionalliga Süd (94/95 - 07/08),4,Fri 22/08/2003,A,VfR Aalen,83,1:6
+28,2003,1180,RS,Regionalliga Süd (94/95 - 07/08),5,Sat 30/08/2003,A,1.SC Feucht,305,1:2
+28,2003,1387,RS,Regionalliga Süd (94/95 - 07/08),6,Sun 07/09/2003,H,Sportfreunde Siegen,63,4:1
+28,2003,1562,RS,Regionalliga Süd (94/95 - 07/08),7,Fri 12/09/2003,A,Stuttgarter Kickers,71,1:1
+28,2003,1786,RS,Regionalliga Süd (94/95 - 07/08),8,Sun 21/09/2003,H,1.FC Kaiserslautern II,151,3:0
+28,2003,1970,RS,Regionalliga Süd (94/95 - 07/08),9,Fri 26/09/2003,A,Kickers Offenbach,107,0:4
+28,2003,2188,RS,Regionalliga Süd (94/95 - 07/08),10,Sun 05/10/2003,H,1.FC Eschborn (1930 - 2016),1205,1:1
+28,2003,2384,RS,Regionalliga Süd (94/95 - 07/08),11,Sat 11/10/2003,A,SV 07 Elversberg,64,2:2
+28,2003,2578,RS,Regionalliga Süd (94/95 - 07/08),12,Sat 18/10/2003,H,FC Augsburg,167,0:0
+28,2003,2772,RS,Regionalliga Süd (94/95 - 07/08),13,Fri 24/10/2003,A,TSG 1899 Hoffenheim,533,2:2
+28,2003,2985,RS,Regionalliga Süd (94/95 - 07/08),14,Sun 02/11/2003,H,SC Pfullendorf,112,5:1
+28,2003,3185,RS,Regionalliga Süd (94/95 - 07/08),15,Sun 09/11/2003,A,VfB Stuttgart II,102,1:3
+28,2003,3375,RS,Regionalliga Süd (94/95 - 07/08),16,Sat 15/11/2003,H,1.FSV Mainz 05 II,851,2:2
+28,2003,3569,RS,Regionalliga Süd (94/95 - 07/08),17,Sat 22/11/2003,A,SV Wehen,108,0:0
+28,2003,3750,RS,Regionalliga Süd (94/95 - 07/08),18,Tue 18/11/2003,A,Rot-Weiß Erfurt,111,0:3
+28,2003,4075,RS,Regionalliga Süd (94/95 - 07/08),19,Fri 20/02/2004,H,1.FC Schweinfurt 05,103,0:1
+28,2003,4266,RS,Regionalliga Süd (94/95 - 07/08),20,Fri 27/02/2004,A,1.FC Saarbrücken,1,1:1
+28,2003,4477,RS,Regionalliga Süd (94/95 - 07/08),21,Sun 07/03/2004,H,VfR Aalen,83,3:3
+28,2003,4657,RS,Regionalliga Süd (94/95 - 07/08),22,Fri 12/03/2004,H,1.SC Feucht,305,0:2
+28,2003,4880,RS,Regionalliga Süd (94/95 - 07/08),23,Fri 19/03/2004,A,Sportfreunde Siegen,63,2:2
+28,2003,5114,RS,Regionalliga Süd (94/95 - 07/08),24,Wed 14/04/2004,H,Stuttgarter Kickers,71,0:2
+28,2003,5303,RS,Regionalliga Süd (94/95 - 07/08),25,Sun 04/04/2004,A,1.FC Kaiserslautern II,151,1:4
+28,2003,5479,RS,Regionalliga Süd (94/95 - 07/08),26,Thu 08/04/2004,H,Kickers Offenbach,107,3:1
+28,2003,5703,RS,Regionalliga Süd (94/95 - 07/08),27,Sat 17/04/2004,A,1.FC Eschborn (1930 - 2016),1205,2:2
+28,2003,5900,RS,Regionalliga Süd (94/95 - 07/08),28,Fri 23/04/2004,H,SV 07 Elversberg,64,1:1
+28,2003,6123,RS,Regionalliga Süd (94/95 - 07/08),29,Sat 01/05/2004,A,FC Augsburg,167,1:0
+28,2003,6336,RS,Regionalliga Süd (94/95 - 07/08),30,Sun 09/05/2004,H,TSG 1899 Hoffenheim,533,6:2
+28,2003,6538,RS,Regionalliga Süd (94/95 - 07/08),31,Sat 15/05/2004,A,SC Pfullendorf,112,0:1
+28,2003,6749,RS,Regionalliga Süd (94/95 - 07/08),32,Sun 23/05/2004,H,VfB Stuttgart II,102,1:0
+28,2003,6939,RS,Regionalliga Süd (94/95 - 07/08),33,Sat 29/05/2004,A,1.FSV Mainz 05 II,851,0:3
+28,2003,7152,RS,Regionalliga Süd (94/95 - 07/08),34,Sat 05/06/2004,H,SV Wehen,108,1:0
+48,1989,15022,L1,Bundesliga,1,Sat 29/07/1989,A,VfB Stuttgart,79,2:0
+48,1989,15030,L1,Bundesliga,2,Sat 05/08/1989,H,Bayer 05 Uerdingen,95,0:0
+48,1989,15036,L1,Bundesliga,3,Fri 11/08/1989,A,1.FC Kaiserslautern,2,5:1
+48,1989,15047,L1,Bundesliga,4,Wed 16/08/1989,H,FC Bayern Munich,27,3:3
+48,1989,15057,L1,Bundesliga,5,Wed 23/08/1989,A,Bayer 04 Leverkusen,15,1:1
+48,1989,15068,L1,Bundesliga,6,Sat 26/08/1989,H,FC St. Pauli,35,0:0
+48,1989,15071,L1,Bundesliga,7,Fri 01/09/1989,A,SV Werder Bremen,86,4:0
+48,1989,15082,L1,Bundesliga,8,Sat 09/09/1989,H,Borussia Dortmund,16,2:1
+48,1989,15094,L1,Bundesliga,9,Sat 16/09/1989,A,1.FC Nuremberg,4,2:0
+48,1989,15099,L1,Bundesliga,10,Tue 19/09/1989,H,Borussia Mönchengladbach,18,0:1
+48,1989,15114,L1,Bundesliga,11,Sat 30/09/1989,A,FC 08 Homburg,459,2:0
+48,1989,15122,L1,Bundesliga,12,Sat 07/10/1989,H,Fortuna Düsseldorf,38,2:2
+48,1989,15128,L1,Bundesliga,13,Sat 14/10/1989,H,1.FC Köln,3,0:0
+48,1989,15140,L1,Bundesliga,14,Sat 21/10/1989,A,SV Waldhof Mannheim,85,0:1
+48,1989,15149,L1,Bundesliga,15,Sat 28/10/1989,H,Hamburger SV,41,2:0
+48,1989,15156,L1,Bundesliga,16,Sat 04/11/1989,A,Eintracht Frankfurt,24,1:1
+48,1989,15162,L1,Bundesliga,17,Sat 18/11/1989,H,VfL Bochum,80,2:0
+48,1989,15176,L1,Bundesliga,18,Sat 25/11/1989,H,VfB Stuttgart,79,1:0
+48,1989,15185,L1,Bundesliga,19,Sat 02/12/1989,A,Bayer 05 Uerdingen,95,1:0
+48,1989,15194,L1,Bundesliga,20,Sat 09/12/1989,H,1.FC Kaiserslautern,2,0:0
+48,1989,15198,L1,Bundesliga,21,Sat 16/12/1989,A,FC Bayern Munich,27,4:1
+48,1989,15208,L1,Bundesliga,22,Sat 24/02/1990,H,Bayer 04 Leverkusen,15,2:1
+48,1989,15215,L1,Bundesliga,23,Fri 02/03/1990,A,FC St. Pauli,35,1:1
+48,1989,15230,L1,Bundesliga,24,Sat 10/03/1990,H,SV Werder Bremen,86,2:1
+48,1989,15235,L1,Bundesliga,25,Sat 17/03/1990,A,Borussia Dortmund,16,2:0
+48,1989,15247,L1,Bundesliga,26,Sat 24/03/1990,H,1.FC Nuremberg,4,0:0
+48,1989,15257,L1,Bundesliga,27,Sat 31/03/1990,A,Borussia Mönchengladbach,18,0:0
+48,1989,15263,L1,Bundesliga,28,Sat 07/04/1990,H,FC 08 Homburg,459,0:2
+48,1989,15276,L1,Bundesliga,29,Thu 12/04/1990,A,Fortuna Düsseldorf,38,0:0
+48,1989,15280,L1,Bundesliga,30,Sat 21/04/1990,A,1.FC Köln,3,0:5
+48,1989,15294,L1,Bundesliga,31,Sat 28/04/1990,H,SV Waldhof Mannheim,85,4:0
+48,1989,15303,L1,Bundesliga,32,Wed 02/05/1990,A,Hamburger SV,41,1:0
+48,1989,15306,L1,Bundesliga,33,Sat 05/05/1990,H,Eintracht Frankfurt,24,1:0
+48,1989,15319,L1,Bundesliga,34,Sat 12/05/1990,A,VfL Bochum,80,2:0
+48,1989,1105345,DFB,DFB-Pokal,First Round,Sun 20/08/1989,A,SV Viktoria Aschaffenburg,565,2:6
+48,1989,1105350,DFB,DFB-Pokal,Second Round,Sat 23/09/1989,A,SC Freiburg,60,1:2
+48,1989,1105367,DFB,DFB-Pokal,Round of 16,Sat 11/11/1989,A,VfL Osnabrück,81,3:2
+48,1989,2222429,ITC,Intertoto-Cup (- 94/95),Group 1,Sat 01/07/1989,A,FC Luzern,434,2:0
+48,1989,2222427,ITC,Intertoto-Cup (- 94/95),Group 1,Wed 05/07/1989,A,RC Liège,3159,1:1
+48,1989,2222424,ITC,Intertoto-Cup (- 94/95),Group 1,Sat 08/07/1989,A,BVV Den Bosch,404,2:3
+48,1989,2222422,ITC,Intertoto-Cup (- 94/95),Group 1,Wed 12/07/1989,H,RC Liège,3159,3:0
+48,1989,2222421,ITC,Intertoto-Cup (- 94/95),Group 1,Sat 15/07/1989,H,FC Luzern,434,4:2
+48,1990,15328,L1,Bundesliga,1,Sat 11/08/1990,A,Eintracht Frankfurt,24,3:0
+48,1990,15338,L1,Bundesliga,2,Sat 18/08/1990,H,Borussia Dortmund,16,1:2
+48,1990,15347,L1,Bundesliga,3,Sat 25/08/1990,A,Hertha BSC,44,1:1
+48,1990,15350,L1,Bundesliga,4,Sat 01/09/1990,H,FC Bayern Munich,27,2:3
+48,1990,15366,L1,Bundesliga,5,Sat 08/09/1990,A,1.FC Nuremberg,4,0:0
+48,1990,15369,L1,Bundesliga,6,Fri 14/09/1990,H,Bayer 05 Uerdingen,95,2:0
+48,1990,15382,L1,Bundesliga,7,Sat 22/09/1990,A,Bayer 04 Leverkusen,15,1:0
+48,1990,15392,L1,Bundesliga,8,Sat 29/09/1990,H,FC St. Pauli,35,1:1
+48,1990,15400,L1,Bundesliga,9,Sat 06/10/1990,A,VfB Stuttgart,79,2:2
+48,1990,15403,L1,Bundesliga,10,Fri 12/10/1990,H,SG Wattenscheid 09,97,1:3
+48,1990,15415,L1,Bundesliga,11,Sat 20/10/1990,H,1.FC Kaiserslautern,2,4:2
+48,1990,15429,L1,Bundesliga,12,Sat 27/10/1990,A,Fortuna Düsseldorf,38,5:2
+48,1990,15438,L1,Bundesliga,13,Sat 10/11/1990,H,VfL Bochum,80,3:2
+48,1990,15444,L1,Bundesliga,14,Sat 17/11/1990,A,SV Werder Bremen,86,2:0
+48,1990,15452,L1,Bundesliga,15,Sat 24/11/1990,H,Borussia Mönchengladbach,18,3:2
+48,1990,15458,L1,Bundesliga,16,Fri 07/12/1990,A,1.FC Köln,3,0:0
+48,1990,15473,L1,Bundesliga,17,Tue 19/03/1991,H,Hamburger SV,41,2:2
+48,1990,15481,L1,Bundesliga,18,Tue 26/02/1991,H,Eintracht Frankfurt,24,2:2
+48,1990,15491,L1,Bundesliga,19,Sat 02/03/1991,A,Borussia Dortmund,16,2:2
+48,1990,15501,L1,Bundesliga,20,Sat 09/03/1991,H,Hertha BSC,44,3:0
+48,1990,15502,L1,Bundesliga,21,Fri 15/03/1991,A,FC Bayern Munich,27,3:0
+48,1990,15519,L1,Bundesliga,22,Sat 23/03/1991,H,1.FC Nuremberg,4,2:0
+48,1990,15524,L1,Bundesliga,23,Tue 02/04/1991,A,Bayer 05 Uerdingen,95,1:1
+48,1990,15530,L1,Bundesliga,24,Fri 05/04/1991,H,Bayer 04 Leverkusen,15,2:0
+48,1990,15540,L1,Bundesliga,25,Fri 12/04/1991,A,FC St. Pauli,35,2:0
+48,1990,15548,L1,Bundesliga,26,Tue 16/04/1991,H,VfB Stuttgart,79,0:0
+48,1990,15556,L1,Bundesliga,27,Fri 19/04/1991,A,SG Wattenscheid 09,97,1:1
+48,1990,15565,L1,Bundesliga,28,Fri 03/05/1991,A,1.FC Kaiserslautern,2,3:2
+48,1990,15576,L1,Bundesliga,29,Fri 10/05/1991,H,Fortuna Düsseldorf,38,1:1
+48,1990,15591,L1,Bundesliga,30,Sat 18/05/1991,A,VfL Bochum,80,0:1
+48,1990,15596,L1,Bundesliga,31,Sat 25/05/1991,H,SV Werder Bremen,86,1:1
+48,1990,15608,L1,Bundesliga,32,Sat 01/06/1991,A,Borussia Mönchengladbach,18,2:1
+48,1990,15615,L1,Bundesliga,33,Sat 08/06/1991,H,1.FC Köln,3,1:1
+48,1990,15623,L1,Bundesliga,34,Sat 15/06/1991,A,Hamburger SV,41,2:2
+48,1990,1105249,DFB,DFB-Pokal,First Round,Sat 04/08/1990,A,SSV Reutlingen 05,68,3:6 AET
+48,1990,1074905,DFB,DFB-Pokal,Second Round,Sat 03/11/1990,H,VfB Stuttgart,79,0:2
+48,1990,2220967,ITC,Intertoto-Cup (- 94/95),Group 6,Sat 21/07/1990,H,Bröndby IF,206,3:4
+48,1990,2220964,ITC,Intertoto-Cup (- 94/95),Group 6,Sat 07/07/1990,H,GAIS,7009,2:0
+48,1990,2220962,ITC,Intertoto-Cup (- 94/95),Group 6,Wed 11/07/1990,A,FC Hansa Rostock,30,2:1
+48,1990,2220959,ITC,Intertoto-Cup (- 94/95),Group 6,Sat 14/07/1990,A,GAIS,7009,1:1
+48,1990,2220957,ITC,Intertoto-Cup (- 94/95),Group 6,Wed 18/07/1990,A,Bröndby IF,206,4:1
+48,1991,15631,L1,Bundesliga,1,Sat 03/08/1991,H,Borussia Dortmund,16,2:2
+48,1991,15641,L1,Bundesliga,2,Sat 10/08/1991,A,VfB Stuttgart,79,1:0
+48,1991,15649,L1,Bundesliga,3,Tue 13/08/1991,H,Borussia Mönchengladbach,18,2:0
+48,1991,15667,L1,Bundesliga,4,Wed 21/08/1991,A,SG Wattenscheid 09,97,1:1
+48,1991,15673,L1,Bundesliga,5,Sat 24/08/1991,H,Bayer 04 Leverkusen,15,0:0
+48,1991,15680,L1,Bundesliga,6,Tue 27/08/1991,A,MSV Duisburg,52,6:2
+48,1991,15697,L1,Bundesliga,7,Sat 31/08/1991,A,Stuttgarter Kickers,71,1:1
+48,1991,15704,L1,Bundesliga,8,Sat 07/09/1991,H,SV Werder Bremen,86,2:1
+48,1991,15708,L1,Bundesliga,9,Fri 13/09/1991,A,FC Hansa Rostock,30,1:2
+48,1991,15719,L1,Bundesliga,10,Fri 20/09/1991,H,Fortuna Düsseldorf,38,1:5
+48,1991,15734,L1,Bundesliga,11,Sat 28/09/1991,A,FC Schalke 04,33,3:1
+48,1991,15739,L1,Bundesliga,12,Fri 04/10/1991,H,SG Dynamo Dresden,129,1:0
+48,1991,15750,L1,Bundesliga,13,Fri 11/10/1991,A,VfL Bochum,80,1:3
+48,1991,15763,L1,Bundesliga,14,Sat 19/10/1991,H,1.FC Köln,3,0:1
+48,1991,15774,L1,Bundesliga,15,Sat 26/10/1991,A,1.FC Kaiserslautern,2,3:0
+48,1991,15785,L1,Bundesliga,16,Sat 02/11/1991,H,Hamburger SV,41,4:1
+48,1991,15791,L1,Bundesliga,17,Sat 09/11/1991,A,Eintracht Frankfurt,24,1:1
+48,1991,15804,L1,Bundesliga,18,Sat 16/11/1991,H,1.FC Nuremberg,4,1:0
+48,1991,15815,L1,Bundesliga,19,Sat 23/11/1991,A,FC Bayern Munich,27,1:0
+48,1991,15818,L1,Bundesliga,20,Fri 29/11/1991,A,Borussia Dortmund,16,1:0
+48,1991,15831,L1,Bundesliga,21,Sat 07/12/1991,H,VfB Stuttgart,79,0:0
+48,1991,15839,L1,Bundesliga,22,Fri 13/12/1991,A,Borussia Mönchengladbach,18,1:0
+48,1991,15850,L1,Bundesliga,23,Fri 07/02/1992,H,SG Wattenscheid 09,97,1:2
+48,1991,15864,L1,Bundesliga,24,Sat 15/02/1992,A,Bayer 04 Leverkusen,15,2:0
+48,1991,15870,L1,Bundesliga,25,Fri 21/02/1992,H,MSV Duisburg,52,2:2
+48,1991,15886,L1,Bundesliga,26,Sat 29/02/1992,H,Stuttgarter Kickers,71,3:1
+48,1991,15896,L1,Bundesliga,27,Sat 07/03/1992,A,SV Werder Bremen,86,0:0
+48,1991,15904,L1,Bundesliga,28,Sat 14/03/1992,H,FC Hansa Rostock,30,2:1
+48,1991,15915,L1,Bundesliga,29,Sat 21/03/1992,A,Fortuna Düsseldorf,38,2:3
+48,1991,15926,L1,Bundesliga,30,Sat 28/03/1992,H,FC Schalke 04,33,1:0
+48,1991,15928,L1,Bundesliga,31,Fri 03/04/1992,A,SG Dynamo Dresden,129,2:0
+48,1991,15945,L1,Bundesliga,32,Sat 11/04/1992,H,VfL Bochum,80,1:1
+48,1991,15951,L1,Bundesliga,33,Sat 18/04/1992,A,1.FC Köln,3,2:3
+48,1991,15964,L1,Bundesliga,34,Sat 25/04/1992,H,1.FC Kaiserslautern,2,2:1
+48,1991,15975,L1,Bundesliga,35,Sat 02/05/1992,A,Hamburger SV,41,0:1
+48,1991,15981,L1,Bundesliga,36,Tue 05/05/1992,H,Eintracht Frankfurt,24,0:2
+48,1991,15993,L1,Bundesliga,37,Sat 09/05/1992,A,1.FC Nuremberg,4,1:2
+48,1991,16004,L1,Bundesliga,38,Sat 16/05/1992,H,FC Bayern Munich,27,3:0
+48,1991,1105213,DFB,DFB-Pokal,Second Round,Sun 18/08/1991,A,Rot-Weiss Essen,56,0:2
+48,1991,1105218,DFB,DFB-Pokal,Third Round,Tue 03/09/1991,A,Eintracht Frankfurt,24,0:1
+48,1991,1105236,DFB,DFB-Pokal,Round of 16,Tue 24/09/1991,A,Hamburger SV II,389,0:1
+48,1991,964170,DFB,DFB-Pokal,Quarter-Finals,Wed 30/10/1991,A,Hannover 96,42,1:0
+582,1989,4496023,OBW3,Oberliga Baden-Württemberg (- 93/94),1,Wed 09/08/1989,A,VfR Aalen,83,1:2
+582,1989,4496841,OBW3,Oberliga Baden-Württemberg (- 93/94),2,Sun 13/08/1989,H,SSV Ulm 1846,69,3:1
+582,1989,4496845,OBW3,Oberliga Baden-Württemberg (- 93/94),3,Fri 18/08/1989,A,Offenburger FV,5280,1:0
+582,1989,4496854,OBW3,Oberliga Baden-Württemberg (- 93/94),4,Tue 22/08/1989,H,VfL Kirchheim,280,2:0
+582,1989,4500584,OBW3,Oberliga Baden-Württemberg (- 93/94),5,Sat 26/08/1989,A,SpVgg 07 Ludwigsburg,661,2:1
+582,1989,4500616,OBW3,Oberliga Baden-Württemberg (- 93/94),6,Sun 03/09/1989,H,Freiburger FC,745,2:0
+582,1989,4503686,OBW3,Oberliga Baden-Württemberg (- 93/94),7,Tue 05/09/1989,A,SC Geislingen,277,0:0
+582,1989,4503694,OBW3,Oberliga Baden-Württemberg (- 93/94),8,Sun 10/09/1989,H,VfB Gaggenau,782,0:3
+582,1989,3550946,DAM,Deutsche Amateurmeisterschaft,First Round 1st leg,Sat 19/05/1990,H,FC Hertha 03 Zehlendorf,2943,5:1
+582,1989,3550966,DAM,Deutsche Amateurmeisterschaft,First Round 2nd leg,Thu 24/05/1990,A,FC Hertha 03 Zehlendorf,2943,1:2
+582,1989,3550976,DAM,Deutsche Amateurmeisterschaft,Semi-Finals 1st Leg,Sun 27/05/1990,A,Rheydter SV,1485,1:1
+582,1989,3550978,DAM,Deutsche Amateurmeisterschaft,Semi-Finals 2nd Leg,Sat 02/06/1990,H,Rheydter SV,1485,0:2
+582,1990,4486161,OBW3,Oberliga Baden-Württemberg (- 93/94),1,Sun 12/08/1990,H,SC Pfullendorf,112,4:3
+582,1990,4486166,OBW3,Oberliga Baden-Württemberg (- 93/94),2,Sat 18/08/1990,A,SpVgg 07 Ludwigsburg,661,3:0
+582,1990,4486321,OBW3,Oberliga Baden-Württemberg (- 93/94),3,Sun 26/08/1990,H,VfL Sindelfingen,437,2:3
+582,1990,4488538,OBW3,Oberliga Baden-Württemberg (- 93/94),4,Sat 01/09/1990,A,SV 98 Schwetzingen,1344,1:0
+582,1990,4488546,OBW3,Oberliga Baden-Württemberg (- 93/94),5,Sun 09/09/1990,H,Offenburger FV,5280,1:1
+582,1990,4488555,OBW3,Oberliga Baden-Württemberg (- 93/94),6,Sat 15/09/1990,A,VfB Gaggenau,782,1:2
+582,1990,4488565,OBW3,Oberliga Baden-Württemberg (- 93/94),7,Sun 23/09/1990,H,VfB Stuttgart II,102,3:1
+582,1990,4488567,OBW3,Oberliga Baden-Württemberg (- 93/94),8,Fri 28/09/1990,A,VfL Kirchheim,280,1:1
+582,1990,4488587,OBW3,Oberliga Baden-Württemberg (- 93/94),9,Sun 07/10/1990,A,SV Sandhausen,254,1:1
+582,1990,4488596,OBW3,Oberliga Baden-Württemberg (- 93/94),10,Sun 14/10/1990,H,1.FC Pforzheim (- 2010),778,0:2
+582,1990,4488601,OBW3,Oberliga Baden-Württemberg (- 93/94),11,Sat 20/10/1990,A,FC Marbach,19424,2:3
+582,1990,4488615,OBW3,Oberliga Baden-Württemberg (- 93/94),12,Sun 28/10/1990,H,SSV Ulm 1846,69,0:0
+582,1990,4488617,OBW3,Oberliga Baden-Württemberg (- 93/94),13,Wed 31/10/1990,A,FV Weinheim (- 1997),36339,0:0
+582,1990,4488631,OBW3,Oberliga Baden-Württemberg (- 93/94),14,Sun 04/11/1990,H,VfR Mannheim,106,1:0
+582,1990,4495738,OBW3,Oberliga Baden-Württemberg (- 93/94),15,Sat 10/11/1990,A,SSV Reutlingen 05,68,2:2
+582,1990,4495749,OBW3,Oberliga Baden-Württemberg (- 93/94),16,Sun 18/11/1990,H,SC Geislingen,277,1:1
+582,1990,4495756,OBW3,Oberliga Baden-Württemberg (- 93/94),17,Wed 21/11/1990,A,VfB Eppingen,7664,0:4
+582,1990,4495764,OBW3,Oberliga Baden-Württemberg (- 93/94),18,Sat 01/12/1990,A,SC Pfullendorf,112,1:1
+582,1990,4495776,OBW3,Oberliga Baden-Württemberg (- 93/94),19,Sun 09/12/1990,H,SpVgg 07 Ludwigsburg,661,2:3
+582,1990,4495913,OBW3,Oberliga Baden-Württemberg (- 93/94),20,Sat 16/02/1991,A,VfL Sindelfingen,437,0:0
+582,1990,4495936,OBW3,Oberliga Baden-Württemberg (- 93/94),21,Wed 17/04/1991,H,SV 98 Schwetzingen,1344,3:1
+582,1990,4495941,OBW3,Oberliga Baden-Württemberg (- 93/94),22,Sat 02/03/1991,A,Offenburger FV,5280,2:1
+582,1990,4495803,OBW3,Oberliga Baden-Württemberg (- 93/94),23,Sun 10/03/1991,H,VfB Gaggenau,782,3:1
+582,1990,4495867,OBW3,Oberliga Baden-Württemberg (- 93/94),24,Sun 17/03/1991,A,VfB Stuttgart II,102,1:1
+582,1990,4495892,OBW3,Oberliga Baden-Württemberg (- 93/94),25,Sun 24/03/1991,H,VfL Kirchheim,280,1:0
+582,1990,4495909,OBW3,Oberliga Baden-Württemberg (- 93/94),26,Sat 30/03/1991,H,SV Sandhausen,254,0:0
+582,1990,4495927,OBW3,Oberliga Baden-Württemberg (- 93/94),27,Sun 07/04/1991,A,1.FC Pforzheim (- 2010),778,3:1
+582,1990,4495953,OBW3,Oberliga Baden-Württemberg (- 93/94),28,Tue 09/04/1991,H,FC Marbach,19424,2:1
+582,1990,4495957,OBW3,Oberliga Baden-Württemberg (- 93/94),29,Sat 20/04/1991,A,SSV Ulm 1846,69,2:1
+582,1990,4495971,OBW3,Oberliga Baden-Württemberg (- 93/94),30,Sun 28/04/1991,H,FV Weinheim (- 1997),36339,3:1
+582,1990,4495974,OBW3,Oberliga Baden-Württemberg (- 93/94),31,Tue 30/04/1991,A,VfR Mannheim,106,3:1
+582,1990,4495990,OBW3,Oberliga Baden-Württemberg (- 93/94),32,Sun 05/05/1991,H,SSV Reutlingen 05,68,0:1
+582,1990,4495995,OBW3,Oberliga Baden-Württemberg (- 93/94),33,Thu 09/05/1991,A,SC Geislingen,277,0:1
+582,1990,4496004,OBW3,Oberliga Baden-Württemberg (- 93/94),34,Sun 12/05/1991,H,VfB Eppingen,7664,4:1

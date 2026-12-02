@@ -19,6 +19,8 @@ elo/                상대 Elo 팀×시즌 통합표·별칭·충돌 목록(ents
 tests/baseline-latest.json   기존 선수 수치 기준 스냅숏(작업이 끝나면 갱신)
 docs/               인수인계 문서(아래 '문서' 절)
 players/            (선택) 선수별 원자료·build 스크립트·순위표 — 모델을 고치면 전원 재빌드가 필요하므로 보관
+                    raw/ 는 정리된 csv만 git에 올림(.gitignore 예외). 큰 원자료(html·json·gz 등)는 raw/_bulk.tar.gz 한 파일로 묶어 컨테이너에만 둠(git 제외).
+                    다시 빌드·대조할 때만 `tar xzf raw/_bulk.tar.gz -C raw`로 잠깐 풀거나 압축된 채로 읽고(python tarfile), 끝나면 풀어 놓은 파일을 지움. 새 선수 폴더는 통합이 끝난 뒤 묶는다.
 ```
 
 명령: `npm install` → `npm run check` (= 빌드 + 기준 스냅숏과 비교). 크롬 경로는 `CHROME_PATH`로 지정.
