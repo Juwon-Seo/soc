@@ -1,8 +1,8 @@
-# 클럽 SOC 계산기 v1.330 (dist/club-soc.html)의 pStats·value 결과(all.json, 계산기에서 직접 뽑음)를 선수 요약 행으로 만든다.
+# 클럽 SOC 계산기 v1.332 (dist/club-soc.html)의 pStats·value 결과(all.json, 계산기에서 직접 뽑음)를 선수 요약 행으로 만든다.
 import json,collections,statistics as st,sys
 SRC=sys.argv[1]; OUT=sys.argv[2]
 D=json.load(open(SRC))
-POSK={'CF':'중앙 공격수','SS':'처진 공격수','LW':'왼쪽 윙어','RW':'오른쪽 윙어','AM':'공격형 MF','CM':'중앙 MF','LB':'왼쪽 풀백','RB':'오른쪽 풀백','CB':'중앙 수비수'}
+POSK={'CF':'중앙 공격수','SS':'처진 공격수','LW':'왼쪽 윙어','RW':'오른쪽 윙어','AM':'공격형 MF','CM':'중앙 MF','LB':'왼쪽 풀백','RB':'오른쪽 풀백','CB':'중앙 수비수','DM':'수비형 MF'}
 def cls(c):
     if c=='lg': return 'league'
     if c.startswith('cl'): return 'ucl'
@@ -28,13 +28,13 @@ rows.sort(key=lambda r:-r['soc'])
 for i,r in enumerate(rows,1): r['rank']=i
 for i,r in enumerate(sorted(rows,key=lambda r:-r['car']),1): r['car_rank']=i
 code=open(__file__).read()
-json.dump({'rows':rows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.330 계산 결과(선수 360명, 2026-12-02)'}]},open(OUT+'/players.json','w'),ensure_ascii=False)
+json.dump({'rows':rows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.332 계산 결과(선수 360명, 2026-12-02)'}]},open(OUT+'/players.json','w'),ensure_ascii=False)
 son=[d for d in D if d['id']=='son'][0]
 ys=collections.Counter(); mins=collections.Counter(); club={}
 for r in son['recs']: ys[r['season']]+=r['v']; club.setdefault(r['season'],r['club'])
 for m in son['ms']: mins[m['season']]+=m['min']
 srows=[{'season':s,'soc':round(ys[s],2),'minutes':mins[s],'club':club.get(s,'')} for s in sorted(set(ys)|set(mins))]
-json.dump({'rows':srows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.330 손흥민 시즌별 SOC 합계(시즌 구분은 계산기 기준)'}]},open(OUT+'/son_seasons.json','w'),ensure_ascii=False)
+json.dump({'rows':srows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.332 손흥민 시즌별 SOC 합계(시즌 구분은 계산기 기준)'}]},open(OUT+'/son_seasons.json','w'),ensure_ascii=False)
 print(len(rows),len(srows),srows)
 # 선수×시즌 SOC(시즌 구분은 계산기 기준). 출전 900분 이상 시즌만 분석에 쓴다.
 yrows=[]
@@ -47,5 +47,5 @@ for d in D:
     for m in d['ms']: mn[m['season']]+=m['min']
     for s in sorted(set(v)|set(mn)):
         yrows.append({'player':d['n'],'id':d['id'],'season':s,'club':' · '.join(cl.get(s,[])) or '','minutes':mn[s],'soc':round(v[s],2),'goals':g[s],'assists':a[s]})
-json.dump({'rows':yrows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.330 선수 360명의 시즌별 SOC·골·도움·출전 분(시즌 구분은 계산기 기준)'}]},open(OUT+'/seasons150.json','w'),ensure_ascii=False)
+json.dump({'rows':yrows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.332 선수 360명의 시즌별 SOC·골·도움·출전 분(시즌 구분은 계산기 기준)'}]},open(OUT+'/seasons150.json','w'),ensure_ascii=False)
 print(len(yrows),sum(1 for r in yrows if r['minutes']>=900))
