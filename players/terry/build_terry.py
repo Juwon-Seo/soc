@@ -43,7 +43,7 @@ DATE_FIX = {"3051770": "2000-01-30"}
 MIN_FIX = {"992876": 120, "1150067": 68}
 MIN_EST = set()
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
-OPP_NAME = {}
+OPP_NAME = {"FCSB": "Steaua Bucharest"}   # 2013 유로파 16강 상대: 같은 경기 다른 첼시 선수 자료(마타·오스카 등) 표기
 def opp(g):
     o = re.sub(r"\s*\(\s*-\s*\d{4}\)", "", g["opponent"]).strip()
     o = re.sub(r"\s*\(\s*\d{4}\s*-\s*\d{4}\)", "", o).strip()
