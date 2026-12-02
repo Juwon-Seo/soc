@@ -154,7 +154,7 @@
   },
   {
    "type": "g",
-   "opp": "Guarani Futebol Clube (SP)",
+   "opp": "Guarani FC",
    "elo": 1554,
    "comp": "dc",
    "min": 66,
@@ -3235,7 +3235,7 @@
   {
    "type": "g",
    "opp": "Atlético de Madrid",
-   "elo": 2044,
+   "elo": 1912,
    "comp": "lg",
    "min": 14,
    "gf": 0,
@@ -3245,13 +3245,13 @@
    "date": "2007-10-31",
    "et": 0,
    "dm": 0,
-   "lv": "라리가 2007-08 1위",
+   "lv": "라리가 2007-08 4위",
    "note": 0
   },
   {
    "type": "g",
    "opp": "Atlético de Madrid",
-   "elo": 2044,
+   "elo": 1912,
    "comp": "lg",
    "min": 92,
    "gf": 2,
@@ -3261,7 +3261,7 @@
    "date": "2007-10-31",
    "et": 0,
    "dm": "90+2",
-   "lv": "라리가 2007-08 1위",
+   "lv": "라리가 2007-08 4위",
    "note": 0
   },
   {
@@ -7332,7 +7332,7 @@
   ],
   [
    "2001-03-25",
-   "Guarani Futebol Clube (SP)",
+   "Guarani FC",
    "dc",
    90,
    1
@@ -12508,8 +12508,8 @@
  ],
  "elo_sources": {
   "직접 라벨": 108,
-  "기존 팀×시즌 값": 136,
-  "같은 경기 다른 선수 자료": 162
+  "기존 팀×시즌 값": 138,
+  "같은 경기 다른 선수 자료": 160
  },
  "new_team_seasons": {
   "Sport Club do Recife|1998": [
@@ -12721,22 +12721,8 @@
    "브라질 3부 2003 순위 없음 (Campeonato Brasileiro Série C 2003 참가·승격, 최종 순위표 없음; 리그 수준 추정)"
   ]
  },
- "map_need": [
-  [
-   "브라질 세리에 A 2001",
-   "Guarani Futebol Clube (SP)",
-   "브라질 세리에 A 2001 19위/28팀"
-  ]
- ],
- "table_label_diffs": [
-  [
-   "Guarani Futebol Clube (SP)",
-   "2001",
-   1554,
-   "브라질 세리에 A 2001 19위/28팀",
-   1566
-  ]
- ],
+ "map_need": [],
+ "table_label_diffs": [],
  "map_lines": [],
  "elo_log": {
   "Sport Club do Recife|1998-10-03": [
@@ -13476,12 +13462,10 @@
    ]
   ],
   "Atlético de Madrid|2007-10-31": [
-   "same",
-   2044,
-   "라리가 2007-08 1위",
-   [
-    "joa.js"
-   ]
+   "table",
+   1912,
+   "라리가 2007-08 4위",
+   "2007-08"
   ],
   "Real Madrid|2007-11-03": [
    "same",
@@ -14604,7 +14588,7 @@
    1013,
    "브라질 5부 2001 순위 없음 (Campeonato Paulista 2001 (state league), 그해 세리에 C 참가 팀 목록에 없음; 리그 수준 추정)"
   ],
-  "Guarani Futebol Clube (SP)|2001-03-25": [
+  "Guarani FC|2001-03-25": [
    "table",
    1554,
    "브라질 세리에 A 2001 19위/28팀",

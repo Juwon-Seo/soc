@@ -170,11 +170,12 @@ for g in sorted(GAMES, key=lambda g: (ldate(g), g["gameId"])):
 # 적은 13경기만 넣음(크레스포·리켈메 선례). 골 없는 경기는 출전 근거가 없어 넣지 않음.
 # (날짜, 상대, 대회 코드, 분, est, 단판, [골: (분, 우리, 상대, pk)], tie, 메모)
 FULL, OFF, UNK = "full", "off", "unk"
+# 2001 과라니 상대 이름은 같은 해 카카 자료(kak.js)의 표기 Guarani FC를 씀(승점 표 map 키)
 ADD = [
  ("2001-02-28", "Botafogo de Futebol e Regatas", "dc", OFF, 1, [(51, 1, 1, 0), (85, 3, 1, 0)], [1, 0, 0, 0, 0, 0], "토르네이우 히우-상파울루 결승 1차전(마라카낭), Folha: 후반 6분·40분, 르나치뉴와 교체"),
  ("2001-03-03", "Associação Atlética Ponte Preta", "dc", FULL, 0, [(71, 0, 2, 0)], None, "파울리스타 7라운드 2-2, Folha: 후반 26분, 교체 없음"),
  ("2001-03-17", "AA Portuguesa (SP)", "dc", OFF, 0, [(7, 0, 0, 0)], None, "파울리스타 9라운드 4-4(산투스), Folha: 7분, 파비아누 소자와 교체"),
- ("2001-03-25", "Guarani Futebol Clube (SP)", "dc", UNK, 0, [(66, 1, 0, 0)], None, "파울리스타 10라운드 4-1, Folha: 후반 21분(명단 없음)"),
+ ("2001-03-25", "Guarani FC", "dc", UNK, 0, [(66, 1, 0, 0)], None, "파울리스타 10라운드 4-1, Folha: 후반 21분(명단 없음)"),
  ("2001-04-29", "Sport Club Corinthians Paulista", "dc", UNK, 0, [(23, 1, 0, 0), (54, 2, 0, 0)], None, "파울리스타 15라운드 3-1, Folha: 23분·후반 9분(명단 없음)"),
  ("2001-06-23", "Sport Club do Recife", "dk", FULL, 1, [(39, 0, 0, 0), (89, 3, 2, 0)], [1, 1, 0, 0, 0, 0], "코파 두스 캄페앙스 1단계(8강) 1차전 4-2(마세이오), Folha: 39분·후반 44분"),
  ("2001-06-27", "Sport Club do Recife", "dk", FULL, 1, [(80, 1, 0, 0)], [2, 0, 4, 2, 0, 0], "같은 대회 2차전 0-5(주앙 페소아), Folha: 후반 35분"),
@@ -334,8 +335,13 @@ def toks(n): return {t for t in norm(n).split() if t not in STOP and len(t) > 2}
 def same_match(o, d):
     cand = [(b, x) for b, x in BYDATE.get(d, []) if key(x[1]) == key(o)]
     if not cand:
-        cand = [(b, x) for b, x in BYDATE.get(d, []) if toks(x[1]) and toks(x[1]) == toks(o)]
+        cand = [(b, x) for b, x in BYDATE.get(d, []) if toks(x[1]) and toks(x[1]) == toks(o) and not distinct(x[1], o, d)]
+        if cand: SAME_FALLBACK.append((o, d, sorted({x[1] for b, x in cand})))
     return cand, {(x[2], x[12]) for b, x in cand}
+SAME_FALLBACK = []
+def distinct(a, b, d):   # 두 이름이 같은 시즌의 서로 다른 팀으로 통합표에 있으면 다른 팀(예: Real Madrid / Atlético de Madrid)
+    ss = {d[:4], eu(d)}
+    return key(a) != key(b) and any((key(a), s) in TABLE for s in ss) and any((key(b), s) in TABLE for s in ss)
 
 # ---------------------------------------------------------------- 순위 라벨 → Elo (tools/league_rank_apply.py)
 _LRA = {"__file__": os.path.join(ROOT, "tools", "league_rank_apply.py"), "__name__": "lra"}
@@ -489,7 +495,7 @@ def cmp_rows(a, b):
     return d
 def same_team(a, b, d):
     if key(a) == key(b): return True
-    return bool(toks(a)) and toks(a) == toks(b)
+    return bool(toks(a)) and toks(a) == toks(b) and not distinct(a, b, d)
 CROSS = []
 VRE = re.compile(r"Lu[ií]s Fabiano|파비아누")
 G_DATES = {m[0] for m in M}
@@ -561,7 +567,7 @@ if "--stat" in sys.argv:
     for c in CROSS: print(c)
     print("DATE_NEAR", DATE_NEAR)
     for (o, s), (e, lv) in sorted(NEW_TS.items(), key=lambda kv: kv[0][1]): print("NEW", o, s, e, lv)
-    print("TABLE_DIFF", TABLE_DIFF); print("MAPNEED", sorted(set(MAPNEED))); print("SHARED", SHARED.most_common())
+    print("SAME_FALLBACK", SAME_FALLBACK); print("TABLE_DIFF", TABLE_DIFF); print("MAPNEED", sorted(set(MAPNEED))); print("SHARED", SHARED.most_common())
     sys.exit(0)
 
 # ---------------------------------------------------------------- 설명(NOTE)
