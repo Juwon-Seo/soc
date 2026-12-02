@@ -375,6 +375,8 @@ for line in open(os.path.join(RAW, "ranks.txt"), encoding="utf-8"):
     if lg == "K League 1": nm = {"Ulsan Hyundai Horang-i": "Ulsan Hyundai", "Gwangju Sangmu Bulsajo": "Gwangju Sangmu", "Sangju Sangmu Phoenix": "Sangju Sangmu"}.get(nm, nm)
     RANKS[(lg, se)][key(nm)] = (int(p[2]), int(p[3]), p[4], p[5])
 KL_PEN = {("2016", key("FC Seoul")): 2, ("2016", key("Jeonbuk Hyundai Motors")): 1}   # 2016 전북 승점 9 감점 → 감점 전 순위(감점 시즌 규칙)
+# 2024 포항: 최종 6위(수원 FC와 승점 53 동률, 다득점 수원 FC 54 > 포항 53 — 박주영 판정·영어 위키백과 2024 K League 1). TM 합친 표의 5위는 틀림
+KL_FIX = {("2024", key("Pohang Steelers")): 6}
 def kl_desc(y):
     y = int(y)
     if y <= 2000 or 2004 <= y <= 2011: return "K리그, 챔피언십 플레이오프 반영 최종 순위"
@@ -385,25 +387,32 @@ WORLD = {"JAP1": "J1리그", "CSL": "중국 슈퍼리그", "AUS1": "호주 A리�
 def make_label(lg, se, v, k):
     r, n, nm, src = v
     if lg in ("K League 1", "RSK1"):
+        if (se, k) in KL_FIX: r = KL_FIX[(se, k)]
+        if se == "2026": return f"K리그1 {se} {r}위/{n}팀 (K League 1, 2026년 12월 1일 현재 순위)"   # 진행 중 시즌(기성용 자료와 같은 표기)
         if (se, k) in KL_PEN: r = KL_PEN[(se, k)]; return f"K리그1 {se} {r}위/{n}팀 (감점 전 순위; {kl_desc(se)})"
         return f"K리그1 {se} {r}위/{n}팀 ({kl_desc(se)})"
     if lg == "J1_League": return f"J1리그 {se} 연간 {r}위/{n}팀"
     if lg in WORLD: return f"{WORLD[lg]} {se} {r}위/{n}팀"
     if lg == "THA1": return f"태국 1부 {se} {r}위/{n}팀 (Thai League 1)"
     if lg == "GB4": return f"잉글랜드 4부 {se} {r}위/{n}팀 (Football League Two, 리그 수준 추정)"
+    if lg == "GB3": return f"잉글랜드 3부 {se} {r}위/{n}팀 (Football League One, 리그 수준 추정)"
+    if lg == "GB2": return f"챔피언십 {se} {r}위/{n}팀"
+    if lg == "L2": return f"2. 분데스리가 {se} {r}위/{n}팀"
+    if lg == "RSK2": return f"한국 2부 {se} {r}위/{n}팀 (K League 2, 리그 수준 추정)"
     return None
-CAL_LG = {"K League 1", "RSK1", "JAP1", "J1_League", "CSL", "THA1"}
+CAL_LG = {"K League 1", "RSK1", "JAP1", "J1_League", "CSL", "RSK2"}   # 태국 1부 2020-21은 유럽식 시즌
 def lg_cands(d):
     y, m = int(d[:4]), int(d[5:7]); s_ = y if m >= 8 else y - 1
     eu = f"{s_}-{str(s_ + 1)[2:]}"
     out = []
-    for lg in ["K League 1", "RSK1", "JAP1", "J1_League", "CSL", "THA1", "AUS1", "SA1", "GB4"]:
+    for lg in ["K League 1", "RSK1", "JAP1", "J1_League", "CSL", "THA1", "AUS1", "SA1", "GB2", "GB3", "GB4", "L2", "RSK2"]:
         out.append((lg, str(y) if lg in CAL_LG else eu))
     return out, [str(y), eu]
 
 MAN = {}   # 순위표 밖 상대: gameId -> lv
 def man(gid, lv): MAN[gid] = lv
-exec(open(os.path.join(HERE, "man_lcy.py"), encoding="utf-8").read()) if os.path.exists(os.path.join(HERE, "man_lcy.py")) else None
+# 2021.7.8 AFC 챔스 조별(태국 집중 개최) 비엣텔: 베트남 1부 2021은 2021.5 중단 뒤 7월 취소(무효) — 경기 날짜 현재(중단 시점) 순위 2위/14팀(TM 표, 진행 중 시즌 규칙)
+man("3577857", "베트남 1부 2021 2위/14팀 (V.League 1, 시즌 중단 시점 순위 — 2021.7 시즌 취소)")
 
 ELO_SRC = collections.Counter(); ELO_LOG = {}; MISS = []; NEW_TS = {}; TABLE_DIFF = []
 def opp_elo(o, d, g):
@@ -453,3 +462,144 @@ if "--debug" in sys.argv:
         if k_ in seen: continue
         seen.add(k_); print(d, o, v)
     print("TABLE_DIFF", TABLE_DIFF); sys.exit(0)
+
+# ---------------------------------------------------------------- 클럽·시즌
+CLUBS = [("fcslcy", "2009-08-01", "FC 서울", "서울", "2006~2009"), ("bollcy", "2015-02-02", "볼턴 원더러스", "볼턴", "2009~2015"),
+         ("cpllcy", "2018-09-01", "크리스털 팰리스", "팰리스", "2015~2018"), ("boclcy", "2020-03-04", "VfL 보훔", "보훔", "2018~2020"),
+         ("ulslcy", "2026-02-11", "울산 HD", "울산", "2020~2025"), ("inclcy", None, "인천 유나이티드", "인천", "2026~")]
+TM_CLUB = {"6500": "fcslcy", "355": "bollcy", "873": "cpllcy", "80": "boclcy", "3535": "ulslcy", "2996": "inclcy"}
+def club_of(d):
+    for k, u, n, sh, y in CLUBS:
+        if u is None or d < u: return k
+for g in GAMES:
+    if club_of(g["date_local"]) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"] + " " + g["date_local"])
+CAL = {"fcslcy", "ulslcy", "inclcy"}
+JUL10 = {"boclcy"}   # 2. 분데스리가 2019-20 개막(2019.7.28 레겐스부르크전)을 2019-20으로
+def season_of(d, club):
+    y, m = int(d[:4]), int(d[5:7])
+    if club in CAL: return str(y)
+    s_ = y if (m >= 8 or (club in JUL10 and (m > 7 or m == 7 and int(d[8:]) >= 10))) else y - 1
+    return f"{s_}-{str(s_ + 1)[2:]}"
+CLUBNAME = {k: n for k, u, n, sh, y in CLUBS}
+LCY_TEAM = {"fcslcy": "FC Seoul", "bollcy": "Bolton Wanderers", "cpllcy": "Crystal Palace", "boclcy": "VfL Bochum", "ulslcy": "Ulsan Hyundai", "inclcy": "Incheon United"}
+ST = collections.OrderedDict((n, [0, 0, 0, 0]) for n in CLUBNAME.values())
+for m in M: n = CLUBNAME[club_of(m[0])]; ST[n][0] += 1; ST[n][3] += m[3]
+for r in E: n = CLUBNAME[club_of(r[9])]; ST[n][1 if r[0] == "g" else 2] += 1
+# ---------------------------------------------------------------- 같은 경기 다른 선수 자료 대조
+def cmp_rows(a, b):
+    d = []
+    if abs(a[4] - b[4]) > 2: d.append(f"분 {a[4]}/{b[4]}")
+    if (a[5], a[6]) != (b[5], b[6]): d.append(f"스코어 {a[5]}-{a[6]}/{b[5]}-{b[6]}")
+    if a[3] != b[3]: d.append(f"대회 {a[3]}/{b[3]}")
+    if a[2] != b[2]: d.append(f"Elo {a[2]}/{b[2]}")
+    if a[12] != b[12]: d.append(f"lv {a[12]}/{b[12]}")
+    if a[10] != b[10]: d.append("연장")
+    return d
+CROSS = []
+PRE = re.compile(r"Chung-?yong Lee|Lee Chung-?yong|이청용", re.I)
+for b, (oe, om) in OTHERS.items():
+    for x in oe:
+        if x[0] == "a" and PRE.search(str(x[13] or "")):
+            hit = [r for r in E if r[0] == "g" and r[9] == x[9] and abs(r[4] - x[4]) <= 2]
+            CROSS.append(("타인 도움(이청용 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
+    for r in E:
+        if r[0] == "a":
+            hit = [x for x in oe if x[0] == "g" and x[9] == r[9] and abs(x[4] - r[4]) <= 2 and same_team(x[1], r[1])]
+            if hit: CROSS.append(("이청용 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
+    for r in E:
+        for x in oe:
+            if x[9] == r[9] and same_team(x[1], r[1]):
+                dd = [t for t in cmp_rows(r, x) if t.startswith(("Elo", "lv", "대회"))]
+                if dd: CROSS.append(("같은 경기 Elo/lv/대회 다름", b, r[9], r[1], dd))
+                break
+    for m in M:
+        for mm in om:
+            if mm[0] == m[0] and same_team(mm[1], m[1]) and mm[2] != m[2]:
+                CROSS.append(("같은 경기 출전 행 대회 코드 다름", b, m[0], m[1], mm[1], mm[2], m[2]))
+for b, (oe, om) in OTHERS.items():
+    for x in oe:
+        if x[0] == "g":
+            for j in judg:
+                if j[0].startswith("도움 제외") and j[1] == x[9] and abs(mins(j[3])[0] - x[4]) <= 2 and same_team(x[1], j[2]):
+                    CROSS.append(("이청용 도움을 뺀 타인 골", b, x[9], x[4], j[5]))
+# 같은 경기 출전(팀 동료·맞대결) 목록: 기성용·박주영·구자철
+SHARED = collections.defaultdict(list)
+for b in ("ksy.js", "pjy.js", "kjc.js"):
+    if b not in OTHERS: continue
+    om = OTHERS[b][1]
+    for m in M:
+        me_team = LCY_TEAM[club_of(m[0])]
+        for mm in om:
+            if mm[0] != m[0]: continue
+            if same_team(mm[1], m[1]) and not same_team(mm[1], me_team): SHARED[b].append((m[0], m[1], "같은 편")); break
+            if same_team(mm[1], me_team): SHARED[b].append((m[0], m[1], "맞대결")); break
+_seen = set(); CROSS = [c for c in CROSS if not (str(c) in _seen or _seen.add(str(c)))]
+
+NG, NGo, NA = len(M), sum(r[0] == "g" for r in E), sum(r[0] == "a" for r in E)
+NPK = sum(r[8] for r in E if r[0] == "g"); MIN_TOT = sum(m[3] for m in M)
+NTIE = sum(1 for r in E if len(r) > 14)
+RES = [len(RESERVE), sum(int(x["goals"] or 0) for x in RESERVE), sum(int(x["assists"] or 0) for x in RESERVE), sum(int(x["playedMinutes"] or 0) for x in RESERVE)]
+SEAS = collections.Counter((club_of(m[0]), season_of(m[0], club_of(m[0]))) for m in M)
+
+if "--stat" in sys.argv:
+    for k, v in ST.items(): print(k, v)
+    print(NG, NGo, NA, NPK, "TM PK", PK_TM, MIN_TOT, len(E), NTIE, dict(ELO_SRC), "2군", RES)
+    for j in judg: print(j)
+    for a in A_STATUS: print(a)
+    for c in CROSS: print(c)
+    for b, v in SHARED.items(): print("SHARED", b, len(v), v[:3], v[-3:])
+    print("KL_G_DIFF", KL_G_DIFF); print("ADDED_FIX", ADDED_FIX)
+    print("SCORE_MISMATCH", SCORE_MISMATCH); print("OWN", OWN_GOALS)
+    print(sorted(SEAS.items()))
+    for (o, s), (e, lv) in sorted(NEW_TS.items(), key=lambda kv: kv[0][1]): print("NEW", o, s, e, lv)
+    print("TABLE_DIFF", TABLE_DIFF)
+    for k, v in sorted(MAP_NEED.items()): print("MAP_NEED", k, v)
+    sys.exit(0)
+
+# ---------------------------------------------------------------- 설명(NOTE)
+exec(open(os.path.join(HERE, "note_leechungyong.py"), encoding="utf-8").read())   # NOTE_LINES
+NOTE = "\n".join(NOTE_LINES)
+for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "cwc", "acl", "mlp", "lg", "PK_FIX", "EXTRA"]:
+    if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
+
+# ---------------------------------------------------------------- 일관성 점검(§16)
+problems = []; seen = set()
+for r in E:
+    k_ = (r[0], r[9], r[4], r[5], r[6], r[13])
+    if k_ in seen: problems.append(("중복", r))
+    seen.add(k_)
+mdates = collections.Counter(m[0] for m in M)
+for d, c in mdates.items():
+    if c > 1: problems.append(("같은 날 두 경기", d))
+by = collections.defaultdict(list)
+for r in E: by[r[9]].append(r)
+for d, rs in by.items():
+    if d not in mdates: problems.append(("E 날짜가 M에 없음", d))
+for r in E:
+    if r[0] == "a" and not r[13]: problems.append(("도움 득점자 없음", r))
+    if not r[2] or r[12] == "?": problems.append(("Elo 없음", r))
+mm_ = {m[0]: m for m in M}
+for r in E:
+    m = mm_.get(r[9])
+    if m and (m[1] != r[1] or m[2] != r[3]): problems.append(("상대/대회 다름", r[9], r[1], m[1], r[3], m[2]))
+for m in M:
+    if not (0 < m[3] <= 125): problems.append(("출전 분 범위", m))
+for d, rs in by.items():
+    rs2 = sorted(rs, key=lambda r: r[4])
+    for a_, b_ in zip(rs2, rs2[1:]):
+        if (b_[5], b_[6]) < (a_[5], a_[6]) and b_[5] + b_[6] < a_[5] + a_[6]: problems.append(("스코어 순서", d))
+
+J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+if __name__ == "__main__":
+    open(OUT_JS, "w", encoding="utf-8").write(f"const {PFX}_E={J(E)};\nconst {PFX}_M={J(M)};\nconst {PFX}_NOTE={J(NOTE)};\n")
+    keys = ["type", "opp", "elo", "comp", "min", "gf", "ga", "ko", "pk", "date", "et", "dm", "lv", "note", "tie"]
+    json.dump({"E": [dict(zip(keys, r)) for r in E], "M": M, "note": NOTE, "judgments": judg, "assist_status": A_STATUS,
+               "cross_check": CROSS, "shared_matches": SHARED, "kleague_goal_diffs": KL_G_DIFF, "elo_sources": ELO_SRC,
+               "new_team_seasons": {f"{o}|{s}": v for (o, s), v in NEW_TS.items()}, "table_label_diffs": TABLE_DIFF,
+               "points_map_needed": [f"{k[0]} | {k[1]} | {v[0]} | {v[1]}" for k, v in sorted(MAP_NEED.items())],
+               "elo_log": {f"{o}|{d}": v for (o, d), v in ELO_LOG.items()}},
+              open(OUT_JSON, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{NG}경기 {NGo}골(PK {NPK}) {NA}도움 {MIN_TOT}분 · 기록 {len(E)} · 합산 {NTIE}행 · Elo {dict(ELO_SRC)} → {OUT_JS}")
+    for k, v in ST.items(): print(" ", k, v)
+    print("점검 문제", len(problems))
+    for p_ in problems: print("  ", p_)
