@@ -36,13 +36,18 @@ for e in rd("tm_events.csv"): EVS[e["gameId"]].append(e)
 TIES = {r["gameId"]: r for r in rd("tm_two_leg_ties.csv")}
 
 # ---------------------------------------------------------------- 날짜·출전 분
-DATE_FIX = {}
+# 날짜: TM UTC를 경기장 시간대로 바꾼 날짜(date_local). ESPN 경기 시각과 하루 다른 3경기는 ESPN(수요일 저녁 경기):
+# 2014 파울리스타 모지 미링전(TM 01-23 00:00 현지 / ESPN 01-22 22:00), 히우 클라루전(01-30 → 01-29), 2014 리그 아틀레치쿠-PR 원정(TM 05-27 / ESPN 05-28 22:00, 파투 자료와 같음)
+DATE_FIX = {"4351476": "2014-01-22", "4351495": "2014-01-29", "2454386": "2014-05-28"}
 MIN_FIX = {}
 # 2001.10.21 포르투게자전(3687322): API played인데 분 빈칸, 경기 JSON은 교체 명단·투입 시각 0 → 교체 출전, 분 추정(아래 SUB_AVG)
 MIN_EST_SUB = {"3687322"}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
-def opp(g): return re.sub(r"\s*\(\s*-?\s*\d{4}\s*(-\s*\d{4})?\s*\)", "", g["opponent"]).strip()
-def rnd_of(g): return g["round"] or ""
+OPP_NAME = {"FCSB": "Steaua Bucharest"}   # 2007 챔스 조별 상대: 통합표·같은 경기 다른 세비야 선수 자료 표기
+def opp(g): return OPP_NAME.get(*(lambda o: (o, o))(re.sub(r"\s*\(\s*-?\s*\d{4}\s*(-\s*\d{4})?\s*\)", "", g["opponent"]).strip()))
+# 코파 두 브라질 2라운드 원정 2골 차 이상 승리로 2차전 없이 끝난 경기(2001 세아라 4-2, 2012 바이아 지 페이라 5-2): 1차전으로 둠(파투·게레로 선례)
+RND_FIX = {"4520020": "Second Round 1st leg", "3828361": "Second Round 1st leg"}
+def rnd_of(g): return RND_FIX.get(g["gameId"], g["round"] or "")
 
 # ---------------------------------------------------------------- 대회 코드
 LEAGUE = {"BRA1", "BRP7", "FR1", "PO1", "ES1", "CLO"}   # BRP7 = 세리에 A 2002 결선(8강) — 호비뉴 같은 경기처럼 리그
@@ -168,17 +173,17 @@ FULL, OFF, UNK = "full", "off", "unk"
 ADD = [
  ("2001-02-28", "Botafogo de Futebol e Regatas", "dc", OFF, 1, [(51, 1, 1, 0), (85, 3, 1, 0)], [1, 0, 0, 0, 0, 0], "토르네이우 히우-상파울루 결승 1차전(마라카낭), Folha: 후반 6분·40분, 르나치뉴와 교체"),
  ("2001-03-03", "Associação Atlética Ponte Preta", "dc", FULL, 0, [(71, 0, 2, 0)], None, "파울리스타 7라운드 2-2, Folha: 후반 26분, 교체 없음"),
- ("2001-03-17", "Associação Atlética Portuguesa (SP)", "dc", OFF, 0, [(7, 0, 0, 0)], None, "파울리스타 9라운드 4-4(산투스), Folha: 7분, 파비아누 소자와 교체"),
+ ("2001-03-17", "AA Portuguesa (SP)", "dc", OFF, 0, [(7, 0, 0, 0)], None, "파울리스타 9라운드 4-4(산투스), Folha: 7분, 파비아누 소자와 교체"),
  ("2001-03-25", "Guarani Futebol Clube (SP)", "dc", UNK, 0, [(66, 1, 0, 0)], None, "파울리스타 10라운드 4-1, Folha: 후반 21분(명단 없음)"),
  ("2001-04-29", "Sport Club Corinthians Paulista", "dc", UNK, 0, [(23, 1, 0, 0), (54, 2, 0, 0)], None, "파울리스타 15라운드 3-1, Folha: 23분·후반 9분(명단 없음)"),
  ("2001-06-23", "Sport Club do Recife", "dk", FULL, 1, [(39, 0, 0, 0), (89, 3, 2, 0)], [1, 1, 0, 0, 0, 0], "코파 두스 캄페앙스 1단계(8강) 1차전 4-2(마세이오), Folha: 39분·후반 44분"),
  ("2001-06-27", "Sport Club do Recife", "dk", FULL, 1, [(80, 1, 0, 0)], [2, 0, 4, 2, 0, 0], "같은 대회 2차전 0-5(주앙 페소아), Folha: 후반 35분"),
  ("2001-07-04", "Coritiba Foot Ball Club", "dsf", OFF, 1, [(67, 1, 1, 0), (74, 2, 1, 0)], [2, 0, 2, 0, 0, 0], "같은 대회 준결승 2차전 코리치바 1-4(1차전 2-0), Folha: 후반 22분·29분, 카카와 교체"),
- ("2001-07-08", "Clube de Regatas do Flamengo", "df", FULL, 1, [(16, 0, 1, 0), (71, 2, 4, 0)], [1, 0, 0, 0, 0, 0], "같은 대회 결승 1차전 플라멩구 5-3, Folha: 16분·후반 26분"),
+ ("2001-07-08", "CR Flamengo", "df", FULL, 1, [(16, 0, 1, 0), (71, 2, 4, 0)], [1, 0, 0, 0, 0, 0], "같은 대회 결승 1차전 플라멩구 5-3, Folha: 16분·후반 26분"),
  ("2002-07-07", "Cruzeiro Esporte Clube", "dc", OFF, 0, [(36, 0, 0, 1)], None, "코파 두스 캄페앙스 2002 C조 1-1(나타우), Folha: 36분 PK, 산드루 이로시와 교체"),
  ("2002-07-13", "Grêmio Foot-Ball Porto Alegrense", "dc", OFF, 0, [(49, 0, 0, 0)], None, "같은 대회 C조 그레미우 0-2, Folha: 후반 4분, 이로시와 교체"),
  ("2003-02-15", "Santos FC", "dc", FULL, 0, [(83, 1, 1, 0)], None, "파울리스타 2003 2조, UOL: 후반 38분, 교체 없음"),
- ("2003-02-23", "Esporte Clube Santo André", "dc", FULL, 0, [(33, 0, 0, 0)], None, "파울리스타 2003 2조 2-2, UOL: 33분, 교체 없음"),
+ ("2003-02-23", "EC Santo André", "dc", FULL, 0, [(33, 0, 0, 0)], None, "파울리스타 2003 2조 2-2, UOL: 33분, 교체 없음"),
 ]
 ADD_E = []
 for d, o, comp, mk, ko, goals, tie, memo in ADD:
@@ -186,7 +191,7 @@ for d, o, comp, mk, ko, goals, tie, memo in ADD:
     elif mk == OFF: M.append([d, o, comp, OFF_AVG, 1])
     else: M.append([d, o, comp, 90, 1])
     for mi, gf, ga, pk in goals:
-        ADD_E.append(("g", d, o, comp, mi, gf, ga, ko, pk, tie))
+        ADD_E.append(("g", d, o, comp, mi, gf, ga, 0 if tie else ko, pk, tie))   # 두 경기 합산 행은 단판 0
 M.sort(key=lambda m: m[0])
 
 # ---------------------------------------------------------------- 골·도움
@@ -369,6 +374,7 @@ EUROPE = {"FR1", "FRL", "PO1", "ES1", "CDR", "SUC", "USC", "CL", "CLQ", "UEFA", 
 def seasons_for(d, cid):
     if cid in EUROPE: return [eu(d)]
     if cid == "WEPO": return [d[:4], eu(d)]
+    if cid in ("CLI", "CS", "CMER"): return [d[:4], eu(d)]   # 남미 대회: 달력 연도 리그, 가을-봄 리그(볼리비아 2012-13 등)
     return [d[:4]]
 
 MAN = []   # 직접 정한 상대 라벨: (key, 날짜 시작, 날짜 끝, lv)
@@ -438,6 +444,7 @@ for r in E:
     ent = PTS.O["seasons"].get(mm.group(1))
     if not ent or "skip" in ent or ent.get("ongoing"): continue
     if PTS.other_score(lv, o) is not None: continue
+    if ELO_LOG.get((o, r[9]), ("?",))[0] in ("table", "same"): continue   # 기존 값 재사용 행: map 줄을 더하면 다른 선수 값이 바뀌므로 넣지 않음
     rk = int(mm.group(2)); tabs = ent["tables"]
     if len(tabs) != 1: print("  [표 여럿]", mm.group(1), o); continue
     sc_, ri = row_of(tabs[0]["rows"], o, rk)
