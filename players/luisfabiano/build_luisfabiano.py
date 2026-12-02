@@ -38,7 +38,7 @@ TIES = {r["gameId"]: r for r in rd("tm_two_leg_ties.csv")}
 # ---------------------------------------------------------------- 날짜·출전 분
 DATE_FIX = {}
 MIN_FIX = {}
-# 2001.10.21 포르투게자전(3687318): API played인데 분 빈칸, 경기 JSON은 교체 명단·투입 시각 0 → 교체 출전, 분 추정(아래 SUB_AVG)
+# 2001.10.21 포르투게자전(3687322): API played인데 분 빈칸, 경기 JSON은 교체 명단·투입 시각 0 → 교체 출전, 분 추정(아래 SUB_AVG)
 MIN_EST_SUB = {"3687322"}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 def opp(g): return re.sub(r"\s*\(\s*-?\s*\d{4}\s*(-\s*\d{4})?\s*\)", "", g["opponent"]).strip()
@@ -487,39 +487,41 @@ CROSS = []
 VRE = re.compile(r"Lu[ií]s Fabiano|파비아누")
 G_DATES = {m[0] for m in M}
 DATE_NEAR = []
+E_BY = collections.defaultdict(list)
+for r in E: E_BY[r[9]].append(r)
+M_BY = {m[0]: m for m in M}
+M_KEYS = {(m[0][:7], key(m[1])): m for m in M}
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
     for x in oe:
-        if x[0] == "a" and VRE.search(str(x[13] or "")) and x[9] in G_DATES:
-            hit = [r for r in E if r[0] == "g" and r[9] == x[9] and abs(r[4] - x[4]) <= 2]
+        if x[9] not in G_DATES: continue
+        if x[0] == "a" and VRE.search(str(x[13] or "")):
+            hit = [r for r in E_BY[x[9]] if r[0] == "g" and abs(r[4] - x[4]) <= 2]
             CROSS.append(("타인 도움(파비아누 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
-    for r in E:
-        if r[0] == "a":
-            hit = [x for x in oe if x[0] == "g" and x[9] == r[9] and abs(x[4] - r[4]) <= 2 and same_team(x[1], r[1], r[9])]
-            if hit: CROSS.append(("파비아누 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
-    for r in E:
-        for x in oe:
-            if x[9] == r[9] and same_team(x[1], r[1], r[9]):
-                dd = [t for t in cmp_rows(r, x) if t.startswith(("Elo", "lv", "대회", "단판"))]
-                if dd: CROSS.append(("같은 경기 Elo/lv/대회 다름", b, r[9], r[1], x[1], dd))
-                break
-    for m in M:
-        for mm in om:
-            if mm[0] == m[0] and key(mm[1]) == key(m[1]) and mm[2] != m[2]:
-                CROSS.append(("같은 경기 출전 행 대회 코드 다름", b, m[0], m[1], mm[2], m[2]))
-            elif mm[0] != m[0] and key(mm[1]) == key(m[1]) and abs((int(mm[0][8:]) - int(m[0][8:]))) == 1 and mm[0][:7] == m[0][:7]:
-                DATE_NEAR.append((b, m[0], mm[0], m[1]))
-    for x in oe:
+        rs = [r for r in E_BY[x[9]] if same_team(x[1], r[1], r[9])]
         if x[0] == "g":
+            for r in rs:
+                if r[0] == "a" and abs(x[4] - r[4]) <= 2: CROSS.append(("파비아누 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, x) or "같음"))
             for j in judg:
                 if j[0] == "도움 제외" and j[1] == x[9] and abs(mins(j[3])[0] - x[4]) <= 2 and same_team(x[1], j[2], x[9]):
-                    CROSS.append(("TM 파비아누 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:30]))
-            if x[9] == "2008-11-13" or x[9] == "2001-08-29":
-                CROSS.append(("판정 바뀐 경기의 타인 골", b, x[9], x[4], x[1]))
+                    CROSS.append(("TM 파비아누 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:40]))
+            if x[9] in ("2008-11-13", "2001-08-29", "2006-09-28"):
+                CROSS.append(("판정 바뀐 경기의 타인 골", b, x[9], x[4], x[1], x[13]))
+        if rs:
+            dd = [t for t in cmp_rows(rs[0], x) if t.startswith(("Elo", "lv", "대회", "단판"))]
+            if dd: CROSS.append(("같은 경기 Elo/lv/대회 다름", b, x[9], x[1], dd))
+    for mm in om:
+        m = M_BY.get(mm[0])
+        if m and key(mm[1]) == key(m[1]) and mm[2] != m[2]:
+            CROSS.append(("같은 경기 출전 행 대회 코드 다름", b, m[0], m[1], mm[2], m[2]))
+        if not m:
+            m2 = M_KEYS.get((mm[0][:7], key(mm[1])))
+            if m2 and abs(int(mm[0][8:]) - int(m2[0][8:])) == 1: DATE_NEAR.append((b, m2[0], mm[0], m2[1]))
 _seen = set(); CROSS = [c for c in CROSS if not (str(c) in _seen or _seen.add(str(c)))]
 SHARED = collections.Counter()
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
-    for m in M:
-        if any(mm[0] == m[0] and key(mm[1]) == key(m[1]) for mm in om): SHARED[b] += 1
+    for mm in om:
+        m = M_BY.get(mm[0])
+        if m and key(mm[1]) == key(m[1]): SHARED[b] += 1
 
 for g in GAMES:
     if club_of(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"])
