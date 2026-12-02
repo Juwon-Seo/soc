@@ -29,13 +29,18 @@ def rd(n):
 
 # ---------------------------------------------------------------- 경기 범위
 # 2220112 1992.7.5 인터토토컵 브뢴뷔전(4-3, 라르손 4골): Transfermarkt 리포트에 골 순서만 있고 골 분이 모두 0(없음), 다른 경기 단위 출처도 못 찾음
-#   → 골 시각 없는 경기는 경기째 뺀 라울 선례(2012 셰이크 자심컵)대로 뺌(설명에 기록, 사용자 확인 요청)
-EXCLUDE_GAMES = {"2220112": "골 시각 없음(Transfermarkt 리포트 분 0)"}
+#   → 사용자 결정(2026-12-02): 라울 선례(출전·득점·골 순서가 확인되면 시각을 추정해 넣음, 2012.8.10 알아라비전 30분 추정)에 따라 넣음.
+#     골 7개(라르손 4골 뒤 브뢴뷔 3골)를 90분에 고르게 나눈 추정 시각 11·22·34·45·56·68·79분.
+EXCLUDE_GAMES = {}
+EST_MIN = {"2220112": [11, 22, 34, 45, 56, 68, 79]}
 GAMES = [g for g in rd("tm_games.csv") if g["gameId"] not in EXCLUDE_GAMES]
 G = {g["gameId"]: g for g in GAMES}
 MI = {r["gameId"]: r for r in rd("tm_match_info.csv")}
 EVS = collections.defaultdict(list)
 for e in rd("tm_events.csv"): EVS[e["gameId"]].append(e)
+for gid, ms in EST_MIN.items():
+    assert len(EVS[gid]) == len(ms)
+    for e, m in zip(EVS[gid], ms): e["minute"] = str(m)
 ESP = collections.defaultdict(list)
 def emin(m):
     m = m.replace("'", "").strip()
@@ -462,6 +467,11 @@ for typ, d, o, comp, mi, gf, ga, ko, pk, note in EXTRA_E:
 
 E.sort(key=lambda r: (r[9], r[4] if not (r[11] and str(r[11]).startswith("45+")) else 45.5, 0 if r[0] == "g" else 1))
 
+# Transfermarkt 덴마크 1991-92 표는 가을·봄을 합친 승점 순(브뢴뷔 4위)이라 공식 최종 순위와 다름:
+# 영어 위키백과 1991–92 Danish Superliga 봄 결승 라운드 최종 순위 브뢴뷔 7위(10팀 중, 8위까지 결승 라운드).
+LV_FIX = {"덴마크 1부 1991-92 4위/10팀 (Superligaen)": "덴마크 1부 1991-92 7위/10팀 (Superligaen, 봄 결승 라운드 뒤 최종 순위)"}
+for r in E:
+    if r[12] in LV_FIX: r[12] = LV_FIX[r[12]]
 if MISS:
     for x in sorted(set(MISS), key=lambda x: x[1]): print("Elo 없음:", x)
     if "--force" not in sys.argv: sys.exit(1)
