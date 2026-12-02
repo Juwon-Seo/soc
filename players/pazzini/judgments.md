@@ -4,6 +4,7 @@
 - final_scores 스펙: `pazzini:GPZ:19447`
 - 은퇴: 마지막 클럽 경기 2020-08-02 세리에A 베로나-제노아, TM 2020-09-01 무소속 → 2020-11-20 은퇴. `retired: true`. 포지션 CF, 국기 IT(기존 toni·cassano와 같음).
 - 재현: `python3 players/pazzini/build_pazzini.py` (raw/ → pazzini.json + gpz.js). 보조: man_pazzini.py(직접 라벨), note_pazzini.py(설명). 루이스 파비아누 build를 바탕(같은 수집 형식, 열 `gp_`).
+- players/pazzini/gpz.js는 스크래치 복사본(map 25줄 적용 뒤)에서 만든 파일을 복사한 것. map 줄이 elo/에 들어가기 전 정본 폴더에서 그냥 돌리면 세리에B 행 값이 순위 곡선 값으로 나옴 — map 반영 후 다시 돌리면 같은 파일.
 - 스크래치 검증 순서: `SOC_ROOT=<복사본> … --applymap`(승점 표 map 25줄) → `--out <복사본>/src/data` → add_players.py asensio → build → verify.
 
 ## 결과
