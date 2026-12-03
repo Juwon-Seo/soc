@@ -1,0 +1,31 @@
+{
+ "preset": "martial",
+ "name": "앙토니 마르시알",
+ "prefix": "AMR",
+ "clubs": [
+  {"key": "lyoamr", "name": "올랭피크 리옹", "short": "리옹", "years": "2012~2013", "until": "2013-07-01"},
+  {"key": "monamr", "name": "AS 모나코", "short": "모나코", "years": "2013~2015", "until": "2015-09-01"},
+  {"key": "munamr", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2015~2022", "until": "2022-01-25"},
+  {"key": "sevamr", "name": "세비야", "short": "세비야", "years": "2022", "until": "2022-07-01"},
+  {"key": "munamr", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2022~2024", "until": "2024-09-19"},
+  {"key": "aekamr", "name": "AEK 아테네", "short": "AEK", "years": "2024~2025", "until": "2025-09-12"},
+  {"key": "mtyamr", "name": "몬테레이", "short": "몬테레이", "years": "2025~2026", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["monamr", "aekamr"], "jul1": []},
+ "pos": "CF",
+ "flag": "FR",
+ "retired": false,
+ "hon": {
+  "t": {"UEL": ["16/17 맨유"], "DC": ["2016 맨유"], "LC": ["2023 맨유", "2017 맨유"], "SC": ["16/17 맨유"]},
+  "o": [],
+  "a": {"GB": ["2015"]}
+ },
+ "colors": {
+  "lyoamr": ["#FFFFFF", "#CA0000", "#1112AB"],
+  "monamr": ["#E11A22", "#FFFFFF"],
+  "munamr": ["#DA020E", "#FFFFFF", "#000000"],
+  "sevamr": ["#FFFFFF", "#E20000"],
+  "aekamr": ["#FFE200", "#000000"],
+  "mtyamr": ["#0C2340", "#FFFFFF", "#8A8D8F"]
+ }
+}
