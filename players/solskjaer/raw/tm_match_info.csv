@@ -1,0 +1,421 @@
+gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,other_leg,other_leg_id,other_leg_score,isGameReport,lineup_ogs
+2308120,1995-04-21T22:00:00+00:00,True,NO1,,1,SK Brann,1100,Molde FK,687,0-6,none,none,RegularlyTerminated,,,,True,1
+2308122,1995-04-28T22:00:00+00:00,True,NO1,,2,Molde FK,687,Viking FK,239,5-4,none,none,RegularlyTerminated,,,,True,1
+2308132,1995-05-02T22:00:00+00:00,True,NO1,,3,Lillestrøm SK,353,Molde FK,687,0-1,none,none,RegularlyTerminated,,,,True,1
+2308139,1995-05-06T22:00:00+00:00,True,NO1,,4,Molde FK,687,Stabæk Fotball,1274,1-0,none,none,RegularlyTerminated,,,,True,1
+2308145,1995-05-13T22:00:00+00:00,True,NO1,,5,Hamarkameratene,4309,Molde FK,687,1-2,none,none,RegularlyTerminated,,,,True,1
+2308153,1995-05-15T22:00:00+00:00,True,NO1,,6,Molde FK,687,IL Hødd,8995,7-2,none,none,RegularlyTerminated,,,,True,1
+2308162,1995-05-20T22:00:00+00:00,True,NO1,,7,Tromsø IL,1293,Molde FK,687,2-2,none,none,RegularlyTerminated,,,,True,1
+2308168,1995-05-27T22:00:00+00:00,True,NO1,,8,Molde FK,687,Vålerenga Fotball Elite,76,0-1,none,none,RegularlyTerminated,,,,True,1
+2308174,1995-06-01T22:00:00+00:00,True,NO1,,9,IK Start,267,Molde FK,687,1-3,none,none,RegularlyTerminated,,,,True,1
+2308183,1995-06-10T22:00:00+00:00,True,NO1,,10,Molde FK,687,FK Bodø/Glimt,501,0-3,none,none,RegularlyTerminated,,,,True,1
+2308191,1995-06-17T22:00:00+00:00,True,NO1,,11,Strindheim TF,13445,Molde FK,687,1-3,none,none,RegularlyTerminated,,,,True,1
+2308197,1995-06-24T22:00:00+00:00,True,NO1,,12,Kongsvinger IL,421,Molde FK,687,0-2,none,none,RegularlyTerminated,,,,True,1
+2308201,1995-07-01T22:00:00+00:00,True,NO1,,13,Molde FK,687,Rosenborg BK,195,2-2,none,none,RegularlyTerminated,,,,True,1
+2308215,1995-07-22T22:00:00+00:00,True,NO1,,15,Molde FK,687,Kongsvinger IL,421,3-1,none,none,RegularlyTerminated,,,,True,1
+5049633,1995-07-26T12:00:00+00:00,False,NOPO,Fourth Round,4,IL Hødd,8995,Molde FK,687,2-0,none,none,RegularlyTerminated,,,,True,1
+2308226,1995-07-29T22:00:00+00:00,True,NO1,,16,Molde FK,687,Strindheim TF,13445,4-1,none,none,RegularlyTerminated,,,,True,1
+2308232,1995-08-05T22:00:00+00:00,True,NO1,,17,FK Bodø/Glimt,501,Molde FK,687,3-2,none,none,RegularlyTerminated,,,,True,1
+3400607,1995-08-10T17:00:00+00:00,True,EPP,Qualifying Round 1st leg,1,Dinamo 93 Minsk (- 1998),34598,Molde FK,687,1-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),3400624,2-1,True,1
+2308237,1995-08-19T22:00:00+00:00,True,NO1,,18,Molde FK,687,IK Start,267,2-1,none,none,RegularlyTerminated,,,,True,1
+3400624,1995-08-24T16:00:00+00:00,True,EPP,Qualifying Round 2nd leg,2,Molde FK,687,Dinamo 93 Minsk (- 1998),34598,2-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),3400607,1-1,True,1
+2308246,1995-08-26T22:00:00+00:00,True,NO1,,19,Vålerenga Fotball Elite,76,Molde FK,687,2-2,none,none,RegularlyTerminated,,,,True,1
+2308253,1995-09-01T22:00:00+00:00,True,NO1,,20,Molde FK,687,Tromsø IL,1293,0-7,none,none,RegularlyTerminated,,,,True,1
+2308260,1995-09-09T22:00:00+00:00,True,NO1,,21,IL Hødd,8995,Molde FK,687,2-2,none,none,RegularlyTerminated,,,,True,1
+1098604,1995-09-14T12:00:00+00:00,False,EPP,First Round 1st leg,3,Molde FK,687,Paris Saint-Germain,583,2-3,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1098605,3-0,True,1
+2308264,1995-09-23T22:00:00+00:00,True,NO1,,22,Molde FK,687,Hamarkameratene,4309,3-2,none,none,RegularlyTerminated,,,,True,1
+1098605,1995-09-28T13:00:00+00:00,False,EPP,First Round 2nd leg,4,Paris Saint-Germain,583,Molde FK,687,3-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1098604,2-3,True,1
+2308271,1995-09-30T23:00:00+00:00,True,NO1,,23,Stabæk Fotball,1274,Molde FK,687,3-1,none,none,RegularlyTerminated,,,,True,1
+2308212,1995-10-03T23:00:00+00:00,True,NO1,,14,Rosenborg BK,195,Molde FK,687,2-0,none,none,RegularlyTerminated,,,,True,1
+2308276,1995-10-06T23:00:00+00:00,True,NO1,,24,Molde FK,687,Lillestrøm SK,353,1-2,none,none,RegularlyTerminated,,,,True,1
+2308286,1995-10-14T23:00:00+00:00,True,NO1,,25,Viking FK,239,Molde FK,687,2-2,none,none,RegularlyTerminated,,,,True,1
+2308294,1995-10-21T23:00:00+00:00,True,NO1,,26,Molde FK,687,SK Brann,1100,4-2,none,none,RegularlyTerminated,,,,True,1
+2307935,1996-04-13T22:00:00+00:00,True,NO1,,1,Rosenborg BK,195,Molde FK,687,2-0,none,none,RegularlyTerminated,,,,True,1
+2307943,1996-04-20T22:00:00+00:00,True,NO1,,2,Molde FK,687,Moss FK,2961,8-0,none,none,RegularlyTerminated,,,,True,1
+2307947,1996-04-26T22:00:00+00:00,True,NO1,,3,IK Start,267,Molde FK,687,4-2,none,none,RegularlyTerminated,,,,True,1
+2307956,1996-04-30T22:00:00+00:00,True,NO1,,4,Molde FK,687,Skeid Oslo,6469,0-1,none,none,RegularlyTerminated,,,,True,1
+2307962,1996-05-04T22:00:00+00:00,True,NO1,,5,Strømsgodset IF,2817,Molde FK,687,1-3,none,none,RegularlyTerminated,,,,True,1
+2307969,1996-05-08T22:00:00+00:00,True,NO1,,6,Molde FK,687,Kongsvinger IL,421,2-0,none,none,RegularlyTerminated,,,,True,1
+2307977,1996-05-11T22:00:00+00:00,True,NO1,,7,FK Bodø/Glimt,501,Molde FK,687,1-3,none,none,RegularlyTerminated,,,,True,1
+2307982,1996-05-15T22:00:00+00:00,True,NO1,,8,Molde FK,687,Lillestrøm SK,353,0-0,none,none,RegularlyTerminated,,,,True,1
+2307993,1996-05-18T22:00:00+00:00,True,NO1,,9,Molde FK,687,Tromsø IL,1293,3-0,none,none,RegularlyTerminated,,,,True,1
+2307997,1996-05-26T22:00:00+00:00,True,NO1,,10,Stabæk Fotball,1274,Molde FK,687,3-3,none,none,RegularlyTerminated,,,,True,1
+2308007,1996-06-04T22:00:00+00:00,True,NO1,,11,Molde FK,687,Vålerenga Fotball Elite,76,2-0,none,none,RegularlyTerminated,,,,True,1
+2308011,1996-06-08T22:00:00+00:00,True,NO1,,12,SK Brann,1100,Molde FK,687,4-0,none,none,RegularlyTerminated,,,,True,1
+5086520,1996-06-12T12:00:00+00:00,False,NOPO,Second Round,2,Molde FK,687,Orkanger IF,111775,5-0,none,none,RegularlyTerminated,,,,True,1
+5048190,1996-06-27T12:00:00+00:00,False,NOPO,Third Round,3,Byåsen TF,27688,Molde FK,687,1-2,none,none,RegularlyTerminated,,,,True,1
+2308027,1996-06-29T22:00:00+00:00,True,NO1,,14,Molde FK,687,Rosenborg BK,195,0-3,none,none,RegularlyTerminated,,,,True,1
+2308020,1996-07-06T22:00:00+00:00,True,NO1,,13,Molde FK,687,Viking FK,239,3-0,none,none,RegularlyTerminated,,,,True,1
+2308034,1996-07-13T22:00:00+00:00,True,NO1,,15,Moss FK,2961,Molde FK,687,1-1,none,none,RegularlyTerminated,,,,True,1
+5048039,1996-07-17T12:00:00+00:00,False,NOPO,Fourth Round,4,Molde FK,687,Kongsvinger IL,421,0-3,none,none,RegularlyTerminated,,,,True,1
+2308043,1996-07-20T22:00:00+00:00,True,NO1,,16,Molde FK,687,IK Start,267,5-1,none,none,RegularlyTerminated,,,,True,1
+1113053,1996-08-24T22:00:00+00:00,True,GB1,,3,Manchester United,985,Blackburn Rovers,164,2-2,none,none,RegularlyTerminated,,,,True,1
+1113061,1996-09-03T22:00:00+00:00,True,GB1,,4,Derby County,22,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1113066,1996-09-07T14:00:00+00:00,True,GB1,,5,Leeds United,399,Manchester United,985,0-4,none,none,RegularlyTerminated,,,,True,1
+990508,1996-09-11T18:30:00+00:00,True,CL,Group C,1,Juventus FC,506,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+1113078,1996-09-13T22:00:00+00:00,True,GB1,,6,Manchester United,985,Nottingham Forest,703,4-1,none,none,RegularlyTerminated,,,,True,1
+1113085,1996-09-20T22:00:00+00:00,True,GB1,,7,Aston Villa,405,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+990509,1996-09-25T18:30:00+00:00,True,CL,Group C,2,Manchester United,985,Rapid Vienna,170,2-0,none,none,RegularlyTerminated,,,,True,1
+1113102,1996-09-28T22:00:00+00:00,True,GB1,,8,Manchester United,985,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+1113110,1996-10-11T22:00:00+00:00,True,GB1,,9,Manchester United,985,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+990512,1996-10-16T18:30:00+00:00,True,CL,Group C,3,Fenerbahce,36,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1113123,1996-10-20T15:00:00+00:00,True,GB1,,10,Newcastle United,762,Manchester United,985,5-0,none,none,RegularlyTerminated,,,,True,1
+1113130,1996-10-25T22:00:00+00:00,True,GB1,,11,Southampton FC,180,Manchester United,985,6-3,none,none,RegularlyTerminated,,,,True,1
+990514,1996-10-30T19:30:00+00:00,True,CL,Group C,4,Manchester United,985,Fenerbahce,36,0-1,none,none,RegularlyTerminated,,,,True,1
+1113138,1996-11-01T23:00:00+00:00,True,GB1,,12,Manchester United,985,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,,True,1
+1113149,1996-11-15T23:00:00+00:00,True,GB1,,13,Manchester United,985,Arsenal FC,11,1-0,none,none,RegularlyTerminated,,,,True,1
+990516,1996-11-20T19:30:00+00:00,True,CL,Group C,5,Manchester United,985,Juventus FC,506,0-1,none,none,RegularlyTerminated,,,,True,1
+1113169,1996-11-29T23:00:00+00:00,True,GB1,,15,Manchester United,985,Leicester City,1003,3-1,none,none,RegularlyTerminated,,,,True,1
+990517,1996-12-04T19:30:00+00:00,True,CL,Group C,6,Rapid Vienna,170,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1113183,1996-12-07T23:00:00+00:00,True,GB1,,16,West Ham United,379,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+1113194,1996-12-17T23:00:00+00:00,True,GB1,,17,Sheffield Wednesday,1035,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1113198,1996-12-20T23:00:00+00:00,True,GB1,,18,Manchester United,985,Sunderland AFC,289,5-0,none,none,RegularlyTerminated,,,,True,1
+1113210,1996-12-25T23:00:00+00:00,True,GB1,,19,Nottingham Forest,703,Manchester United,985,0-4,none,none,RegularlyTerminated,,,,True,1
+1113231,1996-12-27T23:00:00+00:00,True,GB1,,21,Manchester United,985,Leeds United,399,1-0,none,none,RegularlyTerminated,,,,True,1
+1113239,1996-12-31T23:00:00+00:00,True,GB1,,22,Manchester United,985,Aston Villa,405,0-0,none,none,RegularlyTerminated,,,,True,1
+2301479,1997-01-05T13:00:00+00:00,False,FAC,Third Round,5,Manchester United,985,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+1113254,1997-01-11T23:00:00+00:00,True,GB1,,23,Tottenham Hotspur,148,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+1113256,1997-01-17T23:00:00+00:00,True,GB1,,24,Coventry City,990,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+2301480,1997-01-24T23:00:00+00:00,True,FAC,Fourth Round,7,Manchester United,985,Wimbledon FC (- 2004),114309,1-1,none,none,RegularlyTerminated,,,,True,1
+1113223,1997-01-28T23:00:00+00:00,True,GB1,,20,Manchester United,985,Wimbledon FC (- 2004),114309,2-1,none,none,RegularlyTerminated,,,,True,1
+1113270,1997-01-31T23:00:00+00:00,True,GB1,,25,Manchester United,985,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2301481,1997-02-04T13:00:00+00:00,False,FAC,4th round deciders,8,Wimbledon FC (- 2004),114309,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+1113336,1997-02-18T23:00:00+00:00,True,GB1,,32,Arsenal FC,11,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+1113285,1997-02-21T23:00:00+00:00,True,GB1,,27,Chelsea FC,631,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+993965,1997-03-05T19:30:00+00:00,True,CL,Quarter-Finals 1st Leg,7,Manchester United,985,FC Porto,720,4-0,none,none,RegularlyTerminated,2nd,993961,0-0,True,1
+1113387,1997-03-07T23:00:00+00:00,True,GB1,,37,Sunderland AFC,289,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+1113309,1997-03-14T23:00:00+00:00,True,GB1,,29,Manchester United,985,Sheffield Wednesday,1035,2-0,none,none,RegularlyTerminated,,,,True,1
+993961,1997-03-19T19:30:00+00:00,True,CL,Quarter-Finals 2nd Leg,8,FC Porto,720,Manchester United,985,0-0,none,none,RegularlyTerminated,1st,993965,4-0,True,1
+1113318,1997-03-21T23:00:00+00:00,True,GB1,,30,Everton FC,29,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1113325,1997-04-04T22:00:00+00:00,True,GB1,,31,Manchester United,985,Derby County,22,2-3,none,none,RegularlyTerminated,,,,True,1
+990545,1997-04-09T18:30:00+00:00,True,CL,Semi-Finals 1st Leg,9,Borussia Dortmund,16,Manchester United,985,1-0,none,none,RegularlyTerminated,2nd,990546,0-1,True,1
+1113348,1997-04-12T14:00:00+00:00,True,GB1,,33,Blackburn Rovers,164,Manchester United,985,2-3,none,none,RegularlyTerminated,,,,True,1
+990546,1997-04-23T18:30:00+00:00,True,CL,Semi-Finals 2nd Leg,10,Manchester United,985,Borussia Dortmund,16,0-1,none,none,RegularlyTerminated,1st,990545,1-0,True,1
+1113378,1997-05-02T22:00:00+00:00,True,GB1,,36,Leicester City,1003,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+1113283,1997-05-04T22:00:00+00:00,True,GB1,,26,Manchester United,985,Middlesbrough FC,641,3-3,none,none,RegularlyTerminated,,,,True,1
+1113374,1997-05-07T22:00:00+00:00,True,GB1,,35,Manchester United,985,Newcastle United,762,0-0,none,none,RegularlyTerminated,,,,True,1
+1113400,1997-05-10T22:00:00+00:00,True,GB1,,38,Manchester United,985,West Ham United,379,2-0,none,none,RegularlyTerminated,,,,True,1
+941369,1997-09-19T22:00:00+00:00,True,GB1,,7,Bolton Wanderers,355,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+941380,1997-09-23T22:00:00+00:00,True,GB1,,8,Manchester United,985,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,,True,1
+941392,1997-09-26T22:00:00+00:00,True,GB1,,9,Leeds United,399,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+1069362,1997-10-01T18:45:00+00:00,True,CL,Group B,2,Manchester United,985,Juventus FC,506,3-2,none,none,RegularlyTerminated,,,,True,1
+941410,1997-10-17T22:00:00+00:00,True,GB1,,11,Derby County,22,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+1069370,1997-10-22T18:45:00+00:00,True,CL,Group B,3,Manchester United,985,Feyenoord Rotterdam,234,2-1,none,none,RegularlyTerminated,,,,True,1
+941419,1997-10-24T22:00:00+00:00,True,GB1,,12,Manchester United,985,Barnsley FC,349,7-0,none,none,RegularlyTerminated,,,,True,1
+941425,1997-10-31T23:00:00+00:00,True,GB1,,13,Manchester United,985,Sheffield Wednesday,1035,6-1,none,none,RegularlyTerminated,,,,True,1
+1069379,1997-11-04T23:00:00+00:00,True,CL,Group B,4,Feyenoord Rotterdam,234,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+941442,1997-11-08T23:00:00+00:00,True,GB1,,14,Arsenal FC,11,Manchester United,985,3-2,none,none,RegularlyTerminated,,,,True,1
+1069738,1997-11-27T19:45:00+00:00,True,CL,Group B,5,Manchester United,985,1.FC Kosice (1951 - 2004),17629,3-0,none,none,RegularlyTerminated,,,,True,1
+941463,1997-11-29T23:00:00+00:00,True,GB1,,16,Manchester United,985,Blackburn Rovers,164,4-0,none,none,RegularlyTerminated,,,,True,1
+1069398,1997-12-10T19:45:00+00:00,True,CL,Group B,6,Juventus FC,506,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+941484,1997-12-14T23:00:00+00:00,True,GB1,,18,Manchester United,985,Aston Villa,405,1-0,none,none,RegularlyTerminated,,,,True,1
+941493,1997-12-20T23:00:00+00:00,True,GB1,,19,Newcastle United,762,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+941496,1997-12-25T23:00:00+00:00,True,GB1,,20,Manchester United,985,Everton FC,29,2-0,none,none,RegularlyTerminated,,,,True,1
+942109,1997-12-27T23:00:00+00:00,True,GB1,,21,Coventry City,990,Manchester United,985,3-2,none,none,RegularlyTerminated,,,,True,1
+2301473,1998-01-03T23:00:00+00:00,True,FAC,Third Round,5,Chelsea FC,631,Manchester United,985,3-5,none,none,RegularlyTerminated,,,,True,1
+942114,1998-01-09T23:00:00+00:00,True,GB1,,22,Manchester United,985,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+942132,1998-01-18T23:00:00+00:00,True,GB1,,23,Southampton FC,180,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+2301474,1998-01-23T23:00:00+00:00,True,FAC,Fourth Round,7,Manchester United,985,Walsall FC,899,5-1,none,none,RegularlyTerminated,,,,True,1
+942135,1998-01-30T23:00:00+00:00,True,GB1,,24,Manchester United,985,Leicester City,1003,0-1,none,none,RegularlyTerminated,,,,True,1
+942146,1998-02-06T23:00:00+00:00,True,GB1,,25,Manchester United,985,Bolton Wanderers,355,1-1,none,none,RegularlyTerminated,,,,True,1
+1069414,1998-03-03T23:00:00+00:00,True,CL,Quarter-Finals 1st Leg,7,AS Monaco,162,Manchester United,985,0-0,none,none,RegularlyTerminated,2nd,1069416,1-1,True,1
+942187,1998-03-06T23:00:00+00:00,True,GB1,,29,Sheffield Wednesday,1035,Manchester United,985,2-0,none,none,RegularlyTerminated,,,,True,1
+942160,1998-03-10T23:00:00+00:00,True,GB1,,26,West Ham United,379,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+942198,1998-03-14T11:15:00+00:00,True,GB1,,30,Manchester United,985,Arsenal FC,11,0-1,none,none,RegularlyTerminated,,,,True,1
+1069416,1998-03-17T23:00:00+00:00,True,CL,Quarter-Finals 2nd Leg,8,Manchester United,985,AS Monaco,162,1-1,none,none,RegularlyTerminated,1st,1069414,0-0,True,1
+942206,1998-03-27T23:00:00+00:00,True,GB1,,31,Manchester United,985,Wimbledon FC (- 2004),114309,2-0,none,none,RegularlyTerminated,,,,True,1
+942226,1998-04-05T22:00:00+00:00,True,GB1,,32,Blackburn Rovers,164,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+942248,1998-04-17T22:00:00+00:00,True,GB1,,35,Manchester United,985,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,,True,1
+2802609,1998-08-09T12:00:00+00:00,True,GBCS,Final,1,Arsenal FC,11,Manchester United,985,3-0,none,none,RegularlyTerminated,,,,True,1
+1160681,1998-08-12T18:45:00+00:00,True,CLQ,Second Round 1st leg,3,Manchester United,985,LKS Lodz,256,2-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1160682,0-0,True,1
+1160682,1998-08-26T19:05:00+00:00,True,CLQ,Second Round 2nd leg,4,LKS Lodz,256,Manchester United,985,0-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1160681,2-0,True,1
+1149629,1998-09-07T22:00:00+00:00,True,GB1,,4,Manchester United,985,Charlton Athletic,358,4-1,none,none,RegularlyTerminated,,,,True,1
+1149644,1998-09-11T22:00:00+00:00,True,GB1,,5,Manchester United,985,Coventry City,990,2-0,none,none,RegularlyTerminated,,,,True,1
+984714,1998-09-16T18:45:00+00:00,True,CL,Group D,1,Manchester United,985,FC Barcelona,131,3-3,none,none,RegularlyTerminated,,,,True,1
+1149659,1998-09-23T22:00:00+00:00,True,GB1,,7,Manchester United,985,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+984866,1998-10-21T18:45:00+00:00,True,CL,Group D,3,Bröndby IF,206,Manchester United,985,2-6,none,none,RegularlyTerminated,,,,True,1
+3240453,1998-10-27T23:00:00+00:00,True,CGB,Third Round,5,Manchester United,985,Bury FC,2413,2-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+984874,1998-11-04T19:45:00+00:00,True,CL,Group D,4,Manchester United,985,Bröndby IF,206,5-0,none,none,RegularlyTerminated,,,,True,1
+1149715,1998-11-07T23:00:00+00:00,True,GB1,,12,Manchester United,985,Newcastle United,762,0-0,none,none,RegularlyTerminated,,,,True,1
+3139355,1998-11-10T23:00:00+00:00,True,CGB,Round of 16,6,Manchester United,985,Nottingham Forest,703,2-1,none,none,RegularlyTerminated,,,,True,1
+1149723,1998-11-13T23:00:00+00:00,True,GB1,,13,Manchester United,985,Blackburn Rovers,164,3-2,none,none,RegularlyTerminated,,,,True,1
+1149734,1998-11-20T23:00:00+00:00,True,GB1,,14,Sheffield Wednesday,1035,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+1149747,1998-11-28T23:00:00+00:00,True,GB1,,15,Manchester United,985,Leeds United,399,3-2,none,none,RegularlyTerminated,,,,True,1
+3139345,1998-12-01T23:00:00+00:00,True,CGB,Quarter-Finals,7,Tottenham Hotspur,148,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+1149765,1998-12-11T23:00:00+00:00,True,GB1,,17,Tottenham Hotspur,148,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+1149772,1998-12-18T23:00:00+00:00,True,GB1,,18,Manchester United,985,Middlesbrough FC,641,2-3,none,none,RegularlyTerminated,,,,True,1
+1149783,1998-12-25T23:00:00+00:00,True,GB1,,19,Manchester United,985,Nottingham Forest,703,3-0,none,none,RegularlyTerminated,,,,True,1
+2301416,1999-01-03T14:00:00+00:00,True,FAC,Third Round,5,Manchester United,985,Middlesbrough FC,641,3-1,none,none,RegularlyTerminated,,,,True,1
+1149808,1999-01-09T23:00:00+00:00,True,GB1,,21,Manchester United,985,West Ham United,379,4-1,none,none,RegularlyTerminated,,,,True,1
+2301415,1999-01-23T23:00:00+00:00,True,FAC,Fourth Round,7,Manchester United,985,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+1149828,1999-01-30T23:00:00+00:00,True,GB1,,23,Charlton Athletic,358,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+1149909,1999-02-02T23:00:00+00:00,True,GB1,,32,Manchester United,985,Derby County,22,1-0,none,none,RegularlyTerminated,,,,True,1
+1149835,1999-02-05T23:00:00+00:00,True,GB1,,24,Nottingham Forest,703,Manchester United,985,1-8,none,none,RegularlyTerminated,,,,True,1
+2301414,1999-02-14T15:00:00+00:00,True,FAC,Round of 16,9,Manchester United,985,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+1149852,1999-02-19T23:00:00+00:00,True,GB1,,26,Coventry City,990,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+1149860,1999-02-26T23:00:00+00:00,True,GB1,,27,Manchester United,985,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2301412,1999-03-07T14:00:00+00:00,True,FAC,Quarter-Finals,11,Manchester United,985,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,,True,1
+2301413,1999-03-10T19:45:00+00:00,True,FAC,Quarter-Finals Deciders,12,Chelsea FC,631,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1149896,1999-03-20T23:00:00+00:00,True,GB1,,30,Manchester United,985,Everton FC,29,3-1,none,none,RegularlyTerminated,,,,True,1
+1149906,1999-04-02T22:00:00+00:00,True,GB1,,31,Wimbledon FC (- 2004),114309,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+2301410,1999-04-11T11:30:00+00:00,True,FAC,Semi-Finals,13,Manchester United,985,Arsenal FC,11,0-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2301411,1999-04-13T22:00:00+00:00,True,FAC,Semi-Finals Deciders,14,Arsenal FC,11,Manchester United,985,1-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+1149933,1999-04-16T22:00:00+00:00,True,GB1,,34,Manchester United,985,Sheffield Wednesday,1035,3-0,none,none,RegularlyTerminated,,,,True,1
+2301417,1999-05-22T12:00:00+00:00,False,FAC,Final,15,Manchester United,985,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,,True,1
+983044,1999-05-26T18:45:00+00:00,True,CL,Final,11,Manchester United,985,FC Bayern Munich,27,2-1,none,none,RegularlyTerminated,,,,True,1
+2802608,1999-08-01T14:00:00+00:00,True,GBCS,Final,1,Arsenal FC,11,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+1043697,1999-08-07T22:00:00+00:00,True,GB1,,1,Everton FC,29,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1055076,1999-08-10T22:00:00+00:00,True,GB1,,2,Manchester United,985,Sheffield Wednesday,1035,4-0,none,none,RegularlyTerminated,,,,True,1
+1055104,1999-08-24T22:00:00+00:00,True,GB1,,5,Coventry City,990,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+986537,1999-08-27T18:45:00+00:00,True,USC,Final,1,Manchester United,985,SS Lazio,398,0-1,none,none,RegularlyTerminated,,,,True,1
+1055200,1999-09-17T22:00:00+00:00,True,GB1,,8,Manchester United,985,Wimbledon FC (- 2004),114309,1-1,none,none,RegularlyTerminated,,,,True,1
+985608,1999-09-22T18:45:00+00:00,True,CL,Group D,2,SK Sturm Graz,122,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+1113807,1999-09-24T22:00:00+00:00,True,GB1,,9,Manchester United,985,Southampton FC,180,3-3,none,none,RegularlyTerminated,,,,True,1
+985616,1999-09-29T18:45:00+00:00,True,CL,Group D,3,Manchester United,985,Olympique Marseille,244,2-1,none,none,RegularlyTerminated,,,,True,1
+1113820,1999-10-02T22:00:00+00:00,True,GB1,,10,Chelsea FC,631,Manchester United,985,5-0,none,none,RegularlyTerminated,,,,True,1
+3052431,1999-10-12T22:00:00+00:00,True,CGB,Third Round,5,Aston Villa,405,Manchester United,985,3-0,none,none,RegularlyTerminated,,,,True,1
+1113828,1999-10-15T22:00:00+00:00,True,GB1,,11,Manchester United,985,Watford FC,1010,4-1,none,none,RegularlyTerminated,,,,True,1
+985964,1999-10-19T18:45:00+00:00,True,CL,Group D,4,Olympique Marseille,244,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+1113837,1999-10-22T22:00:00+00:00,True,GB1,,12,Tottenham Hotspur,148,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+985972,1999-10-27T18:45:00+00:00,True,CL,Group D,5,GNK Dinamo Zagreb,419,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+1113846,1999-10-29T22:00:00+00:00,True,GB1,,13,Manchester United,985,Aston Villa,405,3-0,none,none,RegularlyTerminated,,,,True,1
+985980,1999-11-02T19:45:00+00:00,True,CL,Group D,6,Manchester United,985,SK Sturm Graz,122,2-1,none,none,RegularlyTerminated,,,,True,1
+1113853,1999-11-05T23:00:00+00:00,True,GB1,,14,Manchester United,985,Leicester City,1003,2-0,none,none,RegularlyTerminated,,,,True,1
+1113862,1999-11-19T23:00:00+00:00,True,GB1,,15,Derby County,22,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+984680,1999-11-23T19:45:00+00:00,True,CL,Group 2,7,ACF Fiorentina,430,Manchester United,985,2-0,none,none,RegularlyTerminated,,,,True,1
+1169663,1999-11-30T13:00:00+00:00,False,WEPO,Final,1,Manchester United,985,Sociedade Esportiva Palmeiras,1023,1-0,none,none,RegularlyTerminated,,,,True,1
+1113885,1999-12-03T23:00:00+00:00,True,GB1,,17,Manchester United,985,Everton FC,29,5-1,none,none,RegularlyTerminated,,,,True,1
+984920,1999-12-08T19:45:00+00:00,True,CL,Group 2,8,Manchester United,985,Valencia CF,1049,3-0,none,none,RegularlyTerminated,,,,True,1
+1113906,1999-12-25T23:00:00+00:00,True,GB1,,19,Manchester United,985,Bradford City,1027,4-0,none,none,RegularlyTerminated,,,,True,1
+1113916,1999-12-27T23:00:00+00:00,True,GB1,,20,Sunderland AFC,289,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+2301385,2000-01-06T17:15:00+00:00,True,KLUB,Group B,1,Manchester United,985,Club Necaxa,1146,1-1,none,none,RegularlyTerminated,,,,True,1
+2301387,2000-01-08T17:15:00+00:00,True,KLUB,Group B,2,Manchester United,985,Clube de Regatas Vasco da Gama,978,1-3,none,none,RegularlyTerminated,,,,True,1
+2301393,2000-01-11T17:15:00+00:00,True,KLUB,Group B,3,Manchester United,985,South Melbourne FC,6981,2-0,none,none,RegularlyTerminated,,,,True,1
+1113931,2000-01-28T23:00:00+00:00,True,GB1,,21,Manchester United,985,Middlesbrough FC,641,1-0,none,none,RegularlyTerminated,,,,True,1
+1113957,2000-02-04T23:00:00+00:00,True,GB1,,24,Manchester United,985,Coventry City,990,3-2,none,none,RegularlyTerminated,,,,True,1
+1113966,2000-02-11T23:00:00+00:00,True,GB1,,25,Newcastle United,762,Manchester United,985,3-0,none,none,RegularlyTerminated,,,,True,1
+1113980,2000-02-25T23:00:00+00:00,True,GB1,,26,Wimbledon FC (- 2004),114309,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+984935,2000-03-01T19:45:00+00:00,True,CL,Group 2,9,Manchester United,985,FC Girondins Bordeaux,40,2-0,none,none,RegularlyTerminated,,,,True,1
+1113984,2000-03-04T11:30:00+00:00,True,GB1,,27,Manchester United,985,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+984941,2000-03-07T19:45:00+00:00,True,CL,Group 2,10,FC Girondins Bordeaux,40,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+1113995,2000-03-10T23:00:00+00:00,True,GB1,,28,Manchester United,985,Derby County,22,3-1,none,none,RegularlyTerminated,,,,True,1
+984953,2000-03-21T19:45:00+00:00,True,CL,Group 2,12,Valencia CF,1049,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+1114013,2000-03-25T15:00:00+00:00,True,GB1,,30,Bradford City,1027,Manchester United,985,0-4,none,none,RegularlyTerminated,,,,True,1
+1114024,2000-04-01T14:00:00+00:00,True,GB1,,31,Manchester United,985,West Ham United,379,7-1,none,none,RegularlyTerminated,,,,True,1
+984686,2000-04-04T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,13,Real Madrid,418,Manchester United,985,0-0,none,none,RegularlyTerminated,2nd,984690,2-3,True,1
+1114045,2000-04-15T14:00:00+00:00,True,GB1,,33,Manchester United,985,Sunderland AFC,289,4-0,none,none,RegularlyTerminated,,,,True,1
+984690,2000-04-19T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,14,Manchester United,985,Real Madrid,418,2-3,none,none,RegularlyTerminated,1st,984686,0-0,True,1
+1114056,2000-04-22T14:00:00+00:00,True,GB1,,34,Southampton FC,180,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+1114066,2000-04-24T11:00:00+00:00,True,GB1,,35,Manchester United,985,Chelsea FC,631,3-2,none,none,RegularlyTerminated,,,,True,1
+1114072,2000-04-29T10:30:00+00:00,True,GB1,,36,Watford FC,1010,Manchester United,985,2-3,none,none,RegularlyTerminated,,,,True,1
+1114082,2000-05-06T10:30:00+00:00,True,GB1,,37,Manchester United,985,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+1114092,2000-05-14T15:00:00+00:00,True,GB1,,38,Aston Villa,405,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+2319846,2000-08-13T13:00:00+00:00,True,GBCS,Final,1,Chelsea FC,631,Manchester United,985,2-0,none,none,RegularlyTerminated,,,,True,1
+1041981,2000-08-20T15:00:00+00:00,True,GB1,,1,Manchester United,985,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,,True,1
+1041984,2000-08-22T18:45:00+00:00,True,GB1,,2,Ipswich Town,677,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1042005,2000-09-05T19:00:00+00:00,True,GB1,,4,Manchester United,985,Bradford City,1027,6-0,none,none,RegularlyTerminated,,,,True,1
+1042015,2000-09-09T14:00:00+00:00,True,GB1,,5,Manchester United,985,Sunderland AFC,289,3-0,none,none,RegularlyTerminated,,,,True,1
+990063,2000-09-13T18:45:00+00:00,True,CL,Group G,1,Manchester United,985,RSC Anderlecht,58,5-1,none,none,RegularlyTerminated,,,,True,1
+1042026,2000-09-16T14:00:00+00:00,True,GB1,,6,Everton FC,29,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+990089,2000-09-18T22:00:00+00:00,True,CL,Group G,2,Dynamo Kyiv,338,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+1042059,2000-09-23T10:30:00+00:00,True,GB1,,7,Manchester United,985,Chelsea FC,631,3-3,none,none,RegularlyTerminated,,,,True,1
+990111,2000-09-26T18:45:00+00:00,True,CL,Group G,3,PSV Eindhoven,383,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+1042077,2000-10-01T15:00:00+00:00,True,GB1,,8,Arsenal FC,11,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+1042082,2000-10-14T14:00:00+00:00,True,GB1,,9,Leicester City,1003,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+1042090,2000-10-21T10:30:00+00:00,True,GB1,,10,Manchester United,985,Leeds United,399,3-0,none,none,RegularlyTerminated,,,,True,1
+990139,2000-10-24T18:45:00+00:00,True,CL,Group G,5,RSC Anderlecht,58,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+1042105,2000-10-28T14:00:00+00:00,True,GB1,,11,Manchester United,985,Southampton FC,180,5-0,none,none,RegularlyTerminated,,,,True,1
+3051611,2000-10-30T23:00:00+00:00,True,CGB,Third Round,5,Watford FC,1010,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+1042117,2000-11-04T15:00:00+00:00,True,GB1,,12,Coventry City,990,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+1042125,2000-11-11T15:00:00+00:00,True,GB1,,13,Manchester United,985,Middlesbrough FC,641,2-1,none,none,RegularlyTerminated,,,,True,1
+1042174,2000-11-25T15:00:00+00:00,True,GB1,,15,Derby County,22,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+3051602,2000-11-27T23:00:00+00:00,True,CGB,Round of 16,6,Sunderland AFC,289,Manchester United,985,2-1,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+1042188,2000-12-02T15:00:00+00:00,True,GB1,,16,Manchester United,985,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+990181,2000-12-06T19:45:00+00:00,True,CL,Group 1,8,SK Sturm Graz,122,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1042194,2000-12-09T15:00:00+00:00,True,GB1,,17,Charlton Athletic,358,Manchester United,985,3-3,none,none,RegularlyTerminated,,,,True,1
+1042210,2000-12-17T12:00:00+00:00,True,GB1,,18,Manchester United,985,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+1042214,2000-12-23T15:00:00+00:00,True,GB1,,19,Manchester United,985,Ipswich Town,677,2-0,none,none,RegularlyTerminated,,,,True,1
+1042224,2000-12-26T13:00:00+00:00,True,GB1,,20,Aston Villa,405,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+1042235,2000-12-30T15:00:00+00:00,True,GB1,,21,Newcastle United,762,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1042249,2001-01-01T20:00:00+00:00,True,GB1,,22,Manchester United,985,West Ham United,379,3-1,none,none,RegularlyTerminated,,,,True,1
+2301380,2001-01-07T13:00:00+00:00,True,FAC,Third Round,5,Fulham FC,931,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+1042253,2001-01-13T15:00:00+00:00,True,GB1,,23,Bradford City,1027,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+1042267,2001-01-20T15:00:00+00:00,True,GB1,,24,Manchester United,985,Aston Villa,405,2-0,none,none,RegularlyTerminated,,,,True,1
+2301382,2001-01-27T23:00:00+00:00,True,FAC,Fourth Round,7,Manchester United,985,West Ham United,379,0-1,none,none,RegularlyTerminated,,,,True,1
+1042274,2001-01-31T19:45:00+00:00,True,GB1,,25,Sunderland AFC,289,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+1043197,2001-02-10T15:00:00+00:00,True,GB1,,27,Chelsea FC,631,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+990196,2001-02-14T19:45:00+00:00,True,CL,Group 1,9,Valencia CF,1049,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+990204,2001-02-20T19:45:00+00:00,True,CL,Group 1,10,Manchester United,985,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,,True,1
+1043213,2001-02-25T13:00:00+00:00,True,GB1,,28,Manchester United,985,Arsenal FC,11,6-1,none,none,RegularlyTerminated,,,,True,1
+1043215,2001-03-03T15:00:00+00:00,True,GB1,,29,Leeds United,399,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+990212,2001-03-07T19:45:00+00:00,True,CL,Group 1,11,Panathinaikos,265,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+990220,2001-03-13T19:45:00+00:00,True,CL,Group 1,12,Manchester United,985,SK Sturm Graz,122,3-0,none,none,RegularlyTerminated,,,,True,1
+1043226,2001-03-17T15:00:00+00:00,True,GB1,,30,Manchester United,985,Leicester City,1003,2-0,none,none,RegularlyTerminated,,,,True,1
+990228,2001-04-03T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,13,Manchester United,985,FC Bayern Munich,27,0-1,none,none,RegularlyTerminated,2nd,990232,2-1,True,1
+1043251,2001-04-10T19:00:00+00:00,True,GB1,,32,Manchester United,985,Charlton Athletic,358,2-1,none,none,RegularlyTerminated,,,,True,1
+1043255,2001-04-14T11:00:00+00:00,True,GB1,,33,Manchester United,985,Coventry City,990,4-2,none,none,RegularlyTerminated,,,,True,1
+990232,2001-04-18T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,14,FC Bayern Munich,27,Manchester United,985,2-1,none,none,RegularlyTerminated,1st,990228,0-1,True,1
+1043273,2001-04-21T11:00:00+00:00,True,GB1,,35,Manchester United,985,Manchester City,281,1-1,none,none,RegularlyTerminated,,,,True,1
+1043285,2001-04-28T14:00:00+00:00,True,GB1,,36,Middlesbrough FC,641,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1000774,2001-08-26T13:00:00+00:00,True,GB1,,3,Aston Villa,405,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1023477,2001-09-18T18:45:00+00:00,True,CL,Group G,2,Manchester United,985,LOSC Lille,1082,1-0,none,none,RegularlyTerminated,,,,True,1
+1000812,2001-09-22T14:00:00+00:00,True,GB1,,7,Manchester United,985,Ipswich Town,677,4-0,none,none,RegularlyTerminated,,,,True,1
+1023493,2001-09-25T18:45:00+00:00,True,CL,Group G,3,Deportivo A Coruña,897,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+1000818,2001-09-29T14:00:00+00:00,True,GB1,,8,Tottenham Hotspur,148,Manchester United,985,3-5,none,none,RegularlyTerminated,,,,True,1
+1023469,2001-10-10T18:45:00+00:00,True,CL,Group G,1,Olympiacos Piraeus,683,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1001399,2001-10-13T14:00:00+00:00,True,GB1,,9,Sunderland AFC,289,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+1023517,2001-10-17T18:45:00+00:00,True,CL,Group G,4,Manchester United,985,Deportivo A Coruña,897,2-3,none,none,RegularlyTerminated,,,,True,1
+1001404,2001-10-20T14:00:00+00:00,True,GB1,,10,Manchester United,985,Bolton Wanderers,355,1-2,none,none,RegularlyTerminated,,,,True,1
+1023525,2001-10-23T18:45:00+00:00,True,CL,Group G,5,Manchester United,985,Olympiacos Piraeus,683,3-0,none,none,RegularlyTerminated,,,,True,1
+1001413,2001-10-27T11:00:00+00:00,True,GB1,,11,Manchester United,985,Leeds United,399,1-1,none,none,RegularlyTerminated,,,,True,1
+1023549,2001-10-31T19:45:00+00:00,True,CL,Group G,6,LOSC Lille,1082,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1001429,2001-11-04T11:30:00+00:00,True,GB1,,12,Liverpool FC,31,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+1001452,2001-11-25T16:00:00+00:00,True,GB1,,14,Arsenal FC,11,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+1001453,2001-12-01T12:00:00+00:00,True,GB1,,15,Manchester United,985,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,,True,1
+1023567,2001-12-05T19:45:00+00:00,True,CL,Group 1,8,Manchester United,985,Boavista FC,2503,3-0,none,none,RegularlyTerminated,,,,True,1
+1001464,2001-12-08T15:00:00+00:00,True,GB1,,16,Manchester United,985,West Ham United,379,0-1,none,none,RegularlyTerminated,,,,True,1
+1000804,2001-12-12T20:00:00+00:00,True,GB1,,6,Manchester United,985,Derby County,22,5-0,none,none,RegularlyTerminated,,,,True,1
+1001477,2001-12-15T15:00:00+00:00,True,GB1,,17,Middlesbrough FC,641,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+1021175,2001-12-22T15:00:00+00:00,True,GB1,,18,Manchester United,985,Southampton FC,180,6-1,none,none,RegularlyTerminated,,,,True,1
+1021191,2001-12-26T15:00:00+00:00,True,GB1,,19,Everton FC,29,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1021211,2002-01-02T20:00:00+00:00,True,GB1,,21,Manchester United,985,Newcastle United,762,3-1,none,none,RegularlyTerminated,,,,True,1
+2301378,2002-01-05T23:00:00+00:00,True,FAC,Third Round,5,Aston Villa,405,Manchester United,985,2-3,none,none,RegularlyTerminated,,,,True,1
+1021653,2002-01-13T14:00:00+00:00,True,GB1,,22,Southampton FC,180,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+1021661,2002-01-19T15:00:00+00:00,True,GB1,,23,Manchester United,985,Blackburn Rovers,164,2-1,none,none,RegularlyTerminated,,,,True,1
+1023322,2002-01-22T20:00:00+00:00,True,GB1,,33,Manchester United,985,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+2301379,2002-01-25T23:00:00+00:00,True,FAC,Fourth Round,7,Middlesbrough FC,641,Manchester United,985,2-0,none,none,RegularlyTerminated,,,,True,1
+1021668,2002-01-29T20:00:00+00:00,True,GB1,,24,Bolton Wanderers,355,Manchester United,985,0-4,none,none,RegularlyTerminated,,,,True,1
+1021682,2002-02-02T15:00:00+00:00,True,GB1,,25,Manchester United,985,Sunderland AFC,289,4-1,none,none,RegularlyTerminated,,,,True,1
+1021694,2002-02-10T14:00:00+00:00,True,GB1,,26,Charlton Athletic,358,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+1023578,2002-02-20T19:45:00+00:00,True,CL,Group 1,9,FC Nantes,995,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1021696,2002-02-23T12:00:00+00:00,True,GB1,,27,Manchester United,985,Aston Villa,405,1-0,none,none,RegularlyTerminated,,,,True,1
+1023580,2002-02-26T19:45:00+00:00,True,CL,Group 1,10,Manchester United,985,FC Nantes,995,5-1,none,none,RegularlyTerminated,,,,True,1
+1021715,2002-03-03T16:00:00+00:00,True,GB1,,28,Derby County,22,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+1023591,2002-03-13T19:45:00+00:00,True,CL,Group 1,11,Manchester United,985,FC Bayern Munich,27,0-0,none,none,RegularlyTerminated,,,,True,1
+1023294,2002-03-16T15:00:00+00:00,True,GB1,,30,West Ham United,379,Manchester United,985,3-5,none,none,RegularlyTerminated,,,,True,1
+1023596,2002-03-19T19:45:00+00:00,True,CL,Group 1,12,Boavista FC,2503,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+1023312,2002-03-30T12:00:00+00:00,True,GB1,,32,Leeds United,399,Manchester United,985,3-4,none,none,RegularlyTerminated,,,,True,1
+1023603,2002-04-02T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,13,Deportivo A Coruña,897,Manchester United,985,0-2,none,none,RegularlyTerminated,2nd,1023609,3-2,True,1
+1023332,2002-04-06T11:00:00+00:00,True,GB1,,34,Leicester City,1003,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+1023609,2002-04-10T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,14,Manchester United,985,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,1st,1023603,0-2,True,1
+1023356,2002-04-20T11:00:00+00:00,True,GB1,,36,Chelsea FC,631,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+1023612,2002-04-24T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,15,Manchester United,985,Bayer 04 Leverkusen,15,2-2,none,none,RegularlyTerminated,2nd,1023613,1-1,True,1
+1023373,2002-04-27T16:35:00+00:00,True,GB1,,37,Ipswich Town,677,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+1023613,2002-04-30T18:45:00+00:00,True,CL,Semi-Finals 2nd Leg,16,Bayer 04 Leverkusen,15,Manchester United,985,1-1,none,none,RegularlyTerminated,1st,1023612,2-2,True,1
+1023355,2002-05-08T19:00:00+00:00,True,GB1,,35,Manchester United,985,Arsenal FC,11,0-1,none,none,RegularlyTerminated,,,,True,1
+1023384,2002-05-11T14:00:00+00:00,True,GB1,,38,Manchester United,985,Charlton Athletic,358,0-0,none,none,RegularlyTerminated,,,,True,1
+1160228,2002-08-14T18:45:00+00:00,True,CLQ,3rd round 1st leg,5,Zalaegerszegi TE FC,1391,Manchester United,985,1-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1160240,5-0,True,1
+19719,2002-08-17T14:00:00+00:00,True,GB1,,1,Manchester United,985,West Bromwich Albion,984,1-0,none,none,RegularlyTerminated,,,,True,1
+992731,2002-08-23T19:00:00+00:00,True,GB1,,2,Chelsea FC,631,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+1160240,2002-08-27T19:10:00+00:00,True,CLQ,3rd round 2nd leg,6,Manchester United,985,Zalaegerszegi TE FC,1391,5-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1160228,1-0,True,1
+997851,2002-08-31T14:00:00+00:00,True,GB1,,4,Sunderland AFC,289,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+992772,2002-09-03T19:00:00+00:00,True,GB1,,3,Manchester United,985,Middlesbrough FC,641,1-0,none,none,RegularlyTerminated,,,,True,1
+997865,2002-09-11T19:00:00+00:00,True,GB1,,5,Manchester United,985,Bolton Wanderers,355,0-1,none,none,RegularlyTerminated,,,,True,1
+997869,2002-09-14T11:00:00+00:00,True,GB1,,6,Leeds United,399,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+985068,2002-09-18T18:45:00+00:00,True,CL,Group F,1,Manchester United,985,Maccabi Haifa,1064,5-2,none,none,RegularlyTerminated,,,,True,1
+997884,2002-09-21T14:00:00+00:00,True,GB1,,7,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+988681,2002-09-24T18:45:00+00:00,True,CL,Group F,2,Bayer 04 Leverkusen,15,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+997890,2002-09-28T14:00:00+00:00,True,GB1,,8,Charlton Athletic,358,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+988686,2002-10-01T18:45:00+00:00,True,CL,Group F,3,Manchester United,985,Olympiacos Piraeus,683,4-0,none,none,RegularlyTerminated,,,,True,1
+997908,2002-10-07T19:00:00+00:00,True,GB1,,9,Manchester United,985,Everton FC,29,3-0,none,none,RegularlyTerminated,,,,True,1
+997914,2002-10-19T14:00:00+00:00,True,GB1,,10,Fulham FC,931,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+997923,2002-10-26T14:00:00+00:00,True,GB1,,11,Manchester United,985,Aston Villa,405,1-1,none,none,RegularlyTerminated,,,,True,1
+988694,2002-10-29T19:45:00+00:00,True,CL,Group F,5,Maccabi Haifa,1064,Manchester United,985,3-0,none,none,RegularlyTerminated,,,,True,1
+997930,2002-11-02T15:00:00+00:00,True,GB1,,12,Manchester United,985,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2815675,2002-11-04T23:00:00+00:00,True,CGB,Third Round,4,Manchester United,985,Leicester City,1003,2-0,none,none,RegularlyTerminated,,,,True,1
+997939,2002-11-09T12:15:00+00:00,True,GB1,,13,Manchester City,281,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+988697,2002-11-13T19:45:00+00:00,True,CL,Group F,6,Manchester United,985,Bayer 04 Leverkusen,15,2-0,none,none,RegularlyTerminated,,,,True,1
+997958,2002-11-17T16:05:00+00:00,True,GB1,,14,West Ham United,379,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+998018,2002-11-23T12:15:00+00:00,True,GB1,,15,Manchester United,985,Newcastle United,762,5-3,none,none,RegularlyTerminated,,,,True,1
+985077,2002-11-26T19:45:00+00:00,True,CL,Group 4,7,FC Basel 1893,26,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+998034,2002-12-01T12:15:00+00:00,True,GB1,,16,Liverpool FC,31,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+2815682,2002-12-02T23:00:00+00:00,True,CGB,Fourth Round,5,Burnley FC,1132,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+998038,2002-12-07T12:15:00+00:00,True,GB1,,17,Manchester United,985,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,,True,1
+1019586,2002-12-11T19:45:00+00:00,True,CL,Group 4,8,Manchester United,985,Deportivo A Coruña,897,2-0,none,none,RegularlyTerminated,,,,True,1
+998048,2002-12-14T12:15:00+00:00,True,GB1,,18,Manchester United,985,West Ham United,379,3-0,none,none,RegularlyTerminated,,,,True,1
+998065,2002-12-22T14:00:00+00:00,True,GB1,,19,Blackburn Rovers,164,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+998077,2002-12-26T16:00:00+00:00,True,GB1,,20,Middlesbrough FC,641,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+998080,2002-12-28T15:00:00+00:00,True,GB1,,21,Manchester United,985,Birmingham City,337,2-0,none,none,RegularlyTerminated,,,,True,1
+998088,2003-01-01T14:00:00+00:00,True,GB1,,22,Manchester United,985,Sunderland AFC,289,2-1,none,none,RegularlyTerminated,,,,True,1
+2815691,2003-01-07T20:00:00+00:00,True,CGB,Semi-Finals 1st Leg,7,Manchester United,985,Blackburn Rovers,164,1-1,none,none,RegularlyTerminated,2nd,2815693,1-3,True,1
+998100,2003-01-11T15:00:00+00:00,True,GB1,,23,West Bromwich Albion,984,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+998116,2003-01-18T12:30:00+00:00,True,GB1,,24,Manchester United,985,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,,True,1
+2815693,2003-01-22T20:00:00+00:00,True,CGB,Semi-Finals 2nd Leg,8,Blackburn Rovers,164,Manchester United,985,1-3,none,none,RegularlyTerminated,1st,2815691,1-1,True,0
+2301375,2003-01-25T23:00:00+00:00,True,FAC,Fourth Round,8,Manchester United,985,West Ham United,379,6-0,none,none,RegularlyTerminated,,,,True,1
+998136,2003-02-01T15:00:00+00:00,True,GB1,,26,Southampton FC,180,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+2815694,2003-02-03T14:00:00+00:00,True,CGB,Final,9,Liverpool FC,31,Manchester United,985,2-0,none,none,RegularlyTerminated,,,,True,1
+998135,2003-02-04T19:45:00+00:00,True,GB1,,25,Birmingham City,337,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+998154,2003-02-09T12:30:00+00:00,True,GB1,,27,Manchester United,985,Manchester City,281,1-1,none,none,RegularlyTerminated,,,,True,1
+2301376,2003-02-15T13:00:00+00:00,False,FAC,Round of 16,10,Manchester United,985,Arsenal FC,11,0-2,none,none,RegularlyTerminated,,,,True,1
+1019605,2003-02-19T19:45:00+00:00,True,CL,Group 4,9,Manchester United,985,Juventus FC,506,2-1,none,none,RegularlyTerminated,,,,True,1
+998156,2003-02-22T12:00:00+00:00,True,GB1,,28,Bolton Wanderers,355,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1019613,2003-02-25T19:45:00+00:00,True,CL,Group 4,10,Juventus FC,506,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+1019621,2003-03-12T19:45:00+00:00,True,CL,Group 4,11,Manchester United,985,FC Basel 1893,26,1-1,none,none,RegularlyTerminated,,,,True,1
+998176,2003-03-15T12:30:00+00:00,True,GB1,,30,Aston Villa,405,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+998187,2003-03-22T12:30:00+00:00,True,GB1,,31,Manchester United,985,Fulham FC,931,3-0,none,none,RegularlyTerminated,,,,True,1
+998197,2003-04-05T11:30:00+00:00,True,GB1,,32,Manchester United,985,Liverpool FC,31,4-0,none,none,RegularlyTerminated,,,,True,1
+985117,2003-04-08T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,13,Real Madrid,418,Manchester United,985,3-1,none,none,RegularlyTerminated,2nd,985121,4-3,True,1
+998206,2003-04-12T11:30:00+00:00,True,GB1,,33,Newcastle United,762,Manchester United,985,2-6,none,none,RegularlyTerminated,,,,True,1
+998226,2003-04-16T19:00:00+00:00,True,GB1,,35,Arsenal FC,11,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+998222,2003-04-19T14:00:00+00:00,True,GB1,,34,Manchester United,985,Blackburn Rovers,164,3-1,none,none,RegularlyTerminated,,,,True,1
+985121,2003-04-23T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,14,Manchester United,985,Real Madrid,418,4-3,none,none,RegularlyTerminated,1st,985117,3-1,True,1
+998245,2003-04-27T15:05:00+00:00,True,GB1,,36,Tottenham Hotspur,148,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+998246,2003-05-03T11:30:00+00:00,True,GB1,,37,Manchester United,985,Charlton Athletic,358,4-1,none,none,RegularlyTerminated,,,,True,1
+998269,2003-05-11T14:00:00+00:00,True,GB1,,38,Everton FC,29,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+2319843,2003-08-10T13:05:00+00:00,True,GBCS,Final,1,Arsenal FC,11,Manchester United,985,4-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+454,2003-08-16T14:00:00+00:00,True,GB1,,1,Manchester United,985,Bolton Wanderers,355,4-0,none,none,RegularlyTerminated,,,,True,1
+657,2003-08-23T11:00:00+00:00,True,GB1,,2,Newcastle United,762,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+870,2003-08-27T19:00:00+00:00,True,GB1,,3,Manchester United,985,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+1238,2003-09-13T14:00:00+00:00,True,GB1,,5,Charlton Athletic,358,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+10,2003-09-16T18:45:00+00:00,True,CL,Group E,1,Manchester United,985,Panathinaikos,265,5-0,none,none,RegularlyTerminated,,,,True,1
+5317,2004-02-21T12:30:00+00:00,True,GB1,,26,Manchester United,985,Leeds United,399,1-1,none,none,RegularlyTerminated,,,,True,1
+269,2004-02-25T19:45:00+00:00,True,CL,Last 16 1st Leg,7,FC Porto,720,Manchester United,985,2-1,none,none,RegularlyTerminated,2nd,280,1-1,True,0
+2286260,2004-03-06T11:30:00+00:00,True,FAC,Quarter-Finals,11,Manchester United,985,Fulham FC,931,2-1,none,none,RegularlyTerminated,,,,True,1
+280,2004-03-09T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,Manchester United,985,FC Porto,720,1-1,none,none,RegularlyTerminated,1st,269,2-1,True,1
+5749,2004-03-14T14:00:00+00:00,True,GB1,,28,Manchester City,281,Manchester United,985,4-1,none,none,RegularlyTerminated,,,,True,1
+5943,2004-03-20T15:00:00+00:00,True,GB1,,29,Manchester United,985,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+6164,2004-03-28T15:05:00+00:00,True,GB1,,30,Arsenal FC,11,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+2286261,2004-04-03T10:00:00+00:00,True,FAC,Semi-Finals,13,Arsenal FC,11,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+6563,2004-04-10T14:00:00+00:00,True,GB1,,32,Birmingham City,337,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+6973,2004-04-17T11:30:00+00:00,True,GB1,,34,Portsmouth FC,1020,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+7176,2004-04-24T14:00:00+00:00,True,GB1,,35,Manchester United,985,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+7229,2004-05-01T14:00:00+00:00,True,GB1,,36,Blackburn Rovers,164,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+7271,2004-05-08T11:30:00+00:00,True,GB1,,37,Manchester United,985,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,,True,1
+2286263,2004-05-22T13:00:00+00:00,True,FAC,Final,14,Manchester United,985,Millwall FC,1028,3-0,none,none,RegularlyTerminated,,,,True,1
+37918,2005-12-28T20:45:00+00:00,True,GB1,,19,Birmingham City,337,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+945506,2006-01-08T16:00:00+00:00,True,FAC,Third Round,5,Burton Albion,2963,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+945516,2006-01-18T20:00:00+00:00,True,FAC,Third Round Replay,6,Manchester United,985,Burton Albion,2963,5-0,none,none,RegularlyTerminated,,,,True,1
+38072,2006-04-15T14:00:00+00:00,True,GB1,,34,Manchester United,985,Sunderland AFC,289,0-0,none,none,RegularlyTerminated,,,,True,1
+38112,2006-05-07T14:00:00+00:00,True,GB1,,38,Manchester United,985,Charlton Athletic,358,4-0,none,none,RegularlyTerminated,,,,True,1
+55439,2006-08-20T12:30:00+00:00,True,GB1,,1,Manchester United,985,Fulham FC,931,5-1,none,none,RegularlyTerminated,,,,True,1
+55446,2006-08-23T19:00:00+00:00,True,GB1,,2,Charlton Athletic,358,Manchester United,985,0-3,none,none,RegularlyTerminated,,,,True,1
+55457,2006-08-26T14:00:00+00:00,True,GB1,,3,Watford FC,1010,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+64825,2006-09-13T18:45:00+00:00,True,CL,Group F,1,Manchester United,985,Celtic FC,371,3-2,none,none,RegularlyTerminated,,,,True,1
+55485,2006-09-17T15:00:00+00:00,True,GB1,,5,Manchester United,985,Arsenal FC,11,0-1,none,none,RegularlyTerminated,,,,True,1
+55492,2006-09-23T16:15:00+00:00,True,GB1,,6,Reading FC,1032,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+55501,2006-10-01T14:00:00+00:00,True,GB1,,7,Manchester United,985,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,,True,1
+55506,2006-10-14T11:45:00+00:00,True,GB1,,8,Wigan Athletic,1071,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+66359,2006-10-17T18:45:00+00:00,True,CL,Group F,3,Manchester United,985,FC Copenhagen,190,3-0,none,none,RegularlyTerminated,,,,True,1
+1161357,2006-10-25T18:45:00+00:00,True,CGB,Third Round,3,Crewe Alexandra,1042,Manchester United,985,1-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+66361,2006-11-01T20:45:00+00:00,True,CL,Group F,4,FC Copenhagen,190,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+66365,2006-12-06T20:45:00+00:00,True,CL,Group F,6,Manchester United,985,SL Benfica,294,3-1,none,none,RegularlyTerminated,,,,True,1
+55615,2006-12-17T17:00:00+00:00,True,GB1,,18,West Ham United,379,Manchester United,985,1-0,none,none,RegularlyTerminated,,,,True,1
+55630,2006-12-26T16:00:00+00:00,True,GB1,,20,Manchester United,985,Wigan Athletic,1071,3-1,none,none,RegularlyTerminated,,,,True,1
+55641,2006-12-30T16:00:00+00:00,True,GB1,,21,Manchester United,985,Reading FC,1032,3-2,none,none,RegularlyTerminated,,,,True,1
+66773,2007-01-07T14:00:00+00:00,True,FAC,Third Round,5,Manchester United,985,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,,True,1
+55661,2007-01-13T16:00:00+00:00,True,GB1,,23,Manchester United,985,Aston Villa,405,3-1,none,none,RegularlyTerminated,,,,True,1
+66826,2007-01-27T17:15:00+00:00,True,FAC,Fourth Round,7,Manchester United,985,Portsmouth FC,1020,2-1,none,none,RegularlyTerminated,,,,True,1
+55683,2007-01-31T20:45:00+00:00,True,GB1,,25,Manchester United,985,Watford FC,1010,4-0,none,none,RegularlyTerminated,,,,True,1
+66839,2007-02-17T17:15:00+00:00,True,FAC,Fifth Round,9,Manchester United,985,Reading FC,1032,1-1,none,none,RegularlyTerminated,,,,True,1
+66843,2007-02-27T20:05:00+00:00,True,FAC,5th round deciders,10,Reading FC,1032,Manchester United,985,2-3,none,none,RegularlyTerminated,,,,True,1
+55741,2007-03-31T14:00:00+00:00,True,GB1,,31,Manchester United,985,Blackburn Rovers,164,4-1,none,none,RegularlyTerminated,,,,True,1
+67387,2007-04-04T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,AS Roma,12,Manchester United,985,2-1,none,none,RegularlyTerminated,2nd,67391,7-1,True,1
+55752,2007-04-07T16:15:00+00:00,True,GB1,,32,Portsmouth FC,1020,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+67391,2007-04-10T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Manchester United,985,AS Roma,12,7-1,none,none,RegularlyTerminated,1st,67387,2-1,True,1
+67695,2007-04-14T16:30:00+00:00,True,FAC,Semi-Finals,13,Watford FC,1010,Manchester United,985,1-4,none,none,RegularlyTerminated,,,,True,1
+55761,2007-04-17T19:00:00+00:00,True,GB1,,33,Manchester United,985,Sheffield United,350,2-0,none,none,RegularlyTerminated,,,,True,1
+55781,2007-04-21T16:15:00+00:00,True,GB1,,35,Manchester United,985,Middlesbrough FC,641,1-1,none,none,RegularlyTerminated,,,,True,1
+55789,2007-04-28T11:45:00+00:00,True,GB1,,36,Everton FC,29,Manchester United,985,2-4,none,none,RegularlyTerminated,,,,True,1
+55768,2007-05-09T19:00:00+00:00,True,GB1,,34,Chelsea FC,631,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+55810,2007-05-13T14:00:00+00:00,True,GB1,,38,Manchester United,985,West Ham United,379,0-1,none,none,RegularlyTerminated,,,,True,1
+68226,2007-05-19T14:00:00+00:00,True,FAC,Final,14,Chelsea FC,631,Manchester United,985,1-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
