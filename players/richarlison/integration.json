@@ -1,0 +1,96 @@
+{
+ "preset": "richarlison",
+ "name": "히샬리송",
+ "prefix": "RCH",
+ "clubs": [
+  {
+   "key": "amerch",
+   "name": "아메리카 미네이루",
+   "short": "아메리카-MG",
+   "years": "2015",
+   "until": "2016-01-01"
+  },
+  {
+   "key": "flurch",
+   "name": "플루미넨시",
+   "short": "플루미넨시",
+   "years": "2016~2017",
+   "until": "2017-08-08"
+  },
+  {
+   "key": "watrch",
+   "name": "왓퍼드",
+   "short": "왓퍼드",
+   "years": "2017~2018",
+   "until": "2018-07-24"
+  },
+  {
+   "key": "everch",
+   "name": "에버턴",
+   "short": "에버턴",
+   "years": "2018~2022",
+   "until": "2022-07-01"
+  },
+  {
+   "key": "totrch",
+   "name": "토트넘 홋스퍼",
+   "short": "토트넘",
+   "years": "2022~",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "amerch",
+   "flurch"
+  ],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CF",
+ "flag": "BR",
+ "retired": false,
+ "hon": {
+  "t": {
+   "UEL": [
+    "24/25 토트넘"
+   ]
+  },
+  "o": [
+   [
+    "타사 과나바라",
+    "16/17 플루미넨시"
+   ],
+   [
+    "프리메이라 리가(브라질)",
+    "15/16 플루미넨시"
+   ]
+  ],
+  "a": {}
+ },
+ "colors": {
+  "amerch": [
+   "#007A33",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "flurch": [
+   "#870A28",
+   "#00613C",
+   "#FFFFFF"
+  ],
+  "watrch": [
+   "#FBEE23",
+   "#11210C",
+   "#ED2127"
+  ],
+  "everch": [
+   "#003399",
+   "#FFFFFF"
+  ],
+  "totrch": [
+   "#FFFFFF",
+   "#132257"
+  ]
+ }
+}
