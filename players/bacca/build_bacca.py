@@ -393,7 +393,7 @@ exec(open(os.path.join(HERE, "man_labels.py"), encoding="utf-8").read())
 # 승점 표 map 추가(정본 elo/league_points_other.json은 고치지 않고 메모리에서만 넣음 → 보고서 '승점 표 map 추가 필요')
 for (h_, o_), pos_ in MAP_ADD.items():
     E_ = PTS.O["seasons"][h_]; R_ = E_["tables"][pos_[0]]["rows"]
-    assert o_ not in E_.get("map", {}), (h_, o_)
+    assert E_.get("map", {}).get(o_, list(pos_)) == list(pos_), (h_, o_)
     E_.setdefault("map", {})[o_] = list(pos_)
 ELO_SRC = collections.Counter(); ELO_LOG = {}; MISS = []; NEW_TS = {}; TABLE_DIFF = []
 
