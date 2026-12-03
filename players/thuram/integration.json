@@ -1,0 +1,32 @@
+{
+ "preset": "thuram",
+ "name": "마르퀴스 튀람",
+ "prefix": "MTH",
+ "clubs": [
+  {"key": "socmth", "name": "소쇼", "short": "소쇼", "years": "2015~2017", "until": "2017-07-01"},
+  {"key": "gngmth", "name": "갱강", "short": "갱강", "years": "2017~2019", "until": "2019-07-01"},
+  {"key": "bmgmth", "name": "보루시아 묀헨글라트바흐", "short": "묀헨글라트바흐", "years": "2019~2023", "until": "2023-07-01"},
+  {"key": "intmth", "name": "인테르", "short": "인테르", "years": "2023~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["bmgmth"], "jul1": []},
+ "pos": "CF",
+ "flag": "FR",
+ "retired": false,
+ "colors": {
+  "socmth": ["#F1C419", "#004998"],
+  "gngmth": ["#FF0000", "#000000"],
+  "bmgmth": ["#FFFFFF", "#000000", "#00A04B"],
+  "intmth": ["#0068A8", "#000000"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["25/26 인테르", "23/24 인테르"],
+   "DC": ["25/26 인테르"],
+   "SC": ["23/24 인테르"]
+  },
+  "o": [],
+  "a": {
+   "XI": ["23/24 세리에A · AIC(선수협회)"]
+  }
+ }
+}
