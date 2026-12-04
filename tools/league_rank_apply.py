@@ -41,7 +41,7 @@ OPTA = json.load(open(os.path.join(ROOT, 'elo', 'opta_league_2026-11-19.json')))
 # ── 나라 이름(한국어 라벨) ↔ 키 ──
 # 키: UEFA 계수 파일 이름(유럽) 또는 world 도구 코드(비유럽 27개) 또는 영어 이름(그 밖)
 KO = {
- '잉글랜드': 'England', '스페인': 'Spain', '독일': 'Germany', '이탈리아': 'Italy', '프랑스': 'France', '네덜란드': 'Netherlands', '포르투갈': 'Portugal',
+ '잉글랜드': 'England', '벨리즈': 'Belize', '스페인': 'Spain', '독일': 'Germany', '이탈리아': 'Italy', '프랑스': 'France', '네덜란드': 'Netherlands', '포르투갈': 'Portugal',
  '튀르키예': 'Turkey', '벨기에': 'Belgium', '오스트리아': 'Austria', '그리스': 'Greece', '우크라이나': 'Ukraine', '러시아': 'Russia', '스위스': 'Switzerland',
  '스코틀랜드': 'Scotland', '체코': 'Czechia', '폴란드': 'Poland', '덴마크': 'Denmark', '노르웨이': 'Norway', '키프로스': 'Cyprus', '스웨덴': 'Sweden',
  '크로아티아': 'Croatia', '이스라엘': 'Israel', '헝가리': 'Hungary', '세르비아': 'Serbia', '루마니아': 'Romania', '슬로베니아': 'Slovenia',
