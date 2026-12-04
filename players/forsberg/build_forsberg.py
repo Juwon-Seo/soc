@@ -128,8 +128,8 @@ def club_of(d):
 def season_of(d):
     c = club_of(d); y = int(d[:4]); m = int(d[5:7])
     if c in CAL: return str(y)
-    if "2020-07-01" <= d < "2020-09-01": return "2019-20"
-    s_ = y if m >= 8 else y - 1
+    if "2020-07-01" <= d < "2020-09-01": return "2019-20"   # 라이프치히: 바이에른 'bayt' 묶음(7월 10일 기준 + 2020.7.1~8.31 = 2019-20, 은쿤쿠 rblnk·올모 rbldol과 같음)
+    s_ = y if d[5:] >= "07-10" else y - 1                    # 2. 분데스리가 2015-16 개막전 2015.7.25 = 2015-16(TM 15/16), DFL-슈퍼컵 2022.7.30 = 2022-23
     return f"{s_}-{str(s_ + 1)[2:]}"
 
 # ---------------------------------------------------------------- 출전
@@ -327,7 +327,7 @@ def seasons_for(d, cid):
     if cid in SWE:   # 스웨덴 리그·컵 상대: 달력 연도. 리그 개막(3월 말) 전 3월 컵 경기는 끝난 시즌(이사크 2016.2 테뉼츠 선례)
         y = int(d[:4]); return [str(y - 1)] if d[5:7] in ("01", "02") or (d[5:7] == "03" and d[8:] < "29") else [str(y)]
     if cid in ("MLS1", "POUS", "MLSP"): return [d[:4]]
-    if cid == "USMX": return [eu(d)]   # 리가MX 상대: 2025-26
+    if cid == "USMX": y = int(d[:4]); return [f"{y}-{str(y + 1)[2:]}/Apertura", f"{y}-{str(y + 1)[2:]}"]   # 리그스컵(7~8월) 리가MX 상대: 이미 개막한 시즌(2025-26), 다른 선수 리그스컵 2025 행과 같음
     if d[5:7] in ("06", "07") and cid in ("ELQ", "CLQ", "CL", "EL"): return [eu(d), d[:4]]
     return [eu(d)]
 
@@ -354,10 +354,6 @@ def opp_elo(o, d, cid):
         e, lv = collections.Counter((x[2], x[12]) for b, x in cand).most_common(1)[0][0]; ELO_SRC["같은 경기 다른 선수 자료"] += 1
         ELO_LOG[(o, d)] = ("same", e, lv, sorted({b for b, _ in cand})); return e, lv
     if len(vals) > 1: print("  [같은 경기 값 여럿]", o, d, vals)
-    lv = man_get(o, d)   # 직접 정한 라벨이 우선(7월 예선 상대 시즌 선택 등)
-    if lv:
-        e = lv_value(lv, d, o); ELO_SRC["직접 라벨"] += 1
-        ELO_LOG[(o, d)] = ("man", e, lv); NEW_TS[(o, seasons_for(d, cid)[0])] = (e, lv); return e, lv
     h = table_hit(o, seasons_for(d, cid)) or (table_hit(o, [d[:4]]) if cid in ("CL", "EL", "ELQ", "CLQ") else None)
     if h:
         (e, lv), s = h
@@ -466,14 +462,14 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
         if x[9] not in G_DATES: continue
         if x[0] == "a" and VRE.search(str(x[13] or "")):
             hit = [r for r in E_BY[x[9]] if r[0] == "g" and abs(r[4] - x[4]) <= 2]
-            CROSS.append(("타인 도움(쇠를로트 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
+            CROSS.append(("타인 도움(포르스베리 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
         rs = [r for r in E_BY[x[9]] if same_team(x[1], r[1], r[9])]
         if x[0] == "g":
             for r in rs:
-                if r[0] == "a" and abs(x[4] - r[4]) <= 2: CROSS.append(("쇠를로트 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, x) or "같음"))
+                if r[0] == "a" and abs(x[4] - r[4]) <= 2: CROSS.append(("포르스베리 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, x) or "같음"))
             for j in judg:
                 if j[0] == "도움 제외" and j[1] == x[9] and abs(mins(j[3])[0] - x[4]) <= 2 and same_team(x[1], j[2], x[9]):
-                    CROSS.append(("TM 쇠를로트 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:40]))
+                    CROSS.append(("TM 포르스베리 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:40]))
             if rs and x[9] in ("2020-10-24", "2020-06-12", "2020-07-05", "2026-11-22"):
                 CROSS.append(("판정 바뀐 경기의 타인 골", b, x[9], x[4], x[1], x[13]))
         if rs:
