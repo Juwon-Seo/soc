@@ -50,7 +50,7 @@ gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,
 1057085,2010-10-03T22:00:00+00:00,True,SE2,,28,GIF Sundsvall,2843,Östers IF,1236,5-0,none,none,RegularlyTerminated,,,,True,1
 1057088,2010-10-15T22:00:00+00:00,True,SE2,,29,GIF Sundsvall,2843,FC Trollhättan,9015,1-1,none,none,RegularlyTerminated,,,,True,1
 1057096,2010-10-22T22:00:00+00:00,True,SE2,,30,IFK Norrköping,2844,GIF Sundsvall,2843,1-1,none,none,RegularlyTerminated,,,,True,1
-1062374,2010-11-14T16:30:00+00:00,True,RESE,First Round 2nd leg,2,Gefle IF,4414,GIF Sundsvall,2843,2-0,none,none,RegularlyTerminated,,,,True,1
+1062374,2010-11-14T16:30:00+00:00,True,RESE,First Round 2nd leg,2,Gefle IF,4414,GIF Sundsvall,2843,2-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1062373,0-1,True,1
 1092009,2011-04-09T14:00:00+00:00,True,SE2,,1,Östers IF,1236,GIF Sundsvall,2843,2-1,none,none,RegularlyTerminated,,,,True,1
 1093518,2011-04-15T17:00:00+00:00,True,SE2,,2,GIF Sundsvall,2843,Assyriska FF,4380,1-2,none,none,RegularlyTerminated,,,,True,1
 1093533,2011-04-25T17:20:00+00:00,True,SE2,,3,Landskrona BoIS,2294,GIF Sundsvall,2843,1-2,none,none,RegularlyTerminated,,,,True,1
@@ -79,7 +79,7 @@ gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,
 1152753,2011-09-30T17:20:00+00:00,True,SE2,,27,GIF Sundsvall,2843,Ängelholms FF,3625,6-0,none,none,RegularlyTerminated,,,,True,1
 1154043,2011-10-10T17:00:00+00:00,True,SE2,,28,Falkenbergs FF,5196,GIF Sundsvall,2843,2-4,none,none,RegularlyTerminated,,,,True,1
 1159300,2011-10-22T13:00:00+00:00,True,SE2,,30,Jönköpings Södra IF,7411,GIF Sundsvall,2843,2-1,none,none,RegularlyTerminated,,,,True,1
-1062373,2011-11-10T17:45:00+00:00,True,RESE,First Round 1st leg,1,GIF Sundsvall,2843,Gefle IF,4414,0-1,none,none,RegularlyTerminated,,,,True,1
+1062373,2011-11-10T17:45:00+00:00,True,RESE,First Round 1st leg,1,GIF Sundsvall,2843,Gefle IF,4414,0-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1062374,2-0,True,1
 1178952,2012-03-31T14:00:00+00:00,True,SE1,,1,GIF Sundsvall,2843,Kalmar FF,3654,0-1,none,none,RegularlyTerminated,,,,True,1
 1178963,2012-04-08T13:00:00+00:00,True,SE1,,2,Djurgårdens IF,1044,GIF Sundsvall,2843,1-0,none,none,RegularlyTerminated,,,,True,1
 1179928,2012-04-22T15:30:00+00:00,True,SE1,,5,AIK,272,GIF Sundsvall,2843,1-1,none,none,RegularlyTerminated,,,,True,1
@@ -102,6 +102,7 @@ gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,
 1186550,2012-10-28T14:00:00+00:00,True,SE1,,28,GIF Sundsvall,2843,IFK Norrköping,2844,0-4,none,none,RegularlyTerminated,,,,True,1
 1186577,2012-10-31T18:00:00+00:00,True,SE1,,29,Åtvidabergs FF,6139,GIF Sundsvall,2843,2-2,none,none,RegularlyTerminated,,,,True,1
 1186535,2012-11-04T14:00:00+00:00,True,SE1,,30,GIF Sundsvall,2843,BK Häcken,1109,1-2,none,none,RegularlyTerminated,,,,True,1
+2271182,2012-11-10T13:30:00+00:00,True,RESE,Play Off 1st leg,1,Halmstads BK,1011,GIF Sundsvall,2843,3-0,none,none,RegularlyTerminated,,,,True,1
 2273173,2012-11-17T13:30:00+00:00,True,RESE,Play Off 2st leg,1,GIF Sundsvall,2843,Halmstads BK,1011,4-3,none,none,RegularlyTerminated,,,,True,1
 2299574,2013-03-02T14:00:00+00:00,True,SEC,Group 3,2,Malmö FF,496,Östers IF,1236,1-1,none,none,RegularlyTerminated,,,,True,1
 2299577,2013-03-10T16:00:00+00:00,True,SEC,Group 3,3,IK Frej Täby,6012,Malmö FF,496,0-2,none,none,RegularlyTerminated,,,,True,1
@@ -304,7 +305,8 @@ gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,
 3018983,2018-04-12T19:05:00+00:00,True,EL,Quarter-Finals 2nd Leg,12,Olympique Marseille,244,RB Leipzig,23826,5-2,none,none,RegularlyTerminated,1st,3018979,1-0,True,1
 2872064,2018-04-15T16:00:00+00:00,True,L1,,30,SV Werder Bremen,86,RB Leipzig,23826,1-1,none,none,RegularlyTerminated,,,,True,1
 2872071,2018-04-21T13:30:00+00:00,True,L1,,31,RB Leipzig,23826,TSG 1899 Hoffenheim,533,2-5,none,none,RegularlyTerminated,,,,True,1
-3076903,2018-08-02T16:30:00+00:00,True,ELQ,Second Round 2nd leg,6,BK Häcken,1109,RB Leipzig,23826,1-1,none,none,RegularlyTerminated,,,,True,1
+3076902,2018-07-26T16:30:00+00:00,True,ELQ,Second Round 1st leg,5,RB Leipzig,23826,BK Häcken,1109,4-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),3076903,1-1,True,0
+3076903,2018-08-02T16:30:00+00:00,True,ELQ,Second Round 2nd leg,6,BK Häcken,1109,RB Leipzig,23826,1-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),3076902,4-0,True,1
 3091496,2018-08-09T16:30:00+00:00,True,ELQ,3rd round 1st leg,7,RB Leipzig,23826,Universitatea Craiova,40812,3-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),3091494,1-1,True,1
 3091494,2018-08-16T16:30:00+00:00,True,ELQ,3rd round 2nd leg,8,Universitatea Craiova,40812,RB Leipzig,23826,1-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),3091496,3-1,True,1
 3048433,2018-08-19T13:30:00+00:00,True,DFB,First Round,1,FC Viktoria Köln,1622,RB Leipzig,23826,1-3,none,none,RegularlyTerminated,,,,True,1
@@ -391,6 +393,7 @@ gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,
 3413138,2021-01-16T14:30:00+00:00,True,L1,,16,VfL Wolfsburg,82,RB Leipzig,23826,2-2,none,none,RegularlyTerminated,,,,True,1
 3413153,2021-01-20T19:30:00+00:00,True,L1,,17,RB Leipzig,23826,1.FC Union Berlin,89,1-0,none,none,RegularlyTerminated,,,,True,1
 3413177,2021-01-23T14:30:00+00:00,True,L1,,18,1.FSV Mainz 05,39,RB Leipzig,23826,3-2,none,none,RegularlyTerminated,,,,True,1
+3496451,2021-02-16T20:00:00+00:00,True,CL,Last 16 1st Leg,7,RB Leipzig,23826,Liverpool FC,31,0-2,none,none,RegularlyTerminated,2nd,3496459,2-0,True,0
 3413092,2021-02-27T17:30:00+00:00,True,L1,,23,RB Leipzig,23826,Borussia Mönchengladbach,18,3-2,none,none,RegularlyTerminated,,,,True,1
 3517362,2021-03-03T19:45:00+00:00,True,DFB,Quarter-Finals,4,RB Leipzig,23826,VfL Wolfsburg,82,2-0,none,none,RegularlyTerminated,,,,True,1
 3413066,2021-03-06T14:30:00+00:00,True,L1,,24,SC Freiburg,60,RB Leipzig,23826,0-3,none,none,RegularlyTerminated,,,,True,1
@@ -444,11 +447,13 @@ gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,
 3588562,2022-04-02T16:30:00+00:00,True,L1,,28,Borussia Dortmund,16,RB Leipzig,23826,1-4,none,none,RegularlyTerminated,,,,True,1
 3773619,2022-04-07T16:45:00+00:00,True,EL,Quarter-Finals 1st Leg,11,RB Leipzig,23826,Atalanta BC,800,1-1,none,none,RegularlyTerminated,2nd,3773623,0-2,True,1
 3588581,2022-04-10T17:30:00+00:00,True,L1,,29,RB Leipzig,23826,TSG 1899 Hoffenheim,533,3-0,none,none,RegularlyTerminated,,,,True,1
+3773623,2022-04-14T16:45:00+00:00,True,EL,Quarter-Finals 2nd Leg,12,Atalanta BC,800,RB Leipzig,23826,0-2,none,none,RegularlyTerminated,1st,3773619,1-1,True,1
 3588590,2022-04-17T17:30:00+00:00,True,L1,,30,Bayer 04 Leverkusen,15,RB Leipzig,23826,0-1,none,none,RegularlyTerminated,,,,True,1
 3763602,2022-04-20T18:45:00+00:00,True,DFB,Semi-Finals,5,RB Leipzig,23826,1.FC Union Berlin,89,2-1,none,none,RegularlyTerminated,,,,True,1
 3588608,2022-04-23T13:30:00+00:00,True,L1,,31,RB Leipzig,23826,1.FC Union Berlin,89,1-2,none,none,RegularlyTerminated,,,,True,1
 3796543,2022-04-28T19:00:00+00:00,True,EL,Semi-Finals 1st Leg,13,RB Leipzig,23826,Rangers FC,124,1-0,none,none,RegularlyTerminated,2nd,3796545,3-1,True,1
 3588628,2022-05-02T18:30:00+00:00,True,L1,,32,Borussia Mönchengladbach,18,RB Leipzig,23826,3-1,none,none,RegularlyTerminated,,,,True,1
+3796545,2022-05-05T19:00:00+00:00,True,EL,Semi-Finals 2nd Leg,14,Rangers FC,124,RB Leipzig,23826,3-1,none,none,RegularlyTerminated,1st,3796543,1-0,True,1
 3588650,2022-05-08T17:30:00+00:00,True,L1,,33,RB Leipzig,23826,FC Augsburg,167,4-0,none,none,RegularlyTerminated,,,,True,1
 3588675,2022-05-14T13:30:00+00:00,True,L1,,34,Arminia Bielefeld,10,RB Leipzig,23826,1-1,none,none,RegularlyTerminated,,,,True,1
 3800215,2022-05-21T18:00:00+00:00,True,DFB,Final,6,SC Freiburg,60,RB Leipzig,23826,3-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1

@@ -1,4 +1,6 @@
 gameId,comp,round,home,away,final,addition,other_leg,other_leg_id,other_leg_score,other_leg_json
+1062374,RESE,First Round 2nd leg,Gefle IF,GIF Sundsvall,2-0,none,1st (paired manually: TM JSON has no leg link),1062373,0-1,1
+1062373,RESE,First Round 1st leg,GIF Sundsvall,Gefle IF,0-1,none,2nd (paired manually: TM JSON has no leg link),1062374,2-0,1
 2321982,ELQ,First Round 1st leg,Drogheda United FC,Malmö FF,0-0,none,2nd (paired manually: TM JSON has no leg link),2322032,2-0,1
 2322032,ELQ,First Round 2nd leg,Malmö FF,Drogheda United FC,2-0,none,1st (paired manually: TM JSON has no leg link),2321982,0-0,1
 2345065,ELQ,Second Round 1st leg,Malmö FF,Hibernian FC,2-0,none,2nd (paired manually: TM JSON has no leg link),2345092,0-7,1
@@ -17,17 +19,22 @@ gameId,comp,round,home,away,final,addition,other_leg,other_leg_id,other_leg_scor
 3009822,EL,Last 16 2nd Leg,Zenit St. Petersburg,RB Leipzig,1-1,none,1st,3009814,2-1,1
 3018979,EL,Quarter-Finals 1st Leg,RB Leipzig,Olympique Marseille,1-0,none,2nd,3018983,5-2,1
 3018983,EL,Quarter-Finals 2nd Leg,Olympique Marseille,RB Leipzig,5-2,none,1st,3018979,1-0,1
+3076902,ELQ,Second Round 1st leg,RB Leipzig,BK Häcken,4-0,none,2nd (paired manually: TM JSON has no leg link),3076903,1-1,1
+3076903,ELQ,Second Round 2nd leg,BK Häcken,RB Leipzig,1-1,none,1st (paired manually: TM JSON has no leg link),3076902,4-0,1
 3091496,ELQ,3rd round 1st leg,RB Leipzig,Universitatea Craiova,3-1,none,2nd (paired manually: TM JSON has no leg link),3091494,1-1,1
 3091494,ELQ,3rd round 2nd leg,Universitatea Craiova,RB Leipzig,1-1,none,1st (paired manually: TM JSON has no leg link),3091496,3-1,1
 3093539,ELQ,Qualifying Round 1st leg,Zorya Lugansk,RB Leipzig,0-0,none,2nd (paired manually: TM JSON has no leg link),3093540,3-2,1
 3093540,ELQ,Qualifying Round 2nd leg,RB Leipzig,Zorya Lugansk,3-2,none,1st (paired manually: TM JSON has no leg link),3093539,0-0,1
 3291933,CL,Last 16 1st Leg,Tottenham Hotspur,RB Leipzig,0-1,none,2nd,3291941,3-0,1
 3291941,CL,Last 16 2nd Leg,RB Leipzig,Tottenham Hotspur,3-0,none,1st,3291933,0-1,1
-3496459,CL,Last 16 2nd Leg,Liverpool FC,RB Leipzig,2-0,none,1st,3496451,0-2,0
+3496451,CL,Last 16 1st Leg,RB Leipzig,Liverpool FC,0-2,none,2nd,3496459,2-0,1
+3496459,CL,Last 16 2nd Leg,Liverpool FC,RB Leipzig,2-0,none,1st,3496451,0-2,1
 3714014,EL,intermediate stage 1st leg,RB Leipzig,Real Sociedad,2-2,none,2nd,3714022,1-3,1
 3714022,EL,intermediate stage 2nd leg,Real Sociedad,RB Leipzig,1-3,none,1st,3714014,2-2,1
-3773619,EL,Quarter-Finals 1st Leg,RB Leipzig,Atalanta BC,1-1,none,2nd,3773623,0-2,0
-3796543,EL,Semi-Finals 1st Leg,RB Leipzig,Rangers FC,1-0,none,2nd,3796545,3-1,0
+3773619,EL,Quarter-Finals 1st Leg,RB Leipzig,Atalanta BC,1-1,none,2nd,3773623,0-2,1
+3773623,EL,Quarter-Finals 2nd Leg,Atalanta BC,RB Leipzig,0-2,none,1st,3773619,1-1,1
+3796543,EL,Semi-Finals 1st Leg,RB Leipzig,Rangers FC,1-0,none,2nd,3796545,3-1,1
+3796545,EL,Semi-Finals 2nd Leg,Rangers FC,RB Leipzig,3-1,none,1st,3796543,1-0,1
 3956692,CL,Last 16 1st Leg,RB Leipzig,Manchester City,1-1,none,2nd,3956684,7-0,1
 3956684,CL,Last 16 2nd Leg,Manchester City,RB Leipzig,7-0,none,1st,3956692,1-1,1
 4479035,POUS,First Round 1st leg,Columbus Crew,Red Bull New York,0-1,none,2nd (paired manually: TM JSON has no leg link),4481940,7-6,1
