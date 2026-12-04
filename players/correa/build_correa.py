@@ -336,6 +336,9 @@ def seasons_for(d, cid):
     if cid in ("USMX", "CCL", "KLUB", "CLI", "CS"): return [d[:4], eu(d)]   # 북중미·남미 대회 상대: MLS·브라질 등 달력 연도 리그 먼저
     return [eu(d)]
 
+_STG = re.compile(r"(Apertura|Clausura|Inicial|Torneo Final|아페르투라|클라우수라)")
+def stg(lv):   # 통합표 시즌 키의 단계(tools/elo_table.js STAGE와 같은 방식)
+    m_ = _STG.search(lv); return m_.group(1).replace("아페르투라", "Apertura").replace("클라우수라", "Clausura") if m_ else ""
 MAN = []   # 직접 정한 상대 라벨: (key, 날짜 시작, 날짜 끝, lv)
 def man(o, d, lv, d2=None): MAN.append((key(o), d, d2 or d, lv))
 def man_get(o, d):
@@ -362,7 +365,7 @@ def opp_elo(o, d, cid):
     lv = man_get(o, d)
     if lv:   # 직접 정한 라벨: 같은 팀의 같은 라벨 머리(리그·시즌·순위)가 통합표에 있으면 그 라벨 글자 그대로
         hd = lv.split(" (")[0]
-        same = [x for (k_, s_), xs in TABLE.items() if k_ == key(o) for x in xs if x[1].split(" (")[0] == hd]
+        same = [x for (k_, s_), xs in TABLE.items() if k_ == key(o) for x in xs if x[1].split(" (")[0] == hd and stg(x[1]) == stg(lv)]
         if same:
             e, lv2 = collections.Counter(same).most_common(1)[0][0]
             ELO_SRC["기존 팀×시즌 값(같은 라벨)"] += 1; ELO_LOG[(o, d)] = ("table", e, lv2, "head")
@@ -411,6 +414,7 @@ def row_of(rows, o, rk):
     return max((sc(i), i) for i in range(len(rows)))
 MAP_LINES = {}
 MAP_OVERRIDE = {}
+MAP_SKIP = {"스페인 3부 2017-18", "스페인 4부 2020-21"}   # 승점 표가 다른 조(Segunda B 4조·Tercera 2조) → 순위 곡선
 for r in E:
     lv, o = r[12], r[1]
     head = lv.split(" (")[0]; mm = re.match(r"^(.*?) (\d+)위", head)
@@ -423,7 +427,10 @@ for r in E:
     best = max((row_of(t["rows"], o, rk) + (ti,)) for ti, t in enumerate(tabs))   # 조별 표 여럿(아르헨티나 2016): 이름이 가장 비슷한 표·행
     sc_, ri, ti = best
     if (mm.group(1), o) in MAP_OVERRIDE: ti, ri = MAP_OVERRIDE[(mm.group(1), o)]; sc_ = 1.0
-    MAP_LINES[(mm.group(1), o)] = (tabs[ti]["rows"][ri][0], [ti, ri], rk, round(sc_, 2), "표 순위 다름" if ri + 1 != rk else "")
+    if mm.group(1) in MAP_SKIP: continue
+    if mm.group(1) == "리가MX 2025-26" and stg(lv):   # 표 0 = 누적, 1 = 아페르투라 2025, 2 = 클라우수라 2026: 라벨 단계의 표
+        ti = 1 if stg(lv) == "Apertura" else 2; sc_, ri = row_of([tabs[ti]["rows"][rk - 1]], o, 1); ri = rk - 1
+    MAP_LINES[(mm.group(1), f"{o}@{rk}" if len(tabs) > 1 else o)] = (tabs[ti]["rows"][ri][0], [ti, ri], rk, round(sc_, 2), "표 순위 다름" if ri + 1 != rk else "")
 if "--map" in sys.argv:
     for (h, k), v in sorted(MAP_LINES.items()): print(f"{h} | {k} | {v[0]} | {v[1]} {v[4]} sim={v[3]}")
     sys.exit(0)
@@ -477,7 +484,7 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
     for x in oe:
         if x[9] not in G_DATES: continue
         if x[0] == "a" and VRE.search(str(x[13] or "")):
-            hit = [r for r in E_BY[x[9]] if r[0] == "g" and abs(r[4] - x[4]) <= 2]
+            hit = sorted([r for r in E_BY[x[9]] if r[0] == "g" and abs(r[4] - x[4]) <= 2], key=lambda r: abs(r[4] - x[4]))
             CROSS.append(("타인 도움(코레아 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
         rs = [r for r in E_BY[x[9]] if same_team(x[1], r[1], r[9])]
         if x[0] == "g":
@@ -512,6 +519,7 @@ for g in GAMES:
         s = season_of(ldate(g)); tms = g["season"]
         if s[2:4] + "/" + s[5:7] != tms: SEASON_DIFF.append((g["gameId"], ldate(g), g["competitionId"], tms, s))
 for x in SEASON_DIFF:   # 산로렌소 2013.8~10 코파 아르헨티나 2012-13·수다메리카나 2013(TM 12/13)만 날짜 기준 2013-14로 다름
+    if x[3].isdigit() and x[2] in ("CLI", "CCL", "USMX", "CS"): continue   # TM이 달력 연도로 적는 남미·북중미 대회(리베르타도레스 2014 등)
     if not (x[1] >= "2013-08-01" and x[1] < "2013-11-01" and x[2] in ("ARCA", "CS")): sys.exit("시즌 불일치 " + str(x))
 PERIODS = [("산로렌소", "2013~2014", "slzaco"), ("아틀레티코 마드리드", "2015~2025", "atmaco"), ("티그레스", "2025~2026", "tigaco"), ("리버 플레이트", "2026~", "rivaco")]
 def per(k):
