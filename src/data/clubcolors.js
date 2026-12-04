@@ -1622,6 +1622,6 @@ sabess:["#77BBFF", "#FFFFFF"],
 pachlo:["#00338D", "#FFFFFF"],
 psvhlo:["#ED1C24", "#FFFFFF"],
 naphlo:["#1E8EC9", "#FFFFFF"],
-sdhlo:["#001F5B", "#00A3E0", "#FFFFFF"],
+sdhlo:["#02152B", "#697A7C", "#FFFFFF"],
 laghlo:["#FFFFFF", "#15284B", "#FFCE00"]
 };
