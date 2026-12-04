@@ -384,7 +384,9 @@ def row_of(rows, o, rk):
     if 0 < rk <= len(rows) and sc(rk - 1) >= 0.5: return sc(rk - 1), rk - 1
     return max((sc(i), i) for i in range(len(rows)))
 MAP_LINES = {}
-MAP_OVERRIDE = {}
+MAP_OVERRIDE = {("루마니아 1부 2011-12", "FCSB"): (1, 2)}   # FCSB = Steaua București(표 1의 3위 행, 기존 map 'Steaua Bucharest'와 같은 행)
+# 승점 표에 그 조가 없음(표는 다른 조만 수록) → map 없이 순위 곡선 값
+MAP_SKIP = {("네덜란드 3부 2009-10", "SC Joure"), ("네덜란드 3부 2009-10", "VV Capelle"), ("스페인 4부 2020-21", "Ciudad Lucena")}
 for r in E:
     lv, o = r[12], r[1]
     head = lv.split(" (")[0]; mm = re.match(r"^(.*?) (\d+)위", head)
@@ -393,6 +395,7 @@ for r in E:
     if not ent or "skip" in ent or ent.get("ongoing"): continue
     if PTS.other_score(lv, o) is not None: continue
     if ELO_LOG.get((o, r[9]), ("?",))[0] in ("table", "same"): continue   # 기존 값 재사용 행: map 줄을 더하면 다른 선수 값이 바뀌므로 넣지 않음
+    if (mm.group(1), o) in MAP_SKIP: continue
     rk = int(mm.group(2)); tabs = ent["tables"]
     best = max((row_of(t["rows"], o, rk) + (ti,)) for ti, t in enumerate(tabs))   # 조별 표 여럿(아르헨티나 2016): 이름이 가장 비슷한 표·행
     sc_, ri, ti = best
