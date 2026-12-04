@@ -39,7 +39,7 @@ TIES = {r["gameId"]: r for r in rd("tm_two_leg_ties.csv")}
 DATE_FIX = {}
 MIN_FIX = {}   # TM playedMinutes 그대로(퇴장·승부차기 경기 확인, judgments.md 1절)
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
-OPP_NAME = {}
+OPP_NAME = {"Lleida CF": "Club Lleida Esportiu"}   # 같은 경기(2018.1.9) 그리즈만·토레스·카라스코 등 자료의 표기
 def opp(g):
     o = re.sub(r"\s*\(\s*-?\s*\d{4}\s*(-\s*\d{4})?\s*\)", "", g["opponent"]).strip()
     return OPP_NAME.get(o, o)

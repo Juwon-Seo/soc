@@ -33,7 +33,6 @@ for i, o in enumerate(("UNAM Pumas", "Deportivo Guadalajara", "CD Cruz Azul", "C
                        "Club Necaxa", "Mazatlán FC", "Puebla FC", "Santos Laguna"), 1):
     man(o, C26[0], f"리가MX 2025-26 {i}위/18팀 (Liga MX 클라우수라 2026, 경기 날짜에 진행 중이던 단계의 정규리그 순위)", C26[1])
 # 스페인 하부 리그 코파 델 레이 상대: raw/tables/wiki_ESP3_2017-18, wiki_ESP4_2020-21
-man("Lleida CF", "2018-01-09", "스페인 3부 2017-18 7위/20팀 (Segunda División B 3조, 리그 수준 추정)", "2018-01-20")
 man("CD Cardassar", "2020-12-16", "스페인 4부 2020-21 8위/11팀 (Tercera División 11조 1단계 A조, 리그 수준 추정)")
 # 아르헨티나 클라우수라 2026(리버 플레이트): 두 조 통합 순위, 조별 단계 종료 뒤(raw/tables/wiki_ARG1_2026 Clausura Zone A·B 표를 승점·득실·득점 순으로 합침; 기존 라벨과 같은 방식)
 C26A = ("2026-07-01", "2026-12-31")

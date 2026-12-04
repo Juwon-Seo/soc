@@ -1162,8 +1162,8 @@
   },
   {
    "type": "a",
-   "opp": "Lleida CF",
-   "elo": 1367,
+   "opp": "Club Lleida Esportiu",
+   "elo": 1366,
    "comp": "dc",
    "min": 74,
    "gf": 1,
@@ -1173,7 +1173,7 @@
    "date": "2018-01-09",
    "et": 0,
    "dm": 0,
-   "lv": "스페인 3부 2017-18 7위/20팀 (Segunda División B 3조, 리그 수준 추정)",
+   "lv": "스페인 3부 2017-18 7위/20팀 (Segunda División B Grupo III, 리그 수준 추정)",
    "note": "Kévin Gameiro",
    "tie": [
     2,
@@ -4824,7 +4824,7 @@
   ],
   [
    "2018-01-03",
-   "Lleida CF",
+   "Club Lleida Esportiu",
    "dc",
    64
   ],
@@ -4836,7 +4836,7 @@
   ],
   [
    "2018-01-09",
-   "Lleida CF",
+   "Club Lleida Esportiu",
    "dc",
    29
   ],
@@ -8388,6 +8388,14 @@
   [
    "코레아 도움→타인 골",
    "gam.js",
+   "2018-01-09",
+   74,
+   "Kévin Gameiro",
+   "같음"
+  ],
+  [
+   "코레아 도움→타인 골",
+   "gam.js",
    "2018-02-22",
    7,
    "Kévin Gameiro",
@@ -8825,10 +8833,10 @@
   ]
  ],
  "elo_sources": {
-  "직접 라벨": 46,
+  "직접 라벨": 45,
   "기존 팀×시즌 값(같은 라벨)": 19,
   "기존 팀×시즌 값": 33,
-  "같은 경기 다른 선수 자료": 128
+  "같은 경기 다른 선수 자료": 129
  },
  "new_team_seasons": {
   "CD Godoy Cruz Antonio Tomba|아르헨티나 1부 2012-13 피날 7위/20팀": [
@@ -8907,10 +8915,6 @@
    1715,
    "아르헨티나 1부 피날 2014 6위/20팀 (Torneo Final 2014)"
   ],
-  "Lleida CF|스페인 3부 2017-18 7위/20팀": [
-   1367,
-   "스페인 3부 2017-18 7위/20팀 (Segunda División B 3조, 리그 수준 추정)"
-  ],
   "UE Sant Andreu|스페인 4부 2018-19 5위/21팀": [
    1205,
    "스페인 4부 2018-19 5위/21팀 (Tercera División 5조, 리그 수준 추정)"
@@ -8979,18 +8983,158 @@
    "리가MX 2025-26 13위/18팀 (Liga MX 아페르투라 2025, 경기 날짜에 진행 중이던 단계의 정규리그 순위)"
   ],
   [
-   "스페인 3부 2017-18",
-   "Lleida CF",
-   "스페인 3부 2017-18 7위/20팀 (Segunda División B 3조, 리그 수준 추정)"
-  ],
-  [
    "스페인 4부 2020-21",
    "CD Cardassar",
    "스페인 4부 2020-21 8위/11팀 (Tercera División 11조 1단계 A조, 리그 수준 추정)"
   ]
  ],
  "table_label_diffs": [],
- "map_lines": [],
+ "map_lines": [
+  [
+   "리가MX 2025-26",
+   "CF America@8",
+   [
+    2,
+    7
+   ]
+  ],
+  [
+   "리가MX 2025-26",
+   "CF Pachuca@4",
+   [
+    2,
+    3
+   ]
+  ],
+  [
+   "리가MX 2025-26",
+   "Club Necaxa@15",
+   [
+    2,
+    14
+   ]
+  ],
+  [
+   "리가MX 2025-26",
+   "Santos Laguna@11",
+   [
+    1,
+    10
+   ]
+  ],
+  [
+   "리가MX 2025-26",
+   "Santos Laguna@18",
+   [
+    2,
+    17
+   ]
+  ],
+  [
+   "아르헨티나 1부 2012-13 피날",
+   "AA Argentinos Juniors",
+   [
+    0,
+    17
+   ]
+  ],
+  [
+   "아르헨티나 1부 2012-13 피날",
+   "CA Boca Juniors",
+   [
+    0,
+    18
+   ]
+  ],
+  [
+   "아르헨티나 1부 2012-13 피날",
+   "CA Independiente",
+   [
+    0,
+    11
+   ]
+  ],
+  [
+   "아르헨티나 1부 2012-13 피날",
+   "CD Godoy Cruz Antonio Tomba",
+   [
+    0,
+    6
+   ]
+  ],
+  [
+   "아르헨티나 1부 이니시알 2013",
+   "CA All Boys",
+   [
+    0,
+    15
+   ]
+  ],
+  [
+   "아르헨티나 1부 이니시알 2013",
+   "CA Boca Juniors",
+   [
+    0,
+    6
+   ]
+  ],
+  [
+   "아르헨티나 1부 피날 2014",
+   "AA Argentinos Juniors",
+   [
+    0,
+    18
+   ]
+  ],
+  [
+   "아르헨티나 1부 피날 2014",
+   "CA All Boys",
+   [
+    0,
+    19
+   ]
+  ],
+  [
+   "아르헨티나 1부 피날 2014",
+   "CA Rosario Central",
+   [
+    0,
+    7
+   ]
+  ],
+  [
+   "아르헨티나 1부 피날 2014",
+   "CA Vélez Sarsfield",
+   [
+    0,
+    5
+   ]
+  ],
+  [
+   "아르헨티나 1부 피날 2014",
+   "Club de Gimnasia y Esgrima La Plata",
+   [
+    0,
+    4
+   ]
+  ],
+  [
+   "에콰도르 1부 2014",
+   "Independiente del Valle",
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   "캐나다 1부 2025",
+   "Forge FC",
+   [
+    0,
+    0
+   ]
+  ]
+ ],
  "elo_log": {
   "CD Godoy Cruz Antonio Tomba|2013-04-27": [
    "man",
@@ -9400,10 +9544,16 @@
     "grz.js"
    ]
   ],
-  "Lleida CF|2018-01-09": [
-   "man",
-   1367,
-   "스페인 3부 2017-18 7위/20팀 (Segunda División B 3조, 리그 수준 추정)"
+  "Club Lleida Esportiu|2018-01-09": [
+   "same",
+   1366,
+   "스페인 3부 2017-18 7위/20팀 (Segunda División B Grupo III, 리그 수준 추정)",
+   [
+    "crr.js",
+    "dco.js",
+    "gam.js",
+    "tor.js"
+   ]
   ],
   "UD Las Palmas|2018-01-28": [
    "same",
@@ -10305,5 +10455,6 @@
    1565,
    "아르헨티나 1부 클라우수라 2026 28위/30팀 (두 조 통합 순위, 조별 단계 종료 뒤)"
   ]
- }
+ },
+ "map_lines_note": "승점 표 map 추가 필요(elo/league_points_other.json seasons[키].map[데이터 팀 이름] = [표 번호, 행]). aco.js 값은 이 18줄을 넣은 상태(스크래치)로 만든 값"
 }
