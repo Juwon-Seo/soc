@@ -15,8 +15,9 @@ man("Barranquilla FC", "2026", "콜롬비아 2부 2026 순위 없음 (Categoría
 FORCE["4262332"] = "캐나다 1부 2023 1위/8팀 (Canadian Premier League, 2024 시즌 개막 전이라 직전 시즌 순위)"
 
 # 승점·득실 표(elo/league_points_other.json)에 있는 시즌인데 map에 이 팀 이름이 없는 것: 메모리에서만 넣음(보고서 '승점 표 map 추가 필요')
+# 리가MX 2025-26 'Club Necaxa'는 넣지 않음: 같은 이름을 쓰는 다른 선수 자료(jba·srm)가 순위 곡선 값 1515로 있어 map을 넣으면 그 선수들 값도 1491로 바뀜 → 보고만 함
 for h_, o_, pos_ in [
-    ("MLS 2025", "Red Bull New York", (0, 17)), ("리가MX 2025-26", "Club Necaxa", (0, 12)),
+    ("MLS 2025", "Red Bull New York", (0, 17)),
     ("세르비아 1부 2015-16", "FK Vojvodina Novi Sad", (0, 3)), ("엑스트라클라사 2023-24", "Raków Częstochowa", (0, 6)),
     ("콜롬비아 1부 2026 아페르투라", "Asociación Deportivo Pasto", (0, 2)), ("콜롬비아 1부 2026 아페르투라", "Atlético Nacional", (0, 0)),
     ("콜롬비아 1부 2026 아페르투라", "Boyacá Chicó FC", (0, 17)), ("콜롬비아 1부 2026 아페르투라", "CD América de Cali", (0, 3)),

@@ -297,7 +297,7 @@ STOP = {"fc", "cf", "ac", "sc", "club", "de", "futebol", "clube", "the", "afc", 
         "esporte", "ec", "foot", "ball", "regatas", "atletico", "associacao", "calcio", "sport", "sociedade", "esportiva", "olympique", "cd", "ud", "rcd", "sv", "as", "ss",
         "athletic", "wanderers", "rangers", "town", "county", "albion", "rovers", "milan", "inter", "madrid", "moscow", "ca", "cs", "deportivo", "deportes", "universidad", "san", "santa", "fk", "vfl", "bv",
         "racing", "arsenal", "juniors", "plate", "river", "nacional", "union", "hotspur", "manchester", "borussia", "bayer", "stade", "royal", "kv", "al", "cruz", "azul", "la", "coruna",
-        "new", "york", "red", "bull", "bulls", "independiente", "internacional", "brugge", "club", "junior", "cali", "america", "sk", "csd", "ldu", "csd"}
+        "new", "york", "red", "bull", "bulls", "verona", "hellas", "chievo", "inter", "miami", "orlando", "santa", "fe", "independiente", "internacional", "brugge", "club", "junior", "cali", "america", "sk", "csd", "ldu", "csd"}
 def toks(n): return {t for t in norm(n).split() if t not in STOP and len(t) > 2}
 def same_team(a, b): return key(a) == key(b) or bool(toks(a) & toks(b))
 def same_match(o, d, cid):
@@ -409,6 +409,7 @@ def opp_elo(o, d, cid, oid=None, gid=None):
     cand, vals = same_match(o, d, cid)
     if len(vals) == 1:
         e, lv = next(iter(vals)); ELO_SRC["같은 경기 다른 선수 자료"] += 1
+        if "--debug" in sys.argv and any(key(x[1]) != key(o) for b_, x in cand): print("  [이름 다른 같은 경기]", o, d, sorted({x[1] for b_, x in cand}))
         ELO_LOG[(o, d)] = ("same", e, lv, sorted({b for b, _ in cand})); return e, lv
     if len(vals) > 1: print("  [같은 경기 값 여럿]", o, d, vals)
     k = key(o)
