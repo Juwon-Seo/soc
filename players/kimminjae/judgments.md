@@ -63,3 +63,12 @@ Transfermarkt id 503482. 데이터 기준일 2026-12-04(현역, 바이에른). `
 - 코리아컵 2경기·CFA컵 2경기·튀르키예컵 1경기 출전 분은 TM 단독(스코어는 기사 확인, CFA 8강은 중신망 기사로 선발 확인).
 - 딩난 롄허 2019 리그 단계(수치 영향 없음).
 - 케인 자료 2025-08-22 라이프치히전 78분(이 자료 77분) — 수정 여부는 오케스트레이터 판단.
+
+## 11. 상대 이름
+- TM은 현재 이름을 줌 → 같은 해 다른 선수 자료에서 가장 많이 쓴 그 시절 이름으로 바꿈(build의 NAME_FIX): 상주 상무·제주 유나이티드·울산 현대(2017·2018·2020), 톈진 취안젠(2018), 2019~2020 중국 팀(Beijing Renhe, Chongqing Dangdai Lifan, Dalian Yifang, Guangzhou R&F, Guangzhou Evergrande Taobao, Hebei China Fortune, Henan Jianye, Jiangsu Suning, Shandong Luneng Taishan, Shanghai Greenland Shenhua, Tianjin Teda). 이동국·이재성 자료와 2017~2018 같은 경기 이름 모두 같음.
+
+## 12. 스크래치 검증 결과
+- add_players(belotti 앵커) → build → verify check: 기존 385명 동일, 김민재 추가, 콘솔 오류 0(이름 수정 전 실행; 이름 수정은 김민재 M 행만 바꿈 → 다시 build·elo_table 확인).
+- league_rank_apply 바뀌는 행 0, era/world/second/second_x 도구 김민재 행 이동 0(포르투갈 2부 −3~−6 이동은 김민재와 무관한 기존 상태), elo_table 값이 여럿인 팀-시즌 0.
+- SOC 19.41 · 333경기 11골 6도움 26,728분 · 3-peak 3.98(24/25 5.92, 22/23 3.39, 23/24 2.64) · 5-peak 3.29 · 10-peak 1.94 · SOC-CAR 9.21.
+- 클럽별 SOC: 바이에른 10.87, 전북 3.64, 나폴리 3.39, 페네르바흐체 1.51, 베이징 0.

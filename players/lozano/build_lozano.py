@@ -39,10 +39,10 @@ TIES = {r["gameId"]: r for r in rd("tm_two_leg_ties.csv")}
 DATE_FIX = {"2485596": "2014-09-13"}   # 티후아나전: ESPN 킥오프(현지 9.13 토 저녁)·Xolos 구단 기사(Week 8) — TM UTC 9.15는 틀림(judgments.md 1절)
 MIN_FIX = {"2449155": 90}   # 코파 MX 2014 클라우수라 8강 몬테레이전: 대회 규정상 연장 없이 바로 승부차기(위키백과), TM 120분 → 90분
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
-OPP_NAME = {}
+OPP_NAME = {"Jaguares FC": "Chiapas FC", "Club Atlético Morelia": "Monarcas Morelia"}   # 2014.7부터: 기존 자료(호나우지뉴·지냑 등)의 같은 팀×시즌 표기. 2013-14는 발렌시아 자료처럼 TM 이름 그대로
 def opp(g):
     o = re.sub(r"\s*\(\s*-?\s*\d{4}\s*(-\s*\d{4})?\s*\)", "", g["opponent"]).strip()
-    return OPP_NAME.get(o, o)
+    return OPP_NAME.get(o, o) if ldate(g) >= "2014-07-01" else o
 def rnd_of(g): return g["round"] or ""
 
 # ---------------------------------------------------------------- 대회 코드
@@ -299,6 +299,9 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import league_points as PTS
 MAPNEED = []
 def lv_value(lv, d, o=None):
+    mb = re.match(r"^벨리즈 1부 (\d{4})-(\d{2}) (\d+)위/(\d+)팀", lv)
+    if mb:   # tools/league_rank_apply.py KO에 벨리즈가 없어 라벨을 읽지 못함 → 같은 식(Opta 리그 점수 기준 1부 수준 + 순위 곡선)으로 직접 계산(judgments.md 4절)
+        return int(round(_LRA["value"]("Belize", 1, 2000 + int(mb.group(2)), False, int(mb.group(3)), int(mb.group(4)))))
     if "순위 없음" in lv.split(" (")[0]:   # 순위 없는 행: 그 단계 기준점(tools/league_rank_apply.py base())
         p = _LRA["parse"](lv.split(" (")[0].replace(" 순위 없음", " 1위/20팀"), d)
         return int(round(_LRA["base"](*p[:4])))

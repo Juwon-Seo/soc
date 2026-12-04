@@ -39,7 +39,19 @@ for r in rd("kmj_goal_assist_events.csv"):
 DATE_FIX = {"3192147": "2019-07-24"}
 MIN_FIX = {}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
-def opp(g): return re.sub(r"\s*\(\s*-?\s*\d{4}\s*(-\s*\d{4})?\s*\)", "", g["opponent"]).strip()
+# 상대 이름: TM은 현재 이름(김천 상무·제주 SK·울산 HD 등)을 줌 → 같은 해 다른 선수 자료(이동국·이재성·오스카 등)에서 가장 많이 쓴 그 시절 이름으로
+NAME_FIX = {("2017", "Gimcheon Sangmu"): "Sangju Sangmu", ("2018", "Gimcheon Sangmu"): "Sangju Sangmu", ("2017", "Jeju SK"): "Jeju United",
+            ("2018", "Jeju SK"): "Jeju United", ("2017", "Ulsan HD FC"): "Ulsan Hyundai", ("2018", "Ulsan HD FC"): "Ulsan Hyundai",
+            ("2020", "Ulsan HD FC"): "Ulsan Hyundai", ("2018", "Tianjin Tianhai"): "Tianjin Quanjian",
+            ("2019", "Beijing Chengfeng"): "Beijing Renhe", ("2019", "Chongqing Liangjiang Athletic"): "Chongqing Dangdai Lifan",
+            ("2019", "Dalian Professional"): "Dalian Yifang", ("2019", "Guangzhou City"): "Guangzhou R&F",
+            ("2019", "Guangzhou FC"): "Guangzhou Evergrande Taobao", ("2019", "Hebei FC"): "Hebei China Fortune", ("2020", "Hebei FC"): "Hebei China Fortune",
+            ("2019", "Henan FC"): "Henan Jianye", ("2019", "Jiangsu FC"): "Jiangsu Suning", ("2019", "Shandong Taishan"): "Shandong Luneng Taishan",
+            ("2020", "Shandong Taishan"): "Shandong Luneng Taishan", ("2019", "Shanghai Shenhua"): "Shanghai Greenland Shenhua",
+            ("2019", "Tianjin Jinmen Tiger"): "Tianjin Teda"}
+def opp(g):
+    n = re.sub(r"\s*\(\s*-?\s*\d{4}\s*(-\s*\d{4})?\s*\)", "", g["opponent"]).strip()
+    return NAME_FIX.get((ldate(g)[:4], n), n)
 def rnd_of(g): return g["round"] or ""
 
 # ---------------------------------------------------------------- 대회 코드
