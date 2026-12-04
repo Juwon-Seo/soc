@@ -471,7 +471,7 @@ for m in M:
 
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
 if __name__ == "__main__":
-    open(OUT_JS, "w", encoding="utf-8").write(f"const ARB_E={J(E)};\nconst ARB_M={J(M)};\nconst ARB_NOTE={J(NOTE)};\n")
+    open(OUT_JS, "w", encoding="utf-8").write(f"const VDJ_E={J(E)};\nconst VDJ_M={J(M)};\nconst VDJ_NOTE={J(NOTE)};\n")
     keys = ["type", "opp", "elo", "comp", "min", "gf", "ga", "ko", "pk", "date", "et", "dm", "lv", "note", "tie"]
     json.dump({"E": [dict(zip(keys, r)) for r in E], "M": M, "note": NOTE, "judgments": judg, "assist_status": A_STATUS, "espn_only": ESPN_ONLY,
                "cross_check": CROSS, "elo_sources": ELO_SRC, "table_label_diffs": TABLE_DIFF,
