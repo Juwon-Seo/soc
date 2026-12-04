@@ -429,11 +429,26 @@ thead th.dropR{box-shadow:inset -3px 0 0 var(--pitch)}
 .srcbox ul.notes{font-size:.82rem;color:var(--muted);max-height:calc(10 * 1.55em + 22px);overflow-y:auto;overscroll-behavior:auto;padding-right:10px;scrollbar-width:thin}
 .srcbox ul.notes:focus-visible{outline:2px solid var(--pitch);outline-offset:2px;border-radius:4px}
 #tabs .tab{flex:0 0 auto;white-space:nowrap}
+/* 화면 맞춤(v1.348): 넓은 화면은 본문 폭을 넓히고 옆 칸 표·기록 표를 조금 촘촘히 해 가로 스크롤 없이 보이게, 좁은 화면은 짧은 표의 남는 몇 px 넘침을 없앰 */
+.wrap{max-width:1360px}
+@media (min-width:1181px){#compTbl td,#compTbl th,#clubTbl td,#clubTbl th{padding:4px 3px}#clubTbl td:first-child{min-width:0}}
+@media (min-width:641px){.rec td:not(.num):not(.mono){white-space:normal;word-break:keep-all}.rec td .sub,.rec td:nth-child(7) .sub *{white-space:normal}}
+@media (min-width:1181px) and (max-width:1300px){#yrSec .yr td,#yrSec .yr th{padding:4px 3px}#yrSec table{font-size:.74rem}}
+@media (min-width:1301px){.side table{font-size:.76rem}.side th,.side td,.side .yr td,.side .yr th{padding:4px 3px}.rec{font-size:.76rem}.rec th,.rec td{padding:5px 3px}}
+@media (max-width:640px){#compTbl td,#compTbl th,#clubTbl td,#clubTbl th{padding:5px 4px}.heat td{padding:5px 1px}}
+@media (max-width:400px){#compTbl td,#compTbl th{padding:5px 3px}}
+#mrows td:nth-child(2),#mrows td:nth-child(3),#mrows td:nth-child(4){white-space:normal;word-break:keep-all}
+@media (max-width:640px){#mrows td,#matchBox thead th{padding:5px 2px;font-size:.72rem}#mrows td.mono{font-weight:500}}
+.nw{white-space:nowrap}
+.fgrp{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:100%}
+@media (max-width:480px){.fgrp{gap:4px 6px}.fgrp>.hint{flex-basis:100%}}
+table.hon td:first-child{word-break:keep-all}
+@media (max-width:640px){table.hon td:first-child{width:7.6em}}
 </style>
 <div class="wrap">
   <header>
     <button type="button" class="reload" id="reloadBtn" title="페이지를 새로 불러옵니다" aria-label="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg><span>새로고침</span></button>
-    <h1>클럽 SOC <span style="font-size:.72em">(축구력) 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.347</span></h1>
+    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.348</span></h1>
     <p>국가대표 SOC 계산기와 같은 방식으로 클럽 경력의 누적 기여도를 셉니다. 골·도움마다 그 순간 팀의 기대 승점이 얼마나 올랐는지(S), 상대 팀의 수준을 추정 Elo로 환산한 상대 보정(O), 리그·컵·대륙 대회의 비중(C)을 곱해 값어치를 매기고 클럽 경력 전체를 더합니다.</p>
     <div class="formula">SOC = Σ 기본값 × S × O × C<br>기본값 = 골 1.0 (PK 골 <span id="fPk">0.8</span>) · 도움 <span id="fAst">0.6</span><br>S = [ 골 넣은 뒤 기대 승점 − 골 넣기 전 기대 승점 ] ÷ 평균적인 골 1개의 기대 승점 증가량 · 리그는 무승부 1점, 단판 토너먼트는 1.5점<br>두 경기 합산 토너먼트의 S = [ 골 뒤 진출 기대값 − 골 전 진출 기대값 ] ÷ 평균적인 골 1개의 기대 승점 증가량(단판과 같은 기준, 최대 2.83) · 진출 기대값 = 3 × 진출 확률 (원정 다득점·연장·승부차기 반영)<br>O = e^(계수 × (상대 추정 Elo − 기준 Elo)) · 추정 Elo = 리그 수준 + 그 시즌 최종 순위 (리그 표가 없는 상대는 당시 수준 추정)<br>C = (대회 중요도 ÷ 25)^강도 · 국내컵 &lt; 리그 = 유로파 &lt; 챔스 리그·조별 &lt; 챔스 토너먼트 · 준결승·결승은 가산</div>
   </header>
@@ -456,7 +471,7 @@ thead th.dropR{box-shadow:inset -3px 0 0 var(--pitch)}
     </div>
     <div id="cmpTableWrap">
       <div class="cmpfind"><input type="search" id="cmpFind" placeholder="선수 이름 찾기 (초성도 됨: ㅅㅎㅁ)" autocomplete="off" aria-label="비교 표에서 선수 찾기" role="combobox" aria-expanded="false" aria-controls="cmpFindList"><ul id="cmpFindList" class="findlist" role="listbox" hidden></ul></div>
-      <div class="cmppos"><span class="hint" style="margin:0">포지션</span><div class="seg" role="group" aria-label="포지션 필터" id="cmpPosSeg"><button type="button" data-pos="" aria-pressed="true">전체</button><button type="button" data-pos="FW" aria-pressed="false">공격수</button><button type="button" data-pos="WG" aria-pressed="false">윙어</button><button type="button" data-pos="MF" aria-pressed="false">미드필더</button><button type="button" data-pos="DF" aria-pressed="false">수비수</button></div><span class="hint" style="margin:0">상태</span><div class="seg" role="group" aria-label="현역·은퇴 필터" id="cmpStatSeg"><button type="button" data-stat="" aria-pressed="true">전체</button><button type="button" data-stat="act" aria-pressed="false">현역</button><button type="button" data-stat="ret" aria-pressed="false">은퇴</button></div><label class="chk cmpconf">대륙 <select id="cmpConf" aria-label="출신 대륙(대륙축구연맹)"><option value="">모든 대륙</option><option value="UEFA">유럽 (UEFA)</option><option value="CONMEBOL">남미 (CONMEBOL)</option><option value="CAF">아프리카 (CAF)</option><option value="AFC">아시아 (AFC)</option><option value="CONCACAF">북중미 (CONCACAF)</option><option value="OFC">오세아니아 (OFC)</option></select></label><label class="chk cmpconf" id="cmpNatWrap" hidden>국가 <select id="cmpNat" aria-label="국가"></select></label><span class="cnt" id="cmpPosCnt"></span></div>
+      <div class="cmppos"><span class="fgrp"><span class="hint" style="margin:0">포지션</span><div class="seg" role="group" aria-label="포지션 필터" id="cmpPosSeg"><button type="button" data-pos="" aria-pressed="true">전체</button><button type="button" data-pos="FW" aria-pressed="false">공격수</button><button type="button" data-pos="WG" aria-pressed="false">윙어</button><button type="button" data-pos="MF" aria-pressed="false">미드필더</button><button type="button" data-pos="DF" aria-pressed="false">수비수</button></div></span><span class="fgrp"><span class="hint" style="margin:0">상태</span><div class="seg" role="group" aria-label="현역·은퇴 필터" id="cmpStatSeg"><button type="button" data-stat="" aria-pressed="true">전체</button><button type="button" data-stat="act" aria-pressed="false">현역</button><button type="button" data-stat="ret" aria-pressed="false">은퇴</button></div></span><label class="chk cmpconf">대륙 <select id="cmpConf" aria-label="출신 대륙(대륙축구연맹)"><option value="">모든 대륙</option><option value="UEFA">유럽 (UEFA)</option><option value="CONMEBOL">남미 (CONMEBOL)</option><option value="CAF">아프리카 (CAF)</option><option value="AFC">아시아 (AFC)</option><option value="CONCACAF">북중미 (CONCACAF)</option><option value="OFC">오세아니아 (OFC)</option></select></label><label class="chk cmpconf" id="cmpNatWrap" hidden>국가 <select id="cmpNat" aria-label="국가"></select></label><span class="cnt" id="cmpPosCnt"></span></div>
       <p class="hint cmpsorthint">머리행 클릭: 큰 순 → 작은 순 → 기본 순서 · 선수 이름을 누르면 그 선수 탭으로 이동 · 위의 '대회' 선택이 적용되고 기간은 통산 <button type="button" class="linkbtn" id="cmpSortReset" hidden>기본 순서로</button> · <button type="button" class="linkbtn colbtn" data-ct="compareTbl" aria-expanded="false" aria-controls="cmpColPanel">열 편집</button></p>
       <div class="colpanel" id="cmpColPanel" data-ct="compareTbl" hidden></div>
       <div class="tablebox cmpbox capped" id="cmpBox"><table id="compareTbl"></table></div>
@@ -2031,7 +2046,7 @@ function renderChart(S){
   else{const y0=new Date(x0*864e5).getUTCFullYear(),y1=new Date(x1*864e5).getUTCFullYear();/* 연도 눈금: 뒷자리 두 자리, 글자가 겹치지 않게 연도 사이 최소 28px */const ppy=(W-ml-mr)/Math.max(1,(x1-x0)/365.25),yst=Math.max(1,Math.ceil(28/ppy));for(let y=y0+1;y<=y1;y+=yst){const xv=dnum(y+"-01-01");xa+=`<line x1="${sx(xv)}" x2="${sx(xv)}" y1="${mt}" y2="${H-mb}" opacity=".5"/><text class="num" x="${sx(xv)}" y="${H-mb+18}" text-anchor="middle">${String(y).slice(2)}</text>`}}
   xa+="</g>";
   let ser='<g class="series">';const labs=[];
-  series.forEach(o=>{const col="var(--s"+o.slot+")";let d="";o.pts.forEach((p,i)=>{d+=(i?"L":"M")+sx(p.x).toFixed(1)+" "+sy(p.y).toFixed(1)});ser+=`<path d="${d}" stroke="${col}"/>`;const lp=o.pts[o.pts.length-1];ser+=`<circle cx="${sx(lp.x)}" cy="${sy(lp.y)}" r="3.5" fill="${col}"/>`;labs.push({y:sy(lp.y),x:sx(lp.x),t:o.s.p.name+" "+f2(lp.y),col})});ser+="</g>";
+  series.forEach(o=>{const col="var(--s"+o.slot+")";let d="";o.pts.forEach((p,i)=>{d+=(i?"L":"M")+sx(p.x).toFixed(1)+" "+sy(p.y).toFixed(1)});ser+=`<path d="${d}" stroke="${col}"/>`;const lp=o.pts[o.pts.length-1];ser+=`<circle cx="${sx(lp.x)}" cy="${sy(lp.y)}" r="3.5" fill="${col}"/>`;labs.push({y:sy(lp.y),x:sx(lp.x),t:endLab(o.s.p.name,lp.y,mr-14),col})});ser+="</g>";
   labs.sort((a,b)=>a.y-b.y);for(let i=1;i<labs.length;i++)if(labs[i].y-labs[i-1].y<14)labs[i].y=labs[i-1].y+14;
   let lb='<g class="leaders">';labs.forEach(l=>{lb+=`<path d="M${l.x+5} ${l.y} H${W-mr+6}" stroke="${l.col}"/><text class="endlab" x="${W-mr+10}" y="${l.y+4}">${esc(l.t)}</text>`});lb+="</g>";
   svg.innerHTML=g+xa+ser+lb+`<line class="xh" id="chartXh" x1="0" x2="0" y1="${mt}" y2="${H-mb}" visibility="hidden"/>`;
@@ -2379,6 +2394,8 @@ function seasonNav(p){const k=st.period||"";if(!k.startsWith("s:"))return {};con
   [...p.entries.map(e=>e.date),...p.matches.map(m=>m.date)].filter(Boolean).forEach(d=>{const s=seasonOf(d,pClub(p,d));if(!F[s]||d<F[s])F[s]=d});
   const L=Object.keys(F).sort((a,b)=>F[a]<F[b]?-1:F[a]>F[b]?1:0),i=L.indexOf(cur);return i<0?{}:{prev:L[i-1],next:L[i+1]}}
 document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest(".snb[data-per]");if(b&&!b.hidden)yrSetPeriod(b.dataset.per)});
+/* 비교 그래프 끝 이름표(v1.348): 좁은 화면은 SOC를 정수로, 이름이 오른쪽 여백을 넘으면 마지막 낱말만 */
+function endLab(nm,v,room){const est=t=>[...t].reduce((a,c)=>a+(c.charCodeAt(0)>0x1100?11.5:7),0);const n=room<100?Math.round(v):f2(v),t=nm+" "+n;return est(t)<=room?t:nm.split(" ").pop()+" "+n}
 /* 대회별·팀별 SOC 표의 이름 칸: 누르면 그 대회·팀 필터(켜진 것을 다시 누르면 해제) */
 function rowLink(label,kind,val,on){return `<button type="button" class="rowlink" data-${kind}="${esc(val)}" aria-pressed="${!!on}" title="${esc(label)}${on?" 필터 해제":"만 보기"}">${esc(label)}</button>`}
 document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest(".rowlink,#compAll,#clubAll");if(!b)return;
