@@ -35,9 +35,9 @@ TM+ESPN(득점 기록·문자 중계) 일치 16개 → 넣음.
 ESPN 도움자 없음 → 다른 출처로 확인해 넣은 8개:
 | 날짜 | 상대 | 분 | 득점자 | 출처 |
 |---|---|---|---|---|
-| 2015-08-22 | 프리브람(체코 1부) | **17** | 바르테크 | TM(유형 없음, 57분) + 보헤미안스 구단 공식 기록 GA 17'. 전반 1:0이라 17분이 맞음(D3) → 분 17, 골 전 0-0 |
-| 2015-12-05 | 야블로네츠 | 47 | 바르테크 | TM Cross + 구단 기록 GA 47' + 구단 경기 기사(bohemians.cz, 시크의 크로스) |
-| 2016-03-19 | 슬로바츠코 | 64 | 모스케라 | TM Header + 구단 기록 GA 64' + 구단 경기 기사(archiv.bohemians.cz "Three points in second half": 하프라인에서 시크가 모스케라에게 → 모스케라 돌파 슛이 굴절돼 들어감; 굴절은 득점자 본인 슛) |
+| 2015-08-22 | 프리브람(체코 1부) | **17** | 바르테크 | TM(유형 없음, 57분) + 보헤미안스 구단 공식 기록 GA 17' + **리그 공식 사이트 경기 기사 chanceliga.cz/zapas/5353(ČTK: 'Schick táhl míč po levé straně … centr přetáhnout na zadní tyč, kdy zcela volný David Bartek zblízka dostal míč hlavou do sítě', 공식 골 17분)** + Sport.cz 인터뷰 2015-08-23('poslal oblouček na vzdálenější tyč, kde jsem instinktivně cítil Davida Barteka'). → 분 17, 골 전 0-0 |
+| 2015-12-05 | 야블로네츠 | 47 | 바르테크 | TM Cross + 구단 기록 GA 47'·구단 기사 + **리그 공식 사이트 chanceliga.cz/zapas/5444(ČTK: 'Ve 47. minutě Schick z levé strany nacentroval před branku a David Bartek překonal Hrubého', 공식 득점자 47' Bartek)**. 반대 기록: 야블로네츠 구단 기사(fkjablonec.cz zapas.asp?id=7608)는 '시크의 크로스를 하누세크가 자기 골문에' — 같은 페이지 득점자 목록은 바르테크. 공식 기록(리그) 우선 선례대로 바르테크 골·시크 도움 유지 |
+| 2016-03-19 | 슬로바츠코 | 64 | 모스케라 | TM Header + 구단 기록 GA 64'·구단 기사 + **리그 공식 사이트 chanceliga.cz/zapas/5488(ČTK: 'Schick hlavou poslal do úniku Kolumbijce Mosqueru, který z úhlu i díky Košútově teči překonal Heču')** — 코슈트 굴절은 득점자 본인 슛 |
 | 2019-01-14 | 엔텔라(CIT) | 45+2 | 마르카노 | TM Pass + goal.com/it + calciomercato.com + football-italia |
 | 2021-10-03 | 빌레펠트 | 18 | 디아비 | TM Pass + bayer04.de("diagonal ball … flicked on by Schick to Moussa Diaby") + t-online("Der Tscheche spielte weiter auf Diaby") + bundesliga.com("Wirtz and Schick combined to tee up Diaby") |
 | 2023-12-03 | 도르트문트 | 79 | 보니페이스 | TM Pass + bundesliga.com 라인업("assist: Schick") + bayer04.de("Schick popped up in the box and squared the ball … tap into an empty net") |
@@ -45,7 +45,7 @@ ESPN 도움자 없음 → 다른 출처로 확인해 넣은 8개:
 | 2024-04-03 | 뒤셀도르프(DFB 준결승) | 7 | 프림퐁 | TM Pass + bundesliga.com("assist: Schick") + bayer04.de("[Xhaka played him in] who threaded the ball on to Frimpong") + dfb.de("Ball nicht richtig traf, aber so unkontrolliert an Frimpong weiterleitete") + ZDF |
 
 판단 메모:
-- 보헤미안스 3개: 체코 리그는 ESPN 자료가 없음. 2014.8 뒤 규칙(두 출처)을 "TM + 독립 출처 1곳(구단 공식 경기별 기록이 도움을 명시)"으로 적용. 구단 기록과 구단 기사는 같은 발행처라 한 출처로 봄. 엄격히 'TM 외 독립 출처 2곳'을 요구하면 3개 모두 빠짐(독립 언론 기사는 못 찾음; worldfootball/fbref는 금지 출처라 쓰지 않음). **사용자 확인 필요 항목**.
+- 보헤미안스 3개(조정자 후속 요청으로 재확인): 구단 기록·구단 기사(한 출처 계열) 외에 **독립 출처로 체코 리그 공식 사이트(chanceliga.cz, 옛 fortunaliga.cz)의 경기 기사(ČTK)** 가 3경기 모두 시크의 패스/크로스/헤더 패스를 명시 → TM + 구단 + 독립(리그 공식) 충족, 3개 모두 유지. 프리브람전은 Sport.cz도 확인. 검색에 나온 worldfootball/fbref 도움 표기는 금지 출처라 쓰지 않음.
 - 쾰른·뒤셀도르프: ESPN(Opta)은 '시크 슛 막힘' 뒤 프림퐁 골로 적음. 기사 3~4곳은 시크의 (잘 맞지 않은) 터치가 그대로 프림퐁에게 간 장면으로 적고 상대에 맞았다는 기술이 없음 → 리바운드가 아니라 도움(사용자 규칙 (b): 신뢰 기사 + 리그 공식 기록). 엄격하게 Opta 분류를 따르면 2개 빠짐 — 참고.
 - 빌레펠트: TM 단독이지만 다른 출처 2곳(bayer04.de, t-online)이 시크의 마지막 패스를 명시 → 넣음. 비르츠 자료(wir.js)에도 이 골 도움 없음(일관).
 
@@ -102,7 +102,7 @@ ESPN 도움자 없음 → 다른 출처로 확인해 넣은 8개:
 - 제외: EL 준우승 2023-24, 유로 2020 득점 공동 1위·대표팀, 체코 올해의 유망주 2016, 키커 시즌 팀(사무국·선수협회 아님), 월간 선수상.
 
 ## 8. 미확인·사용자 확인 항목
-1. 보헤미안스 도움 3개: TM + 구단 공식 기록(+구단 기사)만, 독립 언론 출처 없음.
+1. (해결) 보헤미안스 도움 3개: 리그 공식 사이트 경기 기사로 독립 확인 → 유지. 야블로네츠전은 야블로네츠 구단 기사만 자책골로 적음(공식 기록 따름).
 2. 쾰른·뒤셀도르프 프림퐁 골 도움: Opta '슛 막힘' 분류와 기사 묘사가 다름 → 기사 기준으로 넣음.
 3. 프리브람 도움 시각 57→17(구단 기록).
 4. 올림피아 흐라데츠크랄로베 이름·4부 수준(체코어 위키백과).
