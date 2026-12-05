@@ -1,0 +1,990 @@
+gameId,dateUTC,season,seasonId,competitionId,group,gameDay,venue,clubId,opponentId,score_club,score_opp,gameState,isNational,participation,isStarting,playedMinutes,goals,assists,penGoals,penMissed,ownGoals,yellow,red,teamGoalsOnPitch,oppGoalsOnPitch,gameDuration,shirt,captain,playedForAnotherTeamGameId,report_created
+3297493,2003-02-05T13:00:00+00:00,2003,2002,CLI,3,7,away,1143,14662,1,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3297496,2003-02-26T13:00:00+00:00,2003,2002,CLI,3,8,home,1143,2352,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3297498,2003-03-12T13:00:00+00:00,2003,2002,CLI,3,9,home,1143,221,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3297499,2003-03-19T13:00:00+00:00,2003,2002,CLI,3,10,home,1143,14662,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3297502,2003-03-27T13:00:00+00:00,2003,2002,CLI,3,11,away,1143,2352,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3297504,2003-04-16T12:00:00+00:00,2003,2002,CLI,3,12,away,1143,221,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2318578,2003-11-14T23:00:00+00:00,04/05,2004,WMQ4,A,3,away,5750,3581,1,2,regularly_terminated,1,in squad,False,,,,,,,,,,,90,23,False,,1
+2318583,2003-11-18T23:00:00+00:00,04/05,2004,WMQ4,A,4,home,5750,3584,0,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+4218248,2004-01-15T00:00:00+00:00,2004,2003,OLCF,B,4,away,75238,52540,2,5,regularly_terminated,1,played,False,45,0,0,0,0,0,0,,1,2,90,0,False,,1
+3297645,2004-02-12T13:00:00+00:00,2004,2003,CLI,5,1,home,1143,866,0,0,regularly_terminated,0,played,True,35,0,0,0,0,0,0,,0,0,90,8,False,,1
+3297648,2004-02-26T13:00:00+00:00,2004,2003,CLI,5,2,away,1143,2729,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3297649,2004-03-02T13:00:00+00:00,2004,2003,CLI,5,3,away,1143,1234,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,2,90,0,False,,1
+3345949,2004-03-09T23:00:00+00:00,03/04,2003,FS,,28,away,5750,6303,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+3297652,2004-03-16T13:00:00+00:00,2004,2003,CLI,5,4,home,1143,1234,1,0,regularly_terminated,0,played,False,30,0,0,0,0,0,0,,1,0,90,0,False,,1
+3297653,2004-03-23T13:00:00+00:00,2004,2003,CLI,5,5,home,1143,2729,3,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2320420,2004-03-30T21:30:00+00:00,04/05,2004,WMQ4,A,5,away,5750,3437,0,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+3297656,2004-04-20T12:00:00+00:00,2004,2003,CLI,5,6,away,1143,866,2,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3135768,2004-04-27T22:00:00+00:00,03/04,2003,FS,,12,away,5750,3590,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,0,90,0,False,,1
+2320427,2004-06-02T21:00:00+00:00,04/05,2004,WMQ4,A,6,home,5750,3816,2,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2320429,2004-06-04T22:00:00+00:00,04/05,2004,WMQ4,A,7,home,5750,5233,3,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1022215,2004-07-07T20:00:00+00:00,2004,2003,COPA,B,1,away,5750,3437,1,6,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1022220,2004-07-09T22:00:00+00:00,2004,2003,COPA,B,2,away,5750,3449,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1022226,2004-07-12T22:00:00+00:00,2004,2003,COPA,B,3,away,5750,6303,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2373382,2004-09-05T18:15:00+00:00,04/05,2004,WMQ4,A,8,away,5750,3449,0,1,regularly_terminated,1,played,False,8,0,0,0,0,0,0,,0,0,90,0,False,,1
+2373390,2004-10-10T23:00:00+00:00,04/05,2004,WMQ4,A,9,home,5750,3700,2,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2373395,2004-10-13T22:00:00+00:00,04/05,2004,WMQ4,A,10,away,5750,3504,1,3,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+3542698,2004-10-20T12:00:00+00:00,04/05,2004,FS,,3,away,5750,3444,2,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,0
+3345947,2004-10-26T22:00:00+00:00,04/05,2004,FS,,10,away,5750,6303,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2373396,2004-11-17T13:00:00+00:00,04/05,2004,WMQ4,A,11,home,5750,3439,1,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2867250,2005-01-25T23:00:00+00:00,04/05,2004,FS,,17,home,5750,3577,2,0,regularly_terminated,1,played,False,45,0,0,0,0,0,0,,2,0,90,0,False,,1
+2867251,2005-01-28T23:00:00+00:00,04/05,2004,FS,,17,home,5750,3577,2,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,0,90,0,False,,1
+3602162,2005-02-09T21:00:00+00:00,04/05,2004,FS,,50,away,5750,3700,0,3,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2864696,2005-02-15T23:00:00+00:00,04/05,2004,FS,,17,away,5750,8497,2,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,2,1,90,0,False,,1
+2373405,2005-03-26T23:00:00+00:00,04/05,2004,WMQ4,A,12,home,5750,3581,5,2,regularly_terminated,1,played,True,90,2,0,0,0,0,0,,5,2,90,16,False,,1
+2373409,2005-03-29T22:00:00+00:00,04/05,2004,WMQ4,A,13,away,5750,3584,2,2,regularly_terminated,1,played,True,90,1,0,0,0,0,0,,2,2,90,16,False,,1
+2373412,2005-06-04T21:00:00+00:00,04/05,2004,WMQ4,A,14,home,5750,3437,2,0,regularly_terminated,1,played,True,84,0,0,0,0,0,0,,1,0,90,5,False,,1
+2373417,2005-06-08T20:00:00+00:00,04/05,2004,WMQ4,A,15,away,5750,3816,0,3,regularly_terminated,1,played,True,53,0,0,0,0,0,0,,0,2,90,5,False,,1
+2329060,2005-06-10T22:00:00+00:00,04/05,2004,FS,,6,away,5750,3376,1,1,regularly_terminated,1,played,False,45,0,0,0,0,0,0,,0,0,90,0,False,,1
+43272,2005-08-09T19:05:00+00:00,05/06,2005,CLQ,3RH,5,away,1050,29,2,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,,False,,1
+2517230,2005-08-16T22:00:00+00:00,04/05,2004,FS,,9,home,5750,3504,3,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+43300,2005-08-24T20:00:00+00:00,05/06,2005,CLQ,3RR,6,home,1050,29,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+37214,2005-08-28T17:00:00+00:00,05/06,2005,ES1,,1,away,1050,331,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2373421,2005-09-02T22:00:00+00:00,04/05,2004,WMQ4,A,16,away,5750,5233,2,1,regularly_terminated,1,played,True,45,0,0,0,0,0,0,,1,1,90,0,False,,1
+37220,2005-09-11T17:00:00+00:00,05/06,2005,ES1,,2,home,1050,368,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+35581,2005-09-14T18:45:00+00:00,05/06,2005,CL,D,1,home,1050,985,0,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,20,False,,1
+35971,2005-09-18T15:00:00+00:00,05/06,2005,ES1,,3,away,1050,2687,1,1,regularly_terminated,0,played,True,77,0,0,0,0,0,0,,1,1,90,20,False,,1
+37226,2005-09-21T19:00:00+00:00,05/06,2005,ES1,,4,home,1050,940,1,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,,False,,1
+37229,2005-09-24T18:00:00+00:00,05/06,2005,ES1,,5,away,1050,714,2,1,regularly_terminated,0,played,False,17,0,0,0,0,0,0,,0,0,90,0,False,,1
+35622,2005-09-27T18:45:00+00:00,05/06,2005,CL,D,2,away,1050,1082,0,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,20,False,,1
+37236,2005-10-02T15:00:00+00:00,05/06,2005,ES1,,6,home,1050,621,3,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2373426,2005-10-07T22:00:00+00:00,04/05,2004,WMQ4,A,17,home,5750,3449,0,0,regularly_terminated,1,played,True,56,0,0,0,0,0,0,,0,0,90,5,False,,1
+2373434,2005-10-11T22:00:00+00:00,04/05,2004,WMQ4,A,18,away,5750,3700,0,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+35866,2005-10-15T16:00:00+00:00,05/06,2005,ES1,,7,away,1050,1108,1,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,20,False,,1
+35624,2005-10-18T18:45:00+00:00,05/06,2005,CL,D,3,home,1050,294,1,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,20,False,,1
+37248,2005-10-23T15:00:00+00:00,05/06,2005,ES1,,8,home,1050,237,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+49090,2005-10-26T18:00:00+00:00,05/06,2005,ES1,,11,away,1050,150,3,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+49107,2005-10-30T21:00:00+00:00,05/06,2005,ES1,,9,away,1050,13,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+35626,2005-11-02T19:45:00+00:00,05/06,2005,CL,D,4,away,1050,294,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+49109,2005-11-05T22:00:00+00:00,05/06,2005,ES1,,10,home,1050,1049,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1069029,2005-11-13T16:45:00+00:00,05/06,2005,FS,,4,away,5750,3442,0,3,regularly_terminated,1,played,True,56,0,0,0,0,0,0,,0,1,90,16,False,,1
+37261,2005-11-19T18:00:00+00:00,05/06,2005,ES1,,12,home,1050,142,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+35627,2005-11-22T19:45:00+00:00,05/06,2005,CL,D,5,away,1050,985,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+37263,2005-11-27T17:00:00+00:00,05/06,2005,ES1,,13,away,1050,897,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+37265,2005-12-04T19:00:00+00:00,05/06,2005,ES1,,14,home,1050,131,0,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,20,False,,1
+35629,2005-12-07T19:45:00+00:00,05/06,2005,CL,D,6,home,1050,1082,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+37272,2005-12-10T22:00:00+00:00,05/06,2005,ES1,,15,away,1050,681,3,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+37276,2005-12-18T17:00:00+00:00,05/06,2005,ES1,,16,home,1050,3709,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+37279,2005-12-21T20:00:00+00:00,05/06,2005,ES1,,17,away,1050,1084,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3542644,2005-12-27T13:00:00+00:00,05/06,2005,FS,,5,away,5750,3499,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1060227,2005-12-27T23:00:00+00:00,05/06,2005,FS,,1,away,5750,13497,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2427835,2006-01-08T16:00:00+00:00,05/06,2005,ES2,,19,home,2867,2296,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2427841,2006-01-15T11:00:00+00:00,05/06,2005,ES2,,20,away,2867,134,1,1,regularly_terminated,0,played,False,9,0,0,0,0,0,0,,1,0,90,14,False,,1
+2427857,2006-01-22T16:00:00+00:00,05/06,2005,ES2,,21,home,2867,7971,1,0,regularly_terminated,0,played,False,28,0,0,0,0,0,0,,0,0,90,14,False,,1
+2701914,2006-01-24T23:00:00+00:00,05/06,2005,FS,,18,home,5750,3590,1,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2427868,2006-01-29T16:30:00+00:00,05/06,2005,ES2,,22,home,2867,4053,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,14,False,,1
+2427872,2006-02-04T17:30:00+00:00,05/06,2005,ES2,,23,away,2867,648,0,1,regularly_terminated,0,played,False,23,0,0,0,0,0,0,,0,0,90,14,False,,1
+2427884,2006-02-12T11:00:00+00:00,05/06,2005,ES2,,24,home,2867,2448,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2427898,2006-02-19T11:00:00+00:00,05/06,2005,ES2,,25,away,2867,366,1,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,14,False,,1
+2427906,2006-02-25T17:30:00+00:00,05/06,2005,ES2,,26,home,2867,1533,0,0,regularly_terminated,0,played,False,35,0,0,0,0,0,0,,0,0,90,14,False,,1
+1097818,2006-03-01T19:45:00+00:00,05/06,2005,FS,,3,away,5750,3379,0,1,regularly_terminated,1,played,True,68,0,0,0,0,0,0,,0,1,90,5,False,,1
+2427919,2006-03-05T11:00:00+00:00,05/06,2005,ES2,,27,away,2867,7972,1,2,regularly_terminated,0,played,False,28,0,0,0,0,0,0,,0,0,90,14,False,,1
+2427932,2006-03-12T11:00:00+00:00,05/06,2005,ES2,,28,home,2867,3368,4,1,regularly_terminated,0,played,False,8,0,0,0,0,0,0,,1,0,90,14,False,,1
+2427937,2006-03-18T17:30:00+00:00,05/06,2005,ES2,,29,away,2867,606,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2427956,2006-03-26T16:00:00+00:00,05/06,2005,ES2,,30,home,2867,1176,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1149996,2006-03-29T22:00:00+00:00,05/06,2005,FS,,6,away,5750,3435,0,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2427965,2006-04-02T15:30:00+00:00,05/06,2005,ES2,,31,away,2867,1531,1,1,regularly_terminated,0,played,True,53,0,0,0,0,0,0,,1,1,90,14,False,,1
+2427974,2006-04-09T10:00:00+00:00,05/06,2005,ES2,,32,home,2867,171,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2427983,2006-04-15T16:30:00+00:00,05/06,2005,ES2,,33,away,2867,1532,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,14,False,,1
+2427996,2006-04-23T10:00:00+00:00,05/06,2005,ES2,,34,home,2867,5648,3,0,regularly_terminated,0,played,True,63,0,0,0,0,0,0,,3,0,90,14,False,,1
+52219,2006-04-30T16:00:00+00:00,05/06,2005,ES2,,35,away,2867,3239,4,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+52229,2006-05-07T17:00:00+00:00,05/06,2005,ES2,,36,away,2867,5649,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,0,90,14,False,,1
+52245,2006-05-14T16:00:00+00:00,05/06,2005,ES2,,37,home,2867,6767,4,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,1,90,14,False,,1
+52246,2006-05-21T10:00:00+00:00,05/06,2005,ES2,,38,away,2867,3302,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+4021089,2006-05-24T21:00:00+00:00,05/06,2005,FS,,26,away,5750,3816,1,1,regularly_terminated,1,played,True,80,0,0,0,0,0,0,,1,1,90,16,False,,1
+52267,2006-05-28T10:00:00+00:00,05/06,2005,ES2,,39,home,2867,2502,2,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3794331,2006-05-28T17:00:00+00:00,05/06,2005,FS,,10,away,5750,5148,1,2,regularly_terminated,1,played,True,90,0,1,0,0,0,0,,1,2,90,16,False,,1
+52275,2006-06-04T16:00:00+00:00,05/06,2005,ES2,,40,away,2867,2296,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+31198,2006-06-09T19:00:00+00:00,2006,2005,FIWC,A,1,away,5750,3442,2,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,2,0,90,16,False,,1
+52289,2006-06-11T16:00:00+00:00,05/06,2005,ES2,,41,home,2867,134,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+49317,2006-06-15T13:00:00+00:00,2006,2005,FIWC,A,2,away,5750,8497,3,0,regularly_terminated,1,played,True,73,0,1,0,0,0,0,,2,0,90,16,False,,1
+52294,2006-06-18T16:00:00+00:00,05/06,2005,ES2,,42,away,2867,7971,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+49332,2006-06-20T14:00:00+00:00,2006,2005,FIWC,A,3,away,5750,3262,0,3,regularly_terminated,1,played,True,63,0,0,0,0,0,1,,0,3,90,16,False,,1
+53477,2006-06-25T15:00:00+00:00,2006,2005,FIWC,AF,4,away,5750,3299,0,1,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,0,1,90,16,False,,1
+2232119,2006-07-15T19:45:00+00:00,06/07,2006,UI,3RH,5,home,1050,790,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2232120,2006-07-22T18:00:00+00:00,06/07,2006,UI,3RR,6,away,1050,790,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55442,2006-08-19T14:00:00+00:00,06/07,2006,GB1,,1,away,1071,762,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,2,90,16,False,,1
+55458,2006-08-26T14:00:00+00:00,06/07,2006,GB1,,3,home,1071,1032,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,16,False,,1
+4019005,2006-09-08T00:15:00+00:00,06/07,2006,FS,,5,away,5750,3584,1,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+55469,2006-09-09T14:00:00+00:00,06/07,2006,GB1,,4,away,1071,1020,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+55479,2006-09-16T14:00:00+00:00,06/07,2006,GB1,,5,away,1071,29,2,2,regularly_terminated,0,played,True,61,0,0,0,0,0,1,,0,1,90,0,False,,1
+1161315,2006-09-19T18:45:00+00:00,06/07,2006,CGB,2R,2,away,1071,1042,0,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55493,2006-09-23T14:00:00+00:00,06/07,2006,GB1,,6,home,1071,1010,1,1,regularly_terminated,0,played,True,54,0,0,0,0,0,1,,1,0,90,0,False,,1
+55497,2006-10-01T14:00:00+00:00,06/07,2006,GB1,,7,away,1071,164,1,2,regularly_terminated,0,played,True,67,0,0,0,0,0,0,,1,1,90,0,False,,1
+2780559,2006-10-10T18:00:00+00:00,06/07,2006,FS,,36,away,5750,3439,1,2,regularly_terminated,1,played,True,28,0,1,0,0,0,0,,1,0,90,0,False,,1
+55506,2006-10-14T11:45:00+00:00,06/07,2006,GB1,,8,home,1071,985,1,3,regularly_terminated,0,played,False,21,0,0,0,0,0,0,,0,1,90,16,False,,1
+55523,2006-10-21T11:45:00+00:00,06/07,2006,GB1,,9,home,1071,281,4,0,regularly_terminated,0,played,True,83,1,0,0,0,0,0,,4,0,90,16,False,,1
+55528,2006-10-28T14:00:00+00:00,06/07,2006,GB1,,10,away,1071,931,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55538,2006-11-04T15:00:00+00:00,06/07,2006,GB1,,11,away,1071,355,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55553,2006-11-11T15:00:00+00:00,06/07,2006,GB1,,12,home,1071,358,3,2,regularly_terminated,0,played,False,33,0,0,0,0,0,0,,1,1,90,16,False,,1
+55564,2006-11-19T13:30:00+00:00,06/07,2006,GB1,,13,home,1071,405,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55571,2006-11-26T15:00:00+00:00,06/07,2006,GB1,,14,away,1071,148,1,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55590,2006-12-02T16:00:00+00:00,06/07,2006,GB1,,16,home,1071,31,0,4,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55595,2006-12-06T20:45:00+00:00,06/07,2006,GB1,,16,away,1071,379,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55600,2006-12-09T16:00:00+00:00,06/07,2006,GB1,,17,away,1071,641,1,1,regularly_terminated,0,played,False,11,0,0,0,0,0,0,,0,1,90,0,False,,1
+55449,2006-12-13T19:45:00+00:00,06/07,2006,GB1,,2,home,1071,11,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55613,2006-12-16T16:00:00+00:00,06/07,2006,GB1,,18,home,1071,350,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55625,2006-12-23T16:00:00+00:00,06/07,2006,GB1,,19,home,1071,631,2,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55630,2006-12-26T16:00:00+00:00,06/07,2006,GB1,,20,away,1071,985,1,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55655,2007-01-01T16:00:00+00:00,06/07,2006,GB1,,22,home,1071,164,0,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+66795,2007-01-06T15:00:00+00:00,06/07,2006,FAC,3R,5,away,1071,1020,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55659,2007-01-13T16:00:00+00:00,06/07,2006,GB1,,23,away,1071,631,0,4,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3265526,2007-01-18T19:45:00+00:00,06/07,2006,FS,,17,home,5750,3557,2,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+55675,2007-01-20T16:00:00+00:00,06/07,2006,GB1,,24,home,1071,29,0,2,regularly_terminated,0,played,True,78,0,0,0,0,0,0,,0,1,90,16,False,,1
+3265527,2007-01-21T14:05:00+00:00,06/07,2006,FS,,17,home,5750,3557,1,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+55679,2007-01-30T20:45:00+00:00,06/07,2006,GB1,,25,away,1071,1032,2,3,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,3,90,16,False,,1
+55695,2007-02-03T16:00:00+00:00,06/07,2006,GB1,,26,home,1071,1020,1,0,regularly_terminated,0,played,True,61,0,0,0,0,0,0,,0,0,90,16,False,,1
+55696,2007-02-11T16:00:00+00:00,06/07,2006,GB1,,27,away,1071,11,1,2,regularly_terminated,0,played,False,3,0,0,0,0,0,0,,0,0,90,0,False,,1
+55644,2007-02-21T19:45:00+00:00,06/07,2006,GB1,,21,away,1071,1010,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55715,2007-02-25T13:00:00+00:00,06/07,2006,GB1,,28,home,1071,762,1,0,regularly_terminated,0,played,True,60,0,0,0,0,0,0,,1,0,90,16,False,,1
+55720,2007-03-03T15:00:00+00:00,06/07,2006,GB1,,29,away,1071,281,1,0,regularly_terminated,0,played,True,76,0,0,0,0,0,0,,1,0,90,16,False,,1
+55735,2007-03-17T15:00:00+00:00,06/07,2006,GB1,,30,home,1071,931,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,0,90,0,False,,1
+3677426,2007-03-25T12:00:00+00:00,06/07,2006,FS,,27,away,5750,3505,1,3,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,3,90,0,False,,1
+1021636,2007-03-29T02:00:00+00:00,06/07,2006,FS,,8,away,5750,6303,2,4,regularly_terminated,1,played,True,88,0,0,0,0,0,1,,2,4,90,0,False,,1
+55738,2007-03-31T14:00:00+00:00,06/07,2006,GB1,,31,away,1071,358,0,1,regularly_terminated,0,played,False,18,0,0,0,0,0,0,,0,1,90,0,False,,1
+55755,2007-04-07T14:00:00+00:00,06/07,2006,GB1,,32,home,1071,355,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,3,90,0,False,,1
+55756,2007-04-09T14:00:00+00:00,06/07,2006,GB1,,33,away,1071,405,1,1,regularly_terminated,0,played,True,34,0,0,0,0,0,0,,1,0,90,0,False,,1
+55775,2007-04-15T12:30:00+00:00,06/07,2006,GB1,,34,home,1071,148,3,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55780,2007-04-21T14:00:00+00:00,06/07,2006,GB1,,35,away,1071,31,0,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55795,2007-04-28T14:00:00+00:00,06/07,2006,GB1,,36,home,1071,379,0,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+55805,2007-05-05T14:00:00+00:00,06/07,2006,GB1,,37,home,1071,641,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,1,90,0,False,,1
+55813,2007-05-13T15:00:00+00:00,06/07,2006,GB1,,38,away,1071,350,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,1,90,16,False,,1
+3540812,2007-05-23T00:00:00+00:00,06/07,2006,FS,,1,away,5750,3509,1,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+4019068,2007-06-03T17:00:00+00:00,06/07,2006,FS,,22,away,5750,3584,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+4019069,2007-06-06T19:00:00+00:00,06/07,2006,FS,,22,away,5750,3584,2,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+4020005,2007-06-23T20:00:00+00:00,06/07,2006,FS,,26,away,5750,3816,1,3,regularly_terminated,1,played,False,45,0,0,0,0,0,0,,0,1,90,0,False,,1
+1021911,2007-06-27T22:35:00+00:00,2007,2006,COPA,2,1,away,5750,3700,2,3,regularly_terminated,1,played,True,90,1,0,0,0,0,0,,2,3,90,0,False,,1
+1021937,2007-07-01T22:20:00+00:00,2007,2006,COPA,2,2,away,5750,6303,1,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,2,90,0,False,,1
+1021954,2007-07-05T00:50:00+00:00,2007,2006,COPA,2,3,away,5750,3439,0,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+74706,2007-08-11T14:00:00+00:00,07/08,2007,GB1,,1,away,1071,29,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,16,False,,1
+81499,2007-08-15T18:00:00+00:00,07/08,2007,GB1,,2,home,1071,641,1,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,0,90,16,False,,1
+81507,2007-08-18T14:00:00+00:00,07/08,2007,GB1,,3,home,1071,289,3,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,0,90,0,False,,1
+3655770,2007-08-22T12:00:00+00:00,07/08,2007,FS,,5,home,5750,5233,1,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+81517,2007-08-25T14:00:00+00:00,07/08,2007,GB1,,4,away,1071,379,1,1,regularly_terminated,0,played,True,77,0,0,0,0,0,0,,0,0,90,0,False,,1
+947018,2007-08-28T18:45:00+00:00,07/08,2007,CGB,2R,2,home,1071,3008,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81526,2007-09-01T14:00:00+00:00,07/08,2007,GB1,,5,away,1071,762,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2863042,2007-09-07T22:00:00+00:00,07/08,2007,FS,,16,home,5750,13951,5,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2701921,2007-09-11T22:00:00+00:00,07/08,2007,FS,,18,away,5750,3590,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+81534,2007-09-15T14:00:00+00:00,07/08,2007,GB1,,6,home,1071,931,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81545,2007-09-22T14:00:00+00:00,07/08,2007,GB1,,7,away,1071,1032,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81558,2007-09-29T14:00:00+00:00,07/08,2007,GB1,,8,home,1071,31,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81567,2007-10-06T10:45:00+00:00,07/08,2007,GB1,,9,away,1071,985,0,4,regularly_terminated,0,played,False,24,0,0,0,0,0,0,,0,2,90,16,False,,1
+910345,2007-10-13T22:50:00+00:00,08/09,2008,WMQ4,A,1,home,5750,3504,0,1,regularly_terminated,1,played,True,71,0,0,0,0,0,0,,0,1,90,16,False,,1
+910352,2007-10-17T23:45:00+00:00,08/09,2008,WMQ4,A,2,away,5750,3439,0,5,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+81580,2007-10-20T14:00:00+00:00,07/08,2007,GB1,,10,home,1071,1020,0,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81581,2007-10-27T14:00:00+00:00,07/08,2007,GB1,,11,away,1071,337,2,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,3,90,0,False,,1
+81599,2007-11-03T15:00:00+00:00,07/08,2007,GB1,,12,home,1071,631,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,2,90,0,False,,1
+81610,2007-11-11T15:00:00+00:00,07/08,2007,GB1,,13,away,1071,148,0,4,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+910355,2007-11-17T23:10:00+00:00,08/09,2008,WMQ4,A,3,away,5750,3581,1,5,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+910360,2007-11-21T21:30:00+00:00,08/09,2008,WMQ4,A,4,home,5750,3584,5,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+81611,2007-11-24T15:00:00+00:00,07/08,2007,GB1,,14,away,1071,11,0,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81630,2007-12-01T15:00:00+00:00,07/08,2007,GB1,,15,home,1071,281,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,0,False,,1
+81643,2007-12-09T15:00:00+00:00,07/08,2007,GB1,,16,away,1071,355,1,4,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,4,90,0,False,,1
+81640,2007-12-15T15:00:00+00:00,07/08,2007,GB1,,17,home,1071,164,5,3,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,5,3,90,16,False,,1
+81655,2007-12-22T15:00:00+00:00,07/08,2007,GB1,,18,away,1071,931,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,0,False,,1
+81670,2007-12-26T15:00:00+00:00,07/08,2007,GB1,,19,home,1071,762,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,16,False,,1
+81680,2007-12-29T15:00:00+00:00,07/08,2007,GB1,,20,home,1071,405,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,0,False,,1
+87614,2008-01-02T19:00:00+00:00,07/08,2007,CDR,4RR,5,home,1050,472,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81686,2008-01-02T20:00:00+00:00,07/08,2007,GB1,,21,away,1071,31,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,0,False,,1
+88456,2008-01-05T15:00:00+00:00,07/08,2007,FAC,3R,5,away,1071,289,3,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,,False,,1
+78955,2008-01-05T21:00:00+00:00,07/08,2007,ES1,,18,away,1050,714,0,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+88422,2008-01-09T19:00:00+00:00,07/08,2007,CDR,AFH,6,away,1050,2867,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+81695,2008-01-12T15:00:00+00:00,07/08,2007,GB1,,22,away,1071,22,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,0,False,,1
+78972,2008-01-13T16:00:00+00:00,07/08,2007,ES1,,19,home,1050,897,4,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+88430,2008-01-16T19:00:00+00:00,07/08,2007,CDR,AFR,7,home,1050,2867,2,0,extra_time,0,not in squad,False,,,,,,,,,,,120,,False,,1
+81710,2008-01-20T13:30:00+00:00,07/08,2007,GB1,,23,home,1071,29,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,0,False,,1
+88670,2008-01-26T17:15:00+00:00,07/08,2007,FAC,4R,7,home,1071,631,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,0,False,,1
+81714,2008-01-29T20:00:00+00:00,07/08,2007,GB1,,24,away,1071,641,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,0,False,,1
+81730,2008-02-02T15:00:00+00:00,07/08,2007,GB1,,25,home,1071,379,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,0,False,,1
+81739,2008-02-09T15:00:00+00:00,07/08,2007,GB1,,26,away,1071,289,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,2,90,0,False,,1
+81750,2008-02-23T15:00:00+00:00,07/08,2007,GB1,,27,home,1071,22,2,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,2,0,90,0,False,,1
+81757,2008-03-01T17:15:00+00:00,07/08,2007,GB1,,28,away,1071,281,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,0,False,,1
+81780,2008-03-09T16:00:00+00:00,07/08,2007,GB1,,30,home,1071,11,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,0,False,,1
+81770,2008-03-16T15:00:00+00:00,07/08,2007,GB1,,29,home,1071,355,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,0,False,,1
+81782,2008-03-22T15:00:00+00:00,07/08,2007,GB1,,31,away,1071,164,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,3,90,0,False,,1
+2687714,2008-03-25T23:00:00+00:00,07/08,2007,FS,,18,home,5750,14161,3,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,3,1,90,16,False,,1
+81797,2008-03-29T15:00:00+00:00,07/08,2007,GB1,,32,away,1071,1020,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,2,90,16,False,,1
+81810,2008-04-05T13:00:00+00:00,07/08,2007,GB1,,33,home,1071,337,2,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,0,90,0,False,,1
+81813,2008-04-14T18:00:00+00:00,07/08,2007,GB1,,34,away,1071,631,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,1,90,16,False,,1
+81830,2008-04-19T13:00:00+00:00,07/08,2007,GB1,,35,home,1071,148,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,1,90,0,False,,1
+81840,2008-04-26T13:00:00+00:00,07/08,2007,GB1,,36,home,1071,1032,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,0,False,,1
+81842,2008-05-03T13:00:00+00:00,07/08,2007,GB1,,37,away,1071,405,2,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,2,0,90,0,False,,1
+81860,2008-05-11T13:00:00+00:00,07/08,2007,GB1,,38,home,1071,985,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,2,90,16,False,,1
+2345765,2008-05-26T22:00:00+00:00,07/08,2007,FS,,5,away,5750,3377,0,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,2,90,16,False,,1
+910366,2008-06-15T21:10:00+00:00,08/09,2008,WMQ4,A,5,away,5750,3437,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,1,1,90,16,False,,1
+910370,2008-06-18T22:20:00+00:00,08/09,2008,WMQ4,A,6,home,5750,3816,0,0,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,0,0,90,16,False,,1
+921444,2008-08-16T14:00:00+00:00,08/09,2008,GB1,,1,away,1071,379,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,16,False,,1
+4020007,2008-08-20T20:00:00+00:00,08/09,2008,FS,,2,away,5750,3816,1,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+921456,2008-08-24T12:30:00+00:00,08/09,2008,GB1,,2,home,1071,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+929530,2008-08-26T18:45:00+00:00,08/09,2008,CGB,2R,2,home,1071,1045,4,0,regularly_terminated,0,played,True,63,0,0,0,0,0,0,,3,0,90,0,False,,1
+923121,2008-08-30T14:00:00+00:00,08/09,2008,GB1,,3,away,1071,3008,5,0,regularly_terminated,0,played,True,90,1,1,0,0,0,0,,5,0,90,16,False,,1
+911911,2008-09-06T21:10:00+00:00,08/09,2008,WMQ4,A,7,home,5750,5233,3,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+911928,2008-09-10T20:40:00+00:00,08/09,2008,WMQ4,A,8,away,5750,3449,0,0,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,0,0,90,0,False,,1
+923135,2008-09-13T14:00:00+00:00,08/09,2008,GB1,,4,home,1071,289,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,16,False,,1
+923953,2008-09-21T14:00:00+00:00,08/09,2008,GB1,,5,away,1071,148,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,16,False,,1
+929543,2008-09-24T18:45:00+00:00,08/09,2008,CGB,3R,3,away,1071,677,4,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,4,1,90,0,False,,1
+923964,2008-09-28T15:00:00+00:00,08/09,2008,GB1,,6,home,1071,281,2,1,regularly_terminated,0,played,True,90,1,0,0,0,0,1,,2,1,90,16,False,,1
+923970,2008-10-04T14:00:00+00:00,08/09,2008,GB1,,7,home,1071,641,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+911933,2008-10-12T21:55:00+00:00,08/09,2008,WMQ4,A,9,home,5750,3700,1,0,regularly_terminated,1,played,True,76,0,0,0,0,0,0,,1,0,90,16,False,,1
+927237,2008-10-16T01:00:00+00:00,08/09,2008,WMQ4,A,10,away,5750,3504,1,3,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+926247,2008-10-18T14:00:00+00:00,08/09,2008,GB1,,8,away,1071,31,2,3,regularly_terminated,0,played,True,74,0,1,0,0,0,1,,2,1,90,16,False,,1
+926257,2008-10-26T15:00:00+00:00,08/09,2008,GB1,,9,home,1071,405,0,4,regularly_terminated,0,absent,False,,,,,,,,,,,90,,False,,1
+926269,2008-10-29T19:45:00+00:00,08/09,2008,GB1,,10,away,1071,931,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,2,90,16,False,,1
+926285,2008-11-01T15:00:00+00:00,08/09,2008,GB1,,11,away,1071,1020,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,16,False,,1
+928542,2008-11-08T12:45:00+00:00,08/09,2008,GB1,,12,home,1071,512,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,16,False,,1
+929557,2008-11-11T19:45:00+00:00,08/09,2008,CGB,AF,4,away,1071,11,0,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,3,90,16,False,,1
+927368,2008-11-13T04:00:00+00:00,08/09,2008,FS,,3,away,5750,6303,1,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+928552,2008-11-15T15:00:00+00:00,08/09,2008,GB1,,13,away,1071,762,2,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,2,90,16,False,,1
+928566,2008-11-24T20:00:00+00:00,08/09,2008,GB1,,14,home,1071,29,1,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,0,90,16,False,,1
+930683,2008-11-29T15:00:00+00:00,08/09,2008,GB1,,15,home,1071,984,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,16,False,,1
+930689,2008-12-06T15:00:00+00:00,08/09,2008,GB1,,16,away,1071,11,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,1,90,16,False,,1
+930706,2008-12-13T15:00:00+00:00,08/09,2008,GB1,,17,home,1071,164,3,0,regularly_terminated,0,played,True,87,1,2,0,0,0,0,,3,0,90,16,False,,1
+4498707,2008-12-17T13:00:00+00:00,08/09,2008,FS,,51,away,5750,3582,1,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+930728,2008-12-26T15:00:00+00:00,08/09,2008,GB1,,19,home,1071,762,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,16,False,,1
+930731,2008-12-28T14:00:00+00:00,08/09,2008,GB1,,20,away,1071,355,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,16,False,,1
+933112,2009-01-02T20:00:00+00:00,08/09,2008,FAC,3R,5,away,1071,148,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,3,90,16,False,,1
+933610,2009-01-11T13:30:00+00:00,08/09,2008,GB1,,21,home,1071,148,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,16,False,,1
+930713,2009-01-14T20:00:00+00:00,08/09,2008,GB1,,18,away,1071,985,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+933615,2009-01-17T15:00:00+00:00,08/09,2008,GB1,,22,away,1071,281,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+934250,2009-01-28T19:45:00+00:00,08/09,2008,GB1,,23,home,1071,31,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+934252,2009-01-31T15:00:00+00:00,08/09,2008,GB1,,24,away,1071,405,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+934268,2009-02-07T15:00:00+00:00,08/09,2008,GB1,,25,home,1071,931,0,0,regularly_terminated,0,played,True,18,0,0,0,0,0,0,,0,0,90,16,False,,1
+936004,2009-02-21T15:00:00+00:00,08/09,2008,GB1,,26,away,1071,641,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+936011,2009-02-28T15:00:00+00:00,08/09,2008,GB1,,27,away,1071,631,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+936029,2009-03-04T19:45:00+00:00,08/09,2008,GB1,,28,home,1071,379,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,1,90,16,False,,1
+936036,2009-03-14T15:00:00+00:00,08/09,2008,GB1,,29,away,1071,289,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,16,False,,1
+936049,2009-03-22T13:30:00+00:00,08/09,2008,GB1,,30,home,1071,3008,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+911977,2009-03-29T21:00:00+00:00,08/09,2008,WMQ4,A,11,home,5750,3439,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,1,90,16,False,,1
+911983,2009-04-01T21:20:00+00:00,08/09,2008,WMQ4,A,12,home,5750,3581,1,1,regularly_terminated,1,played,True,85,0,0,0,0,0,1,,1,0,90,16,False,,1
+940299,2009-04-05T14:00:00+00:00,08/09,2008,GB1,,31,away,1071,29,0,4,regularly_terminated,0,played,True,71,0,0,0,0,0,0,,0,4,90,16,False,,1
+940349,2009-04-11T14:00:00+00:00,08/09,2008,GB1,,32,home,1071,11,1,4,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,4,90,16,False,,1
+940371,2009-04-26T15:00:00+00:00,08/09,2008,GB1,,34,away,1071,164,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,2,90,16,False,,1
+943629,2009-05-02T14:00:00+00:00,08/09,2008,GB1,,35,home,1071,355,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,16,False,,1
+943638,2009-05-09T14:00:00+00:00,08/09,2008,GB1,,36,away,1071,984,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,3,90,16,False,,1
+946596,2009-05-13T19:00:00+00:00,08/09,2008,GB1,,33,home,1071,985,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,16,False,,1
+943648,2009-05-16T14:00:00+00:00,08/09,2008,GB1,,37,away,1071,512,0,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+943662,2009-05-24T15:00:00+00:00,08/09,2008,GB1,,38,home,1071,1020,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,16,False,,1
+2863037,2009-05-26T22:00:00+00:00,08/09,2008,FS,,17,away,5750,13951,1,3,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+911989,2009-06-07T21:00:00+00:00,08/09,2008,WMQ4,A,13,away,5750,3584,2,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+911991,2009-06-10T21:00:00+00:00,08/09,2008,WMQ4,A,14,home,5750,3437,2,0,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,2,0,90,16,False,,1
+956401,2009-08-09T14:00:00+00:00,09/10,2009,GBCS,FF,1,home,985,631,3,6,penalty_shootout,0,played,False,58,0,0,0,0,0,0,,1,1,120,25,False,,1
+2560914,2009-08-11T22:00:00+00:00,09/10,2009,FS,,23,away,5750,3671,0,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+954257,2009-08-16T12:30:00+00:00,09/10,2009,GB1,,1,home,985,337,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+954263,2009-08-19T18:45:00+00:00,09/10,2009,GB1,,2,away,985,1132,0,1,regularly_terminated,0,played,False,31,0,0,0,0,0,0,,0,0,90,25,False,,1
+954277,2009-08-22T14:00:00+00:00,09/10,2009,GB1,,3,away,985,1071,5,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,5,0,90,25,False,,1
+954284,2009-08-29T16:15:00+00:00,09/10,2009,GB1,,4,home,985,11,2,1,regularly_terminated,0,played,True,63,0,0,0,0,0,0,,2,1,90,25,False,,1
+911998,2009-09-05T20:30:00+00:00,08/09,2008,WMQ4,A,15,away,5750,3816,0,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,2,90,0,False,,1
+912004,2009-09-09T19:00:00+00:00,08/09,2008,WMQ4,A,16,away,5750,5233,3,1,regularly_terminated,1,played,True,81,1,1,0,0,0,0,,3,0,90,16,False,,1
+954297,2009-09-12T16:30:00+00:00,09/10,2009,GB1,,5,away,985,148,3,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+972454,2009-09-15T18:45:00+00:00,09/10,2009,CL,B,1,away,985,114,1,0,regularly_terminated,0,played,True,83,0,0,0,0,0,0,,1,0,90,25,False,,1
+954521,2009-09-20T12:30:00+00:00,09/10,2009,GB1,,6,home,985,281,4,3,regularly_terminated,0,played,False,28,0,0,0,0,0,0,,2,1,90,25,False,,1
+971271,2009-09-23T19:00:00+00:00,09/10,2009,CGB,3R,3,home,985,543,1,0,regularly_terminated,0,played,False,21,0,0,0,0,0,0,,0,0,90,0,False,,1
+954530,2009-09-26T14:00:00+00:00,09/10,2009,GB1,,7,away,985,512,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+972457,2009-09-30T18:45:00+00:00,09/10,2009,CL,B,2,home,985,82,2,1,regularly_terminated,0,played,True,82,0,0,0,0,0,0,,2,1,90,25,False,,1
+954541,2009-10-03T16:30:00+00:00,09/10,2009,GB1,,8,home,985,289,2,2,regularly_terminated,0,played,False,19,0,0,0,0,0,0,,1,0,90,25,False,,1
+912010,2009-10-10T22:00:00+00:00,08/09,2008,WMQ4,A,17,home,5750,3449,1,2,regularly_terminated,1,played,True,90,1,0,0,0,0,1,,1,2,90,16,False,,1
+912014,2009-10-14T22:00:00+00:00,08/09,2008,WMQ4,A,18,away,5750,3700,0,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+954549,2009-10-17T14:00:00+00:00,09/10,2009,GB1,,9,home,985,355,2,1,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,2,1,90,25,False,,1
+972458,2009-10-21T18:45:00+00:00,09/10,2009,CL,B,3,away,985,2410,1,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,1,0,90,25,False,,1
+954559,2009-10-25T14:00:00+00:00,09/10,2009,GB1,,10,away,985,31,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,2,90,25,False,,1
+974564,2009-10-27T19:45:00+00:00,09/10,2009,CGB,AF,4,away,985,349,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+960962,2009-10-31T17:30:00+00:00,09/10,2009,GB1,,11,home,985,164,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+972460,2009-11-03T19:45:00+00:00,09/10,2009,CL,B,4,home,985,2410,3,3,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,3,3,90,25,False,,1
+960972,2009-11-08T16:00:00+00:00,09/10,2009,GB1,,12,away,985,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,1,90,25,False,,1
+960980,2009-11-21T17:30:00+00:00,09/10,2009,GB1,,13,home,985,29,3,0,regularly_terminated,0,played,True,90,1,1,0,0,0,0,,3,0,90,25,False,,1
+972463,2009-11-25T19:45:00+00:00,09/10,2009,CL,B,5,home,985,114,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+960988,2009-11-28T15:00:00+00:00,09/10,2009,GB1,,14,away,985,1020,4,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,1,90,25,False,,1
+981629,2009-12-01T20:00:00+00:00,09/10,2009,CGB,VF,5,home,985,148,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+961002,2009-12-05T15:00:00+00:00,09/10,2009,GB1,,15,away,985,379,4,0,regularly_terminated,0,played,True,90,1,1,0,0,0,0,,4,0,90,25,False,,1
+972464,2009-12-08T19:45:00+00:00,09/10,2009,CL,B,6,away,985,82,3,1,regularly_terminated,0,played,False,16,0,0,0,0,0,0,,2,0,90,25,False,,1
+961011,2009-12-12T17:30:00+00:00,09/10,2009,GB1,,16,home,985,405,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+961018,2009-12-15T20:00:00+00:00,09/10,2009,GB1,,17,home,985,543,3,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,3,0,90,25,False,,1
+961029,2009-12-19T15:00:00+00:00,09/10,2009,GB1,,18,away,985,931,0,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,3,90,25,False,,1
+961039,2009-12-27T16:00:00+00:00,09/10,2009,GB1,,19,away,985,3008,3,1,regularly_terminated,0,played,True,63,0,0,0,0,0,0,,1,1,90,25,False,,1
+961051,2009-12-30T20:00:00+00:00,09/10,2009,GB1,,20,home,985,1071,5,0,regularly_terminated,0,played,True,90,1,2,0,0,0,0,,5,0,90,25,False,,1
+988799,2010-01-03T13:00:00+00:00,09/10,2009,FAC,3R,5,home,985,399,0,1,regularly_terminated,0,played,False,32,0,0,0,0,0,0,,0,0,90,25,False,,1
+961056,2010-01-09T17:30:00+00:00,09/10,2009,GB1,,21,away,985,337,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+961070,2010-01-16T15:00:00+00:00,09/10,2009,GB1,,22,home,985,1132,3,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,0,90,0,False,,1
+986977,2010-01-19T20:00:00+00:00,09/10,2009,CGB,HFH,6,away,985,281,1,2,regularly_terminated,0,played,True,87,0,0,0,0,0,0,,1,2,90,25,False,,1
+961075,2010-01-23T15:00:00+00:00,09/10,2009,GB1,,23,home,985,3008,4,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+986978,2010-01-27T20:00:00+00:00,09/10,2009,CGB,HFR,7,home,985,281,3,1,regularly_terminated,0,played,False,1,0,0,0,0,0,0,,1,0,90,25,False,,1
+961085,2010-01-31T16:00:00+00:00,09/10,2009,GB1,,24,away,985,11,3,1,regularly_terminated,0,played,False,3,0,0,0,0,0,0,,0,0,90,25,False,,1
+961101,2010-02-06T15:00:00+00:00,09/10,2009,GB1,,25,home,985,1020,5,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,5,0,90,25,False,,1
+961111,2010-02-10T19:45:00+00:00,09/10,2009,GB1,,26,away,985,405,1,1,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,0,0,90,25,False,,1
+988844,2010-02-16T19:45:00+00:00,09/10,2009,CL,AFH,7,away,985,5,3,2,regularly_terminated,0,played,False,26,0,1,0,0,0,0,,2,1,90,25,False,,1
+961118,2010-02-20T15:00:00+00:00,09/10,2009,GB1,,27,away,985,29,1,3,regularly_terminated,0,played,True,81,0,1,0,0,0,0,,1,2,90,25,False,,1
+961131,2010-02-23T20:00:00+00:00,09/10,2009,GB1,,28,home,985,379,3,0,regularly_terminated,0,played,True,90,0,2,0,0,0,0,,3,0,90,25,False,,1
+995285,2010-02-28T15:00:00+00:00,09/10,2009,CGB,FF,8,away,985,405,2,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,1,90,0,False,,1
+961143,2010-03-06T17:30:00+00:00,09/10,2009,GB1,,29,away,985,543,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+988849,2010-03-10T19:45:00+00:00,09/10,2009,CL,AFR,8,home,985,5,4,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,0,90,25,False,,1
+961151,2010-03-14T13:30:00+00:00,09/10,2009,GB1,,30,home,985,931,3,0,regularly_terminated,0,played,True,72,0,0,0,0,0,1,,1,0,90,25,False,,1
+961159,2010-03-21T13:30:00+00:00,09/10,2009,GB1,,31,home,985,31,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,1,90,25,False,,1
+961166,2010-03-27T17:30:00+00:00,09/10,2009,GB1,,32,away,985,355,4,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,0,90,25,False,,1
+1003664,2010-03-30T18:45:00+00:00,09/10,2009,CL,VFH,9,away,985,27,1,2,regularly_terminated,0,played,False,20,0,0,0,0,0,0,,0,2,90,25,False,,1
+961181,2010-04-03T11:45:00+00:00,09/10,2009,GB1,,33,home,985,631,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,False,,1
+1003668,2010-04-07T18:45:00+00:00,09/10,2009,CL,VFR,10,home,985,27,3,2,regularly_terminated,0,played,True,90,0,2,0,0,0,0,,3,2,90,25,False,,1
+961186,2010-04-11T12:30:00+00:00,09/10,2009,GB1,,34,away,985,164,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+961199,2010-04-17T11:45:00+00:00,09/10,2009,GB1,,35,away,985,281,1,0,regularly_terminated,0,played,True,80,0,0,0,0,0,0,,0,0,90,25,False,,1
+961211,2010-04-24T11:45:00+00:00,09/10,2009,GB1,,36,home,985,148,3,1,regularly_terminated,0,played,True,59,0,0,0,0,0,0,,1,0,90,25,False,,1
+961222,2010-05-02T15:00:00+00:00,09/10,2009,GB1,,37,away,985,289,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1000682,2010-05-08T01:00:00+00:00,09/10,2009,FS,,11,away,5750,6303,0,0,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+961232,2010-05-09T15:00:00+00:00,09/10,2009,GB1,,38,home,985,512,4,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1021504,2010-05-16T10:00:00+00:00,09/10,2009,FS,,11,away,5750,3589,0,2,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+1043651,2010-08-08T14:00:00+00:00,10/11,2010,GBCS,FF,1,away,985,631,3,1,regularly_terminated,0,played,True,90,1,1,0,0,0,0,,3,1,90,25,False,,1
+1028915,2010-08-16T19:00:00+00:00,10/11,2010,GB1,,1,home,985,762,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+1028931,2010-08-22T15:00:00+00:00,10/11,2010,GB1,,2,away,985,931,2,2,regularly_terminated,0,played,True,74,0,0,0,0,0,1,,1,1,90,25,False,,1
+1028962,2010-08-28T16:30:00+00:00,10/11,2010,GB1,,3,home,985,379,3,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+1050050,2010-09-05T01:00:00+00:00,10/11,2010,FS,,2,away,5750,6303,2,1,regularly_terminated,1,played,True,90,0,2,0,0,0,0,,2,1,90,0,False,,1
+1063869,2010-09-07T17:00:00+00:00,10/11,2010,FS,,2,away,5750,3504,0,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+1029365,2010-09-11T11:45:00+00:00,10/11,2010,GB1,,4,away,985,29,3,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1050073,2010-09-14T18:45:00+00:00,10/11,2010,CL,C,1,home,985,124,0,0,regularly_terminated,0,played,True,63,0,0,0,0,0,0,,0,0,90,25,False,,1
+1029377,2010-09-19T12:30:00+00:00,10/11,2010,GB1,,5,home,985,31,3,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1050889,2010-09-22T18:45:00+00:00,10/11,2010,CGB,3R,3,away,985,2964,5,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029386,2010-09-26T11:00:00+00:00,10/11,2010,GB1,,6,away,985,355,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1050096,2010-09-29T18:45:00+00:00,10/11,2010,CL,C,2,away,985,1049,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029398,2010-10-02T14:00:00+00:00,10/11,2010,GB1,,7,away,985,289,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1063870,2010-10-08T00:30:00+00:00,10/11,2010,FS,,1,away,5750,3816,0,1,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+1052946,2010-10-12T20:00:00+00:00,10/11,2010,FS,,5,away,5750,3442,2,2,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+1029410,2010-10-16T14:00:00+00:00,10/11,2010,GB1,,8,home,985,984,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1050113,2010-10-20T18:45:00+00:00,10/11,2010,CL,C,3,home,985,20,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029417,2010-10-24T12:30:00+00:00,10/11,2010,GB1,,9,away,985,512,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1055569,2010-10-26T19:00:00+00:00,10/11,2010,CGB,AF,4,home,985,543,3,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029430,2010-10-30T16:30:00+00:00,10/11,2010,GB1,,10,home,985,148,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1050121,2010-11-02T19:45:00+00:00,10/11,2010,CL,C,4,away,985,20,3,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029440,2010-11-06T15:00:00+00:00,10/11,2010,GB1,,11,home,985,543,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029450,2010-11-10T20:00:00+00:00,10/11,2010,GB1,,12,away,985,281,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029453,2010-11-13T12:45:00+00:00,10/11,2010,GB1,,13,away,985,405,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1063871,2010-11-18T01:05:00+00:00,10/11,2010,FS,,5,home,5750,3504,4,1,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+1029470,2010-11-20T15:00:00+00:00,10/11,2010,GB1,,14,home,985,1071,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1050145,2010-11-24T19:45:00+00:00,10/11,2010,CL,C,5,away,985,124,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029477,2010-11-27T15:00:00+00:00,10/11,2010,GB1,,15,home,985,164,7,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1061373,2010-11-30T19:45:00+00:00,10/11,2010,CGB,VF,5,away,985,379,0,4,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1050153,2010-12-07T19:45:00+00:00,10/11,2010,CL,C,6,home,985,1049,1,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029512,2010-12-13T20:00:00+00:00,10/11,2010,GB1,,17,home,985,11,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029536,2010-12-26T15:00:00+00:00,10/11,2010,GB1,,19,home,985,289,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029539,2010-12-28T20:00:00+00:00,10/11,2010,GB1,,20,away,985,337,1,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029556,2011-01-01T12:45:00+00:00,10/11,2010,GB1,,21,away,985,984,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029563,2011-01-04T20:00:00+00:00,10/11,2010,GB1,,22,home,985,512,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1072073,2011-01-09T13:30:00+00:00,10/11,2010,FAC,3R,5,home,985,31,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029575,2011-01-16T16:10:00+00:00,10/11,2010,GB1,,23,away,985,148,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029586,2011-01-22T15:00:00+00:00,10/11,2010,GB1,,24,home,985,337,5,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1067564,2011-01-25T19:30:00+00:00,10/11,2010,GB1,,16,away,985,1181,3,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1074691,2011-01-29T17:15:00+00:00,10/11,2010,FAC,4R,7,away,985,180,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1029595,2011-02-01T20:00:00+00:00,10/11,2010,GB1,,25,home,985,405,3,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1029608,2011-02-05T17:30:00+00:00,10/11,2010,GB1,,26,away,985,543,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2701931,2011-02-08T23:00:00+00:00,10/11,2010,FS,,18,away,5750,3590,5,4,penalty_shootout,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1029616,2011-02-12T12:45:00+00:00,10/11,2010,GB1,,27,home,985,281,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1079856,2011-02-19T17:15:00+00:00,10/11,2010,FAC,5R,9,home,985,3537,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1069437,2011-02-23T19:45:00+00:00,10/11,2010,CL,AFH,7,away,985,244,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1029627,2011-02-26T15:00:00+00:00,10/11,2010,GB1,,28,away,985,1071,4,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1029522,2011-03-01T19:45:00+00:00,10/11,2010,GB1,,18,away,985,631,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1029634,2011-03-06T13:30:00+00:00,10/11,2010,GB1,,29,away,985,31,1,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1082898,2011-03-12T17:15:00+00:00,10/11,2010,FAC,6R,11,home,985,11,2,0,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,1,0,90,25,False,,1
+1083671,2011-03-15T19:45:00+00:00,10/11,2010,CL,AFR,8,home,985,244,2,1,regularly_terminated,0,played,False,29,0,0,0,0,0,0,,1,1,90,25,False,,1
+1029643,2011-03-19T15:00:00+00:00,10/11,2010,GB1,,30,home,985,355,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+4020006,2011-03-26T17:00:00+00:00,10/11,2010,FS,,19,away,5750,3816,0,2,regularly_terminated,1,played,True,75,0,0,0,0,0,0,,0,2,90,16,False,,1
+4019007,2011-03-29T16:00:00+00:00,10/11,2010,FS,,10,away,5750,3584,0,0,regularly_terminated,1,in squad,False,,,,,,,,,,,90,16,False,,1
+1029657,2011-04-02T11:45:00+00:00,10/11,2010,GB1,,31,away,985,379,4,2,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,4,2,90,25,False,,1
+1088511,2011-04-06T18:45:00+00:00,10/11,2010,CL,VFH,9,away,985,631,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+1029665,2011-04-09T14:00:00+00:00,10/11,2010,GB1,,32,home,985,931,2,0,regularly_terminated,0,played,True,73,1,0,0,0,0,0,,2,0,90,25,False,,1
+1088515,2011-04-12T18:45:00+00:00,10/11,2010,CL,VFR,10,home,985,631,2,1,regularly_terminated,0,played,False,15,0,0,0,0,0,0,,1,1,90,25,False,,1
+1089876,2011-04-16T16:15:00+00:00,10/11,2010,FAC,HF,12,away,985,281,0,1,regularly_terminated,0,played,True,65,0,0,0,0,0,0,,0,1,90,25,False,,1
+1029674,2011-04-19T18:45:00+00:00,10/11,2010,GB1,,33,away,985,762,0,0,regularly_terminated,0,played,False,20,0,0,0,0,0,0,,0,0,90,25,False,,1
+1113496,2011-04-20T23:00:00+00:00,10/11,2010,FS,,8,away,5750,3437,2,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1029685,2011-04-23T11:45:00+00:00,10/11,2010,GB1,,34,home,985,29,1,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,0,90,25,False,,1
+1093387,2011-04-26T18:45:00+00:00,10/11,2010,CL,HFH,11,away,985,33,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+1029689,2011-05-01T13:05:00+00:00,10/11,2010,GB1,,35,away,985,11,0,1,regularly_terminated,0,played,False,35,0,0,0,0,0,0,,0,1,90,25,False,,1
+1093388,2011-05-04T18:45:00+00:00,10/11,2010,CL,HFR,12,home,985,33,4,1,regularly_terminated,0,played,True,90,1,2,0,0,0,0,,4,1,90,25,False,,1
+1029703,2011-05-08T15:00:00+00:00,10/11,2010,GB1,,36,home,985,631,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+1029711,2011-05-14T11:45:00+00:00,10/11,2010,GB1,,37,away,985,164,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+1029723,2011-05-22T15:00:00+00:00,10/11,2010,GB1,,38,home,985,1181,4,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+1102390,2011-05-28T18:45:00+00:00,10/11,2010,CL,FF,13,away,985,131,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,3,90,25,False,,1
+1107556,2011-05-28T20:00:00+00:00,10/11,2010,FS,,7,away,5750,6303,1,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2707886,2011-05-31T22:00:00+00:00,10/11,2010,FS,,18,away,5750,3510,2,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1105606,2011-06-07T00:00:00+00:00,10/11,2010,FS,,12,away,5750,3378,1,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1103442,2011-07-03T21:30:00+00:00,2011,2010,COPA,B,1,away,5750,3581,0,0,regularly_terminated,1,played,True,45,0,0,0,0,0,0,,0,0,90,16,False,,1
+1103448,2011-07-09T21:30:00+00:00,2011,2010,COPA,B,2,away,5750,3504,0,1,regularly_terminated,1,in squad,False,,,,,,,,,,,90,16,False,,1
+1103454,2011-07-14T00:45:00+00:00,2011,2010,COPA,B,3,away,5750,3439,2,4,regularly_terminated,1,in squad,False,,,,,,,,,,,90,16,False,,1
+1124329,2011-08-07T13:30:00+00:00,11/12,2011,GBCS,FF,1,home,985,281,3,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1136872,2011-08-11T02:00:00+00:00,11/12,2011,FS,,1,away,5750,8497,2,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1131353,2011-08-14T15:00:00+00:00,11/12,2011,GB1,,1,away,985,984,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1131360,2011-08-22T19:00:00+00:00,11/12,2011,GB1,,2,home,985,148,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1131369,2011-08-28T15:00:00+00:00,11/12,2011,GB1,,3,home,985,11,8,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1144552,2011-09-02T21:00:00+00:00,11/12,2011,FS,,1,home,5750,3671,5,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1147902,2011-09-06T21:00:00+00:00,11/12,2011,FS,,1,home,5750,8497,4,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+1131376,2011-09-10T16:30:00+00:00,11/12,2011,GB1,,4,away,985,355,5,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+1141853,2011-09-14T18:45:00+00:00,11/12,2011,CL,C,1,away,985,294,1,1,regularly_terminated,0,played,True,69,0,1,0,0,0,0,,1,1,90,25,False,,1
+1131390,2011-09-18T15:00:00+00:00,11/12,2011,GB1,,5,home,985,631,3,1,regularly_terminated,0,played,False,28,0,0,0,0,0,1,,0,0,90,25,False,,1
+1150071,2011-09-20T18:45:00+00:00,11/12,2011,CGB,3R,4,away,985,399,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+1131402,2011-09-24T16:30:00+00:00,11/12,2011,GB1,,6,away,985,512,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+1141860,2011-09-27T18:45:00+00:00,11/12,2011,CL,C,2,home,985,26,3,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,3,90,25,False,,1
+1131411,2011-10-01T14:00:00+00:00,11/12,2011,GB1,,7,home,985,1123,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2220056,2011-10-07T21:05:00+00:00,11/12,2011,WMQ4,A,1,home,5750,3504,2,0,regularly_terminated,1,played,True,90,0,1,0,0,0,0,,2,0,90,16,False,,1
+1157781,2011-10-11T23:00:00+00:00,11/12,2011,FS,,1,away,5750,3505,1,0,regularly_terminated,1,played,True,63,0,0,0,0,0,0,,0,0,90,0,False,,1
+1131418,2011-10-15T11:45:00+00:00,11/12,2011,GB1,,8,away,985,31,1,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+1141876,2011-10-18T18:45:00+00:00,11/12,2011,CL,C,3,away,985,4959,2,0,regularly_terminated,0,played,True,71,0,0,0,0,0,0,,1,0,90,25,False,,1
+1131432,2011-10-23T12:30:00+00:00,11/12,2011,GB1,,9,home,985,281,1,6,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+1158671,2011-10-25T18:45:00+00:00,11/12,2011,CGB,AF,5,away,985,3717,3,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,3,0,90,25,False,,1
+1131437,2011-10-29T11:00:00+00:00,11/12,2011,GB1,,10,away,985,29,1,0,regularly_terminated,0,played,False,17,0,0,0,0,0,0,,0,0,90,25,False,,1
+1141900,2011-11-02T19:45:00+00:00,11/12,2011,CL,C,4,home,985,4959,2,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,2,0,90,25,False,,1
+1131452,2011-11-05T15:00:00+00:00,11/12,2011,GB1,,11,home,985,289,1,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+1154334,2011-11-12T00:00:00+00:00,11/12,2011,WMQ4,A,3,away,5750,3581,1,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,2,90,16,False,,1
+1154339,2011-11-15T21:00:00+00:00,11/12,2011,WMQ4,A,4,home,5750,3584,2,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,2,0,90,16,False,,1
+1131462,2011-11-19T17:30:00+00:00,11/12,2011,GB1,,12,away,985,2288,1,0,regularly_terminated,0,played,False,6,0,0,0,0,0,0,,0,0,90,25,False,,1
+1141915,2011-11-22T19:45:00+00:00,11/12,2011,CL,C,5,home,985,294,2,2,regularly_terminated,0,played,True,80,0,0,0,0,0,0,,2,2,90,25,False,,1
+1131470,2011-11-26T15:00:00+00:00,11/12,2011,GB1,,13,home,985,762,1,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+1161162,2011-11-30T19:45:00+00:00,11/12,2011,CGB,VF,6,home,985,873,1,2,extra_time,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+1131476,2011-12-03T17:30:00+00:00,11/12,2011,GB1,,14,away,985,405,1,0,regularly_terminated,0,played,False,78,0,0,0,0,0,0,,1,0,90,25,False,,1
+1141938,2011-12-07T19:45:00+00:00,11/12,2011,CL,C,6,away,985,26,1,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+1131490,2011-12-10T15:00:00+00:00,11/12,2011,GB1,,15,home,985,543,4,1,regularly_terminated,0,played,True,90,0,3,0,0,0,0,,4,1,90,25,False,,1
+1131502,2011-12-18T12:00:00+00:00,11/12,2011,GB1,,16,away,985,1039,2,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,0,90,25,False,,1
+1131512,2011-12-21T20:00:00+00:00,11/12,2011,GB1,,17,away,985,931,5,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,5,0,90,25,False,,1
+1131520,2011-12-26T15:00:00+00:00,11/12,2011,GB1,,18,home,985,1071,5,0,regularly_terminated,0,played,True,90,1,1,0,0,0,0,,5,0,90,25,False,,1
+1131530,2011-12-31T12:45:00+00:00,11/12,2011,GB1,,19,home,985,164,2,3,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,3,90,25,False,,1
+1131541,2012-01-04T20:00:00+00:00,11/12,2011,GB1,,20,away,985,762,0,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,3,90,25,False,,1
+1174177,2012-01-08T13:00:00+00:00,11/12,2011,FAC,3R,5,away,985,281,3,2,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,2,90,25,False,,1
+1131550,2012-01-14T15:00:00+00:00,11/12,2011,GB1,,21,home,985,355,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+1131556,2012-01-22T16:00:00+00:00,11/12,2011,GB1,,22,away,985,11,2,1,regularly_terminated,0,played,True,90,1,1,0,0,0,0,,2,1,90,25,False,,1
+1180737,2012-01-28T12:45:00+00:00,11/12,2011,FAC,4R,7,away,985,31,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,False,,1
+1131567,2012-01-31T20:00:00+00:00,11/12,2011,GB1,,23,home,985,512,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+1131577,2012-02-05T16:00:00+00:00,11/12,2011,GB1,,24,away,985,631,3,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,3,90,25,False,,1
+1131591,2012-02-11T12:45:00+00:00,11/12,2011,GB1,,25,home,985,31,2,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,1,90,25,False,,1
+1182342,2012-02-16T18:00:00+00:00,11/12,2011,EL,2RH,9,away,985,610,2,0,regularly_terminated,0,played,False,10,0,0,0,0,0,0,,1,0,90,25,False,,1
+1182355,2012-02-23T20:05:00+00:00,11/12,2011,EL,2RR,10,home,985,610,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1131601,2012-02-26T13:30:00+00:00,11/12,2011,GB1,,26,away,985,1123,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1186296,2012-03-01T00:00:00+00:00,11/12,2011,FS,,1,home,5750,3590,2,0,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+1131613,2012-03-04T16:10:00+00:00,11/12,2011,GB1,,27,away,985,148,3,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1187757,2012-03-08T20:05:00+00:00,11/12,2011,EL,AFH,11,home,985,621,2,3,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1131622,2012-03-11T14:00:00+00:00,11/12,2011,GB1,,28,home,985,984,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1187765,2012-03-15T18:00:00+00:00,11/12,2011,EL,AFR,12,away,985,621,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+1131636,2012-03-18T13:30:00+00:00,11/12,2011,GB1,,29,away,985,543,5,0,regularly_terminated,0,played,True,90,1,2,0,0,0,0,,5,0,90,25,False,,1
+1131641,2012-03-26T19:00:00+00:00,11/12,2011,GB1,,30,home,985,931,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+1131648,2012-04-02T19:00:00+00:00,11/12,2011,GB1,,31,away,985,164,2,0,regularly_terminated,0,played,True,90,1,1,0,0,0,1,,2,0,90,25,False,,1
+1131661,2012-04-08T12:30:00+00:00,11/12,2011,GB1,,32,home,985,1039,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+1131675,2012-04-11T18:45:00+00:00,11/12,2011,GB1,,33,away,985,1071,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+1131681,2012-04-15T15:00:00+00:00,11/12,2011,GB1,,34,home,985,405,4,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,4,0,90,25,False,,1
+1131693,2012-04-22T11:30:00+00:00,11/12,2011,GB1,,35,home,985,29,4,4,regularly_terminated,0,played,True,89,0,0,0,0,0,0,,4,4,90,25,False,,1
+1131699,2012-04-30T19:00:00+00:00,11/12,2011,GB1,,36,away,985,281,0,1,regularly_terminated,0,played,False,12,0,0,0,0,0,0,,0,0,90,25,False,,1
+1131713,2012-05-06T15:00:00+00:00,11/12,2011,GB1,,37,home,985,2288,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+1131722,2012-05-13T14:00:00+00:00,11/12,2011,GB1,,38,away,985,289,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+2217964,2012-06-02T22:30:00+00:00,11/12,2011,WMQ4,A,5,away,5750,3437,0,4,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,4,90,16,False,,1
+2218046,2012-06-10T21:00:00+00:00,11/12,2011,WMQ4,A,6,home,5750,3816,1,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,0,90,16,False,,1
+2255575,2012-08-16T00:00:00+00:00,12/13,2012,FS,,12,away,5750,3700,3,0,regularly_terminated,1,played,True,90,0,2,0,0,0,0,,3,0,90,16,False,,1
+2230144,2012-08-20T19:00:00+00:00,12/13,2012,GB1,,1,away,985,29,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,7,False,,1
+2225447,2012-08-25T14:00:00+00:00,12/13,2012,GB1,,2,home,985,931,3,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,2,90,7,False,,1
+2225457,2012-09-02T15:00:00+00:00,12/13,2012,GB1,,3,away,985,180,3,2,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,2,90,7,False,,1
+2264920,2012-09-07T21:00:00+00:00,11/12,2011,WMQ4,A,7,home,5750,5233,1,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,0,90,0,False,,1
+2264924,2012-09-11T21:30:00+00:00,11/12,2011,WMQ4,A,8,away,5750,3449,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,1,1,90,7,False,,1
+2225467,2012-09-15T14:00:00+00:00,12/13,2012,GB1,,4,home,985,1071,4,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,7,False,,1
+2262161,2012-09-19T18:45:00+00:00,12/13,2012,CL,H,1,home,985,141,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,7,False,,1
+2225462,2012-09-23T12:30:00+00:00,12/13,2012,GB1,,5,away,985,31,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,7,False,,1
+2262321,2012-09-26T18:45:00+00:00,12/13,2012,CGB,3R,3,home,985,762,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2225497,2012-09-29T16:30:00+00:00,12/13,2012,GB1,,6,home,985,148,2,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2262169,2012-10-02T18:45:00+00:00,12/13,2012,CL,H,2,away,985,7769,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2225486,2012-10-07T15:00:00+00:00,12/13,2012,GB1,,7,away,985,762,3,0,regularly_terminated,0,played,False,35,0,0,0,0,0,0,,1,0,90,7,False,,1
+2268953,2012-10-12T21:00:00+00:00,11/12,2011,WMQ4,A,9,home,5750,3700,3,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2268957,2012-10-16T22:00:00+00:00,11/12,2011,WMQ4,A,10,away,5750,3504,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,1,90,0,False,,1
+2225509,2012-10-20T14:00:00+00:00,12/13,2012,GB1,,8,home,985,512,4,2,regularly_terminated,0,played,True,74,0,1,0,0,0,0,,4,2,90,7,False,,1
+2262185,2012-10-23T18:45:00+00:00,12/13,2012,CL,H,3,home,985,1075,3,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2225526,2012-10-28T16:00:00+00:00,12/13,2012,GB1,,9,away,985,631,3,2,regularly_terminated,0,played,True,90,0,1,0,0,0,1,,3,2,90,7,False,,1
+2267266,2012-10-31T19:45:00+00:00,12/13,2012,CGB,AF,4,away,985,631,4,5,extra_time,0,not in squad,False,,,,,,,,,,,120,,False,,1
+2225514,2012-11-03T12:45:00+00:00,12/13,2012,GB1,,10,home,985,11,2,1,regularly_terminated,0,played,True,82,0,0,0,0,0,0,,2,0,90,7,False,,1
+2262209,2012-11-07T19:45:00+00:00,12/13,2012,CL,H,4,away,985,1075,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,7,False,,1
+2225525,2012-11-10T17:30:00+00:00,12/13,2012,GB1,,11,away,985,405,3,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,2,90,7,False,,1
+2225546,2012-11-17T17:30:00+00:00,12/13,2012,GB1,,12,away,985,1123,0,1,regularly_terminated,0,played,True,69,0,0,0,0,0,0,,0,1,90,7,False,,1
+2262217,2012-11-20T19:45:00+00:00,12/13,2012,CL,H,5,away,985,141,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2225552,2012-11-24T15:00:00+00:00,12/13,2012,GB1,,13,home,985,1039,3,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2225560,2012-11-28T20:00:00+00:00,12/13,2012,GB1,,14,home,985,379,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2250051,2012-12-01T17:30:00+00:00,12/13,2012,GB1,,15,away,985,1032,4,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2262242,2012-12-05T19:45:00+00:00,12/13,2012,CL,H,6,home,985,7769,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2258919,2012-12-09T13:30:00+00:00,12/13,2012,GB1,,16,away,985,281,3,2,regularly_terminated,0,played,True,84,0,0,0,0,0,0,,2,1,90,7,False,,1
+2258928,2012-12-15T15:00:00+00:00,12/13,2012,GB1,,17,home,985,289,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,7,False,,1
+2258941,2012-12-23T13:30:00+00:00,12/13,2012,GB1,,18,away,985,2288,1,1,regularly_terminated,0,played,True,61,0,0,0,0,0,0,,1,1,90,7,False,,1
+2258950,2012-12-26T15:00:00+00:00,12/13,2012,GB1,,19,home,985,762,4,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,4,3,90,7,False,,1
+2258960,2012-12-29T15:00:00+00:00,12/13,2012,GB1,,20,home,985,984,2,0,regularly_terminated,0,played,True,90,0,1,0,0,0,1,,2,0,90,7,False,,1
+2258975,2013-01-01T15:00:00+00:00,12/13,2012,GB1,,21,away,985,1071,4,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,7,False,,1
+2285344,2013-01-05T17:15:00+00:00,12/13,2012,FAC,3R,5,away,985,379,2,2,regularly_terminated,0,played,False,22,0,0,0,0,0,0,,1,0,90,7,False,,1
+2258980,2013-01-13T13:30:00+00:00,12/13,2012,GB1,,22,home,985,31,2,1,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,1,1,90,7,False,,1
+2286403,2013-01-16T20:05:00+00:00,12/13,2012,FAC,3RE,6,home,985,379,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,7,False,,1
+2258992,2013-01-20T16:00:00+00:00,12/13,2012,GB1,,23,away,985,148,1,1,regularly_terminated,0,played,False,16,0,0,0,0,0,0,,0,1,90,7,False,,1
+2287207,2013-01-26T17:30:00+00:00,12/13,2012,FAC,4R,7,home,985,931,4,1,regularly_terminated,0,played,False,19,0,0,0,0,0,0,,0,1,90,7,False,,1
+2258996,2013-01-30T20:00:00+00:00,12/13,2012,GB1,,24,home,985,180,2,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,7,False,,1
+2250144,2013-02-02T17:30:00+00:00,12/13,2012,GB1,,25,away,985,931,1,0,regularly_terminated,0,played,True,66,0,0,0,0,0,0,,0,0,90,7,False,,1
+2289048,2013-02-06T20:45:00+00:00,12/13,2012,FS,,15,away,5750,3300,3,2,regularly_terminated,1,played,True,85,1,0,0,0,0,0,,3,2,90,7,False,,1
+2250155,2013-02-10T16:00:00+00:00,12/13,2012,GB1,,26,home,985,29,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,7,False,,1
+2284450,2013-02-13T19:45:00+00:00,12/13,2012,CL,AFH,7,away,985,418,1,1,regularly_terminated,0,played,False,17,0,0,0,0,0,1,,0,0,90,7,False,,1
+2291442,2013-02-18T20:00:00+00:00,12/13,2012,FAC,5R,9,home,985,1032,2,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,1,90,7,False,,1
+2225711,2013-02-23T15:00:00+00:00,12/13,2012,GB1,,27,away,985,1039,2,0,regularly_terminated,0,played,False,23,0,0,0,0,0,0,,1,0,90,7,False,,1
+2225725,2013-03-02T15:00:00+00:00,12/13,2012,GB1,,28,home,985,1123,4,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,0,90,7,False,,1
+2284451,2013-03-05T19:45:00+00:00,12/13,2012,CL,AFR,8,home,985,418,1,2,regularly_terminated,0,played,False,3,0,0,0,0,0,0,,0,0,90,7,False,,1
+2300141,2013-03-10T16:30:00+00:00,12/13,2012,FAC,6R,11,home,985,631,2,2,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,0,2,90,7,False,,1
+2225706,2013-03-16T17:30:00+00:00,12/13,2012,GB1,,30,home,985,1032,1,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,7,False,,1
+2302531,2013-03-21T21:30:00+00:00,12/13,2012,FS,,16,home,5750,13951,5,0,regularly_terminated,1,played,True,63,0,2,0,0,0,0,,3,0,90,0,False,,1
+2268964,2013-03-26T21:00:00+00:00,11/12,2011,WMQ4,A,12,home,5750,3581,4,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,4,1,90,0,False,,1
+2225716,2013-03-30T12:45:00+00:00,12/13,2012,GB1,,31,away,985,289,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,7,False,,1
+2301614,2013-04-01T11:30:00+00:00,12/13,2012,FAC,6RE,12,away,985,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,7,False,,1
+2225807,2013-04-08T19:00:00+00:00,12/13,2012,GB1,,32,home,985,281,1,2,regularly_terminated,0,played,False,10,0,0,0,0,0,1,,0,0,90,7,False,,1
+2225765,2013-04-14T13:05:00+00:00,12/13,2012,GB1,,33,away,985,512,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,0,90,7,False,,1
+2225703,2013-04-17T18:45:00+00:00,12/13,2012,GB1,,29,away,985,379,2,2,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,2,2,90,7,False,,1
+2225779,2013-04-22T19:00:00+00:00,12/13,2012,GB1,,34,home,985,405,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,7,False,,1
+2225784,2013-04-28T15:00:00+00:00,12/13,2012,GB1,,35,away,985,11,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,1,90,7,False,,1
+2225798,2013-05-05T15:00:00+00:00,12/13,2012,GB1,,36,home,985,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,7,False,,1
+2225759,2013-05-12T15:00:00+00:00,12/13,2012,GB1,,37,home,985,2288,2,1,regularly_terminated,0,played,False,24,0,0,0,0,0,0,,1,0,90,7,False,,1
+2225737,2013-05-19T15:00:00+00:00,12/13,2012,GB1,,38,away,985,984,5,5,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,5,5,90,7,False,,1
+2294293,2013-05-29T18:30:00+00:00,12/13,2012,FS,,4,away,5750,3262,2,4,regularly_terminated,1,played,True,90,1,0,0,0,0,0,,2,4,90,16,False,,1
+2303485,2013-06-08T02:10:00+00:00,11/12,2011,WMQ4,A,13,away,5750,3584,0,1,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,0,1,90,16,False,,1
+2303486,2013-06-11T21:00:00+00:00,11/12,2011,WMQ4,A,14,home,5750,3437,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,1,90,16,False,,1
+2358314,2013-08-11T13:00:00+00:00,13/14,2013,GBCS,FF,1,home,985,1071,2,0,regularly_terminated,0,played,False,29,0,0,0,0,0,0,,0,0,90,7,False,,1
+2361941,2013-08-14T20:00:00+00:00,13/14,2013,FS,,1,home,5750,3375,0,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2350364,2013-08-17T16:30:00+00:00,13/14,2013,GB1,,1,away,985,2288,4,1,regularly_terminated,0,played,True,90,0,1,0,0,0,1,,4,1,90,25,False,,1
+2350375,2013-08-26T19:00:00+00:00,13/14,2013,GB1,,2,home,985,631,0,0,regularly_terminated,0,played,True,67,0,0,0,0,0,0,,0,0,90,25,False,,1
+2350383,2013-09-01T12:30:00+00:00,13/14,2013,GB1,,3,away,985,31,0,1,regularly_terminated,0,played,False,53,0,0,0,0,0,0,,0,0,90,25,False,,1
+2303493,2013-09-06T22:00:00+00:00,11/12,2011,WMQ4,A,15,away,5750,3816,0,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+2303495,2013-09-10T20:00:00+00:00,11/12,2011,WMQ4,A,16,away,5750,5233,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,1,90,16,False,,1
+2332016,2013-09-14T11:45:00+00:00,13/14,2013,GB1,,4,home,985,873,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2367027,2013-09-17T18:45:00+00:00,13/14,2013,CL,A,1,home,985,15,4,2,regularly_terminated,0,played,True,90,1,1,0,0,0,0,,4,2,90,25,False,,1
+2332001,2013-09-22T15:00:00+00:00,13/14,2013,GB1,,5,away,985,281,1,4,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,4,90,25,False,,1
+2366872,2013-09-25T18:45:00+00:00,13/14,2013,CGB,3R,3,home,985,31,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2331979,2013-09-28T14:00:00+00:00,13/14,2013,GB1,,6,home,985,984,1,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2367109,2013-10-02T18:45:00+00:00,13/14,2013,CL,A,2,away,985,660,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+2332103,2013-10-05T16:30:00+00:00,13/14,2013,GB1,,7,away,985,289,2,1,regularly_terminated,0,played,False,13,0,0,0,0,0,0,,0,0,90,25,False,,1
+2303499,2013-10-11T21:00:00+00:00,11/12,2011,WMQ4,A,17,home,5750,3449,1,0,regularly_terminated,1,played,True,90,0,1,0,0,0,0,,1,0,90,16,True,,1
+2303504,2013-10-15T23:30:00+00:00,11/12,2011,WMQ4,A,18,away,5750,3700,1,2,regularly_terminated,1,played,True,90,0,1,0,0,0,1,,1,2,90,16,False,,1
+2332117,2013-10-19T14:00:00+00:00,13/14,2013,GB1,,8,home,985,180,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2368440,2013-10-23T18:45:00+00:00,13/14,2013,CL,A,3,home,985,681,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+2332081,2013-10-26T14:00:00+00:00,13/14,2013,GB1,,9,home,985,512,3,2,regularly_terminated,0,played,False,14,0,0,0,0,0,1,,2,0,90,25,False,,1
+2370511,2013-10-29T19:45:00+00:00,13/14,2013,CGB,AF,4,home,985,1123,4,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2332099,2013-11-02T15:00:00+00:00,13/14,2013,GB1,,10,away,985,931,3,1,regularly_terminated,0,played,True,90,1,0,0,0,0,1,,3,1,90,25,False,,1
+2368446,2013-11-05T19:45:00+00:00,13/14,2013,CL,A,4,away,985,681,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2332084,2013-11-10T16:10:00+00:00,13/14,2013,GB1,,11,home,985,11,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+2378615,2013-11-16T01:00:00+00:00,13/14,2013,FS,,2,away,5750,3437,0,0,regularly_terminated,1,played,True,89,0,0,0,0,0,0,,0,0,90,16,True,,1
+2378616,2013-11-20T02:00:00+00:00,13/14,2013,FS,,3,away,5750,3590,2,2,regularly_terminated,1,played,True,45,0,0,0,0,0,0,,1,0,90,16,False,,1
+2332093,2013-11-24T16:00:00+00:00,13/14,2013,GB1,,12,away,985,603,2,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,2,90,25,False,,1
+2368469,2013-11-27T19:45:00+00:00,13/14,2013,CL,A,5,away,985,15,5,0,regularly_terminated,0,played,True,80,1,0,0,0,0,0,,4,0,90,25,False,,1
+2332039,2013-12-01T12:00:00+00:00,13/14,2013,GB1,,13,away,985,148,2,2,regularly_terminated,0,played,True,84,0,0,0,0,0,0,,2,2,90,25,False,,1
+2332043,2013-12-04T19:45:00+00:00,13/14,2013,GB1,,14,home,985,29,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+2332024,2013-12-07T12:45:00+00:00,13/14,2013,GB1,,15,home,985,762,0,1,regularly_terminated,0,played,False,14,0,0,0,0,0,0,,0,0,90,25,False,,1
+2368476,2013-12-10T19:45:00+00:00,13/14,2013,CL,A,6,home,985,660,1,0,regularly_terminated,0,played,False,2,0,0,0,0,0,0,,0,0,90,25,False,,1
+2332018,2013-12-15T13:30:00+00:00,13/14,2013,GB1,,16,away,985,405,3,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,0,90,25,False,,1
+2379855,2013-12-18T19:45:00+00:00,13/14,2013,CGB,VF,5,away,985,512,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2331996,2013-12-21T15:00:00+00:00,13/14,2013,GB1,,17,home,985,379,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,25,False,,1
+2332004,2013-12-26T12:45:00+00:00,13/14,2013,GB1,,18,away,985,3008,3,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,3,2,90,25,False,,1
+2331975,2013-12-28T15:00:00+00:00,13/14,2013,GB1,,19,away,985,1123,1,0,regularly_terminated,0,absent,False,,,,,,,,,,,90,,False,,1
+2332096,2014-01-01T17:30:00+00:00,13/14,2013,GB1,,20,home,985,148,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,False,,1
+2387443,2014-01-05T16:30:00+00:00,13/14,2013,FAC,3R,5,home,985,2288,1,2,regularly_terminated,0,played,True,63,0,0,0,0,0,0,,1,1,90,25,False,,1
+2387197,2014-01-07T19:45:00+00:00,13/14,2013,CGB,HFH,6,away,985,289,1,2,regularly_terminated,0,played,True,87,0,0,0,0,0,0,,1,2,90,25,False,,1
+2332228,2014-01-11T17:30:00+00:00,13/14,2013,GB1,,21,home,985,2288,2,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,2,0,90,25,False,,1
+2332218,2014-01-19T16:00:00+00:00,13/14,2013,GB1,,22,away,985,631,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,3,90,25,False,,1
+2387198,2014-01-22T19:45:00+00:00,13/14,2013,CGB,HFR,7,home,985,289,3,3,penalty_shootout,0,played,False,59,0,0,0,0,0,0,,1,1,120,25,False,,1
+2332230,2014-01-28T19:45:00+00:00,13/14,2013,GB1,,23,home,985,603,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2332194,2014-02-01T15:00:00+00:00,13/14,2013,GB1,,24,away,985,512,1,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2332212,2014-02-09T16:00:00+00:00,13/14,2013,GB1,,25,home,985,931,2,2,regularly_terminated,0,played,False,21,0,0,0,0,0,0,,2,1,90,25,False,,1
+2332222,2014-02-12T19:45:00+00:00,13/14,2013,GB1,,26,away,985,11,0,0,regularly_terminated,0,played,True,82,0,0,0,0,0,1,,0,0,90,25,False,,1
+2332170,2014-02-22T17:30:00+00:00,13/14,2013,GB1,,27,away,985,873,2,0,regularly_terminated,0,played,False,10,0,0,0,0,0,0,,0,0,90,25,False,,1
+2385038,2014-02-25T19:45:00+00:00,13/14,2013,CL,AFH,7,away,985,683,0,2,regularly_terminated,0,played,True,60,0,0,0,0,0,0,,0,2,90,25,False,,1
+2437650,2014-03-05T20:00:00+00:00,13/14,2013,FS,,4,away,5750,3433,4,3,regularly_terminated,1,played,True,90,0,2,0,0,0,0,,4,3,90,16,False,,1
+2332129,2014-03-08T12:45:00+00:00,13/14,2013,GB1,,29,away,985,984,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2332132,2014-03-16T13:30:00+00:00,13/14,2013,GB1,,30,home,985,31,0,3,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2385046,2014-03-19T19:45:00+00:00,13/14,2013,CL,AFR,8,home,985,683,3,0,regularly_terminated,0,played,True,77,0,0,0,0,0,0,,3,0,90,25,False,,1
+2332153,2014-03-22T17:30:00+00:00,13/14,2013,GB1,,31,away,985,379,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2332199,2014-03-25T19:45:00+00:00,13/14,2013,GB1,,28,home,985,281,0,3,regularly_terminated,0,played,False,24,0,0,0,0,0,0,,0,1,90,25,False,,1
+2332151,2014-03-29T12:45:00+00:00,13/14,2013,GB1,,32,home,985,405,4,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2449281,2014-04-01T18:45:00+00:00,13/14,2013,CL,VFH,9,home,985,27,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,1,90,25,False,,1
+2332275,2014-04-05T14:00:00+00:00,13/14,2013,GB1,,33,away,985,762,4,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,0,90,25,False,,1
+2449285,2014-04-09T18:45:00+00:00,13/14,2013,CL,VFR,10,away,985,27,1,3,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,3,90,25,False,,1
+2332308,2014-04-20T15:10:00+00:00,13/14,2013,GB1,,35,away,985,29,0,2,regularly_terminated,0,played,False,29,0,0,0,0,0,0,,0,0,90,25,False,,1
+2332243,2014-04-26T16:30:00+00:00,13/14,2013,GB1,,36,home,985,1123,4,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,4,0,90,25,False,,1
+2332260,2014-05-03T14:00:00+00:00,13/14,2013,GB1,,37,home,985,289,0,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2332286,2014-05-06T18:45:00+00:00,13/14,2013,GB1,,34,home,985,3008,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,25,False,,1
+2332266,2014-05-11T14:00:00+00:00,13/14,2013,GB1,,38,away,985,180,1,1,regularly_terminated,0,played,False,1,0,0,0,0,0,0,,0,0,90,25,False,,1
+2422927,2014-05-17T18:30:00+00:00,13/14,2013,FS,,5,away,5750,3379,1,1,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,1,1,90,16,False,,1
+2437651,2014-05-31T19:00:00+00:00,13/14,2013,FS,,6,away,5750,6303,1,3,regularly_terminated,1,played,False,30,0,0,0,0,0,0,,1,2,90,16,False,,1
+2437474,2014-06-04T19:00:00+00:00,13/14,2013,FS,,7,away,5750,3299,2,2,regularly_terminated,1,played,True,79,0,1,0,0,0,0,,2,2,90,16,True,,1
+2384336,2014-06-15T16:00:00+00:00,2014,2013,FIWC,E,1,away,5750,3384,1,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,2,90,16,True,,1
+2384353,2014-06-20T22:01:00+00:00,2014,2013,FIWC,E,2,away,5750,3590,2,1,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,2,1,90,16,True,,1
+2384321,2014-06-25T20:00:00+00:00,2014,2013,FIWC,E,3,away,5750,3377,0,0,regularly_terminated,1,played,True,50,0,0,0,0,0,0,,0,0,90,16,True,,1
+2460300,2014-08-16T11:45:00+00:00,14/15,2014,GB1,,1,home,985,2288,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2478487,2014-08-24T15:00:00+00:00,14/15,2014,GB1,,2,away,985,289,1,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,1,90,25,False,,1
+2485832,2014-08-26T19:00:00+00:00,14/15,2014,CGB,2R,2,away,985,991,0,4,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2486489,2014-08-30T11:45:00+00:00,14/15,2014,GB1,,3,away,985,1132,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2490967,2014-09-07T00:00:00+00:00,14/15,2014,FS,,1,away,5750,5233,4,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2490968,2014-09-10T01:00:00+00:00,14/15,2014,FS,,2,away,5750,3439,0,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2486507,2014-09-14T15:00:00+00:00,14/15,2014,GB1,,4,home,985,1039,4,0,regularly_terminated,0,played,False,23,0,0,0,0,0,0,,0,0,90,25,False,,1
+2486516,2014-09-21T12:30:00+00:00,14/15,2014,GB1,,5,away,985,1003,3,5,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2486523,2014-09-27T14:00:00+00:00,14/15,2014,GB1,,6,home,985,379,2,1,regularly_terminated,0,played,False,16,0,0,0,0,0,0,,0,0,90,25,False,,1
+2486536,2014-10-05T11:00:00+00:00,14/15,2014,GB1,,7,home,985,29,2,1,regularly_terminated,0,played,True,79,0,0,0,0,0,1,,2,1,90,25,False,,1
+2490970,2014-10-10T23:00:00+00:00,14/15,2014,FS,,3,away,5750,3505,1,1,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+2490969,2014-10-14T23:00:00+00:00,14/15,2014,FS,,4,away,5750,13951,5,1,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+2486548,2014-10-20T19:00:00+00:00,14/15,2014,GB1,,8,away,985,984,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2486557,2014-10-26T16:00:00+00:00,14/15,2014,GB1,,9,home,985,631,1,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2486566,2014-11-02T13:30:00+00:00,14/15,2014,GB1,,10,away,985,281,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+2486571,2014-11-08T15:00:00+00:00,14/15,2014,GB1,,11,home,985,873,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,False,,1
+2486585,2014-11-22T17:30:00+00:00,14/15,2014,GB1,,12,away,985,11,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+2486592,2014-11-29T15:00:00+00:00,14/15,2014,GB1,,13,home,985,3008,3,0,regularly_terminated,0,played,True,74,0,0,0,0,0,0,,3,0,90,25,False,,1
+2486602,2014-12-02T19:45:00+00:00,14/15,2014,GB1,,14,home,985,512,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+2486615,2014-12-08T20:00:00+00:00,14/15,2014,GB1,,15,away,985,180,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+2486625,2014-12-14T13:30:00+00:00,14/15,2014,GB1,,16,home,985,31,3,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,0,90,25,False,,1
+2486629,2014-12-20T15:00:00+00:00,14/15,2014,GB1,,17,away,985,405,1,1,regularly_terminated,0,played,True,74,0,0,0,0,0,0,,1,1,90,25,False,,1
+2486645,2014-12-26T15:00:00+00:00,14/15,2014,GB1,,18,home,985,762,3,1,regularly_terminated,0,played,True,80,0,0,0,0,0,0,,3,0,90,25,False,,1
+2486657,2014-12-28T12:00:00+00:00,14/15,2014,GB1,,19,away,985,148,0,0,regularly_terminated,0,played,True,45,0,0,0,0,0,0,,0,0,90,25,False,,1
+2486666,2015-01-01T12:45:00+00:00,14/15,2014,GB1,,20,away,985,512,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2518107,2015-01-04T15:30:00+00:00,14/15,2014,FAC,3R,5,away,985,972,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2486675,2015-01-11T16:00:00+00:00,14/15,2014,GB1,,21,home,985,180,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+2486685,2015-01-17T15:00:00+00:00,14/15,2014,GB1,,22,away,985,1039,2,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,0,90,25,False,,1
+2527269,2015-01-23T19:55:00+00:00,14/15,2014,FAC,4R,7,away,985,986,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2486694,2015-01-31T15:00:00+00:00,14/15,2014,GB1,,23,home,985,1003,3,1,regularly_terminated,0,played,True,77,0,0,0,0,0,0,,3,0,90,25,False,,1
+2530779,2015-02-03T20:05:00+00:00,14/15,2014,FAC,4RE,8,home,985,986,3,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2486708,2015-02-08T16:15:00+00:00,14/15,2014,GB1,,24,away,985,379,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+2486711,2015-02-11T19:45:00+00:00,14/15,2014,GB1,,25,home,985,1132,3,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2532797,2015-02-16T19:45:00+00:00,14/15,2014,FAC,5R,9,away,985,466,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,25,False,,1
+2486727,2015-02-21T15:00:00+00:00,14/15,2014,GB1,,26,away,985,2288,1,2,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,0,1,90,25,False,,1
+2486733,2015-02-28T15:00:00+00:00,14/15,2014,GB1,,27,home,985,289,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,0,90,25,False,,1
+2486746,2015-03-04T19:45:00+00:00,14/15,2014,GB1,,28,away,985,762,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,False,,1
+2540195,2015-03-09T19:45:00+00:00,14/15,2014,FAC,6R,10,home,985,11,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,False,,1
+2486755,2015-03-15T16:00:00+00:00,14/15,2014,GB1,,29,home,985,148,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+2486761,2015-03-22T13:30:00+00:00,14/15,2014,GB1,,30,away,985,31,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+2536626,2015-03-29T01:30:00+00:00,14/15,2014,FS,,15,away,5750,6303,0,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+2536629,2015-04-01T00:00:00+00:00,14/15,2014,FS,,15,away,5750,3437,1,2,regularly_terminated,1,in squad,False,,,,,,,,,,,90,16,False,,1
+2486775,2015-04-04T14:00:00+00:00,14/15,2014,GB1,,31,home,985,405,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,25,False,,1
+2486781,2015-04-12T15:00:00+00:00,14/15,2014,GB1,,32,home,985,281,4,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,2,90,25,False,,1
+2486791,2015-04-18T16:30:00+00:00,14/15,2014,GB1,,33,away,985,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+2486802,2015-04-26T12:30:00+00:00,14/15,2014,GB1,,34,away,985,29,0,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,3,90,25,False,,1
+2486814,2015-05-02T16:30:00+00:00,14/15,2014,GB1,,35,home,985,984,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+2486822,2015-05-09T16:30:00+00:00,14/15,2014,GB1,,36,away,985,873,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+2486831,2015-05-17T15:00:00+00:00,14/15,2014,GB1,,37,home,985,11,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+2486844,2015-05-24T14:00:00+00:00,14/15,2014,GB1,,38,away,985,3008,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2561588,2015-06-04T01:30:00+00:00,14/15,2014,FS,,18,away,5750,3577,1,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2561587,2015-06-06T21:00:00+00:00,14/15,2014,FS,,18,home,5750,3577,4,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2547014,2015-06-11T23:30:00+00:00,2015,2014,COPA,A,1,away,5750,3700,0,2,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2547020,2015-06-15T21:00:00+00:00,2015,2014,COPA,A,2,away,5750,5233,2,3,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2547026,2015-06-19T21:00:00+00:00,2015,2014,COPA,A,3,away,5750,6303,2,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2577860,2015-08-08T11:45:00+00:00,15/16,2015,GB1,,1,home,985,148,1,0,regularly_terminated,0,played,False,10,0,0,0,0,0,0,,0,0,90,25,False,,1
+2577885,2015-08-14T18:45:00+00:00,15/16,2015,GB1,,2,away,985,405,1,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2609562,2015-08-18T18:45:00+00:00,15/16,2015,CLQ,QRH,7,home,985,2282,3,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2577899,2015-08-22T11:45:00+00:00,15/16,2015,GB1,,3,home,985,762,0,0,regularly_terminated,0,played,False,13,0,0,0,0,0,0,,0,0,90,25,False,,1
+2613774,2015-08-26T18:45:00+00:00,15/16,2015,CLQ,QRR,8,away,985,2282,4,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2577944,2015-08-30T15:00:00+00:00,15/16,2015,GB1,,4,away,985,2288,1,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2619380,2015-09-08T21:00:00+00:00,15/16,2015,FS,,3,home,5750,3590,2,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,2,0,90,16,False,,1
+2577958,2015-09-12T16:30:00+00:00,15/16,2015,GB1,,5,home,985,31,3,1,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2618538,2015-09-15T18:45:00+00:00,15/16,2015,CL,B,1,away,985,383,1,2,regularly_terminated,0,played,False,5,0,0,0,0,0,0,,0,0,90,25,False,,1
+2577966,2015-09-20T15:00:00+00:00,15/16,2015,GB1,,6,away,985,180,3,2,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,2,1,90,25,False,,1
+2617969,2015-09-23T19:00:00+00:00,15/16,2015,CGB,3R,3,home,985,677,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+2577977,2015-09-26T14:00:00+00:00,15/16,2015,GB1,,7,home,985,289,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+2618567,2015-09-30T18:45:00+00:00,15/16,2015,CL,B,2,home,985,82,2,1,regularly_terminated,0,played,True,45,0,0,0,0,0,0,,1,1,90,25,False,,1
+2577974,2015-10-04T15:00:00+00:00,15/16,2015,GB1,,8,away,985,11,0,3,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,0,0,90,25,False,,1
+2626888,2015-10-09T00:00:00+00:00,15/16,2015,WMQ4,A,1,away,5750,3437,2,0,regularly_terminated,1,played,True,90,0,1,0,0,0,0,,2,0,90,16,False,,1
+2626889,2015-10-13T21:00:00+00:00,15/16,2015,WMQ4,A,2,home,5750,5233,2,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,2,0,90,16,False,,1
+2577984,2015-10-17T14:00:00+00:00,15/16,2015,GB1,,9,away,985,29,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2618588,2015-10-21T18:45:00+00:00,15/16,2015,CL,B,3,away,985,2410,1,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,1,90,25,False,,1
+2577998,2015-10-25T14:05:00+00:00,15/16,2015,GB1,,10,home,985,281,0,0,regularly_terminated,0,played,True,81,0,0,0,0,0,0,,0,0,90,25,False,,1
+2628866,2015-10-28T20:00:00+00:00,15/16,2015,CGB,4R,4,home,985,641,1,3,penalty_shootout,0,injured,False,,,,,,,,,,,120,,False,,1
+2578010,2015-10-31T15:00:00+00:00,15/16,2015,GB1,,11,away,985,873,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2618596,2015-11-03T19:45:00+00:00,15/16,2015,CL,B,4,home,985,2410,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578033,2015-11-07T15:00:00+00:00,15/16,2015,GB1,,12,home,985,984,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2626895,2015-11-12T21:00:00+00:00,15/16,2015,WMQ4,A,3,home,5750,3449,2,1,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+2626900,2015-11-17T21:00:00+00:00,15/16,2015,WMQ4,A,4,away,5750,3504,3,1,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+2578038,2015-11-21T12:45:00+00:00,15/16,2015,GB1,,13,away,985,1010,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2618613,2015-11-25T19:45:00+00:00,15/16,2015,CL,B,5,home,985,383,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578031,2015-11-28T17:30:00+00:00,15/16,2015,GB1,,14,away,985,1003,1,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578047,2015-12-05T15:00:00+00:00,15/16,2015,GB1,,15,home,985,379,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2618628,2015-12-08T19:45:00+00:00,15/16,2015,CL,B,6,away,985,82,2,3,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578057,2015-12-12T17:30:00+00:00,15/16,2015,GB1,,16,away,985,989,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578078,2015-12-19T15:00:00+00:00,15/16,2015,GB1,,17,home,985,1123,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578086,2015-12-26T12:45:00+00:00,15/16,2015,GB1,,18,away,985,512,0,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578236,2015-12-28T17:30:00+00:00,15/16,2015,GB1,,19,home,985,631,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578233,2016-01-02T15:00:00+00:00,15/16,2015,GB1,,20,home,985,2288,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2646162,2016-01-09T17:30:00+00:00,15/16,2015,FAC,3R,5,home,985,350,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578092,2016-01-12T19:45:00+00:00,15/16,2015,GB1,,21,away,985,762,3,3,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578097,2016-01-17T14:05:00+00:00,15/16,2015,GB1,,22,away,985,31,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578118,2016-01-23T15:00:00+00:00,15/16,2015,GB1,,23,home,985,180,0,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2657390,2016-01-29T19:55:00+00:00,15/16,2015,FAC,4R,7,away,985,22,3,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578126,2016-02-02T20:00:00+00:00,15/16,2015,GB1,,24,home,985,512,3,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578130,2016-02-07T16:00:00+00:00,15/16,2015,GB1,,25,away,985,631,1,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578140,2016-02-13T12:45:00+00:00,15/16,2015,GB1,,26,away,985,289,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2646007,2016-02-18T18:00:00+00:00,15/16,2015,EL,ZRH,7,away,985,865,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2660166,2016-02-22T19:45:00+00:00,15/16,2015,FAC,5R,9,away,985,3054,3,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2646023,2016-02-25T20:05:00+00:00,15/16,2015,EL,ZRR,8,home,985,865,5,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578164,2016-02-28T14:05:00+00:00,15/16,2015,GB1,,27,home,985,11,3,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578162,2016-03-02T20:00:00+00:00,15/16,2015,GB1,,28,home,985,1010,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2578175,2016-03-06T16:00:00+00:00,15/16,2015,GB1,,29,away,985,984,0,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2668339,2016-03-10T20:05:00+00:00,15/16,2015,EL,AFH,9,away,985,31,0,2,regularly_terminated,0,played for a different team,False,,,,,,,,,,,90,,False,2605629,1
+2605629,2016-03-11T19:00:00+00:00,15/16,2015,GB21,,20,away,9251,9252,1,1,regularly_terminated,0,played,True,45,0,0,0,0,0,0,,0,0,90,2,False,,1
+2666790,2016-03-13T16:00:00+00:00,15/16,2015,FAC,6R,11,home,985,379,1,1,regularly_terminated,0,played for a different team,False,,,,,,,,,,,90,,False,2605629,1
+2668347,2016-03-17T20:05:00+00:00,15/16,2015,EL,AFR,10,home,985,31,1,1,regularly_terminated,0,played,False,45,0,0,0,0,0,0,,0,0,90,25,False,,1
+2578202,2016-03-20T16:00:00+00:00,15/16,2015,GB1,,31,away,985,281,1,0,regularly_terminated,0,played,False,28,0,0,0,0,0,0,,0,0,90,25,False,,1
+2643079,2016-03-24T21:00:00+00:00,15/16,2015,WMQ4,A,5,home,5750,3581,2,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,2,2,90,16,False,,1
+2643082,2016-03-29T20:30:00+00:00,15/16,2015,WMQ4,A,6,away,5750,3816,1,3,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,1,3,90,16,False,,1
+2578204,2016-04-03T15:00:00+00:00,15/16,2015,GB1,,32,home,985,29,1,0,regularly_terminated,0,played,False,8,0,0,0,0,0,0,,0,0,90,25,False,,1
+2578218,2016-04-10T15:30:00+00:00,15/16,2015,GB1,,33,away,985,148,0,3,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2676312,2016-04-13T18:00:00+00:00,15/16,2015,FAC,6RE,12,away,985,379,2,1,regularly_terminated,0,played,False,22,0,0,0,0,0,0,,0,1,90,25,False,,1
+2578232,2016-04-16T14:00:00+00:00,15/16,2015,GB1,,34,home,985,405,1,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,0,90,25,False,,1
+2578176,2016-04-20T19:00:00+00:00,15/16,2015,GB1,,30,home,985,873,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2681587,2016-04-23T16:15:00+00:00,15/16,2015,FAC,HF,13,away,985,29,2,1,regularly_terminated,0,played,False,28,0,0,0,0,0,0,,1,1,90,25,False,,1
+2578283,2016-05-01T13:05:00+00:00,15/16,2015,GB1,,36,home,985,1003,1,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,1,90,25,False,,1
+2578268,2016-05-07T11:45:00+00:00,15/16,2015,GB1,,37,away,985,1123,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+2578237,2016-05-10T19:30:00+00:00,15/16,2015,GB1,,35,away,985,379,2,3,regularly_terminated,0,played,True,87,0,0,0,0,0,1,,2,3,90,25,False,,1
+2578259,2016-05-17T19:00:00+00:00,15/16,2015,GB1,,38,home,985,989,3,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,1,90,25,False,,1
+2685107,2016-05-21T16:30:00+00:00,15/16,2015,FAC,FF,14,away,985,873,2,1,extra_time,0,played,True,120,0,0,0,0,0,0,,2,1,120,25,False,,1
+2691138,2016-05-26T00:00:00+00:00,15/16,2015,FS,,4,away,5750,3505,0,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2666766,2016-06-05T02:00:00+00:00,2016,2015,CA16,B,1,away,5750,3439,0,0,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,0,90,16,False,,1
+2666768,2016-06-09T02:00:00+00:00,2016,2015,CA16,B,2,away,5750,3584,2,2,regularly_terminated,1,played,True,90,0,1,0,0,0,0,,2,2,90,16,False,,1
+2666770,2016-06-12T22:30:00+00:00,2016,2015,CA16,B,3,away,5750,14161,4,0,regularly_terminated,1,played,True,90,1,0,0,0,0,0,,4,0,90,16,False,,1
+2698016,2016-06-17T01:30:00+00:00,2016,2015,CA16,VF,4,away,5750,3505,1,2,regularly_terminated,1,played,True,52,0,0,0,0,0,1,,0,1,90,16,False,,1
+2740103,2016-08-07T15:00:00+00:00,16/17,2016,GBCS,FF,1,away,985,1003,2,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,1,90,25,False,,1
+2697987,2016-08-14T12:30:00+00:00,16/17,2016,GB1,,1,away,985,989,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,25,False,,1
+2697998,2016-08-19T19:00:00+00:00,16/17,2016,GB1,,2,home,985,180,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2698009,2016-08-27T16:30:00+00:00,16/17,2016,GB1,,3,away,985,3008,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+2757658,2016-09-01T21:00:00+00:00,15/16,2015,WMQ4,A,7,home,5750,3439,0,3,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2757665,2016-09-07T02:15:00+00:00,15/16,2015,WMQ4,A,8,away,5750,3584,1,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,2,90,16,False,,1
+2698094,2016-09-10T11:30:00+00:00,16/17,2016,GB1,,4,home,985,281,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,False,,1
+2754283,2016-09-15T17:00:00+00:00,16/17,2016,EL,A,1,away,985,234,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698104,2016-09-18T11:00:00+00:00,16/17,2016,GB1,,5,away,985,1010,1,3,regularly_terminated,0,played,True,62,0,0,0,0,0,0,,1,1,90,25,False,,1
+2753646,2016-09-21T18:45:00+00:00,16/17,2016,CGB,3R,3,away,985,1302,3,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698110,2016-09-24T11:30:00+00:00,16/17,2016,GB1,,6,home,985,1003,4,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,1,90,25,False,,1
+2754308,2016-09-29T19:05:00+00:00,16/17,2016,EL,A,2,home,985,10690,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698124,2016-10-02T11:00:00+00:00,16/17,2016,GB1,,7,home,985,512,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,1,90,25,False,,1
+2764250,2016-10-06T21:00:00+00:00,15/16,2015,WMQ4,A,9,home,5750,3700,3,0,regularly_terminated,1,played,True,90,1,1,0,0,0,0,,3,0,90,16,False,,1
+2764255,2016-10-11T20:00:00+00:00,15/16,2015,WMQ4,A,10,away,5750,5233,2,2,regularly_terminated,1,played,True,90,0,1,0,0,0,0,,2,2,90,16,False,,1
+2698135,2016-10-17T19:00:00+00:00,16/17,2016,GB1,,8,away,985,31,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2758683,2016-10-20T19:05:00+00:00,16/17,2016,EL,A,3,home,985,36,4,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698142,2016-10-23T15:00:00+00:00,16/17,2016,GB1,,9,away,985,631,0,4,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,4,90,25,False,,1
+2762880,2016-10-26T19:00:00+00:00,16/17,2016,CGB,4R,4,home,985,281,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,False,,1
+2698158,2016-10-29T14:00:00+00:00,16/17,2016,GB1,,10,home,985,1132,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2758725,2016-11-03T18:00:00+00:00,16/17,2016,EL,A,4,away,985,36,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2698169,2016-11-06T15:00:00+00:00,16/17,2016,GB1,,11,away,985,2288,3,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2778772,2016-11-10T23:01:00+00:00,15/16,2015,WMQ4,A,11,away,5750,3449,1,2,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+2778777,2016-11-15T21:00:00+00:00,15/16,2015,WMQ4,A,12,home,5750,3504,3,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2698157,2016-11-19T12:30:00+00:00,16/17,2016,GB1,,12,home,985,11,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+2765909,2016-11-24T20:05:00+00:00,16/17,2016,EL,A,5,home,985,234,4,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,4,0,90,25,False,,1
+2698150,2016-11-27T16:30:00+00:00,16/17,2016,GB1,,13,home,985,379,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,1,90,25,False,,1
+2770139,2016-11-30T20:00:00+00:00,16/17,2016,CGB,VF,5,home,985,379,4,1,regularly_terminated,0,played,True,90,0,1,0,0,0,1,,4,1,90,25,False,,1
+2698172,2016-12-04T16:00:00+00:00,16/17,2016,GB1,,14,away,985,29,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+2765920,2016-12-08T18:00:00+00:00,16/17,2016,EL,A,6,away,985,10690,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698220,2016-12-11T14:15:00+00:00,16/17,2016,GB1,,15,home,985,148,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,False,,1
+2698207,2016-12-14T20:00:00+00:00,16/17,2016,GB1,,16,away,985,873,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698291,2016-12-17T17:30:00+00:00,16/17,2016,GB1,,17,away,985,984,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2698206,2016-12-26T15:00:00+00:00,16/17,2016,GB1,,18,home,985,289,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,25,False,,1
+2698278,2016-12-31T15:00:00+00:00,16/17,2016,GB1,,19,home,985,641,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+2698293,2017-01-02T17:15:00+00:00,16/17,2016,GB1,,20,away,985,379,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,0,90,25,False,,1
+2808934,2017-01-07T12:30:00+00:00,16/17,2016,FAC,3R,5,home,985,1032,4,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2800373,2017-01-10T20:00:00+00:00,16/17,2016,CGB,HFH,6,home,985,3008,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2698245,2017-01-15T16:00:00+00:00,16/17,2016,GB1,,21,home,985,31,1,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,1,90,25,False,,1
+2698296,2017-01-21T15:00:00+00:00,16/17,2016,GB1,,22,away,985,512,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+2800375,2017-01-26T19:45:00+00:00,16/17,2016,CGB,HFR,7,away,985,3008,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2814298,2017-01-29T16:00:00+00:00,16/17,2016,FAC,4R,7,home,985,1071,4,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698276,2017-02-01T20:00:00+00:00,16/17,2016,GB1,,23,home,985,3008,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2698299,2017-02-05T16:00:00+00:00,16/17,2016,GB1,,24,away,985,1003,3,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,3,0,90,25,False,,1
+2698297,2017-02-11T15:00:00+00:00,16/17,2016,GB1,,25,home,985,1010,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,0,90,25,False,,1
+2805657,2017-02-16T20:05:00+00:00,16/17,2016,EL,ZRH,7,home,985,618,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+2819143,2017-02-19T16:15:00+00:00,16/17,2016,FAC,5R,9,away,985,164,2,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2805673,2017-02-22T17:00:00+00:00,16/17,2016,EL,ZRR,8,away,985,618,1,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2818094,2017-02-26T16:30:00+00:00,16/17,2016,CGB,FF,8,home,985,180,3,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,2,90,25,False,,1
+2698434,2017-03-04T12:30:00+00:00,16/17,2016,GB1,,27,home,985,989,1,1,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,1,1,90,25,False,,1
+2831521,2017-03-09T18:00:00+00:00,16/17,2016,EL,AFH,9,away,985,1083,1,1,regularly_terminated,0,played,False,1,0,0,0,0,0,0,,0,0,90,25,False,,1
+2827655,2017-03-13T19:45:00+00:00,16/17,2016,FAC,6R,11,away,985,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+2831536,2017-03-16T20:05:00+00:00,16/17,2016,EL,AFR,10,home,985,1083,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,False,,1
+2698344,2017-03-19T12:00:00+00:00,16/17,2016,GB1,,29,away,985,641,3,1,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,3,1,90,25,False,,1
+2838786,2017-03-23T23:01:00+00:00,15/16,2015,WMQ4,A,13,away,5750,3581,1,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,2,90,16,False,,1
+2838791,2017-03-28T21:00:00+00:00,15/16,2015,WMQ4,A,14,home,5750,3816,0,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,2,90,16,False,,1
+2698324,2017-04-01T14:00:00+00:00,16/17,2016,GB1,,30,home,985,984,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2698317,2017-04-04T19:00:00+00:00,16/17,2016,GB1,,31,home,985,29,1,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698308,2017-04-09T12:30:00+00:00,16/17,2016,GB1,,32,away,985,289,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2840953,2017-04-13T19:05:00+00:00,16/17,2016,EL,VFH,11,away,985,58,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+2698416,2017-04-16T15:00:00+00:00,16/17,2016,GB1,,33,home,985,631,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+2840957,2017-04-20T19:05:00+00:00,16/17,2016,EL,VFR,12,home,985,58,2,1,extra_time,0,played,True,120,0,0,0,0,0,0,,2,1,120,25,False,,1
+2698404,2017-04-23T13:15:00+00:00,16/17,2016,GB1,,34,away,985,1132,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698338,2017-04-27T19:00:00+00:00,16/17,2016,GB1,,26,away,985,281,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+2698429,2017-04-30T11:00:00+00:00,16/17,2016,GB1,,35,home,985,2288,1,1,regularly_terminated,0,played,False,81,0,0,0,0,0,0,,1,1,90,25,False,,1
+2849359,2017-05-04T19:05:00+00:00,16/17,2016,EL,HFH,13,away,985,940,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,True,,1
+2698410,2017-05-07T15:00:00+00:00,16/17,2016,GB1,,36,away,985,11,0,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2849361,2017-05-11T19:05:00+00:00,16/17,2016,EL,HFR,14,home,985,940,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,True,,1
+2698364,2017-05-14T15:30:00+00:00,16/17,2016,GB1,,37,away,985,148,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698328,2017-05-17T18:45:00+00:00,16/17,2016,GB1,,28,away,985,180,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2698371,2017-05-21T14:00:00+00:00,16/17,2016,GB1,,38,home,985,873,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2854014,2017-05-24T18:45:00+00:00,16/17,2016,EL,FF,15,away,985,610,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,True,,1
+2861436,2017-06-09T00:30:00+00:00,16/17,2016,FS,,19,away,5750,3504,1,1,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2861437,2017-06-14T00:00:00+00:00,16/17,2016,FS,,20,away,5750,13951,3,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2878403,2017-08-08T18:45:00+00:00,17/18,2017,USC,FF,1,away,985,418,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,True,,1
+2872120,2017-08-13T15:00:00+00:00,17/18,2017,GB1,,1,home,985,379,4,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,4,0,90,25,True,,1
+2872132,2017-08-19T11:30:00+00:00,17/18,2017,GB1,,2,away,985,2288,4,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,0,90,25,True,,1
+2872140,2017-08-26T16:30:00+00:00,17/18,2017,GB1,,3,home,985,1003,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,True,,1
+2838796,2017-09-01T00:45:00+00:00,15/16,2015,WMQ4,A,15,away,5750,3439,0,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,2,90,16,True,,1
+2838803,2017-09-05T21:00:00+00:00,15/16,2015,WMQ4,A,16,home,5750,3584,1,2,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,1,2,90,16,True,,1
+2872152,2017-09-09T16:30:00+00:00,17/18,2017,GB1,,4,away,985,512,2,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,2,90,25,True,,1
+2917358,2017-09-12T18:45:00+00:00,17/18,2017,CL,A,1,home,985,26,3,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+2872160,2017-09-17T15:00:00+00:00,17/18,2017,GB1,,5,home,985,29,4,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,4,0,90,25,True,,1
+2916171,2017-09-20T19:00:00+00:00,17/18,2017,CGB,3R,3,home,985,2963,4,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2872171,2017-09-23T14:00:00+00:00,17/18,2017,GB1,,6,away,985,180,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,True,,1
+2917382,2017-09-27T18:45:00+00:00,17/18,2017,CL,A,2,away,985,2410,4,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2872180,2017-09-30T14:00:00+00:00,17/18,2017,GB1,,7,home,985,873,4,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,0,90,25,True,,1
+2838806,2017-10-05T23:30:00+00:00,15/16,2015,WMQ4,A,17,away,5750,3700,1,2,regularly_terminated,1,played,True,90,0,0,0,0,0,1,,1,2,90,16,True,,1
+2838812,2017-10-10T23:30:00+00:00,15/16,2015,WMQ4,A,18,home,5750,3437,1,3,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+2872189,2017-10-14T11:30:00+00:00,17/18,2017,GB1,,8,away,985,31,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,True,,1
+2917390,2017-10-18T18:45:00+00:00,17/18,2017,CL,A,3,away,985,294,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,True,,1
+2872197,2017-10-21T14:00:00+00:00,17/18,2017,GB1,,9,away,985,1110,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,True,,1
+2929863,2017-10-24T18:45:00+00:00,17/18,2017,CGB,4R,4,away,985,2288,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2872212,2017-10-28T11:30:00+00:00,17/18,2017,GB1,,10,home,985,148,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,True,,1
+2917406,2017-10-31T19:45:00+00:00,17/18,2017,CL,A,4,home,985,294,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2872215,2017-11-05T16:30:00+00:00,17/18,2017,GB1,,11,away,985,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,True,,1
+2872232,2017-11-18T17:30:00+00:00,17/18,2017,GB1,,12,home,985,762,4,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,1,90,25,True,,1
+2917422,2017-11-22T19:45:00+00:00,17/18,2017,CL,A,5,away,985,26,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2872239,2017-11-25T15:00:00+00:00,17/18,2017,GB1,,13,home,985,1237,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,True,,1
+2872249,2017-11-28T20:00:00+00:00,17/18,2017,GB1,,14,away,985,1010,4,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,4,2,90,25,True,,1
+2872256,2017-12-02T17:30:00+00:00,17/18,2017,GB1,,15,away,985,11,3,1,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,3,1,90,25,True,,1
+2917438,2017-12-05T19:45:00+00:00,17/18,2017,CL,A,6,home,985,2410,2,1,regularly_terminated,0,played,True,72,0,0,0,0,0,0,,2,1,90,25,True,,1
+2872269,2017-12-10T16:30:00+00:00,17/18,2017,GB1,,16,home,985,281,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,25,True,,1
+2872278,2017-12-13T20:00:00+00:00,17/18,2017,GB1,,17,home,985,989,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,25,True,,1
+2872294,2017-12-17T14:15:00+00:00,17/18,2017,GB1,,18,away,985,984,2,1,regularly_terminated,0,played,True,66,0,0,0,0,0,0,,2,0,90,25,True,,1
+2950421,2017-12-20T20:00:00+00:00,17/18,2017,CGB,VF,5,away,985,698,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2872298,2017-12-23T19:45:00+00:00,17/18,2017,GB1,,19,away,985,1003,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2872310,2017-12-26T15:00:00+00:00,17/18,2017,GB1,,20,home,985,1132,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2872320,2017-12-30T17:30:00+00:00,17/18,2017,GB1,,21,home,985,180,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2872328,2018-01-01T17:30:00+00:00,17/18,2017,GB1,,22,away,985,29,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2984209,2018-01-05T20:00:00+00:00,17/18,2017,FAC,3R,5,home,985,22,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+2872340,2018-01-15T20:00:00+00:00,17/18,2017,GB1,,23,home,985,512,3,0,regularly_terminated,0,played,True,90,1,0,0,0,0,0,,3,0,90,25,True,,1
+2872347,2018-01-20T15:00:00+00:00,17/18,2017,GB1,,24,away,985,1132,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,True,,1
+2988366,2018-01-26T19:55:00+00:00,17/18,2017,FAC,4R,7,away,985,972,4,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2872364,2018-01-31T20:00:00+00:00,17/18,2017,GB1,,25,away,985,148,0,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,2,90,25,True,,1
+2872372,2018-02-03T15:00:00+00:00,17/18,2017,GB1,,26,home,985,1110,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,True,,1
+2872379,2018-02-11T14:15:00+00:00,17/18,2017,GB1,,27,away,985,762,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,1,90,25,True,,1
+3000029,2018-02-17T17:30:00+00:00,17/18,2017,FAC,5R,9,away,985,1110,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2981996,2018-02-21T19:45:00+00:00,17/18,2017,CL,AFH,7,away,985,368,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,True,,1
+2872392,2018-02-25T14:05:00+00:00,17/18,2017,GB1,,28,home,985,631,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,1,90,25,True,,1
+2872397,2018-03-05T20:00:00+00:00,17/18,2017,GB1,,29,away,985,873,3,2,regularly_terminated,0,played,True,67,0,1,0,0,0,0,,1,2,90,25,True,,1
+2872410,2018-03-10T12:30:00+00:00,17/18,2017,GB1,,30,home,985,31,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,1,90,25,True,,1
+2982004,2018-03-13T19:45:00+00:00,17/18,2017,CL,AFR,8,home,985,368,1,2,regularly_terminated,0,played,True,77,0,0,0,0,0,0,,0,1,90,25,True,,1
+3012049,2018-03-17T19:45:00+00:00,17/18,2017,FAC,6R,11,home,985,1237,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,True,,1
+2872430,2018-03-31T14:00:00+00:00,17/18,2017,GB1,,32,home,985,2288,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,True,,1
+2872441,2018-04-07T16:30:00+00:00,17/18,2017,GB1,,33,away,985,281,3,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,2,90,25,True,,1
+2872449,2018-04-15T15:00:00+00:00,17/18,2017,GB1,,34,home,985,984,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,True,,1
+2872455,2018-04-18T18:45:00+00:00,17/18,2017,GB1,,35,away,985,989,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3023381,2018-04-21T16:15:00+00:00,17/18,2017,FAC,HF,12,home,985,148,2,1,regularly_terminated,0,played,True,80,0,0,0,0,0,1,,2,1,90,25,True,,1
+2872469,2018-04-29T15:30:00+00:00,17/18,2017,GB1,,36,home,985,11,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,True,,1
+2872477,2018-05-04T19:00:00+00:00,17/18,2017,GB1,,37,away,985,1237,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+2872424,2018-05-10T18:45:00+00:00,17/18,2017,GB1,,31,away,985,379,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,True,,1
+2872489,2018-05-13T14:00:00+00:00,17/18,2017,GB1,,38,home,985,1010,1,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+3035722,2018-05-19T16:15:00+00:00,17/18,2017,FAC,FF,13,away,985,631,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,1,90,25,True,,1
+3050172,2018-08-10T19:00:00+00:00,18/19,2018,GB1,,1,home,985,1003,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050177,2018-08-19T15:00:00+00:00,18/19,2018,GB1,,2,away,985,1237,2,3,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050192,2018-08-27T19:00:00+00:00,18/19,2018,GB1,,3,home,985,148,0,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,3,90,25,True,,1
+3050198,2018-09-02T15:00:00+00:00,18/19,2018,GB1,,4,away,985,1132,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,True,,1
+3093033,2018-09-08T00:00:00+00:00,18/19,2018,FS,,7,away,5750,3671,2,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+3094686,2018-09-12T01:05:00+00:00,18/19,2018,FS,,8,away,5750,13342,2,0,regularly_terminated,1,not in squad,False,,,,,,,,,,,90,,False,,1
+3050215,2018-09-15T16:30:00+00:00,18/19,2018,GB1,,5,away,985,1010,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,1,90,25,True,,1
+3097970,2018-09-19T19:00:00+00:00,18/19,2018,CL,H,1,away,985,452,3,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3050225,2018-09-22T14:00:00+00:00,18/19,2018,GB1,,6,home,985,543,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,True,,1
+3098081,2018-09-25T19:00:00+00:00,18/19,2018,CGB,3R,3,home,985,22,9,10,penalty_shootout,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3050235,2018-09-29T11:30:00+00:00,18/19,2018,GB1,,7,away,985,379,1,3,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3097994,2018-10-02T19:00:00+00:00,18/19,2018,CL,H,2,home,985,1049,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,True,,1
+3050243,2018-10-06T16:30:00+00:00,18/19,2018,GB1,,8,home,985,762,3,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3111834,2018-10-12T15:30:00+00:00,18/19,2018,FS,,9,away,5750,14162,3,4,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+3111835,2018-10-16T15:30:00+00:00,18/19,2018,FS,,10,away,5750,14165,0,0,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+3050250,2018-10-20T11:30:00+00:00,18/19,2018,GB1,,9,away,985,631,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3098010,2018-10-23T19:00:00+00:00,18/19,2018,CL,H,3,home,985,506,0,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050263,2018-10-28T16:00:00+00:00,18/19,2018,GB1,,10,home,985,29,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050268,2018-11-03T12:30:00+00:00,18/19,2018,GB1,,11,away,985,989,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3098026,2018-11-07T20:00:00+00:00,18/19,2018,CL,H,4,away,985,506,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050284,2018-11-11T16:30:00+00:00,18/19,2018,GB1,,12,away,985,281,1,3,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3111264,2018-11-16T01:30:00+00:00,18/19,2018,FS,,11,away,5750,3584,2,0,regularly_terminated,1,played,True,81,1,0,0,0,0,0,,2,0,90,16,False,,1
+3123889,2018-11-21T01:00:00+00:00,18/19,2018,FS,,12,away,5750,3577,2,1,regularly_terminated,1,injured,False,,,,,,,,,,,90,,False,,1
+3050292,2018-11-24T15:00:00+00:00,18/19,2018,GB1,,13,home,985,873,0,0,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+3098041,2018-11-27T20:00:00+00:00,18/19,2018,CL,H,5,home,985,452,1,0,regularly_terminated,0,played,True,72,0,0,0,0,0,1,,0,0,90,25,True,,1
+3050306,2018-12-01T17:30:00+00:00,18/19,2018,GB1,,14,away,985,180,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3056407,2018-12-05T20:00:00+00:00,18/19,2018,GB1,,15,home,985,11,2,2,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+3050324,2018-12-08T15:00:00+00:00,18/19,2018,GB1,,16,home,985,931,4,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3098058,2018-12-12T20:00:00+00:00,18/19,2018,CL,H,6,away,985,1049,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,2,90,25,True,,1
+3050331,2018-12-16T16:00:00+00:00,18/19,2018,GB1,,17,away,985,31,1,3,regularly_terminated,0,in squad,False,,,,,,,,,,,90,25,False,,1
+3050339,2018-12-22T17:30:00+00:00,18/19,2018,GB1,,18,away,985,603,5,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3050423,2018-12-26T15:00:00+00:00,18/19,2018,GB1,,19,home,985,1110,3,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3050353,2018-12-30T16:30:00+00:00,18/19,2018,GB1,,20,home,985,989,4,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3050364,2019-01-02T20:00:00+00:00,18/19,2018,GB1,,21,away,985,762,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,True,,1
+3136599,2019-01-05T12:30:00+00:00,18/19,2018,FAC,3R,5,home,985,1032,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050375,2019-01-13T16:30:00+00:00,18/19,2018,GB1,,22,away,985,148,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050382,2019-01-19T15:00:00+00:00,18/19,2018,GB1,,23,home,985,1237,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3147857,2019-01-25T19:55:00+00:00,18/19,2018,FAC,4R,7,away,985,11,3,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050392,2019-01-29T20:00:00+00:00,18/19,2018,GB1,,24,home,985,1132,2,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050403,2019-02-03T14:05:00+00:00,18/19,2018,GB1,,25,away,985,1003,1,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050409,2019-02-09T12:30:00+00:00,18/19,2018,GB1,,26,away,985,931,3,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3135801,2019-02-12T20:00:00+00:00,18/19,2018,CL,AFH,7,home,985,583,0,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3156271,2019-02-18T19:30:00+00:00,18/19,2018,FAC,5R,9,away,985,631,2,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050434,2019-02-24T14:05:00+00:00,18/19,2018,GB1,,27,home,985,31,0,0,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050441,2019-02-27T20:00:00+00:00,18/19,2018,GB1,,28,away,985,873,3,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050452,2019-03-02T15:00:00+00:00,18/19,2018,GB1,,29,home,985,180,3,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3135808,2019-03-06T20:00:00+00:00,18/19,2018,CL,AFR,8,away,985,583,3,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050457,2019-03-10T16:30:00+00:00,18/19,2018,GB1,,30,away,985,11,0,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3159987,2019-03-16T19:55:00+00:00,18/19,2018,FAC,6R,10,away,985,543,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3169611,2019-03-22T00:00:00+00:00,18/19,2018,FS,,44,away,5750,3505,0,1,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,1,90,16,False,,1
+3148276,2019-03-27T00:00:00+00:00,18/19,2018,FS,,7,away,5750,3590,0,0,regularly_terminated,1,in squad,False,,,,,,,,,,,90,16,False,,1
+3050493,2019-03-30T15:00:00+00:00,18/19,2018,GB1,,32,home,985,1010,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050504,2019-04-02T18:45:00+00:00,18/19,2018,GB1,,33,away,985,543,1,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3167767,2019-04-10T19:00:00+00:00,18/19,2018,CL,VFH,9,home,985,131,0,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050519,2019-04-13T16:30:00+00:00,18/19,2018,GB1,,34,home,985,379,2,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3167768,2019-04-16T19:00:00+00:00,18/19,2018,CL,VFR,10,away,985,131,0,3,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050527,2019-04-21T12:30:00+00:00,18/19,2018,GB1,,35,away,985,29,0,4,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050480,2019-04-24T19:00:00+00:00,18/19,2018,GB1,,31,home,985,281,0,2,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050539,2019-04-28T15:30:00+00:00,18/19,2018,GB1,,36,home,985,631,1,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050556,2019-05-05T13:00:00+00:00,18/19,2018,GB1,,37,away,985,1110,1,1,regularly_terminated,0,injured,False,,,,,,,,,,,90,,False,,1
+3050567,2019-05-12T14:00:00+00:00,18/19,2018,GB1,,38,home,985,603,0,2,regularly_terminated,0,played,False,16,0,0,0,0,0,0,,0,0,90,25,False,,1
+3192117,2019-06-02T00:30:00+00:00,18/19,2018,FS,,21,away,5750,3504,1,1,regularly_terminated,1,played,True,69,0,0,0,0,0,0,,0,1,90,16,False,,1
+3167410,2019-06-09T23:00:00+00:00,18/19,2018,FS,,21,away,5750,6303,2,3,regularly_terminated,1,played,False,45,0,0,0,0,0,0,,2,2,90,16,False,,1
+3150754,2019-06-16T22:01:00+00:00,2019,2018,COPA,C,1,away,5750,3449,0,4,regularly_terminated,1,played,True,90,0,0,0,0,0,0,,0,4,90,16,False,,1
+3150757,2019-06-21T23:00:00+00:00,2019,2018,COPA,C,2,away,5750,3700,1,2,regularly_terminated,1,played,False,30,0,0,0,0,0,0,,0,0,90,16,False,,1
+3150759,2019-06-24T23:00:00+00:00,2019,2018,COPA,C,3,away,5750,3435,1,1,regularly_terminated,1,played,False,7,0,0,0,0,0,1,,0,0,90,16,False,,1
+3184621,2019-07-13T23:00:00+00:00,2019,2018,EC1N,,17,home,9855,17584,1,5,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3196590,2019-07-16T20:30:00+00:00,2019,2018,ECUP,AFH,7,away,9855,70431,0,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3189672,2019-07-19T00:15:00+00:00,2019,2018,EC1N,,18,home,9855,25553,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,False,,1
+3187022,2019-07-24T00:30:00+00:00,2019,2018,CLI,AFH,13,home,9855,629,3,1,regularly_terminated,0,played,True,90,0,1,0,0,0,1,,3,1,90,5,False,,1
+3189675,2019-07-27T00:15:00+00:00,2019,2018,EC1N,,19,away,9855,25569,0,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3187030,2019-07-31T00:30:00+00:00,2019,2018,CLI,AFR,14,away,9855,629,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,5,False,,1
+3189687,2019-08-04T19:00:00+00:00,2019,2018,EC1N,,20,home,9855,17426,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+3196598,2019-08-09T00:00:00+00:00,2019,2018,ECUP,AFR,8,home,9855,70431,5,1,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3189704,2019-08-11T17:00:00+00:00,2019,2018,EC1N,,21,away,9855,6362,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,2,90,25,False,,1
+3189711,2019-08-17T00:15:00+00:00,2019,2018,EC1N,,22,home,9855,3523,2,0,regularly_terminated,0,played,True,53,0,0,0,0,0,1,,0,0,90,25,False,,1
+3235459,2019-08-21T22:15:00+00:00,2019,2018,CLI,VFH,15,home,9855,189,0,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,3,90,5,False,,1
+3189720,2019-08-24T22:15:00+00:00,2019,2018,EC1N,,23,away,9855,19104,2,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3235463,2019-08-28T22:15:00+00:00,2019,2018,CLI,VFR,16,away,9855,189,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,0,90,5,False,,1
+3189729,2019-09-01T23:30:00+00:00,2019,2018,EC1N,,24,home,9855,1143,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+3238642,2019-09-08T17:00:00+00:00,2019,2018,ECUP,VFH,9,away,9855,6362,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+3189788,2019-09-15T21:15:00+00:00,2019,2018,EC1N,,25,away,9855,4561,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,25,False,,1
+3238646,2019-09-19T00:15:00+00:00,2019,2018,ECUP,VFR,10,home,9855,6362,4,2,penalty_shootout,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3189802,2019-09-22T17:00:00+00:00,2019,2018,EC1N,,26,home,9855,25576,4,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,4,0,90,25,False,,1
+3189804,2019-10-01T00:30:00+00:00,2019,2018,EC1N,,27,away,9855,19309,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,0,90,25,False,,1
+3189816,2019-10-20T19:15:00+00:00,2019,2018,EC1N,,28,home,9855,19304,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,1,90,25,False,,1
+3264096,2019-10-24T00:15:00+00:00,2019,2018,ECUP,HFH,11,home,9855,4561,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+3189821,2019-10-26T23:00:00+00:00,2019,2018,EC1N,,29,away,9855,8781,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,25,False,,1
+3264098,2019-10-31T00:30:00+00:00,2019,2018,ECUP,HFR,12,away,9855,4561,5,6,penalty_shootout,0,played,True,90,0,0,0,0,0,0,,0,2,90,25,False,,1
+3189834,2019-11-02T18:00:00+00:00,2019,2018,EC1N,,30,home,9855,25715,5,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3276426,2019-11-10T21:00:00+00:00,2019,2018,ECUP,FFH,13,home,9855,19304,2,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,0,90,25,False,,1
+3276425,2019-11-16T20:00:00+00:00,2019,2018,ECUP,FFR,14,away,9855,19304,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,3,90,25,False,,1
+3277635,2019-11-24T00:30:00+00:00,2019,2018,LPPL,VFH,1,home,9855,17584,2,3,regularly_terminated,0,played,True,90,1,0,0,0,0,1,,2,3,90,25,False,,1
+3277638,2019-11-27T22:30:00+00:00,2019,2018,LPPL,VFR,2,away,9855,17584,2,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,0,90,25,False,,1
+3286836,2019-12-01T00:00:00+00:00,2019,2018,LPPL,HFH,3,away,9855,6362,3,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,1,90,25,False,,1
+3286838,2019-12-08T00:00:00+00:00,2019,2018,LPPL,HFR,4,home,9855,6362,0,0,regularly_terminated,0,played,True,88,0,0,0,0,0,1,,0,0,90,25,False,,1
+3290023,2019-12-12T00:30:00+00:00,2019,2018,LPPL,FFH,5,home,9855,19304,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+3290024,2019-12-15T20:00:00+00:00,2019,2018,LPPL,FFR,6,away,9855,19304,1,2,penalty_shootout,0,played,True,90,0,0,0,0,0,0,,0,0,90,25,False,,1
+3324295,2020-02-01T21:00:00+00:00,2020,2019,ECSC,FF,1,home,9855,19304,6,5,penalty_shootout,0,played,True,90,0,0,0,0,0,1,,1,1,90,25,False,,1
+3324298,2020-02-15T01:00:00+00:00,2020,2019,EL1A,,1,away,9855,8781,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+3324318,2020-02-22T22:45:00+00:00,2020,2019,EL1A,,2,home,9855,19309,2,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,3,90,25,False,,1
+3325601,2020-02-29T00:00:00+00:00,2020,2019,EL1A,,3,away,9855,1143,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,3,0,90,25,False,,1
+3328799,2020-03-05T00:30:00+00:00,2020,2019,CLI,D,7,home,9855,209,3,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,3,0,90,25,False,,1
+3325608,2020-03-07T23:01:00+00:00,2020,2019,EL1A,,4,home,9855,3523,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,2,1,90,25,False,,1
+3329141,2020-03-12T00:30:00+00:00,2020,2019,CLI,D,8,away,9855,585,0,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,3,90,25,False,,1
+3497466,2021-01-10T18:00:00+00:00,20/21,2020,MEX1,,1,away,4961,1804,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,3,90,14,True,,1
+3497542,2021-01-18T03:06:00+00:00,20/21,2020,MEX1,,2,home,4961,8590,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,14,True,,1
+3502026,2021-01-25T01:00:00+00:00,20/21,2020,MEX1,,3,home,4961,7633,2,0,regularly_terminated,0,played,True,90,0,1,0,0,0,0,,2,0,90,14,True,,1
+3502032,2021-01-31T03:00:00+00:00,20/21,2020,MEX1,,4,away,4961,3711,1,4,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,4,90,14,True,,1
+3502080,2021-02-05T03:00:00+00:00,20/21,2020,MEX1,,5,home,4961,4035,3,1,regularly_terminated,0,played,True,66,1,0,0,0,0,0,,3,0,90,14,True,,1
+3502092,2021-02-14T03:00:00+00:00,20/21,2020,MEX1,,6,away,4961,3631,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,1,2,90,14,True,,1
+3502103,2021-02-21T23:00:00+00:00,20/21,2020,MEX1,,7,home,4961,5662,1,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,1,90,14,True,,1
+3502108,2021-02-27T03:30:00+00:00,20/21,2020,MEX1,,8,away,4961,82696,0,3,regularly_terminated,0,played,True,55,0,0,0,0,0,0,,0,2,90,14,True,,1
+3502118,2021-03-04T01:00:00+00:00,20/21,2020,MEX1,,9,home,4961,6711,2,2,regularly_terminated,0,absent,False,,,,,,,,,,,90,,False,,1
+3502128,2021-03-07T01:06:00+00:00,20/21,2020,MEX1,,10,away,4961,2407,1,2,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,2,90,14,True,,1
+3502139,2021-03-15T00:00:00+00:00,20/21,2020,MEX1,,11,home,4961,40188,2,1,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,2,1,90,14,True,,1
+3502148,2021-03-21T03:06:00+00:00,20/21,2020,MEX1,,12,away,4961,13353,1,3,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,3,90,14,True,,1
+3502158,2021-04-05T00:00:00+00:00,20/21,2020,MEX1,,13,home,4961,7055,0,1,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,0,1,90,14,True,,1
+3502166,2021-04-12T00:00:00+00:00,20/21,2020,MEX1,,14,home,4961,1403,1,0,regularly_terminated,0,played,True,90,0,0,0,0,0,0,,1,0,90,14,True,,1
+3502169,2021-04-17T00:30:00+00:00,20/21,2020,MEX1,,15,away,4961,1146,0,0,regularly_terminated,0,played,True,90,0,0,0,0,0,1,,0,0,90,14,True,,1
+3502185,2021-04-26T00:30:00+00:00,20/21,2020,MEX1,,16,home,4961,49283,1,0,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3502195,2021-05-01T22:00:00+00:00,20/21,2020,MEX1,,17,away,4961,4941,1,2,regularly_terminated,0,not in squad,False,,,,,,,,,,,90,,False,,1
+3560942,2021-05-09T02:15:00+00:00,20/21,2020,POME,QR,1,away,4961,1403,0,5,regularly_terminated,0,played,True,86,0,0,0,0,0,0,,0,5,90,14,True,,1

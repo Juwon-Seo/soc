@@ -1,0 +1,51 @@
+source,club,season,division,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16
+"# en.wikipedia columns: club, season, division, league apps, league goals, Coppa Italia apps, goals, Europe apps, goals, total apps, goals. Footnotes [a]=UEFA Cup, [b]..[e] see wiki/en_page.html (stripped here)"
+en.wikipedia,Empoli,1996–97,Serie B,1,0,—,—,—,—,1,0
+en.wikipedia,Empoli,1999–2000,Serie B,25,6,5,1,—,—,30,7
+en.wikipedia,Empoli,2000–01,Serie B,35,9,3,1,—,—,38,10
+en.wikipedia,Empoli,2001–02,Serie B,38,16,4,2,—,—,42,18
+en.wikipedia,Empoli,2002–03,Serie A,27,13,5,1,—,—,32,14
+en.wikipedia,Empoli,2003–04,Serie A,33,5,2,1,—,—,35,6
+en.wikipedia,Empoli,Total,Total,158,49,19,6,—,—,177,55
+en.wikipedia,Iperzola (loan),1997–98,Serie C2,33,6,—,—,—,—,33,6
+en.wikipedia,Varese (loan),1998–99,Serie C1,4,0,—,—,—,—,4,0
+en.wikipedia,Viareggio (loan),1998–99,Serie C2,25,12,—,—,—,—,25,12
+en.wikipedia,Udinese,2004–05,Serie A,33,7,6,4,2,0,41,11
+en.wikipedia,Udinese,2005–06,Serie A,35,8,3,3,10,4,48,15
+en.wikipedia,Udinese,2006–07,Serie A,31,11,2,2,—,—,33,13
+en.wikipedia,Udinese,2007–08,Serie A,36,17,1,1,—,—,37,18
+en.wikipedia,Udinese,2008–09,Serie A,22,12,1,1,7,3,30,16
+en.wikipedia,Udinese,2009–10,Serie A,35,29,3,0,—,—,38,29
+en.wikipedia,Udinese,2010–11,Serie A,36,28,1,0,—,—,37,28
+en.wikipedia,Udinese,2011–12,Serie A,36,23,1,1,6,5,43,29
+en.wikipedia,Udinese,2012–13,Serie A,33,23,1,0,8,3,42,26
+en.wikipedia,Udinese,2013–14,Serie A,32,17,2,1,4,2,38,20
+en.wikipedia,Udinese,2014–15,Serie A,33,14,1,4,—,—,34,18
+en.wikipedia,Udinese,2015–16,Serie A,23,2,2,2,—,—,25,4
+en.wikipedia,Udinese,Total,Total,385,191,24,19,37,17,446,227
+en.wikipedia,Career total,Career total,Career total,606,258,43,25,37,17,686,300
+"# it.wikipedia columns: season, club, then Campionato (Comp, Pres, Reti) | Coppe nazionali (Comp, Pres, Reti) | Coppe continentali (Comp, Pres, Reti) | Altre coppe (Comp, Pres, Reti) | Totale (Pres, Reti). Comp codes: A/B/C1/C2=league tier, CI=Coppa Italia, CI-C=Coppa Italia Serie C, CU=UEFA Cup, UCL=Champions League (incl. qualifying per footnote), UEL=Europa League (incl. play-off)"
+it.wikipedia,1996-1997,Empoli,B,1,0,CI,0,0,-,-,-,-,-,-,1,0
+it.wikipedia,1997-1998,Iperzola,C2,33,6,CI-C,0,0,-,-,-,-,-,-,33,6
+it.wikipedia,ago.-ott. 1998,Varese,C1,4,0,CI-C,0,0,-,-,-,-,-,-,4,0
+it.wikipedia,ott. 1998-1999,Viareggio,C2,25,12,CI-C,-,-,-,-,-,-,-,-,25,12
+it.wikipedia,1999-2000,Empoli,B,25,6,CI,5,1,-,-,-,-,-,-,30,7
+it.wikipedia,2000-2001,Empoli,B,35,9,CI,3,1,-,-,-,-,-,-,38,10
+it.wikipedia,2001-2002,Empoli,B,38,16,CI,4,2,-,-,-,-,-,-,42,18
+it.wikipedia,2002-2003,Empoli,A,27,13,CI,5,1,-,-,-,-,-,-,32,14
+it.wikipedia,2003-2004,Empoli,A,33,5,CI,2,1,-,-,-,-,-,-,35,6
+it.wikipedia,Totale Empoli,Totale Empoli,Totale Empoli,159,49,,19,6,,-,-,,-,-,178,55
+it.wikipedia,2004-2005,Udinese,A,33,7,CI,6,4,CU,2,0,-,-,-,41,11
+it.wikipedia,2005-2006,Udinese,A,35,8,CI,3,3,UCL+CU,8+2,3+1,-,-,-,48,15
+it.wikipedia,2006-2007,Udinese,A,31,11,CI,2,2,-,-,-,-,-,-,33,13
+it.wikipedia,2007-2008,Udinese,A,36,17,CI,1,1,-,-,-,-,-,-,37,18
+it.wikipedia,2008-2009,Udinese,A,22,12,CI,1,1,CU,7,3,-,-,-,30,16
+it.wikipedia,2009-2010,Udinese,A,35,29,CI,3,0,-,-,-,-,-,-,38,29
+it.wikipedia,2010-2011,Udinese,A,36,28,CI,1,0,-,-,-,-,-,-,37,28
+it.wikipedia,2011-2012,Udinese,A,36,23,CI,1,1,UCL+UEL,2+4,1+4,-,-,-,43,29
+it.wikipedia,2012-2013,Udinese,A,33,23,CI,1,0,UCL+UEL,2+6,0+3,-,-,-,42,26
+it.wikipedia,2013-2014,Udinese,A,32,17,CI,2,1,UEL,4,2,-,-,-,38,20
+it.wikipedia,2014-2015,Udinese,A,33,14,CI,1,4,-,-,-,-,-,-,34,18
+it.wikipedia,2015-2016,Udinese,A,23,2,CI,2,2,-,-,-,-,-,-,25,4
+it.wikipedia,Totale Udinese,Totale Udinese,Totale Udinese,385,191,,24,19,,37,17,,-,-,446,227
+it.wikipedia,Totale carriera,Totale carriera,Totale carriera,606,258,,43,25,,37,17,,-,-,686,300

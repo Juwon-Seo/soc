@@ -1,0 +1,37 @@
+gameId,comp,round,home,away,final,addition,other_leg,other_leg_id,other_leg_score,other_leg_json
+2767510,CDR,intermediate stage 1st leg,Córdoba CF,Málaga CF,2-0,none,2nd,2767531,3-4,1
+2767531,CDR,intermediate stage 2nd leg,Málaga CF,Córdoba CF,3-4,none,1st,2767510,2-0,1
+2929819,CDR,intermediate stage 1st leg,CD Numancia,Málaga CF,2-1,none,2nd,2929843,1-1,1
+2929843,CDR,intermediate stage 2nd leg,Málaga CF,CD Numancia,1-1,none,1st,2929819,2-1,1
+3118596,CDR,intermediate stage 1st leg,CD Leganés,Rayo Vallecano,2-2,none,2nd,3118612,0-1,1
+3118612,CDR,intermediate stage 2nd leg,Rayo Vallecano,CD Leganés,0-1,none,1st,3118596,2-2,1
+3142948,CDR,Last 16 1st Leg,Real Madrid,CD Leganés,3-0,none,2nd,3142972,1-0,1
+3142972,CDR,Last 16 2nd Leg,CD Leganés,Real Madrid,1-0,none,1st,3142948,3-0,1
+3291989,EL,intermediate stage 1st leg,CFR Cluj,Sevilla FC,1-1,none,2nd,3292005,0-0,1
+3292005,EL,intermediate stage 2nd leg,Sevilla FC,CFR Cluj,0-0,none,1st,3291989,1-1,1
+3518099,CDR,Semi-Finals 1st Leg,Sevilla FC,FC Barcelona,2-0,none,2nd,3518101,3-0,1
+3496454,CL,Last 16 1st Leg,Sevilla FC,Borussia Dortmund,2-3,none,2nd,3496462,2-2,1
+3518101,CDR,Semi-Finals 2nd Leg,FC Barcelona,Sevilla FC,3-0,n.V.,1st,3518099,2-0,1
+3496462,CL,Last 16 2nd Leg,Borussia Dortmund,Sevilla FC,2-2,none,1st,3496454,2-3,1
+3714012,EL,intermediate stage 1st leg,Sevilla FC,GNK Dinamo Zagreb,3-1,none,2nd,3714020,1-0,1
+3714020,EL,intermediate stage 2nd leg,GNK Dinamo Zagreb,Sevilla FC,1-0,none,1st,3714012,3-1,1
+3757961,EL,Last 16 1st Leg,Sevilla FC,West Ham United,1-0,none,2nd,3757969,2-0,1
+3757969,EL,Last 16 2nd Leg,West Ham United,Sevilla FC,2-0,n.V.,1st,3757961,1-0,1
+3956714,EL,intermediate stage 1st leg,Sevilla FC,PSV Eindhoven,3-0,none,2nd,3956722,2-0,1
+3956722,EL,intermediate stage 2nd leg,PSV Eindhoven,Sevilla FC,2-0,none,1st,3956714,3-0,1
+4031399,EL,Last 16 1st Leg,Sevilla FC,Fenerbahce,2-0,none,2nd,4031391,1-0,1
+4031391,EL,Last 16 2nd Leg,Fenerbahce,Sevilla FC,1-0,none,1st,4031399,2-0,1
+4041608,EL,Quarter-Finals 1st Leg,Manchester United,Sevilla FC,2-2,none,2nd,4041612,3-0,1
+4041612,EL,Quarter-Finals 2nd Leg,Sevilla FC,Manchester United,3-0,none,1st,4041608,2-2,1
+4061718,EL,Semi-Finals 1st Leg,Juventus FC,Sevilla FC,1-1,none,2nd,4061720,2-1,1
+4061720,EL,Semi-Finals 2nd Leg,Sevilla FC,Juventus FC,2-1,n.V.,1st,4061718,1-1,1
+4547672,EL,intermediate stage 1st leg,Fenerbahce,RSC Anderlecht,3-0,none,2nd,4547680,2-2,1
+4547680,EL,intermediate stage 2nd leg,RSC Anderlecht,Fenerbahce,2-2,none,1st,4547672,3-0,1
+4547689,EL,Last 16 1st Leg,Fenerbahce,Rangers FC,1-3,none,2nd,4547697,3-4,1
+4547697,EL,Last 16 2nd Leg,Rangers FC,Fenerbahce,3-4,n.E.,1st,4547689,1-3,1
+4417410,CLQ,3rd round 1st leg,LOSC Lille,Fenerbahce,2-1,none,2nd (added manually from leg pairing; game JSON has no firstLegScore/secondLegScore),4417412,1-1,1
+4417412,CLQ,3rd round 2nd leg,Fenerbahce,LOSC Lille,1-1,n.V.,1st (added manually from leg pairing; game JSON has no firstLegScore/secondLegScore),4417410,2-1,1
+4676659,CLQ,3rd round 1st leg,Feyenoord Rotterdam,Fenerbahce,2-1,none,2nd (added manually from leg pairing; game JSON has no firstLegScore/secondLegScore),4676660,5-2,1
+4676660,CLQ,3rd round 2nd leg,Fenerbahce,Feyenoord Rotterdam,5-2,none,1st (added manually from leg pairing; game JSON has no firstLegScore/secondLegScore),4676659,2-1,1
+4697252,CLQ,Qualifying Round 1st leg,Fenerbahce,SL Benfica,0-0,none,2nd (added manually from leg pairing; game JSON has no firstLegScore/secondLegScore),4705685,1-0,1
+4705685,CLQ,Qualifying Round 2nd leg,SL Benfica,Fenerbahce,1-0,none,1st (added manually from leg pairing; game JSON has no firstLegScore/secondLegScore),4697252,0-0,1

@@ -1,0 +1,658 @@
+gameId,date_utc,date_local_tm_report,season_tm,seasonId,competitionId,competition_name,round,club_id,club,venue,opponent,opponent_id,score_club_opp,score_home_away,gameState,result_flag_report,isStarting,playedMinutes,goals,assists,penGoals,penMissed,ownGoals,yellow,red,teamGoalsOnPitch,oppGoalsOnPitch,gameDuration,report_saved,fotmobMatchId,level
+1094557,1993-09-05T17:30:00+00:00,,93/94,1993,NL1,Eredivisie,5,499,Vitesse,A,MVV Maastricht,384,2-0,0-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+2232656,1993-10-09T23:00:00+00:00,1993-10-10,93/94,1993,NLP,KNVB Beker,Second Round,36892,Vitesse (TM club id 36892 = Vitesse Arnhem U21),A,De Treffers,6160,1-2,2-1,extra_time,AET,True,120,1,0,0,0,0,,,1,2,120,1,,"U21-club-id (cup game, see career.txt)"
+1094605,1993-10-16T23:00:00+00:00,,93/94,1993,NL1,Eredivisie,10,499,Vitesse,A,Roda JC Kerkrade,192,1-2,2-1,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,0,,senior
+1094674,1993-12-18T23:00:00+00:00,,93/94,1993,NL1,Eredivisie,18,499,Vitesse,H,Go Ahead Eagles,1435,5-0,5-0,regularly_terminated,,False,10,0,0,0,0,0,,,0,0,90,0,,senior
+1094824,1994-01-15T23:00:00+00:00,1994-01-16,93/94,1993,NL1,Eredivisie,19. Matchday,499,Vitesse,A,SC Heerenveen,306,4-0,0-4,regularly_terminated,,False,21,1,0,0,0,0,,,2,0,90,1,,senior
+1094713,1994-02-05T23:00:00+00:00,,93/94,1993,NL1,Eredivisie,22,499,Vitesse,H,MVV Maastricht,384,1-3,1-3,regularly_terminated,,False,15,0,0,0,0,0,"{'minute': None, 'minuteOvertime': None, 'actionId': 300}",,0,1,90,0,,senior
+1094825,1994-02-19T23:00:00+00:00,,93/94,1993,NL1,Eredivisie,23,499,Vitesse,A,Sparta Rotterdam,468,1-4,4-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,3,90,0,,senior
+1094760,1994-03-26T23:00:00+00:00,,93/94,1993,NL1,Eredivisie,28,499,Vitesse,A,Cambuur-Leeuwarden bvo,133,3-1,1-3,regularly_terminated,,False,35,0,0,0,0,0,,,3,0,90,0,,senior
+1094780,1994-04-09T22:00:00+00:00,,93/94,1993,NL1,Eredivisie,30,499,Vitesse,A,FC Twente Enschede,317,1-0,0-1,regularly_terminated,,True,64,0,0,0,0,0,,,1,0,90,0,,senior
+1094730,1994-04-26T22:00:00+00:00,,93/94,1993,NL1,Eredivisie,24,499,Vitesse,A,RKC Waalwijk,235,0-0,0-0,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+1094152,1994-08-28T12:30:00+00:00,,94/95,1994,NL1,Eredivisie,1,499,Vitesse,H,PSV Eindhoven,383,2-4,2-4,regularly_terminated,,False,18,0,0,0,0,0,,,0,1,90,0,,senior
+1094157,1994-08-30T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,2,499,Vitesse,A,NAC Breda,132,0-0,0-0,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+1094167,1994-09-10T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,3,499,Vitesse,A,Ajax Amsterdam,610,0-5,5-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,5,90,0,,senior
+1094174,1994-09-17T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,4,499,Vitesse,H,Roda JC Kerkrade,192,1-1,1-1,regularly_terminated,,False,53,0,0,0,0,0,,,1,1,90,0,,senior
+1094180,1994-09-20T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,4,499,Vitesse,A,Dordrecht'90,1455,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1094186,1994-09-23T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,5,499,Vitesse,H,Sparta Rotterdam,468,2-0,2-0,regularly_terminated,,False,15,0,0,0,0,0,,,1,0,90,0,,senior
+1094197,1994-09-30T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,6,499,Vitesse,A,Go Ahead Eagles,1435,0-0,0-0,regularly_terminated,,True,71,0,0,0,0,0,,,0,0,90,0,,senior
+1094208,1994-10-15T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,8,499,Vitesse,H,NEC Nijmegen,467,2-0,2-0,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,0,,senior
+1094213,1994-10-20T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,8,499,Vitesse,A,SC Heerenveen,306,0-3,3-0,regularly_terminated,,False,28,0,0,0,0,0,,,0,1,90,0,,senior
+1094234,1994-11-05T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,10,499,Vitesse,A,FC Groningen,202,1-1,1-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,0,,senior
+1094238,1994-11-08T23:00:00+00:00,1994-11-09,94/95,1994,NL1,Eredivisie,11. Matchday,499,Vitesse,H,FC Utrecht,200,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+1094250,1994-11-18T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,12,499,Vitesse,A,MVV Maastricht,384,3-2,2-3,regularly_terminated,,True,58,0,0,0,0,0,,,1,1,90,0,,senior
+1094261,1994-11-26T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,13,499,Vitesse,H,FC Volendam,724,0-0,0-0,regularly_terminated,,True,59,0,0,0,0,0,,,0,0,90,0,,senior
+1094273,1994-12-03T23:00:00+00:00,1994-12-04,94/95,1994,NL1,Eredivisie,15. Matchday,499,Vitesse,A,Feyenoord Rotterdam,234,3-0,0-3,regularly_terminated,,True,63,1,0,0,0,0,,,2,0,90,1,,senior
+1094276,1994-12-10T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,15,499,Vitesse,H,Willem II Tilburg,403,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,,senior
+1094282,1994-12-17T23:00:00+00:00,1994-12-18,94/95,1994,NL1,Eredivisie,16. Matchday,499,Vitesse,H,FC Twente Enschede,317,6-1,6-1,regularly_terminated,,True,78,2,0,0,0,0,,,4,1,90,1,,senior
+1094301,1995-01-21T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,18,499,Vitesse,H,NAC Breda,132,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1094306,1995-01-28T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,18,499,Vitesse,H,Ajax Amsterdam,610,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+1094311,1995-02-03T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,19,499,Vitesse,A,Roda JC Kerkrade,192,0-5,5-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,5,90,0,,senior
+1094318,1995-02-10T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,20,499,Vitesse,A,PSV Eindhoven,383,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+1094323,1995-02-14T23:00:00+00:00,1995-02-15,94/95,1994,NL1,Eredivisie,20. Matchday,499,Vitesse,H,Dordrecht'90,1455,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1094333,1995-02-18T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,21,499,Vitesse,A,Sparta Rotterdam,468,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1094346,1995-03-04T23:00:00+00:00,1995-03-05,94/95,1994,NL1,Eredivisie,23. Matchday,499,Vitesse,H,Go Ahead Eagles,1435,5-0,5-0,regularly_terminated,,True,90,2,0,1,0,0,,,5,0,90,1,,senior
+1094350,1995-03-07T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,23,499,Vitesse,A,RKC Waalwijk,235,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1094356,1995-03-11T23:00:00+00:00,,94/95,1994,NL1,Eredivisie,24,499,Vitesse,A,NEC Nijmegen,467,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1094365,1995-03-18T23:00:00+00:00,1995-03-19,94/95,1994,NL1,Eredivisie,25. Matchday,499,Vitesse,H,SC Heerenveen,306,3-1,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+1094379,1995-03-31T22:00:00+00:00,1995-04-01,94/95,1994,NL1,Eredivisie,27. Matchday,499,Vitesse,A,Willem II Tilburg,403,1-1,1-1,regularly_terminated,,True,72,1,0,0,0,0,,,1,1,90,1,,senior
+1094391,1995-04-08T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,28,499,Vitesse,H,FC Groningen,202,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1094403,1995-04-16T22:00:00+00:00,1995-04-17,94/95,1994,NL1,Eredivisie,29. Matchday,499,Vitesse,A,FC Utrecht,200,4-1,1-4,regularly_terminated,,True,90,1,0,0,0,0,,,4,1,90,1,,senior
+1094413,1995-04-29T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,30,499,Vitesse,H,MVV Maastricht,384,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+1094419,1995-05-06T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,31,499,Vitesse,A,FC Volendam,724,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+1094431,1995-05-13T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,32,499,Vitesse,H,Feyenoord Rotterdam,234,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+1094436,1995-05-20T22:00:00+00:00,1995-05-21,94/95,1994,NL1,Eredivisie,33. Matchday,499,Vitesse,A,FC Twente Enschede,317,3-1,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+1094442,1995-05-26T22:00:00+00:00,,94/95,1994,NL1,Eredivisie,34,499,Vitesse,H,RKC Waalwijk,235,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2219735,1995-08-13T12:30:00+00:00,1995-08-13,95/96,1995,NLP,KNVB Beker,Group 11,499,Vitesse,H,Dordrecht'90,1455,3-2,3-2,regularly_terminated,,True,58,0,0,0,0,0,,,2,0,90,1,,senior
+1093847,1995-08-20T12:30:00+00:00,,95/96,1995,NL1,Eredivisie,1,499,Vitesse,A,Feyenoord Rotterdam,234,2-5,5-2,regularly_terminated,,True,45,0,0,0,0,0,,,0,2,90,0,,senior
+2219736,1995-08-23T17:30:00+00:00,1995-08-23,95/96,1995,NLP,KNVB Beker,Group 11,499,Vitesse,A,HVV Hollandia Hoorn,18673,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+1093855,1995-08-27T12:30:00+00:00,,95/96,1995,NL1,Eredivisie,2,499,Vitesse,H,Roda JC Kerkrade,192,0-0,0-0,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,0,,senior
+2219740,1995-08-30T17:30:00+00:00,1995-08-30,95/96,1995,NLP,KNVB Beker,Group 11,499,Vitesse,A,Ajax Amsterdam U21,8817,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+1093859,1995-09-08T17:30:00+00:00,1995-09-08,95/96,1995,NL1,Eredivisie,3. Matchday,499,Vitesse,A,RKC Waalwijk,235,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1093869,1995-09-16T17:30:00+00:00,,95/96,1995,NL1,Eredivisie,4,499,Vitesse,H,PSV Eindhoven,383,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1093883,1995-09-20T17:30:00+00:00,,95/96,1995,NL1,Eredivisie,5,499,Vitesse,A,FC Groningen,202,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1093890,1995-09-24T13:30:00+00:00,1995-09-24,95/96,1995,NL1,Eredivisie,6. Matchday,499,Vitesse,H,Willem II Tilburg,403,2-2,2-2,regularly_terminated,,True,63,0,1,0,0,0,,,1,1,90,1,,senior
+1093901,1995-10-01T13:30:00+00:00,1995-10-01,95/96,1995,NL1,Eredivisie,7. Matchday,499,Vitesse,A,De Graafschap Doetinchem,642,3-2,2-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,,senior
+1093908,1995-10-04T19:00:00+00:00,,95/96,1995,NL1,Eredivisie,8,499,Vitesse,A,Ajax Amsterdam,610,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+1093920,1995-10-15T13:30:00+00:00,,95/96,1995,NL1,Eredivisie,9,499,Vitesse,H,NEC Nijmegen,467,2-2,2-2,regularly_terminated,,True,52,0,0,0,0,0,,,1,1,90,0,,senior
+1093925,1995-10-21T18:30:00+00:00,1995-10-21,95/96,1995,NL1,Eredivisie,10. Matchday,499,Vitesse,A,Go Ahead Eagles,1435,3-1,1-3,regularly_terminated,,True,90,1,1,0,0,0,,,3,1,90,1,,senior
+1093937,1995-10-25T18:30:00+00:00,,95/96,1995,NL1,Eredivisie,11,499,Vitesse,A,Sparta Rotterdam,468,0-3,3-0,regularly_terminated,,True,75,0,0,0,0,0,,,0,3,90,0,,senior
+1093947,1995-10-29T13:30:00+00:00,1995-10-29,95/96,1995,NL1,Eredivisie,12. Matchday,499,Vitesse,H,Fortuna Sittard,385,5-1,5-1,regularly_terminated,,False,13,1,0,0,0,0,,,1,0,90,1,,senior
+1093950,1995-11-03T23:00:00+00:00,1995-11-04,95/96,1995,NL1,Eredivisie,13. Matchday,499,Vitesse,A,NAC Breda,132,2-2,2-2,regularly_terminated,,True,82,1,0,0,0,0,,,1,2,90,1,,senior
+1093961,1995-11-19T13:30:00+00:00,,95/96,1995,NL1,Eredivisie,14,499,Vitesse,H,SC Heerenveen,306,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+1093972,1995-11-25T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,15,499,Vitesse,H,FC Utrecht,200,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+2219540,1995-11-29T18:30:00+00:00,1995-11-29,95/96,1995,NLP,KNVB Beker,Second Round,499,Vitesse,A,FC Den Haag,1268,0-1,1-0,golden_goal,,True,120,0,0,0,0,0,,,0,1,120,1,,senior
+1093980,1995-12-02T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,16,499,Vitesse,A,FC Twente Enschede,317,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1093987,1995-12-09T23:00:00+00:00,1995-12-10,95/96,1995,NL1,Eredivisie,17. Matchday,499,Vitesse,H,FC Volendam,724,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+1093994,1995-12-16T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,18,499,Vitesse,H,Feyenoord Rotterdam,234,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1094002,1995-12-22T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,19,499,Vitesse,A,Roda JC Kerkrade,192,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1094017,1996-01-20T23:00:00+00:00,1996-01-21,95/96,1995,NL1,Eredivisie,20. Matchday,499,Vitesse,H,RKC Waalwijk,235,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+1094021,1996-02-03T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,22,499,Vitesse,H,FC Groningen,202,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1094025,1996-02-08T23:00:00+00:00,1996-02-09,95/96,1995,NL1,Eredivisie,23. Matchday,499,Vitesse,A,Willem II Tilburg,403,5-0,0-5,regularly_terminated,,True,90,2,0,0,0,0,,,5,0,90,1,,senior
+1094042,1996-03-02T23:00:00+00:00,1996-03-03,95/96,1995,NL1,Eredivisie,25. Matchday,499,Vitesse,H,Ajax Amsterdam,610,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+1094049,1996-03-09T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,26,499,Vitesse,A,NEC Nijmegen,467,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1094065,1996-03-16T23:00:00+00:00,1996-03-17,95/96,1995,NL1,Eredivisie,27. Matchday,499,Vitesse,H,Sparta Rotterdam,468,3-2,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,,senior
+1094068,1996-03-21T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,28,499,Vitesse,H,Go Ahead Eagles,1435,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+1094080,1996-03-26T23:00:00+00:00,,95/96,1995,NL1,Eredivisie,24,499,Vitesse,H,De Graafschap Doetinchem,642,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1094111,1996-04-12T22:00:00+00:00,1996-04-13,95/96,1995,NL1,Eredivisie,30. Matchday,499,Vitesse,A,SC Heerenveen,306,2-1,1-2,regularly_terminated,,True,62,0,2,0,0,0,,,2,1,90,1,,senior
+1094125,1996-04-20T22:00:00+00:00,,95/96,1995,NL1,Eredivisie,32,499,Vitesse,A,FC Utrecht,200,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1094130,1996-04-27T22:00:00+00:00,1996-04-28,95/96,1995,NL1,Eredivisie,33. Matchday,499,Vitesse,H,FC Twente Enschede,317,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1094141,1996-05-04T22:00:00+00:00,,95/96,1995,NL1,Eredivisie,34,499,Vitesse,A,FC Volendam,724,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1047950,1996-08-20T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,1,499,Vitesse,A,AZ Alkmaar,1090,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+1047958,1996-08-24T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,2,499,Vitesse,H,FC Utrecht,200,1-0,1-0,regularly_terminated,,True,81,0,0,0,0,0,,,1,0,90,0,,senior
+1047966,1996-08-27T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,3,499,Vitesse,H,Sparta Rotterdam,468,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1047973,1996-09-03T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,4,499,Vitesse,A,Willem II Tilburg,403,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,0,,senior
+1047987,1996-09-12T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,5,499,Vitesse,H,SC Heerenveen,306,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1048001,1996-09-20T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,7,499,Vitesse,A,PSV Eindhoven,383,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1048005,1996-09-25T22:00:00+00:00,1996-09-26,96/97,1996,NL1,Eredivisie,7. Matchday,499,Vitesse,A,RKC Waalwijk,235,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+1048014,1996-09-28T22:00:00+00:00,1996-09-29,96/97,1996,NL1,Eredivisie,8. Matchday,499,Vitesse,H,Feyenoord Rotterdam,234,4-2,4-2,regularly_terminated,,True,88,2,0,0,0,0,,,4,2,90,1,,senior
+1048023,1996-10-08T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,9,499,Vitesse,H,Roda JC Kerkrade,192,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1048028,1996-10-11T22:00:00+00:00,1996-10-12,96/97,1996,NL1,Eredivisie,10. Matchday,499,Vitesse,A,De Graafschap Doetinchem,642,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+1048039,1996-10-19T22:00:00+00:00,1996-10-20,96/97,1996,NL1,Eredivisie,11. Matchday,499,Vitesse,H,NAC Breda,132,3-0,3-0,regularly_terminated,,True,90,0,1,0,0,0,,,3,0,90,1,,senior
+1048044,1996-10-22T22:00:00+00:00,1996-10-23,96/97,1996,NL1,Eredivisie,12. Matchday,499,Vitesse,A,Roda JC Kerkrade,192,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+1048342,1996-10-26T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,13,499,Vitesse,H,Ajax Amsterdam,610,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+1048344,1996-10-31T23:00:00+00:00,1996-11-01,96/97,1996,NL1,Eredivisie,13. Matchday,499,Vitesse,A,Fortuna Sittard,385,5-1,1-5,regularly_terminated,,True,90,4,0,0,0,0,,,5,1,90,1,,senior
+1048383,1996-11-12T23:00:00+00:00,1996-11-13,96/97,1996,NL1,Eredivisie,15. Matchday,499,Vitesse,H,RKC Waalwijk,235,2-2,2-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,2,90,1,,senior
+1048400,1996-11-16T23:00:00+00:00,,96/97,1996,NL1,Eredivisie,16,499,Vitesse,A,NEC Nijmegen,467,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1048419,1996-11-23T23:00:00+00:00,1996-11-24,96/97,1996,NL1,Eredivisie,17. Matchday,499,Vitesse,A,FC Groningen,202,2-3,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,1,,senior
+1048531,1996-11-30T23:00:00+00:00,,96/97,1996,NL1,Eredivisie,18,499,Vitesse,H,AZ Alkmaar,1090,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1048543,1996-12-07T23:00:00+00:00,1996-12-08,96/97,1996,NL1,Eredivisie,19. Matchday,499,Vitesse,A,Sparta Rotterdam,468,2-1,1-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,1,90,1,,senior
+1048552,1996-12-21T23:00:00+00:00,,96/97,1996,NL1,Eredivisie,20,499,Vitesse,A,FC Volendam,724,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2218253,1997-02-08T18:30:00+00:00,1997-02-08,96/97,1996,NLP,KNVB Beker,Round of 16,499,Vitesse,A,FC Twente Enschede,317,5-3,3-5,penalty_shootout,pens,True,120,0,0,0,0,0,,,0,0,120,1,,senior
+1048557,1997-02-14T23:00:00+00:00,,96/97,1996,NL1,Eredivisie,21,499,Vitesse,H,PSV Eindhoven,383,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1048569,1997-02-22T23:00:00+00:00,1997-02-23,96/97,1996,NL1,Eredivisie,22. Matchday,499,Vitesse,H,FC Groningen,202,6-1,6-1,regularly_terminated,,True,90,1,1,0,0,0,,,6,1,90,1,,senior
+1048575,1997-03-01T23:00:00+00:00,,96/97,1996,NL1,Eredivisie,23,499,Vitesse,A,FC Twente Enschede,317,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1048580,1997-03-06T23:00:00+00:00,,96/97,1996,NL1,Eredivisie,23,499,Vitesse,A,SC Heerenveen,306,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2218261,1997-03-12T19:00:00+00:00,1997-03-12,96/97,1996,NLP,KNVB Beker,Quarter-Finals,499,Vitesse,A,Helmond Sport,500,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+1048594,1997-03-15T23:00:00+00:00,,96/97,1996,NL1,Eredivisie,25,499,Vitesse,H,De Graafschap Doetinchem,642,3-2,3-2,regularly_terminated,,True,81,0,0,0,0,0,,,3,2,90,0,,senior
+1048614,1997-04-05T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,27,499,Vitesse,A,Feyenoord Rotterdam,234,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1048620,1997-04-12T22:00:00+00:00,1997-04-13,96/97,1996,NL1,Eredivisie,28. Matchday,499,Vitesse,H,FC Volendam,724,1-1,1-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,1,90,1,,senior
+1048625,1997-04-18T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,28,499,Vitesse,A,NAC Breda,132,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1048632,1997-04-24T22:00:00+00:00,1997-04-25,96/97,1996,NL1,Eredivisie,29. Matchday,499,Vitesse,H,FC Twente Enschede,317,4-2,4-2,regularly_terminated,,True,90,3,0,0,0,0,,,4,2,90,1,,senior
+1048639,1997-05-03T22:00:00+00:00,1997-05-04,96/97,1996,NL1,Eredivisie,30. Matchday,499,Vitesse,H,Willem II Tilburg,403,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,,,2,0,90,1,,senior
+1048648,1997-05-10T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,31,499,Vitesse,A,FC Utrecht,200,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1048658,1997-05-16T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,32,499,Vitesse,H,Fortuna Sittard,385,2-1,2-1,regularly_terminated,,True,73,0,0,0,0,0,,,1,1,90,0,,senior
+1048666,1997-05-24T22:00:00+00:00,1997-05-25,96/97,1996,NL1,Eredivisie,33. Matchday,499,Vitesse,H,NEC Nijmegen,467,1-1,1-1,regularly_terminated,,True,71,1,0,0,0,0,,,1,1,90,1,,senior
+1048678,1997-05-31T22:00:00+00:00,,96/97,1996,NL1,Eredivisie,34,499,Vitesse,A,Ajax Amsterdam,610,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,,senior
+2208255,1997-08-30T22:00:00+00:00,,97/98,1997,ES1,LaLiga,1,648,Tenerife,H,Deportivo de La Coruña,897,0-0,0-0,regularly_terminated,,True,81,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,0,,senior
+2208263,1997-09-06T22:00:00+00:00,,97/98,1997,ES1,LaLiga,2,648,Tenerife,A,Sporting Gijón,2448,2-0,0-2,regularly_terminated,,True,65,0,0,0,0,0,,,2,0,90,0,,senior
+2208267,1997-09-13T22:00:00+00:00,1997-09-14,97/98,1997,ES1,LaLiga,3. Matchday,648,Tenerife,A,SD Compostela,2855,2-1,1-2,regularly_terminated,,True,53,1,0,0,0,0,,,1,0,90,1,,senior
+2208277,1997-09-27T22:00:00+00:00,,97/98,1997,ES1,LaLiga,4,648,Tenerife,H,RCD Mallorca,237,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+2208290,1997-10-04T22:00:00+00:00,,97/98,1997,ES1,LaLiga,5,648,Tenerife,A,FC Barcelona,131,2-3,3-2,regularly_terminated,,True,71,0,0,0,0,0,,,2,3,90,0,,senior
+2208300,1997-10-14T22:00:00+00:00,,97/98,1997,ES1,LaLiga,6,648,Tenerife,H,Racing Santander,630,2-2,2-2,regularly_terminated,,True,65,0,0,0,0,0,,,1,2,90,0,,senior
+2208309,1997-10-18T22:00:00+00:00,,97/98,1997,ES1,LaLiga,7,648,Tenerife,A,Real Madrid,418,0-3,3-0,regularly_terminated,,False,30,0,0,0,0,0,,,0,2,90,0,,senior
+2208323,1997-10-25T22:00:00+00:00,,97/98,1997,ES1,LaLiga,8,648,Tenerife,H,Real Valladolid CF,366,1-0,1-0,regularly_terminated,,False,10,0,0,0,0,0,,,0,0,90,0,,senior
+2858878,1997-10-28T23:00:00+00:00,1997-10-29,97/98,1997,CDR,Copa del Rey,Second Round 2nd leg,648,Tenerife,H,UD Las Palmas,472,2-2,2-2,regularly_terminated,,False,45,0,0,0,0,0,,,1,0,90,1,,senior
+2208327,1997-10-31T23:00:00+00:00,,97/98,1997,ES1,LaLiga,9,648,Tenerife,A,Athletic Bilbao,621,0-3,3-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,2,90,0,,senior
+2208338,1997-11-08T23:00:00+00:00,1997-11-09,97/98,1997,ES1,LaLiga,10. Matchday,648,Tenerife,H,Celta de Vigo,940,1-3,1-3,regularly_terminated,,False,29,1,0,0,0,0,,,1,2,90,1,,senior
+2208355,1997-11-11T23:00:00+00:00,,97/98,1997,ES1,LaLiga,11,648,Tenerife,A,Real Oviedo,2497,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2266906,1997-11-15T23:00:00+00:00,1997-11-16,97/98,1997,ES1,LaLiga,12. Matchday,648,Tenerife,H,CP Mérida,38011,1-1,1-1,regularly_terminated,,True,82,1,0,0,0,0,,,1,0,90,1,,senior
+2208371,1997-11-22T23:00:00+00:00,,97/98,1997,ES1,LaLiga,13,648,Tenerife,A,Real Zaragoza,142,0-1,1-0,regularly_terminated,,True,65,0,0,0,0,0,,,0,0,90,0,,senior
+2208380,1997-11-29T23:00:00+00:00,,97/98,1997,ES1,LaLiga,14,648,Tenerife,H,RCD Espanyol Barcelona,714,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2208394,1997-12-06T23:00:00+00:00,,97/98,1997,ES1,LaLiga,15,648,Tenerife,A,Real Betis Balompié,150,0-3,3-0,regularly_terminated,,True,64,0,0,0,0,0,,,0,3,90,0,,senior
+2208406,1997-12-13T23:00:00+00:00,1997-12-14,97/98,1997,ES1,LaLiga,16. Matchday,648,Tenerife,H,Atlético de Madrid,13,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+2208413,1997-12-16T23:00:00+00:00,,97/98,1997,ES1,LaLiga,17,648,Tenerife,A,UD Salamanca,1087,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2208425,1997-12-20T23:00:00+00:00,,97/98,1997,ES1,LaLiga,18,648,Tenerife,H,Real Sociedad,681,0-0,0-0,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,0,,senior
+2208434,1998-01-03T23:00:00+00:00,,97/98,1997,ES1,LaLiga,19,648,Tenerife,A,Valencia CF,1049,2-1,1-2,regularly_terminated,,False,45,0,0,0,0,0,,,2,0,90,0,,senior
+2208445,1998-01-10T23:00:00+00:00,,97/98,1997,ES1,LaLiga,20,648,Tenerife,A,Deportivo de La Coruña,897,0-1,1-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,0,,senior
+2208454,1998-01-17T23:00:00+00:00,1998-01-18,97/98,1997,ES1,LaLiga,21. Matchday,648,Tenerife,H,Sporting Gijón,2448,2-1,2-1,regularly_terminated,,False,11,1,0,0,0,0,,,1,1,90,1,,senior
+2208458,1998-01-24T23:00:00+00:00,,97/98,1997,ES1,LaLiga,22,648,Tenerife,H,SD Compostela,2855,5-1,5-1,regularly_terminated,,False,45,0,0,0,0,0,,,4,0,90,0,,senior
+2208472,1998-01-31T23:00:00+00:00,,97/98,1997,ES1,LaLiga,23,648,Tenerife,A,RCD Mallorca,237,1-5,5-1,regularly_terminated,,False,74,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,3,90,0,,senior
+2208484,1998-02-07T23:00:00+00:00,,97/98,1997,ES1,LaLiga,24,648,Tenerife,H,FC Barcelona,131,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2208489,1998-02-14T23:00:00+00:00,,97/98,1997,ES1,LaLiga,25,648,Tenerife,A,Racing Santander,630,1-2,2-1,regularly_terminated,,False,26,0,0,0,0,0,,,0,0,90,0,,senior
+2208497,1998-02-20T23:00:00+00:00,1998-02-21,97/98,1997,ES1,LaLiga,26. Matchday,648,Tenerife,H,Real Madrid,418,4-3,4-3,regularly_terminated,,False,8,1,0,0,0,0,,,2,0,90,1,,senior
+2208512,1998-02-28T23:00:00+00:00,,97/98,1997,ES1,LaLiga,27,648,Tenerife,A,Real Valladolid CF,366,1-2,2-1,regularly_terminated,,True,79,0,0,0,0,0,,,1,2,90,0,,senior
+2208519,1998-03-07T23:00:00+00:00,,97/98,1997,ES1,LaLiga,28,648,Tenerife,H,Athletic Bilbao,621,0-2,0-2,regularly_terminated,,False,33,0,0,0,0,0,,,0,1,90,0,,senior
+2208531,1998-03-14T23:00:00+00:00,,97/98,1997,ES1,LaLiga,29,648,Tenerife,A,Celta de Vigo,940,0-0,0-0,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+2208546,1998-03-21T23:00:00+00:00,,97/98,1997,ES1,LaLiga,30,648,Tenerife,H,Real Oviedo,2497,1-0,1-0,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+2266974,1998-03-28T23:00:00+00:00,,97/98,1997,ES1,LaLiga,31,648,Tenerife,A,CP Mérida,38011,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2208560,1998-04-04T22:00:00+00:00,,97/98,1997,ES1,LaLiga,32,648,Tenerife,H,Real Zaragoza,142,0-0,0-0,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+2208572,1998-04-11T22:00:00+00:00,,97/98,1997,ES1,LaLiga,33,648,Tenerife,A,RCD Espanyol Barcelona,714,0-2,2-0,regularly_terminated,,False,33,0,0,0,0,0,,,0,0,90,0,,senior
+2208585,1998-04-18T22:00:00+00:00,1998-04-19,97/98,1997,ES1,LaLiga,34. Matchday,648,Tenerife,H,Real Betis Balompié,150,3-1,3-1,regularly_terminated,,True,82,1,0,0,0,0,,,2,1,90,1,,senior
+2208594,1998-04-25T22:00:00+00:00,,97/98,1997,ES1,LaLiga,35,648,Tenerife,A,Atlético de Madrid,13,2-2,2-2,regularly_terminated,,True,84,0,0,0,0,0,,,1,2,90,0,,senior
+2208599,1998-05-02T22:00:00+00:00,,97/98,1997,ES1,LaLiga,36,648,Tenerife,H,UD Salamanca,1087,2-0,2-0,regularly_terminated,,True,52,0,0,0,0,0,,,0,0,90,0,,senior
+2193495,1998-08-30T17:00:00+00:00,,98/99,1998,ES1,LaLiga,1,648,Tenerife,A,RCD Espanyol Barcelona,714,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2193508,1998-09-12T19:00:00+00:00,1998-09-12,98/99,1998,ES1,LaLiga,2. Matchday,648,Tenerife,H,Real Sociedad,681,2-2,2-2,regularly_terminated,,True,78,1,0,0,0,0,,,2,1,90,1,,senior
+2193517,1998-09-20T16:30:00+00:00,,98/99,1998,ES1,LaLiga,3,648,Tenerife,A,Real Oviedo,2497,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2193527,1998-09-27T17:00:00+00:00,,98/99,1998,ES1,LaLiga,4,648,Tenerife,H,Deportivo Alavés,1108,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2193532,1998-10-04T17:00:00+00:00,,98/99,1998,ES1,LaLiga,5,648,Tenerife,H,RCD Mallorca,237,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2193546,1998-10-16T22:00:00+00:00,,98/99,1998,ES1,LaLiga,6,648,Tenerife,A,Atlético de Madrid,13,0-2,2-0,regularly_terminated,,True,82,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,0,,senior
+2193557,1998-10-24T22:00:00+00:00,1998-10-25,98/99,1998,ES1,LaLiga,7. Matchday,648,Tenerife,H,Deportivo de La Coruña,897,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+2193569,1998-10-31T23:00:00+00:00,1998-11-01,98/99,1998,ES1,LaLiga,8. Matchday,648,Tenerife,A,Villarreal CF,1050,5-2,2-5,regularly_terminated,,True,85,2,0,0,0,0,,,5,2,90,1,,senior
+2193574,1998-11-07T23:00:00+00:00,1998-11-08,98/99,1998,ES1,LaLiga,9. Matchday,648,Tenerife,H,Real Valladolid CF,366,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+2193585,1998-11-14T23:00:00+00:00,1998-11-15,98/99,1998,ES1,LaLiga,10. Matchday,648,Tenerife,A,FC Barcelona,131,1-4,4-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,4,90,1,,senior
+2193592,1998-11-20T23:00:00+00:00,,98/99,1998,ES1,LaLiga,11,648,Tenerife,H,Athletic Bilbao,621,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2193606,1998-11-28T23:00:00+00:00,,98/99,1998,ES1,LaLiga,12,648,Tenerife,A,Real Betis Balompié,150,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2193618,1998-12-05T23:00:00+00:00,1998-12-06,98/99,1998,ES1,LaLiga,13. Matchday,648,Tenerife,H,Real Zaragoza,142,1-1,1-1,regularly_terminated,,True,88,1,0,0,0,0,,,1,1,90,1,,senior
+2193623,1998-12-12T23:00:00+00:00,,98/99,1998,ES1,LaLiga,14,648,Tenerife,A,Racing Santander,630,0-0,0-0,regularly_terminated,,True,82,0,0,0,0,0,,,0,0,90,0,,senior
+2422227,1998-12-15T23:00:00+00:00,1998-12-16,98/99,1998,CDR,Copa del Rey,4th round 1st leg,648,Tenerife,H,Benidorm CD,13805,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+2193638,1998-12-19T23:00:00+00:00,1998-12-20,98/99,1998,ES1,LaLiga,15. Matchday,648,Tenerife,H,CF Extremadura,811,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+2193642,1999-01-02T23:00:00+00:00,,98/99,1998,ES1,LaLiga,16,648,Tenerife,A,Real Madrid,418,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,,senior
+2193652,1999-01-09T23:00:00+00:00,,98/99,1998,ES1,LaLiga,17,648,Tenerife,H,Celta de Vigo,940,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2422221,1999-01-12T23:00:00+00:00,1999-01-13,98/99,1998,CDR,Copa del Rey,4th round 2nd leg,648,Tenerife,A,Benidorm CD,13805,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2193663,1999-01-16T23:00:00+00:00,,98/99,1998,ES1,LaLiga,18,648,Tenerife,A,Valencia CF,1049,1-1,1-1,regularly_terminated,,True,71,0,0,0,0,0,,,1,1,90,0,,senior
+2193676,1999-01-23T23:00:00+00:00,,98/99,1998,ES1,LaLiga,19,648,Tenerife,H,UD Salamanca,1087,1-0,1-0,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,0,,senior
+2193756,1999-02-06T23:00:00+00:00,,98/99,1998,ES1,LaLiga,21,648,Tenerife,A,Real Sociedad,681,1-1,1-1,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+2193768,1999-02-13T23:00:00+00:00,,98/99,1998,ES1,LaLiga,22,648,Tenerife,H,Real Oviedo,2497,0-2,0-2,regularly_terminated,,False,24,0,0,0,0,0,,,0,0,90,0,,senior
+2193780,1999-02-20T23:00:00+00:00,,98/99,1998,ES1,LaLiga,23,648,Tenerife,A,Deportivo Alavés,1108,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2193788,1999-02-27T23:00:00+00:00,,98/99,1998,ES1,LaLiga,24,648,Tenerife,A,RCD Mallorca,237,1-1,1-1,regularly_terminated,,True,89,0,0,0,0,0,,,1,1,90,0,,senior
+2193802,1999-03-06T23:00:00+00:00,1999-03-07,98/99,1998,ES1,LaLiga,25. Matchday,648,Tenerife,H,Atlético de Madrid,13,1-0,1-0,regularly_terminated,,True,79,1,0,0,0,0,,,1,0,90,1,,senior
+2193857,1999-03-13T23:00:00+00:00,,98/99,1998,ES1,LaLiga,26,648,Tenerife,A,Deportivo de La Coruña,897,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2193874,1999-03-20T23:00:00+00:00,1999-03-21,98/99,1998,ES1,LaLiga,27. Matchday,648,Tenerife,H,Villarreal CF,1050,2-2,2-2,regularly_terminated,,True,71,1,0,0,0,0,,,1,1,90,1,,senior
+2193884,1999-04-03T22:00:00+00:00,1999-04-04,98/99,1998,ES1,LaLiga,28. Matchday,648,Tenerife,A,Real Valladolid CF,366,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+2193891,1999-04-09T22:00:00+00:00,1999-04-10,98/99,1998,ES1,LaLiga,29. Matchday,648,Tenerife,H,FC Barcelona,131,2-3,2-3,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,1,,senior
+2193907,1999-04-17T22:00:00+00:00,,98/99,1998,ES1,LaLiga,30,648,Tenerife,A,Athletic Bilbao,621,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2193943,1999-04-24T22:00:00+00:00,1999-04-25,98/99,1998,ES1,LaLiga,31. Matchday,648,Tenerife,H,Real Betis Balompié,150,3-2,3-2,regularly_terminated,,True,85,1,0,0,0,0,,,3,2,90,1,,senior
+2193953,1999-05-01T22:00:00+00:00,,98/99,1998,ES1,LaLiga,32,648,Tenerife,A,Real Zaragoza,142,1-3,3-1,regularly_terminated,,True,67,0,0,0,0,0,,,1,1,90,0,,senior
+2193962,1999-05-08T22:00:00+00:00,,98/99,1998,ES1,LaLiga,33,648,Tenerife,H,Racing Santander,630,2-2,2-2,regularly_terminated,,True,66,0,0,0,0,0,,,1,1,90,0,,senior
+2193972,1999-05-15T22:00:00+00:00,,98/99,1998,ES1,LaLiga,34,648,Tenerife,A,CF Extremadura,811,0-1,1-0,regularly_terminated,,False,20,0,0,0,0,0,,,0,0,90,0,,senior
+2193982,1999-05-22T22:00:00+00:00,,98/99,1998,ES1,LaLiga,35,648,Tenerife,H,Real Madrid,418,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+2193993,1999-05-29T22:00:00+00:00,,98/99,1998,ES1,LaLiga,36,648,Tenerife,A,Celta de Vigo,940,0-2,2-0,regularly_terminated,,False,38,0,0,0,0,0,,,0,1,90,0,,senior
+2194005,1999-06-12T22:00:00+00:00,1999-06-13,98/99,1998,ES1,LaLiga,37. Matchday,648,Tenerife,H,Valencia CF,1049,3-2,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,,senior
+1183642,1999-08-21T22:00:00+00:00,1999-08-22,99/00,1999,ES1,LaLiga,1. Matchday,897,Deportivo La Coruna,H,Deportivo Alavés,1108,4-1,4-1,regularly_terminated,,True,78,3,1,0,0,0,,,4,1,90,1,,senior
+1183648,1999-08-28T22:00:00+00:00,,99/00,1999,ES1,LaLiga,2,897,Deportivo La Coruna,A,Real Betis Balompié,150,0-0,0-0,regularly_terminated,,True,79,0,0,0,0,0,,,0,0,90,0,,senior
+1183654,1999-09-10T22:00:00+00:00,1999-09-11,99/00,1999,ES1,LaLiga,3. Matchday,897,Deportivo La Coruna,H,Real Valladolid CF,366,2-0,2-0,regularly_terminated,,True,85,1,0,0,0,0,,,2,0,90,1,,senior
+938498,1999-09-14T16:00:00+00:00,1999-09-14,99/00,1999,UEFA,UEFA-Cup (- 2009),First Round 1st leg,897,Deportivo La Coruna,A,Stabæk Fotball,1274,0-1,1-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,1,90,1,,senior
+1183674,1999-09-17T22:00:00+00:00,,99/00,1999,ES1,LaLiga,4,897,Deportivo La Coruna,A,Real Madrid,418,1-1,1-1,regularly_terminated,,True,77,0,0,0,0,0,,,1,0,90,0,,senior
+1183696,1999-09-25T22:00:00+00:00,,99/00,1999,ES1,LaLiga,5,897,Deportivo La Coruna,H,CD Numancia,2296,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+938587,1999-09-30T19:30:00+00:00,1999-09-30,99/00,1999,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,897,Deportivo La Coruna,H,Stabæk Fotball,1274,2-0,2-0,regularly_terminated,,True,75,0,0,0,0,0,,,2,0,90,1,,senior
+1183751,1999-10-02T22:00:00+00:00,,99/00,1999,ES1,LaLiga,6,897,Deportivo La Coruna,A,Athletic Bilbao,621,3-2,2-3,regularly_terminated,,False,4,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,0,,senior
+1183768,1999-10-16T22:00:00+00:00,1999-10-17,99/00,1999,ES1,LaLiga,8. Matchday,897,Deportivo La Coruna,H,Málaga CF,1084,4-1,4-1,regularly_terminated,,True,90,0,1,0,0,0,,,4,1,90,1,,senior
+938590,1999-10-19T16:00:00+00:00,1999-10-19,99/00,1999,UEFA,UEFA-Cup (- 2009),Second Round 1st leg,897,Deportivo La Coruna,H,Montpellier HSC,969,3-1,3-1,regularly_terminated,,True,58,1,0,0,0,0,,,3,1,90,1,,senior
+1183779,1999-10-22T22:00:00+00:00,,99/00,1999,ES1,LaLiga,9,897,Deportivo La Coruna,A,Valencia CF,1049,0-2,2-0,regularly_terminated,,False,39,0,0,0,0,0,,,0,1,90,0,,senior
+1183789,1999-10-29T22:00:00+00:00,1999-10-30,99/00,1999,ES1,LaLiga,10. Matchday,897,Deportivo La Coruna,H,FC Barcelona,131,2-1,2-1,regularly_terminated,,True,73,2,0,0,0,0,,,2,1,90,1,,senior
+938619,1999-11-04T17:00:00+00:00,1999-11-04,99/00,1999,UEFA,UEFA-Cup (- 2009),Second Round 2nd leg,897,Deportivo La Coruna,A,Montpellier HSC,969,2-0,0-2,regularly_terminated,,True,60,1,0,0,0,0,,,1,0,90,1,,senior
+1183812,1999-11-06T23:00:00+00:00,,99/00,1999,ES1,LaLiga,11,897,Deportivo La Coruna,A,Real Oviedo,2497,1-0,0-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,0,,senior
+938648,1999-11-25T20:00:00+00:00,1999-11-25,99/00,1999,UEFA,UEFA-Cup (- 2009),3rd round 1st leg,897,Deportivo La Coruna,H,Panathinaikos,265,4-2,4-2,regularly_terminated,,True,90,0,0,0,0,0,,,4,2,90,1,,senior
+1183834,1999-11-27T23:00:00+00:00,1999-11-28,99/00,1999,ES1,LaLiga,13. Matchday,897,Deportivo La Coruna,A,Atlético de Madrid,13,3-1,1-3,regularly_terminated,,True,62,2,0,0,0,0,,,3,1,90,1,,senior
+1183843,1999-12-04T23:00:00+00:00,1999-12-05,99/00,1999,ES1,LaLiga,14. Matchday,897,Deportivo La Coruna,H,Rayo Vallecano,367,3-2,3-2,regularly_terminated,,True,90,1,1,0,0,0,,,3,2,90,1,,senior
+938661,1999-12-09T18:30:00+00:00,1999-12-09,99/00,1999,UEFA,UEFA-Cup (- 2009),3rd round 2nd leg,897,Deportivo La Coruna,A,Panathinaikos,265,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+1183848,1999-12-11T23:00:00+00:00,,99/00,1999,ES1,LaLiga,15,897,Deportivo La Coruna,A,Real Sociedad,681,1-0,0-1,regularly_terminated,,True,70,0,0,0,0,0,,,1,0,90,0,,senior
+1183855,1999-12-17T23:00:00+00:00,,99/00,1999,ES1,LaLiga,16,897,Deportivo La Coruna,H,Celta de Vigo,940,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1183872,1999-12-21T23:00:00+00:00,,99/00,1999,ES1,LaLiga,17,897,Deportivo La Coruna,A,Real Zaragoza,142,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1183879,2000-01-04T23:00:00+00:00,,99/00,1999,ES1,LaLiga,18,897,Deportivo La Coruna,H,Racing Santander,630,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+1183885,2000-01-07T23:00:00+00:00,,99/00,1999,ES1,LaLiga,19,897,Deportivo La Coruna,A,RCD Espanyol Barcelona,714,0-0,0-0,regularly_terminated,,True,78,0,0,0,0,0,,,0,0,90,0,,senior
+2853055,2000-01-10T23:00:00+00:00,2000-01-11,99/00,1999,CDR,Copa del Rey,3rd round 2nd leg,897,Deportivo La Coruna,A,Málaga CF,1084,1-2,2-1,regularly_terminated,,False,34,1,0,0,0,0,,,1,0,90,1,,senior
+1183912,2000-01-15T23:00:00+00:00,2000-01-16,99/00,1999,ES1,LaLiga,20. Matchday,897,Deportivo La Coruna,A,Deportivo Alavés,1108,1-2,2-1,regularly_terminated,,True,81,1,0,0,0,0,,,1,1,90,1,,senior
+1183921,2000-01-21T23:00:00+00:00,2000-01-22,99/00,1999,ES1,LaLiga,21. Matchday,897,Deportivo La Coruna,H,Real Betis Balompié,150,2-0,2-0,regularly_terminated,,True,90,1,1,0,0,0,,,2,0,90,1,,senior
+1183938,2000-01-29T23:00:00+00:00,,99/00,1999,ES1,LaLiga,22,897,Deportivo La Coruna,A,Real Valladolid CF,366,1-4,4-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+2422286,2000-02-01T23:00:00+00:00,2000-02-02,99/00,1999,CDR,Copa del Rey,Last 16 2nd Leg,897,Deportivo La Coruna,H,CA Osasuna,331,0-1,0-1,regularly_terminated,,False,35,0,0,0,0,0,,,0,1,90,1,,senior
+1183943,2000-02-05T23:00:00+00:00,2000-02-06,99/00,1999,ES1,LaLiga,23. Matchday,897,Deportivo La Coruna,H,Real Madrid,418,5-2,5-2,regularly_terminated,,True,82,1,1,0,0,0,,,4,1,90,1,,senior
+1183960,2000-02-12T23:00:00+00:00,,99/00,1999,ES1,LaLiga,24,897,Deportivo La Coruna,A,CD Numancia,2296,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1183961,2000-02-18T23:00:00+00:00,,99/00,1999,ES1,LaLiga,25,897,Deportivo La Coruna,H,Athletic Bilbao,621,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+1183980,2000-02-26T23:00:00+00:00,2000-02-27,99/00,1999,ES1,LaLiga,26. Matchday,897,Deportivo La Coruna,H,RCD Mallorca,237,2-1,2-1,regularly_terminated,,True,75,1,0,0,0,0,,,2,0,90,1,,senior
+938676,2000-03-02T20:00:00+00:00,2000-03-02,99/00,1999,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,897,Deportivo La Coruna,A,Arsenal FC,11,1-5,5-1,regularly_terminated,,True,74,0,0,0,0,0,,,1,3,90,1,,senior
+1183990,2000-03-04T23:00:00+00:00,,99/00,1999,ES1,LaLiga,27,897,Deportivo La Coruna,A,Málaga CF,1084,0-1,1-0,regularly_terminated,,True,81,0,0,0,0,0,,,0,1,90,0,,senior
+938685,2000-03-09T20:00:00+00:00,2000-03-09,99/00,1999,UEFA,UEFA-Cup (- 2009),Last 16 2nd Leg,897,Deportivo La Coruna,H,Arsenal FC,11,2-1,2-1,regularly_terminated,,True,59,0,0,0,0,0,,,0,0,90,1,,senior
+1183998,2000-03-11T23:00:00+00:00,,99/00,1999,ES1,LaLiga,28,897,Deportivo La Coruna,H,Valencia CF,1049,2-0,2-0,regularly_terminated,,True,82,0,0,0,0,0,,,2,0,90,0,,senior
+1184003,2000-03-17T23:00:00+00:00,,99/00,1999,ES1,LaLiga,29,897,Deportivo La Coruna,A,FC Barcelona,131,1-2,2-1,regularly_terminated,,True,71,0,0,0,0,0,,,1,2,90,0,,senior
+1184020,2000-03-25T23:00:00+00:00,2000-03-26,99/00,1999,ES1,LaLiga,30. Matchday,897,Deportivo La Coruna,H,Real Oviedo,2497,3-1,3-1,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,1,,senior
+1184033,2000-04-01T22:00:00+00:00,2000-04-02,99/00,1999,ES1,LaLiga,31. Matchday,897,Deportivo La Coruna,A,Sevilla FC,368,3-1,1-3,regularly_terminated,,True,89,1,0,0,0,0,,,3,1,90,1,,senior
+1184037,2000-04-07T22:00:00+00:00,2000-04-08,99/00,1999,ES1,LaLiga,32. Matchday,897,Deportivo La Coruna,H,Atlético de Madrid,13,4-1,4-1,regularly_terminated,,True,90,3,0,0,0,0,,,4,1,90,1,,senior
+1184056,2000-04-15T22:00:00+00:00,,99/00,1999,ES1,LaLiga,33,897,Deportivo La Coruna,A,Rayo Vallecano,367,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1184064,2000-04-22T22:00:00+00:00,2000-04-23,99/00,1999,ES1,LaLiga,34. Matchday,897,Deportivo La Coruna,H,Real Sociedad,681,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1184078,2000-04-29T22:00:00+00:00,,99/00,1999,ES1,LaLiga,35,897,Deportivo La Coruna,A,Celta de Vigo,940,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,0,,senior
+1184088,2000-05-06T22:00:00+00:00,2000-05-07,99/00,1999,ES1,LaLiga,36. Matchday,897,Deportivo La Coruna,H,Real Zaragoza,142,2-2,2-2,regularly_terminated,,True,80,1,0,0,0,0,,,2,1,90,1,,senior
+1184094,2000-05-13T22:00:00+00:00,,99/00,1999,ES1,LaLiga,37,897,Deportivo La Coruna,A,Racing Santander,630,0-0,0-0,regularly_terminated,,True,83,0,0,0,0,0,,,0,0,90,0,,senior
+1184102,2000-05-19T19:00:00+00:00,2000-05-19,99/00,1999,ES1,LaLiga,38. Matchday,897,Deportivo La Coruna,H,RCD Espanyol Barcelona,714,2-0,2-0,regularly_terminated,,True,60,1,0,0,0,0,,,2,0,90,1,,senior
+1091384,2000-10-31T18:30:00+00:00,2000-10-31,00/01,2000,ES1,LaLiga,8. Matchday,897,Deportivo La Coruna,H,UD Las Palmas,472,4-0,4-0,regularly_terminated,,False,19,1,0,0,0,0,,,1,0,90,1,,senior
+1091395,2000-11-04T19:15:00+00:00,,00/01,2000,ES1,LaLiga,9,897,Deportivo La Coruna,A,Villarreal CF,1050,2-3,3-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,1,90,0,,senior
+990148,2000-11-08T19:45:00+00:00,2000-11-08,00/01,2000,CL,UEFA Champions League,Group E,897,Deportivo La Coruna,A,Hamburger SV,41,1-1,1-1,regularly_terminated,,False,45,1,0,0,0,0,,,1,0,90,1,,senior
+1091404,2000-11-11T20:00:00+00:00,,00/01,2000,ES1,LaLiga,10,897,Deportivo La Coruna,H,Real Zaragoza,142,2-0,2-0,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,0,,senior
+1091458,2000-11-18T19:30:00+00:00,,00/01,2000,ES1,LaLiga,11,897,Deportivo La Coruna,A,CA Osasuna,331,1-1,1-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+990167,2000-11-21T19:45:00+00:00,2000-11-21,00/01,2000,CL,UEFA Champions League,Group 2,897,Deportivo La Coruna,A,Paris Saint-Germain,583,3-1,1-3,regularly_terminated,,False,28,1,0,0,0,0,,,3,0,90,1,,senior
+1091476,2000-11-26T19:00:00+00:00,,00/01,2000,ES1,LaLiga,12,897,Deportivo La Coruna,H,Celta de Vigo,940,1-0,1-0,regularly_terminated,,False,20,0,0,0,0,0,,,1,0,90,0,,senior
+1091480,2000-12-02T18:00:00+00:00,2000-12-02,00/01,2000,ES1,LaLiga,13. Matchday,897,Deportivo La Coruna,A,RCD Espanyol Barcelona,714,2-0,0-2,regularly_terminated,,True,80,1,0,0,0,0,,,2,0,90,1,,senior
+990183,2000-12-06T19:45:00+00:00,2000-12-06,00/01,2000,CL,UEFA Champions League,Group 2,897,Deportivo La Coruna,H,AC Milan,5,0-1,0-1,regularly_terminated,,False,35,0,0,0,0,0,,,0,0,90,1,,senior
+1091497,2000-12-10T19:00:00+00:00,2000-12-10,00/01,2000,ES1,LaLiga,14. Matchday,897,Deportivo La Coruna,H,Rayo Vallecano,367,1-1,1-1,regularly_terminated,,True,78,1,0,0,0,0,,,1,1,90,1,,senior
+1091500,2000-12-16T20:00:00+00:00,,00/01,2000,ES1,LaLiga,15,897,Deportivo La Coruna,A,Deportivo Alavés,1108,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+1091509,2000-12-20T20:30:00+00:00,2000-12-20,00/01,2000,ES1,LaLiga,16. Matchday,897,Deportivo La Coruna,H,Real Oviedo,2497,3-0,3-0,regularly_terminated,,True,81,1,0,0,0,0,,,3,0,90,1,,senior
+1091526,2001-01-07T16:00:00+00:00,,00/01,2000,ES1,LaLiga,17,897,Deportivo La Coruna,A,Real Valladolid CF,366,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+1091529,2001-01-13T20:00:00+00:00,2001-01-13,00/01,2000,ES1,LaLiga,18. Matchday,897,Deportivo La Coruna,H,Valencia CF,1049,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1091543,2001-01-21T16:00:00+00:00,2001-01-21,00/01,2000,ES1,LaLiga,19. Matchday,897,Deportivo La Coruna,A,Málaga CF,1084,3-1,1-3,regularly_terminated,,True,86,1,0,0,0,0,,,2,1,90,1,,senior
+1091549,2001-01-27T20:00:00+00:00,2001-01-27,00/01,2000,ES1,LaLiga,20. Matchday,897,Deportivo La Coruna,A,Athletic Bilbao,621,2-2,2-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,2,90,1,,senior
+1091559,2001-02-04T16:00:00+00:00,2001-02-04,00/01,2000,ES1,LaLiga,21. Matchday,897,Deportivo La Coruna,H,Racing Santander,630,2-1,2-1,regularly_terminated,,True,87,2,0,0,0,0,,,2,1,90,1,,senior
+990199,2001-02-14T19:45:00+00:00,2001-02-14,00/01,2000,CL,UEFA Champions League,Group 2,897,Deportivo La Coruna,A,Galatasaray,141,0-1,1-0,regularly_terminated,,False,31,0,0,0,0,0,,,0,0,90,1,,senior
+1091582,2001-02-17T20:00:00+00:00,2001-02-17,00/01,2000,ES1,LaLiga,23. Matchday,897,Deportivo La Coruna,A,FC Barcelona,131,3-2,2-3,regularly_terminated,,True,90,0,1,0,0,0,,,3,2,90,1,,senior
+990207,2001-02-20T19:45:00+00:00,2001-02-20,00/01,2000,CL,UEFA Champions League,Group 2,897,Deportivo La Coruna,H,Galatasaray,141,2-0,2-0,regularly_terminated,,False,29,0,0,0,0,0,,,1,0,90,1,,senior
+1091592,2001-02-24T20:00:00+00:00,2001-02-24,00/01,2000,ES1,LaLiga,24. Matchday,897,Deportivo La Coruna,H,Real Madrid,418,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,2,90,1,,senior
+1091602,2001-03-03T17:00:00+00:00,2001-03-03,00/01,2000,ES1,LaLiga,25. Matchday,897,Deportivo La Coruna,A,RCD Mallorca,237,1-2,2-1,regularly_terminated,,False,35,1,0,0,0,0,,,1,1,90,1,,senior
+990215,2001-03-07T19:45:00+00:00,2001-03-07,00/01,2000,CL,UEFA Champions League,Group 2,897,Deportivo La Coruna,H,Paris Saint-Germain,583,4-3,4-3,regularly_terminated,,True,85,0,1,0,0,0,,,4,3,90,1,,senior
+990223,2001-03-13T19:45:00+00:00,2001-03-13,00/01,2000,CL,UEFA Champions League,Group 2,897,Deportivo La Coruna,A,AC Milan,5,1-1,1-1,regularly_terminated,,True,81,0,0,0,0,0,,,1,0,90,1,,senior
+1091642,2001-03-17T20:00:00+00:00,,00/01,2000,ES1,LaLiga,27,897,Deportivo La Coruna,A,UD Las Palmas,472,0-2,2-0,regularly_terminated,,False,37,0,0,0,0,0,,,0,0,90,0,,senior
+1091653,2001-03-31T19:00:00+00:00,2001-03-31,00/01,2000,ES1,LaLiga,28. Matchday,897,Deportivo La Coruna,H,Villarreal CF,1050,4-2,4-2,regularly_terminated,,False,5,1,0,0,0,0,,,1,1,90,1,,senior
+990230,2001-04-04T18:45:00+00:00,2001-04-04,00/01,2000,CL,UEFA Champions League,Quarter-Finals 1st Leg,897,Deportivo La Coruna,A,Leeds United,399,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+1091671,2001-04-08T18:00:00+00:00,,00/01,2000,ES1,LaLiga,29,897,Deportivo La Coruna,A,Real Zaragoza,142,1-2,2-1,regularly_terminated,,True,69,0,0,0,0,0,,,0,1,90,0,,senior
+1091672,2001-04-14T18:45:00+00:00,2001-04-14,00/01,2000,ES1,LaLiga,30. Matchday,897,Deportivo La Coruna,H,CA Osasuna,331,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+990234,2001-04-17T18:45:00+00:00,2001-04-17,00/01,2000,CL,UEFA Champions League,Quarter-Finals 2nd Leg,897,Deportivo La Coruna,H,Leeds United,399,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+1091682,2001-04-21T19:00:00+00:00,,00/01,2000,ES1,LaLiga,31,897,Deportivo La Coruna,A,Celta de Vigo,940,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1091696,2001-04-29T16:00:00+00:00,,00/01,2000,ES1,LaLiga,32,897,Deportivo La Coruna,H,RCD Espanyol Barcelona,714,1-0,1-0,regularly_terminated,,True,77,0,0,0,0,0,,,1,0,90,0,,senior
+1091713,2001-05-06T18:00:00+00:00,2001-05-06,00/01,2000,ES1,LaLiga,33. Matchday,897,Deportivo La Coruna,A,Rayo Vallecano,367,1-1,1-1,regularly_terminated,,True,89,0,1,0,0,0,"{'minute': 48, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+1091714,2001-05-11T19:00:00+00:00,,00/01,2000,ES1,LaLiga,34,897,Deportivo La Coruna,H,Deportivo Alavés,1108,2-1,2-1,regularly_terminated,,True,80,0,0,0,0,0,,,2,1,90,0,,senior
+1091731,2001-05-20T17:00:00+00:00,,00/01,2000,ES1,LaLiga,35,897,Deportivo La Coruna,A,Real Oviedo,2497,3-2,2-3,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 1, 'actionId': 300}",,3,2,90,0,,senior
+1091742,2001-05-27T18:00:00+00:00,2001-05-27,00/01,2000,ES1,LaLiga,36. Matchday,897,Deportivo La Coruna,H,Real Valladolid CF,366,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+1091752,2001-06-10T19:00:00+00:00,2001-06-10,00/01,2000,ES1,LaLiga,37. Matchday,897,Deportivo La Coruna,A,Valencia CF,1049,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+1091759,2001-06-17T19:00:00+00:00,2001-06-17,00/01,2000,ES1,LaLiga,38. Matchday,897,Deportivo La Coruna,H,Málaga CF,1084,4-0,4-0,regularly_terminated,,True,70,1,1,0,0,0,,,3,0,90,1,,senior
+1081895,2001-08-26T18:00:00+00:00,2001-08-26,01/02,2001,ES1,LaLiga,1. Matchday,897,Deportivo La Coruna,H,Real Valladolid CF,366,4-0,4-0,regularly_terminated,,True,81,1,0,0,0,0,,,4,0,90,1,,senior
+1081921,2001-09-15T18:45:00+00:00,,01/02,2001,ES1,LaLiga,3,897,Deportivo La Coruna,H,Athletic Bilbao,621,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1023478,2001-09-18T18:45:00+00:00,2001-09-18,01/02,2001,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,H,Olympiacos Piraeus,683,2-2,2-2,regularly_terminated,,False,21,0,0,0,0,0,,,1,2,90,1,,senior
+1081931,2001-09-22T19:30:00+00:00,,01/02,2001,ES1,LaLiga,4,897,Deportivo La Coruna,A,Deportivo Alavés,1108,3-2,2-3,regularly_terminated,,True,77,0,0,0,0,0,,,2,1,90,0,,senior
+1023493,2001-09-25T18:45:00+00:00,2001-09-25,01/02,2001,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,H,Manchester United,985,2-1,2-1,regularly_terminated,,True,59,0,0,0,0,0,,,0,1,90,1,,senior
+1082064,2001-09-30T18:00:00+00:00,,01/02,2001,ES1,LaLiga,5,897,Deportivo La Coruna,H,Celta de Vigo,940,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+1082071,2001-10-03T19:00:00+00:00,,01/02,2001,ES1,LaLiga,6,897,Deportivo La Coruna,A,Villarreal CF,1050,1-1,1-1,regularly_terminated,,True,74,0,0,0,0,0,,,1,1,90,0,,senior
+1082076,2001-10-06T19:30:00+00:00,,01/02,2001,ES1,LaLiga,7,897,Deportivo La Coruna,H,FC Barcelona,131,2-1,2-1,regularly_terminated,,True,42,0,0,0,0,0,,,0,1,90,0,,senior
+1023550,2001-10-31T19:45:00+00:00,2001-10-31,01/02,2001,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,A,Olympiacos Piraeus,683,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+1083512,2001-11-04T16:00:00+00:00,2001-11-04,01/02,2001,ES1,LaLiga,11. Matchday,897,Deportivo La Coruna,H,CA Osasuna,331,5-1,5-1,regularly_terminated,,False,35,1,0,0,0,0,,,1,0,90,1,,senior
+1083542,2001-11-17T20:30:00+00:00,2001-11-17,01/02,2001,ES1,LaLiga,13. Matchday,897,Deportivo La Coruna,H,Real Sociedad,681,3-1,3-1,regularly_terminated,,True,76,3,0,0,0,0,,,3,1,90,1,,senior
+1023561,2001-11-21T19:45:00+00:00,2001-11-21,01/02,2001,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,H,Arsenal FC,11,2-0,2-0,regularly_terminated,,True,49,1,0,0,0,0,,,2,0,90,1,,senior
+1083561,2001-12-01T18:00:00+00:00,,01/02,2001,ES1,LaLiga,15,897,Deportivo La Coruna,A,RCD Espanyol Barcelona,714,0-1,1-0,regularly_terminated,,False,40,0,0,0,0,0,,,0,0,90,0,,senior
+1023564,2001-12-04T19:45:00+00:00,2001-12-04,01/02,2001,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,A,Bayer 04 Leverkusen,15,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+1089639,2001-12-09T16:00:00+00:00,,01/02,2001,ES1,LaLiga,16,897,Deportivo La Coruna,H,Valencia CF,1049,1-0,1-0,regularly_terminated,,True,70,0,0,0,0,0,,,1,0,90,0,,senior
+1089650,2001-12-15T19:00:00+00:00,,01/02,2001,ES1,LaLiga,17,897,Deportivo La Coruna,A,Málaga CF,1084,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1089652,2001-12-22T19:45:00+00:00,2001-12-22,01/02,2001,ES1,LaLiga,18. Matchday,897,Deportivo La Coruna,H,Real Betis Balompié,150,2-0,2-0,regularly_terminated,,True,83,1,0,0,0,0,,,2,0,90,1,,senior
+1089663,2002-01-05T20:30:00+00:00,2002-01-05,01/02,2001,ES1,LaLiga,19. Matchday,897,Deportivo La Coruna,A,Real Madrid,418,1-3,3-1,regularly_terminated,,True,62,1,0,1,0,0,,,1,2,90,1,,senior
+2423393,2002-01-08T23:00:00+00:00,2002-01-09,01/02,2001,CDR,Copa del Rey,Quarter-Finals 1st Leg,897,Deportivo La Coruna,H,Real Valladolid CF,366,2-0,2-0,regularly_terminated,,True,76,1,0,0,0,0,,,2,0,90,1,,senior
+1089674,2002-01-13T16:00:00+00:00,,01/02,2001,ES1,LaLiga,20,897,Deportivo La Coruna,A,Real Valladolid CF,366,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2423382,2002-01-23T23:00:00+00:00,2002-01-24,01/02,2001,CDR,Copa del Rey,Semi-Finals 1st Leg,897,Deportivo La Coruna,A,UE Figueres ( -2007),120259,1-0,0-1,regularly_terminated,,False,4,0,0,0,0,0,,,0,0,90,1,,senior
+1089705,2002-01-27T16:00:00+00:00,,01/02,2001,ES1,LaLiga,22,897,Deportivo La Coruna,A,Athletic Bilbao,621,1-1,1-1,regularly_terminated,,True,75,0,0,0,0,0,,,1,1,90,0,,senior
+1089714,2002-02-02T19:45:00+00:00,,01/02,2001,ES1,LaLiga,23,897,Deportivo La Coruna,H,Deportivo Alavés,1108,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1089722,2002-02-05T20:30:00+00:00,,01/02,2001,ES1,LaLiga,24,897,Deportivo La Coruna,A,Celta de Vigo,940,2-0,0-2,regularly_terminated,,False,2,0,0,0,0,0,,,0,0,90,0,,senior
+1089737,2002-02-10T16:00:00+00:00,,01/02,2001,ES1,LaLiga,25,897,Deportivo La Coruna,H,Villarreal CF,1050,0-0,0-0,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,,senior
+1089744,2002-02-16T20:30:00+00:00,,01/02,2001,ES1,LaLiga,26,897,Deportivo La Coruna,A,FC Barcelona,131,2-3,3-2,regularly_terminated,,False,10,0,0,0,0,0,,,0,1,90,0,,senior
+1089753,2002-02-23T19:45:00+00:00,,01/02,2001,ES1,LaLiga,27,897,Deportivo La Coruna,H,Real Zaragoza,142,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1089763,2002-03-02T20:00:00+00:00,2002-03-02,01/02,2001,ES1,LaLiga,28. Matchday,897,Deportivo La Coruna,A,Sevilla FC,368,1-0,0-1,regularly_terminated,,True,83,1,0,0,0,0,,,1,0,90,1,,senior
+1089774,2002-03-09T20:30:00+00:00,,01/02,2001,ES1,LaLiga,29,897,Deportivo La Coruna,H,Rayo Vallecano,367,1-1,1-1,regularly_terminated,,True,67,0,0,0,0,0,,,1,1,90,0,,senior
+1023587,2002-03-12T19:45:00+00:00,2002-03-12,01/02,2001,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,A,Arsenal FC,11,2-0,0-2,regularly_terminated,,False,5,0,0,0,0,0,,,0,0,90,1,,senior
+1089782,2002-03-16T18:00:00+00:00,,01/02,2001,ES1,LaLiga,30,897,Deportivo La Coruna,A,CA Osasuna,331,3-1,1-3,regularly_terminated,,False,7,0,0,0,0,0,,,0,1,90,0,,senior
+1023599,2002-03-20T19:45:00+00:00,2002-03-20,01/02,2001,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,H,Bayer 04 Leverkusen,15,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,,senior
+1089809,2002-03-24T16:00:00+00:00,2002-03-24,01/02,2001,ES1,LaLiga,31. Matchday,897,Deportivo La Coruna,H,CD Tenerife,648,3-1,3-1,regularly_terminated,,False,31,1,0,0,0,0,,,3,0,90,1,,senior
+1089814,2002-03-30T19:15:00+00:00,2002-03-30,01/02,2001,ES1,LaLiga,32. Matchday,897,Deportivo La Coruna,A,Real Sociedad,681,1-1,1-1,regularly_terminated,,True,73,0,1,0,0,0,,,1,1,90,1,,senior
+1023603,2002-04-02T18:45:00+00:00,2002-04-02,01/02,2001,CL,UEFA Champions League,Quarter-Finals 1st Leg,897,Deportivo La Coruna,H,Manchester United,985,0-2,0-2,regularly_terminated,,False,30,0,0,0,0,0,,,0,0,90,1,,senior
+1023609,2002-04-10T18:45:00+00:00,2002-04-10,01/02,2001,CL,UEFA Champions League,Quarter-Finals 2nd Leg,897,Deportivo La Coruna,A,Manchester United,985,2-3,3-2,regularly_terminated,,False,39,0,0,0,0,0,,,1,2,90,1,,senior
+1089838,2002-04-14T16:00:00+00:00,2002-04-14,01/02,2001,ES1,LaLiga,34. Matchday,897,Deportivo La Coruna,H,RCD Espanyol Barcelona,714,3-1,3-1,regularly_terminated,,True,90,2,1,0,0,0,,,3,1,90,1,,senior
+1089852,2002-04-21T18:00:00+00:00,,01/02,2001,ES1,LaLiga,35,897,Deportivo La Coruna,A,Valencia CF,1049,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1089887,2002-04-28T18:00:00+00:00,,01/02,2001,ES1,LaLiga,36,897,Deportivo La Coruna,H,Málaga CF,1084,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+1089896,2002-05-05T18:00:00+00:00,,01/02,2001,ES1,LaLiga,37,897,Deportivo La Coruna,A,Real Betis Balompié,150,3-0,0-3,regularly_terminated,,False,60,0,0,0,0,0,,,2,0,90,0,,senior
+1089898,2002-05-10T19:00:00+00:00,2002-05-10,01/02,2001,ES1,LaLiga,38. Matchday,897,Deportivo La Coruna,H,Real Madrid,418,3-0,3-0,regularly_terminated,,True,74,1,0,0,0,0,,,2,0,90,1,,senior
+1097994,2002-08-18T19:45:00+00:00,2002-08-18,02/03,2002,SUC,Supercopa,Final 1st Leg,897,Deportivo La Coruna,H,Valencia CF,1049,3-0,3-0,regularly_terminated,,True,90,0,2,0,0,0,,,3,0,90,1,,senior
+1097995,2002-08-25T20:00:00+00:00,2002-08-25,02/03,2002,SUC,Supercopa,Final 2nd Leg,897,Deportivo La Coruna,A,Valencia CF,1049,1-0,0-1,regularly_terminated,,True,85,0,0,0,0,0,,,0,0,90,1,,senior
+987776,2002-09-01T19:00:00+00:00,2002-09-01,02/03,2002,ES1,LaLiga,1. Matchday,897,Deportivo La Coruna,H,Real Betis Balompié,150,2-4,2-4,regularly_terminated,,True,90,1,0,0,0,0,,,2,4,90,1,,senior
+998906,2002-09-14T18:30:00+00:00,2002-09-14,02/03,2002,ES1,LaLiga,2. Matchday,897,Deportivo La Coruna,A,CA Osasuna,331,2-1,1-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,1,90,1,,senior
+942384,2002-09-18T18:45:00+00:00,2002-09-18,02/03,2002,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,A,FC Bayern Munich,27,3-2,2-3,regularly_terminated,,True,86,3,0,0,0,0,,,3,2,90,1,,senior
+998917,2002-09-21T19:30:00+00:00,2002-09-21,02/03,2002,ES1,LaLiga,3. Matchday,897,Deportivo La Coruna,H,Real Valladolid CF,366,2-0,2-0,regularly_terminated,,True,83,2,0,0,0,0,,,2,0,90,1,,senior
+988676,2002-09-24T18:45:00+00:00,2002-09-24,02/03,2002,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,H,AC Milan,5,0-4,0-4,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,1,,senior
+998925,2002-09-28T18:30:00+00:00,,02/03,2002,ES1,LaLiga,4,897,Deportivo La Coruna,A,Deportivo Alavés,1108,2-1,1-2,regularly_terminated,,True,69,0,0,0,0,0,,,1,1,90,0,,senior
+988677,2002-10-01T18:45:00+00:00,2002-10-01,02/03,2002,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,H,RC Lens,826,3-1,3-1,regularly_terminated,,True,90,1,1,0,0,0,,,3,1,90,1,,senior
+998940,2002-10-06T17:00:00+00:00,,02/03,2002,ES1,LaLiga,5,897,Deportivo La Coruna,H,Racing Santander,630,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+998945,2002-10-19T17:00:00+00:00,,02/03,2002,ES1,LaLiga,6,897,Deportivo La Coruna,A,Villarreal CF,1050,1-3,3-1,regularly_terminated,,True,70,0,0,0,0,0,,,1,2,90,0,,senior
+988678,2002-10-23T18:45:00+00:00,2002-10-23,02/03,2002,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,A,RC Lens,826,1-3,3-1,regularly_terminated,,True,70,1,0,0,0,0,,,1,1,90,1,,senior
+998957,2002-10-26T18:00:00+00:00,2002-10-26,02/03,2002,ES1,LaLiga,7. Matchday,897,Deportivo La Coruna,A,Rayo Vallecano,367,2-1,1-2,regularly_terminated,,True,79,2,0,0,0,0,,,2,0,90,1,,senior
+942388,2002-10-29T19:45:00+00:00,2002-10-29,02/03,2002,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,H,FC Bayern Munich,27,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+998967,2002-11-02T20:30:00+00:00,,02/03,2002,ES1,LaLiga,8,897,Deportivo La Coruna,H,Real Madrid,418,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2423292,2002-11-04T23:00:00+00:00,2002-11-05,02/03,2002,CDR,Copa del Rey,Third Round,897,Deportivo La Coruna,A,Racing Ferrol,1176,4-3,3-4,regularly_terminated,,False,18,0,0,0,0,0,,,2,1,90,1,,senior
+998977,2002-11-09T19:00:00+00:00,2002-11-09,02/03,2002,ES1,LaLiga,9. Matchday,897,Deportivo La Coruna,A,Real Sociedad,681,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+988680,2002-11-13T19:45:00+00:00,2002-11-13,02/03,2002,CL,UEFA Champions League,Group G,897,Deportivo La Coruna,A,AC Milan,5,2-1,1-2,regularly_terminated,,True,78,1,0,0,0,0,,,2,1,90,1,,senior
+1000087,2002-11-16T20:30:00+00:00,,02/03,2002,ES1,LaLiga,10,897,Deportivo La Coruna,H,FC Barcelona,131,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+1000096,2002-11-23T18:00:00+00:00,2002-11-23,02/03,2002,ES1,LaLiga,11. Matchday,897,Deportivo La Coruna,A,Sevilla FC,368,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+985078,2002-11-26T19:45:00+00:00,2002-11-26,02/03,2002,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,H,Juventus FC,506,2-2,2-2,regularly_terminated,,True,62,1,0,0,0,0,,,2,2,90,1,,senior
+1000114,2002-12-01T19:30:00+00:00,2002-12-01,02/03,2002,ES1,LaLiga,12. Matchday,897,Deportivo La Coruna,H,RCD Mallorca,237,2-2,2-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,2,90,1,,senior
+1000117,2002-12-07T17:00:00+00:00,2002-12-07,02/03,2002,ES1,LaLiga,13. Matchday,897,Deportivo La Coruna,A,Recreativo Huelva,2867,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+1019586,2002-12-11T19:45:00+00:00,2002-12-11,02/03,2002,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,A,Manchester United,985,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+1000128,2002-12-15T16:00:00+00:00,,02/03,2002,ES1,LaLiga,14,897,Deportivo La Coruna,H,Málaga CF,1084,1-0,1-0,regularly_terminated,,True,88,0,0,0,0,0,,,1,0,90,0,,senior
+1000145,2002-12-22T19:30:00+00:00,2002-12-22,02/03,2002,ES1,LaLiga,15. Matchday,897,Deportivo La Coruna,A,Valencia CF,1049,1-0,0-1,regularly_terminated,,True,59,1,0,0,0,0,,,1,0,90,1,,senior
+1000149,2003-01-04T20:30:00+00:00,,02/03,2002,ES1,LaLiga,16,897,Deportivo La Coruna,H,Celta de Vigo,940,3-0,3-0,regularly_terminated,,True,83,0,0,0,0,0,,,2,0,90,0,,senior
+1000164,2003-01-12T18:00:00+00:00,2003-01-12,02/03,2002,ES1,LaLiga,17. Matchday,897,Deportivo La Coruna,A,Atlético de Madrid,13,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+1000169,2003-01-19T16:00:00+00:00,,02/03,2002,ES1,LaLiga,18,897,Deportivo La Coruna,H,Athletic Bilbao,621,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+2423266,2003-01-21T23:00:00+00:00,2003-01-22,02/03,2002,CDR,Copa del Rey,Quarter-Finals 1st Leg,897,Deportivo La Coruna,H,Real Murcia CF,171,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+1000177,2003-01-26T16:00:00+00:00,2003-01-26,02/03,2002,ES1,LaLiga,19. Matchday,897,Deportivo La Coruna,A,RCD Espanyol Barcelona,714,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+2423771,2003-01-29T23:00:00+00:00,2003-01-30,02/03,2002,CDR,Copa del Rey,Quarter-Finals 2nd Leg,897,Deportivo La Coruna,A,Real Murcia CF,171,3-4,4-3,regularly_terminated,,True,60,0,0,0,0,0,,,3,3,90,1,,senior
+1000190,2003-02-02T16:00:00+00:00,2003-02-02,02/03,2002,ES1,LaLiga,20. Matchday,897,Deportivo La Coruna,A,Real Betis Balompié,150,2-0,0-2,regularly_terminated,,True,83,1,0,0,0,0,,,2,0,90,1,,senior
+2423262,2003-02-04T23:00:00+00:00,2003-02-05,02/03,2002,CDR,Copa del Rey,Semi-Finals 1st Leg,897,Deportivo La Coruna,H,RCD Mallorca,237,2-3,2-3,regularly_terminated,,False,45,1,0,0,0,0,,,2,2,90,1,,senior
+1000206,2003-02-09T16:00:00+00:00,2003-02-09,02/03,2002,ES1,LaLiga,21. Matchday,897,Deportivo La Coruna,H,CA Osasuna,331,1-1,1-1,regularly_terminated,,True,88,1,0,0,0,0,,,1,1,90,1,,senior
+1004563,2003-02-15T20:30:00+00:00,2003-02-15,02/03,2002,ES1,LaLiga,22. Matchday,897,Deportivo La Coruna,A,Real Valladolid CF,366,1-0,0-1,regularly_terminated,,True,83,1,0,0,0,0,,,1,0,90,1,,senior
+1019604,2003-02-19T19:45:00+00:00,2003-02-19,02/03,2002,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,A,FC Basel 1893,26,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+1004552,2003-02-22T19:45:00+00:00,2003-02-22,02/03,2002,ES1,LaLiga,23. Matchday,897,Deportivo La Coruna,H,Deportivo Alavés,1108,6-0,6-0,regularly_terminated,,True,55,2,0,0,0,0,,,4,0,90,1,,senior
+1019612,2003-02-25T19:45:00+00:00,2003-02-25,02/03,2002,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,H,FC Basel 1893,26,1-0,1-0,regularly_terminated,,True,80,0,0,0,0,0,,,1,0,90,1,,senior
+1004382,2003-03-02T16:00:00+00:00,2003-03-02,02/03,2002,ES1,LaLiga,24. Matchday,897,Deportivo La Coruna,A,Racing Santander,630,2-1,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+2423264,2003-03-04T23:00:00+00:00,2003-03-05,02/03,2002,CDR,Copa del Rey,Semi-Finals 2nd Leg,897,Deportivo La Coruna,A,RCD Mallorca,237,1-1,1-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,1,,senior
+1004387,2003-03-08T19:45:00+00:00,,02/03,2002,ES1,LaLiga,25,897,Deportivo La Coruna,H,Villarreal CF,1050,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+1019620,2003-03-12T19:45:00+00:00,2003-03-12,02/03,2002,CL,UEFA Champions League,Group 4,897,Deportivo La Coruna,A,Juventus FC,506,2-3,3-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,3,90,1,,senior
+1004397,2003-03-15T19:45:00+00:00,2003-03-15,02/03,2002,ES1,LaLiga,26. Matchday,897,Deportivo La Coruna,H,Rayo Vallecano,367,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,,,2,0,90,1,,senior
+1004415,2003-03-23T19:30:00+00:00,,02/03,2002,ES1,LaLiga,27,897,Deportivo La Coruna,A,Real Madrid,418,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1004425,2003-04-06T18:30:00+00:00,,02/03,2002,ES1,LaLiga,28,897,Deportivo La Coruna,H,Real Sociedad,681,2-1,2-1,regularly_terminated,,True,57,0,0,0,0,0,,,1,1,90,0,,senior
+1004427,2003-04-12T19:30:00+00:00,2003-04-12,02/03,2002,ES1,LaLiga,29. Matchday,897,Deportivo La Coruna,A,FC Barcelona,131,4-2,2-4,regularly_terminated,,True,90,2,0,0,0,0,,,4,2,90,1,,senior
+1004440,2003-04-20T16:00:00+00:00,2003-04-20,02/03,2002,ES1,LaLiga,30. Matchday,897,Deportivo La Coruna,H,Sevilla FC,368,3-1,3-1,regularly_terminated,,True,83,2,1,1,0,0,,,3,1,90,1,,senior
+1004450,2003-04-27T16:00:00+00:00,,02/03,2002,ES1,LaLiga,31,897,Deportivo La Coruna,A,RCD Mallorca,237,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+1004465,2003-05-04T19:00:00+00:00,2003-05-04,02/03,2002,ES1,LaLiga,32. Matchday,897,Deportivo La Coruna,H,Recreativo Huelva,2867,5-0,5-0,regularly_terminated,,True,90,3,0,1,0,0,,,5,0,90,1,,senior
+1004470,2003-05-10T19:30:00+00:00,,02/03,2002,ES1,LaLiga,33,897,Deportivo La Coruna,A,Málaga CF,1084,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+1004477,2003-05-17T19:30:00+00:00,,02/03,2002,ES1,LaLiga,34,897,Deportivo La Coruna,H,Valencia CF,1049,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1004505,2003-05-24T18:45:00+00:00,,02/03,2002,ES1,LaLiga,35,897,Deportivo La Coruna,A,Celta de Vigo,940,0-3,3-0,regularly_terminated,,True,90,0,0,0,1,0,,,0,3,90,0,,senior
+1004522,2003-06-01T16:00:00+00:00,2003-06-01,02/03,2002,ES1,LaLiga,36. Matchday,897,Deportivo La Coruna,H,Atlético de Madrid,13,3-2,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,,senior
+1004533,2003-06-15T19:00:00+00:00,,02/03,2002,ES1,LaLiga,37,897,Deportivo La Coruna,A,Athletic Bilbao,621,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+1004546,2003-06-21T18:45:00+00:00,2003-06-21,02/03,2002,ES1,LaLiga,38. Matchday,897,Deportivo La Coruna,H,RCD Espanyol Barcelona,714,2-1,2-1,regularly_terminated,,True,90,1,1,0,0,0,,,2,1,90,1,,senior
+778,2003-08-16T13:30:00+00:00,,03/04,2003,L1,Bundesliga,3,27,Bayern Munich,H,VfL Bochum,80,2-0,2-0,regularly_terminated,,True,77,0,0,0,0,0,,,2,0,90,0,,senior
+1008,2003-08-24T15:00:00+00:00,,03/04,2003,L1,Bundesliga,4,27,Bayern Munich,A,Hamburger SV,41,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+938209,2003-08-30T15:45:00+00:00,2003-08-30,03/04,2003,DFB,DFB-Pokal,First Round,27,Bayern Munich,A,Borussia Neunkirchen,328,5-0,0-5,regularly_terminated,,True,90,0,0,0,0,0,,,5,0,90,1,,senior
+1230,2003-09-13T13:30:00+00:00,2003-09-13,03/04,2003,L1,Bundesliga,5. Matchday,27,Bayern Munich,A,VfL Wolfsburg,82,2-3,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,1,,senior
+1,2003-09-17T18:45:00+00:00,2003-09-17,03/04,2003,CL,UEFA Champions League,Group A,27,Bayern Munich,H,Celtic FC,371,2-1,2-1,regularly_terminated,,True,90,2,0,0,0,0,,,2,1,90,1,,senior
+1434,2003-09-20T13:30:00+00:00,2003-09-20,03/04,2003,L1,Bundesliga,6. Matchday,27,Bayern Munich,H,Bayer 04 Leverkusen,15,3-3,3-3,regularly_terminated,,True,79,1,0,0,0,0,,,3,2,90,1,,senior
+1635,2003-09-27T13:30:00+00:00,2003-09-27,03/04,2003,L1,Bundesliga,7. Matchday,27,Bayern Munich,A,FC Hansa Rostock,30,2-1,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+45,2003-09-30T18:45:00+00:00,2003-09-30,03/04,2003,CL,UEFA Champions League,Group A,27,Bayern Munich,A,RSC Anderlecht,58,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+1831,2003-10-04T13:30:00+00:00,2003-10-04,03/04,2003,L1,Bundesliga,8. Matchday,27,Bayern Munich,H,Hertha BSC,44,4-1,4-1,regularly_terminated,,True,90,1,0,0,0,0,,,4,1,90,1,,senior
+2045,2003-10-18T13:30:00+00:00,,03/04,2003,L1,Bundesliga,9,27,Bayern Munich,A,Borussia Mönchengladbach,18,0-0,0-0,regularly_terminated,,True,75,0,0,0,0,0,,,0,0,90,0,,senior
+46,2003-10-21T18:45:00+00:00,2003-10-21,03/04,2003,CL,UEFA Champions League,Group A,27,Bayern Munich,A,Olympique Lyon,1041,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+2248,2003-10-25T13:30:00+00:00,2003-10-25,03/04,2003,L1,Bundesliga,10. Matchday,27,Bayern Munich,H,1.FC Kaiserslautern,2,4-1,4-1,regularly_terminated,,True,90,2,0,0,0,0,,,4,1,90,1,,senior
+938228,2003-10-28T18:30:00+00:00,2003-10-28,03/04,2003,DFB,DFB-Pokal,Second Round,27,Bayern Munich,H,1.FC Nuremberg,4,8-7,8-7,penalty_shootout,pens,True,120,1,0,0,0,0,,,1,1,120,1,,senior
+2449,2003-11-01T14:30:00+00:00,,03/04,2003,L1,Bundesliga,11,27,Bayern Munich,A,FC Schalke 04,33,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+49,2003-11-05T19:45:00+00:00,2003-11-05,03/04,2003,CL,UEFA Champions League,Group A,27,Bayern Munich,H,Olympique Lyon,1041,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+2669,2003-11-09T16:30:00+00:00,,03/04,2003,L1,Bundesliga,12,27,Bayern Munich,H,Borussia Dortmund,16,4-1,4-1,regularly_terminated,,True,90,0,0,0,0,0,,,4,1,90,0,,senior
+2847,2003-11-22T14:30:00+00:00,2003-11-22,03/04,2003,L1,Bundesliga,13. Matchday,27,Bayern Munich,A,TSV 1860 Munich,72,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 45, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+50,2003-11-25T19:45:00+00:00,2003-11-25,03/04,2003,CL,UEFA Champions League,Group A,27,Bayern Munich,A,Celtic FC,371,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+3044,2003-11-29T14:30:00+00:00,,03/04,2003,L1,Bundesliga,14,27,Bayern Munich,H,1.FC Köln,3,2-2,2-2,regularly_terminated,,False,45,0,0,0,0,0,,,1,1,90,0,,senior
+938246,2003-12-03T19:30:00+00:00,2003-12-03,03/04,2003,DFB,DFB-Pokal,Round of 16,27,Bayern Munich,H,Hamburger SV,41,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,,senior
+3240,2003-12-06T14:30:00+00:00,,03/04,2003,L1,Bundesliga,15,27,Bayern Munich,A,SV Werder Bremen,86,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+53,2003-12-10T19:45:00+00:00,2003-12-10,03/04,2003,CL,UEFA Champions League,Group A,27,Bayern Munich,H,RSC Anderlecht,58,1-0,1-0,regularly_terminated,,True,90,1,0,1,0,0,"{'minute': 85, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+3440,2003-12-13T14:30:00+00:00,2003-12-13,03/04,2003,L1,Bundesliga,16. Matchday,27,Bayern Munich,H,VfB Stuttgart,79,1-0,1-0,regularly_terminated,,True,89,1,0,0,0,0,,,1,0,90,1,,senior
+3639,2003-12-16T19:00:00+00:00,2003-12-16,03/04,2003,L1,Bundesliga,17. Matchday,27,Bayern Munich,A,SC Freiburg,60,6-0,0-6,regularly_terminated,,True,90,2,1,0,0,0,,,6,0,90,1,,senior
+3871,2004-01-31T14:30:00+00:00,2004-01-31,03/04,2003,L1,Bundesliga,18. Matchday,27,Bayern Munich,A,Eintracht Frankfurt,24,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+938249,2004-02-04T19:30:00+00:00,2004-02-04,03/04,2003,DFB,DFB-Pokal,Quarter-Finals,27,Bayern Munich,A,Alemannia Aachen,8,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+4056,2004-02-08T16:30:00+00:00,2004-02-08,03/04,2003,L1,Bundesliga,19. Matchday,27,Bayern Munich,H,Hannover 96,42,3-1,3-1,regularly_terminated,,True,80,1,1,0,0,0,,,3,0,90,1,,senior
+4242,2004-02-14T14:30:00+00:00,,03/04,2003,L1,Bundesliga,20,27,Bayern Munich,A,VfL Bochum,80,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+4444,2004-02-21T14:30:00+00:00,,03/04,2003,L1,Bundesliga,21,27,Bayern Munich,H,Hamburger SV,41,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+272,2004-02-24T19:45:00+00:00,2004-02-24,03/04,2003,CL,UEFA Champions League,Last 16 1st Leg,27,Bayern Munich,H,Real Madrid,418,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+4602,2004-02-28T14:30:00+00:00,2004-02-28,03/04,2003,L1,Bundesliga,22. Matchday,27,Bayern Munich,H,VfL Wolfsburg,82,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+4812,2004-03-06T14:30:00+00:00,2004-03-06,03/04,2003,L1,Bundesliga,23. Matchday,27,Bayern Munich,A,Bayer 04 Leverkusen,15,3-1,1-3,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,1,,senior
+277,2004-03-10T19:45:00+00:00,2004-03-10,03/04,2003,CL,UEFA Champions League,Last 16 2nd Leg,27,Bayern Munich,A,Real Madrid,418,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+5014,2004-03-13T14:30:00+00:00,2004-03-13,03/04,2003,L1,Bundesliga,24. Matchday,27,Bayern Munich,H,FC Hansa Rostock,30,3-3,3-3,regularly_terminated,,True,90,2,1,1,0,0,,,3,3,90,1,,senior
+5225,2004-03-20T14:30:00+00:00,2004-03-20,03/04,2003,L1,Bundesliga,25. Matchday,27,Bayern Munich,A,Hertha BSC,44,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+5416,2004-03-27T14:30:00+00:00,2004-03-27,03/04,2003,L1,Bundesliga,26. Matchday,27,Bayern Munich,H,Borussia Mönchengladbach,18,5-2,5-2,regularly_terminated,,True,90,1,1,1,0,0,,,5,2,90,1,,senior
+5634,2004-04-03T13:30:00+00:00,2004-04-03,03/04,2003,L1,Bundesliga,27. Matchday,27,Bayern Munich,A,1.FC Kaiserslautern,2,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+5862,2004-04-10T13:30:00+00:00,2004-04-10,03/04,2003,L1,Bundesliga,28. Matchday,27,Bayern Munich,H,FC Schalke 04,33,2-1,2-1,regularly_terminated,,True,84,2,0,0,0,0,,,2,1,90,1,,senior
+6037,2004-04-17T13:30:00+00:00,,03/04,2003,L1,Bundesliga,29,27,Bayern Munich,A,Borussia Dortmund,16,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+6270,2004-04-25T15:30:00+00:00,,03/04,2003,L1,Bundesliga,30,27,Bayern Munich,H,TSV 1860 Munich,72,1-0,1-0,regularly_terminated,,True,83,0,0,0,0,0,,,1,0,90,0,,senior
+6454,2004-05-01T13:30:00+00:00,,03/04,2003,L1,Bundesliga,31,27,Bayern Munich,A,1.FC Köln,3,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+6663,2004-05-08T13:30:00+00:00,2004-05-08,03/04,2003,L1,Bundesliga,32. Matchday,27,Bayern Munich,H,SV Werder Bremen,86,1-3,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+6861,2004-05-15T13:30:00+00:00,,03/04,2003,L1,Bundesliga,33,27,Bayern Munich,A,VfB Stuttgart,79,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+7074,2004-05-22T13:30:00+00:00,,03/04,2003,L1,Bundesliga,34,27,Bayern Munich,H,SC Freiburg,60,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+980837,2004-07-28T18:30:00+00:00,2004-07-28,04/05,2004,LPO,Ligapokal,Semi-Finals,27,Bayern Munich,H,Bayer 04 Leverkusen,15,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,3,0,90,1,,senior
+24389,2004-08-02T16:00:00+00:00,2004-08-02,04/05,2004,LPO,Ligapokal,Final,27,Bayern Munich,H,SV Werder Bremen,86,3-2,3-2,regularly_terminated,,True,45,0,0,0,0,0,,,2,0,90,1,,senior
+21348,2004-08-07T13:30:00+00:00,,04/05,2004,L1,Bundesliga,1,27,Bayern Munich,A,Hamburger SV,41,2-0,0-2,regularly_terminated,,True,45,0,0,0,0,0,,,1,0,90,0,,senior
+21352,2004-08-14T13:30:00+00:00,2004-08-14,04/05,2004,L1,Bundesliga,2. Matchday,27,Bayern Munich,H,Hertha BSC,44,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+21364,2004-08-28T13:30:00+00:00,,04/05,2004,L1,Bundesliga,3,27,Bayern Munich,A,Bayer 04 Leverkusen,15,1-4,4-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+21370,2004-09-11T13:30:00+00:00,2004-09-11,04/05,2004,L1,Bundesliga,4. Matchday,27,Bayern Munich,H,Arminia Bielefeld,10,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+27407,2004-09-15T18:45:00+00:00,2004-09-15,04/05,2004,CL,UEFA Champions League,Group C,27,Bayern Munich,A,Maccabi Tel Aviv,119,1-0,0-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,0,90,1,,senior
+21380,2004-09-18T13:30:00+00:00,2004-09-18,04/05,2004,L1,Bundesliga,5. Matchday,27,Bayern Munich,A,Borussia Dortmund,16,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+27387,2004-09-21T18:30:00+00:00,2004-09-21,04/05,2004,DFB,DFB-Pokal,Second Round,27,Bayern Munich,A,VfL Osnabrück,81,3-2,2-3,regularly_terminated,,True,90,1,1,0,0,0,,,3,2,90,1,,senior
+21388,2004-09-25T13:30:00+00:00,2004-09-25,04/05,2004,L1,Bundesliga,6. Matchday,27,Bayern Munich,H,SC Freiburg,60,3-1,3-1,regularly_terminated,,True,90,1,1,0,0,0,,,3,1,90,1,,senior
+27408,2004-09-28T18:45:00+00:00,2004-09-28,04/05,2004,CL,UEFA Champions League,Group C,27,Bayern Munich,H,Ajax Amsterdam,610,4-0,4-0,regularly_terminated,,True,90,3,1,1,0,0,,,4,0,90,1,,senior
+21404,2004-10-02T13:30:00+00:00,,04/05,2004,L1,Bundesliga,7,27,Bayern Munich,A,SV Werder Bremen,86,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+21406,2004-10-16T13:30:00+00:00,,04/05,2004,L1,Bundesliga,8,27,Bayern Munich,H,FC Schalke 04,33,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+27411,2004-10-19T18:45:00+00:00,2004-10-19,04/05,2004,CL,UEFA Champions League,Group C,27,Bayern Munich,A,Juventus FC,506,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+21420,2004-10-23T13:30:00+00:00,,04/05,2004,L1,Bundesliga,9,27,Bayern Munich,A,FC Hansa Rostock,30,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+21424,2004-10-26T18:00:00+00:00,,04/05,2004,L1,Bundesliga,10,27,Bayern Munich,H,VfL Wolfsburg,82,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+21436,2004-10-30T13:30:00+00:00,,04/05,2004,L1,Bundesliga,11,27,Bayern Munich,A,Borussia Mönchengladbach,18,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+27412,2004-11-03T19:45:00+00:00,2004-11-03,04/05,2004,CL,UEFA Champions League,Group C,27,Bayern Munich,H,Juventus FC,506,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+21442,2004-11-06T14:30:00+00:00,2004-11-06,04/05,2004,L1,Bundesliga,12. Matchday,27,Bayern Munich,H,Hannover 96,42,3-0,3-0,regularly_terminated,,True,90,1,2,0,0,0,,,3,0,90,1,,senior
+27955,2004-11-10T19:30:00+00:00,2004-11-10,04/05,2004,DFB,DFB-Pokal,Round of 16,27,Bayern Munich,H,VfB Stuttgart,79,3-0,3-0,regularly_terminated,,True,83,1,0,0,0,0,,,3,0,90,1,,senior
+21452,2004-11-14T16:30:00+00:00,,04/05,2004,L1,Bundesliga,13,27,Bayern Munich,A,VfL Bochum,80,3-1,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,,senior
+21460,2004-11-20T14:30:00+00:00,2004-11-20,04/05,2004,L1,Bundesliga,14. Matchday,27,Bayern Munich,H,1.FC Kaiserslautern,2,3-1,3-1,regularly_terminated,,True,60,0,1,0,0,0,,,2,1,90,1,,senior
+27414,2004-11-23T19:45:00+00:00,2004-11-23,04/05,2004,CL,UEFA Champions League,Group C,27,Bayern Munich,H,Maccabi Tel Aviv,119,5-1,5-1,regularly_terminated,,True,90,2,0,0,0,0,,,5,1,90,1,,senior
+21469,2004-11-27T14:30:00+00:00,2004-11-27,04/05,2004,L1,Bundesliga,15. Matchday,27,Bayern Munich,H,1.FSV Mainz 05,39,4-2,4-2,regularly_terminated,,True,90,1,1,0,0,0,,,4,2,90,1,,senior
+21485,2004-12-04T14:30:00+00:00,2004-12-04,04/05,2004,L1,Bundesliga,16. Matchday,27,Bayern Munich,A,1.FC Nuremberg,4,2-2,2-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,2,90,1,,senior
+27416,2004-12-08T19:45:00+00:00,2004-12-08,04/05,2004,CL,UEFA Champions League,Group C,27,Bayern Munich,A,Ajax Amsterdam,610,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+21487,2004-12-11T14:30:00+00:00,,04/05,2004,L1,Bundesliga,17,27,Bayern Munich,H,VfB Stuttgart,79,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+21501,2005-01-21T19:30:00+00:00,2005-01-21,04/05,2004,L1,Bundesliga,18. Matchday,27,Bayern Munich,H,Hamburger SV,41,3-0,3-0,regularly_terminated,,True,90,1,1,0,0,0,,,3,0,90,1,,senior
+21505,2005-01-30T16:30:00+00:00,,04/05,2004,L1,Bundesliga,19,27,Bayern Munich,A,Hertha BSC,44,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+21517,2005-02-05T14:30:00+00:00,2005-02-05,04/05,2004,L1,Bundesliga,20. Matchday,27,Bayern Munich,H,Bayer 04 Leverkusen,15,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,,,2,0,90,1,,senior
+21523,2005-02-13T16:30:00+00:00,,04/05,2004,L1,Bundesliga,21,27,Bayern Munich,A,Arminia Bielefeld,10,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+21533,2005-02-19T14:30:00+00:00,2005-02-19,04/05,2004,L1,Bundesliga,22. Matchday,27,Bayern Munich,H,Borussia Dortmund,16,5-0,5-0,regularly_terminated,,True,90,3,2,0,0,0,,,5,0,90,1,,senior
+30837,2005-02-22T19:45:00+00:00,2005-02-22,04/05,2004,CL,UEFA Champions League,Last 16 1st Leg,27,Bayern Munich,H,Arsenal FC,11,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,1,,senior
+21541,2005-02-26T14:30:00+00:00,2005-02-26,04/05,2004,L1,Bundesliga,23. Matchday,27,Bayern Munich,A,SC Freiburg,60,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+30196,2005-03-02T19:30:00+00:00,2005-03-02,04/05,2004,DFB,DFB-Pokal,Quarter-Finals,27,Bayern Munich,A,SC Freiburg,60,7-0,0-7,regularly_terminated,,True,63,1,1,0,0,0,,,6,0,90,1,,senior
+21557,2005-03-05T14:30:00+00:00,,04/05,2004,L1,Bundesliga,24,27,Bayern Munich,H,SV Werder Bremen,86,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+21573,2005-03-19T14:30:00+00:00,2005-03-19,04/05,2004,L1,Bundesliga,26. Matchday,27,Bayern Munich,H,FC Hansa Rostock,30,3-1,3-1,regularly_terminated,,True,68,0,1,0,0,0,,,2,1,90,1,,senior
+21577,2005-04-02T13:30:00+00:00,,04/05,2004,L1,Bundesliga,27,27,Bayern Munich,A,VfL Wolfsburg,82,3-0,0-3,regularly_terminated,,True,56,0,0,0,0,0,,,3,0,90,0,,senior
+21589,2005-04-09T13:30:00+00:00,,04/05,2004,L1,Bundesliga,28,27,Bayern Munich,H,Borussia Mönchengladbach,18,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+31093,2005-04-12T18:45:00+00:00,2005-04-12,04/05,2004,CL,UEFA Champions League,Quarter-Finals 2nd Leg,27,Bayern Munich,H,Chelsea FC,631,3-2,3-2,regularly_terminated,,True,73,0,0,0,0,0,,,1,1,90,1,,senior
+21595,2005-04-16T13:30:00+00:00,,04/05,2004,L1,Bundesliga,29,27,Bayern Munich,A,Hannover 96,42,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+31049,2005-04-20T18:30:00+00:00,2005-04-20,04/05,2004,DFB,DFB-Pokal,Semi-Finals,27,Bayern Munich,A,Arminia Bielefeld,10,2-0,0-2,regularly_terminated,,True,90,1,0,1,0,0,"{'minute': 44, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,,senior
+21605,2005-04-23T13:30:00+00:00,2005-04-23,04/05,2004,L1,Bundesliga,30. Matchday,27,Bayern Munich,H,VfL Bochum,80,3-1,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+21613,2005-04-30T13:30:00+00:00,2005-04-30,04/05,2004,L1,Bundesliga,31. Matchday,27,Bayern Munich,A,1.FC Kaiserslautern,2,4-0,0-4,regularly_terminated,,True,90,3,1,0,0,0,,,4,0,90,1,,senior
+21622,2005-05-07T13:30:00+00:00,2005-05-07,04/05,2004,L1,Bundesliga,32. Matchday,27,Bayern Munich,A,1.FSV Mainz 05,39,4-2,2-4,regularly_terminated,,True,90,3,0,0,0,0,,,4,2,90,1,,senior
+21638,2005-05-14T13:30:00+00:00,2005-05-14,04/05,2004,L1,Bundesliga,33. Matchday,27,Bayern Munich,H,1.FC Nuremberg,4,6-3,6-3,regularly_terminated,,True,90,2,2,1,0,0,,,6,3,90,1,,senior
+21640,2005-05-21T13:30:00+00:00,2005-05-21,04/05,2004,L1,Bundesliga,34. Matchday,27,Bayern Munich,A,VfB Stuttgart,79,3-1,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+31197,2005-05-28T18:45:00+00:00,2005-05-28,04/05,2004,DFB,DFB-Pokal,Final,27,Bayern Munich,A,FC Schalke 04,33,2-1,1-2,regularly_terminated,,True,90,1,1,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 300}",,2,1,90,1,,senior
+34532,2005-07-26T13:30:00+00:00,2005-07-26,05/06,2005,LPO,Ligapokal,Semi-Finals,27,Bayern Munich,H,VfB Stuttgart,79,1-2,1-2,regularly_terminated,,True,90,1,0,0,1,0,,,1,2,90,1,,senior
+31204,2005-08-05T18:30:00+00:00,2005-08-05,05/06,2005,L1,Bundesliga,1. Matchday,27,Bayern Munich,H,Borussia Mönchengladbach,18,3-0,3-0,regularly_terminated,,True,90,2,0,0,0,0,,,3,0,90,1,,senior
+31231,2005-08-13T13:30:00+00:00,2005-08-13,05/06,2005,L1,Bundesliga,2. Matchday,27,Bayern Munich,A,Bayer 04 Leverkusen,15,5-2,2-5,regularly_terminated,,True,90,3,0,0,0,0,,,5,2,90,1,,senior
+31255,2005-08-27T13:30:00+00:00,2005-08-27,05/06,2005,L1,Bundesliga,3. Matchday,27,Bayern Munich,H,Hertha BSC,44,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,,senior
+35575,2005-09-14T18:45:00+00:00,2005-09-14,05/06,2005,CL,UEFA Champions League,Group A,27,Bayern Munich,A,Rapid Vienna,170,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+31282,2005-09-17T13:30:00+00:00,,05/06,2005,L1,Bundesliga,5,27,Bayern Munich,H,Hannover 96,42,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+31301,2005-09-20T18:00:00+00:00,,05/06,2005,L1,Bundesliga,6,27,Bayern Munich,A,Eintracht Frankfurt,24,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+31315,2005-09-24T13:30:00+00:00,,05/06,2005,L1,Bundesliga,7,27,Bayern Munich,A,Hamburger SV,41,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 301}",,0,2,90,0,,senior
+35592,2005-09-27T18:45:00+00:00,2005-09-27,05/06,2005,CL,UEFA Champions League,Group A,27,Bayern Munich,H,Club Brugge KV,2282,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+31334,2005-10-01T13:30:00+00:00,,05/06,2005,L1,Bundesliga,8,27,Bayern Munich,H,VfL Wolfsburg,82,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+31350,2005-10-15T13:30:00+00:00,,05/06,2005,L1,Bundesliga,9,27,Bayern Munich,A,FC Schalke 04,33,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 71, 'minuteOvertime': 0, 'actionId': 301}",,1,1,90,0,,senior
+35594,2005-10-18T18:45:00+00:00,2005-10-18,05/06,2005,CL,UEFA Champions League,Group A,27,Bayern Munich,H,Juventus FC,506,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+31372,2005-10-22T13:30:00+00:00,,05/06,2005,L1,Bundesliga,10,27,Bayern Munich,H,MSV Duisburg,52,4-0,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,4,0,90,0,,senior
+38131,2005-10-26T18:30:00+00:00,2005-10-26,05/06,2005,DFB,DFB-Pokal,Second Round,27,Bayern Munich,A,FC Erzgebirge Aue,94,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+31384,2005-10-29T13:30:00+00:00,,05/06,2005,L1,Bundesliga,11,27,Bayern Munich,A,1.FC Köln,3,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+35595,2005-11-02T19:45:00+00:00,2005-11-02,05/06,2005,CL,UEFA Champions League,Group A,27,Bayern Munich,A,Juventus FC,506,1-2,2-1,regularly_terminated,,True,88,0,0,0,0,0,,,1,2,90,1,,senior
+31406,2005-11-05T14:30:00+00:00,2005-11-05,05/06,2005,L1,Bundesliga,12. Matchday,27,Bayern Munich,H,SV Werder Bremen,86,3-1,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+31428,2005-11-19T14:30:00+00:00,,05/06,2005,L1,Bundesliga,13,27,Bayern Munich,A,Arminia Bielefeld,10,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+35598,2005-11-22T19:45:00+00:00,2005-11-22,05/06,2005,CL,UEFA Champions League,Group A,27,Bayern Munich,H,Rapid Vienna,170,4-0,4-0,regularly_terminated,,True,90,2,1,0,0,0,,,4,0,90,1,,senior
+31442,2005-11-26T14:30:00+00:00,2005-11-26,05/06,2005,L1,Bundesliga,14. Matchday,27,Bayern Munich,H,1.FSV Mainz 05,39,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+31460,2005-12-03T14:30:00+00:00,,05/06,2005,L1,Bundesliga,15,27,Bayern Munich,A,VfB Stuttgart,79,0-0,0-0,regularly_terminated,,True,76,0,0,0,0,0,,,0,0,90,0,,senior
+35600,2005-12-07T19:45:00+00:00,2005-12-07,05/06,2005,CL,UEFA Champions League,Group A,27,Bayern Munich,A,Club Brugge KV,2282,1-1,1-1,regularly_terminated,,True,45,0,0,0,0,0,,,1,1,90,1,,senior
+31480,2005-12-11T16:30:00+00:00,2005-12-11,05/06,2005,L1,Bundesliga,16. Matchday,27,Bayern Munich,H,1.FC Kaiserslautern,2,2-1,2-1,regularly_terminated,,True,90,1,0,1,0,0,,,2,1,90,1,,senior
+31494,2005-12-17T14:30:00+00:00,,05/06,2005,L1,Bundesliga,17,27,Bayern Munich,A,Borussia Dortmund,16,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+49131,2005-12-21T19:30:00+00:00,2005-12-21,05/06,2005,DFB,DFB-Pokal,Round of 16,27,Bayern Munich,H,Hamburger SV,41,1-0,1-0,extra_time,AET,True,18,0,0,0,0,0,,,0,0,120,1,,senior
+49595,2006-01-24T19:30:00+00:00,2006-01-24,05/06,2005,DFB,DFB-Pokal,Quarter-Finals,27,Bayern Munich,H,1.FSV Mainz 05,39,3-2,3-2,extra_time,AET,True,120,0,0,0,0,0,,,3,2,120,1,,senior
+31516,2006-01-27T19:30:00+00:00,2006-01-27,05/06,2005,L1,Bundesliga,18. Matchday,27,Bayern Munich,A,Borussia Mönchengladbach,18,3-1,1-3,regularly_terminated,,True,80,2,0,0,0,0,,,3,1,90,1,,senior
+31528,2006-02-04T14:30:00+00:00,,05/06,2005,L1,Bundesliga,19,27,Bayern Munich,H,Bayer 04 Leverkusen,15,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+31552,2006-02-07T19:00:00+00:00,,05/06,2005,L1,Bundesliga,20,27,Bayern Munich,A,Hertha BSC,44,0-0,0-0,regularly_terminated,,True,66,0,0,0,0,0,,,0,0,90,0,,senior
+31572,2006-02-12T16:30:00+00:00,2006-02-12,05/06,2005,L1,Bundesliga,21. Matchday,27,Bayern Munich,H,1.FC Nuremberg,4,2-1,2-1,regularly_terminated,,True,88,1,1,0,0,0,,,2,1,90,1,,senior
+31588,2006-02-18T14:30:00+00:00,,05/06,2005,L1,Bundesliga,22,27,Bayern Munich,A,Hannover 96,42,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+49844,2006-02-21T19:45:00+00:00,2006-02-21,05/06,2005,CL,UEFA Champions League,Last 16 1st Leg,27,Bayern Munich,H,AC Milan,5,1-1,1-1,regularly_terminated,,True,88,0,0,0,0,0,,,1,1,90,1,,senior
+31625,2006-03-04T14:30:00+00:00,,05/06,2005,L1,Bundesliga,24,27,Bayern Munich,H,Hamburger SV,41,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+49852,2006-03-08T19:45:00+00:00,2006-03-08,05/06,2005,CL,UEFA Champions League,Last 16 2nd Leg,27,Bayern Munich,A,AC Milan,5,1-4,4-1,regularly_terminated,,True,45,0,0,0,0,0,,,1,2,90,1,,senior
+31647,2006-03-19T16:30:00+00:00,2006-03-19,05/06,2005,L1,Bundesliga,26. Matchday,27,Bayern Munich,H,FC Schalke 04,33,3-0,3-0,regularly_terminated,,False,36,1,1,0,0,0,,,2,0,90,1,,senior
+31669,2006-03-25T14:30:00+00:00,2006-03-25,05/06,2005,L1,Bundesliga,27. Matchday,27,Bayern Munich,A,MSV Duisburg,52,3-1,1-3,regularly_terminated,,True,90,1,1,0,0,0,,,3,1,90,1,,senior
+31681,2006-04-01T13:30:00+00:00,2006-04-01,05/06,2005,L1,Bundesliga,28. Matchday,27,Bayern Munich,H,1.FC Köln,3,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+31705,2006-04-08T13:30:00+00:00,,05/06,2005,L1,Bundesliga,29,27,Bayern Munich,A,SV Werder Bremen,86,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+49841,2006-04-12T18:30:00+00:00,2006-04-12,05/06,2005,DFB,DFB-Pokal,Semi-Finals,27,Bayern Munich,A,FC St. Pauli,35,3-0,0-3,regularly_terminated,,True,88,0,0,0,0,0,,,2,0,90,1,,senior
+31723,2006-04-15T13:30:00+00:00,,05/06,2005,L1,Bundesliga,30,27,Bayern Munich,H,Arminia Bielefeld,10,2-0,2-0,regularly_terminated,,True,84,0,0,0,0,0,,,2,0,90,0,,senior
+31741,2006-04-23T15:30:00+00:00,2006-04-23,05/06,2005,L1,Bundesliga,31. Matchday,27,Bayern Munich,A,1.FSV Mainz 05,39,2-2,2-2,regularly_terminated,,True,90,2,0,1,0,0,,,2,2,90,1,,senior
+53464,2006-04-29T18:00:00+00:00,2006-04-29,05/06,2005,DFB,DFB-Pokal,Final,27,Bayern Munich,A,Eintracht Frankfurt,24,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+31766,2006-05-03T18:00:00+00:00,2006-05-03,05/06,2005,L1,Bundesliga,32. Matchday,27,Bayern Munich,H,VfB Stuttgart,79,3-1,3-1,regularly_terminated,,True,90,0,1,0,0,0,,,3,1,90,1,,senior
+31802,2006-05-06T13:30:00+00:00,,05/06,2005,L1,Bundesliga,33,27,Bayern Munich,A,1.FC Kaiserslautern,2,1-1,1-1,regularly_terminated,,False,45,0,0,0,0,0,,,1,0,90,0,,senior
+31809,2006-05-13T13:30:00+00:00,2006-05-13,05/06,2005,L1,Bundesliga,34. Matchday,27,Bayern Munich,H,Borussia Dortmund,16,3-3,3-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,3,90,1,,senior
+55129,2006-08-02T18:30:00+00:00,2006-08-02,06/07,2006,LPO,Ligapokal,Semi-Finals,27,Bayern Munich,H,FC Schalke 04,33,4-1,4-1,penalty_shootout,pens,True,120,0,0,0,0,0,,,0,0,120,1,,senior
+55132,2006-08-05T16:00:00+00:00,2006-08-05,06/07,2006,LPO,Ligapokal,Final,27,Bayern Munich,A,SV Werder Bremen,86,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+53492,2006-08-11T18:45:00+00:00,2006-08-11,06/07,2006,L1,Bundesliga,1. Matchday,27,Bayern Munich,H,Borussia Dortmund,16,2-0,2-0,regularly_terminated,,True,88,1,0,0,0,0,"{'minute': 75, 'minuteOvertime': 0, 'actionId': 301}",,2,0,90,1,,senior
+53509,2006-08-20T15:00:00+00:00,2006-08-20,06/07,2006,L1,Bundesliga,2. Matchday,27,Bayern Munich,A,VfL Bochum,80,2-1,1-2,regularly_terminated,,True,78,1,0,0,0,0,,,2,1,90,1,,senior
+53511,2006-08-26T13:30:00+00:00,,06/07,2006,L1,Bundesliga,3,27,Bayern Munich,H,1.FC Nuremberg,4,0-0,0-0,regularly_terminated,,True,58,0,0,0,0,0,,,0,0,90,0,,senior
+54792,2006-09-09T18:15:00+00:00,2006-09-09,06/07,2006,DFB,DFB-Pokal,First Round,27,Bayern Munich,A,FC St. Pauli,35,2-1,1-2,extra_time,AET,True,46,0,0,0,0,0,,,1,1,120,1,,senior
+53529,2006-09-23T13:30:00+00:00,,06/07,2006,L1,Bundesliga,5,27,Bayern Munich,H,Alemannia Aachen,8,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+64834,2006-09-27T18:45:00+00:00,2006-09-27,06/07,2006,CL,UEFA Champions League,Group B,27,Bayern Munich,A,Inter Milan,46,2-0,0-2,regularly_terminated,,True,82,0,1,0,0,0,,,1,0,90,1,,senior
+53544,2006-09-30T13:30:00+00:00,,06/07,2006,L1,Bundesliga,6,27,Bayern Munich,A,VfL Wolfsburg,82,0-1,1-0,regularly_terminated,,True,76,0,0,0,0,0,,,0,1,90,0,,senior
+53546,2006-10-14T13:30:00+00:00,2006-10-14,06/07,2006,L1,Bundesliga,7. Matchday,27,Bayern Munich,H,Hertha BSC,44,4-2,4-2,regularly_terminated,,True,85,1,0,0,0,0,,,4,2,90,1,,senior
+53555,2006-10-21T13:30:00+00:00,2006-10-21,06/07,2006,L1,Bundesliga,8. Matchday,27,Bayern Munich,A,SV Werder Bremen,86,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+66102,2006-10-25T18:30:00+00:00,2006-10-25,06/07,2006,DFB,DFB-Pokal,Second Round,27,Bayern Munich,H,1.FC Kaiserslautern,2,1-0,1-0,regularly_terminated,,True,87,0,0,0,0,0,,,1,0,90,1,,senior
+53564,2006-10-28T13:30:00+00:00,2006-10-28,06/07,2006,L1,Bundesliga,9. Matchday,27,Bayern Munich,H,Eintracht Frankfurt,24,2-0,2-0,regularly_terminated,,True,90,1,1,0,0,0,,,2,0,90,1,,senior
+66330,2006-10-31T20:45:00+00:00,2006-10-31,06/07,2006,CL,UEFA Champions League,Group B,27,Bayern Munich,H,Sporting CP,336,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+53574,2006-11-05T16:00:00+00:00,2006-11-05,06/07,2006,L1,Bundesliga,10. Matchday,27,Bayern Munich,A,FC Schalke 04,33,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+53582,2006-11-08T19:00:00+00:00,,06/07,2006,L1,Bundesliga,11,27,Bayern Munich,H,Hannover 96,42,0-1,0-1,regularly_terminated,,True,73,0,0,0,0,0,,,0,1,90,0,,senior
+53594,2006-11-11T14:30:00+00:00,2006-11-11,06/07,2006,L1,Bundesliga,12. Matchday,27,Bayern Munich,A,Bayer 04 Leverkusen,15,3-2,2-3,regularly_terminated,,True,81,0,1,0,0,0,,,1,2,90,1,,senior
+53600,2006-11-18T14:30:00+00:00,2006-11-18,06/07,2006,L1,Bundesliga,13. Matchday,27,Bayern Munich,H,VfB Stuttgart,79,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+66331,2006-11-22T18:30:00+00:00,2006-11-22,06/07,2006,CL,UEFA Champions League,Group B,27,Bayern Munich,A,Spartak Moscow,232,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,1,,senior
+53610,2006-11-25T14:30:00+00:00,2006-11-25,06/07,2006,L1,Bundesliga,14. Matchday,27,Bayern Munich,A,Hamburger SV,41,2-1,1-2,regularly_terminated,,True,89,1,0,0,0,0,,,2,1,90,1,,senior
+53618,2006-12-02T14:30:00+00:00,,06/07,2006,L1,Bundesliga,15,27,Bayern Munich,H,Borussia Mönchengladbach,18,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+66334,2006-12-05T20:45:00+00:00,2006-12-05,06/07,2006,CL,UEFA Champions League,Group B,27,Bayern Munich,H,Inter Milan,46,1-1,1-1,regularly_terminated,,True,83,1,0,0,0,0,,,1,0,90,1,,senior
+53627,2006-12-09T14:30:00+00:00,,06/07,2006,L1,Bundesliga,16,27,Bayern Munich,H,FC Energie Cottbus,25,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+53640,2006-12-16T14:30:00+00:00,2006-12-16,06/07,2006,L1,Bundesliga,17. Matchday,27,Bayern Munich,A,1.FSV Mainz 05,39,4-0,0-4,regularly_terminated,,True,68,1,1,0,0,0,,,4,0,90,1,,senior
+66406,2006-12-20T20:30:00+00:00,2006-12-20,06/07,2006,DFB,DFB-Pokal,Round of 16,27,Bayern Munich,A,Alemannia Aachen,8,2-4,4-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,4,90,1,,senior
+53645,2007-01-26T19:30:00+00:00,2007-01-26,06/07,2006,L1,Bundesliga,18. Matchday,27,Bayern Munich,A,Borussia Dortmund,16,2-3,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,1,,senior
+53660,2007-01-30T19:00:00+00:00,,06/07,2006,L1,Bundesliga,19,27,Bayern Munich,H,VfL Bochum,80,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+53663,2007-02-02T19:30:00+00:00,,06/07,2006,L1,Bundesliga,20,27,Bayern Munich,A,1.FC Nuremberg,4,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+53676,2007-02-11T16:00:00+00:00,2007-02-11,06/07,2006,L1,Bundesliga,21. Matchday,27,Bayern Munich,H,Arminia Bielefeld,10,1-0,1-0,regularly_terminated,,True,61,1,0,0,0,0,,,1,0,90,1,,senior
+53681,2007-02-17T14:30:00+00:00,,06/07,2006,L1,Bundesliga,22,27,Bayern Munich,A,Alemannia Aachen,8,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+66500,2007-02-20T20:45:00+00:00,2007-02-20,06/07,2006,CL,UEFA Champions League,Last 16 1st Leg,27,Bayern Munich,A,Real Madrid,418,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,,senior
+53697,2007-02-24T14:30:00+00:00,,06/07,2006,L1,Bundesliga,23,27,Bayern Munich,H,VfL Wolfsburg,82,2-1,2-1,regularly_terminated,,False,17,0,0,0,0,0,,,0,1,90,0,,senior
+53699,2007-03-03T14:30:00+00:00,2007-03-03,06/07,2006,L1,Bundesliga,24. Matchday,27,Bayern Munich,A,Hertha BSC,44,3-2,2-3,regularly_terminated,,True,73,1,0,0,0,0,,,3,1,90,1,,senior
+67337,2007-03-07T20:45:00+00:00,2007-03-07,06/07,2006,CL,UEFA Champions League,Last 16 2nd Leg,27,Bayern Munich,H,Real Madrid,418,2-1,2-1,regularly_terminated,,True,69,1,0,0,0,0,,,2,0,90,1,,senior
+53708,2007-03-11T16:00:00+00:00,,06/07,2006,L1,Bundesliga,25,27,Bayern Munich,H,SV Werder Bremen,86,1-1,1-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,0,,senior
+53717,2007-03-17T14:30:00+00:00,,06/07,2006,L1,Bundesliga,26,27,Bayern Munich,A,Eintracht Frankfurt,24,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+53727,2007-03-31T13:30:00+00:00,2007-03-31,06/07,2006,L1,Bundesliga,27. Matchday,27,Bayern Munich,H,FC Schalke 04,33,2-0,2-0,regularly_terminated,,True,71,1,0,0,0,0,,,1,0,90,1,,senior
+67385,2007-04-03T18:45:00+00:00,2007-04-03,06/07,2006,CL,UEFA Champions League,Quarter-Finals 1st Leg,27,Bayern Munich,A,AC Milan,5,2-2,2-2,regularly_terminated,,True,86,0,0,0,0,0,,,1,2,90,1,,senior
+53735,2007-04-07T13:30:00+00:00,,06/07,2006,L1,Bundesliga,28,27,Bayern Munich,A,Hannover 96,42,2-1,1-2,regularly_terminated,,True,62,0,0,0,0,0,,,1,1,90,0,,senior
+67389,2007-04-11T18:45:00+00:00,2007-04-11,06/07,2006,CL,UEFA Champions League,Quarter-Finals 2nd Leg,27,Bayern Munich,H,AC Milan,5,0-2,0-2,regularly_terminated,,True,61,0,0,0,0,0,,,0,2,90,1,,senior
+53747,2007-04-15T15:00:00+00:00,2007-04-15,06/07,2006,L1,Bundesliga,29. Matchday,27,Bayern Munich,H,Bayer 04 Leverkusen,15,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 300}",,2,1,90,1,,senior
+53753,2007-04-21T13:30:00+00:00,,06/07,2006,L1,Bundesliga,30,27,Bayern Munich,A,VfB Stuttgart,79,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+53763,2007-04-28T13:30:00+00:00,,06/07,2006,L1,Bundesliga,31,27,Bayern Munich,H,Hamburger SV,41,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+53771,2007-05-05T13:30:00+00:00,2007-05-05,06/07,2006,L1,Bundesliga,32. Matchday,27,Bayern Munich,A,Borussia Mönchengladbach,18,1-1,1-1,regularly_terminated,,True,74,1,0,0,0,0,,,1,1,90,1,,senior
+53780,2007-05-12T13:30:00+00:00,2007-05-12,06/07,2006,L1,Bundesliga,33. Matchday,27,Bayern Munich,A,FC Energie Cottbus,25,3-0,0-3,regularly_terminated,,True,65,1,0,1,0,0,,,3,0,90,1,,senior
+53793,2007-05-19T13:30:00+00:00,2007-05-19,06/07,2006,L1,Bundesliga,34. Matchday,27,Bayern Munich,H,1.FSV Mainz 05,39,5-2,5-2,regularly_terminated,,True,90,0,2,0,0,0,,,5,2,90,1,,senior
+70979,2007-08-19T12:30:00+00:00,2007-08-19,07/08,2007,NL1,Eredivisie,1. Matchday,234,Feyenoord,A,FC Utrecht,200,3-0,0-3,regularly_terminated,,True,90,1,2,0,0,0,,,3,0,90,1,,senior
+70985,2007-08-26T12:30:00+00:00,2007-08-26,07/08,2007,NL1,Eredivisie,2. Matchday,234,Feyenoord,H,NAC Breda,132,5-0,5-0,regularly_terminated,,True,90,1,1,1,0,0,,,5,0,90,1,,senior
+70990,2007-09-01T18:00:00+00:00,2007-09-01,07/08,2007,NL1,Eredivisie,3. Matchday,234,Feyenoord,H,Willem II Tilburg,403,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+71004,2007-09-16T10:30:00+00:00,2007-09-16,07/08,2007,NL1,Eredivisie,4. Matchday,234,Feyenoord,A,Roda JC Kerkrade,192,3-1,1-3,regularly_terminated,,True,90,1,0,1,0,0,,,3,1,90,1,,senior
+71014,2007-09-23T12:30:00+00:00,,07/08,2007,NL1,Eredivisie,5,234,Feyenoord,A,PSV Eindhoven,383,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,,senior
+1123378,2007-09-26T18:45:00+00:00,2007-09-26,07/08,2007,NLP,KNVB Beker,Second Round,234,Feyenoord,H,FC Utrecht,200,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,,senior
+71016,2007-09-29T18:00:00+00:00,2007-09-29,07/08,2007,NL1,Eredivisie,6. Matchday,234,Feyenoord,H,SC Heerenveen,306,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+71033,2007-10-07T10:30:00+00:00,2007-10-07,07/08,2007,NL1,Eredivisie,7. Matchday,234,Feyenoord,A,Vitesse Arnhem,499,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+71036,2007-10-20T18:00:00+00:00,2007-10-20,07/08,2007,NL1,Eredivisie,8. Matchday,234,Feyenoord,H,SBV Excelsior,798,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+71046,2007-10-27T18:00:00+00:00,,07/08,2007,NL1,Eredivisie,9,234,Feyenoord,A,FC Twente Enschede,317,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1152367,2007-11-01T19:45:00+00:00,2007-11-01,07/08,2007,NLP,KNVB Beker,Third Round,234,Feyenoord,H,FC Groningen,202,3-1,3-1,regularly_terminated,,True,90,3,0,1,0,0,,,3,1,90,1,,senior
+71057,2007-11-04T14:30:00+00:00,2007-11-04,07/08,2007,NL1,Eredivisie,10. Matchday,234,Feyenoord,H,De Graafschap Doetinchem,642,2-0,2-0,regularly_terminated,,True,84,1,0,1,0,0,,,2,0,90,1,,senior
+71066,2007-11-11T12:30:00+00:00,2007-11-11,07/08,2007,NL1,Eredivisie,11. Matchday,234,Feyenoord,H,Ajax Amsterdam,610,2-2,2-2,regularly_terminated,,True,50,0,1,0,0,0,,,1,0,90,1,,senior
+71076,2007-11-25T14:30:00+00:00,2007-11-25,07/08,2007,NL1,Eredivisie,12. Matchday,234,Feyenoord,A,FC Groningen,202,2-3,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,1,,senior
+71085,2007-12-02T14:30:00+00:00,2007-12-02,07/08,2007,NL1,Eredivisie,13. Matchday,234,Feyenoord,H,Heracles Almelo,1304,6-0,6-0,regularly_terminated,,True,90,2,1,0,0,0,,,6,0,90,1,,senior
+71096,2007-12-09T12:30:00+00:00,,07/08,2007,NL1,Eredivisie,14,234,Feyenoord,A,VVV-Venlo,1426,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+71113,2007-12-23T11:30:00+00:00,,07/08,2007,NL1,Eredivisie,16,234,Feyenoord,A,NEC Nijmegen,467,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+71116,2007-12-26T11:30:00+00:00,2007-12-26,07/08,2007,NL1,Eredivisie,17. Matchday,234,Feyenoord,H,Sparta Rotterdam,468,2-0,2-0,regularly_terminated,,True,90,2,0,0,0,0,,,2,0,90,1,,senior
+71127,2007-12-30T13:30:00+00:00,,07/08,2007,NL1,Eredivisie,18,234,Feyenoord,A,SC Heerenveen,306,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+71140,2008-01-12T19:00:00+00:00,,07/08,2007,NL1,Eredivisie,19,234,Feyenoord,H,PSV Eindhoven,383,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1152372,2008-01-15T19:45:00+00:00,2008-01-15,07/08,2007,NLP,KNVB Beker,Round of 16,234,Feyenoord,A,SV Deurne,12700,4-0,0-4,regularly_terminated,,True,66,2,0,0,0,0,,,3,0,90,1,,senior
+71142,2008-01-18T19:30:00+00:00,,07/08,2007,NL1,Eredivisie,20,234,Feyenoord,A,SBV Excelsior,798,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+71159,2008-01-24T19:00:00+00:00,2008-01-24,07/08,2007,NL1,Eredivisie,21. Matchday,234,Feyenoord,H,FC Twente Enschede,317,3-1,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+71165,2008-01-27T13:30:00+00:00,,07/08,2007,NL1,Eredivisie,22,234,Feyenoord,H,FC Groningen,202,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+71099,2008-01-30T19:45:00+00:00,,07/08,2007,NL1,Eredivisie,15,234,Feyenoord,H,AZ Alkmaar,1090,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+71174,2008-02-03T11:30:00+00:00,,07/08,2007,NL1,Eredivisie,23,234,Feyenoord,A,Ajax Amsterdam,610,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+71179,2008-02-09T19:00:00+00:00,2008-02-09,07/08,2007,NL1,Eredivisie,24. Matchday,234,Feyenoord,A,De Graafschap Doetinchem,642,3-1,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+71193,2008-02-17T13:30:00+00:00,,07/08,2007,NL1,Eredivisie,25,234,Feyenoord,H,Vitesse Arnhem,499,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+71199,2008-02-23T19:00:00+00:00,,07/08,2007,NL1,Eredivisie,26,234,Feyenoord,A,Heracles Almelo,1304,3-3,3-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,3,90,0,,senior
+1152380,2008-02-28T19:45:00+00:00,2008-02-28,07/08,2007,NLP,KNVB Beker,Quarter-Finals,234,Feyenoord,H,FC Zwolle,1269,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+71211,2008-03-02T13:30:00+00:00,,07/08,2007,NL1,Eredivisie,27,234,Feyenoord,H,NEC Nijmegen,467,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+71219,2008-03-12T19:00:00+00:00,,07/08,2007,NL1,Eredivisie,28,234,Feyenoord,A,AZ Alkmaar,1090,1-0,0-1,regularly_terminated,,True,45,0,0,0,0,0,,,1,0,90,0,,senior
+1152383,2008-04-27T16:00:00+00:00,2008-04-27,07/08,2007,NLP,KNVB Beker,Final,234,Feyenoord,H,Roda JC Kerkrade,192,2-0,2-0,regularly_terminated,,False,23,0,0,0,0,0,,,0,0,90,1,,senior
+923788,2008-09-18T17:00:00+00:00,2008-09-18,08/09,2008,UEFA,UEFA-Cup (- 2009),First Round 1st leg,234,Feyenoord,H,Kalmar FF,3654,0-1,0-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,1,90,1,,senior
+922050,2008-09-21T10:30:00+00:00,,08/09,2008,NL1,Eredivisie,3,234,Feyenoord,H,Ajax Amsterdam,610,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+925689,2008-09-24T18:45:00+00:00,2008-09-24,08/09,2008,NLP,KNVB Beker,Second Round,234,Feyenoord,H,TOP Oss,1228,3-0,3-0,penalty_shootout,pens,True,120,1,0,0,0,0,,,3,0,120,1,,senior
+922059,2008-09-28T12:30:00+00:00,,08/09,2008,NL1,Eredivisie,4,234,Feyenoord,A,FC Groningen,202,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+926446,2008-10-02T16:30:00+00:00,2008-10-02,08/09,2008,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,234,Feyenoord,A,Kalmar FF,3654,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+922069,2008-10-05T12:30:00+00:00,,08/09,2008,NL1,Eredivisie,5,234,Feyenoord,H,NEC Nijmegen,467,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+926772,2008-10-23T18:45:00+00:00,2008-10-23,08/09,2008,UEFA,UEFA-Cup (- 2009),Group H,234,Feyenoord,A,AS Nancy-Lorraine,1159,0-3,3-0,regularly_terminated,,False,20,0,0,0,0,0,,,0,1,90,1,,senior
+922086,2008-10-26T16:30:00+00:00,2008-10-26,08/09,2008,NL1,Eredivisie,7. Matchday,234,Feyenoord,H,SC Heerenveen,306,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+922097,2008-10-29T20:00:00+00:00,,08/09,2008,NL1,Eredivisie,8,234,Feyenoord,A,Sparta Rotterdam,468,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+922104,2008-11-02T12:30:00+00:00,2008-11-02,08/09,2008,NL1,Eredivisie,9. Matchday,234,Feyenoord,A,Roda JC Kerkrade,192,4-0,0-4,regularly_terminated,,True,90,1,1,0,0,0,,,4,0,90,1,,senior
+927298,2008-11-06T18:30:00+00:00,2008-11-06,08/09,2008,UEFA,UEFA-Cup (- 2009),Group H,234,Feyenoord,H,CSKA Moscow,2410,1-3,1-3,regularly_terminated,,True,90,0,1,0,0,0,,,1,3,90,1,,senior
+922114,2008-11-09T14:30:00+00:00,2008-11-09,08/09,2008,NL1,Eredivisie,10. Matchday,234,Feyenoord,H,FC Utrecht,200,5-2,5-2,regularly_terminated,,True,90,1,1,0,0,0,,,5,2,90,1,,senior
+926063,2008-11-13T19:45:00+00:00,2008-11-13,08/09,2008,NLP,KNVB Beker,Third Round,234,Feyenoord,A,HHC Hardenberg,11312,5-1,1-5,regularly_terminated,,True,90,2,1,0,0,0,,,5,1,90,1,,senior
+922123,2008-11-16T14:30:00+00:00,2008-11-16,08/09,2008,NL1,Eredivisie,11. Matchday,234,Feyenoord,A,FC Twente Enschede,317,1-1,1-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,1,90,1,,senior
+922131,2008-11-23T11:30:00+00:00,2008-11-23,08/09,2008,NL1,Eredivisie,12. Matchday,234,Feyenoord,H,ADO Den Haag,1268,3-1,3-1,regularly_terminated,,True,75,1,1,0,0,0,,,3,1,90,1,,senior
+927315,2008-11-27T20:00:00+00:00,2008-11-27,08/09,2008,UEFA,UEFA-Cup (- 2009),Group H,234,Feyenoord,A,Deportivo de La Coruña,897,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+922140,2008-11-30T11:30:00+00:00,2008-11-30,08/09,2008,NL1,Eredivisie,13. Matchday,234,Feyenoord,A,Vitesse Arnhem,499,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+922152,2008-12-07T13:30:00+00:00,,08/09,2008,NL1,Eredivisie,14,234,Feyenoord,H,De Graafschap Doetinchem,642,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+922157,2008-12-13T19:45:00+00:00,,08/09,2008,NL1,Eredivisie,15,234,Feyenoord,H,AZ Alkmaar,1090,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+927347,2008-12-17T19:45:00+00:00,2008-12-17,08/09,2008,UEFA,UEFA-Cup (- 2009),Group H,234,Feyenoord,H,Lech Poznań,238,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+922170,2008-12-21T13:30:00+00:00,,08/09,2008,NL1,Eredivisie,16,234,Feyenoord,A,PSV Eindhoven,383,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+922171,2008-12-26T19:30:00+00:00,,08/09,2008,NL1,Eredivisie,17,234,Feyenoord,H,NAC Breda,132,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,,senior
+922180,2009-01-16T19:45:00+00:00,2009-01-16,08/09,2008,NL1,Eredivisie,18. Matchday,234,Feyenoord,A,SC Heerenveen,306,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+930116,2009-01-20T19:45:00+00:00,2009-01-20,08/09,2008,NLP,KNVB Beker,Round of 16,234,Feyenoord,H,SC Heerenveen,306,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+922193,2009-01-24T19:45:00+00:00,,08/09,2008,NL1,Eredivisie,19,234,Feyenoord,H,Willem II Tilburg,403,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+922206,2009-02-01T13:30:00+00:00,,08/09,2008,NL1,Eredivisie,20,234,Feyenoord,A,NEC Nijmegen,467,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+922213,2009-02-04T19:00:00+00:00,,08/09,2008,NL1,Eredivisie,21,234,Feyenoord,H,Sparta Rotterdam,468,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+922222,2009-02-08T13:30:00+00:00,,08/09,2008,NL1,Eredivisie,22,234,Feyenoord,H,FC Groningen,202,0-0,0-0,regularly_terminated,,True,77,0,0,0,0,0,,,0,0,90,0,,senior
+922230,2009-02-15T11:30:00+00:00,,08/09,2008,NL1,Eredivisie,23,234,Feyenoord,A,Ajax Amsterdam,610,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+922240,2009-02-22T13:30:00+00:00,,08/09,2008,NL1,Eredivisie,24,234,Feyenoord,A,De Graafschap Doetinchem,642,2-0,0-2,regularly_terminated,,True,82,0,0,0,0,0,,,1,0,90,0,,senior
+922249,2009-03-01T13:30:00+00:00,2009-03-01,08/09,2008,NL1,Eredivisie,25. Matchday,234,Feyenoord,H,Vitesse Arnhem,499,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+922259,2009-03-08T13:30:00+00:00,,08/09,2008,NL1,Eredivisie,26,234,Feyenoord,A,NAC Breda,132,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+922266,2009-03-15T11:30:00+00:00,,08/09,2008,NL1,Eredivisie,27,234,Feyenoord,H,PSV Eindhoven,383,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+922274,2009-03-22T13:30:00+00:00,,08/09,2008,NL1,Eredivisie,28,234,Feyenoord,A,AZ Alkmaar,1090,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+922287,2009-04-05T12:30:00+00:00,2009-04-05,08/09,2008,NL1,Eredivisie,29. Matchday,234,Feyenoord,A,FC Volendam,724,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+922293,2009-04-12T12:30:00+00:00,2009-04-12,08/09,2008,NL1,Eredivisie,30. Matchday,234,Feyenoord,H,Heracles Almelo,1304,5-1,5-1,regularly_terminated,,True,90,3,1,1,0,0,,,5,1,90,1,,senior
+922301,2009-04-18T18:45:00+00:00,2009-04-18,08/09,2008,NL1,Eredivisie,31. Matchday,234,Feyenoord,H,FC Twente Enschede,317,1-0,1-0,regularly_terminated,,True,90,1,0,1,0,0,,,1,0,90,1,,senior
+922311,2009-04-26T10:30:00+00:00,2009-04-26,08/09,2008,NL1,Eredivisie,32. Matchday,234,Feyenoord,A,ADO Den Haag,1268,3-2,2-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,,senior
+922321,2009-05-03T12:30:00+00:00,,08/09,2008,NL1,Eredivisie,33,234,Feyenoord,A,FC Utrecht,200,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+922332,2009-05-10T12:30:00+00:00,2009-05-10,08/09,2008,NL1,Eredivisie,34. Matchday,234,Feyenoord,H,Roda JC Kerkrade,192,2-3,2-3,regularly_terminated,,True,90,2,0,1,0,0,,,2,3,90,1,,senior
+946706,2009-05-16T17:30:00+00:00,2009-05-16,08/09,2008,PONL,Play-Offs Conference League,1. Matchday,234,Feyenoord,A,NAC Breda,132,2-3,3-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,3,90,1,,senior
+946709,2009-05-21T12:30:00+00:00,2009-05-21,08/09,2008,PONL,Play-Offs Conference League,2. Matchday,234,Feyenoord,H,NAC Breda,132,0-4,0-4,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,1,,senior
+957476,2009-08-02T12:30:00+00:00,,09/10,2009,NL1,Eredivisie,1,234,Feyenoord,H,NEC Nijmegen,467,2-0,2-0,regularly_terminated,,True,45,0,0,0,0,0,,,1,0,90,0,,senior
+957483,2009-08-09T10:30:00+00:00,,09/10,2009,NL1,Eredivisie,2,234,Feyenoord,A,Vitesse Arnhem,499,0-0,0-0,regularly_terminated,,True,60,0,0,0,0,0,,,0,0,90,0,,senior
+957514,2009-08-23T14:30:00+00:00,,09/10,2009,NL1,Eredivisie,4,234,Feyenoord,H,Roda JC Kerkrade,192,4-0,4-0,regularly_terminated,,False,15,0,0,0,0,0,,,1,0,90,0,,senior
+957521,2009-08-30T12:30:00+00:00,2009-08-30,09/10,2009,NL1,Eredivisie,5. Matchday,234,Feyenoord,H,FC Twente Enschede,317,1-1,1-1,regularly_terminated,,False,14,1,0,1,0,0,,,1,0,90,1,,senior
+958236,2009-09-20T12:30:00+00:00,,09/10,2009,NL1,Eredivisie,7,234,Feyenoord,H,PSV Eindhoven,383,1-3,1-3,regularly_terminated,,False,29,0,0,0,0,0,,,0,0,90,0,,senior
+972588,2009-09-24T15:00:00+00:00,2009-09-24,09/10,2009,NLP,KNVB Beker,Second Round,234,Feyenoord,A,VV Harkemase Boys,7408,5-0,0-5,regularly_terminated,,True,90,2,0,0,0,0,,,5,0,90,1,,senior
+960448,2009-10-24T17:45:00+00:00,,09/10,2009,NL1,Eredivisie,11,234,Feyenoord,H,VVV-Venlo,1426,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+974343,2009-10-27T19:45:00+00:00,2009-10-27,09/10,2009,NLP,KNVB Beker,Third Round,234,Feyenoord,H,FC Den Bosch,404,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+960477,2009-11-22T11:30:00+00:00,,09/10,2009,NL1,Eredivisie,14,234,Feyenoord,H,FC Utrecht,200,0-0,0-0,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+960487,2009-11-29T11:30:00+00:00,,09/10,2009,NL1,Eredivisie,15,234,Feyenoord,A,ADO Den Haag,1268,2-0,0-2,regularly_terminated,,True,77,0,0,0,0,0,,,1,0,90,0,,senior
+960632,2009-12-06T13:30:00+00:00,2009-12-06,09/10,2009,NL1,Eredivisie,16. Matchday,234,Feyenoord,H,FC Groningen,202,3-1,3-1,regularly_terminated,,False,45,1,0,0,0,0,,,3,0,90,1,,senior
+960639,2009-12-12T18:45:00+00:00,,09/10,2009,NL1,Eredivisie,17,234,Feyenoord,A,SC Heerenveen,306,2-0,0-2,regularly_terminated,,False,23,0,0,0,0,0,,,2,0,90,0,,senior
+960646,2009-12-19T18:45:00+00:00,2009-12-19,09/10,2009,NL1,Eredivisie,18. Matchday,234,Feyenoord,H,Willem II Tilburg,403,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+960668,2010-01-31T11:30:00+00:00,,09/10,2009,NL1,Eredivisie,20,234,Feyenoord,H,Ajax Amsterdam,610,1-1,1-1,regularly_terminated,,False,34,0,0,0,0,0,,,1,0,90,0,,senior
+960680,2010-02-04T19:00:00+00:00,2010-02-04,09/10,2009,NL1,Eredivisie,21. Matchday,234,Feyenoord,A,RKC Waalwijk,235,1-0,0-1,regularly_terminated,,True,69,0,1,0,0,0,,,1,0,90,1,,senior
+960688,2010-02-07T13:30:00+00:00,,09/10,2009,NL1,Eredivisie,22,234,Feyenoord,H,AZ Alkmaar,1090,1-2,1-2,regularly_terminated,,False,2,0,0,0,0,0,,,0,0,90,0,,senior
+960704,2010-02-21T11:30:00+00:00,,09/10,2009,NL1,Eredivisie,24,234,Feyenoord,H,ADO Den Haag,1268,2-2,2-2,regularly_terminated,,False,45,0,0,0,0,0,,,1,1,90,0,,senior
+960714,2010-02-28T13:30:00+00:00,,09/10,2009,NL1,Eredivisie,25,234,Feyenoord,A,FC Groningen,202,3-2,2-3,regularly_terminated,,True,65,0,0,0,0,0,,,1,0,90,0,,senior
+960724,2010-03-07T11:30:00+00:00,2010-03-07,09/10,2009,NL1,Eredivisie,26. Matchday,234,Feyenoord,A,Roda JC Kerkrade,192,4-2,2-4,regularly_terminated,,False,9,1,0,0,0,0,,,1,1,90,1,,senior
+960731,2010-03-14T13:30:00+00:00,,09/10,2009,NL1,Eredivisie,27,234,Feyenoord,H,Heracles Almelo,1304,1-1,1-1,regularly_terminated,,False,23,0,0,0,0,0,,,1,1,90,0,,senior
+995195,2010-03-24T19:45:00+00:00,2010-03-24,09/10,2009,NLP,KNVB Beker,Semi-Finals,234,Feyenoord,H,FC Twente Enschede,317,2-1,2-1,regularly_terminated,,False,45,1,0,0,0,0,,,2,0,90,1,,senior
+960749,2010-03-28T10:30:00+00:00,,09/10,2009,NL1,Eredivisie,29,234,Feyenoord,A,NEC Nijmegen,467,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+960738,2010-03-31T18:45:00+00:00,2010-03-31,09/10,2009,NL1,Eredivisie,28. Matchday,234,Feyenoord,H,Vitesse Arnhem,499,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+960758,2010-04-04T10:30:00+00:00,,09/10,2009,NL1,Eredivisie,30,234,Feyenoord,H,NAC Breda,132,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+960777,2010-04-14T18:00:00+00:00,,09/10,2009,NL1,Eredivisie,32,234,Feyenoord,H,Sparta Rotterdam,468,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,3,0,90,0,,senior
+960781,2010-04-18T12:30:00+00:00,,09/10,2009,NL1,Eredivisie,33,234,Feyenoord,A,FC Twente Enschede,317,0-2,2-0,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+960793,2010-05-02T12:30:00+00:00,2010-05-02,09/10,2009,NL1,Eredivisie,34. Matchday,234,Feyenoord,H,SC Heerenveen,306,6-2,6-2,regularly_terminated,,True,77,3,1,0,0,0,,,5,2,90,1,,senior
+1008054,2010-05-06T16:00:00+00:00,2010-05-06,09/10,2009,NLP,KNVB Beker,Final 2nd Leg,234,Feyenoord,H,Ajax Amsterdam,610,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,1,,senior

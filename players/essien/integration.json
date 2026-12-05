@@ -1,0 +1,161 @@
+{
+ "preset": "essien",
+ "name": "마이클 에시앙",
+ "prefix": "ESS",
+ "clubs": [
+  {
+   "key": "basess",
+   "name": "바스티아",
+   "short": "바스티아",
+   "years": "2000~2003",
+   "until": "2003-07-01"
+  },
+  {
+   "key": "lyoess",
+   "name": "리옹",
+   "short": "리옹",
+   "years": "2003~2005",
+   "until": "2005-08-19"
+  },
+  {
+   "key": "cheess",
+   "name": "첼시",
+   "short": "첼시",
+   "years": "2005~2012",
+   "until": "2012-08-31"
+  },
+  {
+   "key": "rmaess",
+   "name": "레알 마드리드 (임대)",
+   "short": "레알 마드리드",
+   "years": "2012~2013",
+   "until": "2013-07-01"
+  },
+  {
+   "key": "cheess",
+   "name": "첼시",
+   "short": "첼시",
+   "years": "2013~2014",
+   "until": "2014-01-27"
+  },
+  {
+   "key": "miless",
+   "name": "AC 밀란",
+   "short": "밀란",
+   "years": "2014~2015",
+   "until": "2015-07-01"
+  },
+  {
+   "key": "panaess",
+   "name": "파나티나이코스",
+   "short": "파나티나이코스",
+   "years": "2015~2016",
+   "until": "2017-03-13"
+  },
+  {
+   "key": "perbess",
+   "name": "페르시브 반둥",
+   "short": "페르시브",
+   "years": "2017",
+   "until": "2019-03-16"
+  },
+  {
+   "key": "sabess",
+   "name": "서바일",
+   "short": "서바일",
+   "years": "2019~2020",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "perbess"
+  ],
+  "jul10": [
+   "basess",
+   "lyoess",
+   "sabess"
+  ],
+  "jul1": []
+ },
+ "pos": "DM",
+ "flag": "GH",
+ "retired": true,
+ "hon": {
+  "t": {
+   "UCL": [
+    "11/12 첼시"
+   ],
+   "LG": [
+    "09/10 첼시",
+    "05/06 첼시",
+    "04/05 리옹",
+    "03/04 리옹"
+   ],
+   "DC": [
+    "2012 첼시",
+    "2010 첼시",
+    "2009 첼시",
+    "2007 첼시"
+   ],
+   "LC": [
+    "2007 첼시"
+   ],
+   "SC": [
+    "09/10 첼시",
+    "04/05 리옹",
+    "03/04 리옹"
+   ]
+  },
+  "o": [],
+  "a": {
+   "FOY": [
+    "2007 가나"
+   ],
+   "POY": [
+    "04/05 리그1 · UNFP(선수협회)"
+   ],
+   "XI": [
+    "04/05 리그1 · UNFP(선수협회)",
+    "02/03 리그1 · UNFP(선수협회)"
+   ]
+  }
+ },
+ "colors": {
+  "basess": [
+   "#0000FF",
+   "#FFFFFF"
+  ],
+  "lyoess": [
+   "#FFFFFF",
+   "#CA0000",
+   "#1112AB"
+  ],
+  "cheess": [
+   "#034694",
+   "#FFFFFF",
+   "#DBA111"
+  ],
+  "rmaess": [
+   "#FFFFFF",
+   "#FEBE10",
+   "#00529F"
+  ],
+  "miless": [
+   "#C90C0F",
+   "#000000"
+  ],
+  "panaess": [
+   "#007A33",
+   "#FFFFFF"
+  ],
+  "perbess": [
+   "#0000CD",
+   "#FFFFFF"
+  ],
+  "sabess": [
+   "#77BBFF",
+   "#FFFFFF"
+  ]
+ }
+}
