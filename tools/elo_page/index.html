@@ -28,7 +28,25 @@ header p{margin:6px 0 0;max-width:62ch;opacity:.92;font-size:15px}
 .kpis b{font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1}
 .kpis span{font-size:13px;opacity:.9}
 .bar{display:grid;grid-template-columns:2fr repeat(3,minmax(0,1fr)) minmax(0,1.2fr) auto;gap:10px;align-items:end;margin:0 0 18px}
-label{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600}
+label,.lab{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600}
+.lgb{width:100%;text-align:left;font-weight:600;padding:8px 58px 8px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;background:var(--bg)}
+.lgb::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
+.lgb:hover{color:var(--ink)}
+.lgp{position:absolute;left:0;top:calc(100% + 4px);z-index:8;width:min(380px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:8px;font-weight:400;color:var(--ink)}
+.lgp input{margin-bottom:6px}
+.lgtools{display:flex;gap:6px;margin-bottom:6px}.lgtools button{font-size:13px;padding:4px 10px}
+.lgp details{border-top:1px solid var(--line)}
+.lgp summary{cursor:pointer;padding:8px 4px;font-weight:700;font-size:15px;list-style:none;display:flex;gap:8px;align-items:center}
+.lgp summary::-webkit-details-marker{display:none}
+.lgp summary::after{content:"▸";color:var(--mute);transition:transform .15s}
+.lgp details[open] summary::after{transform:rotate(90deg)}
+.lgp summary small{color:var(--mute);font-weight:400;margin-left:auto;font-size:13px}
+.lgo{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;border:none;border-radius:6px;padding:6px 8px;font-size:15px;background:none}
+.lgo small{color:var(--mute);font-weight:400}
+.lgo:hover,.lgo:focus-visible{background:var(--soft)}
+.lgo[aria-selected=true]{background:color-mix(in srgb,var(--acc) 18%,transparent)}
+.lgo.t1{font-weight:700}.lgo.c-eu{color:var(--c-eu)}.lgo.c-sa{color:var(--c-sa)}.lgo.c-na{color:var(--c-na)}.lgo.c-as{color:var(--c-as)}.lgo.c-af{color:var(--c-af)}.lgo.c-oc{color:var(--c-oc)}
+.lgp .none{color:var(--mute);padding:8px;font-size:14px}
 input,select,button{font:inherit;font-size:16px;color:var(--ink)}
 input,select{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%}
 input:focus-visible,select:focus-visible,button:focus-visible,.lk:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
@@ -137,13 +155,14 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
   <div id="app" hidden>
     <form class="bar" id="f" autocomplete="off">
       <label class="q sw">팀 검색<input id="q" type="search" placeholder="예: Real Madrid, Inter, 전북은 Jeonbuk" aria-autocomplete="list" aria-controls="sug"><ul class="sug" id="sug" role="listbox" hidden></ul></label>
-      <label>리그<span class="sel"><select id="lg"></select><button type="button" class="clr" data-c="lg" aria-label="리그 선택 해제" hidden>×</button></span></label>
+      <div class="lab">리그<span class="sel lgw"><select id="lg" hidden tabindex="-1" aria-hidden="true"></select><button type="button" id="lgb" class="lgb" aria-haspopup="true" aria-expanded="false" aria-controls="lgp">전체 리그</button><button type="button" class="clr" data-c="lg" aria-label="리그 선택 해제" hidden>×</button>
+        <div id="lgp" class="lgp" hidden><input id="lgq" type="search" placeholder="리그·나라 검색 (예: 잉글랜드, K리그)" aria-label="리그 검색"><div class="lgtools"><button type="button" data-all="1">모두 펼치기</button><button type="button" data-all="0">모두 접기</button></div><div id="lgl"></div></div></span></div>
       <label>시즌<span class="sel"><select id="ss"></select><button type="button" class="clr" data-c="ss" aria-label="시즌 선택 해제" hidden>×</button></span></label>
       <label>선수(상대한 팀)<span class="sel"><select id="pl"></select><button type="button" class="clr" data-c="pl" aria-label="선수 선택 해제" hidden>×</button></span></label>
       <label>Elo 범위<div class="rng"><input id="mn" type="number" inputmode="numeric" placeholder="최소" step="10"><span>–</span><input id="mx" type="number" inputmode="numeric" placeholder="최대" step="10"></div></label>
       <button type="button" id="rs">초기화</button>
     </form>
-    <div class="cleg" aria-label="1부 리그 색"><span>리그 목록의 굵은 글자 = 1부 리그, 색 = 대륙:</span><b style="color:var(--c-eu)">유럽</b><b style="color:var(--c-sa)">남미</b><b style="color:var(--c-as)">아시아</b><b style="color:var(--c-af)">아프리카</b><b style="color:var(--c-na)">북중미</b><b style="color:var(--c-oc)">오세아니아</b></div>
+    <div class="cleg" aria-label="1부 리그 색"><span>리그 목록의 굵은 글자 = 1부 리그, 색 = 대륙:</span><b style="color:var(--c-eu)">유럽</b><b style="color:var(--c-sa)">남미</b><b style="color:var(--c-na)">북중미</b><b style="color:var(--c-as)">아시아</b><b style="color:var(--c-af)">아프리카</b><b style="color:var(--c-oc)">오세아니아</b></div>
     <section class="pick" id="pick" aria-labelledby="pkt" hidden>
       <div class="pkh"><h2 id="pkt"></h2><div class="pkb" id="pkb"></div></div>
       <div class="chips" id="pkc" role="list"></div>
@@ -209,6 +228,8 @@ function init(d){
   $('#kT').textContent=byTeam.size.toLocaleString();$('#kR').textContent=R.length.toLocaleString();$('#kL').textContent=L.length;
   const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>a[0].localeCompare(b[0],'ko',{numeric:true}));
   const opt=([n,i,c])=>`<option value="${i}"${/ 1부( |$)/.test(n)?` class="t1 c-${contOf(n)}"`:''}>${esc(n)} (${c})</option>`;
+  const ob=([n,i,c])=>`<button type="button" class="lgo${/ 1부( |$)/.test(n)?` t1 c-${contOf(n)}`:''}" data-v="${i}" data-k="${esc(fold(n))}"><span>${esc(n)}</span><small>${c}</small></button>`;
+  $('#lgl').innerHTML=`<button type="button" class="lgo" data-v="-1" data-k=""><span>전체 리그</span></button>`+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<details data-c="${k}"><summary>${nm}<small>${g.length}개 리그</small></summary>${g.map(ob).join('')}</details>`:''}).join('')+'<div class="none" hidden>일치하는 리그 없음</div>';
   $('#lg').innerHTML='<option value="-1">전체 리그</option>'+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<optgroup label="${nm} (${g.length})">${g.map(opt).join('')}</optgroup>`:''}).join('');
   $('#pl').innerHTML='<option value="-1">전체</option>'+P.map((n,i)=>[n,i]).sort((a,b)=>a[0].localeCompare(b[0],'ko')).map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');
   fillSeasons();
@@ -303,7 +324,7 @@ const CONT={sa:'아르헨티나 브라질 우루과이 칠레 콜롬비아 파�
   as:'한국 일본 중국 사우디 UAE 카타르 이란 이라크 쿠웨이트 요르단 시리아 오만 바레인 우즈베키스탄 타지키스탄 투르크메니스탄 태국 베트남 인도네시아 말레이시아 필리핀 몰디브 부탄 인도 홍콩 호주',
   af:'이집트 모로코 알제리 튀니지 남아프리카공화국 수단 말리 케냐 콩고민주공화국',oc:'뉴질랜드'};
 const CONT_OF={};for(const [k,v] of Object.entries(CONT))for(const c of v.split(' '))CONT_OF[c]=k;
-const CONT_ORDER=[['eu','유럽'],['sa','남미'],['as','아시아'],['af','아프리카'],['na','북중미'],['oc','오세아니아']];
+const CONT_ORDER=[['eu','유럽'],['sa','남미'],['na','북중미'],['as','아시아'],['af','아프리카'],['oc','오세아니아']];
 function contOf(n){return CONT_OF[n.replace(/ [1-9]부.*$/,'')]||'eu'}
 function fillSeasons(){
   const src=st.lg>=0?R.filter(r=>r.l===st.lg):R;
@@ -315,7 +336,8 @@ function filtered(){
   const q=fold(st.q.trim());
   return R.filter(r=>(!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.s===st.ss)&&(st.pl<0||r.ps.includes(st.pl))&&(st.mn==null||r.e>=st.mn)&&(st.mx==null||r.e<=st.mx));
 }
-function syncClr(){$('.clr[data-c="lg"]').hidden=st.lg<0;$('.clr[data-c="ss"]').hidden=!st.ss;$('.clr[data-c="pl"]').hidden=st.pl<0}
+function syncLgb(){const o=$('#lg').selectedOptions[0];$('#lgb').textContent=st.lg>=0&&o?o.text:'전체 리그';document.querySelectorAll('#lgl .lgo').forEach(b=>b.setAttribute('aria-selected',+b.dataset.v===st.lg))}
+function syncClr(){syncLgb();$('.clr[data-c="lg"]').hidden=st.lg<0;$('.clr[data-c="ss"]').hidden=!st.ss;$('.clr[data-c="pl"]').hidden=st.pl<0}
 function rangeHint(){
   const on=st.q.trim()||st.lg>=0||st.ss||st.pl>=0;let lo='최소',hi='최대';
   if(on){const q=fold(st.q.trim());let mn=1e9,mx=-1e9;for(const r of R){if((!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.s===st.ss)&&(st.pl<0||r.ps.includes(st.pl))){if(r.e<mn)mn=r.e;if(r.e>mx)mx=r.e}}if(mx>=mn){lo=String(mn);hi=String(mx)}}
@@ -420,7 +442,19 @@ $('#lg').onchange=e=>{st.lg=+e.target.value;fillSeasons();st.lim=100;autoLS();ap
 $('#ss').onchange=e=>{st.ss=e.target.value;st.lim=100;autoLS();apply();showPick()};
 document.querySelectorAll('.clr').forEach(b=>b.onclick=e=>{e.preventDefault();const c=b.dataset.c;
   if(c==='lg'){st.lg=-1;$('#lg').value='-1';fillSeasons()}else if(c==='ss'){st.ss='';$('#ss').value=''}else{st.pl=-1;$('#pl').value='-1'}
-  st.lim=100;apply();showPick();$('#'+c).focus()});
+  st.lim=100;apply();showPick();(c==='lg'?$('#lgb'):$('#'+c)).focus({preventScroll:true})});
+const lgp=$('#lgp'),lgb=$('#lgb');
+function lgFilter(){const q=fold($('#lgq').value.trim());let any=0;
+  document.querySelectorAll('#lgl details').forEach(d=>{let n=0;d.querySelectorAll('.lgo').forEach(b=>{const ok=!q||b.dataset.k.includes(q);b.hidden=!ok;n+=ok});d.hidden=!n;if(q)d.open=n>0;any+=n});
+  $('#lgl > .lgo').hidden=!!q;$('#lgl .none').hidden=!q||any>0}
+function lgOpen(on){lgp.hidden=!on;lgb.setAttribute('aria-expanded',on);if(on){$('#lgq').value='';lgFilter();document.querySelectorAll('#lgl details').forEach(d=>d.open=st.lg>=0&&contOf(L[st.lg])===d.dataset.c);const cur=$('#lgl .lgo[aria-selected=true]');if(cur&&cur.closest('details'))lgp.scrollTop=cur.getBoundingClientRect().top-lgp.getBoundingClientRect().top+lgp.scrollTop-lgp.clientHeight/3;$('#lgq').focus({preventScroll:true})}}
+lgb.onclick=()=>lgOpen(lgp.hidden);
+$('#lgq').oninput=lgFilter;
+$('#lgq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const b=[...document.querySelectorAll('#lgl details .lgo')].find(x=>!x.hidden&&!x.closest('details').hidden);if(b)b.click()}};
+lgp.addEventListener('click',e=>{const a=e.target.closest('[data-all]');if(a){document.querySelectorAll('#lgl details:not([hidden])').forEach(d=>d.open=a.dataset.all==='1');return}
+  const b=e.target.closest('.lgo');if(!b)return;$('#lg').value=b.dataset.v;$('#lg').dispatchEvent(new Event('change'));lgOpen(false);lgb.focus({preventScroll:true})});
+document.addEventListener('pointerdown',e=>{if(!lgp.hidden&&!e.target.closest('.lgw'))lgOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lgp.hidden){lgOpen(false);lgb.focus({preventScroll:true})}});
 $('#pl').onchange=e=>{st.pl=+e.target.value;st.lim=100;apply()};
 $('#mn').oninput=e=>{st.mn=num(e.target.value);st.lim=100;apply()};
 $('#mx').oninput=e=>{st.mx=num(e.target.value);st.lim=100;apply()};
