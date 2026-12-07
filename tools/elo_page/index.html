@@ -38,6 +38,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,.lk:focus-visible{
 .clr:hover{background:var(--brand);color:var(--on)}
 .clr[hidden]{display:none}
 .rng input::placeholder{color:var(--mute);opacity:1}
+#lg option{font-weight:400}#lg option.t1{font-weight:700}
 .rng{display:flex;gap:6px;align-items:center}.rng span{color:var(--mute)}
 button{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:8px 14px;cursor:pointer}
 button:hover{border-color:var(--brand);color:var(--brand)}
@@ -203,7 +204,7 @@ function init(d){
   byTeam.forEach(a=>a.sort((x,y)=>x.y-y.y));byLS.forEach(a=>a.sort((x,y)=>y.e-x.e));
   $('#kT').textContent=byTeam.size.toLocaleString();$('#kR').textContent=R.length.toLocaleString();$('#kL').textContent=L.length;
   const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>a[0].localeCompare(b[0],'ko',{numeric:true}));
-  $('#lg').innerHTML='<option value="-1">전체 리그</option>'+lc.map(([n,i,c])=>`<option value="${i}">${esc(n)} (${c})</option>`).join('');
+  $('#lg').innerHTML='<option value="-1">전체 리그</option>'+lc.map(([n,i,c])=>`<option value="${i}"${/ 1부( |$)/.test(n)?' class="t1"':''}>${esc(n)} (${c})</option>`).join('');
   $('#pl').innerHTML='<option value="-1">전체</option>'+P.map((n,i)=>[n,i]).sort((a,b)=>a[0].localeCompare(b[0],'ko')).map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');
   fillSeasons();
   const start=byTeam.has('Real Madrid')?'Real Madrid':R[0].t;
