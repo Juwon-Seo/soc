@@ -99,10 +99,40 @@ def lr(cc, y):
     ys = [y2 for (c, y2) in LR if c == cc]
     if not ys: return None
     return LR[(cc, min(ys, key=lambda y2: (abs(y2 - y), -y2)))]
-def target(cc, y):
+def target_mv(cc, y):
     lv0 = OA + OB * OPTA[LG[cc][1]]
     a, ref = lr(cc, y), lr(cc, 2026)
     return lv0 if a is None or ref is None else lv0 + SHRINK * MV_SLOPE * (a - ref)
+# 몸값 자료 이전 시즌 보완(대륙 클럽대회 맞대결, tools/league_cont_coef.py → elo/continental/strength.json)
+#   target(y < 첫 몸값 시즌 y0) = target(y0) + CB × (상대 실력[y] − 상대 실력[y0])
+#   CB(Elo/골) = 몸값 자료가 있는 2007~2016 시즌에서, 같은 연맹 나라들의 (목표 평균 − 연맹 평균)을 (상대 실력 − 연맹 평균)에 회귀(원점 통과)
+_CP = os.path.join(ROOT, 'elo', 'continental', 'strength.json')
+CONT = json.load(open(_CP, encoding='utf-8'))['상대실력'] if os.path.exists(_CP) else {}
+CONT_APPLY = ('BRA', 'ARG', 'MEX', 'USA', 'JPN', 'KOR')   # 주요 리그부터(2026-12-07 사용자 요청)
+CONF3 = {'CONMEBOL': ('BRA', 'ARG', 'URU', 'PAR', 'CHI', 'COL', 'PER', 'ECU', 'VEN', 'BOL'), 'CONCACAF': ('MEX', 'USA', 'HON', 'CAN'),
+         'AFC': ('JPN', 'KOR', 'CHN', 'KSA', 'QAT', 'UAE', 'IRN', 'IRQ', 'UZB', 'AUS', 'IND', 'HKG')}
+def tm_first(cc):
+    ys = [y for (c, y) in LR if c == cc]
+    return min(ys) if ys else None
+def cs(cc, y):
+    s = CONT.get(cc)
+    return None if not s else s[str(min(max(y, 1985), 2016))]
+def cont_slope():
+    num = den = 0.0; npt = 0
+    for k, ccs in CONF3.items():
+        for y in range(2007, 2017):
+            pts = [(cs(c, y), target_mv(c, y)) for c in ccs if c in LG and (c, y) in LR and cs(c, y) is not None]
+            if len(pts) < 3: continue
+            mx = st.mean(p[0] for p in pts); mt = st.mean(p[1] for p in pts)
+            num += sum((x - mx) * (t - mt) for x, t in pts); den += sum((x - mx) ** 2 for x, _ in pts); npt += len(pts)
+    return (num / den if den else 0.0), npt
+CB, CB_N = cont_slope() if CONT else (0.0, 0)
+def target(cc, y):
+    t = target_mv(cc, y)
+    if CONT and cc in CONT_APPLY and cc in CONT:
+        y0 = tm_first(cc)
+        if y0 is not None and y < y0: t += CB * (cs(cc, y) - cs(cc, y0))
+    return t
 X2 = ('브라질 세리에 B', 'J2리그', '아르헨티나 2부', 'USL', 'NASL', '사우디 2부', '카타르 2부')   # v1.219부터 tools/league_second_tier_x.py가 맡음
 def country(lv):
     if lv.startswith(X2): return None
@@ -150,6 +180,7 @@ def shift_for(cc, y):
     ys = [y2 for (c, y2) in SHIFT if c == cc]
     return SHIFT[(cc, min(ys, key=lambda y2: abs(y2 - y)))] if ys else 0
 print(f'Opta → Elo = {OA:.1f} + {OB:.2f} × Opta (유럽 {ON}개 리그, r={OR:.3f})')
+if CONT: print(f'대륙 클럽대회 기울기 CB = {CB:.1f} Elo/골 (나라·시즌 {CB_N}개), 적용 {CONT_APPLY}')
 for cc in LG:
     ys = sorted(y for (c, y) in MEAN if c == cc)
     if ys: print(cc, f'Opta {OPTA[LG[cc][1]]:.1f} → {OA + OB * OPTA[LG[cc][1]]:.0f} |', ' '.join(f'{y}:{target(cc, y):.0f}({SHIFT[(cc, y)]:+d})' for y in ys))
