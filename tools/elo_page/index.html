@@ -369,6 +369,7 @@ ofig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const 
 ofig.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){$('#otip').hidden=true;otI=-1}});
 ofig.addEventListener('click',e=>{const mouse=e.pointerType==='mouse',c=ovNear(e,mouse?14:32);if(!c){$('#otip').hidden=true;otI=-1;return}const i=+c.dataset.i;
   if(mouse||(otI===i&&!$('#otip').hidden))selLS(st.lg,OV[i].s);else ovTip(i)});
+$('#pkc').addEventListener('click',e=>{const b=e.target.closest('.chip[data-t]');if(!b)return;pickTeam(b.dataset.t,st.lg+'|'+st.ss);apply();const g=$('#tn').closest('.card'),r=g.getBoundingClientRect();if(r.top<0||r.top>innerHeight*0.6)g.scrollIntoView({behavior:'smooth',block:'start'})});
 $('#ovl').addEventListener('click',e=>{const b=e.target.closest('[data-ovl]');if(!b)return;const k=b.dataset.ovl,i=k.indexOf('|');selLS(+k.slice(0,i),k.slice(i+1))});
 document.addEventListener('click',e=>{const b=e.target.closest('.lk');if(!b||b.dataset.ovl)return;
   if(b.dataset.ls){pickTeam(b.dataset.t2,b.dataset.ls)}else if(b.dataset.keep){pickTeam(b.dataset.t,st.ls)}else{const r=b.closest('tr');pickTeam(b.dataset.t)}
