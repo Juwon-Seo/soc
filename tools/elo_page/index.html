@@ -48,7 +48,7 @@ button:hover{border-color:var(--brand);color:var(--brand)}
 .stats b{color:var(--ink);font-family:"Barlow Condensed",sans-serif;font-size:22px;margin-right:4px}
 .fig{position:relative;flex:1;min-height:300px;margin-top:8px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.fig text{font-size:14px;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.fig text{font-size:14px;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:5px;stroke-linejoin:round;pointer-events:none}
 .fig .ax line{stroke:var(--line)}
 .fig .ln{fill:none;stroke:var(--brand);stroke-width:2.2}
 .fig circle{stroke:var(--panel);stroke-width:1.5;cursor:pointer}
@@ -267,6 +267,7 @@ function drawOv(){
     ${a.map(o=>`<line class="rg" stroke-width="${bw.toFixed(1)}" x1="${X(o.y)}" x2="${X(o.y)}" y1="${Y(o.lo)}" y2="${Y(o.hi)+0.01}"/>`).join('')}
     ${seg.map(g=>g.length>1?`<polyline class="ln" points="${g.map(o=>X(o.y)+','+Y(o.m)).join(' ')}"/>`:'').join('')}
     ${a.map((o,i)=>`<circle data-i="${i}" cx="${X(o.y)}" cy="${Y(o.m??o.am)}" r="${r}" ${o.m!=null?'fill="var(--brand)"':'class="hol"'}/>`).join('')}`;
+  s.querySelectorAll('text').forEach(t=>s.appendChild(t));
   if(otI>=0)requestAnimationFrame(()=>ovTip(otI));
 }
 function ovTip(i){const o=OV[i],t=$('#otip'),f=$('#ofig');if(!o){t.hidden=true;otI=-1;return}otI=i;
@@ -347,6 +348,7 @@ function drawChart(){
     ${seg.map(g=>`<polyline class="ln" points="${g.map(r=>X(r.y)+','+Y(r.e)).join(' ')}"/>`).join('')}
     ${a.map((r,i)=>`<circle data-i="${i}" cx="${X(r.y)}" cy="${Y(r.e)}" r="${a.length>40?4:5.5}" fill="${col(r.l)}" class="${r.l+'|'+r.s===st.ls?'on':''}"/>`).join('')}`;
   if(typeof tipI!=='undefined'&&tipI>=0&&!tip.hidden)requestAnimationFrame(()=>showTip(tipI));
+  s.querySelectorAll('text').forEach(t=>s.appendChild(t));
   $('#leg').innerHTML=lgs.map(l=>`<span><i style="background:${col(l)}"></i>${esc(L[l])}</span>`).join('')+(bm.some(v=>v!=null)?'<span><i style="background:none;border-top:2px dashed var(--mute);border-radius:0;height:0;width:16px;vertical-align:3px"></i>그 시즌 리그 전체 평균</span>':'');
 }
 // events
