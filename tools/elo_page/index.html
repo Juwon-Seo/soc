@@ -220,7 +220,7 @@ function showPick(){
 }
 const avg=a=>Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
 let OV=[],otI=-1;
-function selLS(l,s){st.lg=l;$('#lg').value=String(l);st.ss=s;fillSeasons();st.lim=100;apply();const k=l+'|'+s;if(byLS.has(k)){st.ls=k;showLS();drawChart()}showPick();$('#f').scrollIntoView({behavior:'smooth',block:'start'})}
+function selLS(l,s){st.lg=l;$('#lg').value=String(l);st.ss=s;fillSeasons();st.lim=100;apply();const k=l+'|'+s;if(byLS.has(k)){st.ls=k;showLS();drawChart()}showPick()}
 function partnerSeason(s){let m=/^(\d{4})-(\d{2})$/.exec(s);if(m)return m[1];m=/^(\d{4})$/.exec(s);if(m)return m[1]+'-'+String((+m[1]+1)%100).padStart(2,'0');return ''}
 function showOv(){
   const box=$('#ov');otI=-1;$('#otip').hidden=true;
@@ -338,7 +338,7 @@ function showLS(){
   const lo=Math.min(...a.map(r=>r.e))-60,hi=Math.max(...a.map(r=>r.e));
   let put=!(m&&m.full);const bl=()=>`<div class="base">리그 전체 평균 ${m.v}</div>`;
   $('#lst').innerHTML=a.map(r=>{let pre='';if(!put&&r.e<m.v){pre=bl();put=true}return pre+`<div class="row${r.t===st.team?' on':''}"><span class="rk num">${r.rk||'–'}</span><span class="nm"><i style="width:${(100*(r.e-lo)/(hi-lo||1)).toFixed(1)}%"></i><span><button class="lk" data-t="${esc(r.t)}" data-keep="1">${esc(r.t)}</button></span></span><span class="ev">${r.e}</span></div>`}).join('')+(put?'':bl());
-  const on=$('#lst .row.on');if(on)on.scrollIntoView({block:'nearest'});
+  const on=$('#lst .row.on'),box=$('#lst');if(on){const t=on.getBoundingClientRect().top-box.getBoundingClientRect().top+box.scrollTop;if(t<box.scrollTop||t+on.offsetHeight>box.scrollTop+box.clientHeight)box.scrollTop=t-box.clientHeight/2+on.offsetHeight/2}else box.scrollTop=0;
 }
 function drawChart(){
   const s=$('#ch'),box=$('#fig'),W=box.clientWidth,H=box.clientHeight,a=byTeam.get(st.team)||[];
@@ -382,11 +382,11 @@ ofig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const 
 ofig.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){$('#otip').hidden=true;otI=-1}});
 ofig.addEventListener('click',e=>{const mouse=e.pointerType==='mouse',c=ovNear(e,mouse?14:32);if(!c){$('#otip').hidden=true;otI=-1;return}const i=+c.dataset.i;
   if(mouse||(otI===i&&!$('#otip').hidden))selLS(st.lg,OV[i].s);else ovTip(i)});
-$('#pkc').addEventListener('click',e=>{const b=e.target.closest('.chip[data-t]');if(!b)return;pickTeam(b.dataset.t,st.lg+'|'+st.ss);apply();const g=$('#tn').closest('.card'),r=g.getBoundingClientRect();if(r.top<0||r.top>innerHeight*0.6)g.scrollIntoView({behavior:'smooth',block:'start'})});
+$('#pkc').addEventListener('click',e=>{const b=e.target.closest('.chip[data-t]');if(!b)return;pickTeam(b.dataset.t,st.lg+'|'+st.ss);apply()});
 $('#ovl').addEventListener('click',e=>{const b=e.target.closest('[data-ovl]');if(!b)return;const k=b.dataset.ovl,i=k.indexOf('|');selLS(+k.slice(0,i),k.slice(i+1))});
 document.addEventListener('click',e=>{const b=e.target.closest('.lk');if(!b||b.dataset.ovl)return;
   if(b.dataset.ls){pickTeam(b.dataset.t2,b.dataset.ls)}else if(b.dataset.keep){pickTeam(b.dataset.t,st.ls)}else{const r=b.closest('tr');pickTeam(b.dataset.t)}
-  apply();if(innerWidth<900&&!b.dataset.keep)$('#tn').scrollIntoView({behavior:'smooth',block:'start'})});
+  apply()});
 $('#more').onclick=()=>{st.lim+=100;apply()};
 document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;st.sd=st.sk===k?-st.sd:(k==='t'||k==='l'||k==='rk'?1:-1);st.sk=k;st.lim=100;apply()});
 const num=v=>v===''?null:+v;
