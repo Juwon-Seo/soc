@@ -39,6 +39,9 @@ input:focus-visible,select:focus-visible,button:focus-visible,.lk:focus-visible{
 .clr[hidden]{display:none}
 .rng input::placeholder{color:var(--mute);opacity:1}
 #lg option{font-weight:400}#lg option.t1{font-weight:700}
+:root{--c-eu:light-dark(#2457c5,#8fb0ff);--c-sa:light-dark(#18804a,#6fd39a);--c-na:light-dark(#b8560f,#f0a560);--c-as:light-dark(#c0392b,#ff8f80);--c-af:light-dark(#7d5a12,#e0bf6a);--c-oc:light-dark(#0b7d8c,#5fd0dc)}
+#lg option.c-eu{color:var(--c-eu)}#lg option.c-sa{color:var(--c-sa)}#lg option.c-na{color:var(--c-na)}#lg option.c-as{color:var(--c-as)}#lg option.c-af{color:var(--c-af)}#lg option.c-oc{color:var(--c-oc)}
+.cleg{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12px;color:var(--mute);margin:-10px 0 14px}.cleg b{font-weight:700}
 .rng{display:flex;gap:6px;align-items:center}.rng span{color:var(--mute)}
 button{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:8px 14px;cursor:pointer}
 button:hover{border-color:var(--brand);color:var(--brand)}
@@ -140,6 +143,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
       <label>Elo 범위<div class="rng"><input id="mn" type="number" inputmode="numeric" placeholder="최소" step="10"><span>–</span><input id="mx" type="number" inputmode="numeric" placeholder="최대" step="10"></div></label>
       <button type="button" id="rs">초기화</button>
     </form>
+    <div class="cleg" aria-label="1부 리그 색"><span>리그 목록의 굵은 글자 = 1부 리그, 색 = 대륙:</span><b style="color:var(--c-eu)">유럽</b><b style="color:var(--c-sa)">남미</b><b style="color:var(--c-na)">북중미</b><b style="color:var(--c-as)">아시아</b><b style="color:var(--c-af)">아프리카</b><b style="color:var(--c-oc)">오세아니아</b></div>
     <section class="pick" id="pick" aria-labelledby="pkt" hidden>
       <div class="pkh"><h2 id="pkt"></h2><div class="pkb" id="pkb"></div></div>
       <div class="chips" id="pkc" role="list"></div>
@@ -204,7 +208,7 @@ function init(d){
   byTeam.forEach(a=>a.sort((x,y)=>x.y-y.y));byLS.forEach(a=>a.sort((x,y)=>y.e-x.e));
   $('#kT').textContent=byTeam.size.toLocaleString();$('#kR').textContent=R.length.toLocaleString();$('#kL').textContent=L.length;
   const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>a[0].localeCompare(b[0],'ko',{numeric:true}));
-  $('#lg').innerHTML='<option value="-1">전체 리그</option>'+lc.map(([n,i,c])=>`<option value="${i}"${/ 1부( |$)/.test(n)?' class="t1"':''}>${esc(n)} (${c})</option>`).join('');
+  $('#lg').innerHTML='<option value="-1">전체 리그</option>'+lc.map(([n,i,c])=>`<option value="${i}"${/ 1부( |$)/.test(n)?` class="t1 c-${contOf(n)}"`:''}>${esc(n)} (${c})</option>`).join('');
   $('#pl').innerHTML='<option value="-1">전체</option>'+P.map((n,i)=>[n,i]).sort((a,b)=>a[0].localeCompare(b[0],'ko')).map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');
   fillSeasons();
   const start=byTeam.has('Real Madrid')?'Real Madrid':R[0].t;
@@ -293,6 +297,12 @@ function autoLS(){
   const rk=a.filter(r=>r.rk).sort((x,y)=>x.rk-y.rk||y.e-x.e),top=rk[0]||a[0];
   pickTeam(top.t,k);
 }
+const CONT={sa:'아르헨티나 브라질 우루과이 칠레 콜롬비아 파라과이 페루 에콰도르 베네수엘라 볼리비아',
+  na:'미국 캐나다 멕시코 코스타리카 온두라스 과테말라 엘살바도르 파나마 자메이카 도미니카공화국 벨리즈',
+  as:'한국 일본 중국 사우디 UAE 카타르 이란 이라크 쿠웨이트 요르단 시리아 오만 바레인 우즈베키스탄 타지키스탄 투르크메니스탄 태국 베트남 인도네시아 말레이시아 필리핀 몰디브 부탄 인도 홍콩 호주',
+  af:'이집트 모로코 알제리 튀니지 남아프리카공화국 수단 말리 케냐 콩고민주공화국',oc:'뉴질랜드'};
+const CONT_OF={};for(const [k,v] of Object.entries(CONT))for(const c of v.split(' '))CONT_OF[c]=k;
+function contOf(n){return CONT_OF[n.replace(/ [1-9]부.*$/,'')]||'eu'}
 function fillSeasons(){
   const src=st.lg>=0?R.filter(r=>r.l===st.lg):R;
   const ss=[...new Set(src.map(r=>r.s))].sort((a,b)=>yr(b)-yr(a)||b.localeCompare(a));
