@@ -20,7 +20,7 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, 'elo', 'continental')
 Y0, Y1 = 1985, 2016
-SMOOTH, RIDGE, CONF_SMOOTH, GDCAP = 6.0, 0.3, 60.0, 3
+SMOOTH, RIDGE, CONF_SMOOTH, GDCAP = 100.0, 0.3, 60.0, 3
 CONF = {
  'CONMEBOL': 'BRA ARG URU PAR CHI COL PER ECU VEN BOL'.split(),
  'CONCACAF': 'MEX USA USA0 CAN CRC HON GUA SLV PAN JAM TRI HAI SUR NCA BLZ PUR ATG BRB CUB DOM GUY GPE MTQ ANT SKN LCA VIN GRN ARU CUW BER CAY TCA'.split(),

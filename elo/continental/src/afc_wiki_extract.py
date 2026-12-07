@@ -25,7 +25,7 @@ FLAGFIX = {'KOR': 'KOR', 'PRK': 'PRK', 'MAL': 'MAS', 'MYS': 'MAS', 'INA': 'IDN',
            'Philippines': 'PHI', 'North Korea': 'PRK', 'Lebanon': 'LIB', 'Bangladesh': 'BAN', 'HK': 'HKG', 'Syria': 'SYR',
            "Ba'athist Syria": 'SYR', 'Vietnam': 'VIE', 'Korea Republic': 'KOR', 'Myanmar': 'MYA', 'Jordan': 'JOR',
            'Oman': 'OMA', 'Pakistan': 'PAK', 'Palestine': 'PLE', 'Tajikistan': 'TJK', 'Yemen': 'YEM', 'India': 'IND',
-           'PRC': 'CHN', 'Hong Kong': 'HKG', 'Macau': 'MAC'}
+           'PRC': 'CHN', 'Hong Kong': 'HKG', 'Macau': 'MAC', 'SGP': 'SIN', 'Turkmenistan': 'TKM'}
 
 
 def edition_of(fn):

@@ -399,7 +399,7 @@ class Parser:
             self.sub = ''
             self.venue1 = venue_from_header(s)
             self.venue2 = ('', '')
-            ds, yr = parse_dates(re.sub(r'^[^(]*', '', s) if '(' in s else '')
+            ds, yr = parse_dates(re.sub(r'^[^(\[]*', '', s) if ('(' in s or '[' in s) else '')
             self.round_dates, self.sub_dates, self.hdr_year = ds, [], yr
             self.cur_date = None
             self.in_header_block = True

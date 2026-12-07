@@ -353,6 +353,8 @@ def main():
         if r.get('pens') and r['kind'] == 'ko':
             r['aet'] = True
         rnd = ROUND_OUT.get(r['round'], r['round'])
+        if not rnd and r.get('sub', '').startswith('Group'):
+            rnd = 'group'
         if comp in ('ASC',):
             rnd = 'final'
         if r.get('round_fix'):
@@ -366,6 +368,24 @@ def main():
                           away_cc=acc_, hg=hg, ag=ag, aet=1 if r['aet'] else 0, neutral=neutral, src='rsssf',
                           _id=r['file'] + ':' + str(r['line']) + (':%d' % leg if leg else ''), _ed=r['season'], _how=r['how'],
                           _venue=r.get('venue', ''), _sub=r.get('sub', ''), _pens=r.get('pens')))
+    # rows without any date: take the year of the nearest dated row of the same page/competition
+    def _fl(f):
+        m_ = re.match(r'^(ascup\w+\.txt):(\d+)', f['_id'])
+        return (m_.group(1), int(m_.group(2))) if m_ else (None, None)
+    dated = collections.defaultdict(list)
+    for f in final:
+        fl, ln = _fl(f)
+        if fl and f['date'] and f['date'][0]:
+            dated[(fl, f['comp'])].append((ln, f['date'][0]))
+    for f in final:
+        if f['date'] and f['date'][0]:
+            continue
+        fl, ln = _fl(f)
+        cand = dated.get((fl, f['comp']), [])
+        if cand:
+            yr = min(cand, key=lambda x: (abs(x[0] - ln), -x[0]))[1]
+            f['date'] = [yr, f['date'][1] if f['date'] else None, f['date'][2] if f['date'] else None]
+            f['_datesrc'] = 'year-nearest'
     for e in extra:
         e = dict(e)
         e.setdefault('_id', 'extra')
