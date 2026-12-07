@@ -202,7 +202,7 @@ function init(d){
   for(const r of R){(byTeam.get(r.t)||byTeam.set(r.t,[]).get(r.t)).push(r);const k=r.l+'|'+r.s;(byLS.get(k)||byLS.set(k,[]).get(k)).push(r)}
   byTeam.forEach(a=>a.sort((x,y)=>x.y-y.y));byLS.forEach(a=>a.sort((x,y)=>y.e-x.e));
   $('#kT').textContent=byTeam.size.toLocaleString();$('#kR').textContent=R.length.toLocaleString();$('#kL').textContent=L.length;
-  const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>b[2]-a[2]);
+  const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>a[0].localeCompare(b[0],'ko',{numeric:true}));
   $('#lg').innerHTML='<option value="-1">전체 리그</option>'+lc.map(([n,i,c])=>`<option value="${i}">${esc(n)} (${c})</option>`).join('');
   $('#pl').innerHTML='<option value="-1">전체</option>'+P.map((n,i)=>[n,i]).sort((a,b)=>a[0].localeCompare(b[0],'ko')).map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');
   fillSeasons();

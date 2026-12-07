@@ -55,6 +55,11 @@ for r, row in zip(rows, data):
     sdv = L.sd(p[0], p[1]); n = p[5]
     bases[k] = [int(round(b + sdv * st.mean(L.cv(i, n) for i in range(1, n + 1)))), round(sdv, 1), n]
 bases = {k: v for k, v in bases.items() if v}
+# 화면 표시 이름: '나라 n부 (리그 이름)'(tools/elo_page/league_names.json, 계산기 라벨은 그대로)
+NM = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'league_names.json'), encoding='utf-8'))
+miss = [l for l in leagues if l not in NM]
+if miss: print('표시 이름 없음(원래 이름 사용):', miss)
+leagues = [NM.get(l, l) for l in leagues]
 json.dump({'built': os.environ.get('ELO_BUILT', ''), 'leagues': leagues, 'players': players, 'rows': data, 'bases': bases},
           open(os.path.join(out, 'elo_rows.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'index.html'), os.path.join(out, 'index.html'))
