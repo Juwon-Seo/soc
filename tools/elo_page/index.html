@@ -54,7 +54,12 @@ button:hover{border-color:var(--brand);color:var(--brand)}
 .fig circle.on{stroke:var(--acc);stroke-width:3}
 .leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:6px}
 .leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
-#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:6px 9px;border-radius:6px;white-space:nowrap;z-index:4}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;padding:7px 10px;border-radius:7px;width:max-content;max-width:min(260px,calc(100% - 8px));z-index:4;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#tip b{font-family:"Barlow Condensed",sans-serif;font-size:18px}
+#tip .tl{display:block;font-weight:600}
+.fig{touch-action:pan-y}
+.tap{display:none;font-size:13px;color:var(--mute);margin-top:4px}
+@media(hover:none){.tap{display:block}#tip{font-size:14px}}
 .lst{display:grid;gap:3px;margin-top:6px;overflow:auto;max-height:440px}
 .row{display:grid;grid-template-columns:2.2em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px;padding:3px 4px;border-radius:5px}
 .row.on{background:color-mix(in srgb,var(--acc) 18%,transparent);font-weight:700}
@@ -131,6 +136,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
         <div class="stats" id="tst"></div>
         <div class="fig" id="fig"><svg id="ch" role="img" aria-label="시즌별 Elo 그래프"></svg><div id="tip" hidden></div></div>
         <div class="leg" id="leg"></div>
+        <div class="tap">그래프의 점을 누르면 그 시즌 정보가 보이고, 오른쪽(아래) 리그 목록이 그 시즌으로 바뀝니다. 빈 곳을 누르면 닫힙니다.</div>
       </section>
       <section class="card" aria-labelledby="lh">
         <h2 id="lh">–</h2>
@@ -225,7 +231,7 @@ function apply(){
   $('#more').hidden=a.length<=st.lim;
 }
 function pickTeam(t,ls){
-  st.team=t;const a=byTeam.get(t)||[];
+  if(t!==st.team){tip.hidden=true;tipI=-1}st.team=t;const a=byTeam.get(t)||[];
   if(!ls||!byLS.has(ls)){const last=a[a.length-1];ls=last?last.l+'|'+last.s:''}
   st.ls=ls;showTeam();showLS();drawChart();if(byLS)showPick();
 }
@@ -268,14 +274,23 @@ function drawChart(){
     ${seg.map(g=>{const pts=g.map(r=>{const v=bm[a.indexOf(r)];return v==null?null:X(r.y)+','+Y(v)});const out=[];let c=[];pts.forEach(p=>{if(p)c.push(p);else{if(c.length)out.push(c);c=[]}});if(c.length)out.push(c);return out.map(c=>c.length>1?`<polyline class="bl" points="${c.join(' ')}"/>`:`<line class="bl" x1="${+c[0].split(',')[0]-6}" x2="${+c[0].split(',')[0]+6}" y1="${c[0].split(',')[1]}" y2="${c[0].split(',')[1]}"/>`).join('')}).join('')}
     ${seg.map(g=>`<polyline class="ln" points="${g.map(r=>X(r.y)+','+Y(r.e)).join(' ')}"/>`).join('')}
     ${a.map((r,i)=>`<circle data-i="${i}" cx="${X(r.y)}" cy="${Y(r.e)}" r="${a.length>40?4:5.5}" fill="${col(r.l)}" class="${r.l+'|'+r.s===st.ls?'on':''}"/>`).join('')}`;
+  if(typeof tipI!=='undefined'&&tipI>=0&&!tip.hidden)requestAnimationFrame(()=>showTip(tipI));
   $('#leg').innerHTML=lgs.map(l=>`<span><i style="background:${col(l)}"></i>${esc(L[l])}</span>`).join('')+(bm.some(v=>v!=null)?'<span><i style="background:none;border-top:2px dashed var(--mute);border-radius:0;height:0;width:16px;vertical-align:3px"></i>그 시즌 리그 전체 평균</span>':'');
 }
 // events
 const fig=$('#fig'),tip=$('#tip');
-fig.addEventListener('pointermove',e=>{const c=e.target.closest('circle');if(!c){tip.hidden=true;return}const r=byTeam.get(st.team)[+c.dataset.i];const bb=BASE[r.l+'|'+r.s];tip.textContent=`${r.s} · ${L[r.l]}${r.rk?' '+r.rk+'위':''} · Elo ${r.e} · O ${r.o.toFixed(2)}`+(bb?` · 리그 평균 ${bb[0]}`:'');tip.hidden=false;const b=fig.getBoundingClientRect();let x=e.clientX-b.left+12;if(x+tip.offsetWidth>b.width)x=e.clientX-b.left-tip.offsetWidth-12;tip.style.left=Math.max(0,x)+'px';tip.style.top=(e.clientY-b.top-34)+'px'});
-fig.addEventListener('pointerleave',()=>tip.hidden=true);
-fig.addEventListener('click',e=>{const c=e.target.closest('circle');if(!c)return;const r=byTeam.get(st.team)[+c.dataset.i];st.ls=r.l+'|'+r.s;showTeam();showLS();drawChart();apply()});
-$('#pkc').addEventListener('click',e=>{const b=e.target.closest('.chip[data-t]');if(!b)return;pickTeam(b.dataset.t,st.lg+'|'+st.ss);apply();if(innerWidth<900)$('#tn').scrollIntoView({behavior:'smooth',block:'start'})});
+function nearPt(e,lim){let best=null,bd=lim;fig.querySelectorAll('circle').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;best=c}});return best}
+let tipI=-1;
+function showTip(i){const a=byTeam.get(st.team)||[],r=a[i];if(!r){tip.hidden=true;tipI=-1;return}tipI=i;
+  const bb=BASE[r.l+'|'+r.s];
+  tip.innerHTML=`<span class="tl">${esc(r.s)} · ${esc(L[r.l])}${r.rk?' '+r.rk+'위'+(r.nt?'/'+r.nt:''):''}</span>Elo <b>${r.e}</b> · O ${r.o.toFixed(2)}`+(bb?`<br>리그 전체 평균 ${bb[0]} (${r.e>=bb[0]?'+':'−'}${Math.abs(r.e-bb[0])})`:'');
+  tip.hidden=false;const c=fig.querySelector(`circle[data-i="${i}"]`);if(!c)return;
+  const b=fig.getBoundingClientRect(),cb=c.getBoundingClientRect(),cx=cb.left+cb.width/2-b.left,cy=cb.top+cb.height/2-b.top;
+  const w=tip.offsetWidth,h=tip.offsetHeight;let x=Math.max(4,Math.min(b.width-w-4,cx-w/2)),y=cy-h-12;if(y<0)y=cy+14;
+  tip.style.left=x+'px';tip.style.top=y+'px'}
+fig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=nearPt(e,14);if(!c){tip.hidden=true;tipI=-1;return}if(+c.dataset.i!==tipI)showTip(+c.dataset.i)});
+fig.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){tip.hidden=true;tipI=-1}});
+fig.addEventListener('click',e=>{const c=nearPt(e,e.pointerType==='mouse'?14:32);if(!c){tip.hidden=true;tipI=-1;return}const i=+c.dataset.i,r=byTeam.get(st.team)[i];st.ls=r.l+'|'+r.s;showTeam();showLS();drawChart();apply();showTip(i)});
 document.addEventListener('click',e=>{const b=e.target.closest('.lk');if(!b)return;
   if(b.dataset.ls){pickTeam(b.dataset.t2,b.dataset.ls)}else if(b.dataset.keep){pickTeam(b.dataset.t,st.ls)}else{const r=b.closest('tr');pickTeam(b.dataset.t)}
   apply();if(innerWidth<900&&!b.dataset.keep)$('#tn').scrollIntoView({behavior:'smooth',block:'start'})});
