@@ -1,4 +1,5 @@
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>상대 Elo 통합표</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,12 +55,19 @@ button:hover{border-color:var(--brand);color:var(--brand)}
 .fig circle.on{stroke:var(--acc);stroke-width:3}
 .leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:6px}
 .leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
-#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;padding:7px 10px;border-radius:7px;width:max-content;max-width:min(260px,calc(100% - 8px));z-index:4;box-shadow:0 4px 14px rgba(0,0,0,.22)}
-#tip b{font-family:"Barlow Condensed",sans-serif;font-size:18px}
-#tip .tl{display:block;font-weight:600}
+#tip,#otip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;padding:7px 10px;border-radius:7px;width:max-content;max-width:min(260px,calc(100% - 8px));z-index:4;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#tip b,#otip b{font-family:"Barlow Condensed",sans-serif;font-size:18px}
+#tip .tl,#otip .tl{display:block;font-weight:600}
 .fig{touch-action:pan-y}
 .tap{display:none;font-size:13px;color:var(--mute);margin-top:4px}
-@media(hover:none){.tap{display:block}#tip{font-size:14px}}
+@media(hover:none){.tap{display:block}#tip,#otip{font-size:14px}}
+.ofig{flex:none;height:300px;min-height:0}
+.ofig .rg{stroke:var(--line);stroke-linecap:round}
+.ofig circle.hol{fill:var(--panel);stroke:var(--mute);stroke-width:1.8}
+.ovl{max-height:520px}
+.ovl .row{grid-template-columns:2.2em minmax(0,1fr) 3.6em}
+.ovl .row small{color:var(--mute);font-size:12px;margin-left:6px}
+.ovl h4{margin:12px 0 2px;font-size:13px;color:var(--mute);font-weight:600}
 .lst{display:grid;gap:3px;margin-top:6px;overflow:auto;max-height:440px}
 .row{display:grid;grid-template-columns:2.2em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px;padding:3px 4px;border-radius:5px}
 .row.on{background:color-mix(in srgb,var(--acc) 18%,transparent);font-weight:700}
@@ -128,6 +136,13 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
       <div class="pkh"><h2 id="pkt"></h2><div class="pkb" id="pkb"></div></div>
       <div class="chips" id="pkc" role="list"></div>
     </section>
+    <section class="pick" id="ov" aria-labelledby="ovt" hidden>
+      <div class="pkh"><h2 id="ovt"></h2><div class="pkb" id="ovb"></div></div>
+      <div class="fig ofig" id="ofig" hidden><svg id="och" role="img" aria-label="시즌별 리그 평균 Elo 그래프"></svg><div id="otip" hidden></div></div>
+      <div class="leg" id="oleg"></div>
+      <div class="tap" id="otap">점을 누르면 그 시즌 정보가 보이고, 한 번 더 누르면 그 시즌 팀 선택으로 넘어갑니다.</div>
+      <div class="lst ovl" id="ovl"></div>
+    </section>
 
     <div class="grid">
       <section class="card" aria-labelledby="tn">
@@ -187,13 +202,13 @@ function init(d){
   const start=byTeam.has('Real Madrid')?'Real Madrid':R[0].t;
   pickTeam(start);
   $('#load').hidden=true;$('#app').hidden=false;
-  apply();new ResizeObserver(drawChart).observe($('#fig'));
+  apply();new ResizeObserver(drawChart).observe($('#fig'));new ResizeObserver(drawOv).observe($('#ofig'));
 }
 function lgMean(k){const b=BASE[k];if(b)return {v:b[0],sd:b[1],n:b[2],full:true};const a=byLS.get(k)||[];return a.length?{v:Math.round(a.reduce((s,r)=>s+r.e,0)/a.length),full:false}:null}
 function showPick(){
   const k=st.lg+'|'+st.ss,a=st.lg>=0&&st.ss?byLS.get(k):null,box=$('#pick');
-  if(!a||!a.length){box.hidden=true;return}
-  box.hidden=false;const m=lgMean(k),fa=Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
+  if(!a||!a.length){box.hidden=true;showOv();return}
+  showOv();box.hidden=false;const m=lgMean(k),fa=Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
   $('#pkt').textContent=`${L[st.lg]} ${st.ss} 팀 선택`;
   $('#pkb').innerHTML=(m&&m.full?`<span class="avg"><b>${m.v}</b>리그 전체 평균 Elo (${m.n}팀 기준, O ${Ov(m.v).toFixed(2)})</span>`:`<span>리그 전체 평균은 순위 자료가 없어 계산하지 않음</span>`)+`<span><b>${fa}</b>상대로 나온 ${a.length}팀 평균</span>`;
   const chip=r=>`<button type="button" class="chip" role="listitem" data-t="${esc(r.t)}" aria-pressed="${r.t===st.team&&k===st.ls}"><span class="rk num">${r.rk?r.rk+'위':''}</span><span class="nm">${esc(r.t)}</span><span class="ev">${r.e}${m?`<small>${r.e>=m.v?'+':'−'}${Math.abs(r.e-m.v)}</small>`:''}</span></button>`;
@@ -202,6 +217,63 @@ function showPick(){
   if(!put)h+=`<div class="base" role="listitem">리그 전체 평균 ${m.v}</div>`;
   $('#pkc').innerHTML=h;
 }
+const avg=a=>Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
+let OV=[],otI=-1;
+function selLS(l,s){st.lg=l;$('#lg').value=String(l);st.ss=s;fillSeasons();st.lim=100;apply();const k=l+'|'+s;if(byLS.has(k)){st.ls=k;showLS();drawChart()}showPick();$('#f').scrollIntoView({behavior:'smooth',block:'start'})}
+function partnerSeason(s){let m=/^(\d{4})-(\d{2})$/.exec(s);if(m)return m[1];m=/^(\d{4})$/.exec(s);if(m)return m[1]+'-'+String((+m[1]+1)%100).padStart(2,'0');return ''}
+function showOv(){
+  const box=$('#ov');otI=-1;$('#otip').hidden=true;
+  if(st.lg>=0&&!st.ss){
+    OV=[...byLS.keys()].filter(k=>+k.split('|')[0]===st.lg).map(k=>{const s=k.slice(k.indexOf('|')+1),a=byLS.get(k),b=BASE[k];return {s,y:yr(s),m:b?b[0]:null,n:b?b[2]:0,am:avg(a),lo:a[a.length-1].e,hi:a[0].e,c:a.length,top:a[0]}}).sort((x,y)=>x.y-y.y);
+    if(!OV.length){box.hidden=true;return}
+    box.hidden=false;$('#ofig').hidden=false;$('#ovl').hidden=true;$('#otap').style.removeProperty('display');
+    $('#ovt').textContent=`${L[st.lg]} 시즌별 평균 Elo`;
+    const f=OV.filter(o=>o.m!=null),last=OV[OV.length-1];
+    let h=`<span>${OV.length}시즌</span>`;
+    if(f.length){const hi=f.reduce((a,o)=>o.m>a.m?o:a),lo=f.reduce((a,o)=>o.m<a.m?o:a);h=`<span class="avg"><b>${last.m??last.am}</b>${esc(last.s)}${last.m==null?' (상대 팀 평균)':''}</span><span><b>${hi.m}</b>최고 ${esc(hi.s)}</span><span><b>${lo.m}</b>최저 ${esc(lo.s)}</span>`+h}
+    $('#ovb').innerHTML=h;
+    $('#oleg').innerHTML='<span><i style="background:var(--brand)"></i>리그 전체 평균 Elo</span><span><i style="background:var(--line);border-radius:2px;width:7px;height:14px;vertical-align:-2px"></i>상대로 나온 팀 범위(최저~최고)</span>'+(OV.some(o=>o.m==null)?'<span><i style="background:var(--panel);border:1.8px solid var(--mute)"></i>전체 평균 없음: 상대 팀 평균</span>':'');
+    drawOv();return;
+  }
+  if(st.lg<0&&st.ss){
+    const ps=partnerSeason(st.ss),ent=[];
+    for(const [k,a] of byLS){const i=k.indexOf('|'),s=k.slice(i+1);if(s!==st.ss&&s!==ps)continue;const b=BASE[k];ent.push({l:+k.slice(0,i),s,m:b?b[0]:null,n:b?b[2]:0,am:avg(a),c:a.length})}
+    if(!ent.length){box.hidden=true;return}
+    box.hidden=false;$('#ofig').hidden=true;$('#ovl').hidden=false;$('#oleg').innerHTML='';$('#otap').style.display='none';
+    const full=ent.filter(e=>e.m!=null).sort((a,b)=>b.m-a.m),part=ent.filter(e=>e.m==null).sort((a,b)=>b.am-a.am);
+    $('#ovt').textContent=`${st.ss} 시즌 리그별 평균 Elo 순위`;
+    $('#ovb').innerHTML=`<span><b>${full.length}</b>개 리그</span>`+(ps?`<span>${/-/.test(ps)?'가을~봄 리그는 '+esc(ps):'달력 연도 리그는 '+esc(ps)} 시즌을 함께 표시</span>`:'');
+    const all=full.concat(part),lo=Math.min(...all.map(e=>e.m??e.am))-60,hi=Math.max(...all.map(e=>e.m??e.am));
+    const row=(e,i)=>{const v=e.m??e.am;return `<div class="row"><span class="rk num">${i}</span><span class="nm"><i style="width:${(100*(v-lo)/(hi-lo||1)).toFixed(1)}%"></i><span><button class="lk" data-ovl="${e.l}|${esc(e.s)}">${esc(L[e.l])}</button><small>${e.s!==st.ss?esc(e.s)+' 시즌 · ':''}${e.m!=null?e.n+'팀':'상대 '+e.c+'팀'}</small></span></span><span class="ev">${v}</span></div>`};
+    $('#ovl').innerHTML=full.map((e,i)=>row(e,i+1)).join('')+(part.length?`<h4>리그 전체 평균 없음(순위 자료 없음) — 상대로 나온 팀 평균</h4>`+part.map(e=>row(e,'–')).join(''):'');
+    return;
+  }
+  box.hidden=true;
+}
+function drawOv(){
+  const s=$('#och'),box=$('#ofig'),W=box.clientWidth,H=box.clientHeight,a=OV;
+  if(box.hidden||!a.length||!W){s.innerHTML='';return}
+  const m={l:44,r:16,t:16,b:30},vs=a.flatMap(o=>[o.lo,o.hi,o.m??o.am]);
+  let y0=Math.floor((Math.min(...vs)-30)/100)*100,y1=Math.ceil((Math.max(...vs)+30)/100)*100;
+  let x0=Math.floor(a[0].y),x1=Math.ceil(a[a.length-1].y);if(x1-x0<2){x0-=1;x1+=1}
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+  const ys=[];const step=(y1-y0)>600?200:100;for(let v=y0;v<=y1;v+=step)ys.push(v);
+  const span=x1-x0,xs=[];const xstep=span>30?10:span>12?5:span>5?2:1;for(let v=Math.ceil(x0/xstep)*xstep;v<=x1;v+=xstep)xs.push(v);
+  const seg=[];let cur=[];a.forEach(o=>{if(o.m==null||(cur.length&&o.y-cur[cur.length-1].y>1.01)){if(cur.length)seg.push(cur);cur=[]}if(o.m!=null)cur.push(o)});if(cur.length)seg.push(cur);
+  const pw=(W-m.l-m.r)/(x1-x0),bw=Math.max(2,Math.min(7,pw*0.45)),r=Math.max(2.6,Math.min(4.8,pw*0.42));
+  s.innerHTML=`<g class="ax">${ys.map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${m.l-6}" y="${Y(v)+5}" text-anchor="end">${v}</text>`).join('')}
+    ${xs.map(v=>`<text x="${X(v)}" y="${H-8}" text-anchor="middle">${v}</text>`).join('')}</g>
+    ${y0<=1500&&y1>=1500?`<text x="${W-m.r}" y="${Y(1500)-6}" text-anchor="end">O=1.00</text>`:''}
+    ${a.map(o=>`<line class="rg" stroke-width="${bw.toFixed(1)}" x1="${X(o.y)}" x2="${X(o.y)}" y1="${Y(o.lo)}" y2="${Y(o.hi)+0.01}"/>`).join('')}
+    ${seg.map(g=>g.length>1?`<polyline class="ln" points="${g.map(o=>X(o.y)+','+Y(o.m)).join(' ')}"/>`:'').join('')}
+    ${a.map((o,i)=>`<circle data-i="${i}" cx="${X(o.y)}" cy="${Y(o.m??o.am)}" r="${r}" ${o.m!=null?'fill="var(--brand)"':'class="hol"'}/>`).join('')}`;
+  if(otI>=0)requestAnimationFrame(()=>ovTip(otI));
+}
+function ovTip(i){const o=OV[i],t=$('#otip'),f=$('#ofig');if(!o){t.hidden=true;otI=-1;return}otI=i;
+  t.innerHTML=`<span class="tl">${esc(o.s)} · ${esc(L[st.lg])}</span>`+(o.m!=null?`리그 전체 평균 <b>${o.m}</b> (${o.n}팀) · O ${Ov(o.m).toFixed(2)}<br>`:`전체 평균 없음 · 상대 팀 평균 <b>${o.am}</b><br>`)+`상대로 나온 ${o.c}팀 ${o.lo}~${o.hi}<br>최고 ${esc(o.top.t)} ${o.top.e}`;
+  t.hidden=false;const c=f.querySelector(`circle[data-i="${i}"]`);if(!c)return;
+  const b=f.getBoundingClientRect(),cb=c.getBoundingClientRect(),cx=cb.left+cb.width/2-b.left,cy=cb.top+cb.height/2-b.top,w=t.offsetWidth,h=t.offsetHeight;
+  let x=Math.max(4,Math.min(b.width-w-4,cx-w/2)),y=cy-h-12;if(y<0)y=cy+14;t.style.left=x+'px';t.style.top=y+'px'}
 function fillSeasons(){
   const src=st.lg>=0?R.filter(r=>r.l===st.lg):R;
   const ss=[...new Set(src.map(r=>r.s))].sort((a,b)=>yr(b)-yr(a)||b.localeCompare(a));
@@ -291,7 +363,14 @@ function showTip(i){const a=byTeam.get(st.team)||[],r=a[i];if(!r){tip.hidden=tru
 fig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=nearPt(e,14);if(!c){tip.hidden=true;tipI=-1;return}if(+c.dataset.i!==tipI)showTip(+c.dataset.i)});
 fig.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){tip.hidden=true;tipI=-1}});
 fig.addEventListener('click',e=>{const c=nearPt(e,e.pointerType==='mouse'?14:32);if(!c){tip.hidden=true;tipI=-1;return}const i=+c.dataset.i,r=byTeam.get(st.team)[i];st.ls=r.l+'|'+r.s;showTeam();showLS();drawChart();apply();showTip(i)});
-document.addEventListener('click',e=>{const b=e.target.closest('.lk');if(!b)return;
+const ofig=$('#ofig');
+function ovNear(e,lim){let best=null,bd=lim;ofig.querySelectorAll('circle').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;best=c}});return best}
+ofig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=ovNear(e,14);if(!c){$('#otip').hidden=true;otI=-1;return}if(+c.dataset.i!==otI)ovTip(+c.dataset.i)});
+ofig.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){$('#otip').hidden=true;otI=-1}});
+ofig.addEventListener('click',e=>{const mouse=e.pointerType==='mouse',c=ovNear(e,mouse?14:32);if(!c){$('#otip').hidden=true;otI=-1;return}const i=+c.dataset.i;
+  if(mouse||(otI===i&&!$('#otip').hidden))selLS(st.lg,OV[i].s);else ovTip(i)});
+$('#ovl').addEventListener('click',e=>{const b=e.target.closest('[data-ovl]');if(!b)return;const k=b.dataset.ovl,i=k.indexOf('|');selLS(+k.slice(0,i),k.slice(i+1))});
+document.addEventListener('click',e=>{const b=e.target.closest('.lk');if(!b||b.dataset.ovl)return;
   if(b.dataset.ls){pickTeam(b.dataset.t2,b.dataset.ls)}else if(b.dataset.keep){pickTeam(b.dataset.t,st.ls)}else{const r=b.closest('tr');pickTeam(b.dataset.t)}
   apply();if(innerWidth<900&&!b.dataset.keep)$('#tn').scrollIntoView({behavior:'smooth',block:'start'})});
 $('#more').onclick=()=>{st.lim+=100;apply()};
