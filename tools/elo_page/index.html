@@ -32,6 +32,11 @@ label{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600}
 input,select,button{font:inherit;font-size:16px;color:var(--ink)}
 input,select{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%}
 input:focus-visible,select:focus-visible,button:focus-visible,.lk:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.sel{position:relative;display:block}
+.sel select{padding-right:58px;text-overflow:ellipsis}
+.clr{position:absolute;right:30px;top:50%;transform:translateY(-50%);width:26px;height:26px;padding:0;border:none;border-radius:50%;background:var(--soft);color:var(--mute);font-size:18px;line-height:26px;text-align:center}
+.clr:hover{background:var(--brand);color:var(--on)}
+.clr[hidden]{display:none}
 .rng{display:flex;gap:6px;align-items:center}.rng span{color:var(--mute)}
 button{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:8px 14px;cursor:pointer}
 button:hover{border-color:var(--brand);color:var(--brand)}
@@ -127,9 +132,9 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
   <div id="app" hidden>
     <form class="bar" id="f" autocomplete="off">
       <label class="q sw">팀 검색<input id="q" type="search" placeholder="예: Real Madrid, Inter, 전북은 Jeonbuk" aria-autocomplete="list" aria-controls="sug"><ul class="sug" id="sug" role="listbox" hidden></ul></label>
-      <label>리그<select id="lg"></select></label>
-      <label>시즌<select id="ss"></select></label>
-      <label>선수(상대한 팀)<select id="pl"></select></label>
+      <label>리그<span class="sel"><select id="lg"></select><button type="button" class="clr" data-c="lg" aria-label="리그 선택 해제" hidden>×</button></span></label>
+      <label>시즌<span class="sel"><select id="ss"></select><button type="button" class="clr" data-c="ss" aria-label="시즌 선택 해제" hidden>×</button></span></label>
+      <label>선수(상대한 팀)<span class="sel"><select id="pl"></select><button type="button" class="clr" data-c="pl" aria-label="선수 선택 해제" hidden>×</button></span></label>
       <label>Elo 범위<div class="rng"><input id="mn" type="number" inputmode="numeric" placeholder="최소" step="10"><span>–</span><input id="mx" type="number" inputmode="numeric" placeholder="최대" step="10"></div></label>
       <button type="button" id="rs">초기화</button>
     </form>
@@ -296,7 +301,8 @@ function filtered(){
   const q=fold(st.q.trim());
   return R.filter(r=>(!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.s===st.ss)&&(st.pl<0||r.ps.includes(st.pl))&&(st.mn==null||r.e>=st.mn)&&(st.mx==null||r.e<=st.mx));
 }
-function apply(){
+function syncClr(){$('.clr[data-c="lg"]').hidden=st.lg<0;$('.clr[data-c="ss"]').hidden=!st.ss;$('.clr[data-c="pl"]').hidden=st.pl<0}
+function apply(){syncClr();
   const a=filtered(),k=st.sk,d=st.sd;
   const val=r=>k==='l'?L[r.l]:k==='rk'?(r.rk||999):r[k];
   a.sort((x,y)=>{const p=val(x),q=val(y);return (typeof p==='string'?p.localeCompare(q):p-q)*d||y.e-x.e});
@@ -392,6 +398,9 @@ document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.d
 const num=v=>v===''?null:+v;
 $('#lg').onchange=e=>{st.lg=+e.target.value;fillSeasons();st.lim=100;autoLS();apply();showPick()};
 $('#ss').onchange=e=>{st.ss=e.target.value;st.lim=100;autoLS();apply();showPick()};
+document.querySelectorAll('.clr').forEach(b=>b.onclick=e=>{e.preventDefault();const c=b.dataset.c;
+  if(c==='lg'){st.lg=-1;$('#lg').value='-1';fillSeasons()}else if(c==='ss'){st.ss='';$('#ss').value=''}else{st.pl=-1;$('#pl').value='-1'}
+  st.lim=100;apply();showPick();$('#'+c).focus()});
 $('#pl').onchange=e=>{st.pl=+e.target.value;st.lim=100;apply()};
 $('#mn').oninput=e=>{st.mn=num(e.target.value);st.lim=100;apply()};
 $('#mx').oninput=e=>{st.mx=num(e.target.value);st.lim=100;apply()};
