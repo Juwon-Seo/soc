@@ -35,6 +35,18 @@ COMP_NAMES = {
     'CON': {},
 }
 
+# spelling variants of the same club inside these pages -> one name
+ALIAS = {'Vasco': 'Vasco da Gama', 'Vasco de Gama': 'Vasco da Gama', 'Rácing Club': 'Racing Club',
+         'Racing': 'Racing Club', 'Atl. Nacional': 'Atlético Nacional',
+         'Atl. Nacional Medellin': 'Atlético Nacional', 'Olimpia Asunción': 'Olimpia',
+         'Univ. Católica': 'Universidad Católica', 'Univ. de Chile': 'Universidad de Chile',
+         'São Paulo FC': 'São Paulo', 'Estudiantes-LP': 'Estudiantes (La Plata)',
+         'Indep. Santa Fe': 'Independiente Santa Fe', 'Dep. Italchacao': 'Deportivo Italchacao',
+         'CD Guadalajara': 'Guadalajara', ('MNO', 'Alianza'): 'Alianza Lima',
+         ('MNO', 'América'): 'América de Cali', ('MNO', 'Nacional'): 'El Nacional',
+         'Goiás EC': 'Goiás', 'EC Goiás': 'Goiás', 'LDU Quito': 'LDU de Quito',
+         'Botafogo (RJ)': 'Botafogo (Rio de Janeiro)'}
+
 # per-page name overrides
 PAGE_NAMES = {
     'merconorte99': {'Nacional': 'ECU'},   # El Nacional (Quito), group A table
@@ -47,8 +59,8 @@ EXTRA = {
              away='River Plate (Montevideo)', away_cc='URU', hg=0, ag=3),
         dict(round='R1', date='2009-08-27', home='River Plate (Montevideo)', home_cc='URU',
              away='Blooming', away_cc='BOL', hg=2, ag=1)],
-    ('supcopa97', 132): [  # abandoned at 0-2 in 70' (stone thrown at linesman); result stood
-        dict(round='GS-forfeit', date='1997-10-30', home='Vasco', home_cc='BRA',
+    ('supcopa97', 132): [  # abandoned at 0-2 in 70' (stone thrown at linesman); kept at 0-2
+        dict(round='GS', date='1997-10-30', home='Vasco', home_cc='BRA',
              away='River Plate', away_cc='ARG', hg=0, ag=2)],
     ('mercosur01', 63): [  # awarded 2-0
         dict(round='GS-forfeit', date='2001-08-21', home='Flamengo', home_cc='BRA',
@@ -67,8 +79,13 @@ FIX = {
     ('sudamcup09', 'Blooming', 'River Plate (Montevideo)'): {'hg': 0, 'ag': 3, 'forfeit': 1},
     # 2nd leg abandoned at half-time, Tigre refused to play on; São Paulo declared champions
     ('sudamcup2012', 'São Paulo', 'Tigre'): {'forfeit': 1},
-    # abandoned at 0-2 (70'), result stood
-    ('supcopa97', 'Vasco', 'River Plate'): {'hg': 0, 'ag': 2, 'forfeit': 1},
+    # finals: 2nd leg went to extra time (Wikipedia finals articles; RSSSF gives no aet)
+    ('sudamcup08', 'Internacional', 'Estudiantes (La Plata)'): {'aet': 1},
+    ('sudamcup2010', 'Independiente', 'Goiás EC'): {'aet': 1},
+    ('sudamcup2015', 'Independiente Santa Fe', 'Huracán'): {'aet': 1},
+    # Merconorte 2001 final dates: RSSSF match details and Wikipedia say Dec 13 / Dec 20
+    ('merconorte01', 'Millonarios', 'Emelec'): {'date': '2001-12-13'},
+    ('merconorte01', 'Emelec', 'Millonarios'): {'date': '2001-12-20'},
     # awarded 2-0 (Olimpia fielded ineligible player) - RSSSF "awd [awarded 2-0]"
     ('mercosur01', 'Flamengo', 'Olimpia'): {'hg': 2, 'ag': 0, 'forfeit': 1},
     # Guadalajara did not show up (awarded)
@@ -208,10 +225,13 @@ def main():
             elif x['leg'] == 2 and d and d[0] and mm < d[0]:
                 yy = y + 1
             date = '%d-%02d-%02d' % (yy, mm, dd)
+        aet = 0
         f = FIX.get((page, h, a))
         if f:
             hg, ag = f.get('hg', hg), f.get('ag', ag)
             forfeit = f.get('forfeit', forfeit)
+            aet = f.get('aet', 0)
+            date = f.get('date', date)
         neutral = 1 if (page, h, a) in NEUTRAL else 0
         rc = round_code(x['round'], comp)
         if forfeit:
@@ -219,9 +239,12 @@ def main():
         if not hc or not ac or hc.endswith('?') or ac.endswith('?'):
             problems.append((page, x['line'], h, hc, a, ac))
         out.append(dict(comp=comp, season=y, date=date, round=rc, home=h, home_cc=hc, away=a, away_cc=ac,
-                        hg=hg, ag=ag, aet=0, neutral=neutral, src='rsssf', _page=page, _line=x['line']))
+                        hg=hg, ag=ag, aet=aet, neutral=neutral, src='rsssf', _page=page, _line=x['line']))
     for r in conm_manual.ROWS:
         out.append(dict(r))
+    for r in out:
+        r['home'] = ALIAS.get((r['comp'], r['home']), ALIAS.get(r['home'], r['home']))
+        r['away'] = ALIAS.get((r['comp'], r['away']), ALIAS.get(r['away'], r['away']))
     for p in problems:
         print('COUNTRY?', p)
     keep = [r for r in out if r['home_cc'] != r['away_cc']]
@@ -234,6 +257,12 @@ def main():
         w.writerow(cols)
         for r in keep:
             w.writerow([r[c] for c in cols])
+    if os.environ.get('CONM_ALL'):
+        with open(os.environ['CONM_ALL'], 'w', newline='', encoding='utf-8') as fo:
+            w = csv.writer(fo)
+            w.writerow(cols)
+            for r in sorted(out, key=lambda r: (order[r['comp']], r['season'], r['date'])):
+                w.writerow([r[c] for c in cols])
     allc = collections.Counter((r['comp'], r['season']) for r in out)
     kc = collections.Counter((r['comp'], r['season']) for r in keep)
     for k in sorted(allc, key=lambda k: (order[k[0]], k[1])):

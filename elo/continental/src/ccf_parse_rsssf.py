@@ -23,7 +23,7 @@ TIE = re.compile(r'^(\S.*?)\s+(' + '|'.join(sorted(CC, key=len, reverse=True)).r
                  r')\s{1,}(\S.*?)\s+(' + '|'.join(sorted(CC, key=len, reverse=True)).replace('.', r'\.') +
                  r')(?:\s+(.*))?$')
 RR = re.compile(r'^(?:(' + MONRE + r')\s*(\d{1,2})(?:,\s*(\d{4}))?\s*:|\s*)\s*(\S[^\[\]]*?\S)\s+(\d{1,2})-(\d{1,2})(?!\d)(.*)$')
-HDR_OK = r'^(\(|Round|First|Second|Third|Fourth|Fifth|Final|Semi|Quarter|Group|Geoup|Prelim|1/8|Play|Qualif|Northern|North |Central|Caribbean|Tournament|Repechage|Elim|Zone|Knock|Match)'
+HDR_OK = r'^(\(|Round|First|Second|Third|Fourth|Fifth|Final|Semi|Quarter|Group|Geoup|Prelim|1/8|Play|Qualif|Northern|North |North/|Central|Caribbean|Tournament|Repechage|Elim|Zone|Knock|Match)'
 SC = re.compile(r'^(\*?)(\d{1,2})-(\d{1,2})([a-z*]?)$')
 
 

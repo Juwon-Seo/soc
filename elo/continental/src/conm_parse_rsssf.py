@@ -35,12 +35,12 @@ F1 = re.compile(r'^\s*(?P<h>\S.*?)(?:\s+|(?<=\)))(?P<hc>' + CODE_RE + r')\s+(?P<
 # F2: "Team (ARG) - Team (BRA)   1-2  0-1"
 F2 = re.compile(r'^\s*(?P<h>\S.*?)\s*\((?P<hc>[A-Z]{3})\)\s*-\s*(?P<a>\S.*?)\s*\((?P<ac>[A-Z]{3})\)\s+(?P<rest>\d+-\d+.*)$')
 # F3: "29 Jul: Team - Team   2-1" (date optional)
-F3 = re.compile(r'^\s*(?:(?P<d>\d{1,2})\s+(?P<m>[A-Za-z]{3})[a-z]*\s*:)?\s*(?P<teams>[^\[\]:]+?)\s+(?P<hg>\d+)-(?P<ag>\d+)(?P<rest>.*)$')
+F3 = re.compile(r'^\s*(?:(?P<d>\d{1,2})\s+(?P<m>[A-Za-z]{3})(?:uary|ruary|ch|il|e|y|ust|tember|t|ober|ember)?\s*:)?\s*(?P<teams>[^\[\]:]+?)\s+(?P<hg>\d+)-(?P<ag>\d+)(?P<rest>.*)$')
 # F4: "Team   2-1 Team   [Aug 27]"
-F4 = re.compile(r'^\s*(?P<h>[^\d\[\s][^\[\]]*?)\s+(?P<hg>\d+)-(?P<ag>\d+)\s+(?P<a>[^\d\[\s][^\[\]]*[^\s\[\]])\s*(?:\[(?P<m>[A-Za-z]{3})[a-z]*\.?\s+(?P<d>\d{1,2})\])?(?P<rest>.*)$')
+F4 = re.compile(r'^\s*(?P<h>[^\d\[\s][^\[\]]*?)\s+(?P<hg>\d+)-(?P<ag>\d+)\s+(?P<a>[^\d\[\s][^\[\]]*[^\s\[\]])\s*(?:\[(?P<m>[A-Za-z]{3})(?:uary|ruary|ch|il|e|y|ust|tember|t|ober|ember)?\.?\s+(?P<d>\d{1,2})[\],;])?(?P<rest>.*)$')
 # date headers
-DH = re.compile(r'[\(\[]\s*(?P<m1>[A-Za-z]{3})[a-z]*\.?\s+(?P<d1>\d{1,2})\s*(?:and|-|&|,)\s*(?:(?P<m2>[A-Za-z]{3})[a-z]*\.?\s+)?(?P<d2>\d{1,2})\s*[\)\]]')
-DH1 = re.compile(r'^\s*[\(\[]\s*(?P<m1>[A-Za-z]{3})[a-z]*\.?\s+(?P<d1>\d{1,2})\s*[\)\]]\s*$')
+DH = re.compile(r'[\(\[]\s*(?P<m1>[A-Za-z]{3})(?:uary|ruary|ch|il|e|y|ust|tember|t|ober|ember)?\.?\s+(?P<d1>\d{1,2})\s*(?:and|-|&|,)\s*(?:(?P<m2>[A-Za-z]{3})(?:uary|ruary|ch|il|e|y|ust|tember|t|ober|ember)?\.?\s+)?(?P<d2>\d{1,2})\s*(?:,\s*(?P<yr>\d{4}))?\s*[\)\]]')
+DH1 = re.compile(r'^\s*[\(\[]\s*(?P<m1>[A-Za-z]{3})(?:uary|ruary|ch|il|e|y|ust|tember|t|ober|ember)?\.?\s+(?P<d1>\d{1,2})\s*[\)\]]\s*$')
 
 
 def mon(s):
@@ -73,14 +73,17 @@ def main():
                 else:
                     rnd = s.strip()
                     legsec = False
+                    dates = None
+                    cur_date = None
             m = DH.search(s)
-            if m and mon(m.group('m1')) and (not m.group('m2') or mon(m.group('m2'))) and re.match(r'^[A-Za-z \-]*[\(\[][^\]\)]*[\)\]]\s*$', s.strip()):
+            if m and mon(m.group('m1')) and (not m.group('m2') or mon(m.group('m2'))) and \
+                    int(m.group('d1')) <= 31 and int(m.group('d2')) <= 31 and len(s.strip()) < 60 and re.match(r'^[A-Za-z \-]*[\(\[][^\]\)]*[\)\]]\s*$', s.strip()):
                 dates = (mon(m.group('m1')), int(m.group('d1')), mon(m.group('m2') or m.group('m1')), int(m.group('d2')))
                 if re.match(r'^\s*(final|semi|quarter|first|second|round)', low):
                     rnd = s.strip()
                 continue
             m = DH1.match(s)
-            if m and mon(m.group('m1')):
+            if m and mon(m.group('m1')) and int(m.group('d1')) <= 31:
                 dates = (mon(m.group('m1')), int(m.group('d1')), None, None)
                 continue
             if re.match(r'^\s*\d+\.\s*\S', s):  # table

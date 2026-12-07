@@ -37,7 +37,16 @@ PLACES = {
     'Syria': 'SYR', 'Damascus': 'SYR', 'Aleppo': 'SYR', 'Homs': 'SYR', 'Latakia': 'SYR',
     'Lebanon': 'LIB', 'Beirut': 'LIB', 'Saida': 'LIB', 'Sidon': 'LIB',
     'Yemen': 'YEM', "Sana'a": 'YEM', 'Sanaa': 'YEM', 'Sana': 'YEM', 'Aden': 'YEM',
-    'Palestine': 'PLE',
+    'Palestine': 'PLE', 'Hudayda': 'YEM', 'Hodeidah': 'YEM', 'Ibb': 'YEM', 'Taizz': 'YEM', 'Mukalla': 'YEM', 'Zabid': 'YEM',
+    'Najaf': 'IRQ', 'Basra': 'IRQ', 'Duhok': 'IRQ', 'Karbala': 'IRQ', 'Kirkuk': 'IRQ',
+    'Ahvaz': 'IRN', 'Qom': 'IRN', 'Shiraz': 'IRN', 'Karadj': 'IRN', 'Karaj': 'IRN', 'Kerman': 'IRN', 'Bandar-Anzali': 'IRN',
+    'Nizwa': 'OMA', 'Sur': 'OMA', 'Batna': 'OMA', 'Kaifan': 'KUW', 'Ras Al-Khaima': 'UAE', 'Ras Al-Khaimah': 'UAE', 'Fujairah': 'UAE',
+    'Deir-ez-Zor': 'SYR', 'Ihsa\'a': 'KSA', 'Al-Ahsa': 'KSA', 'Hofuf': 'KSA', 'Khobar': 'KSA', 'Buraida': 'KSA',
+    'Bukit Jalil': 'MAS', 'Kota Bahru': 'MAS', 'Kota Bharu': 'MAS', 'Ipoh': 'MAS', 'Kangar': 'MAS', 'Paroi': 'MAS', 'Alor Star': 'MAS', 'Pasir Gudang': 'MAS', 'Malacca': 'MAS',
+    'Malang': 'IDN', 'Makassar': 'IDN', 'Ujungpandang': 'IDN', 'Jayapura': 'IDN', 'Medan': 'IDN', 'Semarang': 'IDN', 'Kediri': 'IDN', 'Bojonegoro': 'IDN', 'Wamena': 'IDN', 'Tangerang': 'IDN', 'Bontang': 'IDN', 'Bogor': 'IDN',
+    'Mumbai': 'IND', 'Bombay': 'IND', 'Pune': 'IND', 'Faisalabad': 'PAK', 'Peshawar': 'PAK', 'Mandalay': 'MYA',
+    'Gwangyang': 'KOR', 'Kawasaki': 'JPN', 'Shizuoka': 'JPN', 'Thu Dau Mot': 'VIE', 'Qui Nhon': 'VIE', 'Plei Ku': 'VIE', 'Tan An': 'VIE', 'Vinh': 'VIE', 'Hà Noi': 'VIE', 'Ha Noi': 'VIE', 'Danang': 'VIE', 'Da Nang': 'VIE',
+    'Zhengzhou': 'CHN', 'Nanjing': 'CHN', 'Mary': 'TKM', 'Balkanabat': 'TKM', 'Bacolod': 'PHI', 'Osh': 'KGZ', 'Kyzyl-Kiya': 'KGZ', 'Pavlodar': 'KAZ', 'Kulob': 'TJK', 'Kulyab': 'TJK', 'Khujand': 'TJK', 'Qarshi': 'UZB',
     'India': 'IND', 'Calcutta': 'IND', 'Kolkata': 'IND', 'Goa': 'IND', 'Margao': 'IND', 'New Delhi': 'IND', 'Delhi': 'IND', 'Bangalore': 'IND',
     'Pakistan': 'PAK', 'Karachi': 'PAK', 'Quetta': 'PAK', 'Lahore': 'PAK', 'Islamabad': 'PAK',
     'Bangladesh': 'BAN', 'Dhaka': 'BAN', 'Dacca': 'BAN',
@@ -83,11 +92,11 @@ COMP_HDR = [
 ]
 
 ROUND_KW = [
-    (r'third place|3rd place', '3rd'), (r'semi-?finals?', 'sf'), (r'quarter-?finals?', 'qf'),
-    (r'1/8|round of 16|eighth-?finals?|second stage', 'r16'), (r'^final tournament|^final round|^final stage', 'final-tournament'),
-    (r'^finals?\b', 'final'), (r'group stage', 'group'), (r'^first round', 'r1'), (r'^second round', 'r2'),
-    (r'^third round', 'r3'), (r'^fourth round', 'r4'), (r'first qualifying', 'q1'), (r'second qualifying', 'q2'),
-    (r'third qualifying', 'q3'), (r'qualifying|preliminary|play-?off round|playoff round|play-off', 'qual'),
+    (r'^third place|^3rd place|^match for third', '3rd'), (r'^semi-?finals?', 'sf'), (r'^quarter-?finals?', 'qf'),
+    (r'^1/8|^round of 16|^eighth-?finals?|^second stage', 'r16'), (r'^final tournament|^final round|^final stage', 'final-tournament'),
+    (r'^finals?\b', 'final'), (r'^group stage', 'group'), (r'^first round', 'r1'), (r'^second round', 'r2'),
+    (r'^third round', 'r3'), (r'^fourth round', 'r4'), (r'^first qualifying', 'q1'), (r'^second qualifying', 'q2'),
+    (r'^third qualifying', 'q3'), (r'^(qualifying|preliminary|play-?off round|playoff round|play-?offs?\b(?! for))', 'qual'),
     (r'^knockout|^knock-out', 'ko'), (r'^intermediate', 'r2'),
 ]
 SUB_RE = re.compile(r'^(Group\s+\S+|West(ern)?\s+(Asia|Zone)|East(ern)?\s+(Asia|Zone)|Central\s+(Asia|Zone)|South(ern)?\s+Asia|South[- ]East\s+Asia|ASEAN|Gulf|Middle East|Far East|Zone\b|Asean)', re.I)
@@ -110,6 +119,10 @@ def parse_dates(txt):
     out = []
     cur = None
     yr = None
+    # day ranges ('Aug 20-24', 'Aug 25-Sep 14') -> month only
+    if re.search(r'(' + MON_RE + r')\s*\d{1,2}\s*-\s*(' + MON_RE + r')\s*\d{1,2}', txt):
+        return [], None  # cross-month windows: leg dates unknown
+    txt = re.sub(r'(' + MON_RE + r')\s*\d{1,2}\s*-\s*\d{1,2}\b', r'\1 ~', txt)
     my = re.search(r'\b(19[89]\d|20[01]\d)\b', txt)
     if my:
         yr = int(my.group(1))
@@ -218,6 +231,21 @@ def parse_result_tokens(res):
     return info
 
 
+class _M:
+    def __init__(self, d):
+        self.d = d
+
+    def group(self, k):
+        return self.d[k]
+
+
+def ko_match(l):
+    if len(l) >= 58 and l[24] == ' ' and l[25:28] in RS2FIFA and l[28:30] == '  ' and l[54] == ' ' \
+            and l[55:58] in RS2FIFA and l[:24].strip() and l[30:54].strip():
+        return _M(dict(t1=l[:24].strip(), c1=l[25:28], t2=l[30:54].strip(), c2=l[55:58], res=l[58:]))
+    return KO_RE.match(l)
+
+
 class Parser:
     def __init__(self, fname, text):
         self.f = fname
@@ -230,7 +258,8 @@ class Parser:
         self.sub = ''
         self.venue1 = ('', '')  # from round-level header
         self.venue2 = ('', '')  # from sub-level header
-        self.hdr_dates = []      # dates from header block
+        self.round_dates = []
+        self.sub_dates = []
         self.hdr_year = None
         self.cur_date = None     # date carried for continuation lines
         self.in_header_block = True
@@ -269,7 +298,7 @@ class Parser:
         if m is None:
             return None
         if y is None:
-            y = self.hdr_year or self.season_year(m)
+            y = self.hdr_year  # None -> inferred later (afc_build.py)
         return [y, m, d]
 
     def run(self):
@@ -294,7 +323,7 @@ class Parser:
                     self.round = ''
                     self.sub = ''
                     self.venue1 = self.venue2 = ('', '')
-                    self.hdr_dates, self.hdr_year = [], None
+                    self.round_dates, self.sub_dates, self.hdr_year = [], [], None
                     hit = True
             if hit or self.comp is None or s.startswith('About this document') or s.startswith('Topscorers'):
                 if s.startswith('About this document') or s.startswith('Topscorers'):
@@ -308,7 +337,7 @@ class Parser:
                 continue
             # standings
             ms = STAND_RE.match(l) or STAND_RE2.match(l)
-            if ms and not KO_RE.match(l):
+            if ms and not ko_match(l):
                 self.group_stand.append(ms.group('name').strip())
                 i += 1
                 continue
@@ -322,7 +351,7 @@ class Parser:
                 i += 1
                 continue
             # KO line with codes
-            mk = KO_RE.match(l)
+            mk = ko_match(l)
             if mk and not l.startswith(' '):
                 self.ko_line(i, mk)
                 self.in_header_block = False
@@ -347,42 +376,46 @@ class Parser:
         s = l.strip()
         for r in self.rows:
             r['fn_pending'] = False
+        if re.match(r'^(NB|N\.B\.|Note|Topscorer|Top scorer|Players|Coach|Sources?|Thanks)', s, re.I):
+            return
+        if re.match(r'^Play-?off for', s, re.I):
+            return
         rc = classify_header(s)
         sub = SUB_RE.match(s)
+        if rc == 'group' and re.search('stage', s, re.I):
+            sub = None
         # date-only header line "(Sep 2 and 16)"
         if s.startswith('(') and re.search(MON_RE, s) and not rc:
             ds, yr = parse_dates(s)
             if ds:
-                self.hdr_dates, self.hdr_year = ds, yr
+                self.sub_dates, self.hdr_year = ds, yr or self.hdr_year
             p, cc = venue_from_header(s)
             if cc:
                 self.venue2 = (p, cc)
             return
-        if rc and not (sub and rc in ('group',) and not re.search('stage', s, re.I)):
-            if rc == 'final-tournament' or not sub:
-                self.emit_group()
-                self.round = rc
-                self.sub = ''
-                self.venue1 = venue_from_header(s)
-                self.venue2 = ('', '')
-                ds, yr = parse_dates(re.sub(r'^[^(]*', '', s) if '(' in s else '')
-                self.hdr_dates, self.hdr_year = ds, yr
-                self.cur_date = None
-                self.in_header_block = True
-                return
+        if rc and (rc == 'final-tournament' or not sub):
+            self.emit_group()
+            self.round = rc
+            self.sub = ''
+            self.venue1 = venue_from_header(s)
+            self.venue2 = ('', '')
+            ds, yr = parse_dates(re.sub(r'^[^(]*', '', s) if '(' in s else '')
+            self.round_dates, self.sub_dates, self.hdr_year = ds, [], yr
+            self.cur_date = None
+            self.in_header_block = True
+            return
         if sub:
             self.emit_group()
             self.sub = s
             self.venue2 = venue_from_header(s)
             ds, yr = parse_dates(re.sub(r'^[^(]*', '', s) if '(' in s else '')
-            self.hdr_dates, self.hdr_year = ds, (yr or self.hdr_year if ds else None) if ds else (self.hdr_year if False else None)
-            if not ds:
-                # keep round-level dates
-                pass
+            self.sub_dates = ds
+            if yr:
+                self.hdr_year = yr
             self.cur_date = None
             return
         # other note lines: venue hints like 'Played as tournament in Dubai', 'Tournament (in Jakarta ...)'
-        if re.match(r'^(Played|Tournament|All matches|Matches|Final Tournament|Centralised|Centralized)', s):
+        if re.match(r'^(Played|Tournament|All matches|Matches|Centralised|Centralized)', s):
             p, cc = venue_from_header(s)
             if cc:
                 if self.sub:
@@ -392,10 +425,9 @@ class Parser:
         if re.match(r'^Round \d', s):
             self.emit_group()
             self.sub = s
-            m = re.search(r'\[([^\]]*)\]', s)
-            if m:
-                ds, yr = parse_dates(m.group(1))
-                self.hdr_dates = ds
+            self.cur_date = None
+            m = re.search(r'\[([^\]]*)\]', s) or re.search(r'\(([^)]*)\)', s)
+            self.sub_dates = parse_dates(m.group(1))[0] if m else []
 
     def footnote(self, mk, text, li):
         rows = [r for r in self.rows if r.get('marker') == mk and r.get('fn_pending')]
@@ -410,7 +442,7 @@ class Parser:
         legs = info['legs']
         if not legs:
             return
-        dates = list(self.hdr_dates)
+        dates = list(self.sub_dates or self.round_dates)
         rows = []
         nlegs = 1 if len(legs) == 1 else 2
         # pattern 'N-N       N-Nw' (one leg + agg)?  treat legs[0], legs[1] = leg1, leg2, rest=agg
@@ -495,8 +527,9 @@ class Parser:
                 date = self.cur_date
             elif not l.startswith(' '):
                 rest = s
-                if self.hdr_dates and len(self.hdr_dates) == 1 and self.hdr_dates[0][1]:
-                    date = self.mkdate(*self.hdr_dates[0])
+                hd = self.sub_dates or self.round_dates
+                if hd and len(hd) == 1 and hd[0][1]:
+                    date = self.mkdate(*hd[0])
             else:
                 return False
         rest = rest.rstrip()

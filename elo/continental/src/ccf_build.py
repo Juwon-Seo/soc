@@ -147,6 +147,11 @@ def main():
         if 'neutral' in o: neutral = o['neutral']
         if o.get('swap'):
             home, away, hcc, acc, hg, ag = away, home, acc, hcc, ag, hg
+        for rk, rv in ovr.items():
+            if '@' in rk:
+                f, rng = rk.split('@'); a, b = map(int, rng.split('-'))
+                if f == m['file'] and a <= m['line'] <= b:
+                    if 'year' in rv and m['date']: m['date'] = str(rv['year']) + m['date'][4:]
         date = o.get('date', m['date']) or str(m['season'])
         if 'date_md' in o and m['date']:
             mon = {k: i + 1 for i, k in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}
@@ -154,6 +159,7 @@ def main():
             date = '%s-%02d-%02d' % (m['date'][:4], mon[mn[:3].lower()], int(dd))
         rnd = (m['zone'] + ' ' if m['zone'] and m['zone'] != 'Final' and m['zone'] not in m['round'] else '') + m['round']
         rnd = o.get('round', rnd)
+        rnd = re.sub(r'\s+', ' ', re.sub(r'\[[^\]]*\]', '', rnd)).strip().replace('Geoup', 'Group')
         if m.get('leg'): rnd = rnd + ' L%d' % m['leg']
         forfeit = o.get('forfeit', m.get('awd', False))
         if forfeit and not rnd.endswith('-forfeit'): rnd += '-forfeit'
@@ -178,6 +184,9 @@ def main():
             rows.append(dict(comp=w['comp'], season=w['season'], date=w['date'], round=rnd, home=w['team1'], home_cc=c1,
                              away=w['team2'], away_cc=c2, hg=w['g1'], ag=w['g2'], aet=w['aet'], neutral=0,
                              src='wikipedia', _key='wiki', _flags=[], _notes=[], _venue=w['stadium']))
+    FIX = {'Settle Sounders': 'Seattle Sounders', 'Coloraro Rapids': 'Colorado Rapids', 'xelajú MC': 'Xelajú MC'}
+    for r in rows:
+        r['home'] = FIX.get(r['home'], r['home']); r['away'] = FIX.get(r['away'], r['away'])
     allrows = rows
     rows = [r for r in rows if r['home_cc'] != r['away_cc']]
     rows.sort(key=lambda r: (r['comp'] != 'CCC' and r['comp'] != 'CCL', r['comp'], r['season'], r['date'] or '9999'))

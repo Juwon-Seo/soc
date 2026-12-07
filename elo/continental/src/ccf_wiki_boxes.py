@@ -3,7 +3,7 @@
 usage: python3 -I ccf_wiki_boxes.py <comp> <season> <wikitext> [<wikitext> ...]  -> JSON lines on stdout
 Fields: comp, season, date, round(section heading), team1, cc1, team2, cc2, g1, g2, aet, stadium
 """
-import sys, re, json
+import sys, re, json, html
 from datetime import datetime
 
 MON = {m: i + 1 for i, m in enumerate(['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
@@ -55,6 +55,7 @@ def main():
             for line in re.split(r'\n\s*\|', '\n' + body):
                 if '=' in line:
                     k, v = line.split('=', 1); f[k.strip()] = v.strip()
+            f['score'] = html.unescape(f.get('score', ''))
             score = re.sub(r'<[^>]+>|\[\[[^]|]*\||\]\]|\[\S+\s|\]', '', f.get('score', ''))
             ms = re.search(r'(\d+)\s*[–-]\s*(\d+)', score)
             if not ms: continue
@@ -66,6 +67,26 @@ def main():
                        pen=clean_team(f.get('penaltyscore', '')),
                        stadium=clean_team(f.get('stadium', '')))
             print(json.dumps(rec, ensure_ascii=False))
+        # {{TwoLegResult|t1|cc1|agg|t2|cc2|leg1|leg2}} (scores from t1's view)
+        for m in re.finditer(r'\{\{\s*TwoLegResult\s*\|(.*?)\}\}\s*$', t, re.M):
+            parts = []
+            depth = 0; cur = ''
+            for ch in m.group(1):
+                if ch in '[{': depth += 1
+                if ch in ']}': depth -= 1
+                if ch == '|' and depth == 0: parts.append(cur); cur = ''
+                else: cur += ch
+            parts.append(cur)
+            if len(parts) < 7: continue
+            def sc(x):
+                x = html.unescape(re.sub(r'\[\[[^|\]]*\||\]\]', '', x))
+                mm = re.search(r'(\d+)\s*[–-]\s*(\d+)', x)
+                return (int(mm.group(1)), int(mm.group(2))) if mm else None
+            t1, c1, t2, c2 = clean_team(parts[0].replace("'''", '')), parts[1].strip(), clean_team(parts[3].replace("'''", '')), parts[4].strip()
+            l1, l2 = sc(parts[5]), sc(parts[6])
+            aet = 1 if re.search(r'a\.e\.t|aet', parts[6]) else 0
+            if l1: print(json.dumps(dict(comp=comp, season=season, date='', round='TLR', team1=t1, cc1=c1, team2=t2, cc2=c2, g1=l1[0], g2=l1[1], aet=0, pen='', stadium='', leg=1), ensure_ascii=False))
+            if l2: print(json.dumps(dict(comp=comp, season=season, date='', round='TLR', team1=t2, cc1=c2, team2=t1, cc2=c1, g1=l2[1], g2=l2[0], aet=aet, pen='', stadium='', leg=2), ensure_ascii=False))
 
 
 if __name__ == '__main__':

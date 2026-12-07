@@ -20,7 +20,12 @@ FLAGFIX = {'KOR': 'KOR', 'PRK': 'PRK', 'MAL': 'MAS', 'MYS': 'MAS', 'INA': 'IDN',
            'NPL': 'NEP', 'IRI': 'IRN', 'GUM': 'GUM', 'Saudi Arabia': 'KSA', 'South Korea': 'KOR', 'Japan': 'JPN',
            'China': 'CHN', 'Qatar': 'QAT', 'Iran': 'IRN', 'United Arab Emirates': 'UAE', 'Iraq': 'IRQ',
            'Kuwait': 'KUW', 'Uzbekistan': 'UZB', 'Australia': 'AUS', 'Thailand': 'THA', 'Indonesia': 'IDN',
-           'USA': 'USA', 'MEX': 'MEX'}
+           'USA': 'USA', 'MEX': 'MEX', 'North Yemen': 'YEM', 'South Yemen': 'YEM', 'Bahrain': 'BHR', 'Sri Lanka': 'SRI',
+           'Maldives': 'MDV', 'Afghanistan': 'AFG', 'Singapore': 'SIN', 'Malaysia': 'MAS', 'Brunei': 'BRU', 'Burma': 'MYA',
+           'Philippines': 'PHI', 'North Korea': 'PRK', 'Lebanon': 'LIB', 'Bangladesh': 'BAN', 'HK': 'HKG', 'Syria': 'SYR',
+           "Ba'athist Syria": 'SYR', 'Vietnam': 'VIE', 'Korea Republic': 'KOR', 'Myanmar': 'MYA', 'Jordan': 'JOR',
+           'Oman': 'OMA', 'Pakistan': 'PAK', 'Palestine': 'PLE', 'Tajikistan': 'TJK', 'Yemen': 'YEM', 'India': 'IND',
+           'PRC': 'CHN', 'Hong Kong': 'HKG', 'Macau': 'MAC'}
 
 
 def edition_of(fn):

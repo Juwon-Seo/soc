@@ -80,7 +80,17 @@ def best(short, cands):
     sc.sort(key=lambda x: -x[0])
     if not sc or sc[0][0] == 0:
         return 0, None
-    if len(sc) > 1 and sc[1][0] == sc[0][0] and flat(norm(sc[1][1])) != flat(norm(sc[0][1])):
+    tiedk = {flat(norm(c, True)) for v, c in sc if v == sc[0][0]}
+    if len(tiedk) > 1:
+        # tie: try parenthetical (city) to disambiguate, e.g. 'Al-Ittihad (A.)' vs 'Al-Ittihad (Aleppo)'
+        ps = re.findall(r'\(([^)]*)\)', short)
+        if ps:
+            rx = abbrev_re(ps[0])
+            tied = [c for v, c in sc if v == sc[0][0]]
+            hits = [c for c in tied if any(rx and rx.match(flat(norm(x))) or flat(norm(x)).startswith(flat(norm(ps[0])))
+                                           for x in re.findall(r'\(([^)]*)\)', c))]
+            if len(hits) == 1:
+                return sc[0][0], hits[0]
         return sc[0][0] * 0.5, sc[0][1]  # ambiguous
     return sc[0]
 
@@ -213,6 +223,9 @@ def main():
         fx.update(row_fix.get(rid_leg, {}))
         if fx.get('drop'):
             continue
+        for a_, b_, rr in man.get('round_range', {}).get(r['file'], []):
+            if a_ <= r['line'] <= b_:
+                fx.setdefault('round_fix', rr)
         comp, season = r['comp'], r['season']
         if r['kind'] == 'pair':
             pair = r.get('pair')
@@ -259,9 +272,14 @@ def main():
     for r in out:
         comp, season = r['comp'], r['season']
         if r['hg'] is None:
-            if 'awd' in r['flags']:
-                pass
-            continue
+            # awarded match: keep only if it was actually played (original score known)
+            txt = (r.get('fn', '') + ' ' + r.get('bracket', ''))
+            ma = re.search(r'awarded (\d+)-(\d+)', txt)
+            if 'awd' in r['flags'] and ma and 'not played' not in txt and re.search(r'original score|won \d+-\d+', txt):
+                r['hg'], r['ag'] = int(ma.group(1)), int(ma.group(2))
+                r['forfeit'] = True
+            else:
+                continue
         if not r['cc1'] or not r['cc2']:
             continue
         # venue / neutral
@@ -323,9 +341,17 @@ def main():
             y2 = r['season'] if mlab.group(2) else None
         if d and d[0] is None:
             cut = cut_fix.get('%s|%s' % (r['file'], comp), 7)
-            d[0] = y1 if (y2 is None or d[1] >= cut) else y2
+            yr_fix = [yy for a_, b_, yy in man.get('year_range', {}).get(r['file'], []) if a_ <= r['line'] <= b_]
+            if yr_fix:
+                d[0] = yr_fix[0]
+            elif comp == 'ASC' and y2:
+                d[0] = y2
+            else:
+                d[0] = y1 if (y2 is None or d[1] >= cut) else y2
         elif d and r.get('date_inferred') is None and d[1] and y2 and not r.get('explicit_year'):
             pass
+        if r.get('pens') and r['kind'] == 'ko':
+            r['aet'] = True
         rnd = ROUND_OUT.get(r['round'], r['round'])
         if comp in ('ASC',):
             rnd = 'final'
@@ -338,7 +364,7 @@ def main():
             rnd += '-forfeit'
         final.append(dict(comp=comp, season=season, date=d, round=rnd, home=home, home_cc=hcc, away=away,
                           away_cc=acc_, hg=hg, ag=ag, aet=1 if r['aet'] else 0, neutral=neutral, src='rsssf',
-                          _id=r['file'] + ':' + str(r['line']) + (':%d' % leg if leg else ''), _how=r['how'],
+                          _id=r['file'] + ':' + str(r['line']) + (':%d' % leg if leg else ''), _ed=r['season'], _how=r['how'],
                           _venue=r.get('venue', ''), _sub=r.get('sub', ''), _pens=r.get('pens')))
     for e in extra:
         e = dict(e)
@@ -394,12 +420,12 @@ def main():
                 fo.write('\t'.join(map(str, l)) + '\n')
         with open(os.path.join(diag, 'all_rows.tsv'), 'w') as fo:
             for f in final:
-                fo.write('\t'.join(str(f.get(k, '')) for k in ['_id'] + cols + ['_how', '_venue', '_sub', '_pens', '_datesrc']) + '\n')
+                fo.write('\t'.join(str(f.get(k, '')) for k in ['_id'] + cols + ['_how', '_venue', '_sub', '_pens', '_datesrc', '_ed']) + '\n')
         # team -> code listing
         tc = collections.defaultdict(collections.Counter)
         for f in final:
-            tc[f['home']][f['home_cc'] + ':' + str(f['_how'][0] if f['_how'] else '')] += 1
-            tc[f['away']][f['away_cc'] + ':' + str(f['_how'][1] if f['_how'] else '')] += 1
+            tc[f['home']][f['home_cc'] + ':' + str(f.get('_how', ['x', 'x'])[0])] += 1
+            tc[f['away']][f['away_cc'] + ':' + str(f.get('_how', ['x', 'x'])[1])] += 1
         with open(os.path.join(diag, 'teams.tsv'), 'w') as fo:
             for t in sorted(tc):
                 fo.write('%s\t%s\n' % (t, dict(tc[t])))

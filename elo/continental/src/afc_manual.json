@@ -1,1 +1,23 @@
-{}
+{
+ "_doc": "Manual corrections for afc_build.py. row ids are file:line[:leg] of the RSSSF text pages.",
+ "round_range": {"ascup86.txt": [[26, 144, "qual"]], "ascup90.txt": [[108, 154, "qual"]]},
+ "year_range": {"ascup03.txt": [[110, 400, 2003]]},
+ "team_cc": {
+  "Kopt-Dag Dushanbe": "TKM", "Geylang Intl.": "SIN", "PIA": "PAK", "Chonbuk Hyundai M.": "KOR",
+  "Shandong L.T.": "CHN", "Shandong L. Taishan": "CHN", "Mash'al Muborak": "UZB", "Ðà Nang": "VIE",
+  "GÐT Long An": "VIE", "ÐT.Long An": "VIE", "DPM.Nam Dinh": "VIE", "Nam Dinh": "VIE",
+  "Jeonbok Hyundai Motors": "KOR", "Jeonbok Hyundai": "KOR", "Merv Club Mary": "TKM", "Ravshan Kulyab": "TJK",
+  "Negeri Sembilan": "MAS", "Nisa Asgabat": "TKM", "Nisa": "TKM", "Al-Mabarra": "LIB", "Saham": "OMA",
+  "Navibank Sai Gon": "VIE", "XM XT.Sai Gon": "VIE", "Wadi Al-Neiss": "PLE"
+ },
+ "team_cc_edition": {},
+ "row_fix": {"ascup2014.txt:131": {"date": [2014, 2, 26]}},
+ "pair_split": {"Fbe 26: Al-Sadd-Sepahan": ["Al-Sadd", "Sepahan"]},
+ "season": {},
+ "year_cut": {},
+ "extra_rows": [
+  {"comp": "AFCC", "season": 2013, "date": [2013, 4, 10], "round": "group", "home": "Warriors", "home_cc": "SIN",
+   "away": "Churchill Brothers (Goa)", "away_cc": "IND", "hg": 1, "ag": 0, "aet": 0, "neutral": 0, "src": "rsssf",
+   "_id": "ascup2013.txt:320", "_ed": 2013}
+ ]
+}
