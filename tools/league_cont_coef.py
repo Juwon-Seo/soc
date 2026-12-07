@@ -23,7 +23,7 @@ Y0, Y1 = 1985, 2016
 SMOOTH, RIDGE, CONF_SMOOTH, GDCAP = 6.0, 0.3, 60.0, 3
 CONF = {
  'CONMEBOL': 'BRA ARG URU PAR CHI COL PER ECU VEN BOL'.split(),
- 'CONCACAF': 'MEX USA CAN CRC HON GUA SLV PAN JAM TRI HAI SUR NCA BLZ PUR ATG BRB CUB DOM GUY GPE MTQ ANT SKN LCA VIN GRN ARU CUW BER CAY TCA'.split(),
+ 'CONCACAF': 'MEX USA USA0 CAN CRC HON GUA SLV PAN JAM TRI HAI SUR NCA BLZ PUR ATG BRB CUB DOM GUY GPE MTQ ANT SKN LCA VIN GRN ARU CUW BER CAY TCA'.split(),
  'AFC': 'JPN KOR CHN KSA QAT UAE IRN IRQ UZB KUW BHR OMA JOR SYR LIB THA VIE IDN MAS SIN HKG AUS IND PRK KAZ TKM TJK KGZ YEM PLE MDV BAN SRI NEP MYA LAO CAM PHI MAC TPE MGL GUM BRU AFG PAK'.split(),
 }
 MAIN = {'CONMEBOL': CONF['CONMEBOL'], 'CONCACAF': ['MEX', 'USA', 'CRC', 'HON', 'GUA', 'SLV'],
@@ -42,6 +42,8 @@ def load():
             if 'forfeit' in r.get('round', ''): continue
             h, a = r['home_cc'].strip().upper(), r['away_cc'].strip().upper()
             if h == a or not (Y0 <= y <= Y1): continue
+            # MLS(1996~) 이전 미국 클럽(아마추어·지역 리그)은 다른 리그로 따로 둔다
+            if y < 1996: h, a = ('USA0' if h == 'USA' else h), ('USA0' if a == 'USA' else a)
             M.append((y, h, a, max(-GDCAP, min(GDCAP, hg - ag)), r.get('neutral', '0').strip() == '1', os.path.basename(f)))
     return M
 

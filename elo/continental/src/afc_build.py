@@ -369,7 +369,30 @@ def main():
     for e in extra:
         e = dict(e)
         e.setdefault('_id', 'extra')
+        e.setdefault('_ed', e['season'])
         final.append(e)
+    # A3 Champions Cup and Pan-Pacific Championship: Wikipedia boxes (A3 scores checked against RSSSF pages)
+    A3_HOST = {'2003': 'JPN', '2004': 'CHN', '2005': 'KOR', '2006': 'JPN', '2007': 'CHN'}
+    PPC_DATES = man.get('ppc_dates', {})
+    for ek, e in sorted(wiki.items()):
+        comp, yr = ek.split('|')
+        if comp not in ('A3', 'PPC'):
+            continue
+        for i, b in enumerate(e['boxes']):
+            if not b['score']:
+                continue
+            host = A3_HOST.get(yr) if comp == 'A3' else ('USA' if 'California' in b['stadium'] else '')
+            home, hcc, away, acc_, hg, ag = b['t1'], b['c1'], b['t2'], b['c2'], b['score'][0], b['score'][1]
+            neutral = 1
+            if host and acc_ == host and hcc != host:
+                home, hcc, away, acc_, hg, ag = away, acc_, home, hcc, ag, hg
+            if host and hcc == host:
+                neutral = 0
+            d = b['date'] or PPC_DATES.get('%s|%s|%s' % (yr, b['t1'], b['t2']))
+            rnd = 'group' if comp == 'A3' else PPC_DATES.get('%s|%s|%s|round' % (yr, b['t1'], b['t2']), '')
+            final.append(dict(comp=comp, season=int(yr), date=d, round=rnd, home=home, home_cc=hcc, away=away,
+                              away_cc=acc_, hg=hg, ag=ag, aet=1 if b['aet'] else 0, neutral=neutral,
+                              src='rsssf' if comp == 'A3' else 'wikipedia', _id='wiki:%s:%d' % (ek, i), _ed=int(yr)))
 
     # date completion from wikipedia boxes (same edition, same countries & score)
     for f in final:

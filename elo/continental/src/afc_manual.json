@@ -1,23 +1,309 @@
 {
  "_doc": "Manual corrections for afc_build.py. row ids are file:line[:leg] of the RSSSF text pages.",
- "round_range": {"ascup86.txt": [[26, 144, "qual"]], "ascup90.txt": [[108, 154, "qual"]]},
- "year_range": {"ascup03.txt": [[110, 400, 2003]]},
- "team_cc": {
-  "Kopt-Dag Dushanbe": "TKM", "Geylang Intl.": "SIN", "PIA": "PAK", "Chonbuk Hyundai M.": "KOR",
-  "Shandong L.T.": "CHN", "Shandong L. Taishan": "CHN", "Mash'al Muborak": "UZB", "Ðà Nang": "VIE",
-  "GÐT Long An": "VIE", "ÐT.Long An": "VIE", "DPM.Nam Dinh": "VIE", "Nam Dinh": "VIE",
-  "Jeonbok Hyundai Motors": "KOR", "Jeonbok Hyundai": "KOR", "Merv Club Mary": "TKM", "Ravshan Kulyab": "TJK",
-  "Negeri Sembilan": "MAS", "Nisa Asgabat": "TKM", "Nisa": "TKM", "Al-Mabarra": "LIB", "Saham": "OMA",
-  "Navibank Sai Gon": "VIE", "XM XT.Sai Gon": "VIE", "Wadi Al-Neiss": "PLE"
+ "round_range": {
+  "ascup86.txt": [
+   [
+    26,
+    144,
+    "qual"
+   ]
+  ],
+  "ascup90.txt": [
+   [
+    108,
+    154,
+    "qual"
+   ]
+  ]
  },
- "team_cc_edition": {},
- "row_fix": {"ascup2014.txt:131": {"date": [2014, 2, 26]}},
- "pair_split": {"Fbe 26: Al-Sadd-Sepahan": ["Al-Sadd", "Sepahan"]},
+ "year_range": {
+  "ascup03.txt": [
+   [
+    110,
+    400,
+    2003
+   ]
+  ],
+  "ascup90.txt": [
+   [
+    108,
+    135,
+    1989
+   ]
+  ],
+  "ascup91.txt": [
+   [
+    105,
+    125,
+    1991
+   ]
+  ]
+ },
+ "team_cc": {
+  "Kopt-Dag Dushanbe": "TKM",
+  "Geylang Intl.": "SIN",
+  "PIA": "PAK",
+  "Chonbuk Hyundai M.": "KOR",
+  "Shandong L.T.": "CHN",
+  "Shandong L. Taishan": "CHN",
+  "Mash'al Muborak": "UZB",
+  "Ðà Nang": "VIE",
+  "GÐT Long An": "VIE",
+  "ÐT.Long An": "VIE",
+  "DPM.Nam Dinh": "VIE",
+  "Nam Dinh": "VIE",
+  "Jeonbok Hyundai Motors": "KOR",
+  "Jeonbok Hyundai": "KOR",
+  "Merv Club Mary": "TKM",
+  "Ravshan Kulyab": "TJK",
+  "Negeri Sembilan": "MAS",
+  "Nisa Asgabat": "TKM",
+  "Nisa": "TKM",
+  "Al-Mabarra": "LIB",
+  "Saham": "OMA",
+  "Navibank Sai Gon": "VIE",
+  "XM XT.Sai Gon": "VIE",
+  "Wadi Al-Neiss": "PLE",
+  "SAF": "SIN"
+ },
+ "team_cc_edition": {
+  "ACC|1990|Al Arabi": "KUW"
+ },
+ "row_fix": {
+  "ascup2014.txt:131": {
+   "date": [
+    2014,
+    2,
+    26
+   ]
+  }
+ },
+ "pair_split": {
+  "Fbe 26: Al-Sadd-Sepahan": [
+   "Al-Sadd",
+   "Sepahan"
+  ]
+ },
  "season": {},
  "year_cut": {},
  "extra_rows": [
-  {"comp": "AFCC", "season": 2013, "date": [2013, 4, 10], "round": "group", "home": "Warriors", "home_cc": "SIN",
-   "away": "Churchill Brothers (Goa)", "away_cc": "IND", "hg": 1, "ag": 0, "aet": 0, "neutral": 0, "src": "rsssf",
-   "_id": "ascup2013.txt:320", "_ed": 2013}
- ]
+  {
+   "comp": "AFCC",
+   "season": 2013,
+   "date": [
+    2013,
+    4,
+    10
+   ],
+   "round": "group",
+   "home": "Warriors",
+   "home_cc": "SIN",
+   "away": "Churchill Brothers (Goa)",
+   "away_cc": "IND",
+   "hg": 1,
+   "ag": 0,
+   "aet": 0,
+   "neutral": 0,
+   "src": "rsssf",
+   "_id": "ascup2013.txt:320",
+   "_ed": 2013
+  },
+  {
+   "comp": "ACC",
+   "season": 1986,
+   "date": [
+    1986,
+    4,
+    14
+   ],
+   "round": "qual",
+   "home": "Al-Hilal",
+   "home_cc": "KSA",
+   "away": "Al-Bahrain",
+   "away_cc": "BHR",
+   "hg": 2,
+   "ag": 1,
+   "aet": 0,
+   "neutral": 0,
+   "src": "wikipedia",
+   "_id": "wiki-only:1986 ACC GCC group (RSSSF: results unknown)",
+   "_ed": 1987
+  },
+  {
+   "comp": "ACC",
+   "season": 1986,
+   "date": [
+    1986,
+    4,
+    17
+   ],
+   "round": "qual",
+   "home": "Al-Hilal",
+   "home_cc": "KSA",
+   "away": "Dhofar",
+   "away_cc": "OMA",
+   "hg": 2,
+   "ag": 1,
+   "aet": 0,
+   "neutral": 0,
+   "src": "wikipedia",
+   "_id": "wiki-only:1986 ACC GCC group",
+   "_ed": 1987
+  },
+  {
+   "comp": "ACC",
+   "season": 1986,
+   "date": [
+    1986,
+    4,
+    20
+   ],
+   "round": "qual",
+   "home": "Al-Hilal",
+   "home_cc": "KSA",
+   "away": "Al-Arabi (Doha)",
+   "away_cc": "QAT",
+   "hg": 1,
+   "ag": 2,
+   "aet": 0,
+   "neutral": 0,
+   "src": "wikipedia",
+   "_id": "wiki-only:1986 ACC GCC group",
+   "_ed": 1987
+  },
+  {
+   "comp": "ACC",
+   "season": 1986,
+   "date": [
+    1986,
+    4,
+    23
+   ],
+   "round": "qual",
+   "home": "Al-Hilal",
+   "home_cc": "KSA",
+   "away": "Al-Nasr (Dubai)",
+   "away_cc": "UAE",
+   "hg": 5,
+   "ag": 0,
+   "aet": 0,
+   "neutral": 0,
+   "src": "wikipedia",
+   "_id": "wiki-only:1986 ACC GCC group",
+   "_ed": 1987
+  },
+  {
+   "comp": "ACC",
+   "season": 1986,
+   "date": [
+    1986,
+    4,
+    26
+   ],
+   "round": "qual",
+   "home": "Al-Hilal",
+   "home_cc": "KSA",
+   "away": "Al-Arabi (Kuwait)",
+   "away_cc": "KUW",
+   "hg": 3,
+   "ag": 1,
+   "aet": 0,
+   "neutral": 0,
+   "src": "wikipedia",
+   "_id": "wiki-only:1986 ACC GCC group",
+   "_ed": 1987
+  },
+  {
+   "comp": "ACC",
+   "season": 1986,
+   "date": [
+    1986,
+    8,
+    null
+   ],
+   "round": "qual",
+   "home": "Saunders SC (Colombo)",
+   "home_cc": "SRI",
+   "away": "Habib Bank Limited (Karachi)",
+   "away_cc": "PAK",
+   "hg": 2,
+   "ag": 1,
+   "aet": 0,
+   "neutral": 0,
+   "src": "wikipedia",
+   "_id": "wiki-only:1986 ACC group 4 Colombo",
+   "_ed": 1987
+  },
+  {
+   "comp": "ACC",
+   "season": 1986,
+   "date": [
+    1986,
+    8,
+    null
+   ],
+   "round": "qual",
+   "home": "Habib Bank Limited (Karachi)",
+   "home_cc": "PAK",
+   "away": "Victory SC (Maldives)",
+   "away_cc": "MDV",
+   "hg": 2,
+   "ag": 2,
+   "aet": 0,
+   "neutral": 1,
+   "src": "wikipedia",
+   "_id": "wiki-only:1986 ACC group 4 Colombo",
+   "_ed": 1987
+  }
+ ],
+ "ppc_dates": {
+  "2008|Gamba Osaka|Los Angeles Galaxy": [
+   2008,
+   2,
+   20
+  ],
+  "2008|Gamba Osaka|Los Angeles Galaxy|round": "sf",
+  "2008|Houston Dynamo|Sydney FC": [
+   2008,
+   2,
+   20
+  ],
+  "2008|Houston Dynamo|Sydney FC|round": "sf",
+  "2008|Los Angeles Galaxy|Sydney FC": [
+   2008,
+   2,
+   23
+  ],
+  "2008|Los Angeles Galaxy|Sydney FC|round": "3rd",
+  "2008|Gamba Osaka|Houston Dynamo": [
+   2008,
+   2,
+   23
+  ],
+  "2008|Gamba Osaka|Houston Dynamo|round": "final",
+  "2009|Suwon Bluewings|Shandong Luneng": [
+   2009,
+   2,
+   18
+  ],
+  "2009|Suwon Bluewings|Shandong Luneng|round": "sf",
+  "2009|Los Angeles Galaxy|Oita Trinita": [
+   2009,
+   2,
+   18
+  ],
+  "2009|Los Angeles Galaxy|Oita Trinita|round": "sf",
+  "2009|Oita Trinita|Shandong Luneng": [
+   2009,
+   2,
+   21
+  ],
+  "2009|Oita Trinita|Shandong Luneng|round": "3rd",
+  "2009|Los Angeles Galaxy|Suwon Bluewings": [
+   2009,
+   2,
+   21
+  ],
+  "2009|Los Angeles Galaxy|Suwon Bluewings|round": "final"
+ }
 }
