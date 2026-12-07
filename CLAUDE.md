@@ -1,7 +1,7 @@
 # 클럽 SOC 계산기 (축구력 계산기) — Claude Code 작업 규칙
 
 축구 선수의 클럽 경력 SOC(축구력)를 계산하는 단일 페이지 계산기. 답변은 **한국어**로 한다.
-현재 **v1.356**, 수록 **390명**(마지막으로 추가된 선수: 이르빙 로사노). 국가대표 SOC 계산기와는 별개 프로젝트이며 디자인·데이터 처리 규칙을 섞지 않는다.
+현재 **v1.357**, 수록 **390명**(마지막으로 추가된 선수: 이르빙 로사노). 국가대표 SOC 계산기와는 별개 프로젝트이며 디자인·데이터 처리 규칙을 섞지 않는다.
 
 ## 저장소 구조
 
@@ -48,7 +48,7 @@ SOC = Σ 기본값 × S × O × C
 - C(대회 중요도) = (I/25)^강도(1). 리그 25, 국내컵 16강까지 10 / 8강 이후 20, 챔스 예선 25 / 조별 30 / 16강 45 / 8강 이후 45, 유로파 20/25/30, 컨퍼런스 15/20/25, 클럽 월드컵 35 등(전체 표는 docs 2절). 준결승 ×1.15, **결승 ×1.5**.
 - 상대 Elo 리그 시즌 수준(v1.216, v1.222 확대): 유럽 30개 리그(5대 리그·네덜란드·포르투갈 + 튀르키예·벨기에 등 23개 나라)는 `tools/league_era_normalize.py`로 시즌마다 5대 리그 평균 1762.1 고정 + UEFA 계수(앞뒤 5시즌, 시즌 척도 나눔) × 22.2. 목표 평균·흩어짐은 `elo/league_season_mean.json`. 새 선수는 이 값(또는 통합표 값)을 쓰고, 넣은 뒤 도구를 돌려 이동량 0을 확인(docs 4절).
 - 비유럽 리그(v1.217): `tools/league_world_normalize.py`로 Opta 수준 + Transfermarkt 몸값 변화 절반(`elo/league_world_mean.json`). 새 선수도 넣은 뒤 두 도구를 돌려 이동량 0 확인.
-- 몸값 자료 이전 시즌(v1.356): 브라질·아르헨티나·리가MX·MLS·J1·K리그1은 대륙 클럽대회 맞대결(1985~2016, `elo/continental/`, `tools/league_cont_coef.py` → `strength.json`)로 나라별 상대 실력 변화 × 243 Elo/골을 첫 몸값 시즌 값에 더함(`league_world_normalize.py`의 `CONT_APPLY`). 자료를 고치면 `league_cont_coef.py` → `league_world_normalize.py --apply` → `league_rank_apply.py --apply`.
+- 몸값 자료 이전 시즌(v1.356·v1.357): 비유럽 모형 나라(캐나다·인도·홍콩·이집트 제외)는 대륙 클럽대회 맞대결(1985~2016, `elo/continental/`, `tools/league_cont_coef.py` → `strength.json`)로 나라별 상대 실력 변화 × 243 Elo/골을 첫 몸값 시즌 값에 더함(`league_world_normalize.py`의 `CONT_APPLY`). 자료를 고치면 `league_cont_coef.py` → `league_world_normalize.py --apply` → `league_rank_apply.py --apply`.
 - 유럽 2부(v1.218): `tools/league_second_tier.py`로 1부(2025-26) − Opta 간격 + 1부 시즌 이동의 절반(`elo/league_second_mean.json`). 새 선수는 세 도구를 모두 돌려 이동량 0 확인.
 - 다른 나라 2부(v1.219): `tools/league_second_tier_x.py`(튀르키예·브라질 B·J2·아르헨티나 2부·USL·NASL·사우디·카타르 2부). 새 선수는 도구 네 개를 모두 돌려 이동량 0(±2 반올림) 확인.
 - **상대 순위 → Elo(v1.226)**: `tools/league_rank_apply.py`가 모든 '리그·시즌·순위/팀 수' 라벨 행 값을 기준 평균(나라·단계·시즌) + 흩어짐 × 순위 곡선으로 정확히 맞춘다(같은 리그·시즌·순위면 모든 선수 같은 값). 순위는 라벨 앞부분(첫 ' (' 앞)에 `N위/M팀`으로 적는다. 새 형식 `<나라> <k>부 <시즌> <N>위/<M>팀`(예 `독일 4부 2012-13 5위/18팀 (Regionalliga Nord, 리그 수준 추정)`), 5대 리그·2부 도구 리그는 기존 형식. 순위는 출처로 확인(최종 순위, 스플릿·플레이오프 뒤 최종, 아페르투라형 리그는 경기 날짜에 진행 중이던 단계, 진행 중 시즌은 현재 순위). 하부 리그 기준점은 `elo/league_lower_base.json`(v1.226 이전 평균 수준, 위 단계보다 최소 100 낮게). **새 선수는 라벨을 이 형식으로 넣고 `python3 tools/league_rank_apply.py --apply` 뒤 도구 다섯 개 모두 이동량 0, Elo 통합표 충돌 0 확인.** 순위를 못 찾은 행만 '순위 없음' 라벨(그 단계 기준점 값).

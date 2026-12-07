@@ -108,7 +108,7 @@ def target_mv(cc, y):
 #   CB(Elo/골) = 몸값 자료가 있는 2007~2016 시즌에서, 같은 연맹 나라들의 (목표 평균 − 연맹 평균)을 (상대 실력 − 연맹 평균)에 회귀(원점 통과)
 _CP = os.path.join(ROOT, 'elo', 'continental', 'strength.json')
 CONT = json.load(open(_CP, encoding='utf-8'))['상대실력'] if os.path.exists(_CP) else {}
-CONT_APPLY = ('BRA', 'ARG', 'MEX', 'USA', 'JPN', 'KOR')   # 주요 리그부터(2026-12-07 사용자 요청)
+CONT_APPLY = tuple(c for c in LG if c not in ('CAN', 'IND', 'HKG'))   # v1.356 주요 6개 → v1.357 전체. 캐나다 CPL(MLS 캐나다 팀과 다른 리그)·인도(ISL 이전 I리그)·홍콩(AFC컵 위주라 큰 연맹과 연결 약함) 제외
 CONF3 = {'CONMEBOL': ('BRA', 'ARG', 'URU', 'PAR', 'CHI', 'COL', 'PER', 'ECU', 'VEN', 'BOL'), 'CONCACAF': ('MEX', 'USA', 'HON', 'CAN'),
          'AFC': ('JPN', 'KOR', 'CHN', 'KSA', 'QAT', 'UAE', 'IRN', 'IRQ', 'UZB', 'AUS', 'IND', 'HKG')}
 def tm_first(cc):
@@ -130,8 +130,8 @@ CB, CB_N = cont_slope() if CONT else (0.0, 0)
 def target(cc, y):
     t = target_mv(cc, y)
     if CONT and cc in CONT_APPLY and cc in CONT:
-        y0 = tm_first(cc)
-        if y0 is not None and y < y0: t += CB * (cs(cc, y) - cs(cc, y0))
+        y0 = tm_first(cc) or 2017   # 몸값 자료가 아예 없는 나라는 대회 자료 끝(2016) 다음 시즌 기준
+        if y < y0: t += CB * (cs(cc, y) - cs(cc, y0))
     return t
 X2 = ('브라질 세리에 B', 'J2리그', '아르헨티나 2부', 'USL', 'NASL', '사우디 2부', '카타르 2부')   # v1.219부터 tools/league_second_tier_x.py가 맡음
 def country(lv):
