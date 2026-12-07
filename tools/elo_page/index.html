@@ -32,11 +32,12 @@ label,.lab{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600
 .lgb{width:100%;text-align:left;font-weight:600;padding:8px 58px 8px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;background:var(--bg)}
 .lgb::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
 .lgb:hover{color:var(--ink)}
-.lgp{position:absolute;left:0;top:calc(100% + 4px);z-index:8;width:min(380px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:8px;font-weight:400;color:var(--ink)}
+.lgp{position:absolute;left:0;top:calc(100% + 4px);z-index:8;width:min(380px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:0 8px 8px;font-weight:400;color:var(--ink);--hh:92px}
+.lgh{position:sticky;top:0;z-index:3;background:var(--bg);padding-top:8px;margin:0 -8px;padding-left:8px;padding-right:8px}
 .lgp input{margin-bottom:6px}
 .lgtools{display:flex;gap:6px;margin-bottom:6px}.lgtools button{font-size:13px;padding:4px 10px}
 .lgp details{border-top:1px solid var(--line)}
-.lgp summary{cursor:pointer;padding:8px 4px;font-weight:700;font-size:15px;list-style:none;display:flex;gap:8px;align-items:center}
+.lgp summary{position:sticky;top:var(--hh);z-index:2;background:var(--bg);cursor:pointer;padding:8px 4px;font-weight:700;font-size:15px;list-style:none;display:flex;gap:8px;align-items:center}
 .lgp summary::-webkit-details-marker{display:none}
 .lgp summary::after{content:"▸";color:var(--mute);transition:transform .15s}
 .lgp details[open] summary::after{transform:rotate(90deg)}
@@ -156,7 +157,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
     <form class="bar" id="f" autocomplete="off">
       <label class="q sw">팀 검색<input id="q" type="search" placeholder="예: Real Madrid, Inter, 전북은 Jeonbuk" aria-autocomplete="list" aria-controls="sug"><ul class="sug" id="sug" role="listbox" hidden></ul></label>
       <div class="lab">리그<span class="sel lgw"><select id="lg" hidden tabindex="-1" aria-hidden="true"></select><button type="button" id="lgb" class="lgb" aria-haspopup="true" aria-expanded="false" aria-controls="lgp">전체 리그</button><button type="button" class="clr" data-c="lg" aria-label="리그 선택 해제" hidden>×</button>
-        <div id="lgp" class="lgp" hidden><input id="lgq" type="search" placeholder="리그·나라 검색 (예: 잉글랜드, K리그)" aria-label="리그 검색"><div class="lgtools"><button type="button" data-all="1">모두 펼치기</button><button type="button" data-all="0">모두 접기</button></div><div id="lgl"></div></div></span></div>
+        <div id="lgp" class="lgp" hidden><div class="lgh"><input id="lgq" type="search" placeholder="리그·나라 검색 (예: 잉글랜드, K리그)" aria-label="리그 검색"><div class="lgtools"><button type="button" data-all="1">모두 펼치기</button><button type="button" data-all="0">모두 접기</button></div></div><div id="lgl"></div></div></span></div>
       <label>시즌<span class="sel"><select id="ss"></select><button type="button" class="clr" data-c="ss" aria-label="시즌 선택 해제" hidden>×</button></span></label>
       <label>선수(상대한 팀)<span class="sel"><select id="pl"></select><button type="button" class="clr" data-c="pl" aria-label="선수 선택 해제" hidden>×</button></span></label>
       <label>Elo 범위<div class="rng"><input id="mn" type="number" inputmode="numeric" placeholder="최소" step="10"><span>–</span><input id="mx" type="number" inputmode="numeric" placeholder="최대" step="10"></div></label>
@@ -447,7 +448,7 @@ const lgp=$('#lgp'),lgb=$('#lgb');
 function lgFilter(){const q=fold($('#lgq').value.trim());let any=0;
   document.querySelectorAll('#lgl details').forEach(d=>{let n=0;d.querySelectorAll('.lgo').forEach(b=>{const ok=!q||b.dataset.k.includes(q);b.hidden=!ok;n+=ok});d.hidden=!n;if(q)d.open=n>0;any+=n});
   $('#lgl > .lgo').hidden=!!q;$('#lgl .none').hidden=!q||any>0}
-function lgOpen(on){lgp.hidden=!on;lgb.setAttribute('aria-expanded',on);if(on){$('#lgq').value='';lgFilter();document.querySelectorAll('#lgl details').forEach(d=>d.open=st.lg>=0&&contOf(L[st.lg])===d.dataset.c);const cur=$('#lgl .lgo[aria-selected=true]');if(cur&&cur.closest('details'))lgp.scrollTop=cur.getBoundingClientRect().top-lgp.getBoundingClientRect().top+lgp.scrollTop-lgp.clientHeight/3;$('#lgq').focus({preventScroll:true})}}
+function lgOpen(on){lgp.hidden=!on;if(on)lgp.style.setProperty('--hh',$('.lgh').offsetHeight+'px');lgb.setAttribute('aria-expanded',on);if(on){$('#lgq').value='';lgFilter();document.querySelectorAll('#lgl details').forEach(d=>d.open=st.lg>=0&&contOf(L[st.lg])===d.dataset.c);const cur=$('#lgl .lgo[aria-selected=true]');if(cur&&cur.closest('details'))lgp.scrollTop=cur.getBoundingClientRect().top-lgp.getBoundingClientRect().top+lgp.scrollTop-lgp.clientHeight/3;$('#lgq').focus({preventScroll:true})}}
 lgb.onclick=()=>lgOpen(lgp.hidden);
 $('#lgq').oninput=lgFilter;
 $('#lgq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const b=[...document.querySelectorAll('#lgl details .lgo')].find(x=>!x.hidden&&!x.closest('details').hidden);if(b)b.click()}};
