@@ -19,17 +19,19 @@ import csv, glob, json, os, sys, collections
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, 'elo', 'continental')
-Y0, Y1 = 1985, 2016
+Y0, Y1 = int(os.environ.get('CONT_Y0', 1985)), 2016   # 1960~84 자료를 넣은 뒤 CONT_Y0=1960 시험
 SMOOTH, RIDGE, CONF_SMOOTH, GDCAP = 100.0, 0.3, 60.0, 3
 CONF = {
  'CONMEBOL': 'BRA ARG URU PAR CHI COL PER ECU VEN BOL'.split(),
  'CONCACAF': 'MEX USA USA0 CAN CRC HON GUA SLV PAN JAM TRI HAI SUR NCA BLZ PUR ATG BRB CUB DOM GUY GPE MTQ ANT SKN LCA VIN GRN ARU CUW BER CAY TCA'.split(),
  'AFC': 'JPN KOR CHN KSA QAT UAE IRN IRQ UZB KUW BHR OMA JOR SYR LIB THA VIE IDN MAS SIN HKG AUS IND PRK KAZ TKM TJK KGZ YEM PLE MDV BAN SRI NEP MYA LAO CAM PHI MAC TPE MGL GUM BRU AFG PAK'.split(),
+ 'CAF': ('EGY ALG MAR TUN LBY SUD NGA GHA CMR CIV SEN MLI GUI COD CGO ZAM ZIM RSA ANG KEN TAN UGA ETH BFA BEN TOG NIG GAB EQG CTA CHA BDI RWA MAD MRI SEY COM DJI SOM ERI MOZ MWI LES SWZ BOT NAM GAM GNB SLE LBR CPV STP MTN SSD ZAN REU').split(),
 }
 MAIN = {'CONMEBOL': CONF['CONMEBOL'], 'CONCACAF': ['MEX', 'USA', 'CRC', 'HON', 'GUA', 'SLV'],
-        'AFC': ['JPN', 'KOR', 'CHN', 'KSA', 'QAT', 'UAE', 'IRN', 'UZB', 'IRQ', 'KUW']}
+        'AFC': ['JPN', 'KOR', 'CHN', 'KSA', 'QAT', 'UAE', 'IRN', 'UZB', 'IRQ', 'KUW'],
+        'CAF': ['EGY', 'ALG', 'MAR', 'TUN', 'NGA', 'GHA', 'CMR', 'CIV', 'RSA', 'COD']}
 CONF_OF = {c: k for k, v in CONF.items() for c in v}
-def conf_of(c): return CONF_OF.get(c, 'OTHER')   # 유럽·아프리카·오세아니아 등은 연맹 하나로 묶음(OTHER)
+def conf_of(c): return CONF_OF.get(c, 'OTHER')   # 유럽·오세아니아 등은 연맹 하나로 묶음(OTHER)
 
 def load():
     M = []

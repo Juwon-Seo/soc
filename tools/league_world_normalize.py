@@ -107,7 +107,8 @@ def target_mv(cc, y):
 #   target(y < 첫 몸값 시즌 y0) = target(y0) + CB × (상대 실력[y] − 상대 실력[y0])
 #   CB(Elo/골) = 몸값 자료가 있는 2007~2016 시즌에서, 같은 연맹 나라들의 (목표 평균 − 연맹 평균)을 (상대 실력 − 연맹 평균)에 회귀(원점 통과)
 _CP = os.path.join(ROOT, 'elo', 'continental', 'strength.json')
-CONT = json.load(open(_CP, encoding='utf-8'))['상대실력'] if os.path.exists(_CP) else {}
+_CJ = json.load(open(_CP, encoding='utf-8')) if os.path.exists(_CP) else {}
+CONT = _CJ.get('상대실력', {}); CONT_Y = tuple(_CJ.get('설정', {}).get('해', [1985, 2016]))
 CONT_APPLY = tuple(c for c in LG if c not in ('CAN', 'IND', 'HKG'))   # v1.356 주요 6개 → v1.357 전체. 캐나다 CPL(MLS 캐나다 팀과 다른 리그)·인도(ISL 이전 I리그)·홍콩(AFC컵 위주라 큰 연맹과 연결 약함) 제외
 CONF3 = {'CONMEBOL': ('BRA', 'ARG', 'URU', 'PAR', 'CHI', 'COL', 'PER', 'ECU', 'VEN', 'BOL'), 'CONCACAF': ('MEX', 'USA', 'HON', 'CAN'),
          'AFC': ('JPN', 'KOR', 'CHN', 'KSA', 'QAT', 'UAE', 'IRN', 'IRQ', 'UZB', 'AUS', 'IND', 'HKG')}
@@ -116,7 +117,7 @@ def tm_first(cc):
     return min(ys) if ys else None
 def cs(cc, y):
     s = CONT.get(cc)
-    return None if not s else s[str(min(max(y, 1985), 2016))]
+    return None if not s else s[str(min(max(y, CONT_Y[0]), CONT_Y[1]))]
 def cont_slope():
     num = den = 0.0; npt = 0
     for k, ccs in CONF3.items():
