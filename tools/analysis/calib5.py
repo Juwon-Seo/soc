@@ -1,4 +1,4 @@
-# 계산기 360명의 21-22~25-26 시즌(실제 SOC)과 5대 리그 추정 행을 골·도움·출전 분으로 짝지어 추정 오차를 본다.
+# 계산기 수록 선수의 21-22~25-26 시즌(실제 SOC)과 5대 리그 추정 행을 골·도움·출전 분으로 짝지어 추정 오차를 본다.
 import json,statistics as st
 import sys; B=sys.argv[1].rstrip("/")+"/"
 E=json.load(open(B+'league5s.json'))['rows'];S=json.load(open(B+'seasons150.json'))['rows']

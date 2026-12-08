@@ -1,7 +1,10 @@
 // 클럽 SOC 계산기(dist/club-soc.html)에서 선수별 pStats·기록별 value를 직접 뽑아 all.json으로 저장
 const { chromium } = require('playwright'); const fs = require('fs'); const path = require('path');
 (async () => {
-  const b = await chromium.launch({ args: ['--no-sandbox'] });
+  const opt = { args: ['--no-sandbox'] };
+  if (process.env.CHROME_PATH) opt.executablePath = process.env.CHROME_PATH;
+  else if (fs.existsSync('/usr/bin/google-chrome')) opt.executablePath = '/usr/bin/google-chrome';
+  const b = await chromium.launch(opt);
   const p = await (await b.newContext()).newPage();
   await p.route(/^https?:\/\//, r => r.abort());
   await p.goto('file://' + path.resolve(process.argv[2]), { waitUntil: 'domcontentloaded' });
