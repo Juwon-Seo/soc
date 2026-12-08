@@ -33,6 +33,7 @@ label,.lab{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600
 .lgb::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
 .lgb:hover{color:var(--ink)}
 .lgp{position:absolute;left:0;top:calc(100% + 4px);z-index:8;width:min(380px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:0 8px 8px;font-weight:400;color:var(--ink);--hh:92px}
+.sty{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-8px 0 14px;font-size:13px}.sty>span{color:var(--mute);margin-right:2px}.sty button{padding:4px 10px;font-size:13px;border-radius:999px}.sty button small{margin-left:4px;color:var(--mute);font-size:11px}.sty button[aria-pressed=true]{background:var(--brand);color:var(--on);border-color:var(--brand)}.sty button[aria-pressed=true] small{color:inherit;opacity:.8}.sty em{font-style:normal;color:var(--mute);font-size:12px;margin-left:4px}
 .lgsep{display:flex;align-items:center;gap:8px;margin:6px 4px 4px;font-size:11px;color:var(--mute)}.lgsep::before,.lgsep::after{content:'';flex:1;border-top:1px dashed var(--line)}.lgsep[hidden]{display:none}
 .lgh{position:sticky;top:0;z-index:3;background:var(--bg);padding-top:8px;margin:0 -8px;padding-left:8px;padding-right:8px}
 .lgp input{margin-bottom:6px}
@@ -165,6 +166,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
       <button type="button" id="rs">초기화</button>
     </form>
     <div class="cleg" aria-label="1부 리그 색"><span>리그 목록의 굵은 글자 = 1부 리그, 색 = 대륙:</span><b style="color:var(--c-eu)">유럽</b><b style="color:var(--c-sa)">남미</b><b style="color:var(--c-na)">북중미</b><b style="color:var(--c-as)">아시아</b><b style="color:var(--c-af)">아프리카</b><b style="color:var(--c-oc)">오세아니아</b></div>
+    <div class="sty" id="sty" role="group" aria-label="시즌 방식"><span>시즌 리그</span><button type="button" data-t="" aria-pressed="true">전체</button><button type="button" data-t="A" aria-pressed="false">추춘제<small>가을~봄</small></button><button type="button" data-t="C" aria-pressed="false">춘추제<small>달력 연도</small></button><em id="stynote">통합 시즌 2025-26 = 추춘제 2025-26 + 춘추제 2025</em></div>
     <section class="pick" id="pick" aria-labelledby="pkt" hidden>
       <div class="pkh"><h2 id="pkt"></h2><div class="pkb" id="pkb"></div></div>
       <div class="chips" id="pkc" role="list"></div>
@@ -211,9 +213,16 @@ const fold=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const Ov=e=>Math.min(2.6,Math.max(0.3,Math.exp(0.0015*(e-1500))));
 const PAL=['var(--brand)','#2a78d6','#c4661a','#1baf7a','#d4467e','#0e8a9a','#8e6a1f','#7a6a9e'];
 let D,R,L,P,byTeam,byLS,BASE;
-const st={q:'',lg:-1,ss:'',pl:-1,mn:null,mx:null,sk:'e',sd:-1,lim:100,team:'',ls:''};
+const st={sty:'',q:'',lg:-1,ss:'',pl:-1,mn:null,mx:null,sk:'e',sd:-1,lim:100,team:'',ls:''};
 
 function yr(s){const m=/^(\d{4})(?:-(\d{2}))?/.exec(s);return m?+m[1]+(m[2]?0.5:0):0}
+// 통합 시즌: 추춘제 2025-26은 그대로, 춘추제(달력 연도) 2025는 2025-26으로 묶는다(아페르투라·클라우수라 등 '/' 뒤는 무시)
+function wOf(s){const b=String(s).split('/')[0];const m=/^(\d{4})$/.exec(b);return m?m[1]+'-'+String((+m[1]+1)%100).padStart(2,'0'):b}
+function tyOf(s){return /^\d{4}-\d{2}/.test(s)?'A':'C'}
+function okTy(s){return !st.sty||tyOf(s)===st.sty}
+// 고른 리그·통합 시즌에 해당하는 원래 시즌 키들(최근 순)
+function natKeys(l,w){const o=[];for(const k of byLS.keys()){const i=k.indexOf('|');if(+k.slice(0,i)!==l)continue;const s=k.slice(i+1);if(wOf(s)===w)o.push(k)}return o.sort((a,b)=>b.localeCompare(a))}
+function pickKey(){if(st.lg<0||!st.ss)return '';const ks=natKeys(st.lg,st.ss);return ks.includes(st.ls)?st.ls:(ks[0]||'')}
 async function load(){
   const r=await fetch('elo_rows.json');let got=0,chunks=[];const rd=r.body.getReader();
   for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$('#load').textContent='자료를 불러오는 중… '+(got/1048576).toFixed(1)+' MB';}
@@ -222,7 +231,7 @@ async function load(){
 }
 function init(d){
   D=d;L=d.leagues;P=d.players;BASE=d.bases||{};
-  R=d.rows.map(r=>({t:r[0],s:r[1],e:r[2],l:r[3],rk:r[4],nt:r[5],u:r[6],ps:r[7],al:r[8],n:r[9],y:yr(r[1]),k:fold(r[0]+' '+r[8].join(' '))}));
+  R=d.rows.map(r=>({t:r[0],s:r[1],e:r[2],l:r[3],rk:r[4],nt:r[5],u:r[6],ps:r[7],al:r[8],n:r[9],w:wOf(r[1]),ty:tyOf(r[1]),y:yr(r[1]),k:fold(r[0]+' '+r[8].join(' '))}));
   R.forEach(r=>r.o=Ov(r.e));
   byTeam=new Map();byLS=new Map();
   for(const r of R){(byTeam.get(r.t)||byTeam.set(r.t,[]).get(r.t)).push(r);const k=r.l+'|'+r.s;(byLS.get(k)||byLS.set(k,[]).get(k)).push(r)}
@@ -243,10 +252,10 @@ function init(d){
 }
 function lgMean(k){const b=BASE[k];if(b)return {v:b[0],sd:b[1],n:b[2],full:true};const a=byLS.get(k)||[];return a.length?{v:Math.round(a.reduce((s,r)=>s+r.e,0)/a.length),full:false}:null}
 function showPick(){
-  const k=st.lg+'|'+st.ss,a=st.lg>=0&&st.ss?byLS.get(k):null,box=$('#pick');
+  const k=pickKey(),a=k?byLS.get(k):null,box=$('#pick');
   if(!a||!a.length){box.hidden=true;showOv();return}
   showOv();box.hidden=false;const m=lgMean(k),fa=Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
-  $('#pkt').textContent=`${L[st.lg]} ${st.ss} 팀 선택`;
+  $('#pkt').textContent=`${L[st.lg]} ${k.slice(k.indexOf('|')+1)} 팀 선택`;
   $('#pkb').innerHTML=(m&&m.full?`<span class="avg"><b>${m.v}</b>리그 전체 평균 Elo (${m.n}팀 기준, O ${Ov(m.v).toFixed(2)})</span>`:`<span>리그 전체 평균은 순위 자료가 없어 계산하지 않음</span>`)+`<span><b>${fa}</b>상대로 나온 ${a.length}팀 평균</span>`;
   const chip=r=>`<button type="button" class="chip" role="listitem" data-t="${esc(r.t)}" aria-pressed="${r.t===st.team&&k===st.ls}"><span class="rk num">${r.rk?r.rk+'위':''}</span><span class="nm">${esc(r.t)}</span><span class="ev">${r.e}${m?`<small>${r.e>=m.v?'+':'−'}${Math.abs(r.e-m.v)}</small>`:''}</span></button>`;
   let h='',put=!(m&&m.full);
@@ -256,8 +265,7 @@ function showPick(){
 }
 const avg=a=>Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
 let OV=[],otI=-1;
-function selLS(l,s){st.lg=l;$('#lg').value=String(l);st.ss=s;fillSeasons();st.lim=100;apply();const k=l+'|'+s;if(byLS.has(k)){st.ls=k;showLS();drawChart()}showPick()}
-function partnerSeason(s){let m=/^(\d{4})-(\d{2})$/.exec(s);if(m)return m[1];m=/^(\d{4})$/.exec(s);if(m)return m[1]+'-'+String((+m[1]+1)%100).padStart(2,'0');return ''}
+function selLS(l,s){st.lg=l;$('#lg').value=String(l);st.ss=wOf(s);st.ls=l+'|'+s;fillSeasons();st.lim=100;apply();const k=l+'|'+s;if(byLS.has(k)){st.ls=k;showLS();drawChart()}showPick()}
 function showOv(){
   const box=$('#ov');otI=-1;$('#otip').hidden=true;
   if(st.lg>=0&&!st.ss){
@@ -273,13 +281,13 @@ function showOv(){
     drawOv();return;
   }
   if(st.lg<0&&st.ss){
-    const ps=partnerSeason(st.ss),ent=[];
-    for(const [k,a] of byLS){const i=k.indexOf('|'),s=k.slice(i+1);if(s!==st.ss&&s!==ps)continue;const b=BASE[k];ent.push({l:+k.slice(0,i),s,m:b?b[0]:null,n:b?b[2]:0,am:avg(a),c:a.length})}
+    const ent=[];
+    for(const [k,a] of byLS){const i=k.indexOf('|'),s=k.slice(i+1);if(wOf(s)!==st.ss||!okTy(s))continue;const b=BASE[k];ent.push({l:+k.slice(0,i),s,m:b?b[0]:null,n:b?b[2]:0,am:avg(a),c:a.length})}
     if(!ent.length){box.hidden=true;return}
     box.hidden=false;$('#ofig').hidden=true;$('#ovl').hidden=false;$('#oleg').innerHTML='';$('#otap').style.display='none';
     const full=ent.filter(e=>e.m!=null).sort((a,b)=>b.m-a.m),part=ent.filter(e=>e.m==null).sort((a,b)=>b.am-a.am);
     $('#ovt').textContent=`${st.ss} 시즌 리그별 평균 Elo 순위`;
-    $('#ovb').innerHTML=`<span><b>${full.length}</b>개 리그</span>`+(ps?`<span>${/-/.test(ps)?'가을~봄 리그는 '+esc(ps):'달력 연도 리그는 '+esc(ps)} 시즌을 함께 표시</span>`:'');
+    $('#ovb').innerHTML=`<span><b>${full.length}</b>개 리그</span>`+`<span>${st.sty==='A'?'추춘제 리그만':st.sty==='C'?'춘추제 리그만 ('+esc(st.ss.slice(0,4))+' 시즌)':'추춘제 '+esc(st.ss)+' + 춘추제 '+esc(st.ss.slice(0,4))}</span>`;
     const all=full.concat(part),lo=Math.min(...all.map(e=>e.m??e.am))-60,hi=Math.max(...all.map(e=>e.m??e.am));
     const row=(e,i)=>{const v=e.m??e.am;return `<div class="row"><span class="rk num">${i}</span><span class="nm"><i style="width:${(100*(v-lo)/(hi-lo||1)).toFixed(1)}%"></i><span><button class="lk" data-ovl="${e.l}|${esc(e.s)}">${esc(L[e.l])}</button><small>${e.s!==st.ss?esc(e.s)+' 시즌 · ':''}${e.m!=null?e.n+'팀':'상대 '+e.c+'팀'}</small></span></span><span class="ev">${v}</span></div>`};
     $('#ovl').innerHTML=full.map((e,i)=>row(e,i+1)).join('')+(part.length?`<h4>리그 전체 평균 없음(순위 자료 없음) — 상대로 나온 팀 평균</h4>`+part.map(e=>row(e,'–')).join(''):'');
@@ -315,7 +323,7 @@ function ovTip(i){const o=OV[i],t=$('#otip'),f=$('#ofig');if(!o){t.hidden=true;o
 function autoLS(){
   if(st.lg<0)return;
   let k='';
-  if(st.ss&&byLS.has(st.lg+'|'+st.ss))k=st.lg+'|'+st.ss;
+  if(st.ss&&natKeys(st.lg,st.ss).length)k=pickKey();
   else{let best=-1;for(const kk of byLS.keys()){const i=kk.indexOf('|');if(+kk.slice(0,i)!==st.lg)continue;const y=yr(kk.slice(i+1));if(y>best){best=y;k=kk}}}
   if(!k)return;
   const a=byLS.get(k);
@@ -333,19 +341,20 @@ const CONT_ORDER=[['eu','유럽'],['sa','남미'],['na','북중미'],['as','아�
 function contOf(n){return CONT_OF[n.replace(/ [1-9]부.*$/,'')]||'eu'}
 function fillSeasons(){
   const src=st.lg>=0?R.filter(r=>r.l===st.lg):R;
-  const ss=[...new Set(src.map(r=>r.s))].sort((a,b)=>yr(b)-yr(a)||b.localeCompare(a));
-  $('#ss').innerHTML='<option value="">전체 시즌</option>'+ss.map(s=>`<option${s===st.ss?' selected':''}>${esc(s)}</option>`).join('');
+  const ss=[...new Set(src.filter(r=>!st.sty||r.ty===st.sty).map(r=>r.w))].sort((a,b)=>b.localeCompare(a));
+  const lab=w=>st.sty==='C'?w+' (춘추제 '+w.slice(0,4)+')':w;
+  $('#ss').innerHTML='<option value="">전체 시즌</option>'+ss.map(s=>`<option value="${esc(s)}"${s===st.ss?' selected':''}>${esc(lab(s))}</option>`).join('');
   if(!ss.includes(st.ss))st.ss='';
 }
 function filtered(){
   const q=fold(st.q.trim());
-  return R.filter(r=>(!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.s===st.ss)&&(st.pl<0||r.ps.includes(st.pl))&&(st.mn==null||r.e>=st.mn)&&(st.mx==null||r.e<=st.mx));
+  return R.filter(r=>(!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.w===st.ss)&&(!st.sty||r.ty===st.sty)&&(st.pl<0||r.ps.includes(st.pl))&&(st.mn==null||r.e>=st.mn)&&(st.mx==null||r.e<=st.mx));
 }
 function syncLgb(){const o=$('#lg').selectedOptions[0];$('#lgb').textContent=st.lg>=0&&o?o.text:'전체 리그';document.querySelectorAll('#lgl .lgo').forEach(b=>b.setAttribute('aria-selected',+b.dataset.v===st.lg))}
 function syncClr(){syncLgb();$('.clr[data-c="lg"]').hidden=st.lg<0;$('.clr[data-c="ss"]').hidden=!st.ss;$('.clr[data-c="pl"]').hidden=st.pl<0}
 function rangeHint(){
-  const on=st.q.trim()||st.lg>=0||st.ss||st.pl>=0;let lo='최소',hi='최대';
-  if(on){const q=fold(st.q.trim());let mn=1e9,mx=-1e9;for(const r of R){if((!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.s===st.ss)&&(st.pl<0||r.ps.includes(st.pl))){if(r.e<mn)mn=r.e;if(r.e>mx)mx=r.e}}if(mx>=mn){lo=String(mn);hi=String(mx)}}
+  const on=st.q.trim()||st.lg>=0||st.ss||st.sty||st.pl>=0;let lo='최소',hi='최대';
+  if(on){const q=fold(st.q.trim());let mn=1e9,mx=-1e9;for(const r of R){if((!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.w===st.ss)&&(!st.sty||r.ty===st.sty)&&(st.pl<0||r.ps.includes(st.pl))){if(r.e<mn)mn=r.e;if(r.e>mx)mx=r.e}}if(mx>=mn){lo=String(mn);hi=String(mx)}}
   $('#mn').placeholder=lo;$('#mx').placeholder=hi;
   $('#mn').title=$('#mx').title=on&&lo!=='최소'?`현재 조건의 Elo 범위 ${lo}~${hi} (입력하면 그 값으로 거름)`:'';
 }
@@ -435,7 +444,7 @@ ofig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const 
 ofig.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){$('#otip').hidden=true;otI=-1}});
 ofig.addEventListener('click',e=>{const mouse=e.pointerType==='mouse',c=ovNear(e,mouse?14:32);if(!c){$('#otip').hidden=true;otI=-1;return}const i=+c.dataset.i;
   if(mouse||(otI===i&&!$('#otip').hidden))selLS(st.lg,OV[i].s);else ovTip(i)});
-$('#pkc').addEventListener('click',e=>{const b=e.target.closest('.chip[data-t]');if(!b)return;pickTeam(b.dataset.t,st.lg+'|'+st.ss);apply()});
+$('#pkc').addEventListener('click',e=>{const b=e.target.closest('.chip[data-t]');if(!b)return;pickTeam(b.dataset.t,pickKey());apply()});
 $('#ovl').addEventListener('click',e=>{const b=e.target.closest('[data-ovl]');if(!b)return;const k=b.dataset.ovl,i=k.indexOf('|');selLS(+k.slice(0,i),k.slice(i+1))});
 document.addEventListener('click',e=>{const b=e.target.closest('.lk');if(!b||b.dataset.ovl)return;
   if(b.dataset.ls){pickTeam(b.dataset.t2,b.dataset.ls)}else if(b.dataset.keep){pickTeam(b.dataset.t,st.ls)}else{const r=b.closest('tr');pickTeam(b.dataset.t)}
@@ -444,7 +453,7 @@ $('#more').onclick=()=>{st.lim+=100;apply()};
 document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;st.sd=st.sk===k?-st.sd:(k==='t'||k==='l'||k==='rk'?1:-1);st.sk=k;st.lim=100;apply()});
 const num=v=>v===''?null:+v;
 $('#lg').onchange=e=>{st.lg=+e.target.value;fillSeasons();st.lim=100;autoLS();apply();showPick()};
-$('#ss').onchange=e=>{st.ss=e.target.value;st.lim=100;autoLS();apply();showPick()};
+$('#ss').onchange=e=>{st.ss=e.target.value;syncSty();st.lim=100;autoLS();apply();showPick()};
 document.querySelectorAll('.clr').forEach(b=>b.onclick=e=>{e.preventDefault();const c=b.dataset.c;
   if(c==='lg'){st.lg=-1;$('#lg').value='-1';fillSeasons()}else if(c==='ss'){st.ss='';$('#ss').value=''}else{st.pl=-1;$('#pl').value='-1'}
   st.lim=100;apply();showPick();(c==='lg'?$('#lgb'):$('#'+c)).focus({preventScroll:true})});
@@ -463,7 +472,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lgp.hidden){lgOpen
 $('#pl').onchange=e=>{st.pl=+e.target.value;st.lim=100;apply()};
 $('#mn').oninput=e=>{st.mn=num(e.target.value);st.lim=100;apply()};
 $('#mx').oninput=e=>{st.mx=num(e.target.value);st.lim=100;apply()};
-$('#rs').onclick=()=>{Object.assign(st,{q:'',lg:-1,ss:'',pl:-1,mn:null,mx:null,sk:'e',sd:-1,lim:100});$('#f').reset();fillSeasons();sugHide();apply();showPick()};
+function syncSty(){document.querySelectorAll('#sty button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===st.sty));const w=st.ss||'2025-26';$('#stynote').textContent=st.sty==='A'?`추춘제 리그만 (${w})`:st.sty==='C'?`춘추제 리그만 (통합 ${w} = 달력 연도 ${w.slice(0,4)})`:`통합 시즌 ${w} = 추춘제 ${w} + 춘추제 ${w.slice(0,4)}`}
+$('#sty').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;st.sty=b.dataset.t;fillSeasons();syncSty();st.lim=100;autoLS();apply();showPick()});
+$('#rs').onclick=()=>{Object.assign(st,{sty:'',q:'',lg:-1,ss:'',pl:-1,mn:null,mx:null,sk:'e',sd:-1,lim:100});$('#f').reset();fillSeasons();syncSty();sugHide();apply();showPick()};
 $('#f').addEventListener('submit',e=>e.preventDefault());
 // search + suggestions
 const sug=$('#sug');let si=-1,sl=[];
