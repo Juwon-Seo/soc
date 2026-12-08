@@ -206,7 +206,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
       <th data-k="t">팀</th><th data-k="y">시즌</th><th data-k="l">리그</th><th data-k="rk" class="r">순위</th><th data-k="e" class="r">Elo</th><th data-k="o" class="r">상대 보정 O</th><th data-k="u" class="r">사용 기록</th><th>라벨 설명</th>
     </tr></thead><tbody></tbody></table></div>
     <button class="more" id="more" type="button" hidden>100개 더 보기</button>
-    <p class="note">리그 전체 평균 Elo는 그 리그·시즌 모든 팀(상대로 나오지 않은 팀 포함)의 평균으로, 계산기와 같은 식(기준 평균 + 흩어짐 × 순위 곡선 평균, 승점 표가 있는 시즌도 평균은 같음)으로 구했습니다. 순위 자료가 없는 하부 리그 일부는 계산하지 않습니다. Elo는 리그·시즌 수준(UEFA 계수·Opta 수준 등으로 맞춘 기준 평균)에 그 시즌 성적(승점·득실 표가 있으면 승점, 없으면 순위 곡선)을 더한 추정값입니다. 상대 보정 O = e<sup>0.0015×(Elo−1500)</sup>, 0.3~2.6 사이로 자름. 같은 팀-시즌은 모든 선수 기록에서 같은 값을 씁니다. 순위가 0인 행은 라벨에 순위가 없는 경우입니다.</p>
+    <p class="note">리그 전체 평균 Elo는 그 리그·시즌 모든 팀(상대로 나오지 않은 팀 포함)의 평균으로, 계산기와 같은 식(기준 평균 + 흩어짐 × 순위 곡선 평균, 승점 표가 있는 시즌도 평균은 같음)으로 구했습니다. 순위 자료가 없는 하부 리그 일부는 계산하지 않습니다. Elo는 리그·시즌 수준(UEFA 계수·Opta 수준 등으로 맞춘 기준 평균)에 그 시즌 성적(승점·득실 표가 있으면 승점, 없으면 순위 곡선)을 더한 추정값입니다. 상대 보정 O = e<sup>0.0015×(Elo−1500)</sup>, 0.3~3.0 사이로 자름. 같은 팀-시즌은 모든 선수 기록에서 같은 값을 씁니다. 순위가 0인 행은 라벨에 순위가 없는 경우입니다.</p>
   </div>
 </div></main>
 
@@ -215,7 +215,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fold=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-const Ov=e=>Math.min(2.6,Math.max(0.3,Math.exp(0.0015*(e-1500))));
+const Ov=e=>Math.min(3,Math.max(0.3,Math.exp(0.0015*(e-1500))));
 const PAL=['var(--brand)','#2a78d6','#c4661a','#1baf7a','#d4467e','#0e8a9a','#8e6a1f','#7a6a9e'];
 let D,R,L,P,byTeam,byLS,BASE;
 const st={sty:'',q:'',lg:-1,ss:'',pl:-1,mn:null,mx:null,sk:'e',sd:-1,lim:100,team:'',ls:''};
