@@ -1,0 +1,31 @@
+{
+ "preset": "vela",
+ "name": "카를로스 벨라",
+ "prefix": "VEL",
+ "clubs": [
+  {"key": "salvl", "name": "UD 살라망카", "short": "살라망카", "years": "2006~2007", "until": "2007-07-01"},
+  {"key": "osavl", "name": "CA 오사수나", "short": "오사수나", "years": "2007~2008", "until": "2008-07-01"},
+  {"key": "arsvl", "name": "아스널 FC", "short": "아스널", "years": "2008~2011", "until": "2011-01-25"},
+  {"key": "wbavl", "name": "웨스트 브로미치 앨비언", "short": "웨스트 브로미치", "years": "2011", "until": "2011-07-01"},
+  {"key": "rsovl", "name": "레알 소시에다드", "short": "레알 소시에다드", "years": "2011~2017", "until": "2018-01-01"},
+  {"key": "lafcvl", "name": "로스앤젤레스 FC", "short": "LAFC", "years": "2018~2024", "until": null}
+ ],
+ "season": {"calendar": ["lafcvl"], "jul10": []},
+ "pos": "RW",
+ "pos_sub": ["CF", "LW"],
+ "flag": "MX",
+ "retired": true,
+ "hon": {
+  "t": {"DC": ["2024 LAFC(US 오픈컵)"]},
+  "o": [["MLS컵 우승", "2022 LAFC"], ["MLS 서포터스 실드", "2022 LAFC"], ["MLS 서포터스 실드", "2019 LAFC"]],
+  "a": {"MVP": ["2019"], "TOP": ["2019 MLS 34골"], "XI": ["2022 MLS · 사무국", "2019 MLS · 사무국", "2018 MLS · 사무국"]}
+ },
+ "colors": {
+  "salvl": ["#FFFFFF", "#000000"],
+  "osavl": ["#D91A21", "#0A346F"],
+  "arsvl": ["#EF0107", "#FFFFFF"],
+  "wbavl": ["#122F67", "#FFFFFF"],
+  "rsovl": ["#0042FF", "#FFFFFF"],
+  "lafcvl": ["#000000", "#C39E6D"]
+ }
+}
