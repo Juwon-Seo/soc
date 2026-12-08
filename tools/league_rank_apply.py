@@ -111,19 +111,24 @@ REF = 2026
 SX_KEY = {'Turkey': '튀르키예 2부', 'BRA': '브라질 세리에 B', 'JPN': 'J2리그', 'ARG': '아르헨티나 2부', 'USA': 'USL', 'KSA': '사우디 2부', 'QAT': '카타르 2부'}
 # 하부 리그(2부 도구 밖)·모형 밖 비유럽 1부의 기준점: 기존 자료 평균 수준을 2025-26 기준으로 고정한 값(elo/league_lower_base.json,
 # v1.226 이전 값에서 순위 곡선과 1부 시즌 이동의 절반을 뺀 평균). 없는 단계는 2부 = 1부 − 277(유럽 2부 간격 중앙값), 그 아래는 한 단계마다 −120.
-ANCHOR = json.load(open(os.path.join(ROOT, 'elo', 'league_lower_base.json')))['기준점'] if os.path.exists(os.path.join(ROOT, 'elo', 'league_lower_base.json')) else {}
+# v1.359: 유럽 7개 나라 3·4부는 Opta 간격(tools/league_lower_opta.py), 구조가 다른 옛 시대는 '시대별' [시작 해, 끝 해, 값](시즌 끝 해).
+_LB = json.load(open(os.path.join(ROOT, 'elo', 'league_lower_base.json'))) if os.path.exists(os.path.join(ROOT, 'elo', 'league_lower_base.json')) else {}
+ANCHOR = _LB.get('기준점', {}); ANCHOR_ERA = _LB.get('시대별', {})
 GAP2, STEPL = 277.0, 120.0
-def anchor(key, tier):
+def anchor(key, tier, y=None):
+    if y is not None:
+        for y0, y1, v in ANCHOR_ERA.get(f'{key}|{tier}', []):
+            if y0 <= y <= y1: return v
     if f'{key}|{tier}' in ANCHOR: return ANCHOR[f'{key}|{tier}']
     if tier <= 1: return T1(key, REF)
-    up = anchor(key, tier - 1)
+    up = anchor(key, tier - 1, y)
     if up is None: return None
     return up - (GAP2 if tier == 2 else STEPL)
 def base(key, tier, y, cal=False):
     if tier == 1: return T1(key, y, cal)
     if tier == 2 and key in BIG: return S2['target2'](BIG[key], y)
     if tier == 2 and key in SX_KEY: return SX['target2'](SX_KEY[key], y)
-    a = anchor(key, tier)
+    a = anchor(key, tier, y)
     if a is None: return None
     t1n, t1y = T1(key, REF), T1(key, y, cal)
     return a + (0.5 * (t1y - t1n) if (t1n is not None and t1y is not None) else 0)
