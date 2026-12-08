@@ -45,7 +45,7 @@ label,.lab{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600
 .lgp details[open] summary::after{transform:rotate(90deg)}
 .lgp summary small{color:var(--mute);font-weight:400;margin-left:auto;font-size:13px}
 .lgo{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;border:none;border-radius:6px;padding:6px 8px;font-size:15px;background:none}
-.lgo small{color:var(--mute);font-weight:400}
+.lgo small{color:var(--mute);font-weight:400}.lgo[hidden]{display:none}
 .lgo:hover,.lgo:focus-visible{background:var(--soft)}
 .lgo[aria-selected=true]{background:color-mix(in srgb,var(--acc) 18%,transparent)}
 .lgo.t1{font-weight:700}.lgo.c-eu{color:var(--c-eu)}.lgo.c-sa{color:var(--c-sa)}.lgo.c-na{color:var(--c-na)}.lgo.c-as{color:var(--c-as)}.lgo.c-af{color:var(--c-af)}.lgo.c-oc{color:var(--c-oc)}
@@ -165,7 +165,8 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
       <div class="lab">리그<span class="sel lgw"><select id="lg" hidden tabindex="-1" aria-hidden="true"></select><button type="button" id="lgb" class="lgb" aria-haspopup="true" aria-expanded="false" aria-controls="lgp">전체 리그</button><button type="button" class="clr" data-c="lg" aria-label="리그 선택 해제" hidden>×</button>
         <div id="lgp" class="lgp" hidden><div class="lgh"><input id="lgq" type="search" placeholder="리그·나라 검색 (예: 잉글랜드, K리그)" aria-label="리그 검색"><div class="lgtools"><button type="button" data-all="1">모두 펼치기</button><button type="button" data-all="0">모두 접기</button></div></div><div id="lgl"></div></div></span></div>
       <label>시즌<span class="sel"><select id="ss"></select><button type="button" class="clr" data-c="ss" aria-label="시즌 선택 해제" hidden>×</button></span></label>
-      <label>선수(상대한 팀)<span class="sel"><select id="pl"></select><button type="button" class="clr" data-c="pl" aria-label="선수 선택 해제" hidden>×</button></span></label>
+      <div class="lab">선수(상대한 팀)<span class="sel plw"><select id="pl" hidden tabindex="-1" aria-hidden="true"></select><button type="button" id="plb" class="lgb" aria-haspopup="true" aria-expanded="false" aria-controls="plp">전체</button><button type="button" class="clr" data-c="pl" aria-label="선수 선택 해제" hidden>×</button>
+        <div id="plp" class="lgp" hidden><div class="lgh"><input id="plq" type="search" placeholder="선수 이름 검색 (예: 손흥민, 메시)" aria-label="선수 검색"></div><div id="pll"></div></div></span></div>
       <label>Elo 범위<div class="rng"><input id="mn" type="number" inputmode="numeric" placeholder="최소" step="10"><span>–</span><input id="mx" type="number" inputmode="numeric" placeholder="최대" step="10"></div></label>
       <button type="button" id="rs">초기화</button>
     </form>
@@ -251,6 +252,8 @@ function init(d){
   $('#lgl').innerHTML=`<button type="button" class="lgo" data-v="-1" data-k=""><span>전체 리그</span></button>`+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<details data-c="${k}"><summary>${nm}<small>${g.length}개 리그</small></summary>${g.map((x,j)=>(j>0&&pri(x[0])===99&&pri(g[j-1][0])<99?'<div class="lgsep"><span>그 밖의 나라 (가나다순)</span></div>':'')+ob(x)).join('')}</details>`:''}).join('')+'<div class="none" hidden>일치하는 리그 없음</div>';
   $('#lg').innerHTML='<option value="-1">전체 리그</option>'+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<optgroup label="${nm} (${g.length})">${g.map(opt).join('')}</optgroup>`:''}).join('');
   $('#pl').innerHTML='<option value="-1">전체</option>'+P.map((n,i)=>[n,i]).sort((a,b)=>a[0].localeCompare(b[0],'ko')).map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');
+  {const nt=P.map(()=>new Set());R.forEach(r=>r.ps.forEach(i=>nt[i]&&nt[i].add(r.t)));
+   $('#pll').innerHTML=`<button type="button" class="lgo" data-v="-1" data-k=""><span>전체</span></button>`+P.map((n,i)=>[n,i]).sort((a,b)=>a[0].localeCompare(b[0],'ko')).map(([n,i])=>`<button type="button" class="lgo" data-v="${i}" data-k="${esc(fold(n.replace(/\s+/g,'')))}"><span>${esc(n)}</span><small>${nt[i].size}팀</small></button>`).join('')+'<div class="none" hidden>일치하는 선수 없음</div>'}
   fillSeasons();
   const start=byTeam.has('Real Madrid')?'Real Madrid':R[0].t;
   pickTeam(start);
@@ -333,7 +336,7 @@ function topSeasonKey(){   // 시즌만 고른 경우: 그 통합 시즌 리그�
   return best;
 }
 function autoLS(){
-  if(st.lg<0){if(!st.ss)return;const k=topSeasonKey();if(!k)return;const a=byLS.get(k),rk=a.filter(r=>r.rk).sort((x,y)=>x.rk-y.rk||y.e-x.e);pickTeam((rk[0]||a[0]).t,k);return}
+  if(st.lg<0){if(!st.ss){if(st.team)pickTeam(st.team);return}const k=topSeasonKey();if(!k)return;const a=byLS.get(k),rk=a.filter(r=>r.rk).sort((x,y)=>x.rk-y.rk||y.e-x.e);pickTeam((rk[0]||a[0]).t,k);return}
   let k='';
   if(st.ss&&natKeys(st.lg,st.ss).length)k=pickKey();
   else{let best=-1;for(const kk of byLS.keys()){const i=kk.indexOf('|');if(+kk.slice(0,i)!==st.lg)continue;const y=yr(kk.slice(i+1));if(y>best){best=y;k=kk}}}
@@ -363,7 +366,8 @@ function filtered(){
   return R.filter(r=>(!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.w===st.ss)&&(!st.sty||r.ty===st.sty)&&(st.pl<0||r.ps.includes(st.pl))&&(st.mn==null||r.e>=st.mn)&&(st.mx==null||r.e<=st.mx));
 }
 function syncLgb(){const o=$('#lg').selectedOptions[0];$('#lgb').textContent=st.lg>=0&&o?o.text:'전체 리그';document.querySelectorAll('#lgl .lgo').forEach(b=>b.setAttribute('aria-selected',+b.dataset.v===st.lg))}
-function syncClr(){syncLgb();$('.clr[data-c="lg"]').hidden=st.lg<0;$('.clr[data-c="ss"]').hidden=!st.ss;$('.clr[data-c="pl"]').hidden=st.pl<0}
+function syncPlb(){const o=$('#pl').selectedOptions[0];$('#plb').textContent=st.pl>=0&&o?o.text:'전체';document.querySelectorAll('#pll .lgo').forEach(b=>b.setAttribute('aria-selected',+b.dataset.v===st.pl))}
+function syncClr(){syncLgb();syncPlb();$('.clr[data-c="lg"]').hidden=st.lg<0;$('.clr[data-c="ss"]').hidden=!st.ss;$('.clr[data-c="pl"]').hidden=st.pl<0}
 function rangeHint(){
   const on=st.q.trim()||st.lg>=0||st.ss||st.sty||st.pl>=0;let lo='최소',hi='최대';
   if(on){const q=fold(st.q.trim());let mn=1e9,mx=-1e9;for(const r of R){if((!q||r.k.includes(q))&&(st.lg<0||r.l===st.lg)&&(!st.ss||r.w===st.ss)&&(!st.sty||r.ty===st.sty)&&(st.pl<0||r.ps.includes(st.pl))){if(r.e<mn)mn=r.e;if(r.e>mx)mx=r.e}}if(mx>=mn){lo=String(mn);hi=String(mx)}}
@@ -467,13 +471,13 @@ const num=v=>v===''?null:+v;
 $('#lg').onchange=e=>{st.lg=+e.target.value;fillSeasons();st.lim=100;autoLS();apply();showPick()};
 $('#ss').onchange=e=>{st.ss=e.target.value;syncSty();st.lim=100;autoLS();apply();showPick()};
 document.querySelectorAll('.clr').forEach(b=>b.onclick=e=>{e.preventDefault();const c=b.dataset.c;
-  if(c==='lg'){st.lg=-1;$('#lg').value='-1';fillSeasons();autoLS()}else if(c==='ss'){st.ss='';$('#ss').value=''}else{st.pl=-1;$('#pl').value='-1'}
+  if(c==='lg'){st.lg=-1;$('#lg').value='-1';fillSeasons();autoLS()}else if(c==='ss'){st.ss='';$('#ss').value='';syncSty();autoLS()}else{st.pl=-1;$('#pl').value='-1';syncPlb()}
   st.lim=100;apply();showPick();(c==='lg'?$('#lgb'):$('#'+c)).focus({preventScroll:true})});
 const lgp=$('#lgp'),lgb=$('#lgb');
 function lgFilter(){const q=fold($('#lgq').value.trim());let any=0;
   document.querySelectorAll('#lgl details').forEach(d=>{let n=0;d.querySelectorAll('.lgo').forEach(b=>{const ok=!q||b.dataset.k.includes(q);b.hidden=!ok;n+=ok});d.hidden=!n;if(q)d.open=n>0;any+=n});
   $('#lgl > .lgo').hidden=!!q;document.querySelectorAll('#lgl .lgsep').forEach(e=>e.hidden=!!q);$('#lgl .none').hidden=!q||any>0}
-function lgOpen(on){lgp.hidden=!on;if(on)lgp.style.setProperty('--hh',$('.lgh').offsetHeight+'px');lgb.setAttribute('aria-expanded',on);if(on){$('#lgq').value='';lgFilter();document.querySelectorAll('#lgl details').forEach(d=>d.open=st.lg>=0&&contOf(L[st.lg])===d.dataset.c);const cur=$('#lgl .lgo[aria-selected=true]');if(cur&&cur.closest('details'))lgp.scrollTop=cur.getBoundingClientRect().top-lgp.getBoundingClientRect().top+lgp.scrollTop-lgp.clientHeight/3;$('#lgq').focus({preventScroll:true})}}
+function lgOpen(on){if(on&&typeof plp!=='undefined'&&!plp.hidden)plOpen(false);lgp.hidden=!on;if(on)lgp.style.setProperty('--hh',$('.lgh').offsetHeight+'px');lgb.setAttribute('aria-expanded',on);if(on){$('#lgq').value='';lgFilter();document.querySelectorAll('#lgl details').forEach(d=>d.open=st.lg>=0&&contOf(L[st.lg])===d.dataset.c);const cur=$('#lgl .lgo[aria-selected=true]');if(cur&&cur.closest('details'))lgp.scrollTop=cur.getBoundingClientRect().top-lgp.getBoundingClientRect().top+lgp.scrollTop-lgp.clientHeight/3;$('#lgq').focus({preventScroll:true})}}
 lgb.onclick=()=>lgOpen(lgp.hidden);
 $('#lgq').oninput=lgFilter;
 $('#lgq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const b=[...document.querySelectorAll('#lgl details .lgo')].find(x=>!x.hidden&&!x.closest('details').hidden);if(b)b.click()}};
@@ -481,12 +485,21 @@ lgp.addEventListener('click',e=>{const a=e.target.closest('[data-all]');if(a){do
   const b=e.target.closest('.lgo');if(!b)return;$('#lg').value=b.dataset.v;$('#lg').dispatchEvent(new Event('change'));lgOpen(false);lgb.focus({preventScroll:true})});
 document.addEventListener('pointerdown',e=>{if(!lgp.hidden&&!e.target.closest('.lgw'))lgOpen(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lgp.hidden){lgOpen(false);lgb.focus({preventScroll:true})}});
-$('#pl').onchange=e=>{st.pl=+e.target.value;st.lim=100;apply()};
+const plp=$('#plp'),plb=$('#plb');
+function plFilter(){const q=fold($('#plq').value.trim().replace(/\s+/g,''));let n=0;document.querySelectorAll('#pll .lgo').forEach(b=>{const ok=!q||(b.dataset.v!=='-1'&&b.dataset.k.includes(q));b.hidden=!ok;n+=ok&&b.dataset.v!=='-1'});$('#pll .none').hidden=!q||n>0}
+function plOpen(on){plp.hidden=!on;plb.setAttribute('aria-expanded',on);if(on){if(!lgp.hidden)lgOpen(false);$('#plq').value='';plFilter();const cur=$('#pll .lgo[aria-selected=true]');if(cur)plp.scrollTop=cur.offsetTop-plp.clientHeight/3;$('#plq').focus({preventScroll:true})}}
+plb.onclick=()=>plOpen(plp.hidden);
+$('#plq').oninput=plFilter;
+$('#plq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const b=[...document.querySelectorAll('#pll .lgo')].find(x=>!x.hidden&&x.dataset.v!=='-1');if(b)b.click()}};
+plp.addEventListener('click',e=>{const b=e.target.closest('.lgo');if(!b)return;$('#pl').value=b.dataset.v;$('#pl').dispatchEvent(new Event('change'));plOpen(false);plb.focus({preventScroll:true})});
+document.addEventListener('pointerdown',e=>{if(!plp.hidden&&!e.target.closest('.plw'))plOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!plp.hidden){plOpen(false);plb.focus({preventScroll:true})}});
+$('#pl').onchange=e=>{st.pl=+e.target.value;syncPlb();st.lim=100;apply()};
 $('#mn').oninput=e=>{st.mn=num(e.target.value);st.lim=100;apply()};
 $('#mx').oninput=e=>{st.mx=num(e.target.value);st.lim=100;apply()};
 function syncSty(){document.querySelectorAll('#sty button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===st.sty));const w=st.ss||'2025-26';$('#stynote').textContent=st.sty==='A'?`추춘제 리그만 (${w})`:st.sty==='C'?`춘추제 리그만 (통합 ${w} = 달력 연도 ${w.slice(0,4)})`:`통합 시즌 ${w} = 추춘제 ${w} + 춘추제 ${w.slice(0,4)}`}
 $('#sty').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;st.sty=b.dataset.t;fillSeasons();syncSty();st.lim=100;autoLS();apply();showPick()});
-$('#rs').onclick=()=>{Object.assign(st,{sty:'',q:'',lg:-1,ss:'',pl:-1,mn:null,mx:null,sk:'e',sd:-1,lim:100});$('#f').reset();fillSeasons();syncSty();sugHide();apply();showPick()};
+$('#rs').onclick=()=>{Object.assign(st,{sty:'',q:'',lg:-1,ss:'',pl:-1,mn:null,mx:null,sk:'e',sd:-1,lim:100});$('#f').reset();fillSeasons();syncSty();sugHide();autoLS();apply();showPick()};
 $('#f').addEventListener('submit',e=>e.preventDefault());
 // search + suggestions
 const sug=$('#sug');let si=-1,sl=[];
