@@ -227,7 +227,8 @@ function init(d){
   for(const r of R){(byTeam.get(r.t)||byTeam.set(r.t,[]).get(r.t)).push(r);const k=r.l+'|'+r.s;(byLS.get(k)||byLS.set(k,[]).get(k)).push(r)}
   byTeam.forEach(a=>a.sort((x,y)=>x.y-y.y));byLS.forEach(a=>a.sort((x,y)=>y.e-x.e));
   $('#kT').textContent=byTeam.size.toLocaleString();$('#kR').textContent=R.length.toLocaleString();$('#kL').textContent=L.length;
-  const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>a[0].localeCompare(b[0],'ko',{numeric:true}));
+  const pri=n=>{const i=TOP_CC.indexOf(n.split(' ')[0]);return i<0?99:i};
+  const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>pri(a[0])-pri(b[0])||a[0].localeCompare(b[0],'ko',{numeric:true}));
   const opt=([n,i,c])=>`<option value="${i}"${/ 1부( |$)/.test(n)?` class="t1 c-${contOf(n)}"`:''}>${esc(n)} (${c})</option>`;
   const ob=([n,i,c])=>`<button type="button" class="lgo${/ 1부( |$)/.test(n)?` t1 c-${contOf(n)}`:''}" data-v="${i}" data-k="${esc(fold(n))}"><span>${esc(n)}</span><small>${c}</small></button>`;
   $('#lgl').innerHTML=`<button type="button" class="lgo" data-v="-1" data-k=""><span>전체 리그</span></button>`+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<details data-c="${k}"><summary>${nm}<small>${g.length}개 리그</small></summary>${g.map(ob).join('')}</details>`:''}).join('')+'<div class="none" hidden>일치하는 리그 없음</div>';
@@ -325,6 +326,8 @@ const CONT={sa:'아르헨티나 브라질 우루과이 칠레 콜롬비아 파�
   as:'한국 일본 중국 사우디 UAE 카타르 이란 이라크 쿠웨이트 요르단 시리아 오만 바레인 우즈베키스탄 타지키스탄 투르크메니스탄 태국 베트남 인도네시아 말레이시아 필리핀 몰디브 부탄 인도 홍콩 호주',
   af:'이집트 모로코 알제리 튀니지 남아프리카공화국 수단 말리 케냐 콩고민주공화국',oc:'뉴질랜드'};
 const CONT_OF={};for(const [k,v] of Object.entries(CONT))for(const c of v.split(' '))CONT_OF[c]=k;
+// 대륙 묶음 안에서 먼저 보일 나라(이 순서, 그 나라의 하부 리그도 함께), 나머지는 가나다순
+const TOP_CC=['잉글랜드','스페인','이탈리아','독일','프랑스','포르투갈','네덜란드','브라질','아르헨티나','미국','멕시코','캐나다','한국','일본','중국','사우디','이란','카타르','이집트','알제리','모로코'];
 const CONT_ORDER=[['eu','유럽'],['sa','남미'],['na','북중미'],['as','아시아'],['af','아프리카'],['oc','오세아니아']];
 function contOf(n){return CONT_OF[n.replace(/ [1-9]부.*$/,'')]||'eu'}
 function fillSeasons(){
