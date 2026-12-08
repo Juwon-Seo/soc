@@ -24,7 +24,7 @@ SMOOTH, RIDGE, CONF_SMOOTH, GDCAP = 100.0, 0.3, 60.0, 3
 CONF = {
  'CONMEBOL': 'BRA ARG URU PAR CHI COL PER ECU VEN BOL'.split(),
  'CONCACAF': 'MEX USA USA0 CAN CRC HON GUA SLV PAN JAM TRI HAI SUR NCA BLZ PUR ATG BRB CUB DOM GUY GPE MTQ ANT SKN LCA VIN GRN ARU CUW BER CAY TCA'.split(),
- 'AFC': 'JPN KOR CHN KSA QAT UAE IRN IRQ UZB KUW BHR OMA JOR SYR LIB THA VIE IDN MAS SIN HKG AUS IND PRK KAZ TKM TJK KGZ YEM PLE MDV BAN SRI NEP MYA LAO CAM PHI MAC TPE MGL GUM BRU AFG PAK'.split(),
+ 'AFC': 'JPN KOR CHN KSA QAT UAE IRN IRQ UZB KUW BHR OMA JOR SYR LIB THA VIE IDN MAS SIN HKG AUS IND PRK KAZ TKM TJK KGZ YEM PLE MDV BAN SRI NEP MYA LAO CAM PHI MAC TPE MGL GUM BRU AFG PAK ISR'.split(),   # 이스라엘은 1974년까지 AFC(옛 아시아 대회에만 나옴)
  'CAF': ('EGY ALG MAR TUN LBY SUD NGA GHA CMR CIV SEN MLI GUI COD CGO ZAM ZIM RSA ANG KEN TAN UGA ETH BFA BEN TOG NIG GAB EQG CTA CHA BDI RWA MAD MRI SEY COM DJI SOM ERI MOZ MWI LES SWZ BOT NAM GAM GNB SLE LBR CPV STP MTN SSD ZAN REU').split(),
 }
 MAIN = {'CONMEBOL': CONF['CONMEBOL'], 'CONCACAF': ['MEX', 'USA', 'CRC', 'HON', 'GUA', 'SLV'],
@@ -41,7 +41,7 @@ def load():
                 y = int(r['season']); hg = int(r['hg']); ag = int(r['ag'])
             except (ValueError, KeyError):
                 continue
-            if 'forfeit' in r.get('round', ''): continue
+            if 'forfeit' in r.get('round', '') or 'annulled' in r.get('round', ''): continue
             h, a = r['home_cc'].strip().upper(), r['away_cc'].strip().upper()
             if h == a or not (Y0 <= y <= Y1): continue
             # MLS(1996~) 이전 미국 클럽(아마추어·지역 리그)은 다른 리그로 따로 둔다
@@ -81,10 +81,14 @@ def fit(M):
         for k, ms in MAIN.items():
             ms = [c for c in ms if c in nations]
             if ms: add({idx[(c, y)]: 1.0 / len(ms) for c in ms}, 0, 1000.0)
-    A = np.zeros((len(rows), P)); b = np.array(rhs); W = np.sqrt(np.array(w))
-    for i, co in enumerate(rows):
-        for j, v in co.items(): A[i, j] = v
-    x, *_ = np.linalg.lstsq(A * W[:, None], b * W, rcond=None)
+    # 정규방정식 (AᵀWA)x = AᵀWb — 행마다 계수가 몇 개뿐이라 바로 쌓는다(큰 밀집 행렬을 만들지 않음)
+    N = np.zeros((P, P)); r = np.zeros(P)
+    for co, bb, wt in zip(rows, rhs, w):
+        ks = list(co.items())
+        for j, vj in ks:
+            r[j] += wt * vj * bb
+            for k, vk in ks: N[j, k] += wt * vj * vk
+    x = np.linalg.solve(N, r)
     S = {c: {y: float(x[idx[(c, y)]]) for y in years} for c in nations}
     CL = {k: {y: float(x[cidx[(k, y)]]) for y in years} for k in confs}
     NY = collections.defaultdict(collections.Counter)
