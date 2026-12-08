@@ -191,6 +191,19 @@ def parse(lv, d):
         return cc, 1, y, False, int(mm.group(3)), int(mm.group(4)) if mm.group(4) else W['LG'][cc][4]
     return None
 
+# v1.361: '순위 없음' 행 = 그 나라·단계·시즌 기준점(리그 평균). 리그 피라미드 밖 2군·유소년 팀은 손으로 넣은 값을 둠.
+# 브라질 '5부' 라벨은 전국 리그에 없는 주 리그 팀이라 세리에 D(4부) 기준점을 씀.
+NORANK = re.compile(r'^(' + '|'.join(re.escape(k) for k in KO_NAMES) + r') ([1-9])부 (\d{4})(?:-(\d{2}))? 순위 없음')
+NORANK_SKIP = ('피라미드 밖',)
+def norank_value(lv):
+    mm = NORANK.match(lv)
+    if not mm or any(s in lv for s in NORANK_SKIP): return None
+    key = KO[mm.group(1)]; tier = int(mm.group(2)); cal = mm.group(4) is None
+    y = int(mm.group(3)) + (0 if cal else 1)
+    if key == 'BRA' and tier == 5: tier = 4
+    b = base(key, tier, y, cal)
+    return None if b is None else int(round(b))
+
 def value(key, tier, y, cal, rk, n):
     b = base(key, tier, y, cal)
     if b is None or rk > n or n < 2: return None
@@ -207,7 +220,15 @@ if __name__ == '__main__':
         ch = 0
         for r in E:
             p = parse(str(r[12]), str(r[9]))
-            if not p: nofit += 1; continue
+            if not p:
+                v = norank_value(str(r[12]))
+                if v is None: nofit += 1; continue
+                stat['순위 없음 행'] += 1
+                if v != r[2]:
+                    delta[(KO[NORANK.match(str(r[12])).group(1)], '순위 없음 ' + NORANK.match(str(r[12])).group(2))].append(v - r[2])
+                    moved[(KO[NORANK.match(str(r[12])).group(1)], '순위 없음 ' + NORANK.match(str(r[12])).group(2))] += 1
+                    r[2] = v; ch += 1
+                continue
             v = value(*p)
             if v is not None and p[1] == 1 and p[0] in BIG:   # v1.288: 5대 리그는 그 시즌 승점·득실 편차(tools/league_points.py)
                 vp = PTS.value(str(r[12]), r[1], base(p[0], 1, p[2], p[3]), sd(p[0], 1), cv)
@@ -223,6 +244,7 @@ if __name__ == '__main__':
         if ch and '--apply' in sys.argv:
             open(f, 'w', encoding='utf-8').write(t[:m.start(2)] + json.dumps(E, ensure_ascii=False, separators=(',', ':')) + t[m.end(2):])
     print('순위 라벨 행', stat['적용 대상'], '· 기준 없음', stat['기준 없음'], '· 순위 라벨 아님(건드리지 않음)', nofit)
+    print('순위 없음 행(기준점 값)', stat['순위 없음 행'])
     print('5대 리그 승점·득실 모형 행', stat['승점 모형'])
     print('다른 리그 승점·득실 모형 행', stat['승점 모형(다른 리그)'])
     print('바뀌는 행', sum(moved.values()))

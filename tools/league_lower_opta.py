@@ -38,7 +38,7 @@ NOW = {
     'Germany': ('German Bundesliga Zwei|Germany', [('German 3rd Liga|Germany', 20), ('German Regionalliga|Germany', 90), ('Oberliga|Germany', 238)]),
     'Italy': ('Italian Serie B|Italy', [('Italian Serie C|Italy', 60), ('Serie D|Italy', 162)]),
     'Spain': ('Spanish Segunda Division|Spain', [('Spanish Primera Division RFEF|Spain', 40), ('Spanish Segunda Division RFEF|Spain', 90), ('Spanish Tercera Division RFEF|Spain', 324)]),
-    'Netherlands': ('Dutch Eerste Divisie|Netherlands', [('Dutch Tweede Divisie|Netherlands', 18), ('Derde Divisie|Netherlands', 36), ('Vierde Divisie|Netherlands', 64)]),
+    'Netherlands': ('Dutch Eerste Divisie|Netherlands', [('Dutch Tweede Divisie|Netherlands', 18), ('Derde Divisie|Netherlands', 36), ('Vierde Divisie|Netherlands', 64), ('Eerste Klasse|Netherlands', 168)]),
     'Portugal': ('Portuguese Segunda Liga|Portugal', [('Liga 3|Portugal', 20), ('Campeonato de Portugal Prio|Portugal', 56), (None, 300)]),
 }
 # 옛 시대: 나라|단계 → [(시작 해, 끝 해, 3부 맨 위부터 센 구간 [a, b])], 해 = 시즌 끝 해. 나머지 해는 지금 구조(단계 = 같은 번호 리그).
@@ -50,7 +50,7 @@ OLD = {
     'Spain|3': [(1900, 2021, (1, 80))],                                                       # 세군다 B 4개 조
     'Spain|4': [(1900, 2021, (81, 440))],                                                     # 테르세라 18개 조
     'Netherlands|3': [(1900, 2010, (1, 84)), (2011, 2016, (1, 32))],                          # 아마추어 호프트클라서 6개 조 / 톱클라서 2개 조
-    'Netherlands|4': [(2011, 2016, (33, 88))],                                                # 호프트클라서 4개 조
+    'Netherlands|4': [(1900, 2010, (85, 252)), (2011, 2016, (33, 88))],                       # 아마추어 에이르스터 클라서 12개 조 / 호프트클라서 4개 조                                                # 호프트클라서 4개 조
     'Portugal|3': [(1900, 2005, (1, 58)), (2006, 2013, (1, 48)), (2014, 2021, (1, 72))],     # 세군다 디비장 B / 세군다 디비장 / 캄페오나투 드 포르투갈
     'Portugal|4': [(1900, 2005, (59, 166)), (2006, 2013, (49, 156)), (2014, 2021, (73, 300))],  # 테르세이라 디비장 / 같음 / 지역 리그
 }
@@ -77,12 +77,15 @@ def main():
     orig = J.get('Opta 전 기준점') or {}
     A = dict(J['기준점'])
     base0 = {k: v for k, v in A.items()}
-    for k, v in orig.items(): base0[k] = v            # 처음 값에서 다시 계산
+    for k, v in orig.items():                         # 처음 값에서 다시 계산(None = 처음에 없던 키)
+        if v is None: base0.pop(k, None)
+        else: base0[k] = v
     newA, era = {}, {}
     def old_anchor(c, t):
         k = f'{c}|{t}'
         if k in base0: return base0[k]
-        return old_anchor(c, t - 1) - 120.0
+        if t <= 1: return R.T1(c, R.REF)
+        return old_anchor(c, t - 1) - (277.0 if t == 2 else 120.0)
     for c in NOW:
         teams, mean = pyramid(c)
         nows = {3 + i: m for i, m in enumerate(mean[:2])}   # 3·4부 지금 구조
@@ -98,6 +101,15 @@ def main():
             newA[f'{c}|{t}'] = round(base0[f'{c}|{t}'] + d_now, 1)
             for y0, y1, v4 in era.get(f'{c}|4', []):
                 era.setdefault(f'{c}|{t}', []).append([y0, y1, round(base0[f'{c}|{t}'] + v4 - old_anchor(c, 4), 1)])
+    # v1.361: 그리스 2부·미국 3부도 Opta 간격(바로 위 모형 단계 2025-26 값 기준), 그 아래 단계는 같은 양만큼
+    EXTRA = {'Greece': (1, 'Greek Super League|Greece', 2, 'Super League 2|Greece'),
+             'USA': (2, 'USL Championship|USA', 3, 'USL League One|USA')}
+    for c, (ut, un, t, nm) in EXTRA.items():
+        v = R.base(c, ut, R.REF) - SLOPE * (op(un) - op(nm))
+        d = v - old_anchor(c, t); newA[f'{c}|{t}'] = round(v, 1)
+        for k in base0:
+            kc, kt = k.split('|')
+            if kc == c and int(kt) > t: newA[k] = round(base0[k] + d, 1)
     # 출력
     print(f"{'키':16} {'이전':>6} {'지금 구조':>8}  옛 시대")
     for k in sorted(newA, key=lambda k: (k.split('|')[0], int(k.split('|')[1]))):
@@ -106,7 +118,7 @@ def main():
         eras = ', '.join(f'{a}-{b}: {v:.0f}({v - o:+.0f})' for a, b, v in era.get(k, []))
         print(f'{k:16} {o:6.0f} {newA[k]:8.0f} ({newA[k] - o:+.0f})  {eras}')
     if APPLY:
-        keep = {k: base0[k] for k in newA if k in base0}
+        keep = {k: base0.get(k) for k in newA}
         J['Opta 전 기준점'] = keep
         A.update(newA); J['기준점'] = A
         J['시대별'] = era

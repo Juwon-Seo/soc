@@ -47,7 +47,7 @@
 "England|6": 1034.1,
 "KSA|3": 1008.7,
 "MEX|2": 1332.7,
-"Greece|3": 1289.2,
+"Greece|3": 952.6,
 "Norway|5": 890.5,
 "Austria|3": 1130.8,
 "Serbia|2": 1281.6,
@@ -67,11 +67,12 @@
 "UAE|2": 1239.7,
 "France|9": 595.1,
 "CHN|2": 1120.3,
-"Greece|2": 1459.9,
+"Greece|2": 1123.3,
 "EGY|2": 1144.2,
 "Switzerland|6": 728.9,
 "Switzerland|3": 1068.9,
-"Ukraine|3": 1036.5
+"Ukraine|3": 1036.5,
+"USA|3": 1018.8
 },
 "Opta 전 기준점": {
 "England|3": 1457.4,
@@ -100,7 +101,10 @@
 "Netherlands|3": 1077.9,
 "Netherlands|4": 977.9,
 "Portugal|3": 1263.5,
-"Portugal|4": 1096.2
+"Portugal|4": 1096.2,
+"Greece|2": 1459.9,
+"Greece|3": 1289.2,
+"USA|3": null
 },
 "시대별": {
 "Germany|3": [
@@ -243,6 +247,11 @@
 ]
 ],
 "Netherlands|4": [
+[
+1900,
+2010,
+435.6
+],
 [
 2011,
 2016,
