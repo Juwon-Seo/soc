@@ -108,6 +108,10 @@ button:hover{border-color:var(--brand);color:var(--brand)}
 .row .nm i{position:absolute;left:0;top:0;bottom:0;background:var(--soft);border-radius:4px;z-index:0}
 .row .nm span{position:relative}
 .row .ev{text-align:right;font-family:"Barlow Condensed",sans-serif;font-size:18px}
+.ct-eu{--cc:light-dark(#1f5fbf,#86b4ff)}.ct-sa{--cc:light-dark(#18804a,#6fd39b)}.ct-na{--cc:light-dark(#b4530c,#f2a65a)}.ct-as{--cc:light-dark(#c02c4a,#ff8fa3)}.ct-af{--cc:light-dark(#876400,#e3c25e)}.ct-oc{--cc:light-dark(#08788a,#5fd0dc)}
+.ovl .lk[class*=ct-]{color:var(--cc);font-weight:600;border-bottom-color:color-mix(in srgb,var(--cc) 55%,transparent)}
+.ovl .row .nm>i[class*=ct-]{background:color-mix(in srgb,var(--cc) 16%,transparent)}
+.cleg i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--cc);margin-right:4px}.cleg b{color:var(--cc);font-weight:600}
 .lk{all:unset;cursor:pointer;color:inherit;border-bottom:1px dashed color-mix(in srgb,var(--brand) 55%,transparent)}
 .lk:hover{color:var(--brand)}
 h3{font-family:"Barlow Condensed",sans-serif;font-size:24px;margin:28px 0 4px}
@@ -232,6 +236,9 @@ async function load(){
 function init(d){
   D=d;L=d.leagues;P=d.players;BASE=d.bases||{};
   R=d.rows.map(r=>({t:r[0],s:r[1],e:r[2],l:r[3],rk:r[4],nt:r[5],u:r[6],ps:r[7],al:r[8],n:r[9],w:wOf(r[1]),ty:tyOf(r[1]),y:yr(r[1]),k:fold(r[0]+' '+r[8].join(' '))}));
+  {const cOf=r=>L[r.l].replace(/ [1-9]부.*$/,''),SUCC=new Set(['소련','유고슬라비아','세르비아·몬테네그로','체코슬로바키아','동독','서독']),cs=new Map();
+   R.forEach(r=>{const c=cOf(r);if(!SUCC.has(c))(cs.get(r.t)||cs.set(r.t,new Set()).get(r.t)).add(c)});
+   R.forEach(r=>{const z=cs.get(r.t);if(z&&z.size>1){r.t+=' ('+cOf(r)+')';r.k=fold(r.t+' '+r.al.join(' '))}})}  // 이름이 같은 다른 나라 팀(예 Arsenal FC 잉글랜드·아르헨티나)은 나라 이름을 붙여 따로 둔다. 소련·유고슬라비아 등 옛 나라는 뒤를 이은 나라와 같은 팀으로 봄
   R.forEach(r=>r.o=Ov(r.e));
   byTeam=new Map();byLS=new Map();
   for(const r of R){(byTeam.get(r.t)||byTeam.set(r.t,[]).get(r.t)).push(r);const k=r.l+'|'+r.s;(byLS.get(k)||byLS.set(k,[]).get(k)).push(r)}
@@ -284,12 +291,12 @@ function showOv(){
     const ent=[];
     for(const [k,a] of byLS){const i=k.indexOf('|'),s=k.slice(i+1);if(wOf(s)!==st.ss||!okTy(s))continue;const b=BASE[k];ent.push({l:+k.slice(0,i),s,m:b?b[0]:null,n:b?b[2]:0,am:avg(a),c:a.length})}
     if(!ent.length){box.hidden=true;return}
-    box.hidden=false;$('#ofig').hidden=true;$('#ovl').hidden=false;$('#oleg').innerHTML='';$('#otap').style.display='none';
+    box.hidden=false;$('#ofig').hidden=true;$('#ovl').hidden=false;$('#oleg').innerHTML=CONT_ORDER.filter(([k])=>ent.some(e=>contOf(L[e.l])===k)).map(([k,nm])=>`<span class="cleg ct-${k}"><i></i><b>${nm}</b></span>`).join('');$('#otap').style.display='none';
     const full=ent.filter(e=>e.m!=null).sort((a,b)=>b.m-a.m),part=ent.filter(e=>e.m==null).sort((a,b)=>b.am-a.am);
     $('#ovt').textContent=`${st.ss} 시즌 리그별 평균 Elo 순위`;
     $('#ovb').innerHTML=`<span><b>${full.length}</b>개 리그</span>`+`<span>${st.sty==='A'?'추춘제 리그만':st.sty==='C'?'춘추제 리그만 ('+esc(st.ss.slice(0,4))+' 시즌)':'추춘제 '+esc(st.ss)+' + 춘추제 '+esc(st.ss.slice(0,4))}</span>`;
     const all=full.concat(part),lo=Math.min(...all.map(e=>e.m??e.am))-60,hi=Math.max(...all.map(e=>e.m??e.am));
-    const row=(e,i)=>{const v=e.m??e.am;return `<div class="row"><span class="rk num">${i}</span><span class="nm"><i style="width:${(100*(v-lo)/(hi-lo||1)).toFixed(1)}%"></i><span><button class="lk" data-ovl="${e.l}|${esc(e.s)}">${esc(L[e.l])}</button><small>${e.s!==st.ss?esc(e.s)+' 시즌 · ':''}${e.m!=null?e.n+'팀':'상대 '+e.c+'팀'}</small></span></span><span class="ev">${v}</span></div>`};
+    const row=(e,i)=>{const v=e.m??e.am;return `<div class="row"><span class="rk num">${i}</span><span class="nm"><i class="ct-${contOf(L[e.l])}" style="width:${(100*(v-lo)/(hi-lo||1)).toFixed(1)}%"></i><span><button class="lk ct-${contOf(L[e.l])}" data-ovl="${e.l}|${esc(e.s)}">${esc(L[e.l])}</button><small>${e.s!==st.ss?esc(e.s)+' 시즌 · ':''}${e.m!=null?e.n+'팀':'상대 '+e.c+'팀'}</small></span></span><span class="ev">${v}</span></div>`};
     $('#ovl').innerHTML=full.map((e,i)=>row(e,i+1)).join('')+(part.length?`<h4>리그 전체 평균 없음(순위 자료 없음) — 상대로 나온 팀 평균</h4>`+part.map(e=>row(e,'–')).join(''):'');
     return;
   }

@@ -103,6 +103,14 @@ function fixKey(k, e) {
   if ((k === 'al ahli') && /카타르|도하/.test(e.lv)) return 'al ahli (qatar)';
   if (k === 'arsenal' && /아르헨티나/.test(e.lv)) return 'arsenal sarandi';
   if (k === 'nacional' && /우루과이/.test(e.lv)) return 'nacional (uruguay)';
+  // 다른 나라의 같은 이름 팀(정규화 키가 같아 한 팀으로 묶이던 것) → 나라별로 나눔
+  if (k === 'everton' && /칠레/.test(e.lv)) return 'everton vina mar';
+  if (k === 'olimpia' && /온두라스/.test(e.lv)) return 'olimpia (honduras)';
+  if (k === 'zamora' && /베네수엘라/.test(e.lv)) return 'zamora (venezuela)';
+  if (k === 'america' && /브라질/.test(e.lv)) return 'america (brasil)';
+  if (k === 'nacional' && /브라질/.test(e.lv)) return 'nacional (brasil)';
+  if (k === 'alianza' && /엘살바도르/.test(e.lv)) return 'alianza (el salvador)';
+  if (k === 'universidad catolica' && /에콰도르/.test(e.lv)) return 'universidad catolica (ecuador)';
   if (/dinamo/.test(k) && /루마니아/.test(e.lv)) return 'dinamo bucuresti';   // v1.290: FC Dinamo 1948(부쿠레슈티)과 디나모 자그레브가 'dinamo'로 묶이지 않게
   if ((k === 'al ahli' || k === 'al ahly') && /이집트/.test(e.lv)) return 'al ahly (egypt)';
   return k;
@@ -202,6 +210,13 @@ const teamNames = new Map();
 for (const e of ents) { if (!teamNames.has(e.team)) teamNames.set(e.team, new Map()); const m = teamNames.get(e.team); m.set(e.opp, (m.get(e.opp) || 0) + 1); }
 const repName = new Map();
 for (const [t, m] of teamNames) repName.set(t, [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0]);
+// 다른 팀과 대표 이름이 겹치면(예: 아르세날 데 사란디가 'Arsenal FC'로 많이 찍힘) 건수가 적은 팀은 겹치지 않는 다음 표기를 쓴다
+{ const tot = t => [...teamNames.get(t).values()].reduce((x, y) => x + y, 0), by = new Map();
+  for (const [t, n] of repName) { if (!by.has(n)) by.set(n, []); by.get(n).push(t); }
+  const used = new Set(repName.values());
+  for (const [, ts] of by) if (ts.length > 1) for (const t of ts.sort((a, b) => tot(b) - tot(a)).slice(1)) {
+    const alt = [...teamNames.get(t)].sort((a, b) => b[1] - a[1]).map(x => x[0]).find(x => !used.has(x));
+    if (alt) { repName.set(t, alt); used.add(alt); } } }
 
 // 단일 연도 시즌 팀: lv 시즌 표기가 단일 연도인 기록이 더 많은 팀
 const cal = new Map();
