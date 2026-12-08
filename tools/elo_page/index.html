@@ -327,8 +327,13 @@ function ovTip(i){const o=OV[i],t=$('#otip'),f=$('#ofig');if(!o){t.hidden=true;o
   t.hidden=false;const c=f.querySelector(`circle[data-i="${i}"]`);if(!c)return;
   const b=f.getBoundingClientRect(),cb=c.getBoundingClientRect(),cx=cb.left+cb.width/2-b.left,cy=cb.top+cb.height/2-b.top,w=t.offsetWidth,h=t.offsetHeight;
   let x=Math.max(4,Math.min(b.width-w-4,cx-w/2)),y=cy-h-12;if(y<0)y=cy+14;t.style.left=x+'px';t.style.top=y+'px'}
+function topSeasonKey(){   // 시즌만 고른 경우: 그 통합 시즌 리그별 평균 Elo 순위의 1위 리그(전체 평균 있는 리그 우선, 리그 순위표와 같은 순서)
+  let best='',bv=-1e9,bf=false;
+  for(const [k,a] of byLS){const s=k.slice(k.indexOf('|')+1);if(wOf(s)!==st.ss||!okTy(s))continue;const b=BASE[k],f=!!b,v=b?b[0]:avg(a);if((f&&!bf)||(f===bf&&v>bv)){best=k;bv=v;bf=f}}
+  return best;
+}
 function autoLS(){
-  if(st.lg<0)return;
+  if(st.lg<0){if(!st.ss)return;const k=topSeasonKey();if(!k)return;const a=byLS.get(k),rk=a.filter(r=>r.rk).sort((x,y)=>x.rk-y.rk||y.e-x.e);pickTeam((rk[0]||a[0]).t,k);return}
   let k='';
   if(st.ss&&natKeys(st.lg,st.ss).length)k=pickKey();
   else{let best=-1;for(const kk of byLS.keys()){const i=kk.indexOf('|');if(+kk.slice(0,i)!==st.lg)continue;const y=yr(kk.slice(i+1));if(y>best){best=y;k=kk}}}
@@ -462,7 +467,7 @@ const num=v=>v===''?null:+v;
 $('#lg').onchange=e=>{st.lg=+e.target.value;fillSeasons();st.lim=100;autoLS();apply();showPick()};
 $('#ss').onchange=e=>{st.ss=e.target.value;syncSty();st.lim=100;autoLS();apply();showPick()};
 document.querySelectorAll('.clr').forEach(b=>b.onclick=e=>{e.preventDefault();const c=b.dataset.c;
-  if(c==='lg'){st.lg=-1;$('#lg').value='-1';fillSeasons()}else if(c==='ss'){st.ss='';$('#ss').value=''}else{st.pl=-1;$('#pl').value='-1'}
+  if(c==='lg'){st.lg=-1;$('#lg').value='-1';fillSeasons();autoLS()}else if(c==='ss'){st.ss='';$('#ss').value=''}else{st.pl=-1;$('#pl').value='-1'}
   st.lim=100;apply();showPick();(c==='lg'?$('#lgb'):$('#'+c)).focus({preventScroll:true})});
 const lgp=$('#lgp'),lgb=$('#lgb');
 function lgFilter(){const q=fold($('#lgq').value.trim());let any=0;
