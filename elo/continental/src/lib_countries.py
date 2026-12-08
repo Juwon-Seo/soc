@@ -22,6 +22,8 @@ CITY = {
  'Santa Fé':'ARG','Santiago':'CHI','Sta. Cruz':'BOL','Sucre':'BOL','São Paulo':'BRA','Talcahuano':'CHI','Torreón':'MEX',
  'Tuxtla Gutiérrez':'MEX','Valera':'VEN','Valparaíso':'CHI','Viña del Mar':'CHI',
  'Huánuco':'PER','Cajamarca':'PER','Potosí':'BOL','Cúcuta':'COL','Pasto':'COL','Tuluá':'COL','Cuenca':'ECU','Iquique':'CHI',
+ # 1960-1984 pages (lib_parse_early.py)
+ 'Acarigua':'VEN','Santa Marta':'COL','Talca':'CHI','Puno':'PER','Ambato':'ECU','Talara':'PER',
 }
 AMBIG = {'América', 'Estudiantes', 'Nacional', 'River Plate', 'Universitario', 'Wanderers', 'Racing',
          'Guaraní', 'Guarani', 'Universidad Católica', 'Univ. Católica', 'Independiente', 'San José', 'Sport Boys'}
@@ -63,9 +65,16 @@ for cc, s in _C.items():
         if n and n not in AMBIG:
             assert COUNTRY.get(n, cc) == cc, n
             COUNTRY[n] = cc
+# 1960-1984 pages (lib_parse_early.py): names not decided by standings city
+for n, cc in {'Deportivo Portugués': 'VEN', 'Portugues': 'VEN', 'Portuguesa': 'VEN', 'Valencia': 'VEN',
+              'Defensor Arica': 'PER', 'Rangers': 'CHI', 'Unión San Felipe': 'CHI',
+              'Independiente Sta. Fe': 'COL'}.items():
+    assert COUNTRY.get(n, cc) == cc, n
+    COUNTRY[n] = cc
 ALIAS = {}
 # (season, name) -> cc, only where neither standings nor knockout rows decide
-OVERRIDES = {(2008, 'Univ. Católica'): 'CHI', (2008, 'Universidad Católica'): 'CHI'}
+OVERRIDES = {(2008, 'Univ. Católica'): 'CHI', (2008, 'Universidad Católica'): 'CHI',
+             (1983, 'Nacional'): 'URU'}  # 1983 group 5: 'Nacional' = Montevideo, 'Nacional (Asunción)' written out
 EXTRA = []
 DROP = []
 
