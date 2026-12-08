@@ -19,7 +19,7 @@ import csv, glob, json, os, sys, collections
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, 'elo', 'continental')
-Y0, Y1 = int(os.environ.get('CONT_Y0', 1985)), 2016   # 1960~84 자료를 넣은 뒤 CONT_Y0=1960 시험
+Y0, Y1 = int(os.environ.get('CONT_Y0', 1960)), 2016   # v1.358: 1960~84 옛 대회·아프리카·아랍·대륙 간 대회 추가
 SMOOTH, RIDGE, CONF_SMOOTH, GDCAP = 100.0, 0.3, 60.0, 3
 CONF = {
  'CONMEBOL': 'BRA ARG URU PAR CHI COL PER ECU VEN BOL'.split(),
