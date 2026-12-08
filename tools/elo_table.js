@@ -82,7 +82,8 @@ function norm(s) {
 // 같은 이름이라도 다른 팀(정규화 뒤 같은 키가 되지만 실제로 다른 팀)은 여기서 바로 나눈다.
 const RAW_KEY = { 'KRC Mechelen': 'racing mechelen', 'Boavista SC': 'boavista (brasil)', 'Racing Club': 'racing club', 'Portland Timbers 2': 'portland timbers 2',
   'Gazélec Football Club Olympique Ajaccio': 'gazelec ajaccio', 'Inter Milan': 'inter', 'Inter': 'inter',
-  'Granada 74 CF': 'granada 74 cf' };  // v1.364: 그라나다 74는 그라나다 CF와 다른 팀(모트릴 연고)
+  'Granada 74 CF': 'granada 74 cf',
+  'Paysandú FC': 'paysandu fc (uruguay)' };  // v1.365: 우루과이 파이산두 FC는 브라질 Paysandu SC와 다른 팀  // v1.364: 그라나다 74는 그라나다 CF와 다른 팀(모트릴 연고)
 // 근거(같은 날짜·같은 값)가 없어 자동으로 못 묶지만 같은 팀인 표기(직접 확인: lv의 리그·나라가 같음) → 대표 표기
 const SAME = {
   'FC Sheriff': 'FC Sheriff Tiraspol', 'Sheriff Tiraspol': 'FC Sheriff Tiraspol',
@@ -252,7 +253,8 @@ const SAME_V1364 = {
   'Excelsior Mouscron (-2009)': 'Royal Excel Mouscron (-2022)', 'Mouscron-Péruwelz': 'Royal Excel Mouscron (-2022)', 'Royal Excel Mouscron': 'Royal Excel Mouscron (-2022)',
   'Pescara Calcio': 'Delfino Pescara 1936', 'SS Lanciano': 'SS Virtus Lanciano',
   'SV Austria Salzburg': 'Red Bull Salzburg', 'Stade Poitevin FC (inactif)': 'Stade Poitevin PEPP',
-  'KSK Beveren': 'KVRS Waasland - SK Beveren', 'Yokohama Flügels': 'Yokohama FC' };
+  'KSK Beveren': 'KVRS Waasland - SK Beveren', 'Yokohama Flügels': 'Yokohama FC',
+  'Ankaraspor': 'Osmanlispor FK', 'Büyüksehir Belediyesi Ankaraspor': 'Osmanlispor FK' };  // v1.365: 앙카라스포르 → 2014 오스만르스포르로 개명
 Object.assign(SAME_V1362, SAME_V1364);
 Object.assign(SAME, SAME_V1362);
 function fixKey(k, e) {
