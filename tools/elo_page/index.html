@@ -33,6 +33,7 @@ label,.lab{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600
 .lgb::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
 .lgb:hover{color:var(--ink)}
 .lgp{position:absolute;left:0;top:calc(100% + 4px);z-index:8;width:min(380px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:0 8px 8px;font-weight:400;color:var(--ink);--hh:92px}
+.lgsep{display:flex;align-items:center;gap:8px;margin:6px 4px 4px;font-size:11px;color:var(--mute)}.lgsep::before,.lgsep::after{content:'';flex:1;border-top:1px dashed var(--line)}.lgsep[hidden]{display:none}
 .lgh{position:sticky;top:0;z-index:3;background:var(--bg);padding-top:8px;margin:0 -8px;padding-left:8px;padding-right:8px}
 .lgp input{margin-bottom:6px}
 .lgtools{display:flex;gap:6px;margin-bottom:6px}.lgtools button{font-size:13px;padding:4px 10px}
@@ -231,7 +232,7 @@ function init(d){
   const lc=L.map((n,i)=>[n,i,R.filter(r=>r.l===i).length]).sort((a,b)=>pri(a[0])-pri(b[0])||a[0].localeCompare(b[0],'ko',{numeric:true}));
   const opt=([n,i,c])=>`<option value="${i}"${/ 1부( |$)/.test(n)?` class="t1 c-${contOf(n)}"`:''}>${esc(n)} (${c})</option>`;
   const ob=([n,i,c])=>`<button type="button" class="lgo${/ 1부( |$)/.test(n)?` t1 c-${contOf(n)}`:''}" data-v="${i}" data-k="${esc(fold(n))}"><span>${esc(n)}</span><small>${c}</small></button>`;
-  $('#lgl').innerHTML=`<button type="button" class="lgo" data-v="-1" data-k=""><span>전체 리그</span></button>`+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<details data-c="${k}"><summary>${nm}<small>${g.length}개 리그</small></summary>${g.map(ob).join('')}</details>`:''}).join('')+'<div class="none" hidden>일치하는 리그 없음</div>';
+  $('#lgl').innerHTML=`<button type="button" class="lgo" data-v="-1" data-k=""><span>전체 리그</span></button>`+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<details data-c="${k}"><summary>${nm}<small>${g.length}개 리그</small></summary>${g.map((x,j)=>(j>0&&pri(x[0])===99&&pri(g[j-1][0])<99?'<div class="lgsep"><span>그 밖의 나라 (가나다순)</span></div>':'')+ob(x)).join('')}</details>`:''}).join('')+'<div class="none" hidden>일치하는 리그 없음</div>';
   $('#lg').innerHTML='<option value="-1">전체 리그</option>'+CONT_ORDER.map(([k,nm])=>{const g=lc.filter(x=>contOf(x[0])===k);return g.length?`<optgroup label="${nm} (${g.length})">${g.map(opt).join('')}</optgroup>`:''}).join('');
   $('#pl').innerHTML='<option value="-1">전체</option>'+P.map((n,i)=>[n,i]).sort((a,b)=>a[0].localeCompare(b[0],'ko')).map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');
   fillSeasons();
@@ -450,7 +451,7 @@ document.querySelectorAll('.clr').forEach(b=>b.onclick=e=>{e.preventDefault();co
 const lgp=$('#lgp'),lgb=$('#lgb');
 function lgFilter(){const q=fold($('#lgq').value.trim());let any=0;
   document.querySelectorAll('#lgl details').forEach(d=>{let n=0;d.querySelectorAll('.lgo').forEach(b=>{const ok=!q||b.dataset.k.includes(q);b.hidden=!ok;n+=ok});d.hidden=!n;if(q)d.open=n>0;any+=n});
-  $('#lgl > .lgo').hidden=!!q;$('#lgl .none').hidden=!q||any>0}
+  $('#lgl > .lgo').hidden=!!q;document.querySelectorAll('#lgl .lgsep').forEach(e=>e.hidden=!!q);$('#lgl .none').hidden=!q||any>0}
 function lgOpen(on){lgp.hidden=!on;if(on)lgp.style.setProperty('--hh',$('.lgh').offsetHeight+'px');lgb.setAttribute('aria-expanded',on);if(on){$('#lgq').value='';lgFilter();document.querySelectorAll('#lgl details').forEach(d=>d.open=st.lg>=0&&contOf(L[st.lg])===d.dataset.c);const cur=$('#lgl .lgo[aria-selected=true]');if(cur&&cur.closest('details'))lgp.scrollTop=cur.getBoundingClientRect().top-lgp.getBoundingClientRect().top+lgp.scrollTop-lgp.clientHeight/3;$('#lgq').focus({preventScroll:true})}}
 lgb.onclick=()=>lgOpen(lgp.hidden);
 $('#lgq').oninput=lgFilter;
