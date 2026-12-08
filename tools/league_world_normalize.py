@@ -127,10 +127,21 @@ def cont_slope():
             num += sum((x - mx) * (t - mt) for x, t in pts); den += sum((x - mx) ** 2 for x, _ in pts); npt += len(pts)
     return (num / den if den else 0.0), npt
 CB, CB_N = cont_slope() if CONT else (0.0, 0)
+BLEND = os.environ.get('CONT_BLEND') == '1'   # 시험: 몸값·대회 자료가 겹치는 시즌(첫 몸값 시즌~2016)은 두 방식 평균
+def cup_series(cc, y):
+    """대회 성적 방식 리그 수준: 겹치는 시즌의 평균이 몸값 방식 평균과 같도록 맞춘 값"""
+    y0 = tm_first(cc) or 2017
+    ov = list(range(y0, 2017))
+    m_mv = st.mean(target_mv(cc, v) for v in ov); m_cs = st.mean(cs(cc, v) for v in ov)
+    return m_mv + CB * (cs(cc, y) - m_cs)
 def target(cc, y):
     t = target_mv(cc, y)
     if CONT and cc in CONT_APPLY and cc in CONT:
         y0 = tm_first(cc) or 2017   # 몸값 자료가 아예 없는 나라는 대회 자료 끝(2016) 다음 시즌 기준
+        if BLEND and y0 <= 2016:
+            if y0 <= y <= 2016: return 0.5 * (t + cup_series(cc, y))
+            if y < y0: return cup_series(cc, y) + 0.5 * (target_mv(cc, y0) - cup_series(cc, y0))
+            return t
         if y < y0: t += CB * (cs(cc, y) - cs(cc, y0))
     return t
 X2 = ('브라질 세리에 B', 'J2리그', '아르헨티나 2부', 'USL', 'NASL', '사우디 2부', '카타르 2부')   # v1.219부터 tools/league_second_tier_x.py가 맡음
