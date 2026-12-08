@@ -81,7 +81,8 @@ function norm(s) {
 }
 // 같은 이름이라도 다른 팀(정규화 뒤 같은 키가 되지만 실제로 다른 팀)은 여기서 바로 나눈다.
 const RAW_KEY = { 'KRC Mechelen': 'racing mechelen', 'Boavista SC': 'boavista (brasil)', 'Racing Club': 'racing club', 'Portland Timbers 2': 'portland timbers 2',
-  'Gazélec Football Club Olympique Ajaccio': 'gazelec ajaccio', 'Inter Milan': 'inter', 'Inter': 'inter' };
+  'Gazélec Football Club Olympique Ajaccio': 'gazelec ajaccio', 'Inter Milan': 'inter', 'Inter': 'inter',
+  'Granada 74 CF': 'granada 74 cf' };  // v1.364: 그라나다 74는 그라나다 CF와 다른 팀(모트릴 연고)
 // 근거(같은 날짜·같은 값)가 없어 자동으로 못 묶지만 같은 팀인 표기(직접 확인: lv의 리그·나라가 같음) → 대표 표기
 const SAME = {
   'FC Sheriff': 'FC Sheriff Tiraspol', 'Sheriff Tiraspol': 'FC Sheriff Tiraspol',
@@ -237,6 +238,22 @@ const SAME_V1362 = {
 "Dalian Aerbin": "Dalian Yifang",
 "Lekhwiya SC": "Al-Duhail SC"
 };
+// v1.364: 해체 뒤 다시 세운 팀·합병으로 이어진 팀(사용자 결정: 옛 팀과 같은 팀) → 지금 이름
+const SAME_V1364 = {
+  'FC Boby Brno': '1. FC Brno', 'FC Stavo Artikel Brno': '1. FC Brno',
+  '1.FC Kosice (1951 - 2004)': 'MFK Kosice', '1.FC Kosice': 'MFK Kosice',
+  'AC Viareggio': 'FC Esperia Viareggio', 'AOK Kerkyra': 'AO Kerkyra',
+  'AS Lodigiani Calcio 1972': 'Atletico Roma', 'AS Cisco Lodigiani': 'Atletico Roma',
+  'AS Gualdo Calcio': 'AS Gualdo Casacastalda', 'Barletta Calcio Sport': 'SS Barletta Calcio',
+  'Germinal Beerschot Antwerpen': 'Beerschot VA', 'Beerschot AC': 'Beerschot VA', 'KFCO Beerschot Wilrijk': 'Beerschot VA',
+  'FC Sporting Benevento': 'Benevento Calcio',
+  'Chiapas FC (- 2017)': 'Jaguares de Chiapas', 'Chiapas FC': 'Jaguares de Chiapas', 'Jaguares FC': 'Jaguares de Chiapas',
+  'San Luis FC': 'Atlético de San Luis', 'Club San Luis': 'Atlético de San Luis',
+  'Excelsior Mouscron (-2009)': 'Royal Excel Mouscron (-2022)', 'Mouscron-Péruwelz': 'Royal Excel Mouscron (-2022)', 'Royal Excel Mouscron': 'Royal Excel Mouscron (-2022)',
+  'Pescara Calcio': 'Delfino Pescara 1936', 'SS Lanciano': 'SS Virtus Lanciano',
+  'SV Austria Salzburg': 'Red Bull Salzburg', 'Stade Poitevin FC (inactif)': 'Stade Poitevin PEPP',
+  'KSK Beveren': 'KVRS Waasland - SK Beveren', 'Yokohama Flügels': 'Yokohama FC' };
+Object.assign(SAME_V1362, SAME_V1364);
 Object.assign(SAME, SAME_V1362);
 function fixKey(k, e) {
   if (RAW_KEY[e.opp]) return RAW_KEY[e.opp];

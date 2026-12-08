@@ -1,4 +1,7 @@
 ﻿팀,시즌,Elo,근거,수준 라벨(lv),사용 기록 수,선수,이름 표기,해소 전 값(값:건수),시즌 근거
+1. FC Brno,1993-94,1560,단일값,체코 1부 1993-94 12위/16팀 (추정),1,파벨 네드베드,FC Boby Brno,1560:1,lv
+1. FC Brno,1995-96,1523,단일값,체코 1부 1995-96 8위/16팀 (추정),1,파벨 네드베드,FC Boby Brno,1523:1,lv
+1. FC Brno,2000-01,1481,단일값,체코 1부 2000-01 13위/16팀 (Czech First League),1,토마시 로시츠키,FC Stavo Artikel Brno,1481:1,lv
 1. FC Brno,2003-04,1462,단일값,체코 1부 2003-04 14위/16팀 (Gambrinus liga; Transfermarkt 표는 13위),1,소니 앤더슨,1. FC Brno,1462:1,lv
 1. FC Brno,2006-07,1469,단일값,"체코 1부 2006-07 5위/16팀 (추정, 다른 선수 자료의 체코 1부 순위별 값과 같음)",1,에딘 제코,1. FC Brno,1469:1,lv
 1. FC Lokomotive Leipzig,2021-22,1214,단일값,"독일 4부 2021-22 6위/20팀 (Regionalliga Nordost, 리그 수준 추정)",1,카림 벨라라비,1. FC Lokomotive Leipzig,1214:1,lv
@@ -94,8 +97,6 @@
 1.FC Köln,2024-25,1562,단일값,2. 분데스리가 2024-25 1위/18팀,4,알레한드로 그리말도·파트리크 시크·플로리안 비르츠,1.FC Köln,1562:4,lv
 1.FC Köln,2025-26,1647,단일값,분데스리가 2025-26 14위,21,안드레이 크라마리치·세르주 그나브리·세루 기라시·해리 케인·요주아 키미히·김민재·루이스 디아스·마이클 올리세·파트리크 시크·마르탱 테리에,1.FC Köln / 1. FC Köln,1647:21,lv
 1.FC Köln,2026-27,1691,단일값,분데스리가 2026-27 10위/18팀 (2026년 12월 4일 현재 순위),1,파트리크 시크,1.FC Köln,1691:1,lv
-1.FC Kosice (1951 - 2004),1997-98,1562,단일값,슬로바키아 1부 1997-98 1위/16팀 (Slovak Superliga),7,데이비드 베컴·알레산드로 델 피에로·지네딘 지단,1.FC Kosice (1951 - 2004) / 1.FC Kosice,1562:7,lv
-1.FC Kosice (1951 - 2004),1998-99,1522,단일값,"슬로바키아 1부 1998-99 4위/16팀 (추정, 다른 선수 자료 슬로바키아 4위 1400과 같음)",2,스티브 맥마나만·마이클 오언,1.FC Kosice (1951 - 2004) / 1.FC Kosice,1522:2,lv
 1.FC Magdeburg,2014-15,1257,단일값,"독일 4부 2014-15 1위/16팀 (Regionalliga Nordost, 리그 수준 추정)",1,하칸 찰하노을루,1.FC Magdeburg,1257:1,lv
 1.FC Magdeburg,2017-18,1458,단일값,"독일 3부 2017-18 1위/20팀 (3. Liga, 리그 수준 추정)",4,알렉산데르 이사크·가가와 신지,1.FC Magdeburg,1458:4,lv
 1.FC Magdeburg,2022-23,1486,단일값,2. 분데스리가 2022-23 11위/18팀,3,가마다 다이치·필립 코스티치,1.FC Magdeburg,1486:3,lv
@@ -406,7 +407,6 @@ AC Venezia 1907,2021-22,1639,단일값,세리에A 2021-22 20위,30,알바로 모
 AC Venezia 1907,2024-25,1668,단일값,세리에A 2024-25 19위,12,안드레아 벨로티·파울로 디발라·페데리코 디마르코·조나탕 이코네·라우타로 마르티네스·하파엘 레앙·로렌초 펠레그리니·크리스천 풀리식·테오 에르난데스·두샨 블라호비치,Venezia FC,1668:12,lv
 AC Venezia 1907,2025-26,1624,단일값,세리에B 2025-26 1위/20팀,2,마르퀴스 튀람,Venezia FC,1624:2,lv
 AC Venezia 1907,2026-27,1619,단일값,세리에A 2026-27 19위/20팀 (2026년 11월 중순 현재 순위),1,스테판 엘 샤라위,Venezia FC,1619:1,lv
-AC Viareggio,1997-98,1035,단일값,"이탈리아 4부 1997-98 15위/18팀 (Serie C2 Girone B, 리그 수준 추정)",1,안토니오 디 나탈레,AC Viareggio,1035:1,lv
 Académica Coimbra,1998-99,1356,단일값,포르투갈 1부 1998-99 18위,3,시망 사브로자,Académica Coimbra,1356:3,lv
 Académica Coimbra,2002-03,1534,단일값,포르투갈 1부 2002-03 15위,7,데쿠·히카르두 콰레스마·시망 사브로자,Académica Coimbra,1534:7,lv
 Académica Coimbra,2003-04,1568,단일값,포르투갈 1부 2003-04 13위,5,데쿠·시망 사브로자,Académica Coimbra,1568:5,lv
@@ -1236,8 +1236,8 @@ Anzhi Makhachkala,2017-18,1486,단일값,러시아 1부 2017-18 14위/16팀 (Rus
 Anzhi Makhachkala,2018-19,1419,단일값,러시아 1부 2018-19 15위/16팀 (Russian Premier League),2,사르다르 아즈문,Anzhi Makhachkala,1419:2,lv
 AO Kerkyra,2006-07,1466,단일값,그리스 1부 2006-07 14위/16팀 (리그 수준 추정),1,히바우두,AO Kerkyra,1466:1,lv
 AO Kerkyra,2010-11,1451,단일값,그리스 1부 2010-11 12위/16팀 (Super League Greece),3,지브릴 시세,AO Kerkyra,1451:3,lv
-AOK Kerkyra,2016-17,1380,단일값,그리스 1부 2016-17 10위/16팀 (리그 수준 추정),1,마르코 마린,AOK Kerkyra,1380:1,lv
-AOK Kerkyra,2017-18,1299,단일값,그리스 1부 2017-18 15위/16팀 (리그 수준 추정),1,마르코 마린,AOK Kerkyra,1299:1,lv
+AO Kerkyra,2016-17,1380,단일값,그리스 1부 2016-17 10위/16팀 (리그 수준 추정),1,마르코 마린,AOK Kerkyra,1380:1,lv
+AO Kerkyra,2017-18,1299,단일값,그리스 1부 2017-18 15위/16팀 (리그 수준 추정),1,마르코 마린,AOK Kerkyra,1299:1,lv
 APOEL Nicosia,2003-04,1497,단일값,"키프로스 1부 2003-04 1위/14팀 (추정, 다른 선수 자료 아포엘 2009 1450보다 낮게)",3,사무엘 에투,APOEL Nicosia,1497:3,lv
 APOEL Nicosia,2008-09,1555,단일값,키프로스 1부 2008-09 1위/14팀 (Cypriot First Division),1,이반 라키티치,APOEL Nicosia,1555:1,lv
 APOEL Nicosia,2009-10,1541,단일값,"키프로스 1부 2009-10 2위/14팀 (Cypriot First Division, 플레이오프·스플릿 뒤 최종 순위)",9,니콜라 아넬카·디디에 드록바·마이클 에시앙·라다멜 팔카오·헐크·플로랑 말루다·시망 사브로자,APOEL Nicosia,1541:9,lv
@@ -1396,7 +1396,6 @@ AS Cannes,1997-98,1559,단일값,리그1 1997-98 18위,2,로베르 피레스·�
 AS Cannes,1998-99,1373,단일값,리그2 1998-99 12위/20팀,2,플로랑 말루다·제롬 로텐,AS Cannes,1373:2,lv
 AS Cannes,1999-00,1374,단일값,리그2 1999-00 12위/20팀,3,디디에 드록바·플로랑 말루다,AS Cannes,1374:3,lv
 AS Casale,1991-92,1234,단일값,"이탈리아 3부 1991-92 16위/18팀 (Serie C1 Girone A, 리그 수준 추정)",2,빈첸초 몬텔라,AS Casale,1234:2,lv
-AS Cisco Lodigiani,2005-06,1086,단일값,"이탈리아 4부 2005-06 6위/18팀 (Serie C2 Girone C, 리그 수준 추정)",2,잠파올로 파치니·루카 토니,AS Cisco Lodigiani,1086:2,lv
 AS Cittadella,2000-01,1469,단일값,세리에B 2000-01 14위/20팀,1,안토니오 디 나탈레,AS Cittadella Padova,1469:1,lv
 AS Cittadella,2001-02,1423,단일값,세리에B 2001-02 18위/20팀,1,안토니오 디 나탈레,AS Cittadella Padova,1423:1,lv
 AS Cittadella,2011-12,1415,단일값,세리에B 2011-12 16위/22팀,3,알베르토 질라르디노·로렌초 인시녜,AS Cittadella,1415:3,lv
@@ -1415,9 +1414,9 @@ AS Fidelis Andria,1992-93,1535,단일값,세리에B 1992-93 16위/20팀,3,로베
 AS Fidelis Andria,1993-94,1564,단일값,세리에B 1993-94 8위/20팀,4,가브리엘 바티스투타·필리포 인자기·크리스티안 비에리,AS Fidelis Andria,1564:4,lv
 AS Fidelis Andria,1994-95,1537,단일값,세리에B 1994-95 14위/20팀 (감점 전 순위),1,크리스티안 비에리,AS Fidelis Andria,1537:1,lv
 AS Fidelis Andria,1996-97,1369,단일값,"이탈리아 3부 1996-97 1위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,알레산드로 델 피에로·크리스티안 비에리,AS Fidelis Andria,1369:2,lv
-AS Gualdo Calcio,1994-95,1313,단일값,"이탈리아 3부 1994-95 3위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,빈첸초 몬텔라,AS Gualdo Calcio,1313:2,lv
-AS Gualdo Calcio,2002-03,1040,단일값,"이탈리아 4부 2002-03 11위/18팀 (Serie C2 Girone B, 리그 수준 추정)",1,파비오 콸리아렐라,AS Gualdo Calcio,1040:1,lv
+AS Gualdo Casacastalda,1994-95,1313,단일값,"이탈리아 3부 1994-95 3위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,빈첸초 몬텔라,AS Gualdo Calcio,1313:2,lv
 AS Gualdo Casacastalda,1995-96,1274,단일값,"이탈리아 3부 1995-96 5위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,빈첸초 몬텔라,AS Gualdo Casacastalda,1274:2,lv
+AS Gualdo Casacastalda,2002-03,1040,단일값,"이탈리아 4부 2002-03 11위/18팀 (Serie C2 Girone B, 리그 수준 추정)",1,파비오 콸리아렐라,AS Gualdo Calcio,1040:1,lv
 AS Gubbio 1910,2011-12,1352,단일값,세리에B 2011-12 21위/22팀,3,안토니오 칸드레바·치로 임모빌레·로렌초 인시녜,AS Gubbio 1910,1352:3,lv
 AS Livorno,1987-88,1143,단일값,"이탈리아 3부 1987-88 14위/18팀 (Serie C1 Girone A, 리그 수준 추정)",2,로베르토 바조,US Livorno,1143:2,lv
 AS Livorno,2003-04,1579,단일값,세리에B 2003-04 3위/24팀,3,루카 토니,AS Livorno,1579:3,lv
@@ -1428,7 +1427,6 @@ AS Livorno,2007-08,1621,단일값,세리에A 2007-08 20위,24,안드레아 피�
 AS Livorno,2009-10,1560,단일값,세리에A 2009-10 20위,22,알렉시스 산체스·데이비드 베컴·마우로 카모라네시·에르난 크레스포·안토니오 카사노·디에구 히바스·안토니오 디 나탈레·사무엘 에투·알베르토 질라르디노·잠파올로 파치니·마렉 함식·디에고 밀리토·파트리크 비에이라·파비오 콸리아렐라·베슬리 스네이더르·시모네 페페·루카 토니,AS Livorno / US Livorno 1915,1560:22,lv
 AS Livorno,2011-12,1426,단일값,세리에B 2011-12 17위/22팀,1,안드레아 벨로티,US Livorno 1915,1426:1,lv
 AS Livorno,2013-14,1572,단일값,세리에A 2013-14 20위,39,안드레아 피를로·도메니코 베라르디·마리오 발로텔리·브루노 페르난데스·호세 카예혼·안토니오 칸드레바·안토니오 카사노·후안 콰드라도·안토니오 디 나탈레·잠파올로 파치니·마렉 함식·마우로 이카르디·치로 임모빌레·카카·미로슬라프 클로제·페르난도 요렌테·드리스 메르턴스·폴 포그바·루카 토니·프란체스코 토티·카를로스 테베스,AS Livorno / US Livorno 1915,1572:39,lv
-AS Lodigiani Calcio 1972,1994-95,1244,단일값,"이탈리아 3부 1994-95 10위/18팀 (Serie C1 Girone B, 리그 수준 추정)",1,빈첸초 몬텔라,AS Lodigiani Calcio 1972,1244:1,lv
 AS Lucchese Libertas,1993-94,1557,단일값,세리에B 1993-94 12위/20팀 (감점 전 순위),2,가브리엘 바티스투타·데니스 베르흐캄프,AS Lucchese Libertas / Lucchese Calcio,1557:2,lv
 AS Lucchese Libertas,2010-11,1147,단일값,"이탈리아 3부 2010-11 7위/18팀 (Lega Pro Prima Divisione Girone B, 리그 수준 추정)",1,로렌초 인시녜,AS Lucchese Libertas,1147:1,lv
 AS Lyon-Duchère,2005-06,1011,단일값,"프랑스 4부 2005-06 18위/18팀 (CFA Groupe B, 리그 수준 추정)",2,파울레타,AS Lyon-Duchère,1011:2,lv
@@ -1819,6 +1817,9 @@ Atlético de Madrid,2023-24,1899,단일값,라리가 2023-24 4위,24,알렉산�
 Atlético de Madrid,2024-25,1907,단일값,라리가 2024-25 3위,25,이아고 아스파스·우스만 뎀벨레·앙헬 디 마리아·페데리코 발베르데·헤라르드 모레노·조너선 데이비드·흐비차 크바라츠헬리아·로베르트 레반도프스키·이강인·킬리안 음바페·미켈 오야르사발·페드리·하피냐·호드리구·비니시우스 주니오르·라민 야말,Atlético de Madrid / Atlético Madrid,1907:25,lv
 Atlético de Madrid,2025-26,1858,단일값,라리가 2025-26 4위,40,앤드루 로버트슨·이아고 아스파스·다니 올모·도미닉 솔란케·페데리코 발베르데·빅토르 요케레스·로베르트 레반도프스키·킬리안 음바페·가브리엘 마르티넬리·니코 윌리엄스·미켈 오야르사발·페드리·니콜라 페페·이반 페리시치·하피냐·마커스 래시포드·히샬리송·호드리구·부카요 사카·모하메드 살라·도미니크 소보슬러이·트렌트 알렉산더아놀드·구보 다케후사·버질 판다이크·비니시우스 주니오르·라민 야말,Atlético de Madrid / Atlético Madrid,1858:40,lv
 Atlético de Madrid,2026-27,1945,단일값,라리가 2026-27 2위,13,베르나르두 실바·다니 올모·헤라르드 모레노·알렉산데르 이사크·이스코·이냐키 윌리엄스·해리 케인·알렉시스 맥알리스터·니코 윌리엄스·하피냐·도미니크 소보슬러이·라민 야말,Atlético de Madrid,1945:13,lv
+Atlético de San Luis,2005-06/Apertura,1371,단일값,"리가MX 2005-06 15위/18팀 (Liga MX 아페르투라 2005, 경기 날짜에 진행 중이던 단계의 전체 순위)",1,클라우디오 로페스,Club San Luis,1371:1,lv
+Atlético de San Luis,2008-09/Clausura,1525,단일값,"리가MX 2008-09 15위/18팀 (Liga MX 클라우수라 2009, 경기 날짜에 진행 중이던 단계의 조별 표를 합친 전체 순위)",1,치차리토,San Luis FC,1525:1,lv
+Atlético de San Luis,2009-10/Clausura,1474,단일값,"리가MX 2009-10 18위/18팀 (Liga MX 클라우수라 2010(비센테나리오), 경기 날짜에 진행 중이던 단계의 조별 표를 합친 전체 순위)",1,후안 세바스티안 베론,San Luis FC,1474:1,lv
 Atlético de San Luis,2018-19/Apertura,1351,단일값,"멕시코 2부 2018-19 5위/15팀 (Ascenso MX, 경기 날짜에 진행 중이던 아페르투라 2018 단계 순위, 리그 수준 추정)",1,에네르 발렌시아,Atlético de San Luis,1351:1,lv
 Atlético de San Luis,2020-21,1412,단일값,리가MX 2020-21 누적 18위/18팀,2,앙드레피에르 지냑,Atlético de San Luis,1412:2,lv
 Atlético de San Luis,2021-22,1536,단일값,리가MX 2021-22 누적 12위/18팀,1,앙드레피에르 지냑,Atlético de San Luis,1536:1,lv
@@ -1866,6 +1867,8 @@ Atlético Paranaense,2022,1661,단일값,브라질 세리에 A 2022 6위/20팀,1
 Atlético Paranaense,2023,1678,단일값,브라질 세리에 A 2023 8위/20팀,5,헐크·이슬람 슬리마니·루이스 수아레스,Club Athletico Paranaense,1678:5,lv
 Atlético Paranaense,2024,1617,단일값,브라질 세리에 A 2024 17위/20팀,2,멤피스 데파이·루카스 모우라,Club Athletico Paranaense,1617:2,lv
 Atlético Paranaense,2026,1703,단일값,브라질 세리에 A 2026 5위/20팀,2,헐크,Club Athletico Paranaense,1703:2,lv
+Atletico Roma,1994-95,1244,단일값,"이탈리아 3부 1994-95 10위/18팀 (Serie C1 Girone B, 리그 수준 추정)",1,빈첸초 몬텔라,AS Lodigiani Calcio 1972,1244:1,lv
+Atletico Roma,2005-06,1086,단일값,"이탈리아 4부 2005-06 6위/18팀 (Serie C2 Girone C, 리그 수준 추정)",2,잠파올로 파치니·루카 토니,AS Cisco Lodigiani,1086:2,lv
 Atletico Roma,2010-11,1204,단일값,"이탈리아 3부 2010-11 3위/18팀 (Lega Pro Prima Divisione Girone B, 리그 수준 추정)",1,로렌초 인시녜,Atletico Roma,1204:1,lv
 Atlético Tembetary,2025/Clausura,1442,단일값,"파라과이 1부 2025 클라우수라 12위/12팀 (Copa de Primera 클라우수라 2025, 경기 날짜에 진행 중이던 단계 순위)",1,로케 산타크루스,Atlético Tembetary,1442:1,lv
 Atromitos Athens,2006-07,1490,단일값,그리스 1부 2006-07 8위/16팀 (리그 수준 추정),2,루이스 파비아누·히바우두,Atromitos Athens,1490:2,lv
@@ -1977,7 +1980,6 @@ Barcelona SC Guayaquil,1998,1546,단일값,"에콰도르 1부 1998 4위/12팀 (E
 Barcelona SC Guayaquil,2004,1571,단일값,에콰도르 1부 2004 최종 5위/10팀 (결승 리그 5위),2,호비뉴,Barcelona SC Guayaquil,1571:2,lv
 Barcelona SC Guayaquil,2012,1686,단일값,"에콰도르 1부 2012 1위/12팀 (Ecuadorian Serie A, 연간 합산 순위)",2,에네르 발렌시아·제 호베르투,Barcelona SC Guayaquil,1686:2,lv
 Barcelona SC Guayaquil,2017,1639,단일값,"에콰도르 1부 2017 3위/12팀 (감점 전 순위; Ecuadorian Serie A, 연간 합산 순위)",1,후안 세바스티안 베론,Barcelona SC Guayaquil,1639:1,lv
-Barletta Calcio Sport,1994-95,1231,단일값,"이탈리아 3부 1994-95 13위/18팀 (Serie C1 Girone B, 리그 수준 추정)",1,빈첸초 몬텔라,Barletta Calcio Sport,1231:1,lv
 Barnet FC,1998-99,1153,단일값,"잉글랜드 4부 1998-99 16위/24팀 (Football League Third Division, 리그 수준 추정)",2,로비 킨,Barnet FC,1153:2,lv
 Barnet FC,2018-19,1133,단일값,"잉글랜드 5부 2018-19 13위/24팀 (감점 전 순위; National League, 리그 수준 추정)",1,올리 왓킨스,Barnet FC,1133:1,lv
 Barnsley FC,1995-96,1442,단일값,챔피언십 1995-96 10위/24팀 (Football League First Division),1,데니스 베르흐캄프,Barnsley FC,1442:1,lv
@@ -2069,6 +2071,9 @@ Bayer 04 Leverkusen,2026-27,1779,단일값,분데스리가 2026-27 5위/18팀 (2
 Bayeux FC,2025-26,895,단일값,프랑스 6부 2025-26 순위 없음 (Régional 1 Normandie; 리그 수준 추정),8,아민 구이리·메이슨 그린우드,Bayeux FC,895:8,lv
 Becamex Binh Duong FC,2015,1316,단일값,베트남 1부 2015 1위/14팀 (V.League 1),2,이동국,Becamex Binh Duong FC,1316:2,lv
 Becamex Binh Duong FC,2016,1134,단일값,"베트남 1부 2016 10위/14팀 (V.League 1, 리그 수준 추정)",2,이동국·이재성,Becamex Binh Duong FC,1134:2,lv
+Beerschot VA,2009-10,1446,단일값,벨기에 1부 2009-10 10위/16팀,6,로멜루 루카쿠·이반 페리시치,Germinal Beerschot Antwerpen,1446:6,lv
+Beerschot VA,2010-11,1401,단일값,벨기에 1부 2010-11 13위/16팀,3,로멜루 루카쿠·이반 페리시치,Germinal Beerschot Antwerpen,1401:3,lv
+Beerschot VA,2012-13,1363,단일값,"벨기에 1부 2012-13 16위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",4,카를로스 바카,Beerschot AC,1363:4,lv
 Beerschot VA,2018-19,1341,단일값,"벨기에 2부 2018-19 2위/8팀 (추정, 1부 평균에서 Opta 1·2부 리그 점수 차만큼 뺀 2부 규칙 방식)",4,가마다 다이치·빅터 오시멘,KFCO Beerschot Wilrijk,1341:4,lv
 Beerschot VA,2019-20,1244,단일값,"벨기에 2부 2019-20 5위/8팀 (First Division B, 리그 수준 추정)",1,사미르 나스리,Beerschot VA,1244:1,lv
 Beijing Enterprises,2015,1201,단일값,"중국 2부 2015 4위/16팀 (China League One, 리그 수준 추정)",1,팀 케이힐,Beijing Enterprises,1201:1,lv
@@ -2089,6 +2094,7 @@ Beijing Renhe,2013,1308,단일값,중국 슈퍼리그 2013 4위/16팀 (Chinese S
 Beijing Renhe,2015,1274,단일값,중국 슈퍼리그 2015 15위/16팀,1,팀 케이힐,Guizhou Renhe,1274:1,lv
 Beijing Renhe,2018,1310,단일값,"중국 슈퍼리그 2018 8위/16팀 (추정, 다른 선수 자료 중국 슈퍼리그 2012 순위별 값과 같은 모형)",8,야닉 카라스코·헐크·오스카·알레샨드리 파투,Beijing Renhe / Beijing Chengfeng,1310:8,lv
 Beijing Renhe,2019,1212,단일값,"중국 슈퍼리그 2019 16위/16팀 (추정, 다른 선수 자료 중국 슈퍼리그 2012 순위별 값과 같음)",8,야닉 카라스코·마렉 함식·에세키엘 라베치·오스카·살로몬 론돈,Beijing Renhe / Beijing Chengfeng,1212:8,lv
+Benevento Calcio,2003-04,1251,단일값,"이탈리아 3부 2003-04 5위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,파비오 콸리아렐라,FC Sporting Benevento,1251:2,lv
 Benevento Calcio,2006-07,1122,단일값,"이탈리아 4부 2006-07 2위/18팀 (Serie C2 Girone C, 리그 수준 추정)",1,파비오 콸리아렐라,Benevento Calcio,1122:1,lv
 Benevento Calcio,2017-18,1529,단일값,세리에A 2017-18 20위,41,도메니코 베라르디·호세 카예혼·안토니오 칸드레바·후안 콰드라도·더글라스 코스타·파울로 디발라·에딘 제코·마렉 함식·곤살로 이과인·요십 일리치치·치로 임모빌레·로렌초 인시녜·루이스 알베르토·드리스 메르턴스·나니·니콜로 바렐라·파푸 고메스·마테오 폴리타노·파비오 콸리아렐라·세르게이 밀린코비치사비치,Benevento Calcio,1529:41,lv
 Benevento Calcio,2018-19,1525,단일값,세리에B 2018-19 4위/19팀 (감점 전 순위),8,안토니오 칸드레바·마우로 이카르디·라우타로 마르티네스·이반 페리시치,Benevento Calcio,1525:8,lv
@@ -3852,10 +3858,6 @@ Chesterfield FC,2002-03,1295,단일값,"잉글랜드 3부 2002-03 20위/24팀 (F
 Chesterfield FC,2006-07,1336,단일값,"잉글랜드 3부 2006-07 21위/24팀 (Football League One, 리그 수준 추정)",2,지미 플로이드 하셀바잉크,Chesterfield FC,1336:2,lv
 Chesterfield FC,2015-16,1299,단일값,"잉글랜드 3부 2015-16 18위/24팀 (Football League One, 리그 수준 추정)",1,제임스 매디슨,Chesterfield FC,1299:1,lv
 Chesterfield FC,2021-22,1168,단일값,"잉글랜드 5부 2021-22 7위/23팀 (National League, 리그 수준 추정)",3,로멜루 루카쿠·티모 베르너·하킴 지예흐,Chesterfield FC,1168:3,lv
-Chiapas FC (- 2017),2014/Apertura,1621,단일값,리가MX 아페르투라 2014 5위/18팀,2,이르빙 로사노·호나우지뉴,Chiapas FC / Chiapas FC (- 2017),1621:2,lv
-Chiapas FC (- 2017),2015-16,1530,단일값,리가MX 2015-16 누적 14위/18팀,6,앙드레피에르 지냑,Chiapas FC (- 2017),1530:6,lv
-Chiapas FC (- 2017),2015/Clausura,1522,단일값,리가MX 클라우수라 2015 15위/18팀,2,이르빙 로사노·호나우지뉴,Chiapas FC / Chiapas FC (- 2017),1522:2,lv
-Chiapas FC (- 2017),2016-17,1447,단일값,리가MX 2016-17 누적 18위/18팀,1,앙드레피에르 지냑,Chiapas FC (- 2017),1447:1,lv
 Chicago Fire FC,1998,1442,단일값,MLS 1998 3위/12팀,2,스턴 존,Chicago Fire,1442:2,lv
 Chicago Fire FC,1999,1438,단일값,MLS 1999 4위/12팀,1,스턴 존,Chicago Fire,1438:1,lv
 Chicago Fire FC,2004,1356,단일값,MLS 2004 10위/10팀,3,클린트 뎀프시,Chicago Fire FC,1356:3,lv
@@ -4865,6 +4867,18 @@ Degerfors IF,2013,1191,단일값,스웨덴 2부 2013 4위/16팀 (Superettan),1,�
 Degerfors IF,2016,1118,단일값,스웨덴 2부 2016 12위/16팀 (Superettan),1,빅토르 요케레스,Degerfors IF,1118:1,lv
 Degerfors IF,2017,1177,단일값,스웨덴 2부 2017 8위/16팀 (Superettan),1,빅토르 요케레스,Degerfors IF,1177:1,lv
 Delfín SC,2019,1719,단일값,"에콰도르 1부 2019 1위/16팀 (Ecuadorian Serie A, 플레이오프·스플릿 뒤 최종 순위)",1,안토니오 발렌시아,Delfín SC,1719:1,lv
+Delfino Pescara 1936,1987-88,1728,단일값,세리에A 1987-88 15위/16팀 (감점 전 순위),3,로베르토 바조,Pescara Calcio,1728:3,lv
+Delfino Pescara 1936,1988-89,1741,단일값,세리에A 1988-89 15위,2,로베르토 바조,Pescara Calcio,1741:2,lv
+Delfino Pescara 1936,1992-93,1820,단일값,세리에A 1992-93 18위,3,로베르토 바조·가브리엘 바티스투타,Pescara Calcio,1820:3,lv
+Delfino Pescara 1936,1993-94,1570,단일값,세리에B 1993-94 10위/20팀 (감점 전 순위),6,필리포 인자기·크리스티안 비에리,Pescara Calcio,1570:6,lv
+Delfino Pescara 1936,1994-95,1536,단일값,세리에B 1994-95 12위/20팀 (감점 전 순위),2,필리포 인자기,Pescara Calcio,1536:2,lv
+Delfino Pescara 1936,1995-96,1541,단일값,세리에B 1995-96 9위/20팀,6,로베르토 바조·빈첸초 몬텔라,Pescara Calcio,1541:6,lv
+Delfino Pescara 1936,1997-98,1498,단일값,세리에B 1997-98 13위/20팀,2,가브리엘 바티스투타·후이 코스타,Pescara Calcio,1498:2,lv
+Delfino Pescara 1936,1999-00,1492,단일값,세리에B 1999-00 14위/20팀 (감점 전 순위),1,안토니오 디 나탈레,Pescara Calcio,1492:1,lv
+Delfino Pescara 1936,2000-01,1382,단일값,세리에B 2000-01 20위/20팀,1,안토니오 디 나탈레,Pescara Calcio,1382:1,lv
+Delfino Pescara 1936,2003-04,1450,단일값,세리에B 2003-04 22위/24팀,2,시모네 페페·루카 토니,Pescara Calcio,1450:2,lv
+Delfino Pescara 1936,2004-05,1454,단일값,세리에B 2004-05 20위/22팀 (감점 전 순위),3,디에고 밀리토·파비오 콸리아렐라·시모네 페페,Pescara Calcio,1454:3,lv
+Delfino Pescara 1936,2006-07,1351,단일값,세리에B 2006-07 22위/22팀,3,마우로 카모라네시·파벨 네드베드,Pescara Calcio,1351:3,lv
 Delfino Pescara 1936,2012-13,1543,단일값,세리에A 2012-13 20위,39,안드레아 피를로·아르투로 비달·마리오 발로텔리·안토니오 칸드레바·에딘손 카바니·필리페 쿠티뉴·안토니오 카사노·후안 콰드라도·안토니오 디 나탈레·스테판 엘 샤라위·알베르토 질라르디노·잠파올로 파치니·마렉 함식·마우로 이카르디·로렌초 인시녜·미로슬라프 클로제·디에고 밀리토·파푸 고메스·파비오 콸리아렐라·호비뉴·베슬리 스네이더르,Delfino Pescara 1936,1543:39,lv
 Delfino Pescara 1936,2013-14,1448,단일값,세리에B 2013-14 15위/22팀,6,안드레아 벨로티·페데리코 베르나르데스키·파울로 디발라·치로 임모빌레,Delfino Pescara 1936,1448:6,lv
 Delfino Pescara 1936,2015-16,1536,단일값,세리에B 2015-16 4위/22팀,1,파비오 콸리아렐라,Delfino Pescara 1936,1536:1,lv
@@ -5521,10 +5535,6 @@ Everton FC,2025-26,1845,단일값,프리미어리그 2025-26 13위,15,코디 학
 Everton FC,2026-27,1957,단일값,프리미어리그 2026-27 6위/20팀 (2026년 11월 중순 현재 순위),4,빅토르 요케레스·브라이언 음뵈모·도미니크 소보슬러이·플로리안 비르츠,Everton FC,1957:4,lv
 Evis Mykolaiv,2013-14,1174,단일값,"우크라이나 2부 2013-14 16위/16팀 (Persha Liha, 리그 수준 추정)",1,더글라스 코스타,Evis Mykolaiv,1174:1,lv
 Excelsior Maassluis,2018-19,1099,단일값,"네덜란드 3부 2018-19 2위/18팀 (Tweede Divisie, 리그 수준 추정)",1,코디 학포,Excelsior Maassluis,1099:1,lv
-Excelsior Mouscron (-2009),2005-06,1443,단일값,"벨기에 1부 2005-06 13위/18팀 (추정, 다른 선수 자료 벨기에 1부 2008-09 모형과 같은 수준)",1,제르비뉴,Excelsior Mouscron (-2009),1443:1,lv
-Excelsior Mouscron (-2009),2006-07,1450,단일값,"벨기에 1부 2006-07 10위/18팀 (추정, 다른 선수 자료 벨기에 1부 2008-09 모형과 같은 수준)",2,제르비뉴,Excelsior Mouscron (-2009),1450:2,lv
-Excelsior Mouscron (-2009),2008-09,1448,단일값,벨기에 1부 2008-09 11위/18팀,1,이반 페리시치,Excelsior Mouscron (-2009),1448:1,lv
-Excelsior Mouscron (-2009),2009-10,1348,단일값,벨기에 1부 2009-10 16위/16팀 (Belgian Pro League),1,로멜루 루카쿠,Excelsior Mouscron (-2009),1348:1,lv
 Exeter City,2004-05,1153,단일값,"잉글랜드 5부 2004-05 6위/22팀 (Football Conference, 리그 수준 추정)",3,폴 스콜스·크리스티아누 호날두·웨인 루니,Exeter City,1153:3,lv
 Exeter City,2011-12,1282,단일값,"잉글랜드 3부 2011-12 23위/24팀 (Football League One, 리그 수준 추정)",3,루이스 수아레스,Exeter City,1282:3,lv
 Exeter City,2015-16,1190,단일값,"잉글랜드 4부 2015-16 14위/24팀 (Football League Two, 리그 수준 추정)",3,저메인 데포,Exeter City,1190:3,lv
@@ -5736,8 +5746,6 @@ FC Bayern Munich II,2004-05,1260,단일값,"독일 3부 2004-05 6위/18팀 (Regi
 FC Biel-Bienne 1896,2024-25,1145,단일값,"스위스 3부 2024-25 3위/18팀 (Promotion League, 리그 수준 추정)",1,제르단 샤키리,FC Biel-Bienne 1896,1145:1,lv
 FC Biel-Bienne 1896,2025-26,1141,단일값,"스위스 3부 2025-26 3위/18팀 (Promotion League, 리그 수준 추정)",1,제르단 샤키리,FC Biel-Bienne 1896,1141:1,lv
 FC Blau-Weiss Linz,2017-18,1295,단일값,"오스트리아 2부 2017-18 10위/10팀 (Erste Liga, 리그 수준 추정)",3,도미니크 소보슬러이,FC Blau-Weiss Linz,1295:3,lv
-FC Boby Brno,1993-94,1560,단일값,체코 1부 1993-94 12위/16팀 (추정),1,파벨 네드베드,FC Boby Brno,1560:1,lv
-FC Boby Brno,1995-96,1523,단일값,체코 1부 1995-96 8위/16팀 (추정),1,파벨 네드베드,FC Boby Brno,1523:1,lv
 FC Bourg-Péronnas,2003-04,1208,단일값,"프랑스 3부 2003-04 19위/20팀 (Championnat National, 리그 수준 추정)",4,시드니 고부·주니뉴 페르남부카누·플로랑 말루다,FC Bourg-Péronnas,1208:4,lv
 FC Bourg-Péronnas,2015-16,1353,단일값,"리그2 2015-16 11위/20팀 (추정, 프랑스 2부 평균 1540 모형)",3,레미 카벨라·세루 기라시·테지 사바니에,Football Bourg-en-Bresse Péronnas 01,1353:3,lv
 FC Bourg-Péronnas,2017-18,1293,단일값,리그2 2017-18 18위/20팀 (Ligue 2),3,디미트리 파예·테지 사바니에,Football Bourg-en-Bresse Péronnas 01,1293:3,lv
@@ -5910,6 +5918,7 @@ FC Erzgebirge Aue,2011-12,1483,단일값,2. 분데스리가 2011-12 15위/18팀,
 FC Erzgebirge Aue,2018-19,1480,단일값,2. 분데스리가 2018-19 14위/18팀,1,이재성,FC Erzgebirge Aue,1480:1,lv
 FC Erzgebirge Aue,2019-20,1501,단일값,2. 분데스리가 2019-20 7위/18팀,3,마리오 고메스·이재성,FC Erzgebirge Aue,1501:3,lv
 FC Espaly Saint-Marcel,2024-25,946,단일값,"프랑스 5부 2024-25 13위/14팀 (National 3 Groupe I, 리그 수준 추정)",3,브래들리 바르콜라·데지레 두에,FC Espaly Saint-Marcel,946:3,lv
+FC Esperia Viareggio,1997-98,1035,단일값,"이탈리아 4부 1997-98 15위/18팀 (Serie C2 Girone B, 리그 수준 추정)",1,안토니오 디 나탈레,AC Viareggio,1035:1,lv
 FC Esperia Viareggio,2010-11,1088,단일값,"이탈리아 3부 2010-11 18위/18팀 (감점 전 순위; Lega Pro Prima Divisione Girone B, 리그 수준 추정)",1,로렌초 인시녜,FC Esperia Viareggio,1088:1,lv
 FC Esperia Viareggio,2012-13,1134,단일값,"이탈리아 3부 2012-13 11위/16팀 (Lega Pro Prima Divisione Girone B, 리그 수준 추정)",3,마테오 폴리타노,FC Esperia Viareggio,1134:3,lv
 FC Évian Thonon Gaillard,2011-12,1628,단일값,리그1 2011-12 9위,19,피에르에메릭 오바메양·위삼 벤 예데르·유네스 벨한다·케빈 가메이로·올리비에 지루·요안 구르퀴프·에당 아자르·이삼 즈마아·알렉상드르 라카제트·제레미 메네즈·하비에르 파스토레·디미트리 파예·마티외 발부에나,FC Évian Thonon Gaillard / Evian Thonon Gaillar,1628:19,lv
@@ -6422,7 +6431,6 @@ FC Sochaux-Montbéliard,2026-27,1344,단일값,"리그2 2026-27 16위/18팀 (Lig
 FC Sochi,2019-20,1468,단일값,러시아 1부 2019-20 12위/16팀 (리그 수준 추정),3,사르다르 아즈문·흐비차 크바라츠헬리아,FC Sochi,1468:3,lv
 FC Sochi,2020-21,1502,단일값,러시아 1부 2020-21 5위/16팀 (리그 수준 추정),4,사르다르 아즈문·흐비차 크바라츠헬리아,FC Sochi,1502:4,lv
 FC Sochi,2021-22,1500,단일값,러시아 1부 2021-22 2위/16팀 (리그 수준 추정),1,레미 카벨라,FC Sochi,1500:1,lv
-FC Sporting Benevento,2003-04,1251,단일값,"이탈리아 3부 2003-04 5위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,파비오 콸리아렐라,FC Sporting Benevento,1251:2,lv
 FC St. Gallen 1879,1991-92,1427,단일값,"스위스 1부 1991-92 8위/12팀 (추정, 다른 선수 자료의 스위스 8위 값과 같음)",1,지오바니 엘베르,FC St. Gallen 1879,1427:1,lv
 FC St. Gallen 1879,1992-93,1389,단일값,"스위스 1부 1992-93 10위/12팀 (Nationalliga A, 챔피언십·승강 그룹 뒤 최종 순위)",1,소니 앤더슨,FC St. Gallen 1879,1389:1,lv
 FC St. Gallen 1879,2006-07,1518,단일값,"스위스 1부 2006-07 5위/10팀 (추정, 다른 선수 자료의 스위스 5위 값과 같음)",2,아일톤·이반 라키티치,FC St. Gallen 1879,1518:2,lv
@@ -6447,7 +6455,6 @@ FC St. Pauli,2021-22,1560,단일값,2. 분데스리가 2021-22 5위/18팀,1,엘�
 FC St. Pauli,2024-25,1647,단일값,분데스리가 2024-25 14위,14,알레한드로 그리말도·세루 기라시·해리 케인·이재성·자말 무시알라·마이클 올리세·파트리크 시크·르로이 자네·플로리안 비르츠,FC St. Pauli / St. Pauli,1647:14,lv
 FC St. Pauli,2025-26,1591,단일값,분데스리가 2025-26 18위,20,알레한드로 그리말도·안드레이 크라마리치·크리스티안 에릭센·세루 기라시·요나스 호프만·요주아 키미히·루이스 디아스·자말 무시알라·마이클 올리세·파트리크 시크·마르탱 테리에,FC St. Pauli,1591:20,lv
 FC Stade Nyonnais,2024-25,1184,단일값,"스위스 2부 2024-25 9위/10팀 (Challenge League, 리그 수준 추정)",1,제르단 샤키리,FC Stade Nyonnais,1184:1,lv
-FC Stavo Artikel Brno,2000-01,1481,단일값,체코 1부 2000-01 13위/16팀 (Czech First League),1,토마시 로시츠키,FC Stavo Artikel Brno,1481:1,lv
 FC Südtirol,2022-23,1520,단일값,세리에B 2022-23 6위/20팀,1,제레미 메네즈,FC Südtirol,1520:1,lv
 FC Südtirol,2024-25,1472,단일값,세리에B 2024-25 10위/20팀,2,도메니코 베라르디,FC Südtirol,1472:2,lv
 FC Telavi,2022,1312,단일값,조지아 1부 2022 7위/10팀 (Erovnuli Liga),1,흐비차 크바라츠헬리아,FC Telavi,1312:1,lv
@@ -7226,9 +7233,6 @@ Genoa CFC,2023-24,1759,단일값,세리에A 2023-24 11위,13,알렉시스 산체
 Genoa CFC,2024-25,1736,단일값,세리에A 2024-25 13위,16,하칸 찰하노을루·파울로 디발라·스테판 엘 샤라위·라우타로 마르티네스·하파엘 레앙·아데몰라 루크먼·로멜루 루카쿠·마르퀴스 튀람·니콜로 바렐라·페드로 로드리게스·스콧 맥토미니·두샨 블라호비치,Genoa CFC,1736:16,lv
 Genoa CFC,2025-26,1705,단일값,세리에A 2025-26 16위,13,알바로 모라타·도메니코 베라르디·하칸 찰하노을루·크리스토퍼 은쿤쿠·페데리코 디마르코·필립 코스티치·라우타로 마르티네스·하파엘 레앙·페드로 로드리게스·크리스천 풀리식·스콧 맥토미니·두샨 블라호비치,Genoa CFC,1705:13,lv
 Genoa CFC,2026-27,1701,단일값,세리에A 2026-27 11위,7,케빈 데 브라위너·라우타로 마르티네스·마르퀴스 튀람·크리스천 풀리식,Genoa CFC,1701:7,lv
-Germinal Beerschot Antwerpen,2009-10,1446,단일값,벨기에 1부 2009-10 10위/16팀,6,로멜루 루카쿠·이반 페리시치,Germinal Beerschot Antwerpen,1446:6,lv
-Germinal Beerschot Antwerpen,2010-11,1401,단일값,벨기에 1부 2010-11 13위/16팀,3,로멜루 루카쿠·이반 페리시치,Germinal Beerschot Antwerpen,1401:3,lv
-Germinal Beerschot Antwerpen,2012-13,1363,단일값,"벨기에 1부 2012-13 16위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",4,카를로스 바카,Beerschot AC,1363:4,lv
 Getafe CF,2000-01,1542,단일값,세군다 2000-01 21위/22팀,1,호아킨 산체스,Getafe CF,1542:1,lv
 Getafe CF,2004-05,1841,단일값,라리가 2004-05 13위,16,파블로 아이마르·산티 카소를라·데쿠·디에고 포를란·뤼도비크 지울리·호아킨 산체스·마이클 오언·호나우지뉴·후안 로만 리켈메·호나우두·디에고 트리스탄·사비,Getafe CF,1841:16,lv
 Getafe CF,2005-06,1873,단일값,라리가 2005-06 9위,19,사무엘 에투·디에고 포를란·뤼도비크 지울리·루이스 파비아누·디에고 밀리토·라울 곤살레스·호나우지뉴·후안 로만 리켈메·호나우두·하비에르 사비올라·페르난도 토레스·디에고 트리스탄·비센테 로드리게스·다비드 비야·지네딘 지단,Getafe CF,1873:19,lv
@@ -7401,7 +7405,7 @@ Göztepe,2021-22,1333,단일값,쉬페르리그 2021-22 19위/20팀,9,마리오 
 Göztepe,2024-25,1575,단일값,쉬페르리그 2024-25 8위/19팀,9,뱅상 아부바카르·알바로 모라타·에딘 제코·필립 코스티치·드리스 메르턴스·빅터 오시멘·유세프 엔네시리,Göztepe,1575:9,lv
 Göztepe,2025-26,1614,단일값,쉬페르리그 2025-26 6위/18팀,3,마우로 이카르디·빅터 오시멘·르로이 자네,Göztepe,1614:3,lv
 Göztepe,2026-27,1490,단일값,"쉬페르리그 2026-27 10위/18팀 (Süper Lig, 2026년 11월 중순 현재 순위)",3,로멜루 루카쿠·빅터 오시멘,Göztepe,1490:3,lv
-Granada CF,2007-08,1548,단일값,"세군다 2007-08 21위/22팀 (추정, 순위는 영어 위키백과)",3,디에고 포를란·호세 안토니오 레예스·시망 사브로자,Granada 74 CF,1548:3,lv
+Granada 74 CF,2007-08,1548,단일값,"세군다 2007-08 21위/22팀 (추정, 순위는 영어 위키백과)",3,디에고 포를란·호세 안토니오 레예스·시망 사브로자,Granada 74 CF,1548:3,lv
 Granada CF,2010-11,1653,단일값,세군다 2010-11 5위/22팀,1,이아고 아스파스,Granada CF,1653:1,lv
 Granada CF,2011-12,1809,단일값,라리가 2011-12 17위,29,카림 벤제마·산티 카소를라·다니 아우베스·라다멜 팔카오·앙투안 그리즈만·곤살로 이과인·호아킨 산체스·페르난도 요렌테·마르셀루·리오넬 메시·메수트 외질·호세 안토니오 레예스·크리스티아누 호날두·살로몬 론돈·세르히오 라모스·카를로스 벨라·사비,Granada CF / Granada,1809:29,lv
 Granada CF,2012-13,1833,단일값,라리가 2012-13 15위,29,아리츠 아두리스·이아고 아스파스·알렉시스 산체스·카림 벤제마·호세 카예혼·디에구 코스타·라다멜 팔카오·곤살로 이과인·호아킨 산체스·리오넬 메시·이반 라키티치·크리스티아누 호날두·로케 산타크루스·로베르토 솔다도·하비에르 사비올라·아르다 투란·카를로스 벨라·사비,Granada CF / Granada,1833:29,lv
@@ -8215,6 +8219,10 @@ Jaguares de Chiapas,2012/Clausura,1574,단일값,리가MX 클라우수라 2012 8
 Jaguares de Chiapas,2013-14/Clausura,1555,단일값,"리가MX 2013-14 9위/18팀 (Liga MX 클라우수라 2014, 경기 날짜에 진행 중이던 단계의 정규리그 순위)",1,에네르 발렌시아,Jaguares FC,1555:1,lv
 Jaguares de Chiapas,2013/Apertura,1563,단일값,리가MX 아페르투라 2013 9위/18팀 (경기 날짜에 진행 중이던 단계의 정규리그 순위),1,라울 히메네스,Jaguares FC,1563:1,lv
 Jaguares de Chiapas,2013/Clausura,1522,단일값,리가MX 클라우수라 2013 14위/18팀 (경기 날짜에 진행 중이던 단계의 정규리그 순위),1,라울 히메네스,Jaguares FC,1522:1,lv
+Jaguares de Chiapas,2014/Apertura,1621,단일값,리가MX 아페르투라 2014 5위/18팀,2,이르빙 로사노·호나우지뉴,Chiapas FC / Chiapas FC (- 2017),1621:2,lv
+Jaguares de Chiapas,2015-16,1530,단일값,리가MX 2015-16 누적 14위/18팀,6,앙드레피에르 지냑,Chiapas FC (- 2017),1530:6,lv
+Jaguares de Chiapas,2015/Clausura,1522,단일값,리가MX 클라우수라 2015 15위/18팀,2,이르빙 로사노·호나우지뉴,Chiapas FC / Chiapas FC (- 2017),1522:2,lv
+Jaguares de Chiapas,2016-17,1447,단일값,리가MX 2016-17 누적 18위/18팀,1,앙드레피에르 지냑,Chiapas FC (- 2017),1447:1,lv
 Jaguares de Córdoba,2022/Torneo Final,1541,단일값,"콜롬비아 1부 2022 피날리사시온 16위/20팀 (Torneo Finalización 2022 1단계, 경기 날짜에 진행 중이던 단계 순위)",2,카를로스 바카,Jaguares de Córdoba,1541:2,lv
 Jaguares de Córdoba,2024/Apertura,1560,단일값,"콜롬비아 1부 2024 아페르투라 14위/20팀 (Torneo Apertura 2024 1단계, 경기 날짜에 진행 중이던 단계 순위)",1,카를로스 바카,Jaguares de Córdoba,1560:1,lv
 Jaguares de Córdoba,2026,1483,단일값,콜롬비아 1부 2026 19위/20팀 (리그 수준 추정),2,후안 콰드라도·루이스 무리엘,Jaguares de Córdoba,1483:2,lv
@@ -8639,7 +8647,6 @@ KSC Lokeren (-2020),2013-14,1574,단일값,벨기에 1부 2013-14 5위/16팀 (�
 KSC Lokeren (-2020),2014-15,1612,단일값,"벨기에 1부 2014-15 8위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",2,알렉산다르 미트로비치·세르게이 밀린코비치사비치,KSC Lokeren / KSC Lokeren (-2020),1612:2,lv
 KSC Lokeren (-2020),2016-17,1461,단일값,벨기에 1부 2016-17 11위/16팀 (리그 모형값),3,레온 베일리·레안드로 트로사르,KSC Lokeren / KSC Lokeren (-2020),1461:3,lv
 KSC Lokeren (-2020),2018-19,1333,단일값,벨기에 1부 2018-19 16위/16팀 (리그 모형값),3,조너선 데이비드·빅터 오시멘·레안드로 트로사르,KSC Lokeren (-2020) / KSC Lokeren,1333:3,lv
-KSK Beveren,2004-05,1400,단일값,벨기에 1부 2004-05 16위/18팀 (Belgian First Division),2,필리프 람·시망 사브로자,KSK Beveren,1400:2,lv
 KSK Heist,2014-15,1267,단일값,"벨기에 2부 2014-15 14위/18팀 (Tweede Klasse, 리그 수준 추정)",2,레안드로 트로사르,KSK Heist,1267:2,lv
 KSV Oudenaarde,2012-13,1239,단일값,"벨기에 2부 2012-13 17위/18팀 (Tweede Klasse, 리그 수준 추정)",1,레안드로 트로사르,KSV Oudenaarde,1239:1,lv
 KSV Roeselare (-2020),2005-06,1470,단일값,"벨기에 1부 2005-06 12위/18팀 (추정, 다른 선수 자료 벨기에 1부 2008-09 모형과 같은 수준)",1,제르비뉴,KSV Roeselare (-2020),1470:1,lv
@@ -8696,6 +8703,7 @@ KVC Westerlo,2016-17,1366,단일값,벨기에 1부 2016-17 16위/16팀 (리그 �
 KVC Westerlo,2018-19,1260,단일값,"벨기에 2부 2018-19 4위/8팀 (추정, 1부 평균에서 Opta 1·2부 리그 점수 차만큼 뺀 2부 규칙 방식)",3,가마다 다이치·빅터 오시멘,KVC Westerlo,1260:3,lv
 KVC Westerlo,2023-24,1498,단일값,"벨기에 1부 2023-24 11위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",2,이슬람 슬리마니,KVC Westerlo,1498:2,lv
 KVC Westerlo,2025-26,1587,단일값,"벨기에 1부 2025-26 10위/16팀 (추정, 다른 선수 자료 벨기에 1부 2021-23과 같은 평균 1500·흩어짐 80 모형)",2,토르강 아자르,KVC Westerlo,1587:2,lv
+KVRS Waasland - SK Beveren,2004-05,1400,단일값,벨기에 1부 2004-05 16위/18팀 (Belgian First Division),2,필리프 람·시망 사브로자,KSK Beveren,1400:2,lv
 KVRS Waasland - SK Beveren,2012-13,1429,단일값,"벨기에 1부 2012-13 13위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",2,카를로스 바카,SK Beveren,1429:2,lv
 KVRS Waasland - SK Beveren,2013-14,1448,단일값,벨기에 1부 2013-14 14위/16팀 (리그 모형값),2,알렉산다르 미트로비치·토르강 아자르,KVRS Waasland - SK Beveren,1448:2,lv
 KVRS Waasland - SK Beveren,2014-15,1380,단일값,"벨기에 1부 2014-15 14위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",1,세르게이 밀린코비치사비치,SK Beveren,1380:1,lv
@@ -9376,6 +9384,8 @@ Metalurg Zaporizhya,2013-14,1366,단일값,우크라이나 1부 2013-14 14위/16
 Metalurg Zaporizhya,2014-15,1466,단일값,우크라이나 1부 2014-15 9위/14팀 (감점 전 순위; 추정),1,유네스 벨한다,Metalurg Zaporizhya,1466:1,lv
 MFK Dubnica,2005-06,1352,단일값,"슬로바키아 1부 2005-06 8위/10팀 (추정, 다른 선수 자료 슬로바키아 1부 하위권 1330과 같음)",2,앨런 시어러,MFK Dubnica,1352:2,lv
 MFK Karvina,2017-18,1420,단일값,체코 1부 2017-18 14위/16팀 (Czech First League),1,토마시 로시츠키,MFK Karvina,1420:1,lv
+MFK Kosice,1997-98,1562,단일값,슬로바키아 1부 1997-98 1위/16팀 (Slovak Superliga),7,데이비드 베컴·알레산드로 델 피에로·지네딘 지단,1.FC Kosice (1951 - 2004) / 1.FC Kosice,1562:7,lv
+MFK Kosice,1998-99,1522,단일값,"슬로바키아 1부 1998-99 4위/16팀 (추정, 다른 선수 자료 슬로바키아 4위 1400과 같음)",2,스티브 맥마나만·마이클 오언,1.FC Kosice (1951 - 2004) / 1.FC Kosice,1522:2,lv
 MFK Kosice,2009-10,1335,단일값,"슬로바키아 1부 2009-10 11위/12팀 (추정, 다른 선수 자료 슬로바키아 1부 푸호프 1330과 같은 수준)",9,제레미 메네즈·프란체스코 토티,MFK Kosice,1335:9,lv
 MFK Ruzomberok,2001-02,1423,단일값,"슬로바키아 1부 2001-02 4위/10팀 (추정, 다른 선수 자료 슬로바키아 3위·6위 1400과 같음)",1,제롬 로텐,MFK Ruzomberok,1423:1,lv
 MFK Ruzomberok,2017-18,1387,단일값,"슬로바키아 1부 2017-18 6위/12팀 (Slovak First Football League, 플레이오프·스플릿 뒤 최종 순위)",1,레이턴 베인스,MFK Ruzomberok,1387:1,lv
@@ -9614,8 +9624,6 @@ Motherwell FC,2018-19,1482,단일값,"스코틀랜드 1부 2018-19 8위/12팀 (S
 Motherwell FC,2019-20,1525,단일값,"스코틀랜드 1부 2019-20 3위/12팀 (Scottish Premiership, 경기당 승점 최종 순위)",1,저메인 데포,Motherwell FC,1525:1,lv
 Motor Lublin,2007-08,1214,단일값,"폴란드 2부 2007-08 12위/18팀 (II liga (second tier; renamed I liga from 2008-09), 리그 수준 추정)",1,로베르트 레반도프스키,Motor Lublin,1214:1,lv
 Motor Lublin,2024-25,1539,단일값,엑스트라클라사 2024-25 7위/18팀 (리그 수준 추정),1,루카스 포돌스키,Motor Lublin,1539:1,lv
-Mouscron-Péruwelz,2014-15,1453,단일값,"벨기에 1부 2014-15 13위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",2,알렉산다르 미트로비치,Mouscron-Péruwelz,1453:2,lv
-Mouscron-Péruwelz,2015-16,1431,단일값,"벨기에 1부 2015-16 14위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",1,레안드로 트로사르,Mouscron-Péruwelz,1431:1,lv
 MSK Púchov,2002-03,1393,단일값,슬로바키아 1부 2002-03 5위/10팀 (Slovak Superliga),2,파울레타,MSK Púchov,1393:2,lv
 MSK Púchov,2003-04,1352,단일값,슬로바키아 1부 2003-04 9위/10팀 (Slovak Superliga),9,안드레스 이니에스타·파트릭 클라위버르트·호나우지뉴·하비에르 사비올라,FK Puchov / MSK Púchov,1352:9,lv
 MSK Zilina,2003-04,1465,단일값,"슬로바키아 1부 2003-04 1위/10팀 (추정, 다른 선수 자료 질리나 1위 1400과 같음)",2,데미안 더프·지미 플로이드 하셀바잉크,MSK Zilina,1465:2,lv
@@ -10605,18 +10613,6 @@ Perth Glory,2013-14,1299,단일값,호주 A리그 2013-14 8위/10팀 (추정: 1�
 Perth Glory,2016-17,1345,단일값,호주 A리그 2016-17 5위/10팀,4,팀 케이힐,Perth Glory,1345:4,lv
 Perth Glory,2018-19,1453,단일값,호주 A리그 2018-19 1위/10팀,3,혼다 게이스케,Perth Glory,1453:3,lv
 Perth Glory,2025-26,1269,단일값,호주 A리그 2025-26 10위/12팀 (A-League Men),3,후안 마타,Perth Glory,1269:3,lv
-Pescara Calcio,1987-88,1728,단일값,세리에A 1987-88 15위/16팀 (감점 전 순위),3,로베르토 바조,Pescara Calcio,1728:3,lv
-Pescara Calcio,1988-89,1741,단일값,세리에A 1988-89 15위,2,로베르토 바조,Pescara Calcio,1741:2,lv
-Pescara Calcio,1992-93,1820,단일값,세리에A 1992-93 18위,3,로베르토 바조·가브리엘 바티스투타,Pescara Calcio,1820:3,lv
-Pescara Calcio,1993-94,1570,단일값,세리에B 1993-94 10위/20팀 (감점 전 순위),6,필리포 인자기·크리스티안 비에리,Pescara Calcio,1570:6,lv
-Pescara Calcio,1994-95,1536,단일값,세리에B 1994-95 12위/20팀 (감점 전 순위),2,필리포 인자기,Pescara Calcio,1536:2,lv
-Pescara Calcio,1995-96,1541,단일값,세리에B 1995-96 9위/20팀,6,로베르토 바조·빈첸초 몬텔라,Pescara Calcio,1541:6,lv
-Pescara Calcio,1997-98,1498,단일값,세리에B 1997-98 13위/20팀,2,가브리엘 바티스투타·후이 코스타,Pescara Calcio,1498:2,lv
-Pescara Calcio,1999-00,1492,단일값,세리에B 1999-00 14위/20팀 (감점 전 순위),1,안토니오 디 나탈레,Pescara Calcio,1492:1,lv
-Pescara Calcio,2000-01,1382,단일값,세리에B 2000-01 20위/20팀,1,안토니오 디 나탈레,Pescara Calcio,1382:1,lv
-Pescara Calcio,2003-04,1450,단일값,세리에B 2003-04 22위/24팀,2,시모네 페페·루카 토니,Pescara Calcio,1450:2,lv
-Pescara Calcio,2004-05,1454,단일값,세리에B 2004-05 20위/22팀 (감점 전 순위),3,디에고 밀리토·파비오 콸리아렐라·시모네 페페,Pescara Calcio,1454:3,lv
-Pescara Calcio,2006-07,1351,단일값,세리에B 2006-07 22위/22팀,3,마우로 카모라네시·파벨 네드베드,Pescara Calcio,1351:3,lv
 Peterborough United,2000-01,1315,단일값,"잉글랜드 3부 2000-01 12위/24팀 (Football League Second Division, 리그 수준 추정)",4,팀 케이힐·저메인 데포·지미 플로이드 하셀바잉크,Peterborough United,1315:4,lv
 Peterborough United,2001-02,1321,단일값,"잉글랜드 3부 2001-02 17위/24팀 (Football League Second Division, 리그 수준 추정)",1,앨런 시어러,Peterborough United,1321:1,lv
 Peterborough United,2006-07,1250,단일값,"잉글랜드 4부 2006-07 10위/24팀 (Football League Two, 리그 수준 추정)",1,팀 케이힐,Peterborough United,1250:1,lv
@@ -11498,6 +11494,7 @@ Red Bull Brasil (SP),2015,1113,단일값,"브라질 4부 2015 26위/40팀 (Campe
 Red Bull Brasil (SP),2016,1133,단일값,브라질 5부 2016 순위 없음 (Campeonato Paulista (São Paulo state); 리그 수준 추정),1,미셸 바스투스,Red Bull Brasil (SP),1133:1,lv
 Red Bull Brasil (SP),2019,1128,단일값,브라질 5부 2019 순위 없음 (Campeonato Paulista (São Paulo state); 리그 수준 추정),1,가브리엘 마르티넬리,Red Bull Brasil (SP),1128:1,lv
 Red Bull Salzburg,1992-93,1707,단일값,오스트리아 분데스리가 1992-93 2위/12팀 (플레이오프·스플릿 뒤 최종 순위),2,데니스 베르흐캄프·마르크 오베르마르스,Red Bull Salzburg / SV Casino Salzburg,1707:2,lv
+Red Bull Salzburg,2003-04,1394,단일값,오스트리아 분데스리가 2003-04 7위/10팀 (Bundesliga),1,알베르토 질라르디노,SV Austria Salzburg,1394:1,lv
 Red Bull Salzburg,2006-07,1647,단일값,오스트리아 분데스리가 2006-07 1위/10팀 (Austrian Football Bundesliga),3,페르난도 모리엔테스·다비드 실바·다비드 비야,Red Bull Salzburg,1647:3,lv
 Red Bull Salzburg,2007-08,1548,단일값,"오스트리아 분데스리가 2007-08 2위/10팀 (추정, 다른 선수 자료 오스트리아 2위 1556과 같음)",1,히바우두,Red Bull Salzburg,1548:1,lv
 Red Bull Salzburg,2008-09,1628,단일값,"오스트리아 분데스리가 2008-09 1위/10팀 (추정, 리그 수준 회귀)",4,아일톤·디에고 카펠·프레데리크 카누테,Red Bull Salzburg,1628:4,lv
@@ -11506,6 +11503,7 @@ Red Bull Salzburg,2010-11,1574,단일값,오스트리아 분데스리가 2010-11
 Red Bull Salzburg,2011-12,1648,단일값,"오스트리아 분데스리가 2011-12 1위/10팀 (추정, 다른 선수 자료 리트 2011-12 6위 1370과 같은 국가 계수 회귀 평균 약 1409·흩어짐 119)",4,이케르 무니아인·페르난도 요렌테·제레미 메네즈,Red Bull Salzburg,1648:4,lv
 Red Bull Salzburg,2013-14,1745,단일값,오스트리아 분데스리가 2013-14 1위/10팀,2,디르크 카위트,Red Bull Salzburg,1745:2,lv
 Red Bull Salzburg,2014-15,1674,단일값,오스트리아 분데스리가 2014-15 1위/10팀,1,에밀 포르스베리,Red Bull Salzburg,1674:1,lv
+Red Bull Salzburg,2015-16,1295,단일값,"오스트리아 2부 2015-16 9위/10팀 (Erste Liga, 리그 수준 추정)",3,황희찬,SV Austria Salzburg,1295:3,lv
 Red Bull Salzburg,2017-18,1758,단일값,오스트리아 분데스리가 2017-18 1위/10팀,10,치로 임모빌레·루이스 알베르토·디미트리 파예·크리스천 풀리식·세르게이 밀린코비치사비치·플로리앙 토뱅,Red Bull Salzburg,1758:10,lv
 Red Bull Salzburg,2018-19,1822,단일값,"오스트리아 분데스리가 2018-19 1위/12팀 (추정, 국가 계수 회귀 평균 1471·흩어짐 119)",2,호세 카예혼·드리스 메르턴스,Red Bull Salzburg,1822:2,lv
 Red Bull Salzburg,2019-20,1840,단일값,오스트리아 분데스리가 2019-20 1위/12팀,23,앤드루 로버트슨·호세 카예혼·이르빙 로사노·로렌초 인시녜·가마다 다이치·필립 코스티치·사디오 마네·드리스 메르턴스·호베르투 피르미누·모하메드 살라·트렌트 알렉산더아놀드,Red Bull Salzburg / Salzburg,1840:23,lv
@@ -11767,6 +11765,12 @@ Royal Charleroi SC,2018-19,1526,단일값,"벨기에 1부 2018-19 9위/16팀 (Be
 Royal Charleroi SC,2022-23,1584,단일값,벨기에 1부 2022-23 9위/18팀 (추정),2,가가와 신지·오카자키 신지,Royal Charleroi SC,1584:2,lv
 Royal Charleroi SC,2023-24,1549,단일값,"벨기에 1부 2023-24 13위/16팀 (추정, 다른 선수 자료 벨기에 1부 2021-23과 같은 평균 1500·흩어짐 80 모형)",1,토르강 아자르,Royal Charleroi SC,1549:1,lv
 Royal Charleroi SC,2025-26,1592,단일값,"벨기에 1부 2025-26 9위/16팀 (추정, 다른 선수 자료 벨기에 1부 2021-23과 같은 평균 1500·흩어짐 80 모형)",1,토르강 아자르,Royal Charleroi SC,1592:1,lv
+Royal Excel Mouscron (-2022),2005-06,1443,단일값,"벨기에 1부 2005-06 13위/18팀 (추정, 다른 선수 자료 벨기에 1부 2008-09 모형과 같은 수준)",1,제르비뉴,Excelsior Mouscron (-2009),1443:1,lv
+Royal Excel Mouscron (-2022),2006-07,1450,단일값,"벨기에 1부 2006-07 10위/18팀 (추정, 다른 선수 자료 벨기에 1부 2008-09 모형과 같은 수준)",2,제르비뉴,Excelsior Mouscron (-2009),1450:2,lv
+Royal Excel Mouscron (-2022),2008-09,1448,단일값,벨기에 1부 2008-09 11위/18팀,1,이반 페리시치,Excelsior Mouscron (-2009),1448:1,lv
+Royal Excel Mouscron (-2022),2009-10,1348,단일값,벨기에 1부 2009-10 16위/16팀 (Belgian Pro League),1,로멜루 루카쿠,Excelsior Mouscron (-2009),1348:1,lv
+Royal Excel Mouscron (-2022),2014-15,1453,단일값,"벨기에 1부 2014-15 13위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",2,알렉산다르 미트로비치,Mouscron-Péruwelz,1453:2,lv
+Royal Excel Mouscron (-2022),2015-16,1431,단일값,"벨기에 1부 2015-16 14위/16팀 (Belgian Pro League, 플레이오프·스플릿 뒤 최종 순위)",1,레안드로 트로사르,Mouscron-Péruwelz,1431:1,lv
 Royal Excel Mouscron (-2022),2016-17,1388,단일값,"벨기에 1부 2016-17 15위/16팀 (추정, 다른 선수 자료 13위 1380·16위 1314의 가운데)",3,디에고 카펠·레안드로 트로사르,Royal Excel Mouscron / Royal Excel Mouscron (-2022),1388:3,lv
 Royal Excel Mouscron (-2022),2018-19,1513,단일값,벨기에 1부 2018-19 10위/16팀 (리그 모형값),3,조너선 데이비드·가마다 다이치,Royal Excel Mouscron (-2022),1513:3,lv
 Royal Excel Mouscron (-2022),2019-20,1439,단일값,벨기에 1부 2019-20 10위/16팀 (리그 모형값),2,조너선 데이비드,Royal Excel Mouscron (-2022),1439:2,lv
@@ -11870,9 +11874,6 @@ San Jose Earthquakes,2022,1491,단일값,MLS 2022 26위/28팀,3,더글라스 코
 San Jose Earthquakes,2023,1542,단일값,MLS 2023 16위/29팀,3,더글라스 코스타·카를로스 벨라,San Jose Earthquakes,1542:3,lv
 San Jose Earthquakes,2025,1535,단일값,MLS 2025 20위/30팀,7,에밀 포르스베리·조르디 알바·토마스 뮐러·마르코 로이스·손흥민,San Jose Earthquakes,1535:7,lv
 San Jose Earthquakes,2026,1580,단일값,"MLS 2026 9위/30팀 (Major League Soccer, 정규리그 최종 순위)",6,앙투안 그리즈만·토마스 뮐러·마르코 로이스·손흥민,San Jose Earthquakes,1580:6,lv
-San Luis FC,2005-06/Apertura,1371,단일값,"리가MX 2005-06 15위/18팀 (Liga MX 아페르투라 2005, 경기 날짜에 진행 중이던 단계의 전체 순위)",1,클라우디오 로페스,Club San Luis,1371:1,lv
-San Luis FC,2008-09/Clausura,1525,단일값,"리가MX 2008-09 15위/18팀 (Liga MX 클라우수라 2009, 경기 날짜에 진행 중이던 단계의 조별 표를 합친 전체 순위)",1,치차리토,San Luis FC,1525:1,lv
-San Luis FC,2009-10/Clausura,1474,단일값,"리가MX 2009-10 18위/18팀 (Liga MX 클라우수라 2010(비센테나리오), 경기 날짜에 진행 중이던 단계의 조별 표를 합친 전체 순위)",1,후안 세바스티안 베론,San Luis FC,1474:1,lv
 San Marino,2012-13,1163,단일값,"이탈리아 3부 2012-13 10위/17팀 (Lega Pro Prima Divisione Girone A, 리그 수준 추정)",2,안드레아 벨로티,San Marino,1163:2,lv
 Sanat Naft FC,2016-17,1339,단일값,이란 1부 2016-17 12위/16팀 (Persian Gulf Pro League),1,메흐디 타레미,Sanat Naft FC,1339:1,lv
 Sandefjord,2017,1393,단일값,노르웨이 1부 2017 13위/16팀,1,엘링 홀란드,Sandefjord,1393:1,lv
@@ -13063,6 +13064,7 @@ SpVgg Unterhaching,2010-11,1342,단일값,"독일 3부 2010-11 14위/20팀 (3. L
 SpVgg Unterhaching,2015-16,1182,단일값,"독일 4부 2015-16 4위/18팀 (Regionalliga Bayern, 리그 수준 추정)",5,카림 벨라라비·치차리토·슈테판 키슬링,SpVgg Unterhaching,1182:5,lv
 SR Delémont,1992-93,1223,단일값,"스위스 2부 1992-93 6위/12팀 (Nationalliga B West, 경기 날짜에 진행 중이던 단계 순위, 리그 수준 추정)",1,지오바니 엘베르,SR Delémont,1223:1,lv
 Sriwijaya FC,2017,1144,단일값,인도네시아 1부 2017 11위/18팀 (Liga 1),1,마이클 에시앙,Sriwijaya FC,1144:1,lv
+SS Barletta Calcio,1994-95,1231,단일값,"이탈리아 3부 1994-95 13위/18팀 (Serie C1 Girone B, 리그 수준 추정)",1,빈첸초 몬텔라,Barletta Calcio Sport,1231:1,lv
 SS Barletta Calcio,2010-11,1125,단일값,"이탈리아 3부 2010-11 12위/18팀 (감점 전 순위; Lega Pro Prima Divisione Girone B, 리그 수준 추정)",1,로렌초 인시녜,SS Barletta Calcio,1125:1,lv
 SS Barletta Calcio,2012-13,1100,단일값,"이탈리아 3부 2012-13 14위/16팀 (Lega Pro Prima Divisione Girone B, 리그 수준 추정)",1,마테오 폴리타노,SS Barletta Calcio,1100:1,lv
 SS Jeanne d'Arc,2008-09,877,단일값,프랑스 6부 2008-09 순위 없음 (Championnat de La Réunion D1; 리그 수준 추정),4,올리비에 지루,SS Jeanne d'Arc,877:4,lv
@@ -13074,7 +13076,6 @@ SS Juve Stabia,2012-13,1437,단일값,세리에B 2012-13 17위/22팀 (감점 전
 SS Juve Stabia,2013-14,1319,단일값,세리에B 2013-14 22위/22팀,2,페데리코 베르나르데스키·파울로 디발라,SS Juve Stabia,1319:2,lv
 SS Juve Stabia,2018-19,1262,단일값,"이탈리아 3부 2018-19 1위/19팀 (Serie C Girone C, 리그 수준 추정)",1,잠파올로 파치니,SS Juve Stabia,1262:1,lv
 SS Juve Stabia,2025-26,1481,단일값,세리에B 2025-26 7위/20팀,1,로렌초 인시녜,SS Juve Stabia,1481:1,lv
-SS Lanciano,2002-03,1200,단일값,"이탈리아 3부 2002-03 7위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,파비오 콸리아렐라·시모네 페페,SS Lanciano,1200:2,lv
 SS Lazio,1988-89,1757,단일값,세리에A 1988-89 12위,2,로베르토 바조,SS Lazio,1757:2,lv
 SS Lazio,1989-90,1829,단일값,세리에A 1989-90 9위,1,로베르토 바조,SS Lazio,1829:1,lv
 SS Lazio,1991-92,1948,단일값,세리에A 1991-92 10위,1,크리스티안 비에리,SS Lazio,1948:1,lv
@@ -13114,6 +13115,7 @@ SS Lazio,2024-25,1849,단일값,세리에A 2024-25 7위,17,하칸 찰하노을�
 SS Lazio,2025-26,1768,단일값,세리에A 2025-26 9위,12,파울로 디발라·두반 사파타·페데리코 디마르코·라우타로 마르티네스·하파엘 레앙·로렌초 펠레그리니·마르퀴스 튀람·마테오 폴리타노,SS Lazio,1768:12,lv
 SS Lazio,2026-27,1956,단일값,세리에A 2026-27 1위/20팀 (2026년 11월 중순 현재 순위),1,크리스천 풀리식,SS Lazio,1956:1,lv
 SS Nola 1925,1994-95,1282,단일값,"이탈리아 3부 1994-95 6위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,빈첸초 몬텔라,SS Nola 1925,1282:2,lv
+SS Virtus Lanciano,2002-03,1200,단일값,"이탈리아 3부 2002-03 7위/18팀 (Serie C1 Girone B, 리그 수준 추정)",2,파비오 콸리아렐라·시모네 페페,SS Lanciano,1200:2,lv
 SS Virtus Lanciano,2010-11,1141,단일값,"이탈리아 3부 2010-11 9위/18팀 (감점 전 순위; Lega Pro Prima Divisione Girone B, 리그 수준 추정)",3,로렌초 인시녜,SS Virtus Lanciano,1141:3,lv
 SS Virtus Lanciano,2012-13,1433,단일값,세리에B 2012-13 18위/22팀,1,도메니코 베라르디,SS Virtus Lanciano,1433:1,lv
 SS Virtus Lanciano,2013-14,1473,단일값,세리에B 2013-14 10위/22팀,2,안드레아 벨로티·페데리코 베르나르데스키,SS Virtus Lanciano,1473:2,lv
@@ -13221,7 +13223,7 @@ Stade Lavallois,2016-17,1295,단일값,리그2 2016-17 20위/20팀,1,테지 사�
 Stade Lavallois,2026-27,1328,단일값,"리그2 2026-27 18위/18팀 (Ligue 2, 2026년 11월 중순 현재 순위)",1,테지 사바니에,Stade Lavallois,1328:1,lv
 Stade Montois,1994-95,1110,단일값,"프랑스 4부 1994-95 12위/18팀 (National 2 Groupe C, 리그 수준 추정)",1,지네딘 지단,Stade Montois,1110:1,lv
 Stade Plabennecois,2012-13,1037,단일값,"프랑스 4부 2012-13 13위/18팀 (CFA Groupe D, 리그 수준 추정)",1,디미트리 파예,Stade Plabennecois,1037:1,lv
-Stade Poitevin FC (inactif),1994-95,1388,단일값,"프랑스 3부 1994-95 2위/18팀 (National 1 Groupe A, 리그 수준 추정)",1,소니 앤더슨,Stade Poitevin FC (inactif),1388:1,lv
+Stade Poitevin PEPP,1994-95,1388,단일값,"프랑스 3부 1994-95 2위/18팀 (National 1 Groupe A, 리그 수준 추정)",1,소니 앤더슨,Stade Poitevin FC (inactif),1388:1,lv
 Stade Poitevin PEPP,1997-98,1265,단일값,"프랑스 3부 1997-98 7위/20팀 (Championnat National, 리그 수준 추정)",1,요한 미쿠,Stade Poitevin PEPP,1265:1,lv
 Stade Pontivyen,2018-19,934,단일값,"프랑스 5부 2018-19 10위/14팀 (National 3 Groupe Bretagne, 리그 수준 추정)",2,마르퀴스 튀람,Stade Pontivyen,934:2,lv
 Stade Reims,2004-05,1363,단일값,리그2 2004-05 16위/20팀,2,바페팀비 고미스·앙드레피에르 지냑,Stade Reims,1363:2,lv
@@ -13423,8 +13425,6 @@ SV 07 Elversberg,2024-25,1563,단일값,2. 분데스리가 2024-25 3위/18팀,2,
 SV 07 Elversberg,2026-27,1779,단일값,분데스리가 2026-27 5위,2,해리 케인·파트리크 시크,Elversberg / SV 07 Elversberg,1779:2,lv
 SV Alemannia Waldalgesheim,2014-15,1009,단일값,"독일 6부 2014-15 2위/16팀 (Verbandsliga Südwest, 리그 수준 추정)",7,카림 벨라라비·슈테판 키슬링·손흥민,SV Alemannia Waldalgesheim / Alemannia Waldalgesheim,1009:7,lv
 SV Atlas Delmenhorst,2019-20,1101,단일값,"독일 5부 2019-20 2위/18팀 (Oberliga Niedersachsen, 리그 수준 추정)",2,클라우디오 피사로,SV Atlas Delmenhorst,1101:2,lv
-SV Austria Salzburg,2003-04,1394,단일값,오스트리아 분데스리가 2003-04 7위/10팀 (Bundesliga),1,알베르토 질라르디노,SV Austria Salzburg,1394:1,lv
-SV Austria Salzburg,2015-16,1295,단일값,"오스트리아 2부 2015-16 9위/10팀 (Erste Liga, 리그 수준 추정)",3,황희찬,SV Austria Salzburg,1295:3,lv
 SV Babelsberg 03,2006-07,1078,단일값,"독일 4부 2006-07 1위/16팀 (NOFV-Oberliga Nord, 리그 수준 추정)",1,마리오 고메스,SV Babelsberg 03,1078:1,lv
 SV Babelsberg 03,2021-22,1162,단일값,"독일 4부 2021-22 11위/20팀 (Regionalliga Nordost, 리그 수준 추정)",1,도미니크 소보슬러이,SV Babelsberg 03,1162:1,lv
 SV Darmstadt 98,2012-13,1320,단일값,"독일 3부 2012-13 18위/20팀 (3. Liga, 리그 수준 추정)",1,하칸 찰하노을루,SV Darmstadt 98,1320:1,lv
@@ -15112,12 +15112,12 @@ Yokohama F. Marinos,2017,1607,단일값,J1리그 2017 5위/18팀,1,가마다 다
 Yokohama F. Marinos,2018,1511,단일값,J1리그 2018 12위/18팀,1,페르난도 토레스,Yokohama F. Marinos,1511:1,lv
 Yokohama F. Marinos,2020,1545,단일값,J1리그 2020 9위/18팀,7,안드레스 이니에스타·미토마 가오루·오스카,Yokohama F. Marinos,1545:7,lv
 Yokohama F. Marinos,2025,1484,단일값,J1리그 2025 15위/20팀 (J1 League),2,사디오 마네·크리스티아누 호날두,Yokohama F.Marinos,1484:2,lv
+Yokohama FC,1998,1539,단일값,J1리그 1998 연간 7위/18팀,1,나카무라 슌스케,Yokohama Flügels,1539:1,lv
 Yokohama FC,2009,1209,단일값,J2리그 2009 16위/18팀,1,가가와 신지,Yokohama FC,1209:1,lv
 Yokohama FC,2012,1311,단일값,J2리그 2012 4위/22팀,2,나카무라 슌스케,Yokohama FC,1311:2,lv
 Yokohama FC,2015,1229,단일값,J2리그 2015 15위/22팀,1,디에고 포를란,Yokohama FC,1229:1,lv
 Yokohama FC,2021,1390,단일값,J1리그 2021 20위/20팀,4,안드레스 이니에스타·미토마 가오루,Yokohama FC,1390:4,lv
 Yokohama FC,2025,1435,단일값,J1리그 2025 18위/20팀,1,가가와 신지,Yokohama FC,1435:1,lv
-Yokohama Flügels,1998,1539,단일값,J1리그 1998 연간 7위/18팀,1,나카무라 슌스케,Yokohama Flügels,1539:1,lv
 York City,1989-90,1208,단일값,"잉글랜드 4부 1989-90 13위/24팀 (Football League Fourth Division, 리그 수준 추정)",2,앨런 시어러,York City,1208:2,lv
 York City,1995-96,1235,단일값,"잉글랜드 3부 1995-96 20위/24팀 (Football League Second Division, 리그 수준 추정)",3,라이언 긱스·폴 스콜스,York City,1235:3,lv
 Young Violets Austria Wien,2018-19,1330,단일값,"오스트리아 2부 2018-19 13위/16팀 (감점 전 순위; 2. Liga, 리그 수준 추정)",2,도미니크 소보슬러이,Young Violets Austria Wien,1330:2,lv
