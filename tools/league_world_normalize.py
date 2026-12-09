@@ -135,7 +135,17 @@ def cup_series(cc, y):
     ov = list(range(y0, 2017))
     m_mv = st.mean(target_mv(cc, v) for v in ov); m_cs = st.mean(cs(cc, v) for v in ov)
     return m_mv + CB * (cs(cc, y) - m_cs)
+# v1.366: 남미 리그의 대륙 간 시대 보정(유럽 대 남미 클럽 맞대결, tools/league_intercont_sa.py → elo/continental/intercont_sa.json).
+#   남미 10개 나라 1부 목표 평균 += 반영 비율(0.5, 사용자 결정) × 보정(y). 2020년 이후 0, 1950년 이전은 1950년 값.
+_IP = os.path.join(ROOT, 'elo', 'continental', 'intercont_sa.json')
+_IJ = json.load(open(_IP, encoding='utf-8')) if os.path.exists(_IP) else {'보정': {}, '반영 비율': 0}
+SA_CONF = ('BRA', 'ARG', 'URU', 'PAR', 'CHI', 'COL', 'PER', 'ECU', 'VEN', 'BOL')
+def intercont(cc, y):
+    if cc not in SA_CONF or y >= 2020: return 0.0
+    return _IJ['반영 비율'] * _IJ['보정'].get(str(max(y, 1950)), 0.0)
 def target(cc, y):
+    return _target(cc, y) + intercont(cc, y)
+def _target(cc, y):
     t = target_mv(cc, y)
     if CONT and cc in CONT_APPLY and cc in CONT:
         y0 = tm_first(cc) or 2017   # 몸값 자료가 아예 없는 나라는 대회 자료 끝(2016) 다음 시즌 기준
