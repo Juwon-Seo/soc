@@ -1,25 +1,34 @@
 gameId,comp,round,home,away,final,addition,other_leg,other_leg_id,other_leg_score,other_leg_json
-2427650,CIT,Last 16 1st Leg,Piacenza Calcio 1919,AS Roma,2-1,none,2nd,2427654,3-0,0
+2427650,CIT,Last 16 1st Leg,Piacenza Calcio 1919,AS Roma,2-1,none,2nd,2427654,3-0,1
+2427654,CIT,Last 16 2nd Leg,AS Roma,Piacenza Calcio 1919,3-0,none,1st,2427650,2-1,1
 2427663,CIT,Quarter-Finals 1st Leg,AS Roma,Brescia Calcio (- 2025),0-1,none,2nd,2427666,3-0,1
 2427666,CIT,Quarter-Finals 2nd Leg,Brescia Calcio (- 2025),AS Roma,3-0,none,1st,2427663,0-1,1
-2427626,CIT,Last 16 2nd Leg,AS Roma,US Triestina,5-2,n.E.,1st,2427622,1-1,0
+2427622,CIT,Last 16 1st Leg,US Triestina,AS Roma,1-1,none,2nd,2427626,5-2,1
+2427626,CIT,Last 16 2nd Leg,AS Roma,US Triestina,5-2,n.E.,1st,2427622,1-1,1
 2265592,CIT,Final 1st Leg,AS Roma,AC Milan,1-4,none,2nd,2265593,2-2,1
 2265593,CIT,Final 2nd Leg,AC Milan,AS Roma,2-2,none,1st,2265592,1-4,1
 2427436,CIT,Last 16 1st Leg,AS Roma,Palermo FC,1-0,none,2nd,2427442,1-2,1
 2427442,CIT,Last 16 2nd Leg,Palermo FC,AS Roma,1-2,none,1st,2427436,1-0,1
 2427449,CIT,Quarter-Finals 1st Leg,AC Milan,AS Roma,2-1,none,2nd,2427454,1-2,1
 2427454,CIT,Quarter-Finals 2nd Leg,AS Roma,AC Milan,1-2,none,1st,2427449,2-1,1
-2427407,CIT,Last 16 1st Leg,AS Roma,Siena FC,1-2,none,2nd,2427415,1-5,0
+2427407,CIT,Last 16 1st Leg,AS Roma,Siena FC,1-2,none,2nd,2427415,1-5,1
+2427415,CIT,Last 16 2nd Leg,Siena FC,AS Roma,1-5,none,1st,2427407,1-2,1
 2427421,CIT,Quarter-Finals 1st Leg,AS Roma,ACF Fiorentina,1-0,none,2nd,2427425,7-7,1
 2427425,CIT,Quarter-Finals 2nd Leg,ACF Fiorentina,AS Roma,7-7,n.E.,1st,2427421,1-0,1
-2427430,CIT,Semi-Finals 2nd Leg,Udinese Calcio,AS Roma,1-2,none,1st,2427428,1-1,0
-2265589,CIT,Final 2nd Leg,Inter Milan,AS Roma,1-0,none,1st,2265588,0-2,0
+2427428,CIT,Semi-Finals 1st Leg,AS Roma,Udinese Calcio,1-1,none,2nd,2427430,1-2,1
+2427430,CIT,Semi-Finals 2nd Leg,Udinese Calcio,AS Roma,1-2,none,1st,2427428,1-1,1
+2265588,CIT,Final 1st Leg,AS Roma,Inter Milan,0-2,none,2nd,2265589,1-0,1
+2265589,CIT,Final 2nd Leg,Inter Milan,AS Roma,1-0,none,1st,2265588,0-2,1
 2427394,CIT,Quarter-Finals 1st Leg,Juventus FC,AS Roma,2-3,none,2nd,2427397,0-1,1
 2427397,CIT,Quarter-Finals 2nd Leg,AS Roma,Juventus FC,0-1,none,1st,2427394,2-3,1
-49871,UEFA,intermediate stage 1st leg,Club Brugge KV,AS Roma,1-2,none,2nd,49887,2-1,0
-52457,UEFA,Last 16 2nd Leg,AS Roma,Middlesbrough FC,2-1,none,1st,52449,1-0,0
-2427402,CIT,Semi-Finals 2nd Leg,AS Roma,Palermo FC,1-0,none,1st,2427400,2-1,0
-2265586,CIT,Final 1st Leg,AS Roma,Inter Milan,1-1,none,2nd,2265587,3-1,0
+49871,UEFA,intermediate stage 1st leg,Club Brugge KV,AS Roma,1-2,none,2nd,49887,2-1,1
+49887,UEFA,intermediate stage 2nd leg,AS Roma,Club Brugge KV,2-1,none,1st,49871,1-2,1
+52449,UEFA,Last 16 1st Leg,Middlesbrough FC,AS Roma,1-0,none,2nd,52457,2-1,1
+52457,UEFA,Last 16 2nd Leg,AS Roma,Middlesbrough FC,2-1,none,1st,52449,1-0,1
+2427400,CIT,Semi-Finals 1st Leg,Palermo FC,AS Roma,2-1,none,2nd,2427402,1-0,1
+2427402,CIT,Semi-Finals 2nd Leg,AS Roma,Palermo FC,1-0,none,1st,2427400,2-1,1
+2265586,CIT,Final 1st Leg,AS Roma,Inter Milan,1-1,none,2nd,2265587,3-1,1
+2265587,CIT,Final 2nd Leg,Inter Milan,AS Roma,3-1,none,1st,2265586,1-1,1
 2372455,CIT,Last 16 1st Leg,US Triestina,AS Roma,1-2,none,2nd,2366697,2-0,1
 2366697,CIT,Last 16 2nd Leg,AS Roma,US Triestina,2-0,none,1st,2372455,1-2,1
 2366692,CIT,Quarter-Finals 1st Leg,AS Roma,Parma Calcio 1913,2-1,none,2nd,2366253,2-2,1
@@ -40,22 +49,26 @@ gameId,comp,round,home,away,final,addition,other_leg,other_leg_id,other_leg_scor
 88398,CL,Last 16 2nd Leg,Real Madrid,AS Roma,1-2,none,1st,88390,2-1,1
 90145,CL,Quarter-Finals 1st Leg,AS Roma,Manchester United,0-2,none,2nd,90149,1-0,1
 90149,CL,Quarter-Finals 2nd Leg,Manchester United,AS Roma,1-0,none,1st,90145,0-2,1
-927224,CIT,Semi-Finals 2nd Leg,Catania FC,AS Roma,1-1,none,1st,927221,1-0,0
-933240,CL,Last 16 1st Leg,Arsenal FC,AS Roma,1-0,none,2nd,933248,7-7,0
+927221,CIT,Semi-Finals 1st Leg,AS Roma,Catania FC,1-0,none,2nd,927224,1-1,1
+927224,CIT,Semi-Finals 2nd Leg,Catania FC,AS Roma,1-1,none,1st,927221,1-0,1
+933240,CL,Last 16 1st Leg,Arsenal FC,AS Roma,1-0,none,2nd,933248,7-7,1
+933248,CL,Last 16 2nd Leg,AS Roma,Arsenal FC,7-7,n.E.,1st,933240,1-0,1
 995322,CIT,Semi-Finals 1st Leg,AS Roma,Udinese Calcio,2-0,none,2nd,995324,1-0,1
 995324,CIT,Semi-Finals 2nd Leg,Udinese Calcio,AS Roma,1-0,none,1st,995322,2-0,1
 1069431,CL,Last 16 1st Leg,AS Roma,Shakhtar Donetsk,2-3,none,2nd,1083667,3-0,1
 1083667,CL,Last 16 2nd Leg,Shakhtar Donetsk,AS Roma,3-0,none,1st,1069431,2-3,1
 1076008,CIT,Semi-Finals 1st Leg,AS Roma,Inter Milan,0-1,none,2nd,1097272,1-1,1
 1097272,CIT,Semi-Finals 2nd Leg,Inter Milan,AS Roma,1-1,none,1st,1076008,0-1,1
-2287211,CIT,Semi-Finals 2nd Leg,Inter Milan,AS Roma,2-3,none,1st,2287214,2-1,0
+2287214,CIT,Semi-Finals 1st Leg,AS Roma,Inter Milan,2-1,none,2nd,2287211,2-3,1
+2287211,CIT,Semi-Finals 2nd Leg,Inter Milan,AS Roma,2-3,none,1st,2287214,2-1,1
 2423328,CIT,Semi-Finals 1st Leg,AS Roma,SSC Napoli,3-2,none,2nd,2423329,3-0,1
 2423329,CIT,Semi-Finals 2nd Leg,SSC Napoli,AS Roma,3-0,none,1st,2423328,3-2,1
 2517539,EL,intermediate stage 1st leg,AS Roma,Feyenoord Rotterdam,1-1,none,2nd,2531148,1-2,1
 2531148,EL,intermediate stage 2nd leg,Feyenoord Rotterdam,AS Roma,1-2,none,1st,2517539,1-1,1
 2538962,EL,Last 16 1st Leg,ACF Fiorentina,AS Roma,1-1,none,2nd,2538970,0-3,1
 2538970,EL,Last 16 2nd Leg,AS Roma,ACF Fiorentina,0-3,none,1st,2538962,1-1,1
-2645807,CL,Last 16 1st Leg,AS Roma,Real Madrid,0-2,none,2nd,2645815,2-0,0
+2645807,CL,Last 16 1st Leg,AS Roma,Real Madrid,0-2,none,2nd,2645815,2-0,1
+2645815,CL,Last 16 2nd Leg,Real Madrid,AS Roma,2-0,none,1st,2645807,0-2,1
 2805658,EL,intermediate stage 1st leg,Villarreal CF,AS Roma,0-4,none,2nd,2805674,0-1,1
 2805674,EL,intermediate stage 2nd leg,AS Roma,Villarreal CF,0-1,none,1st,2805658,0-4,1
 2831520,EL,Last 16 1st Leg,Olympique Lyon,AS Roma,4-2,none,2nd,2831541,2-1,1
@@ -68,4 +81,5 @@ gameId,comp,round,home,away,final,addition,other_leg,other_leg_id,other_leg_scor
 3030595,CL,Semi-Finals 2nd Leg,AS Roma,Liverpool FC,4-2,none,1st,3030593,5-2,1
 3135800,CL,Last 16 1st Leg,AS Roma,FC Porto,2-1,none,2nd,3135811,3-1,1
 3135811,CL,Last 16 2nd Leg,FC Porto,AS Roma,3-1,n.V.,1st,3135800,2-1,1
-3235463,CLI,Quarter-Finals 2nd Leg,CA Boca Juniors,LDU Quito,0-0,none,1st,3235459,0-3,0
+3235459,CLI,Quarter-Finals 1st Leg,LDU Quito,CA Boca Juniors,0-3,none,2nd,3235463,0-0,1
+3235463,CLI,Quarter-Finals 2nd Leg,CA Boca Juniors,LDU Quito,0-0,none,1st,3235459,0-3,1
