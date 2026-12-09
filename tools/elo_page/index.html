@@ -131,6 +131,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 #load{padding:40px 0;color:var(--mute)}
 .pick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 18px}
 .pkh{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+.pkt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}.pkall{font-size:13px;padding:4px 10px;border-radius:999px;color:var(--brand);border-color:var(--brand)}.pkall:hover{background:var(--brand);color:var(--on)}
 .pkh h2{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1.1;margin:0}
 .pkb{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:var(--mute)}
 .pkb b{color:var(--ink);font-family:"Barlow Condensed",sans-serif;font-size:22px;margin-right:4px}
@@ -173,7 +174,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
     <div class="cleg" aria-label="1부 리그 색"><span>리그 목록의 굵은 글자 = 1부 리그, 색 = 대륙:</span><b style="color:var(--c-eu)">유럽</b><b style="color:var(--c-sa)">남미</b><b style="color:var(--c-na)">북중미</b><b style="color:var(--c-as)">아시아</b><b style="color:var(--c-af)">아프리카</b><b style="color:var(--c-oc)">오세아니아</b></div>
     <div class="sty" id="sty" role="group" aria-label="시즌 방식"><span>시즌 리그</span><button type="button" data-t="" aria-pressed="true">전체</button><button type="button" data-t="A" aria-pressed="false">추춘제<small>가을~봄</small></button><button type="button" data-t="C" aria-pressed="false">춘추제<small>달력 연도</small></button><em id="stynote">통합 시즌 2025-26 = 추춘제 2025-26 + 춘추제 2025</em></div>
     <section class="pick" id="pick" aria-labelledby="pkt" hidden>
-      <div class="pkh"><h2 id="pkt"></h2><div class="pkb" id="pkb"></div></div>
+      <div class="pkh"><div class="pkt"><h2 id="pkt"></h2><button type="button" id="pkall" class="pkall">← 전체 시즌 그래프</button></div><div class="pkb" id="pkb"></div></div>
       <div class="chips" id="pkc" role="list"></div>
     </section>
     <section class="pick" id="ov" aria-labelledby="ovt" hidden>
@@ -191,7 +192,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
         <div class="stats" id="tst"></div>
         <div class="fig" id="fig"><svg id="ch" role="img" aria-label="시즌별 Elo 그래프"></svg><div id="tip" hidden></div></div>
         <div class="leg" id="leg"></div>
-        <div class="tap">그래프의 점을 누르면 그 시즌 정보가 보이고, 오른쪽(아래) 리그 목록이 그 시즌으로 바뀝니다. 빈 곳을 누르면 닫힙니다.</div>
+        <div class="tap">그래프의 점을 누르면 그 시즌 정보가 보이고, 리그·시즌 선택과 팀 선택 칸, 오른쪽(아래) 리그 목록, 전체 목록이 모두 그 시즌으로 바뀝니다. 빈 곳을 누르면 닫힙니다.</div>
       </section>
       <section class="card" aria-labelledby="lh">
         <h2 id="lh">–</h2>
@@ -453,7 +454,10 @@ function showTip(i){const a=byTeam.get(st.team)||[],r=a[i];if(!r){tip.hidden=tru
   tip.style.left=x+'px';tip.style.top=y+'px'}
 fig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=nearPt(e,14);if(!c){tip.hidden=true;tipI=-1;return}if(+c.dataset.i!==tipI)showTip(+c.dataset.i)});
 fig.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){tip.hidden=true;tipI=-1}});
-fig.addEventListener('click',e=>{const c=nearPt(e,e.pointerType==='mouse'?14:32);if(!c){tip.hidden=true;tipI=-1;return}const i=+c.dataset.i,r=byTeam.get(st.team)[i];st.ls=r.l+'|'+r.s;showTeam();showLS();drawChart();apply();showTip(i)});
+fig.addEventListener('click',e=>{const c=nearPt(e,e.pointerType==='mouse'?14:32);if(!c){tip.hidden=true;tipI=-1;return}const i=+c.dataset.i,r=byTeam.get(st.team)[i];
+  // 점을 누르면 리그·시즌 선택, 팀 선택 칸, 전체 목록도 그 시즌으로 맞춘다
+  if(st.sty&&!okTy(r.s))st.sty='';st.lg=r.l;$('#lg').value=String(r.l);st.ss=r.w;fillSeasons();$('#ss').value=st.ss;syncSty();st.lim=100;st.ls=r.l+'|'+r.s;showTeam();showLS();drawChart();apply();showPick();showTip(i)});
+$('#pkall').addEventListener('click',()=>$('.clr[data-c="ss"]').click());
 const ofig=$('#ofig');
 function ovNear(e,lim){let best=null,bd=lim;ofig.querySelectorAll('circle').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;best=c}});return best}
 ofig.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=ovNear(e,14);if(!c){$('#otip').hidden=true;otI=-1;return}if(+c.dataset.i!==otI)ovTip(+c.dataset.i)});
