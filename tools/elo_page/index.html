@@ -159,6 +159,8 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 .cmpchip i{width:11px;height:11px;border-radius:50%;flex:none}
 .cmpchip button{border:none;background:none;padding:0 4px;font-size:17px;line-height:1;color:var(--mute)}
 .cmpchip button:hover{color:var(--brand)}
+.lgb:disabled{opacity:.6;cursor:not-allowed}
+#cmpl .lgo:disabled{opacity:.45;cursor:default}#cmpl .lgo:disabled small::before{content:"비교 중 · "}
 .cmpfig{flex:none;height:min(440px,62vw);min-height:300px}
 .cmpfig .cl{fill:none;stroke-width:2.4}
 .cmpfig circle.hol{stroke-width:1.8}
@@ -229,7 +231,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
     <section class="cmp" aria-labelledby="cmpt"><div class="card">
       <h2 id="cmpt">리그 시즌별 평균 Elo 비교</h2>
       <div class="sub">리그를 최대 5개까지 골라 시즌별 리그 전체 평균 Elo를 한 그래프에 겹쳐 봅니다. 춘추제(달력 연도) 시즌은 그 해, 추춘제 시즌은 두 해 사이에 놓입니다.</div>
-      <div class="cmpbar"><span class="sel"><select id="cmpsel" aria-label="비교할 리그 추가"></select></span><span class="cnt" id="cmpn" style="margin:0"></span></div>
+      <div class="cmpbar"><span class="sel cmpw"><button type="button" id="cmpb" class="lgb" aria-haspopup="true" aria-expanded="false" aria-controls="cmpp">＋ 비교할 리그 추가…</button><div id="cmpp" class="lgp" hidden><div class="lgh"><input id="cmpq" type="search" placeholder="리그·나라 검색 (예: 잉글랜드, K리그)" aria-label="비교할 리그 검색"><div class="lgtools"><button type="button" data-all="1">모두 펼치기</button><button type="button" data-all="0">모두 접기</button></div></div><div id="cmpl"></div></div></span><span class="cnt" id="cmpn" style="margin:0"></span></div>
       <div class="cmpchips" id="cmpc"></div>
       <div class="fig cmpfig" id="cfig"><svg id="cch" role="img" aria-label="리그별 시즌 평균 Elo 비교 그래프"></svg><div id="ctip" hidden></div></div>
       <div class="leg" id="cleg"></div>
@@ -474,10 +476,9 @@ let CL=[],CS=[],cI=-1;
 function cmpSeries(l){return [...byLS.keys()].filter(k=>+k.split('|')[0]===l).map(k=>{const s=k.slice(k.indexOf('|')+1),b=BASE[k],a=byLS.get(k);return {s,y:yr(s),v:b?b[0]:avg(a),full:!!b,n:b?b[2]:a.length}}).sort((x,y)=>x.y-y.y)}
 function cmpSave(){try{localStorage.setItem('eloCmp',JSON.stringify(CL.map(l=>L[l])))}catch(e){}}
 function cmpSync(){
-  const sel=$('#cmpsel');
-  sel.querySelectorAll('option[value]').forEach(o=>{if(o.value!=='')o.disabled=CL.includes(+o.value)});
-  sel.disabled=CL.length>=CMAX;sel.value='';
-  sel.options[0].text=CL.length>=CMAX?`최대 ${CMAX}개까지 — 빼고 다시 고르세요`:'＋ 비교할 리그 추가…';
+  document.querySelectorAll('#cmpl .lgo').forEach(b=>{const on=CL.includes(+b.dataset.v);b.disabled=on;b.setAttribute('aria-selected',on)});
+  const cb=$('#cmpb'),full=CL.length>=CMAX;if(full)cmpOpen(false);cb.disabled=full;
+  cb.textContent=full?`최대 ${CMAX}개까지 — 빼고 다시 고르세요`:'＋ 비교할 리그 추가…';
   $('#cmpn').textContent=`${CL.length}/${CMAX}`;
   $('#cmpc').innerHTML=CL.map((l,i)=>`<span class="cmpchip"><i style="background:${CCOL[i]}"></i>${esc(L[l])}<button type="button" data-rm="${l}" aria-label="${esc(L[l])} 빼기">×</button></span>`).join('');
   CS=CL.map(cmpSeries);cI=-1;$('#ctip').hidden=true;cmpSave();drawCmp();
@@ -511,14 +512,24 @@ function cmpTip(key){const [j,i]=String(key).split(':').map(Number),o=CS[j]&&CS[
   const b=f.getBoundingClientRect(),cb=c.getBoundingClientRect(),cx=cb.left+cb.width/2-b.left,cy=cb.top+cb.height/2-b.top,w=t.offsetWidth,hh=t.offsetHeight;
   let x=Math.max(4,Math.min(b.width-w-4,cx-w/2)),y=cy-hh-12;if(y<0)y=cy+14;t.style.left=x+'px';t.style.top=y+'px'}
 function cmpNear(e,lim){let best=null,bd=lim;$('#cfig').querySelectorAll('circle').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;best=c}});return best}
+function cmpFilter(){const q=fold($('#cmpq').value.trim());let any=0;
+  document.querySelectorAll('#cmpl details').forEach(d=>{let n=0;d.querySelectorAll('.lgo').forEach(b=>{const ok=!q||b.dataset.k.includes(q);b.hidden=!ok;n+=ok});d.hidden=!n;if(q)d.open=n>0;any+=n});
+  document.querySelectorAll('#cmpl .lgsep').forEach(e=>e.hidden=!!q);$('#cmpl .none').hidden=!q||any>0}
+function cmpOpen(on){const p=$('#cmpp'),b=$('#cmpb');if(!p)return;if(on){if(!lgp.hidden)lgOpen(false);if(!plp.hidden)plOpen(false)}p.hidden=!on;b.setAttribute('aria-expanded',on);
+  if(on){p.style.setProperty('--hh',p.querySelector('.lgh').offsetHeight+'px');$('#cmpq').value='';cmpFilter();const last=CL.length?contOf(L[CL[CL.length-1]]):null;document.querySelectorAll('#cmpl details').forEach(d=>d.open=d.dataset.c===last);p.scrollTop=0;$('#cmpq').focus({preventScroll:true})}}
 function cmpInit(){
-  const sel=$('#cmpsel');
-  sel.innerHTML='<option value="">＋ 비교할 리그 추가…</option>'+[...$('#lg').children].filter(o=>o.value!=='-1').map(o=>o.outerHTML).join('');
-  sel.querySelectorAll('option').forEach(o=>{if(o.value!=='')o.text=o.text.replace(/ \(\d+\)$/,'')});
+  const cl=$('#cmpl');cl.innerHTML=$('#lgl').innerHTML;cl.querySelector(':scope > .lgo')?.remove();
+  cl.querySelectorAll('.lgo').forEach(b=>b.removeAttribute('aria-selected'));cl.querySelectorAll('details').forEach(d=>d.open=false);
   let saved=null;try{saved=JSON.parse(localStorage.getItem('eloCmp')||'null')}catch(e){}
   const want=Array.isArray(saved)?saved:['잉글랜드 1부 (프리미어리그)','스페인 1부 (라리가)','한국 1부 (K리그1)'];
   CL=want.map(n=>L.indexOf(n)).filter(i=>i>=0).slice(0,CMAX);
-  sel.addEventListener('change',()=>{const v=sel.value;if(v===''||CL.length>=CMAX)return;const l=+v;if(!CL.includes(l))CL.push(l);cmpSync()});
+  $('#cmpb').onclick=()=>cmpOpen($('#cmpp').hidden);
+  $('#cmpq').oninput=cmpFilter;
+  $('#cmpq').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const b=[...document.querySelectorAll('#cmpl details .lgo')].find(x=>!x.hidden&&!x.disabled&&!x.closest('details').hidden);if(b)b.click()}};
+  $('#cmpp').addEventListener('click',e=>{const a=e.target.closest('[data-all]');if(a){document.querySelectorAll('#cmpl details:not([hidden])').forEach(d=>d.open=a.dataset.all==='1');return}
+    const b=e.target.closest('.lgo');if(!b||b.disabled||CL.length>=CMAX)return;const l=+b.dataset.v;if(!CL.includes(l))CL.push(l);cmpOpen(false);cmpSync();const cb=$('#cmpb');(cb.disabled?$('#cmpc button'):cb)?.focus({preventScroll:true})});
+  document.addEventListener('pointerdown',e=>{if(!$('#cmpp').hidden&&!e.target.closest('.cmpw'))cmpOpen(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#cmpp').hidden){cmpOpen(false);$('#cmpb').focus({preventScroll:true})}});
   $('#cmpc').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;CL=CL.filter(l=>l!==+b.dataset.rm);cmpSync()});
   const cf=$('#cfig');
   cf.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=cmpNear(e,14);if(!c){$('#ctip').hidden=true;cI=-1;return}const k=c.dataset.j+':'+c.dataset.i;if(k!==cI)cmpTip(k)});
