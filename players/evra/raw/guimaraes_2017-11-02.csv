@@ -1,0 +1,7 @@
+source,participation,detail,url_or_path
+Transfermarkt performance-game,in squad (not played),"participationState='in squad', playedMinutes=null, isStarting=false; cardStatistics.redCard minute 0 (actionId 300)",tmapi player/5285/performance-game (gameId 2919875)
+Transfermarkt game JSON,bench,"Evra listed among substitutes; CARD action actionId 303 reasonId 300 minute 0 for Evra; no SUBSTITUTE action with Evra",tmapi game/2919875 (raw/_cache/tm_api_games/2919875.json)
+ESPN summary event 495394,substitute; appearances 0,"roster: starter=false, subbedIn=false, stat 'appearances' value 0; keyEvent 'Patrice Evra (Marseille) is shown the red card for violent conduct.' clock 0 (period 1), wallclock 2017-11-02T21:05:06Z",https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=495394
+BBC Sport 2017-11-03 (41853841),named substitute; sent off before kick-off,"'Evra, who was named as a substitute, was dismissed before kick-off, and Marseille started with 11 players.' Also says he 'has made only two appearances this season' (TM/wiki: 9 = 4 L1 + 3 ELQ + 2 EL before this match)",https://www.bbc.co.uk/sport/football/41853841
+en.wikipedia Patrice_Evra,not counted,"'In the warm-up preceding a Europa League match on 2 November 2017, Evra was sent off'; career table 2017-18 Europe = 5 apps (= TM 3 ELQ + 2 EL played, Guimarães not counted)",https://en.wikipedia.org/wiki/Patrice_Evra
+it.wikipedia Patrice_Evra,not counted,"'viene espulso prima del fischio d'inizio'",https://it.wikipedia.org/wiki/Patrice_Evra
