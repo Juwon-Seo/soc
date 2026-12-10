@@ -1,0 +1,418 @@
+cs_season,cs_date,cs_opponent,cs_result,cs_tit_panc,cs_in_out,cs_cards,cs_goals,tm_gameId,tm_date,tm_comp,tm_opponent,tm_score_club_opp,tm_participation,tm_isStarting,tm_minutes,tm_subs,tm_goals,flag
+1995-96,1996-03-10,PALERMO,1-0,P,entrato 90',,-,2583712,1996-03-09,IT2,Palermo FC,1-0,played,False,1,in 90,0,date differs
+1995-96,1996-05-05,PESCARA,2-2,P,,,,2611300,1996-05-04,IT2,Delfino Pescara 1936,2-2,in squad,False,,,,date differs
+1995-96,1996-05-19,AVELLINO,1-1,P,,,,2612562,1996-05-18,IT2,US Avellino 1912,1-1,in squad,False,,,,date differs
+1995-96,1996-05-26,Venezia,1-0,P,entrato 65',,-,2613357,1996-05-25,IT2,Venezia FC,1-0,played,False,25,in 65,0,date differs
+1995-96,1996-06-02,BRESCIA,1-1,P,,,,2613424,1996-06-01,IT2,Brescia Calcio (- 2025),1-1,in squad,False,,,,date differs
+1995-96,1996-06-09,Verona,3-2,P,,,,2614461,1996-06-08,IT2,Hellas Verona,3-2,in squad,False,,,,date differs
+1996-97,1996-09-08,Sampdoria,1-0,P,,,,2214831,1996-09-08,IT1,UC Sampdoria,1-0,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-09-15,INTER,0-1,P,,,,2214842,1996-09-15,IT1,Inter Milan,0-1,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-09-29,MILAN,0-3,P,,,,2214854,1996-09-29,IT1,AC Milan,0-3,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-10-20,PARMA,2-1,P,,,,2214876,1996-10-20,IT1,Parma Calcio 1913,2-1,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-10-27,Udinese,2-1,P,,,,2214889,1996-10-27,IT1,Udinese Calcio,2-1,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-11-03,CAGLIARI,1-2,P,,,,2214897,1996-11-03,IT1,Cagliari Calcio,1-2,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-11-24,Verona,3-1,P,,,,2214908,1996-11-24,IT1,Hellas Verona,3-1,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-12-01,Vicenza,1-1,P,,,,2214920,1996-12-01,IT1,LR Vicenza,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-12-15,Lazio,1-2,P,,,,2214939,1996-12-15,IT1,SS Lazio,1-2,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1996-12-22,BOLOGNA,0-0,P,entrato 39',,-,2214950,1996-12-22,IT1,Bologna FC 1909,0-0,played,False,51,in 39,0,consistent
+1996-97,1997-01-05,Reggiana,1-3,T,,,-,2214956,1997-01-05,IT1,AC Reggiana 1919,1-3,played,True,90,,0,consistent
+1996-97,1997-01-12,ROMA,1-4,P,entrato 60',,-,2214964,1997-01-12,IT1,AS Roma,1-4,played,False,30,in 60,0,consistent
+1996-97,1997-01-19,Piacenza,1-1,P,entrato 79',,-,2214974,1997-01-19,IT1,Piacenza Calcio 1919,1-1,played,False,11,in 79,0,consistent
+1996-97,1997-01-26,SAMPDORIA,2-5,P,,,,2214983,1997-01-26,IT1,UC Sampdoria,2-5,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1997-02-02,Inter,0-0,P,entrato 90',,-,2214993,1997-02-02,IT1,Inter Milan,0-0,played,False,1,in 90,0,consistent
+1996-97,1997-02-16,JUVENTUS,1-2,T,uscito 53',,-,2215004,1997-02-16,IT1,Juventus FC,1-2,played,True,53,out 53,0,consistent
+1996-97,1997-02-23,Milan,1-0,P,entrato 74',,-,2215015,1997-02-23,IT1,AC Milan,1-0,played,False,16,in 74,0,consistent
+1996-97,1997-03-09,Parma,1-2,P,entrato 46',,-,2215033,1997-03-09,IT1,Parma Calcio 1913,1-2,played,False,45,in 46,0,consistent
+1996-97,1997-03-16,UDINESE,1-2,P,,,,2215035,1997-03-16,IT1,Udinese Calcio,1-2,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1997-03-23,Cagliari,3-2,P,,,,2215047,1997-03-23,IT1,Cagliari Calcio,3-2,in squad,False,,,,CS bench-unused (not an appearance)
+1996-97,1997-04-06,Napoli,1-1,P,,,,2215052,1997-04-06,IT1,SSC Napoli,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+1998-99,1998-10-25,FIORENTINA,0-4,T,,ammonito,-,2214261,1998-10-25,IT1,ACF Fiorentina,0-4,played,True,90,,0,consistent
+1998-99,1998-11-01,Lazio,1-0,T,,,-,2214269,1998-11-01,IT1,SS Lazio,1-0,played,True,90,,0,consistent
+1998-99,1998-11-08,SAMPDORIA,0-1,T,,,-,2214274,1998-11-08,IT1,UC Sampdoria,0-1,played,True,90,,0,consistent
+1998-99,1998-11-15,Perugia,2-0,T,,ammonito,-,2214291,1998-11-15,IT1,AC Perugia Calcio,2-0,played,True,90,,0,consistent
+1998-99,1998-11-22,Venezia,1-0,T,,,-,2214295,1998-11-22,IT1,Venezia FC,1-0,played,True,90,,0,consistent
+1998-99,1998-11-29,INTER,1-2,T,,,-,2214301,1998-11-29,IT1,Inter Milan,1-2,played,True,90,,0,consistent
+1998-99,1998-12-06,Bari,2-2,T,,,-,2214316,1998-12-06,IT1,SSC Bari,2-2,played,True,90,,0,consistent
+1998-99,1998-12-13,BOLOGNA,1-1,T,,ammonito,-,2214325,1998-12-13,IT1,Bologna FC 1909,1-1,played,True,90,,0,consistent
+1998-99,1998-12-20,JUVENTUS,0-3,T,,,-,2214332,1998-12-20,IT1,Juventus FC,0-3,played,True,90,,0,consistent
+1998-99,1999-01-06,Cagliari,1-3,T,,,-,2214344,1999-01-06,IT1,Cagliari Calcio,1-3,played,True,90,,0,consistent
+1998-99,1999-01-10,VICENZA,0-1,T,,,-,2214347,1999-01-10,IT1,LR Vicenza,0-1,played,True,90,,0,consistent
+1998-99,1999-01-17,Piacenza,1-1,T,,espulso,-,2214357,1999-01-17,IT1,Piacenza Calcio 1919,1-1,played,True,80,,0,consistent
+1998-99,1999-02-07,Udinese,1-2,T,uscito 75',ammonito,-,2214384,1999-02-07,IT1,Udinese Calcio,1-2,played,True,75,out 75,0,consistent
+1998-99,1999-02-21,Parma,1-2,P,entrato 76',,-,2214408,1999-02-21,IT1,Parma Calcio 1913,1-2,played,False,14,in 76,0,consistent
+1998-99,1999-02-28,Fiorentina,1-1,T,,ammonito,-,2214417,1999-02-28,IT1,ACF Fiorentina,1-1,played,True,90,,0,consistent
+1998-99,1999-03-07,LAZIO,1-6,T,,,-,2214425,1999-03-07,IT1,SS Lazio,1-6,played,True,90,,0,consistent
+1998-99,1999-03-14,Sampdoria,2-0,T,,ammonito,-,2214431,1999-03-14,IT1,UC Sampdoria,2-0,played,True,90,,0,consistent
+1998-99,1999-03-21,PERUGIA,0-1,T,,espulso,-,2214439,1999-03-21,IT1,AC Perugia Calcio,0-1,played,True,90,,0,consistent
+1998-99,1999-04-11,Inter,2-0,T,uscito 90+2',,-,2214455,1999-04-11,IT1,Inter Milan,2-0,played,True,90,out 90+2,0,consistent
+1998-99,1999-04-18,BARI,0-0,T,,ammonito,-,2214468,1999-04-18,IT1,SSC Bari,0-0,played,True,90,,0,consistent
+1998-99,1999-04-25,Bologna,4-0,T,,,-,2214477,1999-04-25,IT1,Bologna FC 1909,4-0,played,True,90,,0,consistent
+1998-99,1999-05-02,Juventus,1-0,T,,,-,2214485,1999-05-02,IT1,Juventus FC,1-0,played,True,90,,0,consistent
+1998-99,1999-05-09,CAGLIARI,1-3,T,,,-,2214493,1999-05-09,IT1,Cagliari Calcio,1-3,played,True,90,,0,consistent
+1998-99,1999-05-16,Vicenza,2-1,T,,,-,2214502,1999-05-16,IT1,LR Vicenza,2-1,played,True,90,,0,consistent
+1998-99,1999-05-23,PIACENZA,1-1,T,,,-,2214515,1999-05-23,IT1,Piacenza Calcio 1919,1-1,played,True,90,,0,consistent
+1999-00,1999-09-12,Perugia,3-1,P,,,,2211305,1999-09-12,IT1,AC Perugia Calcio,3-1,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,1999-09-18,BARI,1-1,P,entrato 62',,-,2211308,1999-09-18,IT1,SSC Bari,1-1,played,False,28,in 62,0,consistent
+1999-00,1999-09-25,Bologna,4-0,P,,,,2211316,1999-09-25,IT1,Bologna FC 1909,4-0,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,1999-10-03,LAZIO,4-4,P,entrato 86',,-,2211328,1999-10-03,IT1,SS Lazio,4-4,played,False,4,in 86,0,consistent
+1999-00,1999-10-17,Cagliari,2-2,P,,,,2211336,1999-10-17,IT1,Cagliari Calcio,2-2,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,1999-10-23,INTER,2-1,T,,ammonito,-,2211343,1999-10-23,IT1,Inter Milan,2-1,played,True,90,,0,consistent
+1999-00,1999-10-31,VERONA,0-0,T,,,-,2211356,1999-10-31,IT1,Hellas Verona,0-0,played,True,90,,0,consistent
+1999-00,1999-11-07,Venezia,3-0,P,,,,2211366,1999-11-07,IT1,Venezia FC,3-0,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,1999-11-21,JUVENTUS,1-3,T,uscito 57',,-,2211376,1999-11-21,IT1,Juventus FC,1-3,played,True,57,out 57,0,consistent
+1999-00,1999-11-28,Parma,2-1,P,entrato 78',ammonito,-,2211387,1999-11-28,IT1,Parma Calcio 1913,2-1,played,False,12,in 78,0,consistent
+1999-00,1999-12-05,FIORENTINA,1-2,T,,,-,2211391,1999-12-05,IT1,ACF Fiorentina,1-2,played,True,90,,0,consistent
+1999-00,1999-12-11,Torino,2-0,P,entrato 81',,-,2211397,1999-12-11,IT1,Torino FC,2-0,played,False,9,in 81,0,consistent
+1999-00,1999-12-19,Reggina,2-2,P,,,,2211414,1999-12-19,IT1,Reggina 1914,2-2,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,2000-01-06,PIACENZA,1-0,P,,,,2211420,2000-01-06,IT1,Piacenza Calcio 1919,1-0,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,2000-01-09,Roma,2-2,P,,,,2211427,2000-01-09,IT1,AS Roma,2-2,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,2000-01-16,UDINESE,2-1,P,entrato 63',ammonito,-,2211436,2000-01-16,IT1,Udinese Calcio,2-1,played,False,27,in 63,0,consistent
+1999-00,2000-01-23,Lecce,2-2,P,,,,2211447,2000-01-23,IT1,US Lecce,2-2,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,2000-01-30,PERUGIA,3-0,T,uscito 86',ammonito,-,2211456,2000-01-30,IT1,AC Perugia Calcio,3-0,played,True,86,out 86,0,consistent
+1999-00,2000-02-12,BOLOGNA,3-2,T,,,1,2211470,2000-02-12,IT1,Bologna FC 1909,3-2,played,True,90,,1,consistent
+1999-00,2000-02-20,Lazio,2-1,T,uscito 88',,-,2211481,2000-02-20,IT1,SS Lazio,2-1,played,True,88,out 88,0,consistent
+1999-00,2000-02-27,CAGLIARI,0-0,T,,ammonito,-,2211493,2000-02-27,IT1,Cagliari Calcio,0-0,played,True,90,,0,consistent
+1999-00,2000-03-05,Inter,1-2,T,,ammonito,-,2211502,2000-03-05,IT1,Inter Milan,1-2,played,True,90,,0,consistent
+1999-00,2000-03-12,Verona,3-3,T,,ammonito,-,2211508,2000-03-12,IT1,Hellas Verona,3-3,played,True,90,,0,consistent
+1999-00,2000-03-19,VENEZIA,0-1,T,,,-,2211520,2000-03-19,IT1,Venezia FC,0-1,played,True,90,,0,consistent
+1999-00,2000-03-24,Juventus,2-0,P,entrato 72',,-,2211523,2000-03-24,IT1,Juventus FC,2-0,played,False,18,in 72,0,consistent
+1999-00,2000-04-02,PARMA,0-1,P,,,,2211535,2000-04-02,IT1,Parma Calcio 1913,0-1,in squad,False,,,,CS bench-unused (not an appearance)
+1999-00,2000-04-09,Fiorentina,1-1,T,,ammonito,-,2211544,2000-04-09,IT1,ACF Fiorentina,1-1,played,True,90,,0,consistent
+1999-00,2000-04-22,REGGINA,2-1,T,,,-,2211567,2000-04-22,IT1,Reggina 1914,2-1,played,True,90,,0,consistent
+1999-00,2000-04-30,Piacenza,1-0,T,,,-,2211572,2000-04-30,IT1,Piacenza Calcio 1919,1-0,played,True,90,,0,consistent
+1999-00,2000-05-07,ROMA,1-1,T,,,-,2211585,2000-05-07,IT1,AS Roma,1-1,played,True,90,,0,consistent
+1999-00,2000-05-14,Udinese,4-0,T,uscito 75',ammonito,-,2211588,2000-05-14,IT1,Udinese Calcio,4-0,played,True,75,out 75,0,consistent
+2000-01,2000-10-01,Vicenza,2-0,T,,ammonito,-,1153405,2000-10-01,IT1,LR Vicenza,2-0,played,True,90,,0,consistent
+2000-01,2000-10-15,BOLOGNA,1-2,T,,,-,1153410,2000-10-15,IT1,Bologna FC 1909,1-2,played,True,90,,0,consistent
+2000-01,2000-10-21,Juventus,2-2,T,,,-,2217284,2000-10-21,IT1,Juventus FC,2-2,played,True,90,,0,consistent
+2000-01,2000-11-01,PARMA,0-2,T,,,-,2217290,2000-11-01,IT1,Parma Calcio 1913,0-2,played,True,90,,0,consistent
+2000-01,2000-11-05,Atalanta,3-3,T,,ammonito,-,2217305,2000-11-05,IT1,Atalanta BC,3-3,played,True,90,,0,consistent
+2000-01,2000-11-12,BARI,3-1,T,,,-,2217312,2000-11-12,IT1,SSC Bari,3-1,played,True,90,,0,consistent
+2000-01,2000-11-18,LAZIO,1-1,T,,,-,2217323,2000-11-18,IT1,SS Lazio,1-1,played,True,90,,0,consistent
+2000-01,2000-11-25,Napoli,1-0,P,entrato 79',,-,2217329,2000-11-25,IT1,SSC Napoli,1-0,played,False,11,in 79,0,consistent
+2000-01,2000-12-03,UDINESE,1-0,T,,,-,2217335,2000-12-03,IT1,Udinese Calcio,1-0,played,True,90,,0,consistent
+2000-01,2000-12-10,Lecce,4-1,T,,,-,2217342,2000-12-10,IT1,US Lecce,4-1,played,True,90,,0,consistent
+2000-01,2000-12-17,VERONA,1-1,T,uscito 86',ammonito,-,2217352,2000-12-17,IT1,Hellas Verona,1-1,played,True,86,out 86,0,consistent
+2000-01,2000-12-23,Perugia,1-2,T,,,-,2217368,2000-12-23,IT1,AC Perugia Calcio,1-2,played,True,90,,0,consistent
+2000-01,2001-01-07,Inter,2-2,T,,,-,2217377,2001-01-07,IT1,Inter Milan,2-2,played,True,90,,0,consistent
+2000-01,2001-02-17,Bologna,3-3,P,entrato 59',,-,2217430,2001-02-17,IT1,Bologna FC 1909,3-3,played,False,31,in 59,0,consistent
+2000-01,2001-02-25,JUVENTUS,0-3,P,entrato 71',ammonito,-,2217437,2001-02-25,IT1,Juventus FC,0-3,played,False,19,in 71,0,consistent
+2000-01,2001-03-10,ATALANTA,1-1,P,entrato 46',,-,2217458,2001-03-10,IT1,Atalanta BC,1-1,played,False,45,in 46,0,consistent
+2000-01,2001-03-18,Bari,4-0,T,,,-,2217465,2001-03-18,IT1,SSC Bari,4-0,played,True,90,,0,consistent
+2000-01,2001-04-14,Udinese,3-0,P,entrato 80',,-,2217487,2001-04-14,IT1,Udinese Calcio,3-0,played,False,10,in 80,0,consistent
+2000-01,2001-04-22,LECCE,3-3,T,,,-,2217503,2001-04-22,IT1,US Lecce,3-3,played,True,90,,0,consistent
+2000-01,2001-04-29,Verona,1-0,T,,ammonito,-,2217506,2001-04-29,IT1,Hellas Verona,1-0,played,True,90,,0,consistent
+2000-01,2001-05-06,PERUGIA,1-2,T,,,-,2217517,2001-05-06,IT1,AC Perugia Calcio,1-2,played,True,90,,0,consistent
+2000-01,2001-05-11,INTER,6-0,T,,ammonito,-,2217522,2001-05-11,IT1,Inter Milan,6-0,played,True,90,,0,consistent
+2000-01,2001-05-17,Fiorentina,1-2,T,,,-,2217537,2001-05-16,IT1,ACF Fiorentina,1-2,played,True,90,,0,date differs
+2000-01,2001-06-10,Brescia,1-1,T,,,-,2217556,2001-06-09,IT1,Brescia Calcio (- 2025),1-1,played,True,90,,0,date differs
+2001-02,2001-08-26,BRESCIA,2-2,T,,,-,1124216,2001-08-26,IT1,Brescia Calcio (- 2025),2-2,played,True,90,,0,consistent
+2001-02,2001-09-09,Fiorentina,5-2,T,,,-,1124295,2001-09-09,IT1,ACF Fiorentina,5-2,played,True,90,,0,consistent
+2001-02,2001-09-16,UDINESE,2-1,T,uscito 75',ammonito,-,1127561,2001-09-16,IT1,Udinese Calcio,2-1,played,True,75,out 75,0,consistent
+2001-02,2001-09-23,Lazio,2-0,T,uscito 90+1',,-,1127570,2001-09-23,IT1,SS Lazio,2-0,played,True,90,out 90+1,0,consistent
+2001-02,2001-09-30,PERUGIA,1-3,T,,,-,1133196,2001-09-30,IT1,AC Perugia Calcio,1-3,played,True,90,,0,consistent
+2001-02,2001-10-14,Venezia,1-1,T,,,-,1133214,2001-10-14,IT1,Venezia FC,1-1,played,True,90,,0,consistent
+2001-02,2001-10-21,INTER,4-2,T,,,-,1133362,2001-10-21,IT1,Inter Milan,4-2,played,True,90,,0,consistent
+2001-02,2001-10-28,Bologna,0-0,T,uscito 46',ammonito,-,1133368,2001-10-28,IT1,Bologna FC 1909,0-0,played,True,45,out 46,0,consistent
+2001-02,2001-11-04,TORINO,0-1,T,,ammonito,-,1133388,2001-11-04,IT1,Torino FC,0-1,played,True,90,,0,consistent
+2001-02,2001-11-18,Piacenza,0-0,T,uscito 60',ammonito,-,1133239,2001-11-18,IT1,Piacenza Calcio 1919,0-0,played,True,60,out 60,0,consistent
+2001-02,2001-12-02,Chievo,3-2,T,,,-,1133259,2001-12-02,IT1,Chievo Verona,3-2,played,True,90,,0,consistent
+2001-02,2001-12-09,Juventus,1-1,T,,,-,1133271,2001-12-09,IT1,Juventus FC,1-1,played,True,90,,0,consistent
+2001-02,2001-12-16,ROMA,0-1,T,,ammonito,-,1133280,2001-12-16,IT1,AS Roma,0-1,played,True,90,,0,consistent
+2001-02,2001-12-19,ATALANTA,1-1,T,,,-,1133207,2001-12-19,IT1,Atalanta BC,1-1,played,True,90,,0,consistent
+2001-02,2001-12-23,Verona,2-1,T,,,-,1133286,2001-12-23,IT1,Hellas Verona,2-1,played,True,90,,0,consistent
+2001-02,2002-01-05,LECCE,1-0,T,,,-,1133290,2002-01-05,IT1,US Lecce,1-0,played,True,90,,0,consistent
+2001-02,2002-01-13,Brescia,0-0,T,,,-,2218676,2002-01-13,IT1,Brescia Calcio (- 2025),0-0,played,True,90,,0,consistent
+2001-02,2002-01-20,FIORENTINA,1-1,T,,espulso,-,1133316,2002-01-20,IT1,ACF Fiorentina,1-1,played,True,75,,0,consistent
+2001-02,2002-02-03,LAZIO,1-1,T,uscito 73',ammonito,-,1133335,2002-02-03,IT1,SS Lazio,1-1,played,True,73,out 73,0,consistent
+2001-02,2002-02-10,Perugia,1-1,T,,,-,1133349,2002-02-10,IT1,AC Perugia Calcio,1-1,played,True,90,,0,consistent
+2001-02,2002-02-16,Atalanta,0-0,T,uscito 57',,-,1133398,2002-02-16,IT1,Atalanta BC,0-0,played,True,57,out 57,0,consistent
+2001-02,2002-02-24,VENEZIA,4-1,T,,,-,1133407,2002-02-24,IT1,Venezia FC,4-1,played,True,90,,0,consistent
+2001-02,2002-03-03,Inter,0-1,T,,,-,1133438,2002-03-03,IT1,Inter Milan,0-1,played,True,90,,0,consistent
+2001-02,2002-03-10,BOLOGNA,0-2,T,,,-,1133510,2002-03-10,IT1,Bologna FC 1909,0-2,played,True,90,,0,consistent
+2001-02,2002-03-17,Torino,2-1,T,,,-,1133521,2002-03-17,IT1,Torino FC,2-1,played,True,90,,0,consistent
+2001-02,2002-03-24,PIACENZA,1-0,T,,,-,1133523,2002-03-24,IT1,Piacenza Calcio 1919,1-0,played,True,90,,0,consistent
+2001-02,2002-03-30,Parma,3-1,T,,,-,1133535,2002-03-30,IT1,Parma Calcio 1913,3-1,played,True,90,,0,consistent
+2001-02,2002-04-07,CHIEVO,1-1,T,,ammonito,-,1133546,2002-04-07,IT1,Chievo Verona,1-1,played,True,90,,0,consistent
+2001-02,2002-04-14,JUVENTUS,0-1,T,,,-,1133553,2002-04-14,IT1,Juventus FC,0-1,played,True,90,,0,consistent
+2001-02,2002-04-21,Roma,0-0,T,uscito 88',,-,1133561,2002-04-21,IT1,AS Roma,0-0,played,True,88,out 88,0,consistent
+2001-02,2002-04-28,VERONA,2-1,T,uscito 58',,-,1133569,2002-04-28,IT1,Hellas Verona,2-1,played,True,58,out 58,0,consistent
+2001-02,2002-05-05,Lecce,3-0,T,uscito 75',,-,1133579,2002-05-05,IT1,US Lecce,3-0,played,True,75,out 75,0,consistent
+2002-03,2002-09-14,MODENA,3-0,T,,,-,1022414,2002-09-14,IT1,Modena FC,3-0,played,True,90,,0,consistent
+2002-03,2002-09-21,Perugia,3-0,P,,,,1022420,2002-09-21,IT1,AC Perugia Calcio,3-0,in squad,False,,,,CS bench-unused (not an appearance)
+2002-03,2002-09-28,LAZIO,1-1,T,uscito 46',ammonito,-,1022430,2002-09-28,IT1,SS Lazio,1-1,played,True,45,out 46,0,consistent
+2002-03,2002-10-06,Torino,6-0,T,uscito 75',,-,1022440,2002-10-06,IT1,Torino FC,6-0,played,True,75,out 75,0,consistent
+2002-03,2002-10-20,ATALANTA,4-1,T,,,-,1022452,2002-10-20,IT1,Atalanta BC,4-1,played,True,90,,0,consistent
+2002-03,2002-10-26,CHIEVO,2-3,T,uscito 57',,-,1022456,2002-10-26,IT1,Chievo Verona,2-3,played,True,57,out 57,0,consistent
+2002-03,2002-11-03,Reggina,2-0,T,,,-,1022468,2002-11-03,IT1,Reggina 1914,2-0,played,True,90,,0,consistent
+2002-03,2002-11-06,Udinese,1-0,T,uscito 71',,-,1022405,2002-11-06,IT1,Udinese Calcio,1-0,played,True,71,out 71,0,consistent
+2002-03,2002-11-23,Inter,1-0,T,,,-,1022493,2002-11-23,IT1,Inter Milan,1-0,played,True,90,,0,consistent
+2002-03,2002-12-01,EMPOLI,1-1,T,uscito 19',,-,1022505,2002-12-01,IT1,FC Empoli,1-1,played,True,19,out 19,0,consistent
+2002-03,2002-12-22,Brescia,0-0,T,uscito 83',,-,1022532,2002-12-22,IT1,Brescia Calcio (- 2025),0-0,played,True,83,out 83,0,consistent
+2002-03,2003-01-12,BOLOGNA,2-0,T,,,-,1022541,2003-01-12,IT1,Bologna FC 1909,2-0,played,True,90,,0,consistent
+2002-03,2003-01-19,Piacenza,2-1,P,entrato 89',,-,1022552,2003-01-19,IT1,Piacenza Calcio 1919,2-1,played,False,1,in 89,0,consistent
+2002-03,2003-01-26,UDINESE,0-1,P,entrato 46',ammonito,-,1022563,2003-01-26,IT1,Udinese Calcio,0-1,played,False,45,in 46,0,consistent
+2002-03,2003-02-02,Modena,2-1,T,,ammonito,-,1022569,2003-02-02,IT1,Modena FC,2-1,played,True,90,,0,consistent
+2002-03,2003-02-09,PERUGIA,0-1,T,,,-,1022575,2003-02-09,IT1,AC Perugia Calcio,0-1,played,True,90,,0,consistent
+2002-03,2003-02-16,Lazio,2-2,T,uscito 46',,-,1022590,2003-02-16,IT1,SS Lazio,2-2,played,True,45,out 46,0,consistent
+2002-03,2003-02-22,TORINO,3-0,T,,,-,1022592,2003-02-22,IT1,Torino FC,3-0,played,True,63,,0,consistent
+2002-03,2003-03-02,Atalanta,3-3,T,,,-,1022606,2003-03-02,IT1,Atalanta BC,3-3,played,True,90,,0,consistent
+2002-03,2003-03-09,Chievo,0-0,T,,,-,1022617,2003-03-09,IT1,Chievo Verona,0-0,played,True,90,,0,consistent
+2002-03,2003-03-15,REGGINA,0-0,T,uscito 81',,-,1022618,2003-03-15,IT1,Reggina 1914,0-0,played,True,81,out 81,0,consistent
+2002-03,2003-03-22,Juventus,2-1,T,,,-,1022628,2003-03-22,IT1,Juventus FC,2-1,played,True,90,,0,consistent
+2002-03,2003-04-05,PARMA,0-1,T,uscito 82',,-,1022637,2003-04-05,IT1,Parma Calcio 1913,0-1,played,True,82,out 82,0,consistent
+2002-03,2003-04-12,INTER,1-0,T,,ammonito,-,1022646,2003-04-12,IT1,Inter Milan,1-0,played,True,90,,0,consistent
+2002-03,2003-05-03,Como,2-0,T,,ammonito,-,1022675,2003-05-03,IT1,Como 1907,2-0,played,True,90,,0,consistent
+2002-03,2003-05-17,Bologna,3-1,T,,,-,1022693,2003-05-17,IT1,Bologna FC 1909,3-1,played,True,90,,0,consistent
+2003-04,2003-09-01,ANCONA,2-0,T,,,-,510,2003-09-01,IT1,Ancona Calcio,2-0,played,True,90,,0,consistent
+2003-04,2003-09-13,Bologna,2-1,T,,,-,710,2003-09-13,IT1,Bologna FC 1909,2-1,played,True,90,,0,consistent
+2003-04,2003-09-21,PERUGIA,1-1,T,uscito 53',,1,915,2003-09-21,IT1,AC Perugia Calcio,1-1,played,True,53,out 53,1,consistent
+2003-04,2003-09-28,Lecce,3-0,T,,,-,1112,2003-09-28,IT1,US Lecce,3-0,played,True,90,,0,consistent
+2003-04,2003-10-05,INTER,3-1,T,,,-,1316,2003-10-05,IT1,Inter Milan,3-1,played,True,90,,0,consistent
+2003-04,2003-10-19,Lazio,1-0,T,,,-,1515,2003-10-19,IT1,SS Lazio,1-0,played,True,90,,0,consistent
+2003-04,2003-10-26,SAMPDORIA,3-0,T,,,-,1714,2003-10-26,IT1,UC Sampdoria,3-0,played,True,90,,0,consistent
+2003-04,2003-11-01,Juventus,1-1,T,,,-,1905,2003-11-01,IT1,Juventus FC,1-1,played,True,90,,0,consistent
+2003-04,2003-11-09,PARMA,0-0,T,,ammonito,-,2108,2003-11-09,IT1,Parma Calcio 1913,0-0,played,True,90,,0,consistent
+2003-04,2003-11-23,CHIEVO,2-0,T,,,-,2312,2003-11-23,IT1,Chievo Verona,2-0,played,True,90,,0,consistent
+2003-04,2003-11-30,Modena,2-0,P,entrato 54',,-,2508,2003-11-30,IT1,Modena FC,2-0,played,False,36,in 54,0,consistent
+2003-04,2003-12-06,EMPOLI,1-0,T,uscito 88',,-,2702,2003-12-06,IT1,FC Empoli,1-0,played,True,88,out 88,0,consistent
+2003-04,2003-12-21,Udinese,1-2,T,,ammonito,-,3103,2003-12-21,IT1,Udinese Calcio,1-2,played,True,90,,0,consistent
+2003-04,2004-01-06,ROMA,2-1,T,,,-,3307,2004-01-06,IT1,AS Roma,2-1,played,True,90,,0,consistent
+2003-04,2004-01-11,Reggina,3-1,T,uscito 86',,-,3500,2004-01-11,IT1,Reggina 1914,3-1,played,True,86,out 86,0,consistent
+2003-04,2004-01-18,BRESCIA,1-0,T,uscito 63',,-,3694,2004-01-18,IT1,Brescia Calcio (- 2025),1-0,played,True,63,out 63,0,consistent
+2003-04,2004-01-25,Ancona,5-0,T,,,-,3852,2004-01-25,IT1,Ancona Calcio,5-0,played,True,90,,0,consistent
+2003-04,2004-01-28,Siena,2-1,P,entrato 78',,-,2910,2004-01-28,IT1,Siena FC,2-1,played,False,12,in 78,0,consistent
+2003-04,2004-02-01,BOLOGNA,2-0,T,,,-,4034,2004-02-01,IT1,Bologna FC 1909,2-0,played,True,90,,0,consistent
+2003-04,2004-02-08,Perugia,2-1,T,,,-,4224,2004-02-08,IT1,AC Perugia Calcio,2-1,played,True,90,,0,consistent
+2003-04,2004-02-15,LECCE,1-1,T,uscito 68',,-,4416,2004-02-15,IT1,US Lecce,1-1,played,True,68,out 68,0,consistent
+2003-04,2004-02-21,Inter,3-2,T,,,-,4566,2004-02-21,IT1,Inter Milan,3-2,played,True,90,,0,consistent
+2003-04,2004-02-29,LAZIO,1-0,P,entrato 67',,-,4784,2004-02-29,IT1,SS Lazio,1-0,played,False,23,in 67,0,consistent
+2003-04,2004-03-07,Sampdoria,3-1,T,,,-,4994,2004-03-07,IT1,UC Sampdoria,3-1,played,True,90,,0,consistent
+2003-04,2004-03-14,JUVENTUS,3-1,T,,,-,5194,2004-03-14,IT1,Juventus FC,3-1,played,True,90,,0,consistent
+2003-04,2004-03-20,Parma,3-1,T,,,-,5379,2004-03-20,IT1,Parma Calcio 1913,3-1,played,True,90,,0,consistent
+2003-04,2004-03-28,Chievo,2-2,T,uscito 66',,-,5606,2004-03-28,IT1,Chievo Verona,2-2,played,True,66,out 66,0,consistent
+2003-04,2004-04-04,MODENA,1-1,P,entrato 26',,-,5833,2004-04-04,IT1,Modena FC,1-1,played,False,64,in 26,0,consistent
+2003-04,2004-04-10,Empoli,1-0,T,uscito 63',,-,6007,2004-04-10,IT1,FC Empoli,1-0,played,True,63,out 63,0,consistent
+2003-04,2004-04-17,SIENA,2-1,T,uscito 89',,-,6201,2004-04-17,IT1,Siena FC,2-1,played,True,89,out 89,0,consistent
+2003-04,2004-04-25,UDINESE,0-0,T,uscito 88',,-,6433,2004-04-25,IT1,Udinese Calcio,0-0,played,True,88,out 88,0,consistent
+2003-04,2004-05-02,Roma,1-0,T,,,-,6649,2004-05-02,IT1,AS Roma,1-0,played,True,90,,0,consistent
+2003-04,2004-05-09,REGGINA,1-2,P,,,,6848,2004-05-09,IT1,Reggina 1914,1-2,in squad,False,,,,CS bench-unused (not an appearance)
+2003-04,2004-05-16,Brescia,4-2,T,uscito 63',,-,7055,2004-05-16,IT1,Brescia Calcio (- 2025),4-2,played,True,63,out 63,0,consistent
+2004-05,2004-09-11,Livorno,2-2,P,entrato 72',,-,27531,2004-09-11,IT1,US Livorno 1915,2-2,played,False,18,in 72,0,consistent
+2004-05,2004-09-19,BOLOGNA,2-0,T,,,-,27541,2004-09-19,IT1,Bologna FC 1909,2-0,played,True,90,,0,consistent
+2004-05,2004-09-22,Messina,1-2,T,uscito 61',ammonito,-,27553,2004-09-22,IT1,ACR Messina,1-2,played,True,61,out 61,0,consistent
+2004-05,2004-09-26,LAZIO,2-1,T,uscito 46',,-,27565,2004-09-26,IT1,SS Lazio,2-1,played,True,45,out 46,0,consistent
+2004-05,2004-10-03,Reggina,3-1,T,,,-,27572,2004-10-03,IT1,Reggina 1914,3-1,played,True,90,,0,consistent
+2004-05,2004-10-17,CAGLIARI,1-0,P,entrato 89',,-,27586,2004-10-17,IT1,Cagliari Calcio,1-0,played,False,1,in 89,0,consistent
+2004-05,2004-10-24,Inter,0-0,T,,,-,27595,2004-10-24,IT1,Inter Milan,0-0,played,True,90,,0,consistent
+2004-05,2004-10-27,Atalanta,3-0,P,,,,27602,2004-10-27,IT1,Atalanta BC,3-0,in squad,False,,,,CS bench-unused (not an appearance)
+2004-05,2004-10-30,SAMPDORIA,1-0,T,uscito 73',,-,27612,2004-10-30,IT1,UC Sampdoria,1-0,played,True,73,out 73,0,consistent
+2004-05,2004-11-07,Roma,1-1,T,,,-,27625,2004-11-07,IT1,AS Roma,1-1,played,True,90,,0,consistent
+2004-05,2004-11-14,Siena,2-1,T,,ammonito,-,27646,2004-11-14,IT1,Siena FC,2-1,played,True,90,,0,consistent
+2004-05,2004-11-28,CHIEVO,1-0,P,entrato 78',,-,27654,2004-11-28,IT1,Chievo Verona,1-0,played,False,12,in 78,0,consistent
+2004-05,2004-12-04,PARMA,2-1,T,uscito 69',,-,27661,2004-12-04,IT1,Parma Calcio 1913,2-1,played,True,69,out 69,0,consistent
+2004-05,2004-12-12,Fiorentina,6-0,T,,,-,27671,2004-12-12,IT1,ACF Fiorentina,6-0,played,True,90,,0,consistent
+2004-05,2004-12-18,JUVENTUS,0-0,T,,,-,27686,2004-12-18,IT1,Juventus FC,0-0,played,True,90,,0,consistent
+2004-05,2005-01-06,Lecce,5-2,T,uscito 72',,-,27691,2005-01-06,IT1,US Lecce,5-2,played,True,72,out 72,0,consistent
+2004-05,2005-01-09,PALERMO,0-0,T,uscito 67',ammonito,-,27701,2005-01-09,IT1,Palermo FC,0-0,played,True,67,out 67,0,consistent
+2004-05,2005-01-16,Udinese,3-1,T,,,-,27711,2005-01-16,IT1,Udinese Calcio,3-1,played,True,90,,0,consistent
+2004-05,2005-01-23,LIVORNO,0-1,T,uscito 46',,-,27726,2005-01-23,IT1,US Livorno 1915,0-1,played,True,45,out 46,0,consistent
+2004-05,2005-01-30,Bologna,0-1,T,uscito 63',,-,27737,2005-01-30,IT1,Bologna FC 1909,0-1,played,True,63,out 63,0,consistent
+2004-05,2005-02-02,MESSINA,4-1,T,,,-,27746,2005-02-02,IT1,ACR Messina,4-1,played,True,90,,0,consistent
+2004-05,2005-02-06,Lazio,2-1,T,,,-,27758,2005-02-06,IT1,SS Lazio,2-1,played,True,90,,0,consistent
+2004-05,2005-02-13,REGGINA,1-0,T,,,-,27765,2005-02-13,IT1,Reggina 1914,1-0,played,True,90,,0,consistent
+2004-05,2005-02-27,INTER,1-0,T,,,-,27785,2005-02-27,IT1,Inter Milan,1-0,played,True,90,,0,consistent
+2004-05,2005-03-05,ATALANTA,2-1,P,,,,27792,2005-03-05,IT1,Atalanta BC,2-1,in squad,False,,,,CS bench-unused (not an appearance)
+2004-05,2005-03-13,Sampdoria,1-0,T,,,-,27802,2005-03-13,IT1,UC Sampdoria,1-0,played,True,90,,0,consistent
+2004-05,2005-03-20,ROMA,2-0,T,,,-,27812,2005-03-20,IT1,AS Roma,2-0,played,True,90,,0,consistent
+2004-05,2005-04-09,Brescia,1-1,T,uscito 88',,-,27827,2005-04-09,IT1,Brescia Calcio (- 2025),1-1,played,True,88,out 88,0,consistent
+2004-05,2005-04-17,SIENA,1-2,T,uscito 76',,-,27831,2005-04-17,IT1,Siena FC,1-2,played,True,76,out 76,0,consistent
+2004-05,2005-04-20,Chievo,1-0,T,,ammonito,-,27841,2005-04-20,IT1,Chievo Verona,1-0,played,True,90,,0,consistent
+2004-05,2005-04-30,FIORENTINA,2-1,T,,ammonito,-,27861,2005-04-30,IT1,ACF Fiorentina,2-1,played,True,90,,0,consistent
+2004-05,2005-05-08,Juventus,0-1,T,,,-,27874,2005-05-08,IT1,Juventus FC,0-1,played,True,90,,0,consistent
+2004-05,2005-05-15,LECCE,2-2,T,,,-,27881,2005-05-15,IT1,US Lecce,2-2,played,True,90,,0,consistent
+2004-05,2005-05-29,UDINESE,1-1,P,entrato 70',,-,27901,2005-05-29,IT1,Udinese Calcio,1-1,played,False,20,in 70,0,consistent
+2005-06,2005-08-28,ASCOLI,1-1,P,,,,35501,2005-08-28,IT1,Ascoli Calcio,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+2005-06,2005-09-10,Siena,3-1,P,entrato 67',,-,37212,2005-09-10,IT1,Siena FC,3-1,played,False,23,in 67,0,consistent
+2005-06,2005-09-18,SAMPDORIA,1-2,T,uscito 62',,-,40919,2005-09-18,IT1,UC Sampdoria,1-2,played,True,62,out 62,0,consistent
+2005-06,2005-09-21,Lazio,2-0,P,entrato 75',,-,40929,2005-09-21,IT1,SS Lazio,2-0,played,False,15,in 75,0,consistent
+2005-06,2005-09-25,TREVISO,2-0,T,,,-,40940,2005-09-25,IT1,Treviso FBC 1993,2-0,played,True,90,,0,consistent
+2005-06,2005-10-02,Reggina,2-1,T,,,-,40950,2005-10-02,IT1,Reggina 1914,2-1,played,True,90,,0,consistent
+2005-06,2005-10-16,CAGLIARI,2-0,T,,,-,40955,2005-10-16,IT1,Cagliari Calcio,2-0,played,True,90,,0,consistent
+2005-06,2005-10-23,Palermo,2-1,T,uscito 74',,1,40969,2005-10-23,IT1,Palermo FC,2-1,played,True,74,out 74,1,consistent
+2005-06,2005-10-26,EMPOLI,3-1,P,entrato 60',,-,40976,2005-10-26,IT1,FC Empoli,3-1,played,False,30,in 60,0,consistent
+2005-06,2005-10-29,Juventus,3-1,T,,,-,40988,2005-10-29,IT1,Juventus FC,3-1,played,True,90,,0,consistent
+2005-06,2005-11-06,Udinese,5-1,T,,,-,41000,2005-11-06,IT1,Udinese Calcio,5-1,played,True,90,,0,consistent
+2005-06,2005-11-20,FIORENTINA,1-3,T,,,-,41005,2005-11-20,IT1,ACF Fiorentina,1-3,played,True,90,,0,consistent
+2005-06,2005-11-26,Lecce,2-1,T,uscito 80',,-,41020,2005-11-26,IT1,US Lecce,2-1,played,True,80,out 80,0,consistent
+2005-06,2005-12-03,CHIEVO,1-2,T,,,-,41024,2005-12-03,IT1,Chievo Verona,1-2,played,True,90,,0,consistent
+2005-06,2005-12-11,INTER,2-3,T,uscito 71',,-,49377,2005-12-11,IT1,Inter Milan,2-3,played,True,71,out 71,0,consistent
+2005-06,2005-12-18,Messina,4-0,T,,,-,49360,2005-12-18,IT1,ACR Messina,4-0,played,True,90,,0,consistent
+2005-06,2005-12-21,LIVORNO,3-0,T,,,-,41059,2005-12-21,IT1,US Livorno 1915,3-0,played,True,90,,0,consistent
+2005-06,2006-01-08,Parma,4-3,T,,,-,41068,2006-01-08,IT1,Parma Calcio 1913,4-3,played,True,90,,0,consistent
+2005-06,2006-01-15,ROMA,0-1,T,uscito 66',,-,41082,2006-01-15,IT1,AS Roma,0-1,played,True,66,out 66,0,consistent
+2005-06,2006-01-18,Ascoli,1-0,P,entrato 43',,-,41089,2006-01-18,IT1,Ascoli Calcio,1-0,played,False,47,in 43,0,consistent
+2005-06,2006-01-22,SIENA,3-0,T,,,-,41102,2006-01-22,IT1,Siena FC,3-0,played,True,90,,0,consistent
+2005-06,2006-01-28,Sampdoria,1-1,T,uscito 75',ammonito,-,41109,2006-01-28,IT1,UC Sampdoria,1-1,played,True,75,out 75,0,consistent
+2005-06,2006-02-05,LAZIO,0-0,T,,,-,41118,2006-02-05,IT1,SS Lazio,0-0,played,True,90,,0,consistent
+2005-06,2006-02-08,Treviso,5-0,T,,,-,41130,2006-02-08,IT1,Treviso FBC 1993,5-0,played,True,90,,0,consistent
+2005-06,2006-02-12,REGGINA,4-1,T,,ammonito,-,41140,2006-02-12,IT1,Reggina 1914,4-1,played,True,90,,0,consistent
+2005-06,2006-02-18,Cagliari,1-0,T,,,-,41149,2006-02-18,IT1,Cagliari Calcio,1-0,played,True,90,,0,consistent
+2005-06,2006-02-26,PALERMO,2-0,T,uscito 73',,-,41160,2006-02-26,IT1,Palermo FC,2-0,played,True,73,out 73,0,consistent
+2005-06,2006-03-04,Empoli,3-0,T,,,-,41169,2006-03-04,IT1,FC Empoli,3-0,played,True,90,,0,consistent
+2005-06,2006-03-12,JUVENTUS,0-0,T,,espulso,-,41178,2006-03-12,IT1,Juventus FC,0-0,played,True,69,,0,consistent
+2005-06,2006-03-25,Fiorentina,3-1,T,,,1,41200,2006-03-25,IT1,ACF Fiorentina,3-1,played,True,90,,1,consistent
+2005-06,2006-04-01,LECCE,0-1,P,,,,41208,2006-04-01,IT1,US Lecce,0-1,in squad,False,,,,CS bench-unused (not an appearance)
+2005-06,2006-04-09,Chievo,4-1,T,,,-,41220,2006-04-09,IT1,Chievo Verona,4-1,played,True,90,,0,consistent
+2005-06,2006-04-14,Inter,1-0,T,,,-,41229,2006-04-14,IT1,Inter Milan,1-0,played,True,90,,0,consistent
+2005-06,2006-04-22,MESSINA,3-1,T,,,1,41240,2006-04-22,IT1,ACR Messina,3-1,played,True,90,,1,consistent
+2005-06,2006-04-30,Livorno,2-0,T,,,-,41248,2006-04-30,IT1,US Livorno 1915,2-0,played,True,90,,0,consistent
+2005-06,2006-05-07,PARMA,3-2,T,,ammonito,-,41261,2006-05-07,IT1,Parma Calcio 1913,3-2,played,True,90,,0,consistent
+2005-06,2006-05-14,Roma,2-1,T,,ammonito,-,41268,2006-05-14,IT1,AS Roma,2-1,played,True,90,,0,consistent
+2006-07,2006-09-17,PARMA,2-0,T,uscito 72',,-,65187,2006-09-17,IT1,Parma Calcio 1913,2-0,played,True,72,out 72,0,consistent
+2006-07,2006-09-20,Ascoli,1-0,P,entrato 81',,-,65200,2006-09-20,IT1,Ascoli Calcio,1-0,played,False,9,in 81,0,consistent
+2006-07,2006-09-23,LIVORNO,0-0,T,uscito 69',,-,65206,2006-09-23,IT1,US Livorno 1915,0-0,played,True,69,out 69,0,consistent
+2006-07,2006-10-01,Siena,0-0,T,,,-,65215,2006-10-01,IT1,Siena FC,0-0,played,True,90,,0,consistent
+2006-07,2006-10-14,SAMPDORIA,1-1,T,,,-,65228,2006-10-14,IT1,UC Sampdoria,1-1,played,True,90,,0,consistent
+2006-07,2006-10-22,Palermo,0-2,T,uscito 73',ammonito,-,65237,2006-10-22,IT1,Palermo FC,0-2,played,True,73,out 73,0,consistent
+2006-07,2006-10-25,CHIEVO,1-0,P,entrato 67',,-,65242,2006-10-25,IT1,Chievo Verona,1-0,played,False,23,in 67,0,consistent
+2006-07,2006-10-28,Inter,3-4,T,,ammonito,-,65258,2006-10-28,IT1,Inter Milan,3-4,played,True,90,,0,consistent
+2006-07,2006-11-05,ATALANTA,0-2,T,,,-,65261,2006-11-05,IT1,Atalanta BC,0-2,played,True,90,,0,consistent
+2006-07,2006-12-10,Torino,0-0,P,entrato 61',,-,65317,2006-12-10,IT1,Torino FC,0-0,played,False,29,in 61,0,consistent
+2006-07,2006-12-16,FIORENTINA,2-2,T,,ammonito,-,65323,2006-12-16,IT1,ACF Fiorentina,2-2,played,True,90,,0,consistent
+2006-07,2006-12-20,Catania,3-0,T,uscito 89',,-,65337,2006-12-20,IT1,Catania FC,3-0,played,True,89,out 89,0,consistent
+2006-07,2006-12-23,UDINESE,3-0,T,,ammonito,-,65350,2006-12-23,IT1,Udinese Calcio,3-0,played,True,90,,0,consistent
+2006-07,2007-01-21,LAZIO,0-0,T,,,-,65365,2007-01-21,IT1,SS Lazio,0-0,played,True,90,,0,consistent
+2006-07,2007-01-28,Parma,1-0,T,,,-,65376,2007-01-28,IT1,Parma Calcio 1913,1-0,played,True,90,,0,consistent
+2006-07,2007-02-11,Livorno,2-1,T,,,1,65396,2007-02-11,IT1,US Livorno 1915,2-1,played,True,90,,1,consistent
+2006-07,2007-02-17,SIENA,4-3,T,,,-,65410,2007-02-17,IT1,Siena FC,4-3,played,True,90,,0,consistent
+2006-07,2007-02-25,Sampdoria,1-0,T,,,-,65418,2007-02-25,IT1,UC Sampdoria,1-0,played,True,90,,0,consistent
+2006-07,2007-02-28,PALERMO,0-0,T,,,-,65422,2007-02-28,IT1,Palermo FC,0-0,played,True,90,,0,consistent
+2006-07,2007-03-03,Chievo,3-1,T,uscito 79',ammonito,-,65438,2007-03-03,IT1,Chievo Verona,3-1,played,True,79,out 79,0,consistent
+2006-07,2007-03-11,INTER,1-2,T,uscito 79',,-,65444,2007-03-11,IT1,Inter Milan,1-2,played,True,79,out 79,0,consistent
+2006-07,2007-03-18,Atalanta,1-0,T,,,-,65457,2007-03-18,IT1,Atalanta BC,1-0,played,True,90,,0,consistent
+2006-07,2007-03-31,ROMA,1-1,P,entrato 79',,-,65468,2007-03-31,IT1,AS Roma,1-1,played,False,11,in 79,0,consistent
+2006-07,2007-04-07,Empoli,3-1,T,,ammonito,-,65475,2007-04-07,IT1,FC Empoli,3-1,played,True,90,,0,consistent
+2006-07,2007-04-15,MESSINA,3-1,T,,,-,65486,2007-04-15,IT1,ACR Messina,3-1,played,True,90,,0,consistent
+2006-07,2007-04-18,ASCOLI,5-2,P,entrato 46',ammonito,-,65381,2007-04-18,IT1,Ascoli Calcio,5-2,played,False,45,in 46,0,consistent
+2006-07,2007-04-21,Cagliari,3-1,T,uscito 68',,-,65496,2007-04-21,IT1,Cagliari Calcio,3-1,played,True,68,out 68,0,consistent
+2006-07,2007-05-06,Fiorentina,0-0,T,uscito 76',,-,65517,2007-05-06,IT1,ACF Fiorentina,0-0,played,True,76,out 76,0,consistent
+2006-07,2007-05-13,CATANIA,1-1,T,uscito 80',ammonito,-,65522,2007-05-13,IT1,Catania FC,1-1,played,True,80,out 80,0,consistent
+2006-07,2007-05-27,REGGINA,0-2,P,entrato 68',ammonito,-,65547,2007-05-27,IT1,Reggina 1914,0-2,played,False,22,in 68,0,consistent
+2007-08,2007-08-26,GENOA,3-0,T,uscito 74',,-,82679,2007-08-26,IT1,Genoa CFC,3-0,played,True,74,out 74,0,consistent
+2007-08,2007-09-03,Fiorentina,1-1,T,,ammonito,-,82694,2007-09-03,IT1,ACF Fiorentina,1-1,played,True,90,,0,consistent
+2007-08,2007-09-15,SIENA,1-1,T,uscito 46',,-,83659,2007-09-15,IT1,Siena FC,1-1,played,True,45,out 46,0,consistent
+2007-08,2007-09-26,PALERMO,1-2,T,,,-,83951,2007-09-26,IT1,Palermo FC,1-2,played,True,90,,0,consistent
+2007-08,2007-09-30,Catania,1-1,T,,,-,83965,2007-09-30,IT1,Catania FC,1-1,played,True,90,,0,consistent
+2007-08,2007-10-07,LAZIO,5-1,T,uscito 82',,-,83975,2007-10-07,IT1,SS Lazio,5-1,played,True,82,out 82,0,consistent
+2007-08,2007-10-21,Empoli,0-1,T,uscito 63',,-,83984,2007-10-21,IT1,FC Empoli,0-1,played,True,63,out 63,0,consistent
+2007-08,2007-10-28,Roma,0-1,T,uscito 74',,-,83998,2007-10-28,IT1,AS Roma,0-1,played,True,74,out 74,0,consistent
+2007-08,2007-10-31,SAMPDORIA,5-0,T,uscito 67',ammonito,-,84005,2007-10-31,IT1,UC Sampdoria,5-0,played,True,67,out 67,0,consistent
+2007-08,2007-11-03,Torino,0-0,P,,,,84015,2007-11-03,IT1,Torino FC,0-0,in squad,False,,,,CS bench-unused (not an appearance)
+2007-08,2007-11-25,CAGLIARI,2-1,T,uscito 80',ammonito,-,84029,2007-11-25,IT1,Cagliari Calcio,2-1,played,True,80,out 80,0,consistent
+2007-08,2007-12-01,Juventus,0-0,T,,,-,84048,2007-12-01,IT1,Juventus FC,0-0,played,True,90,,0,consistent
+2007-08,2007-12-23,INTER,1-2,T,uscito 46',ammonito,-,84078,2007-12-23,IT1,Inter Milan,1-2,played,True,45,out 46,0,consistent
+2007-08,2008-01-20,UDINESE,1-0,T,,,-,84098,2008-01-20,IT1,Udinese Calcio,1-0,played,True,90,,0,consistent
+2007-08,2008-01-23,ATALANTA,1-2,T,uscito 83',,1,84019,2008-01-23,IT1,Atalanta BC,1-2,played,True,83,out 83,1,consistent
+2007-08,2008-01-27,Genoa,2-0,T,uscito 88',,-,84104,2008-01-27,IT1,Genoa CFC,2-0,played,True,88,out 88,0,consistent
+2007-08,2008-01-30,REGGINA,1-0,T,,ammonito,-,84057,2008-01-30,IT1,Reggina 1914,1-0,played,True,90,,0,consistent
+2007-08,2008-02-13,Livorno,1-1,T,,ammonito,-,84063,2008-02-13,IT1,US Livorno 1915,1-1,played,True,90,,0,consistent
+2007-08,2008-02-16,PARMA,0-0,T,uscito 46',,-,84136,2008-02-16,IT1,Parma Calcio 1913,0-0,played,True,45,out 46,0,consistent
+2007-08,2008-02-24,Palermo,2-1,T,,,-,84143,2008-02-24,IT1,Palermo FC,2-1,played,True,90,,0,consistent
+2007-08,2008-02-27,CATANIA,1-1,P,entrato 79',ammonito,-,84150,2008-02-27,IT1,Catania FC,1-1,played,False,11,in 79,0,consistent
+2007-08,2008-03-01,Lazio,1-1,T,,ammonito,-,84163,2008-03-01,IT1,SS Lazio,1-1,played,True,90,,0,consistent
+2007-08,2008-03-15,ROMA,1-2,T,,ammonito,-,84186,2008-03-15,IT1,AS Roma,1-2,played,True,90,,0,consistent
+2007-08,2008-03-19,Sampdoria,1-2,T,,,-,84195,2008-03-19,IT1,UC Sampdoria,1-2,played,True,90,,0,consistent
+2007-08,2008-03-22,TORINO,1-0,T,uscito 67',,-,84207,2008-03-22,IT1,Torino FC,1-0,played,True,67,out 67,0,consistent
+2007-08,2008-03-30,Atalanta,1-2,T,,ammonito,-,84216,2008-03-30,IT1,Atalanta BC,1-2,played,True,90,,0,consistent
+2007-08,2008-04-05,Cagliari,3-1,T,uscito 66',,-,84222,2008-04-05,IT1,Cagliari Calcio,3-1,played,True,66,out 66,0,consistent
+2007-08,2008-04-12,JUVENTUS,2-3,T,uscito 83',,-,84232,2008-04-12,IT1,Juventus FC,2-3,played,True,83,out 83,0,consistent
+2007-08,2008-04-20,Reggina,5-1,T,uscito 80',,-,84243,2008-04-20,IT1,Reggina 1914,5-1,played,True,80,out 80,0,consistent
+2007-08,2008-04-27,LIVORNO,4-1,T,uscito 59',,-,84253,2008-04-27,IT1,US Livorno 1915,4-1,played,True,59,out 59,0,consistent
+2007-08,2008-05-04,Inter,2-1,T,uscito 67',,-,84268,2008-05-04,IT1,Inter Milan,2-1,played,True,67,out 67,0,consistent
+2007-08,2008-05-11,NAPOLI,1-3,T,uscito 68',ammonito,-,84274,2008-05-11,IT1,SSC Napoli,1-3,played,True,68,out 68,0,consistent
+2008-09,2008-09-21,Lazio,4-1,T,uscito 79',,-,924785,2008-09-21,IT1,SS Lazio,4-1,played,True,79,out 79,0,consistent
+2008-09,2008-09-24,REGGINA,2-1,T,,,-,925632,2008-09-24,IT1,Reggina 1914,2-1,played,True,90,,0,consistent
+2008-09,2008-09-28,Inter,1-0,T,uscito 88',ammonito,-,926048,2008-09-28,IT1,Inter Milan,1-0,played,True,88,out 88,0,consistent
+2008-09,2008-10-05,CAGLIARI,0-0,T,uscito 80',,-,926360,2008-10-05,IT1,Cagliari Calcio,0-0,played,True,80,out 80,0,consistent
+2008-09,2008-10-26,ATALANTA,1-0,T,uscito 90',ammonito,-,927687,2008-10-26,IT1,Atalanta BC,1-0,played,True,90,out 90,0,consistent
+2008-09,2008-10-29,Siena,2-1,T,,ammonito,-,927701,2008-10-29,IT1,Siena FC,2-1,played,True,90,,0,consistent
+2008-09,2008-11-02,Napoli,1-0,T,,,-,928485,2008-11-02,IT1,SSC Napoli,1-0,played,True,90,,0,consistent
+2008-09,2008-11-09,LECCE,1-1,T,,,-,928659,2008-11-09,IT1,US Lecce,1-1,played,True,90,,0,consistent
+2008-09,2008-11-16,Chievo,1-0,T,,,-,929567,2008-11-16,IT1,Chievo Verona,1-0,played,True,90,,0,consistent
+2008-09,2008-11-23,TORINO,2-2,T,uscito 79',,-,929794,2008-11-23,IT1,Torino FC,2-2,played,True,79,out 79,0,consistent
+2008-09,2008-12-07,Catania,1-0,T,,ammonito,-,931445,2008-12-07,IT1,Catania FC,1-0,played,True,90,,0,consistent
+2008-09,2009-05-10,Juventus,1-1,P,,,,932280,2009-05-10,IT1,Juventus FC,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+2008-09,2009-05-16,UDINESE,1-2,P,,,,932262,2009-05-16,IT1,Udinese Calcio,1-2,in squad,False,,,,CS bench-unused (not an appearance)
+2008-09,2009-05-24,Roma,2-3,P,,,,932249,2009-05-24,IT1,AS Roma,2-3,in squad,False,,,,CS bench-unused (not an appearance)
+2008-09,2009-05-31,FIORENTINA,2-0,P,entrato 81',,-,932227,2009-05-31,IT1,ACF Fiorentina,2-0,played,False,6,in 84,0,sub minute differs
+2009-10,2009-08-22,SIENA,2-1,T,uscito 60',,-,964278,2009-08-22,IT1,Siena FC,2-1,played,True,60,out 60,0,consistent
+2009-10,2009-08-29,Inter,0-4,T,,espulso,-,964287,2009-08-29,IT1,Inter Milan,0-4,played,True,40,,0,consistent
+2009-10,2009-09-20,Bologna,1-0,T,uscito 61',,-,964306,2009-09-20,IT1,Bologna FC 1909,1-0,played,True,62,out 62,0,sub minute differs
+2009-10,2009-09-23,UDINESE,0-1,T,uscito 60',,-,964323,2009-09-23,IT1,Udinese Calcio,0-1,played,True,59,out 59,0,sub minute differs
+2009-10,2009-09-27,Bari,0-0,T,,,-,964329,2009-09-27,IT1,SSC Bari,0-0,played,True,90,,0,consistent
+2009-10,2009-10-04,ATALANTA,1-1,T,uscito 67',ammonito,-,964334,2009-10-04,IT1,Atalanta BC,1-1,played,True,67,out 67,0,consistent
+2009-10,2009-10-31,Parma,2-0,T,uscito 75',ammonito,-,964374,2009-10-31,IT1,Parma Calcio 1913,2-0,played,True,74,out 74,0,sub minute differs
+2009-10,2010-01-06,Genoa,5-2,T,,,-,964444,2010-01-06,IT1,Genoa CFC,5-2,played,True,90,,0,consistent
+2009-10,2010-01-10,JUVENTUS,3-0,T,uscito 65',,-,964456,2010-01-10,IT1,Juventus FC,3-0,played,True,65,out 65,0,consistent
+2009-10,2010-01-17,Siena,4-0,T,,,-,964469,2010-01-17,IT1,Siena FC,4-0,played,True,90,,0,consistent
+2009-10,2010-01-24,INTER,0-2,T,uscito 46',,-,964477,2010-01-24,IT1,Inter Milan,0-2,played,True,45,out 46,0,consistent
+2009-10,2010-01-31,Livorno,1-1,P,,,,964489,2010-01-31,IT1,US Livorno 1915,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+2009-10,2010-02-07,BOLOGNA,0-0,P,,,,964495,2010-02-07,IT1,Bologna FC 1909,0-0,in squad,False,,,,CS bench-unused (not an appearance)
+2009-10,2010-02-12,Udinese,3-2,T,,ammonito,-,964506,2010-02-12,IT1,Udinese Calcio,3-2,played,True,90,,0,consistent
+2009-10,2010-02-21,BARI,2-0,T,uscito 81',,-,964515,2010-02-21,IT1,SSC Bari,2-0,played,True,81,out 81,0,consistent
+2009-10,2010-02-24,FIORENTINA,2-1,T,uscito 76',,-,964435,2010-02-24,IT1,ACF Fiorentina,2-1,played,True,79,out 79,0,sub minute differs
+2009-10,2010-02-28,Atalanta,3-1,P,entrato 66',ammonito,-,964530,2010-02-28,IT1,Atalanta BC,3-1,played,False,24,in 66,0,consistent
+2009-10,2010-03-14,Chievo,1-0,T,uscito 57',,-,964547,2010-03-14,IT1,Chievo Verona,1-0,played,True,61,out 61,0,sub minute differs
+2009-10,2010-03-21,Napoli,1-1,P,,,,964559,2010-03-21,IT1,SSC Napoli,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+2009-10,2010-03-24,PARMA,0-1,T,uscito 74',,-,964572,2010-03-24,IT1,Parma Calcio 1913,0-1,played,True,74,out 74,0,consistent
+2009-10,2010-03-28,Lazio,1-1,P,,,,964578,2010-03-28,IT1,SS Lazio,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+2009-10,2010-04-03,CAGLIARI,3-2,P,entrato 73',,-,964591,2010-04-03,IT1,Cagliari Calcio,3-2,played,False,17,in 73,0,consistent
+2009-10,2010-04-11,Catania,2-2,P,,,,964596,2010-04-11,IT1,Catania FC,2-2,in squad,False,,,,CS bench-unused (not an appearance)
+2009-10,2010-04-18,SAMPDORIA,1-2,T,,,-,964612,2010-04-18,IT1,UC Sampdoria,1-2,played,True,90,,0,consistent
+2009-10,2010-04-24,PALERMO,1-3,T,,ammonito,-,964621,2010-04-24,IT1,Palermo FC,1-3,played,True,90,,0,consistent
+2009-10,2010-05-01,Fiorentina,1-0,P,,,,964624,2010-05-01,IT1,ACF Fiorentina,1-0,in squad,False,,,,CS bench-unused (not an appearance)
+2009-10,2010-05-09,GENOA,0-1,T,uscito 57',ammonito,-,964643,2010-05-09,IT1,Genoa CFC,0-1,played,True,57,out 57,0,consistent
+2009-10,2010-05-15,Juventus,3-0,T,,ammonito,-,964650,2010-05-15,IT1,Juventus FC,3-0,played,True,90,,0,consistent
+2010-11,2010-08-29,Lecce,4-0,P,entrato 71',,-,1047330,2010-08-29,IT1,US Lecce,4-0,played,False,19,in 71,0,consistent
+2010-11,2010-09-11,CESENA,0-2,T,uscito 65',,-,1047337,2010-09-11,IT1,Cesena FC,0-2,played,True,64,out 64,0,sub minute differs
+2010-11,2010-09-18,Catania,1-1,P,entrato 90',,-,1047346,2010-09-18,IT1,Catania FC,1-1,played,False,1,in 90,0,consistent
+2010-11,2010-09-22,LAZIO,1-1,T,uscito 69',ammonito,-,1047360,2010-09-22,IT1,SS Lazio,1-1,played,True,69,out 69,0,consistent
+2010-11,2010-09-25,Genoa,1-0,T,uscito 66',,-,1047371,2010-09-25,IT1,Genoa CFC,1-0,played,True,67,out 67,0,sub minute differs
+2010-11,2010-10-02,PARMA,1-0,T,uscito 77',ammonito,-,1047380,2010-10-02,IT1,Parma Calcio 1913,1-0,played,True,77,out 77,0,consistent
+2010-11,2010-10-16,Chievo,3-1,T,,ammonito,-,1047388,2010-10-16,IT1,Chievo Verona,3-1,played,True,90,,0,consistent
+2010-11,2010-10-25,NAPOLI,2-1,T,uscito 87',,-,1047398,2010-10-25,IT1,SSC Napoli,2-1,played,True,87,out 87,0,consistent
+2010-11,2010-10-30,Juventus,1-2,T,,,-,1047411,2010-10-30,IT1,Juventus FC,1-2,played,True,90,,0,consistent
+2010-11,2010-11-07,BARI,3-2,T,,ammonito,-,1047425,2010-11-07,IT1,SSC Bari,3-2,played,True,90,,0,consistent
+2010-11,2010-11-14,INTER,1-0,T,uscito 46',ammonito,-,1047436,2010-11-14,IT1,Inter Milan,1-0,played,True,45,out 46,0,consistent
+2010-11,2010-11-20,Fiorentina,1-0,T,,,-,1047452,2010-11-20,IT1,ACF Fiorentina,1-0,played,True,90,,0,consistent
+2010-11,2010-11-27,SAMPDORIA,1-1,T,,,-,1047461,2010-11-27,IT1,UC Sampdoria,1-1,played,True,90,,0,consistent
+2010-11,2010-12-04,Brescia,3-0,T,,,-,1047472,2010-12-04,IT1,Brescia Calcio (- 2025),3-0,played,True,90,,0,consistent
+2010-11,2010-12-12,BOLOGNA,3-0,T,uscito 53',,-,1047481,2010-12-12,IT1,Bologna FC 1909,3-0,played,True,53,out 53,0,consistent
+2010-11,2010-12-18,Roma,0-1,T,,,-,1047494,2010-12-18,IT1,AS Roma,0-1,played,True,90,,0,consistent
+2010-11,2011-01-06,CAGLIARI,1-0,T,uscito 58',,-,1047499,2011-01-06,IT1,Cagliari Calcio,1-0,played,True,57,out 57,0,sub minute differs
+2010-11,2011-01-09,Udinese,4-4,T,,,-,1047513,2011-01-09,IT1,Udinese Calcio,4-4,played,True,90,,0,consistent
+2010-11,2011-01-16,LECCE,1-1,T,,ammonito,-,1047516,2011-01-16,IT1,US Lecce,1-1,played,True,90,,0,consistent
+2010-11,2011-02-06,GENOA,1-1,T,,,-,1047561,2011-02-06,IT1,Genoa CFC,1-1,played,True,90,,0,consistent
+2010-11,2011-02-12,Parma,4-0,T,uscito 63',,-,1047573,2011-02-12,IT1,Parma Calcio 1913,4-0,played,True,63,out 63,0,consistent
+2010-11,2011-02-20,CHIEVO,2-1,T,,,-,1047581,2011-02-20,IT1,Chievo Verona,2-1,played,True,90,,0,consistent
+2010-11,2011-02-28,Napoli,3-0,T,,,-,1047595,2011-02-28,IT1,SSC Napoli,3-0,played,True,90,,0,consistent
+2010-11,2011-03-05,JUVENTUS,1-0,T,,ammonito,1,1047604,2011-03-05,IT1,Juventus FC,1-0,played,True,90,,1,consistent
+2010-11,2011-03-13,Bari,1-1,T,uscito 81',,-,1047609,2011-03-13,IT1,SSC Bari,1-1,played,True,81,out 81,0,consistent
+2010-11,2011-03-19,PALERMO,0-1,T,,,-,1047618,2011-03-19,IT1,Palermo FC,0-1,played,True,90,,0,consistent
+2010-11,2011-04-02,Inter,3-0,T,uscito 51',,-,1047627,2011-04-02,IT1,Inter Milan,3-0,played,True,51,out 51,0,consistent
+2010-11,2011-04-10,FIORENTINA,2-1,P,entrato 77',,-,1047640,2011-04-10,IT1,ACF Fiorentina,2-1,played,False,13,in 77,0,consistent
+2010-11,2011-04-16,Sampdoria,3-0,T,,,-,1047654,2011-04-16,IT1,UC Sampdoria,3-0,played,True,90,,0,consistent
+2010-11,2011-05-07,ROMA,0-0,T,uscito 46',,-,1047679,2011-05-07,IT1,AS Roma,0-0,played,True,45,out 46,0,consistent
+2010-11,2011-05-14,Cagliari,4-1,T,uscito 61',,1,1047686,2011-05-14,IT1,Cagliari Calcio,4-1,played,True,61,out 61,1,consistent
+2011-12,2011-09-09,Lazio,2-2,T,uscito 20',,-,1133602,2011-09-09,IT1,SS Lazio,2-2,played,True,20,out 20,0,consistent
+2011-12,2012-03-17,PARMA,2-0,P,entrato 90+1',,-,1137349,2012-03-17,IT1,Parma Calcio 1913,2-0,played,False,1,in 90+1,0,consistent
+2011-12,2012-03-31,CATANIA,1-1,P,,,,1137365,2012-03-31,IT1,Catania FC,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+2011-12,2012-04-07,Fiorentina,1-2,P,,,,1137379,2012-04-07,IT1,ACF Fiorentina,1-2,in squad,False,,,,CS bench-unused (not an appearance)
+2011-12,2012-04-10,CHIEVO,1-0,T,uscito 62',,-,1137385,2012-04-10,IT1,Chievo Verona,1-0,played,True,62,out 62,0,consistent
+2011-12,2012-04-22,Bologna,1-1,P,,,,1137410,2012-04-22,IT1,Bologna FC 1909,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+2011-12,2012-04-25,Genoa,1-0,P,,,,1137397,2012-04-25,IT1,Genoa CFC,1-0,in squad,False,,,,CS bench-unused (not an appearance)
+2011-12,2012-04-29,SIENA,4-1,T,uscito 75',ammonito,-,1137421,2012-04-29,IT1,Siena FC,4-1,played,True,75,out 75,0,consistent
+2011-12,2012-05-02,Atalanta,2-0,P,entrato 77',,-,1137430,2012-05-02,IT1,Atalanta BC,2-0,played,False,13,in 77,0,consistent
+2011-12,2012-05-06,INTER,2-4,P,,,,1137436,2012-05-06,IT1,Inter Milan,2-4,in squad,False,,,,CS bench-unused (not an appearance)
+2011-12,2012-05-13,Novara,2-1,T,,,-,1137450,2012-05-13,IT1,Novara FC,2-1,played,True,90,,0,consistent
