@@ -227,7 +227,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 
     <h3>전체 목록</h3>
     <p class="cnt" id="cnt"></p>
-    <div class="scroll"><table class="stack" id="tb"><thead><tr>
+    <div class="scroll" id="tbw"><table class="stack" id="tb"><thead><tr>
       <th data-k="t">팀</th><th data-k="y">시즌</th><th data-k="l">리그</th><th data-k="rk" class="r">순위</th><th data-k="e" class="r">Elo</th><th data-k="o" class="r">상대 보정 O</th><th data-k="u" class="r">사용 기록</th><th>라벨 설명</th>
     </tr></thead><tbody></tbody></table></div>
     <button class="more" id="more" type="button" hidden>100개 더 보기</button>
@@ -425,6 +425,8 @@ function apply(){syncClr();rangeHint();
     <td data-l="사용 기록" class="r num">${r.u}</td>
     <td data-l="라벨 설명" class="lv">${esc(r.n||'')}</td></tr>`).join(''):'<tr><td colspan="8" class="empty">조건에 맞는 팀-시즌이 없습니다.</td></tr>';
   $('#more').hidden=a.length<=st.lim;
+  if(st.lim===100)$('#tbw').scrollTop=0;
+  fitList();
 }
 function pickTeam(t,ls){
   if(t!==st.team){tip.hidden=true;tipI=-1}st.team=t;const a=byTeam.get(t)||[];
@@ -474,6 +476,12 @@ function drawChart(){
   s.querySelectorAll('text').forEach(t=>s.appendChild(t));
   $('#leg').innerHTML=lgs.map(l=>`<span><i style="background:${col(l)}"></i>${esc(L[l])}</span>`).join('')+(bm.some(v=>v!=null)?'<span><i style="background:none;border-top:2px dashed var(--mute);border-radius:0;height:0;width:16px;vertical-align:3px"></i>그 시즌 리그 전체 평균</span>':'');
 }
+// 전체 목록: 20행이 넘으면 20행 높이로 줄이고 안에서 스크롤
+const LIST_ROWS=20;
+function fitList(){const w=$('#tbw');if(!w)return;const tr=w.querySelectorAll('tbody tr');
+  if(tr.length<=LIST_ROWS){w.style.maxHeight='';w.style.overflowY='';return}
+  const h=tr[LIST_ROWS].getBoundingClientRect().top-w.getBoundingClientRect().top+w.scrollTop;w.style.maxHeight=Math.round(innerWidth<=600?Math.min(h,innerHeight*0.8):h)+'px';w.style.overflowY='auto'}  // 휴대폰처럼 20행이 화면보다 길면 화면 높이의 80%까지
+document.fonts&&document.fonts.ready.then(()=>fitList());let fitT=0;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fitList,120)});
 // 리그 비교(최대 5개)
 const CMAX=5,CCOL=['#2a78d6','#d9822b','#1baf7a','#d4467e','#8a63d2'];
 let CL=[],CS=[],cI=null,CG=null;
