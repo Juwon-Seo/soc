@@ -150,6 +150,24 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 .fig .bl{fill:none;stroke:var(--mute);stroke-width:1.5;stroke-dasharray:5 4}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .q{grid-column:1/-1}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 10px}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px;font-weight:600}.stack td.lv{max-width:none;text-align:right}.fig{min-height:260px}}
+.cmp{margin-top:34px}
+.cmp .card{gap:0}
+.cmpbar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:6px 0 4px}
+.cmpbar .sel{flex:1 1 280px;max-width:420px}
+.cmpchips{display:flex;flex-wrap:wrap;gap:6px}
+.cmpchip{display:inline-flex;align-items:center;gap:6px;padding:4px 6px 4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:14px;font-weight:600}
+.cmpchip i{width:11px;height:11px;border-radius:50%;flex:none}
+.cmpchip button{border:none;background:none;padding:0 4px;font-size:17px;line-height:1;color:var(--mute)}
+.cmpchip button:hover{color:var(--brand)}
+.cmpfig{flex:none;height:min(440px,62vw);min-height:300px}
+.cmpfig .cl{fill:none;stroke-width:2.4}
+.cmpfig circle.hol{stroke-width:1.8}
+.cmpfig .vx{stroke:var(--mute);stroke-width:1;stroke-dasharray:3 3}
+#ctip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.5;padding:7px 10px;border-radius:7px;width:max-content;max-width:min(280px,calc(100% - 8px));z-index:4}
+#ctip b{font-family:"Barlow Condensed",sans-serif;font-size:17px}
+#ctip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+#ctip .tl{display:block;font-weight:600}
+.cmpempty{padding:40px 0;text-align:center;color:var(--mute)}
 </style>
 
 <header class="band"><div class="wrap hd">
@@ -208,6 +226,15 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
     </tr></thead><tbody></tbody></table></div>
     <button class="more" id="more" type="button" hidden>100개 더 보기</button>
     <p class="note">리그 전체 평균 Elo는 그 리그·시즌 모든 팀(상대로 나오지 않은 팀 포함)의 평균으로, 계산기와 같은 식(기준 평균 + 흩어짐 × 순위 곡선 평균, 승점 표가 있는 시즌도 평균은 같음)으로 구했습니다. 순위 자료가 없는 하부 리그 일부는 계산하지 않습니다. Elo는 리그·시즌 수준(UEFA 계수·Opta 수준 등으로 맞춘 기준 평균)에 그 시즌 성적(승점·득실 표가 있으면 승점, 없으면 순위 곡선)을 더한 추정값입니다. 상대 보정 O = e<sup>0.0015×(Elo−1500)</sup>, 0.3~3.0 사이로 자름. 같은 팀-시즌은 모든 선수 기록에서 같은 값을 씁니다. 순위가 0인 행은 라벨에 순위가 없는 경우입니다.</p>
+    <section class="cmp" aria-labelledby="cmpt"><div class="card">
+      <h2 id="cmpt">리그 시즌별 평균 Elo 비교</h2>
+      <div class="sub">리그를 최대 5개까지 골라 시즌별 리그 전체 평균 Elo를 한 그래프에 겹쳐 봅니다. 춘추제(달력 연도) 시즌은 그 해, 추춘제 시즌은 두 해 사이에 놓입니다.</div>
+      <div class="cmpbar"><span class="sel"><select id="cmpsel" aria-label="비교할 리그 추가"></select></span><span class="cnt" id="cmpn" style="margin:0"></span></div>
+      <div class="cmpchips" id="cmpc"></div>
+      <div class="fig cmpfig" id="cfig"><svg id="cch" role="img" aria-label="리그별 시즌 평균 Elo 비교 그래프"></svg><div id="ctip" hidden></div></div>
+      <div class="leg" id="cleg"></div>
+      <div class="tap">점을 누르면 그 시즌 값이 보입니다. 빈 곳을 누르면 닫힙니다.</div>
+    </div></section>
   </div>
 </div></main>
 
@@ -441,6 +468,65 @@ function drawChart(){
   s.querySelectorAll('text').forEach(t=>s.appendChild(t));
   $('#leg').innerHTML=lgs.map(l=>`<span><i style="background:${col(l)}"></i>${esc(L[l])}</span>`).join('')+(bm.some(v=>v!=null)?'<span><i style="background:none;border-top:2px dashed var(--mute);border-radius:0;height:0;width:16px;vertical-align:3px"></i>그 시즌 리그 전체 평균</span>':'');
 }
+// 리그 비교(최대 5개)
+const CMAX=5,CCOL=['#2a78d6','#d9822b','#1baf7a','#d4467e','#8a63d2'];
+let CL=[],CS=[],cI=-1;
+function cmpSeries(l){return [...byLS.keys()].filter(k=>+k.split('|')[0]===l).map(k=>{const s=k.slice(k.indexOf('|')+1),b=BASE[k],a=byLS.get(k);return {s,y:yr(s),v:b?b[0]:avg(a),full:!!b,n:b?b[2]:a.length}}).sort((x,y)=>x.y-y.y)}
+function cmpSave(){try{localStorage.setItem('eloCmp',JSON.stringify(CL.map(l=>L[l])))}catch(e){}}
+function cmpSync(){
+  const sel=$('#cmpsel');
+  sel.querySelectorAll('option[value]').forEach(o=>{if(o.value!=='')o.disabled=CL.includes(+o.value)});
+  sel.disabled=CL.length>=CMAX;sel.value='';
+  sel.options[0].text=CL.length>=CMAX?`최대 ${CMAX}개까지 — 빼고 다시 고르세요`:'＋ 비교할 리그 추가…';
+  $('#cmpn').textContent=`${CL.length}/${CMAX}`;
+  $('#cmpc').innerHTML=CL.map((l,i)=>`<span class="cmpchip"><i style="background:${CCOL[i]}"></i>${esc(L[l])}<button type="button" data-rm="${l}" aria-label="${esc(L[l])} 빼기">×</button></span>`).join('');
+  CS=CL.map(cmpSeries);cI=-1;$('#ctip').hidden=true;cmpSave();drawCmp();
+}
+function drawCmp(){
+  const s=$('#cch'),box=$('#cfig'),W=box.clientWidth,H=box.clientHeight;
+  if(!W)return;
+  const pts=CS.flat();
+  if(!pts.length){s.innerHTML='';$('#cleg').innerHTML='';box.querySelector('.cmpempty')||box.insertAdjacentHTML('beforeend','<div class="cmpempty">비교할 리그를 골라 주세요.</div>');return}
+  box.querySelector('.cmpempty')?.remove();
+  const m={l:44,r:16,t:16,b:30},vs=pts.map(o=>o.v);
+  let y0=Math.floor((Math.min(...vs)-30)/100)*100,y1=Math.ceil((Math.max(...vs)+30)/100)*100;
+  let x0=Math.floor(Math.min(...pts.map(o=>o.y))),x1=Math.ceil(Math.max(...pts.map(o=>o.y)));if(x1-x0<2){x0-=1;x1+=1}
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+  const ys=[];const step=(y1-y0)>600?200:100;for(let v=y0;v<=y1;v+=step)ys.push(v);
+  const span=x1-x0,xs=[];const xstep=span>30?10:span>12?5:span>5?2:1;for(let v=Math.ceil(x0/xstep)*xstep;v<=x1;v+=xstep)xs.push(v);
+  const pw=(W-m.l-m.r)/(x1-x0),r=Math.max(2.4,Math.min(4.4,pw*0.4));
+  let h=`<g class="ax">${ys.map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${m.l-6}" y="${Y(v)+5}" text-anchor="end">${v}</text>`).join('')}${xs.map(v=>`<text x="${X(v)}" y="${H-8}" text-anchor="middle">${v}</text>`).join('')}</g>`;
+  if(y0<=1500&&y1>=1500)h+=`<line class="o1" x1="${m.l}" x2="${W-m.r}" y1="${Y(1500)}" y2="${Y(1500)}"/><text x="${W-m.r}" y="${Y(1500)-6}" text-anchor="end">O=1.00 (Elo 1500)</text>`;
+  CS.forEach((a,j)=>{const seg=[];let cur=[];a.forEach(o=>{if(!o.full||(cur.length&&o.y-cur[cur.length-1].y>1.01)){if(cur.length)seg.push(cur);cur=[]}if(o.full)cur.push(o)});if(cur.length)seg.push(cur);
+    h+=seg.map(g=>g.length>1?`<polyline class="cl" stroke="${CCOL[j]}" points="${g.map(o=>X(o.y)+','+Y(o.v)).join(' ')}"/>`:'').join('')});
+  CS.forEach((a,j)=>{h+=a.map((o,i)=>`<circle data-j="${j}" data-i="${i}" cx="${X(o.y)}" cy="${Y(o.v)}" r="${r}" ${o.full?`fill="${CCOL[j]}"`:`class="hol" fill="var(--panel)" stroke="${CCOL[j]}"`}/>`).join('')});
+  s.innerHTML=h;s.querySelectorAll('text').forEach(t=>s.appendChild(t));
+  $('#cleg').innerHTML=CL.map((l,j)=>`<span><i style="background:${CCOL[j]}"></i>${esc(L[l])} (${CS[j].length}시즌)</span>`).join('')+(pts.some(o=>!o.full)?'<span><i style="background:var(--panel);border:1.8px solid var(--mute)"></i>리그 전체 평균 없음: 상대로 나온 팀 평균</span>':'');
+  if(cI>=0)requestAnimationFrame(()=>cmpTip(cI));
+}
+function cmpTip(key){const [j,i]=String(key).split(':').map(Number),o=CS[j]&&CS[j][i],t=$('#ctip'),f=$('#cfig');if(!o){t.hidden=true;cI=-1;return}cI=key;
+  const same=CS.map((a,k)=>k===j?null:a.find(p=>Math.abs(p.y-o.y)<0.3)).map((p,k)=>p?`<br><i style="background:${CCOL[k]}"></i>${esc(L[CL[k]])} ${esc(p.s)} <b>${p.v}</b>${p.full?'':' (상대 팀 평균)'}`:'').join('');
+  t.innerHTML=`<span class="tl"><i style="background:${CCOL[j]}"></i>${esc(L[CL[j]])} · ${esc(o.s)}</span>${o.full?`리그 전체 평균 <b>${o.v}</b> (${o.n}팀) · O ${Ov(o.v).toFixed(2)}`:`전체 평균 없음 · 상대 ${o.n}팀 평균 <b>${o.v}</b>`}${same}`;
+  t.hidden=false;const c=f.querySelector(`circle[data-j="${j}"][data-i="${i}"]`);if(!c)return;
+  const b=f.getBoundingClientRect(),cb=c.getBoundingClientRect(),cx=cb.left+cb.width/2-b.left,cy=cb.top+cb.height/2-b.top,w=t.offsetWidth,hh=t.offsetHeight;
+  let x=Math.max(4,Math.min(b.width-w-4,cx-w/2)),y=cy-hh-12;if(y<0)y=cy+14;t.style.left=x+'px';t.style.top=y+'px'}
+function cmpNear(e,lim){let best=null,bd=lim;$('#cfig').querySelectorAll('circle').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;best=c}});return best}
+function cmpInit(){
+  const sel=$('#cmpsel');
+  sel.innerHTML='<option value="">＋ 비교할 리그 추가…</option>'+[...$('#lg').children].filter(o=>o.value!=='-1').map(o=>o.outerHTML).join('');
+  sel.querySelectorAll('option').forEach(o=>{if(o.value!=='')o.text=o.text.replace(/ \(\d+\)$/,'')});
+  let saved=null;try{saved=JSON.parse(localStorage.getItem('eloCmp')||'null')}catch(e){}
+  const want=Array.isArray(saved)?saved:['잉글랜드 1부 (프리미어리그)','스페인 1부 (라리가)','한국 1부 (K리그1)'];
+  CL=want.map(n=>L.indexOf(n)).filter(i=>i>=0).slice(0,CMAX);
+  sel.addEventListener('change',()=>{const v=sel.value;if(v===''||CL.length>=CMAX)return;const l=+v;if(!CL.includes(l))CL.push(l);cmpSync()});
+  $('#cmpc').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;CL=CL.filter(l=>l!==+b.dataset.rm);cmpSync()});
+  const cf=$('#cfig');
+  cf.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=cmpNear(e,14);if(!c){$('#ctip').hidden=true;cI=-1;return}const k=c.dataset.j+':'+c.dataset.i;if(k!==cI)cmpTip(k)});
+  cf.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){$('#ctip').hidden=true;cI=-1}});
+  cf.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;const c=cmpNear(e,24);if(!c){$('#ctip').hidden=true;cI=-1;return}cmpTip(c.dataset.j+':'+c.dataset.i)});
+  if(window.ResizeObserver)new ResizeObserver(()=>drawCmp()).observe(cf);
+  cmpSync();
+}
 // events
 const fig=$('#fig'),tip=$('#tip');
 function nearPt(e,lim){let best=null,bd=lim;fig.querySelectorAll('circle').forEach(c=>{const b=c.getBoundingClientRect(),d=Math.hypot(b.left+b.width/2-e.clientX,b.top+b.height/2-e.clientY);if(d<bd){bd=d;best=c}});return best}
@@ -516,6 +602,6 @@ $('#q').onkeydown=e=>{if(sug.hidden)return;if(e.key==='ArrowDown'||e.key==='Arro
 sug.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();choose(sl[+li.dataset.i])}});
 $('#q').onblur=()=>setTimeout(sugHide,120);
 function choose(t){st.q=t;$('#q').value=t;sugHide();pickTeam(t);st.lim=100;apply()}
-load().then(init).catch(err=>{$('#load').textContent='자료를 불러오지 못했습니다: '+err.message});
+load().then(d=>{init(d);cmpInit()}).catch(err=>{$('#load').textContent='자료를 불러오지 못했습니다: '+err.message});
 }
 </script>
