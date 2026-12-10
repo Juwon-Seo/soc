@@ -16,8 +16,8 @@ man("Real Zaragoza", "1988-89", "라리가 1988-89 5위")                       
 man("Athletic Bilbao", "1988-89", "라리가 1988-89 7위")                               # RSSSF spanhist7989 (Copa del Rey R16, not in TM)
 man("Cádiz CF", "1988-89", "라리가 1988-89 15위")                                     # RSSSF spanhist7989 (Copa del Rey QF, not in TM)
 man("Rayo Vallecano", "1989-90", "라리가 1989-90 20위")                               # copied from other players' ranks.txt (ES1|1989-90|20|20|AD Rayo Vallecano)
-man("Real Zaragoza", "1989-90", "라리가 1989-90 8위")                                 # copied from other players' ranks.txt
-man("CA Osasuna", "1989-90", "라리가 1989-90 9위")                                    # copied from other players' ranks.txt
+man("Real Zaragoza", "1989-90", "라리가 1989-90 9위/20팀")                               # copied from other players' ranks.txt
+man("CA Osasuna", "1989-90", "라리가 1989-90 8위/20팀")                                  # copied from other players' ranks.txt
 man("Real Valladolid CF", "1989-90", "라리가 1989-90 16위")                           # copied from other players' ranks.txt (Real Valladolid Deportivo)
 man("RCD Mallorca", "1989-90", "라리가 1989-90 10위")                                 # copied from other players' ranks.txt
 man("Cádiz CF", "1989-90", "라리가 1989-90 15위")                                     # copied from other players' ranks.txt
