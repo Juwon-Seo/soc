@@ -166,7 +166,11 @@ YPAT = re.compile(r'(\d{4})(?:-(\d{2}))?[^\d(]*?(\d+)위(?:/(\d+)팀)?')
 def label_year(lv, cal):
     m = re.search(r'(\d{4})(?:-(\d{2}))?', lv)
     if not m: return None
-    y = int(m.group(1)); return y + 1 if m.group(2) else y
+    y = int(m.group(1))
+    if m.group(2): return y + 1
+    # v1.372: 가을~봄 시즌 나라(멕시코 등)의 '아페르투라 YYYY'는 YYYY-(YYYY+1) 시즌의 전반기 → 시즌 끝 해 YYYY+1
+    if not cal and re.search(r'아페르투라|Apertura', lv.split(' (')[0]): return y + 1
+    return y
 def date_year(d, cal):
     y, mo = int(d[:4]), int(d[5:7])
     return y if cal else (y + 1 if mo >= 8 else y)
@@ -183,6 +187,7 @@ for f, (t, m, E) in data.items():
         if _LP.covered(lv, r[1]): continue
         mm = YPAT.search(lv)
         if not mm: continue
+        if LG[cc][3] and re.search(r'\d{4}-\d{2}', lv): continue   # v1.372: 달력 연도 나라의 두 해 걸친 시즌 라벨은 두 해 평균이라 해별 평균 추정에서 뺌
         y = label_year(lv, LG[cc][3]); rk = int(mm.group(3)); n = int(mm.group(4)) if mm.group(4) else LG[cc][4]
         if y and rk <= n: PTS[(cc, y)][r[1]] = (rk, n, r[2])
 SD, MEAN = {}, {}

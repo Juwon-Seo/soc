@@ -125,6 +125,9 @@ def anchor(key, tier, y=None):
     if up is None: return None
     return up - (GAP2 if tier == 2 else STEPL)
 def base(key, tier, y, cal=False):
+    if cal == 'span':
+        a, b = base(key, tier, y - 1, True), base(key, tier, y, True)
+        return None if a is None or b is None else (a + b) / 2
     if tier == 1: return T1(key, y, cal)
     if tier == 2 and key in BIG: return S2['target2'](BIG[key], y)
     if tier == 2 and key in SX_KEY: return SX['target2'](SX_KEY[key], y)
@@ -188,7 +191,9 @@ def parse(lv, d):
         if not mm: return None
         y = W['label_year'](lv, W['LG'][cc][3])
         if not y: return None
-        return cc, 1, y, False, int(mm.group(3)), int(mm.group(4)) if mm.group(4) else W['LG'][cc][4]
+        # v1.372: 달력 연도 나라(아르헨티나 등)의 'YYYY-YY' 라벨은 두 해에 걸친 시즌 → 두 해 기준 평균의 평균
+        span = 'span' if W['LG'][cc][3] and re.search(r'\d{4}-\d{2}', lv) else False
+        return cc, 1, y, span, int(mm.group(3)), int(mm.group(4)) if mm.group(4) else W['LG'][cc][4]
     return None
 
 # v1.361: '순위 없음' 행 = 그 나라·단계·시즌 기준점(리그 평균). 리그 피라미드 밖 2군·유소년 팀은 손으로 넣은 값을 둠.

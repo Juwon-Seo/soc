@@ -297,6 +297,8 @@ function init(d){
   $('#load').hidden=true;$('#app').hidden=false;
   apply();new ResizeObserver(drawChart).observe($('#fig'));new ResizeObserver(drawOv).observe($('#ofig'));
 }
+// 같은 해(단계가 나뉜 리그의 아페르투라·클라우수라 등)는 점 하나로 묶음: 값은 평균, 표시는 시즌을 ·로 이음
+function mergeY(a){const g=new Map();for(const o of a){const k=o.y;if(!g.has(k))g.set(k,[]);g.get(k).push(o)}return [...g.values()].map(v=>{if(v.length===1)return v[0];const o=Object.assign({},v[0]);o.lab=v.map(x=>x.s).join('·');const mean=(f)=>{const z=v.map(f).filter(x=>x!=null);return z.length?Math.round(z.reduce((p,q)=>p+q,0)/z.length):null};if('m' in o){o.m=mean(x=>x.m);o.am=mean(x=>x.am);o.lo=Math.min(...v.map(x=>x.lo));o.hi=Math.max(...v.map(x=>x.hi));o.c=v.reduce((p,x)=>p+x.c,0);o.n=Math.max(...v.map(x=>x.n||0));o.top=v.map(x=>x.top).reduce((p,q)=>q.e>p.e?q:p)}if('v' in o){const fu=v.filter(x=>x.full);o.full=fu.length>0;o.v=mean(x=>(o.full&&!x.full)?null:x.v);o.n=Math.max(...v.map(x=>x.n||0))}return o}).sort((x,y)=>x.y-y.y)}
 function lgMean(k){const b=BASE[k];if(b)return {v:b[0],sd:b[1],n:b[2],full:true};const a=byLS.get(k)||[];return a.length?{v:Math.round(a.reduce((s,r)=>s+r.e,0)/a.length),full:false}:null}
 function showPick(){
   const k=pickKey(),a=k?byLS.get(k):null,box=$('#pick');
@@ -316,7 +318,7 @@ function selLS(l,s){st.lg=l;$('#lg').value=String(l);st.ss=wOf(s);st.ls=l+'|'+s;
 function showOv(){
   const box=$('#ov');otI=-1;$('#otip').hidden=true;
   if(st.lg>=0&&!st.ss){
-    OV=[...byLS.keys()].filter(k=>+k.split('|')[0]===st.lg).map(k=>{const s=k.slice(k.indexOf('|')+1),a=byLS.get(k),b=BASE[k];return {s,y:yr(s),m:b?b[0]:null,n:b?b[2]:0,am:avg(a),lo:a[a.length-1].e,hi:a[0].e,c:a.length,top:a[0]}}).sort((x,y)=>x.y-y.y);
+    OV=[...byLS.keys()].filter(k=>+k.split('|')[0]===st.lg).map(k=>{const s=k.slice(k.indexOf('|')+1),a=byLS.get(k),b=BASE[k];return {s,y:yr(s),m:b?b[0]:null,n:b?b[2]:0,am:avg(a),lo:a[a.length-1].e,hi:a[0].e,c:a.length,top:a[0]}}).sort((x,y)=>x.y-y.y);OV=mergeY(OV);
     if(!OV.length){box.hidden=true;return}
     box.hidden=false;$('#ofig').hidden=false;$('#ovl').hidden=true;$('#otap').style.removeProperty('display');
     $('#ovt').textContent=`${L[st.lg]} 시즌별 평균 Elo`;
@@ -363,7 +365,7 @@ function drawOv(){
   if(otI>=0)requestAnimationFrame(()=>ovTip(otI));
 }
 function ovTip(i){const o=OV[i],t=$('#otip'),f=$('#ofig');if(!o){t.hidden=true;otI=-1;return}otI=i;
-  t.innerHTML=`<span class="tl">${esc(o.s)} · ${esc(L[st.lg])}</span>`+(o.m!=null?`리그 전체 평균 <b>${o.m}</b> (${o.n}팀) · O ${Ov(o.m).toFixed(2)}<br>`:`전체 평균 없음 · 상대 팀 평균 <b>${o.am}</b><br>`)+`상대로 나온 ${o.c}팀 ${o.lo}~${o.hi}<br>최고 ${esc(o.top.t)} ${o.top.e}`;
+  t.innerHTML=`<span class="tl">${esc(o.lab||o.s)} · ${esc(L[st.lg])}</span>`+(o.m!=null?`리그 전체 평균 <b>${o.m}</b> (${o.n}팀) · O ${Ov(o.m).toFixed(2)}<br>`:`전체 평균 없음 · 상대 팀 평균 <b>${o.am}</b><br>`)+`상대로 나온 ${o.c}팀 ${o.lo}~${o.hi}<br>최고 ${esc(o.top.t)} ${o.top.e}`;
   t.hidden=false;const c=f.querySelector(`circle[data-i="${i}"]`);if(!c)return;
   const b=f.getBoundingClientRect(),cb=c.getBoundingClientRect(),cx=cb.left+cb.width/2-b.left,cy=cb.top+cb.height/2-b.top,w=t.offsetWidth,h=t.offsetHeight;
   let x=Math.max(4,Math.min(b.width-w-4,cx-w/2)),y=cy-h-12;if(y<0)y=cy+14;t.style.left=x+'px';t.style.top=y+'px'}
@@ -492,7 +494,7 @@ let o1T=0;const o1Q=()=>{cancelAnimationFrame(o1T);o1T=requestAnimationFrame(o1L
 // 리그 비교(최대 5개)
 const CMAX=5,CCOL=['#2a78d6','#d9822b','#1baf7a','#d4467e','#8a63d2'];
 let CL=[],CS=[],cI=null,CG=null;
-function cmpSeries(l){return [...byLS.keys()].filter(k=>+k.split('|')[0]===l).map(k=>{const s=k.slice(k.indexOf('|')+1),b=BASE[k],a=byLS.get(k);return {s,y:yr(s),v:b?b[0]:avg(a),full:!!b,n:b?b[2]:a.length}}).sort((x,y)=>x.y-y.y)}
+function cmpSeries(l){return mergeY([...byLS.keys()].filter(k=>+k.split('|')[0]===l).map(k=>{const s=k.slice(k.indexOf('|')+1),b=BASE[k],a=byLS.get(k);return {s,y:yr(s),v:b?b[0]:avg(a),full:!!b,n:b?b[2]:a.length}}))}
 function cmpSave(){try{localStorage.setItem('eloCmp',JSON.stringify(CL.map(l=>L[l])))}catch(e){}}
 function cmpSync(){
   document.querySelectorAll('#cmpl .lgo').forEach(b=>{const on=CL.includes(+b.dataset.v);b.disabled=on;b.setAttribute('aria-selected',on)});
@@ -532,7 +534,7 @@ function cmpTip(xv){const t=$('#ctip'),f=$('#cfig'),sv=$('#cch');if(!CG||xv===nu
   const hit=CS.map(a=>{let best=null,bd=0.51;a.forEach((p,i)=>{const d=Math.abs(p.y-xv);if(d<bd){bd=d;best=i}});return best});
   const seas=[...new Set(hit.map((i,j)=>i===null?null:CS[j][i].s).filter(Boolean))];
   t.innerHTML=`<span class="tl">${esc(seas.join(' · '))} 시즌</span>`+CL.map((l,j)=>j).sort((p,q)=>(hit[q]===null?-1e9:CS[q][hit[q]].v)-(hit[p]===null?-1e9:CS[p][hit[p]].v)).map(j=>{const l=CL[j],i=hit[j];if(i===null)return `<span class="r"><i style="background:${CCOL[j]}"></i>${esc(L[l])} <small>자료 없음</small></span>`;const o=CS[j][i];
-    return `<span class="r"><i style="background:${CCOL[j]}"></i>${esc(L[l])}${seas.length>1?` <small>${esc(o.s)}</small>`:''} <b>${o.v}</b> ${o.full?`<small>O ${Ov(o.v).toFixed(2)} · ${o.n}팀</small>`:`<small>상대 ${o.n}팀 평균</small>`}</span>`}).join('');
+    return `<span class="r"><i style="background:${CCOL[j]}"></i>${esc(L[l])}${seas.length>1||o.lab?` <small>${esc(o.lab||o.s)}</small>`:''} <b>${o.v}</b> ${o.full?`<small>O ${Ov(o.v).toFixed(2)} · ${o.n}팀</small>`:`<small>상대 ${o.n}팀 평균</small>`}</span>`}).join('');
   const ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('class','cvl');ln.setAttribute('x1',lx);ln.setAttribute('x2',lx);ln.setAttribute('y1',m.t);ln.setAttribute('y2',H-m.b);sv.insertBefore(ln,sv.querySelector('circle'));
   hit.forEach((i,j)=>{if(i===null)return;const c=sv.querySelector(`circle[data-j="${j}"][data-i="${i}"]`);if(c){c.dataset.r=c.getAttribute('r');c.setAttribute('r',+c.dataset.r+1.6);c.classList.add('on')}});
   const fw=f.clientWidth,gap=10,roomR=fw-lx-gap-4,roomL=lx-gap-4,right=roomR>=roomL;
