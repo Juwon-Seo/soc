@@ -157,7 +157,7 @@ def norm(n):
 
 # 골 시각: Transfermarkt 그대로(이탈리아어 위키백과 시즌 경기 상자와 33골 모두 같음; RSSSF 1분 차이 2개는 judgments.md 3절)
 EV_MIN_FIX = {}
-G_DROP = {}   # TM 골 중 빼는 것 없음(2002.1.26 볼로냐전 7분 골은 judgments.md 3절에서 칸나바로 골로 판정; 본인 자책골 3개는 처음부터 골 아님)
+G_DROP = {"1133318|7": "2002.1.26 볼로냐전 7분 — 네르보 자책골(l'Unità 2002.1.27 경기 기사, 사용자 결정으로 뺌)"}   # 본인 자책골 3개는 처음부터 골 아님
 
 ESPN_A = {(r["tm_gameId"], r["tm_minute"]) for r in rd("espn_cannavaro_check.csv") if r["role"] == "assist" and r["result"].startswith("ESPN assister = Cannavaro")}
 A_CHECK = {     # 판정한 Transfermarkt 도움(judgments.md 4절)

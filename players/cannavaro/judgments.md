@@ -69,3 +69,6 @@
 2. 알아흘리 위키 2골: 경기 단위 출처 없어 제외.
 3. UAE 컵 대회 출전 여부 미확인(TM 행 없음).
 4. 도움 2개(1999.12.5·2001.2.8)는 TM 단독(선례대로 유지).
+
+## v1.370 후속(사용자 결정)
+- 2002.1.26 볼로냐전 7분 골은 **네르보 자책골로 판정해 뺌**(사용자: 자책골이 맞으면 빼기). 추가 근거: l'Unità 2002.1.27 18면 경기 기사 "il Parma passa in vantaggio al 7', con un'autorete di Nervo che devia un bel colpo di testa di Cannavaro", 파르마 영상 기록 팬 사이트(6' aut. Nervo), it.wiki 칸나바로 경력표(2001-02 리그 0골). 반대: it.wiki 볼로냐 시즌 경기 상자(Cannavaro 7'), RSSSF 세리에A 시즌 표(2001-02 1골, 경기 미상). 레가·Panini 원문은 확인 못 함. 결과 694경기 17골 5도움, 파르마 290·5·2.
