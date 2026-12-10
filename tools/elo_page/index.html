@@ -531,7 +531,7 @@ function cmpTip(xv){const t=$('#ctip'),f=$('#cfig'),sv=$('#cch');if(!CG||xv===nu
   cmpHide();cI=xv;const {X,m,H}=CG,lx=X(xv);
   const hit=CS.map(a=>{let best=null,bd=0.51;a.forEach((p,i)=>{const d=Math.abs(p.y-xv);if(d<bd){bd=d;best=i}});return best});
   const seas=[...new Set(hit.map((i,j)=>i===null?null:CS[j][i].s).filter(Boolean))];
-  t.innerHTML=`<span class="tl">${esc(seas.join(' · '))} 시즌</span>`+CL.map((l,j)=>{const i=hit[j];if(i===null)return `<span class="r"><i style="background:${CCOL[j]}"></i>${esc(L[l])} <small>자료 없음</small></span>`;const o=CS[j][i];
+  t.innerHTML=`<span class="tl">${esc(seas.join(' · '))} 시즌</span>`+CL.map((l,j)=>j).sort((p,q)=>(hit[q]===null?-1e9:CS[q][hit[q]].v)-(hit[p]===null?-1e9:CS[p][hit[p]].v)).map(j=>{const l=CL[j],i=hit[j];if(i===null)return `<span class="r"><i style="background:${CCOL[j]}"></i>${esc(L[l])} <small>자료 없음</small></span>`;const o=CS[j][i];
     return `<span class="r"><i style="background:${CCOL[j]}"></i>${esc(L[l])}${seas.length>1?` <small>${esc(o.s)}</small>`:''} <b>${o.v}</b> ${o.full?`<small>O ${Ov(o.v).toFixed(2)} · ${o.n}팀</small>`:`<small>상대 ${o.n}팀 평균</small>`}</span>`}).join('');
   const ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('class','cvl');ln.setAttribute('x1',lx);ln.setAttribute('x2',lx);ln.setAttribute('y1',m.t);ln.setAttribute('y2',H-m.b);sv.insertBefore(ln,sv.querySelector('circle'));
   hit.forEach((i,j)=>{if(i===null)return;const c=sv.querySelector(`circle[data-j="${j}"][data-i="${i}"]`);if(c){c.dataset.r=c.getAttribute('r');c.setAttribute('r',+c.dataset.r+1.6);c.classList.add('on')}});
