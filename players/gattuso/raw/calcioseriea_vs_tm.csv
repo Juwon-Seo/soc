@@ -1,10 +1,10 @@
 cs_season,cs_date,cs_opponent,cs_result,cs_tit_panc,cs_in_out,cs_cards,cs_goals,tm_gameId,tm_date,tm_comp,tm_opponent,tm_score_club_opp,tm_participation,tm_isStarting,tm_minutes,tm_subs,tm_goals,flag
-1995-96,1996-03-10,PALERMO,1-0,P,entrato 90',,-,2583712,1996-03-09,IT2,Palermo FC,1-0,played,False,1,in 90,0,date differs
-1995-96,1996-05-05,PESCARA,2-2,P,,,,2611300,1996-05-04,IT2,Delfino Pescara 1936,2-2,in squad,False,,,,date differs
-1995-96,1996-05-19,AVELLINO,1-1,P,,,,2612562,1996-05-18,IT2,US Avellino 1912,1-1,in squad,False,,,,date differs
-1995-96,1996-05-26,Venezia,1-0,P,entrato 65',,-,2613357,1996-05-25,IT2,Venezia FC,1-0,played,False,25,in 65,0,date differs
-1995-96,1996-06-02,BRESCIA,1-1,P,,,,2613424,1996-06-01,IT2,Brescia Calcio (- 2025),1-1,in squad,False,,,,date differs
-1995-96,1996-06-09,Verona,3-2,P,,,,2614461,1996-06-08,IT2,Hellas Verona,3-2,in squad,False,,,,date differs
+1995-96,1996-03-10,PALERMO,1-0,P,entrato 90',,-,2583712,1996-03-10,IT2,Palermo FC,1-0,played,False,1,in 90,0,consistent
+1995-96,1996-05-05,PESCARA,2-2,P,,,,2611300,1996-05-05,IT2,Delfino Pescara 1936,2-2,in squad,False,,,,CS bench-unused (not an appearance)
+1995-96,1996-05-19,AVELLINO,1-1,P,,,,2612562,1996-05-19,IT2,US Avellino 1912,1-1,in squad,False,,,,CS bench-unused (not an appearance)
+1995-96,1996-05-26,Venezia,1-0,P,entrato 65',,-,2613357,1996-05-26,IT2,Venezia FC,1-0,played,False,25,in 65,0,consistent
+1995-96,1996-06-02,BRESCIA,1-1,P,,,,2613424,1996-06-02,IT2,Brescia Calcio (- 2025),1-1,in squad,False,,,,CS bench-unused (not an appearance)
+1995-96,1996-06-09,Verona,3-2,P,,,,2614461,1996-06-09,IT2,Hellas Verona,3-2,in squad,False,,,,CS bench-unused (not an appearance)
 1996-97,1996-09-08,Sampdoria,1-0,P,,,,2214831,1996-09-08,IT1,UC Sampdoria,1-0,in squad,False,,,,CS bench-unused (not an appearance)
 1996-97,1996-09-15,INTER,0-1,P,,,,2214842,1996-09-15,IT1,Inter Milan,0-1,in squad,False,,,,CS bench-unused (not an appearance)
 1996-97,1996-09-29,MILAN,0-3,P,,,,2214854,1996-09-29,IT1,AC Milan,0-3,in squad,False,,,,CS bench-unused (not an appearance)
@@ -104,8 +104,8 @@ cs_season,cs_date,cs_opponent,cs_result,cs_tit_panc,cs_in_out,cs_cards,cs_goals,
 2000-01,2001-04-29,Verona,1-0,T,,ammonito,-,2217506,2001-04-29,IT1,Hellas Verona,1-0,played,True,90,,0,consistent
 2000-01,2001-05-06,PERUGIA,1-2,T,,,-,2217517,2001-05-06,IT1,AC Perugia Calcio,1-2,played,True,90,,0,consistent
 2000-01,2001-05-11,INTER,6-0,T,,ammonito,-,2217522,2001-05-11,IT1,Inter Milan,6-0,played,True,90,,0,consistent
-2000-01,2001-05-17,Fiorentina,1-2,T,,,-,2217537,2001-05-16,IT1,ACF Fiorentina,1-2,played,True,90,,0,date differs
-2000-01,2001-06-10,Brescia,1-1,T,,,-,2217556,2001-06-09,IT1,Brescia Calcio (- 2025),1-1,played,True,90,,0,date differs
+2000-01,2001-05-17,Fiorentina,1-2,T,,,-,2217537,2001-05-17,IT1,ACF Fiorentina,1-2,played,True,90,,0,consistent
+2000-01,2001-06-10,Brescia,1-1,T,,,-,2217556,2001-06-10,IT1,Brescia Calcio (- 2025),1-1,played,True,90,,0,consistent
 2001-02,2001-08-26,BRESCIA,2-2,T,,,-,1124216,2001-08-26,IT1,Brescia Calcio (- 2025),2-2,played,True,90,,0,consistent
 2001-02,2001-09-09,Fiorentina,5-2,T,,,-,1124295,2001-09-09,IT1,ACF Fiorentina,5-2,played,True,90,,0,consistent
 2001-02,2001-09-16,UDINESE,2-1,T,uscito 75',ammonito,-,1127561,2001-09-16,IT1,Udinese Calcio,2-1,played,True,75,out 75,0,consistent

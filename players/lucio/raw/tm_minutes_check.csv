@@ -1,7 +1,7 @@
 gameId,date_local,competitionId,opponent,gameState,addition,additionType,api_isStarting,json_lineup,api_playedMinutes,minutes_from_subs,assumed_duration,sub_in,sub_out,red_minute,flag
 4587785,2019-08-21,BRVE,Goiás EC,regularly_terminated,none,none,1,start,90,90,90,,,,
 4587923,2019-08-14,BRVE,Goiás EC,regularly_terminated,none,none,1,start,90,90,90,,,,
-4588012,2019-07-31,BRVE,Vitória FC,penalty_shootout,n.E.,after_shootout,1,start,90,120,120,,,,api minutes differ from subs/cards; extra time game - check minutes
+4588012,2019-07-31,BRVE,Vitória FC,penalty_shootout,n.E.,after_shootout,1,start,90,120,90,,,,"api minutes differ from subs/cards; penalty shootout directly after 90 min (Brazilian/CONMEBOL two-leg tie, no extra time) - TM final score includes shootout goals"
 4763613,2019-06-23,BRA4,Vitória FC,regularly_terminated,none,none,1,start,90,90,90,,,,
 4763595,2019-06-15,BRA4,Vitória FC,regularly_terminated,none,none,1,start,90,90,90,,,,
 4763522,2019-06-09,BRA4,SD Serra FC,regularly_terminated,none,none,1,start,90,90,90,,,,
@@ -21,7 +21,7 @@ gameId,date_local,competitionId,opponent,gameState,addition,additionType,api_isS
 4935649,2019-02-02,BRDF,Real Brasília FC,regularly_terminated,none,none,1,start,90,90,90,,,,
 4935645,2019-01-30,BRDF,Taguatinga EC,regularly_terminated,none,none,1,start,90,90,90,,,,
 4935637,2019-01-26,BRDF,SE Santa Maria,regularly_terminated,none,none,1,start,90,90,90,,,,
-4765791,2018-06-25,BRA4,Campinense Clube (PB),penalty_shootout,n.E.,after_shootout,1,start,90,120,120,,,,api minutes differ from subs/cards; extra time game - check minutes
+4765791,2018-06-25,BRA4,Campinense Clube (PB),penalty_shootout,n.E.,after_shootout,1,start,90,120,90,,,,"api minutes differ from subs/cards; penalty shootout directly after 90 min (Brazilian/CONMEBOL two-leg tie, no extra time) - TM final score includes shootout goals"
 4765783,2018-06-16,BRA4,Campinense Clube (PB),regularly_terminated,none,none,1,start,90,90,90,,,,
 4765767,2018-06-09,BRA4,CS Sergipe,regularly_terminated,none,none,1,start,90,90,90,,,,
 4765751,2018-06-02,BRA4,CS Sergipe,regularly_terminated,none,none,1,start,90,90,90,,,,

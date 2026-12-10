@@ -1,0 +1,13 @@
+# 로랑 블랑: 상대 팀×시즌 순위 라벨(build_blanc.py가 exec로 읽음). 출처는 judgments.md 5절.
+# 1) 리그 상대: raw/opponent_ranks.csv(영어 위키백과 리그 시즌 순위표 최종 순위·팀 수, 2부 두 조 시절은 조 순위) → 라벨 자동 생성.
+#    같은 시즌 컵 경기 상대가 그 시즌 리그 상대이면 같은 라벨(시즌 단위 키).
+# 2) 그 밖의 컵·유럽 상대: 아래 직접 라벨(영어 위키백과 각 리그 시즌 순위표).
+_LGN = {"FR1": "리그1", "FR2": "리그2", "IT1": "세리에A", "ES1": "라리가", "GB1": "프리미어리그"}
+_GRP = {"83/84": "A조", "84/85": "B조", "85/86": "A조", "86/87": "B조"}   # 프랑스어 위키백과 2부 시즌 문서: 몽펠리에 조
+def _sea(t): a = int(t[:2]); a = a + (1900 if a > 50 else 2000); return f"{a}-{str(a + 1)[2:]}"
+for _r in rd("opponent_ranks.csv"):
+    if _r["comp"] not in _LGN or not _r["final_pos"]: continue
+    _s = _sea(_r["tm_season"])
+    _lv = f'{_LGN[_r["comp"]]} {_s} {_r["final_pos"]}위/{_r["teams"]}팀'
+    if _r["comp"] == "FR2": _lv += f' (2부 두 조 시절 {_GRP[_r["tm_season"]]} 순위)'
+    man(re.sub(r"\s*\(\s*-\s*\d{4}\)", "", _r["opponent"]).strip(), _s, _lv)
