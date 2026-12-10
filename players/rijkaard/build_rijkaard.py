@@ -313,7 +313,10 @@ def lv_value(lv, d, o=None):
     return v
 
 MAN = {}   # 순위표 밖 상대: (key, 시즌) -> lv
-def man(o, s, lv): MAN[(key(o), s)] = lv
+FORCE = set()   # 기존 팀×시즌 라벨 대신 직접 라벨을 쓰는 것(judgments.md 6절)
+def man(o, s, lv, force=False):
+    MAN[(key(o), s)] = lv
+    if force: FORCE.add((key(o), s))
 exec(open(os.path.join(HERE, "man_rijkaard.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 6절)
 
 CAL_OPP = {"atletico nacional", "club olimpia", "hjk helsinki", "malmo ff", "ifk goteborg", "dinamo tirana"}
@@ -329,7 +332,7 @@ def opp_elo(o, d, cid):
     if len(vals) > 1: print("  [같은 경기 값 여럿]", o, d, vals)
     k = key(o)
     for s in seasons_for(cid, d, o):
-        if (k, s) in MAN and (k, s) not in TABLE:
+        if (k, s) in MAN and ((k, s) not in TABLE or (k, s) in FORCE):
             lv = MAN[(k, s)]; e = lv_value(lv, d, o); ELO_SRC["직접 라벨(순위표 밖)"] += 1
             ELO_LOG[(o, d)] = ("man", e, lv); NEW_TS[(o, s)] = (e, lv); return e, lv
         if (k, s) in TABLE:
