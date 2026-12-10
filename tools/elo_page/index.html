@@ -124,6 +124,7 @@ th[aria-sort]{color:var(--ink)}
 td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 td.e{font-family:"Barlow Condensed",sans-serif;font-size:19px;font-weight:700;color:var(--brand);white-space:nowrap}
 td.lv{color:var(--mute);font-size:13px;max-width:32em}
+@media(min-width:601px){#tb td:not(.lv){white-space:nowrap}#tb td.lv{min-width:15em}}  /* 좁은 화면에서 팀·시즌·리그가 줄바꿈되어 행이 길어지지 않게: 넘치면 표 안에서 가로 스크롤 */
 tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 .more{display:block;margin:12px auto 0}
 .empty{padding:20px;color:var(--mute);text-align:center}
