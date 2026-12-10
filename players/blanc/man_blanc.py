@@ -19,3 +19,5 @@ man("FCSB", "1990-91", "루마니아 1부 1990-91 2위/18팀 (Divizia A)")      
 man("Olympique de Valence", "1995-96", "리그2 1995-96 15위/22팀")                                    # 영어 위키백과 1995–96 French Division 2(승점 표 15번째)
 man("Nîmes Olympique", "1995-96", "프랑스 3부 1995-96 16위/18팀 (National 1 Groupe B, 리그 수준 추정)")   # 프랑스어 위키백과 National 1995-96 B조
 man("AS Nancy-Lorraine", "1997-98", "리그2 1997-98 1위/22팀")                                        # 영어 위키백과 1997–98 French Division 2
+if FLEURANCE:   # 변형(사용자 확인 항목): 쿠프 드 프랑스 7라운드 상대, 지역 1부 Division d'Honneur = 당시 5부
+    man("AS Fleurance", "1986-87", "프랑스 5부 1986-87 순위 없음 (AS Fleurance, Division d'Honneur Midi-Pyrénées, 리그 수준 추정)")

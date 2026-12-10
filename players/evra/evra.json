@@ -3,7 +3,7 @@
   {
    "type": "g",
    "opp": "Acireale Calcio",
-   "elo": 1126,
+   "elo": 1154,
    "comp": "lg",
    "min": 39,
    "gf": 0,
@@ -19,7 +19,7 @@
   {
    "type": "g",
    "opp": "US Avellino 1912",
-   "elo": 1189,
+   "elo": 1193,
    "comp": "lg",
    "min": 75,
    "gf": 0,
@@ -35,7 +35,7 @@
   {
    "type": "g",
    "opp": "US Savoia 1908",
-   "elo": 1227,
+   "elo": 1207,
    "comp": "lg",
    "min": 1,
    "gf": 0,
@@ -171,7 +171,7 @@
   {
    "type": "a",
    "opp": "SK Slavia Prague",
-   "elo": 1545,
+   "elo": 1554,
    "comp": "elg",
    "min": 11,
    "gf": 0,
@@ -6012,45 +6012,24 @@
  },
  "new_team_seasons": {
   "Acireale Calcio|1998-99": [
-   1126,
+   1154,
    "이탈리아 3부 1998-99 18위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
   ],
   "US Avellino 1912|1998-99": [
-   1189,
+   1193,
    "이탈리아 3부 1998-99 9위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
   ],
   "US Savoia 1908|1998-99": [
-   1227,
+   1207,
    "이탈리아 3부 1998-99 5위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
   ],
   "SK Slavia Prague|2005-06": [
-   1545,
+   1554,
    "체코 1부 2005-06 3위/16팀 (Czech First League)"
   ]
  },
  "table_label_diffs": [],
- "points_map_needed": [
-  [
-   "이탈리아 3부 1998-99",
-   "Acireale Calcio",
-   "이탈리아 3부 1998-99 18위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
-  ],
-  [
-   "이탈리아 3부 1998-99",
-   "US Avellino 1912",
-   "이탈리아 3부 1998-99 9위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
-  ],
-  [
-   "이탈리아 3부 1998-99",
-   "US Savoia 1908",
-   "이탈리아 3부 1998-99 5위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
-  ],
-  [
-   "체코 1부 2005-06",
-   "SK Slavia Prague",
-   "체코 1부 2005-06 3위/16팀 (Czech First League)"
-  ]
- ],
+ "points_map_needed": [],
  "date_diffs": [
   [
    "jsv.js",
@@ -6114,22 +6093,23 @@
   "thv.js": 20,
   "tvz.js": 110,
   "val.js": 169,
-  "van.js": 66
+  "van.js": 66,
+  "players/gneville/gnv.js": 77
  },
  "elo_log": {
   "Acireale Calcio|1998-12-13": [
    "man",
-   1126,
+   1154,
    "이탈리아 3부 1998-99 18위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
   ],
   "US Avellino 1912|1999-01-06": [
    "man",
-   1189,
+   1193,
    "이탈리아 3부 1998-99 9위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
   ],
   "US Savoia 1908|1999-05-02": [
    "man",
-   1227,
+   1207,
    "이탈리아 3부 1998-99 5위/18팀 (Serie C1 Girone B, 리그 수준 추정)"
   ],
   "Stade Rennais FC|2002-09-28": [
@@ -6178,7 +6158,7 @@
   ],
   "SK Slavia Prague|2005-11-30": [
    "man",
-   1545,
+   1554,
    "체코 1부 2005-06 3위/16팀 (Czech First League)"
   ],
   "Sheffield United|2006-11-18": [
