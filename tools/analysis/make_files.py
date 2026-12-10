@@ -1,4 +1,4 @@
-# 클럽 SOC 계산기 v1.368 (dist/club-soc.html)의 pStats·value 결과(all.json, 계산기에서 직접 뽑음)를 선수 요약 행으로 만든다.
+# 클럽 SOC 계산기 v1.370 (dist/club-soc.html)의 pStats·value 결과(all.json, 계산기에서 직접 뽑음)를 선수 요약 행으로 만든다.
 import json,collections,statistics as st,sys
 SRC=sys.argv[1]; OUT=sys.argv[2]
 D=json.load(open(SRC))
@@ -28,13 +28,13 @@ rows.sort(key=lambda r:-r['soc'])
 for i,r in enumerate(rows,1): r['rank']=i
 for i,r in enumerate(sorted(rows,key=lambda r:-r['car']),1): r['car_rank']=i
 code=open(__file__).read()
-json.dump({'rows':rows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.368 계산 결과(선수 400명, 2026-12-09)'}]},open(OUT+'/players.json','w'),ensure_ascii=False)
+json.dump({'rows':rows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.370 계산 결과(선수 400명, 2026-12-10)'}]},open(OUT+'/players.json','w'),ensure_ascii=False)
 son=[d for d in D if d['id']=='son'][0]
 ys=collections.Counter(); mins=collections.Counter(); club={}
 for r in son['recs']: ys[r['season']]+=r['v']; club.setdefault(r['season'],r['club'])
 for m in son['ms']: mins[m['season']]+=m['min']
 srows=[{'season':s,'soc':round(ys[s],2),'minutes':mins[s],'club':club.get(s,'')} for s in sorted(set(ys)|set(mins))]
-json.dump({'rows':srows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.368 손흥민 시즌별 SOC 합계(시즌 구분은 계산기 기준)'}]},open(OUT+'/son_seasons.json','w'),ensure_ascii=False)
+json.dump({'rows':srows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.370 손흥민 시즌별 SOC 합계(시즌 구분은 계산기 기준)'}]},open(OUT+'/son_seasons.json','w'),ensure_ascii=False)
 print(len(rows),len(srows),srows)
 # 선수×시즌 SOC(시즌 구분은 계산기 기준). 출전 900분 이상 시즌만 분석에 쓴다.
 yrows=[]
@@ -47,5 +47,5 @@ for d in D:
     for m in d['ms']: mn[m['season']]+=m['min']
     for s in sorted(set(v)|set(mn)):
         yrows.append({'player':d['n'],'id':d['id'],'season':s,'club':' · '.join(cl.get(s,[])) or '','minutes':mn[s],'soc':round(v[s],2),'goals':g[s],'assists':a[s]})
-json.dump({'rows':yrows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.368 선수 400명의 시즌별 SOC·골·도움·출전 분(시즌 구분은 계산기 기준)'}]},open(OUT+'/seasons150.json','w'),ensure_ascii=False)
+json.dump({'rows':yrows,'meta':[{'label':'make_files.py','value':code,'type':'code','lang':'python'},{'label':'Input','value':'클럽 SOC 계산기 v1.370 선수 400명의 시즌별 SOC·골·도움·출전 분(시즌 구분은 계산기 기준)'}]},open(OUT+'/seasons150.json','w'),ensure_ascii=False)
 print(len(yrows),sum(1 for r in yrows if r['minutes']>=900))
