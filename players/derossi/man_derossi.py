@@ -1,16 +1,2 @@
-# 순위표 밖 상대 직접 라벨(build_maldini.py가 exec로 읽음). 순위 출처는 judgments.md 5절
-man("Como 1907", "1986-87", "세리에A 1986-87 10위/16팀")                       # 이탈리아어 위키백과·TM 순위표(코모·토리노·피오렌티나 26점)
-man("US Avellino 1912", "1987-88", "세리에A 1987-88 16위/16팀 (감점 전 순위)")   # 공식 15위, 엠폴리 승점 5 감점 전 순위 16위
-man("UC Sampdoria", "1987-88", "세리에A 1987-88 4위/16팀")
-man("ACF Fiorentina", "1988-89", "세리에A 1988-89 7위")                         # 로마와 34점 동률, UEFA컵 진출 결정전 승리(이탈리아어 위키백과 7위)
-man("ACF Fiorentina", "1989-90", "세리에A 1989-90 13위")
-man("FC Bayern Munich", "1989-90", "분데스리가 1989-90 1위")
-man("UC Sampdoria", "1990-91", "세리에A 1990-91 1위")
-man("SSC Bari", "1990-91", "세리에A 1990-91 13위")
-man("Juventus FC", "1990-91", "세리에A 1990-91 7위")
-man("NK Olimpija Ljubljana", "1992-93", "슬로베니아 1부 1992-93 1위/18팀 (Slovenian PrvaLiga)")
-man("Slovan Bratislava", "1992-93", "체코 1부 1992-93 3위/16팀 (Czechoslovak First League, 체코슬로바키아 마지막 시즌)")
-man("FC Copenhagen", "1993-94", "덴마크 1부 1993-94 2위/10팀 (Superligaen, 봄 결승 라운드 뒤 최종 순위)")
-man("AS Roma", "1993-94", "세리에A 1993-94 7위")
-man("SV Werder Bremen", "1993-94", "분데스리가 1993-94 8위")
-man("Torino FC", "1998-99", "세리에B 1998-99 2위/20팀")
+# 순위표 밖 상대 직접 라벨(build_derossi.py가 exec로 읽음). 순위 출처는 judgments.md 8절
+man("CSKA Sofia", "2009-10", "불가리아 1부 2009-10 2위/16팀 (A Group)")   # 영어 위키백과 2009–10 A Group 순위표(리텍스 우승, CSKA 소피아 2위)

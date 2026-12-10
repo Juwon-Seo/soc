@@ -39,11 +39,12 @@ TIES_X = {r["gameId"]: r for r in rd("tm_two_leg_ties_extra.csv")}
 # 데 로시는 1.14 경기 55분에 교체돼 재개 경기에 없었음 → 실제로 뛴 1.14(중단 경기 시작일 선례: 피오렌티나전 fdm·nba, 비달 avd). TM·ESPN은 2.8로 적음.
 DATE_FIX = {"1178927": "2012-01-14"}
 MIN_FIX = {}    # 출전 분 고침 없음(퇴장 12경기·중단 1경기는 TM 분 = 퇴장·중단 시각)
+OPP_FIX = {"FC VSS Kosice": "MFK Kosice"}   # 같은 경기 토티·메네즈 자료 표기
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 def opp(g):
     o = re.sub(r"\s*\(\s*-\s*\d{4}\)", "", g["opponent"]).strip()
     o = re.sub(r"\s*\(\s*\d{4}\s*-\s*\d{4}\)", "", o).strip()
-    return o
+    return OPP_FIX.get(o, o)
 def rnd_of(g): return g["round"] or ""
 
 # ---------------------------------------------------------------- 대회 코드
@@ -147,7 +148,14 @@ def eu(d):
     y = int(d[:4]); m = int(d[5:7]); s_ = y if m >= 8 else y - 1
     if y == 2020 and m == 8: s_ = 2019
     return f"{s_}-{str(s_ + 1)[2:]}"
-def season_of(d): return d[:4] if club_of(d) in CAL else eu(d)
+JUL10 = {"romddr", "bocddr"}   # 로마·보카: 7월 10일 기준(토티 romtt·맥알리스터 bocma와 같음; 2009.7.30 유로파 예선 = 2009-10)
+def season_of(d):
+    if club_of(d) in CAL: return d[:4]
+    if club_of(d) in JUL10:
+        y = int(d[:4]); s_ = y if d[5:] >= "07-10" else y - 1
+        if y == 2020 and d[5:7] == "08": s_ = 2019
+        return f"{s_}-{str(s_ + 1)[2:]}"
+    return eu(d)
 
 # ---------------------------------------------------------------- 출전
 M = []
@@ -173,9 +181,10 @@ G_DROP = {}   # TM 골 중 빼는 것 없음(본인 자책골 2개는 처음부�
 
 ESPN_A = {(r["tm_gameId"], r["tm_minute"]) for r in rd("espn_derossi_check.csv") if r["role"] == "assist" and r["result"].startswith("ESPN assister = DeRossi")}
 A_CHECK = {     # 판정한 Transfermarkt 도움(judgments.md 4절)
- "2825941|22": (False, "1992.2.26 코파 이탈리아 8강 2차전 토리노 원정 22분: 파스콸레 브루노 자책골(TM 유형 Cross) — 상대 자책골 유도"),
- "2215328|28": (False, "1996.2.18 바리전 28분 시모네 PK 골: TM 'Penalty: Fouled player' — PK 유도"),
- "1022563|36": (False, "2003.1.26 우디네세 원정 36분 피사로 PK 골(상대 골): TM 경기 기록에만 'Handball (opponent)'로 말디니 도움 칸 — 상대 PK 유발, 도움 아님"),
+ "964566|48": (True, "2010.3.24 볼로냐 원정 48분 리세 골: TM 유형 'Shot on goal' — ESPN 중계 글은 데 로시 슈팅 뒤 리세 골에 '데 로시 도움', 블리츠 쿠오티디아노 평점 기사는 리세가 '방향을 바꿔' 넣었다고 적음 → 동료가 슈팅 방향만 바꾼 골(사용자 규칙)로 넣음"),
+ "1137359|44": (True, "2012.3.24 밀란 원정 44분 오스발도 골: TM 유형 'Shot on goal' — UEFA.com('데 로시의 슈팅 방향을 바꿔')·AP(폭스스포츠, '데 로시의 슈팅을 오스발도가 밀어 넣음')·ESPN·FotMob 모두 데 로시 도움 → 동료가 슈팅 방향만 바꾼 골(사용자 규칙)로 넣음"),
+ "2251541|7": (True, "2013.3.17 파르마전 7분 라멜라 골: TM 유형 'Shot on goal' — 블리츠 쿠오티디아노 경기 기록('데 로시의 슈팅 겸 크로스를 라멜라가 미끄러지며 방향을 바꿔 넣음', 평점 기사 '라멜라 골 도움은 그의 것') → 동료가 슈팅 방향만 바꾼 골(사용자 규칙)로 넣음"),
+ "1047430|51": (False, "2010.11.10 피오렌티나전 51분 보리엘로 골: TM은 데 로시 도움(Pass), ESPN 중계 글·FotMob은 둘 다 메네즈 도움 — 두 출처가 반박해 뺌"),
 }
 A_STATUS = []
 def assist_reason(e, d, gid):
@@ -225,7 +234,9 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
             pk = 1 if (e["penalty"] == "1" or e["api_actionId"] == "204") and e["api_actionId"] != "205" else 0
             raw_rows.append(("g", gid, mi, dm, gf, ga, pk, 0))
 
-EXTRA_A = []   # ESPN 단독 도움 없음(ESPN은 말디니 도움을 하나도 적지 않음)
+# ESPN 단독 도움 2개는 넣지 않음(judgments.md 4절): 2018.4.28 키에보전 65분 엘 샤라위(ESPN·FotMob만, AS 로마 공식 경기 보고서·스카이 이탈리아는 혼자 드리블한 골로 적음),
+# 2018.9.26 프로시노네전 2분 윈데르(ESPN만, AS 로마 공식 보고서 '개인 기량 골') — 2014.8 이후 단독 출처 도움은 다른 출처 2곳 필요
+EXTRA_A = []
 for gid, mi_, sc, why in EXTRA_A:
     g = G[gid]; side = side_of(gid); cnt = {"h": 0, "a": 0}; done = False
     for e in EVS[gid]:
@@ -410,13 +421,13 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
     for x in oe:
         if x[0] == "a" and VRE.search(str(x[13] or "")) and x[9] in G_DATES:
             hit = [r for r in E if r[0] == "g" and r[9] == x[9] and abs(r[4] - x[4]) <= 2]
-            CROSS.append(("타인 도움(말디니 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
+            CROSS.append(("타인 도움(데 로시 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
     OED = collections.defaultdict(list)
     for x in oe: OED[x[9]].append(x)
     for r in E:
         if r[0] == "a":
             hit = [x for x in OED.get(r[9], []) if x[0] == "g" and abs(x[4] - r[4]) <= 2 and same_team(x[1], r[1])]
-            if hit: CROSS.append(("말디니 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
+            if hit: CROSS.append(("데 로시 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
             ha = [x for x in OED.get(r[9], []) if x[0] == "a" and abs(x[4] - r[4]) <= 2 and same_team(x[1], r[1])]
             if ha: CROSS.append(("같은 골에 다른 도움자", b, r[9], r[4], r[13], [x[13] for x in ha]))
         if r[0] == "g":
@@ -438,7 +449,7 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
         if x[0] == "g":
             for j in judg:
                 if j[0] == "도움 제외" and j[1] == x[9] and abs(mins(j[3])[0] - x[4]) <= 2 and same_team(x[1], j[2]):
-                    CROSS.append(("TM 말디니 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:60]))
+                    CROSS.append(("TM 데 로시 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:60]))
 _seen = set(); CROSS = [c for c in CROSS if not (str(c) in _seen or _seen.add(str(c)))]
 SHARED = collections.Counter()
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
