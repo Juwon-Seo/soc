@@ -35,7 +35,8 @@ TIES_X = {r["gameId"]: r for r in rd("tm_two_leg_ties_extra.csv")}
 
 # ---------------------------------------------------------------- 날짜·출전 분
 # 날짜: Transfermarkt 현지 날짜 그대로(같은 경기 다른 선수 자료·StatMuse와 같음; 영어 위키백과 경기 상자가 하루 다른 경기는 judgments.md 2절)
-DATE_FIX = {}
+# 바르셀로나-레알 마드리드 두 경기는 토요일 경기로 Transfermarkt가 하루 늦음(바르셀로나 구단 기사·StatMuse·이에로 자료) — judgments.md 2절
+DATE_FIX = {"2347180": "1991-10-19", "2348888": "1994-01-08"}
 # 1996.4.7 KNVB컵 준결승 스파르타 원정: 108분 골든골로 끝남(Transfermarkt 출전 120분) — 마케렐레·제라드 선례(골든골 시각까지)
 MIN_FIX = {"2219559": 108}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
