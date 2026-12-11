@@ -177,6 +177,10 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 .cmpfig circle.on{stroke:var(--bg);stroke-width:2}
 .cmpx{font-size:13px;padding:4px 10px;border-radius:999px}.cmpx[hidden]{display:none}
 .cmpempty{padding:40px 0;text-align:center;color:var(--mute)}
+#toTop{position:fixed;right:16px;bottom:16px;z-index:50;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--brand);box-shadow:0 4px 14px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop:hover{filter:brightness(.96)}#toTop:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media (max-width:600px){#toTop{right:12px;bottom:12px}}
 </style>
 
 <header class="band"><div class="wrap hd">
@@ -247,6 +251,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
   </div>
 </div></main>
 
+<button type="button" id="toTop" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -646,6 +651,8 @@ $('#q').onkeydown=e=>{if(sug.hidden)return;if(e.key==='ArrowDown'||e.key==='Arro
 sug.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();choose(sl[+li.dataset.i])}});
 $('#q').onblur=()=>setTimeout(sugHide,120);
 function choose(t){st.q=t;$('#q').value=t;sugHide();pickTeam(t);st.lim=100;apply()}
+(function(){var b=document.getElementById("toTop");if(!b)return;function f(){b.classList.toggle("show",(window.scrollY||document.documentElement.scrollTop)>500)}
+window.addEventListener("scroll",f,{passive:true});f();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})})})();
 load().then(d=>{init(d);cmpInit()}).catch(err=>{$('#load').textContent='자료를 불러오지 못했습니다: '+err.message});
 }
 </script>
