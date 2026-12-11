@@ -172,7 +172,7 @@
 
   <section id="son">
     <h2>손흥민의 위치</h2>
-    <p data-read lang="ko">430명 중 SOC 총량 52위·90분당 83위·커리어 점수(SOC-CAR) 71위로 모두 상위 4분의 1 안이고, 좌우 윙어 127명 중에서는 총량 8위·SOC-CAR 10위, 왼쪽 윙어 59명 중에서는 총량 5위·90분당 6위·SOC-CAR 6위입니다. 전성기 높이(최고 3시즌 평균)는 85위로 총량보다 조금 낮습니다. 평균 상대 수준은 상위권이라 같은 골 수라도 값이 깎이지 않았지만, 챔스 비중과 우승 기록이 적어 골 1개당 가치 배율은 중앙값(1.25) 바로 위(1.28)입니다.</p>
+    <p data-read lang="ko"><span data-draw="sp_soc_o" data-source="son_ranks" data-where="metric=soc" data-field="of">—</span>명 중 SOC 총량 <span data-draw="sp_soc_r" data-source="son_ranks" data-where="metric=soc" data-field="rank">—</span>위(상위 <span data-draw="sp_soc_p" data-source="son_ranks" data-where="metric=soc" data-field="pct">—</span>%)·90분당 <span data-draw="sp_p90_r" data-source="son_ranks" data-where="metric=p90" data-field="rank">—</span>위(상위 <span data-draw="sp_p90_p" data-source="son_ranks" data-where="metric=p90" data-field="pct">—</span>%)·커리어 점수(SOC-CAR) <span data-draw="sp_car_r" data-source="son_ranks" data-where="metric=car" data-field="rank">—</span>위(상위 <span data-draw="sp_car_p" data-source="son_ranks" data-where="metric=car" data-field="pct">—</span>%)로 모두 상위 4분의 1 안이고, 좌우 윙어 <span data-draw="sp_wg_soc_o" data-source="son_ranks" data-where="metric=wg_soc" data-field="of">—</span>명 중에서는 총량 <span data-draw="sp_wg_soc_r" data-source="son_ranks" data-where="metric=wg_soc" data-field="rank">—</span>위(상위 <span data-draw="sp_wg_soc_p" data-source="son_ranks" data-where="metric=wg_soc" data-field="pct">—</span>%)·SOC-CAR <span data-draw="sp_wg_car_r" data-source="son_ranks" data-where="metric=wg_car" data-field="rank">—</span>위(상위 <span data-draw="sp_wg_car_p" data-source="son_ranks" data-where="metric=wg_car" data-field="pct">—</span>%), 왼쪽 윙어 <span data-draw="sp_lw_soc_o" data-source="son_ranks" data-where="metric=lw_soc" data-field="of">—</span>명 중에서는 총량 <span data-draw="sp_lw_soc_r" data-source="son_ranks" data-where="metric=lw_soc" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_soc_p" data-source="son_ranks" data-where="metric=lw_soc" data-field="pct">—</span>%)·90분당 <span data-draw="sp_lw_p90_r" data-source="son_ranks" data-where="metric=lw_p90" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_p90_p" data-source="son_ranks" data-where="metric=lw_p90" data-field="pct">—</span>%)·SOC-CAR <span data-draw="sp_lw_car_r" data-source="son_ranks" data-where="metric=lw_car" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_car_p" data-source="son_ranks" data-where="metric=lw_car" data-field="pct">—</span>%)입니다. 전성기 높이(최고 3시즌 평균)는 <span data-draw="sp_best3_r" data-source="son_ranks" data-where="metric=best3" data-field="rank">—</span>위(상위 <span data-draw="sp_best3_p" data-source="son_ranks" data-where="metric=best3" data-field="pct">—</span>%)로 총량보다 조금 낮습니다. 평균 상대 수준은 상위권이라 같은 골 수라도 값이 깎이지 않았지만, 챔스 비중과 우승 기록이 적어 골 1개당 가치 배율은 중앙값(1.25) 바로 위(1.28)입니다.</p>
     <div class="tbl-wrap">
       <table data-source="son_ranks" data-row-key="metric" aria-label="손흥민 지표별 순위">
         <thead><tr><th data-field="label">지표</th><th data-field="value">손흥민</th><th data-field="rank">순위</th><th data-field="of">대상</th><th data-field="median">중앙값</th></tr></thead>
@@ -471,11 +471,11 @@ dash.calc('honours', { inputs: ['players'], title: '우승·수상 그룹별 중
             g('챔스 우승 경험', players.filter((r) => +r.ucl_titles > 0)), g('챔스 우승 없음', players.filter((r) => +r.ucl_titles === 0))];
   } });
 
-dash.calc('son_ranks', { inputs: ['players'], title: '손흥민 지표별 순위', description: '각 지표에서 손흥민의 값, 내림차순 순위, 대상 인원, 대상 중앙값',
+dash.calc('son_ranks', { inputs: ['players'], title: '손흥민 지표별 순위', description: '각 지표에서 손흥민의 값, 내림차순 순위, 대상 인원, 상위 비율(순위 ÷ 대상 × 100), 대상 중앙값',
   fn: (players) => {
     const son = players.find((r) => r.id === 'son'); if (!son) return [];
     const lw = players.filter((r) => r.position === son.position), wg = players.filter((r) => /윙어/.test(r.position));
-    const one = (metric, label, key, pool) => { const v = pool.map((r) => +r[key]); return { metric, label, value: +son[key], rank: 1 + v.filter((x) => x > +son[key]).length, of: pool.length, median: d3.median(v) }; };
+    const one = (metric, label, key, pool) => { const v = pool.map((r) => +r[key]); const rank = 1 + v.filter((x) => x > +son[key]).length; return { metric, label, value: +son[key], rank, of: pool.length, pct: 100 * rank / pool.length, median: d3.median(v) }; };
     return [one('soc', 'SOC', 'soc', players), one('p90', '90분당 SOC', 'soc_per90', players), one('best3', '최고 3시즌 평균', 'best3', players), one('best5', '최고 5시즌 평균', 'best5', players),
             one('mult', '골 1개당 가치 배율', 'multiplier', players), one('elo', '평균 상대 수준(Elo)', 'avg_opp_elo', players), one('goals', '골', 'goals', players), one('ucl', '챔스 비중', 'ucl_share', players),
             one('wg_soc', '윙어(좌·우) 중 SOC', 'soc', wg), one('lw_soc', '왼쪽 윙어 중 SOC', 'soc', lw), one('lw_p90', '왼쪽 윙어 중 90분당', 'soc_per90', lw),
@@ -643,8 +643,14 @@ function fillRows(tb, id, cols, key, isSon) {
 }
 dash.draw('postbl', (tb) => fillRows(tb, 'pos_stats', [['position'], ['n'], ['mean_soc', (v) => SA.num(v, 0)], ['mean_p90', (v) => SA.num(v, 2)], ['mean_best3', (v) => SA.num(v, 1)]], 'position'));
 dash.draw('hontbl', (tb) => fillRows(tb, 'honours', [['group'], ['n'], ['median_soc', (v) => SA.num(v, 0)], ['median_best3', (v) => SA.num(v, 1)]], 'group'));
+function pctTxt(p) { return p < 10 ? String(Math.round(p * 10) / 10) : String(Math.round(p)); }
+function sonRow(m) { const r = SA.ok('son_ranks'); return r && r.data ? r.data.find((x) => x.metric === m) : null; }
+['soc', 'p90', 'car', 'best3', 'wg_soc', 'wg_car', 'lw_soc', 'lw_p90', 'lw_car'].forEach((m) => {
+  const each = (f, fmt) => dash.draw('sp_' + m + '_' + f[0], (el) => { el.classList.toggle('dash-skeleton', dash.data('son_ranks').status === 'loading'); const row = sonRow(m); el.textContent = row ? fmt(row[f]) : '—'; });
+  each('rank', (v) => SA.num(v, 0)); each('pct', pctTxt); each('of', (v) => SA.num(v, 0));
+});
 const fmtSon = (v, d) => d.metric === 'ucl' ? SA.num(v * 100, 1) + '%' : d.metric === 'elo' ? SA.num(v, 0) : d.metric === 'goals' ? SA.num(v, 0) : d.metric.includes('p90') || d.metric === 'mult' ? SA.num(v, 3) : SA.num(v, 2);
-dash.draw('sontbl', (tb) => fillRows(tb, 'son_ranks', [['label'], ['value', fmtSon], ['rank', (v) => v + '위'], ['of', (v) => v + '명'], ['median', fmtSon]], 'metric'));
+dash.draw('sontbl', (tb) => fillRows(tb, 'son_ranks', [['label'], ['value', fmtSon], ['rank', (v, d) => v + '위 (상위 ' + pctTxt(d.pct) + '%)'], ['of', (v) => v + '명'], ['median', fmtSon]], 'metric'));
 dash.draw('peertbl', (tb) => {
   const r = SA.ok('players'); tb.replaceChildren(); if (!r) return;
   const ids = ['kane', 'salah', 'debruyne', 'son', 'mane', 'hazard', 'sterling', 'saka'];
