@@ -77,5 +77,7 @@
 8. 1993.12.29 올덤 긱스 도움(TM 단독, StatMuse 0) 유지.
 
 ## 9. 스크래치 점검 결과
-(아래 검증 절 참조 — 보고서에 기록)
+- 복사본(승점 표 map 5줄 추가) 빌드 → add_players(앵커 carvajal) → league_rank_apply 드라이런 바뀌는 행 0 → 도구 era·world·second_tier_x 이동 0(second_tier 포르투갈 2부·lower_opta 스페인·미국 하부는 기존 이동, 킨 행과 무관) → npm run elo 선수 426·값이 여럿인 팀-시즌 0 → verify check: 기준 425명 동일, 로이 킨 추가, 탭 글자 달라진 선수 0, 콘솔 오류 없음(통과).
+- SOC 139.49(426명 중 327위), 3-peak 16.48(360위), 5-peak 14.49(362위), 10-peak 11.77, SOC-CAR 약 42.74. 최고 시즌 1999-00 21.68, 1993-94 15.77, 2001-02 11.98, 1998-99 11.60, 1991-92 11.42.
+- players/rkeane/ryk.js·rkeane.json은 정본 elo(map 추가 전)로 만든 것 — map 반영 뒤 다시 빌드(애버딘 1557·번리 1214·뉴캐슬 1464·웨스트햄 1572·트랜미어 1472).
 - final_scores 한 줄: `roykeane:ryk:3396`
