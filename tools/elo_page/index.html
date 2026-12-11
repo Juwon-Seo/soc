@@ -273,7 +273,7 @@ async function load(){
 }
 function init(d){
   D=d;L=d.leagues;P=d.players;BASE=d.bases||{};
-  R=d.rows.map(r=>({t:r[0],s:r[1],e:r[2],l:r[3],rk:r[4],nt:r[5],u:r[6],ps:r[7],al:r[8],n:r[9],w:wOf(r[1]),ty:tyOf(r[1]),y:yr(r[1]),k:fold(r[0]+' '+r[8].join(' '))}));
+  R=d.rows.map(r=>({t:r[0],s:r[1],e:r[2],l:r[3],rk:r[4],nt:r[5],u:r[6],ps:r[7],al:r[8],n:r[9],pz:r[10],w:wOf(r[1]),ty:tyOf(r[1]),y:yr(r[1]),k:fold(r[0]+' '+r[8].join(' '))}));
   {const cOf=r=>L[r.l].replace(/ [1-9]부.*$/,''),SUCC=new Set(['소련','유고슬라비아','세르비아·몬테네그로','체코슬로바키아','동독','서독']),cs=new Map();
    R.forEach(r=>{const c=cOf(r);if(!SUCC.has(c))(cs.get(r.t)||cs.set(r.t,new Set()).get(r.t)).add(c)});
    R.forEach(r=>{const z=cs.get(r.t);if(z&&z.size>1){r.t+=' ('+cOf(r)+')';r.k=fold(r.t+' '+r.al.join(' '))}})}  // 이름이 같은 다른 나라 팀(예 Arsenal FC 잉글랜드·아르헨티나)은 나라 이름을 붙여 따로 둔다. 소련·유고슬라비아 등 옛 나라는 뒤를 이은 나라와 같은 팀으로 봄
@@ -306,7 +306,7 @@ function showPick(){
   showOv();box.hidden=false;const m=lgMean(k),fa=Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
   $('#pkt').textContent=`${L[st.lg]} ${k.slice(k.indexOf('|')+1)} 팀 선택`;
   $('#pkb').innerHTML=(m&&m.full?`<span class="avg"><b>${m.v}</b>리그 전체 평균 Elo (${m.n}팀 기준, O ${Ov(m.v).toFixed(2)})</span>`:`<span>리그 전체 평균은 순위 자료가 없어 계산하지 않음</span>`)+`<span><b>${fa}</b>상대로 나온 ${a.length}팀 평균</span>`;
-  const chip=r=>`<button type="button" class="chip" role="listitem" data-t="${esc(r.t)}" aria-pressed="${r.t===st.team&&k===st.ls}"><span class="rk num">${r.rk?r.rk+'위':''}</span><span class="nm">${esc(r.t)}</span><span class="ev">${r.e}${m?`<small>${r.e>=m.v?'+':'−'}${Math.abs(r.e-m.v)}</small>`:''}</span></button>`;
+  const chip=r=>`<button type="button" class="chip" role="listitem" data-t="${esc(r.t)}" aria-pressed="${r.t===st.team&&k===st.ls}"><span class="rk num"${r.pz?' title="'+esc(r.n)+'"':''}>${r.rk?r.rk+'위'+(r.pz?'*':''):''}</span><span class="nm">${esc(r.t)}</span><span class="ev">${r.e}${m?`<small>${r.e>=m.v?'+':'−'}${Math.abs(r.e-m.v)}</small>`:''}</span></button>`;
   let h='',put=!(m&&m.full);
   for(const r of a){if(!put&&r.e<m.v){h+=`<div class="base" role="listitem">리그 전체 평균 ${m.v}</div>`;put=true}h+=chip(r)}
   if(!put)h+=`<div class="base" role="listitem">리그 전체 평균 ${m.v}</div>`;
@@ -424,7 +424,7 @@ function apply(){syncClr();rangeHint();
     <td data-l="팀"><button class="lk" data-t="${esc(r.t)}">${esc(r.t)}</button></td>
     <td data-l="시즌" class="num">${esc(r.s)}</td>
     <td data-l="리그"><button class="lk" data-ls="${r.l}|${esc(r.s)}" data-t2="${esc(r.t)}">${esc(L[r.l])}</button></td>
-    <td data-l="순위" class="r num">${r.rk?r.rk+(r.nt?'/'+r.nt:''):'–'}</td>
+    <td data-l="순위" class="r num"${r.pz?' title="'+esc(r.n)+'"':''}>${r.rk?r.rk+(r.nt?'/'+r.nt:'')+(r.pz?'*':''):'–'}</td>
     <td data-l="Elo" class="r e">${r.e}</td>
     <td data-l="상대 보정 O" class="r num">${r.o.toFixed(2)}</td>
     <td data-l="사용 기록" class="r num">${r.u}</td>
