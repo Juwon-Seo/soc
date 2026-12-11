@@ -480,7 +480,7 @@ dash.calc('son_ranks', { inputs: ['players'], title: '손흥민 지표별 순위
     const son = players.find((r) => r.id === 'son'); if (!son) return [];
     const lw = players.filter((r) => r.position === son.position), wg = players.filter((r) => /윙어/.test(r.position));
     const one = (metric, label, key, pool) => { const v = pool.map((r) => +r[key]); const rank = 1 + v.filter((x) => x > +son[key]).length; return { metric, label, value: +son[key], rank, of: pool.length, pct: 100 * rank / pool.length, median: d3.median(v) }; };
-    return [one('soc', 'SOC', 'soc', players), one('p90', '90분당 SOC', 'soc_per90', players), one('best3', '최고 3시즌 평균', 'best3', players), one('best5', '최고 5시즌 평균', 'best5', players),
+    return [one('soc', 'SOC', 'soc', players), one('p90', '90분당 SOC', 'soc_per90', players), one('best3', '최고 3시즌 평균', 'best3', players), one('best5', '최고 5시즌 평균', 'best5', players), one('best10', '최고 10시즌 평균', 'best10', players),
             one('mult', '골 1개당 가치 배율', 'multiplier', players), one('elo', '평균 상대 수준(Elo)', 'avg_opp_elo', players), one('goals', '골', 'goals', players), one('ucl', '챔스 비중', 'ucl_share', players),
             one('wg_soc', '윙어(좌·우) 중 SOC', 'soc', wg), one('lw_soc', '왼쪽 윙어 중 SOC', 'soc', lw), one('lw_p90', '왼쪽 윙어 중 90분당', 'soc_per90', lw),
             one('car', 'SOC-CAR', 'car', players), one('wg_car', '윙어(좌·우) 중 SOC-CAR', 'car', wg), one('lw_car', '왼쪽 윙어 중 SOC-CAR', 'car', lw)];
