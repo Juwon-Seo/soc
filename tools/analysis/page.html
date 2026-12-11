@@ -1,0 +1,975 @@
+<meta name="dash-one-writer">
+<style>
+  .sa { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .sa h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .sa h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .sa p { margin: 0; line-height: 1.6; max-width: 68ch; }
+  .sa .lede { color: var(--color-fg); font-size: var(--cds-font-size-body); }
+  .sa .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .sa section { display: flex; flex-direction: column; gap: var(--cds-gap-md); min-width: 0; }
+  .sa .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+  .sa .tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); min-width: 0; }
+  .sa .tile .lab { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); letter-spacing: .02em; }
+  .sa .tile .big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2rem; font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .sa .tile .sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .sa .chart { position: relative; min-height: 260px; width: 100%; }
+  .sa .chart.tall { min-height: 340px; }
+  .sa .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .sa .chart .axis text, .sa .chart .lbl { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .sa .chart .axis path, .sa .chart .axis line { stroke: var(--cds-chart-axis); }
+  .sa .chart .grid line { stroke: var(--cds-chart-grid); }
+  .sa .chart .grid path { stroke: none; }
+  .sa .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); color: var(--color-fg); white-space: nowrap; font-variant-numeric: tabular-nums; z-index: 2; }
+  .sa .tip.touch { white-space: normal; width: max-content; max-width: min(320px, calc(100% - 8px)); line-height: 1.45; padding: 8px 12px; }
+  @media (hover: none) { .sa .chart svg { -webkit-tap-highlight-color: transparent; } }
+  .sa .tbl-wrap { overflow-x: auto; }
+  .sa table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; }
+  .sa th, .sa td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .sa th:first-child, .sa td:first-child { text-align: left; }
+  .sa th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); }
+  .sa tr.son td { font-weight: var(--cds-font-weight-medium); background: var(--color-panel); }
+  .sa .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-xl); }
+  .sa .two > * { min-width: 0; }
+  .sa details summary { cursor: pointer; color: var(--color-fg-muted); }
+  .sa details ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.6; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  [data-dash-source-state=refreshing] { opacity: .5; }
+  .sa h1, .sa h2, .sa h3, .sa .toc a, .sa .tile .lab, .sa th { word-break: keep-all; overflow-wrap: break-word; }
+  .sa h2, .sa h3 { text-wrap: balance; }
+  .sa .nw { white-space: nowrap; }
+  .sa .hs { display: inline-block; }
+  .sa { counter-reset: chap; }
+  .sa section, .sa .toc { scroll-margin-top: 16px; }
+  .sa > section:not(#summary) { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-xl); }
+  .sa > section:not(#summary) > h2 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.25; display: flex; align-items: baseline; gap: 12px; }
+  .sa > section:not(#summary) > h2::before { counter-increment: chap; content: counter(chap); flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 1.7em; height: 1.7em; border-radius: 999px; background: var(--color-fg); color: var(--color-panel); font-family: var(--font-anthropic-sans); font-size: .55em; font-weight: var(--cds-font-weight-medium); transform: translateY(-.15em); }
+  .sa .two > section > h2, .sa section section > h2 { border-left: 3px solid var(--color-fg); padding-left: 10px; line-height: 1.3; }
+  .sa .toc { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .sa .toc-h { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .sa .toc ol { list-style: none; margin: 0; padding: 0; }
+  .sa .toc-list { columns: 2 260px; column-gap: var(--cds-gap-xl); }
+  .sa .toc-list > li { break-inside: avoid; padding: 4px 0 8px; }
+  .sa .toc a { color: var(--color-fg); text-decoration: none; }
+  .sa .toc a:hover span:last-child, .sa .toc-sub a:hover { text-decoration: underline; }
+  .sa .toc-list > li > a { display: flex; gap: 8px; align-items: baseline; font-weight: var(--cds-font-weight-medium); }
+  .sa .toc-n { flex: none; min-width: 1.6em; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .sa .toc-sub { margin: 4px 0 0 calc(1.6em + 8px) !important; display: flex; flex-direction: column; gap: 3px; font-size: var(--cds-font-size-caption); }
+  .sa .toc-sub a { color: var(--color-fg-muted); }
+  .sa .totop { position: sticky; bottom: 16px; align-self: flex-end; margin-top: calc(-44px - var(--cds-gap-xl)); flex: none; z-index: 20; width: 44px; height: 44px; padding: 0; border-radius: 999px; border: 1px solid var(--cds-border); background: var(--cds-surface-popover); color: var(--color-fg); box-shadow: var(--cds-shadow-popover); font-size: 20px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .2s, transform .2s; }
+  .sa .totop.show { opacity: 1; pointer-events: auto; transform: none; }
+  .sa .totop:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  @media (max-width: 600px) { .sa > section:not(#summary) > h2 { font-size: 1.4rem; gap: 10px; } .sa .two > section > h2, .sa section section > h2 { padding-left: 8px; } .sa .totop { bottom: 12px; } }
+</style>
+
+<div class="sa">
+  <header id="top" style="display:flex;flex-direction:column;gap:var(--cds-gap-sm)">
+    <h1>클럽 SOC 분석</h1>
+    <p class="lede" data-read lang="ko">수록 선수 430명의 클럽 경력 SOC는 중앙값 <b data-draw="median" data-source="dist_stats" data-where="stat=median" data-field="value">—</b>, 평균 <b data-draw="mean" data-source="dist_stats" data-where="stat=mean" data-field="value">—</b>이고, 손흥민은 <b data-draw="sonsoc" data-source="players" data-where="id=son" data-field="soc">—</b>로 430명 중 <b data-draw="sonrank" data-source="players" data-where="id=son" data-field="rank">—</b>위입니다. SOC는 골·도움 수로 거의 다 설명되고(설명력 <b data-draw="r2" data-source="reg" data-where="term=r2" data-field="value">—</b>), 우승 횟수와는 관계가 약합니다.</p>
+    <p class="muted">클럽 SOC 계산기 v1.387 기준(2026-12-11). 상대 Elo는 시즌마다 리그 수준을 다시 맞춘 값(5대 리그 평균은 모든 시즌 같게, 리그 사이 간격은 그 시즌 UEFA 계수, 비유럽 리그는 Opta 수준 + 몸값 변화)입니다. SOC는 골·도움 하나하나에 상황(S)·상대 수준(O)·대회 중요도(C)를 곱해 더한 값입니다. 현역 선수는 값이 계속 바뀝니다. 아래쪽 <a href="#season-scale">한 시즌 SOC 기준</a>에서는 2021-22~2025-26 5시즌 5대 리그 선수 전체의 추정치와 비교합니다.</p>
+  </header>
+
+  <nav class="toc" aria-label="목차">
+    <h2 class="toc-h"><span class="ht">목차</span></h2>
+    <ol class="toc-list">
+      <li><a href="#distribution"><span class="toc-n">1</span><span>SOC 분포</span></a></li>
+      <li><a href="#goals"><span class="toc-n">2</span><span>골 수와 SOC</span></a></li>
+      <li><a href="#drivers"><span class="toc-n">3</span><span>무엇이 SOC와 함께 움직이나</span></a><ol class="toc-sub"><li><a href="#positions">포지션별 평균 SOC</a></li><li><a href="#honours">우승·수상과의 관계</a></li></ol></li>
+      <li><a href="#car"><span class="toc-n">4</span><span>SOC-CAR(커리어 점수)</span></a></li>
+      <li><a href="#peak-ratio"><span class="toc-n">5</span><span>고점과 꾸준함</span></a></li>
+      <li><a href="#son"><span class="toc-n">6</span><span>손흥민의 위치</span></a><ol class="toc-sub"><li><a href="#son-seasons">손흥민 시즌별 SOC</a></li><li><a href="#lw">왼쪽 윙어 59명</a></li></ol></li>
+      <li><a href="#peers"><span class="toc-n">7</span><span>프리미어리그 동시대 공격수와 비교</span></a></li>
+      <li><a href="#season-scale"><span class="toc-n">8</span><span>한 시즌 SOC는 얼마면 잘한 걸까</span></a><ol class="toc-sub"><li><a href="#scale-table">시즌 SOC 해석표</a></li><li><a href="#scale-pos">포지션별로 보면</a></li><li><a href="#scale-ratio">포지션 기준 비율</a></li><li><a href="#pos-adjust">포지션 보정(공격수 환산)</a></li><li><a href="#scale-curve">상위 몇 %가 시즌 SOC 몇인가</a></li><li><a href="#scale-seasons">시즌마다 기준이 얼마나 달라지나</a></li><li><a href="#scale-leagues">리그별 시즌 SOC</a></li><li><a href="#scale-heat">리그 × 포지션 중앙값</a></li><li><a href="#scale-top">상위 선수</a></li><li><a href="#scale-calib">추정치는 얼마나 맞나</a></li></ol></li>
+      <li><a href="#streaks"><span class="toc-n">9</span><span>꾸준함: 시즌 SOC 연속 기록</span></a></li>
+    </ol>
+  </nav>
+
+  <section id="summary">
+    <div class="tiles">
+      <div class="tile"><span class="lab">SOC 중앙값</span><span class="big" data-draw="t_median" data-source="dist_stats" data-where="stat=median" data-field="value">—</span><span class="sub">사분위 <span data-draw="t_q1" data-source="dist_stats" data-where="stat=q1" data-field="value">—</span> ~ <span data-draw="t_q3" data-source="dist_stats" data-where="stat=q3" data-field="value">—</span></span></div>
+      <div class="tile"><span class="lab">최고 (메시)</span><span class="big" data-draw="t_max" data-source="dist_stats" data-where="stat=max" data-field="value">—</span><span class="sub">평균보다 표준편차 <span data-draw="t_z" data-source="dist_stats" data-where="stat=z_max" data-field="value">—</span>배 위</span></div>
+      <div class="tile"><span class="lab">손흥민 SOC</span><span class="big" data-draw="t_son" data-source="players" data-where="id=son" data-field="soc">—</span><span class="sub">430명 중 <span data-draw="t_sonrank" data-source="players" data-where="id=son" data-field="rank">—</span>위 · 윙어 <span data-draw="t_sonwgn" data-source="son_ranks" data-where="metric=wg_soc" data-field="of">—</span>명 중 <span data-draw="t_sonwg" data-source="son_ranks" data-where="metric=wg_soc" data-field="rank">—</span>위 · 왼쪽 윙어 <span data-draw="t_sonlwn" data-source="son_ranks" data-where="metric=lw_soc" data-field="of">—</span>명 중 <span data-draw="t_sonlw" data-source="son_ranks" data-where="metric=lw_soc" data-field="rank">—</span>위</span></div>
+      <div class="tile"><span class="lab">골 1개가 더하는 SOC</span><span class="big" data-draw="t_bg" data-source="reg" data-where="term=goal" data-field="value">—</span><span class="sub">도움 1개는 <span data-draw="t_ba" data-source="reg" data-where="term=assist" data-field="value">—</span> (회귀식 기울기)</span></div>
+    </div>
+  </section>
+
+  <section id="distribution">
+    <h2><span class="ht"><span class="nw">SOC 분포:</span> <span class="hs">절반이 약 160~340 사이, 위로 꼬리가 깁니다</span></span></h2>
+    <p class="muted">50 단위 구간별 선수 수. 손흥민과 메시·호날두가 속한 구간을 강조했습니다. 막대에 올리거나 누르면 그 구간의 선수가 보입니다.</p>
+    <div class="chart" data-draw="hist" data-source="players"></div>
+  </section>
+
+  <section id="goals">
+    <h2><span class="ht"><span class="nw">골 수와 SOC:</span> <span class="hs">거의 한 직선 위에 있습니다</span></span></h2>
+    <p class="muted">점 하나가 선수 한 명입니다. 선은 SOC ≈ 절편 + 기울기 × 골 + 기울기 × 도움 회귀식을 도움 평균에서 그은 것입니다. 선보다 위에 있으면 골 수에 비해 중요한 골·강한 상대·큰 대회 기록이 많은 선수입니다.</p>
+    <div class="chart tall" data-draw="scatter" data-source="players reg"></div>
+  </section>
+
+  <section id="drivers">
+    <h2><span class="ht">무엇이 SOC와 함께 움직이나</span></h2>
+    <p class="muted">430명에서 SOC와 각 항목의 상관계수(피어슨 r, 1이면 완전히 같이 움직임, 0 아래면 반대로 움직임). SOC로 계산한 값(최고 시즌 평균·90분당 SOC·배율)은 빼고 입력값만 넣었습니다. 평균 S·O·C는 선수의 골·도움 기록 하나하나에 붙은 상황·상대·대회 보정값의 평균입니다.</p>
+    <p data-read lang="ko">SOC 총량은 골+도움 개수로 거의 다 설명되고(r 0.97), 출전 시간·경기 수가 그다음입니다. 평균 보정값(S·O·C)은 총량과 관계가 약합니다. 오래 많이 넣은 선수일수록 평범한 상황·상대의 골도 많이 쌓여 평균은 1 근처로 모이기 때문입니다. 평균 S는 오히려 약한 음(−0.14)입니다. 골을 많이 넣는 선수일수록 이미 크게 앞선 경기의 추가골(상황 가치가 낮은 골)도 많기 때문으로 보입니다.</p>
+    <div class="chart" data-draw="corr" data-source="corr"></div>
+  </section>
+
+  <div class="two">
+    <section id="positions">
+      <h2><span class="ht">포지션별 평균 SOC</span></h2>
+      <p class="muted">골이 도움보다 무거워 중앙 공격수가 구조적으로 유리합니다.</p>
+      <div class="tbl-wrap">
+        <table data-source="pos_stats" data-row-key="position" aria-label="포지션별 평균">
+          <thead><tr><th data-field="position">포지션</th><th data-field="n">인원</th><th data-field="mean_soc">평균 SOC</th><th data-field="mean_p90">90분당</th><th data-field="mean_best3">최고 3시즌</th></tr></thead>
+          <tbody data-draw="postbl"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="honours">
+      <h2><span class="ht"><span class="nw">우승·수상과의</span> 관계</span></h2>
+      <p class="muted">우승은 팀 성적이라 개인 골의 상황 가치인 SOC와는 약하게만 겹칩니다. 발롱도르 수상자는 총량보다 전성기(최고 3시즌) 차이가 뚜렷합니다.</p>
+      <div class="tbl-wrap">
+        <table data-source="honours" data-row-key="group" aria-label="우승·수상 그룹별 중앙값">
+          <thead><tr><th data-field="group">그룹</th><th data-field="n">인원</th><th data-field="median_soc">SOC 중앙값</th><th data-field="median_best3">최고 3시즌 중앙값</th></tr></thead>
+          <tbody data-draw="hontbl"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <section id="car">
+    <h2><span class="ht"><span class="nw">SOC-CAR:</span> <span class="hs"><span class="nw">지속성·전성기·고점을</span> 합친 커리어 점수</span></span></h2>
+    <p class="muted">SOC-CAR = 10-peak 평균(지속성) + 5-peak 평균(전성기) + 3-peak 평균(고점). 출전 시간과 상관없이 시즌 SOC가 높은 시즌 10·5·3개를 골라 각각 평균하고, 시즌이 모자라면 빈자리를 0으로 채워 나눕니다(예: 시즌이 6개면 10-peak 몫은 6시즌 합 ÷ 10). 그래서 최고 3시즌은 한 시즌마다 약 0.63, 4·5번째 시즌은 0.3, 6~10번째 시즌은 0.1의 무게를 받습니다. 막대는 상위 20명과 손흥민이고, 진한 부분부터 10-peak·5-peak·3-peak 몫입니다.</p>
+    <p data-read lang="ko">430명 중앙값은 <b data-draw="car_med" data-source="car_stats" data-where="stat=median" data-field="value">—</b>이고, 누적 SOC와의 상관은 <b data-draw="car_r" data-source="car_stats" data-where="stat=r_soc" data-field="value">—</b>입니다. 누적 SOC가 오래 뛰며 쌓은 양이라면, SOC-CAR는 가장 좋은 시즌 몇 개가 얼마나 높았는지로 정해지고 오래 뛴 몫은 10-peak로만 들어갑니다. 그래서 알바레스·비니시우스·왓킨스처럼 최근 몇 시즌이 높은 선수는 SOC 순위보다 70~100계단 높고, 긱스·데포·고미스·지냑처럼 오래 뛰며 쌓은 선수는 60~110계단 낮습니다. 손흥민은 <b data-draw="car_son" data-source="players" data-where="id=son" data-field="car">—</b>로 430명 중 <b data-draw="car_sonrank" data-source="players" data-where="id=son" data-field="car_rank">—</b>위(SOC <b data-draw="car_socrank" data-source="players" data-where="id=son" data-field="rank">—</b>위), 윙어 <b data-draw="car_wgn" data-source="son_ranks" data-where="metric=wg_car" data-field="of">—</b>명 중 <b data-draw="car_wg" data-source="son_ranks" data-where="metric=wg_car" data-field="rank">—</b>위, 왼쪽 윙어 <b data-draw="car_lwn" data-source="son_ranks" data-where="metric=lw_car" data-field="of">—</b>명 중 <b data-draw="car_lw" data-source="son_ranks" data-where="metric=lw_car" data-field="rank">—</b>위입니다. 점수 중 10-peak 몫은 <b data-draw="car_son10" data-source="car_stats" data-where="stat=son_share10" data-field="value">—</b>%로 중앙값(<b data-draw="car_med10" data-source="car_stats" data-where="stat=med_share10" data-field="value">—</b>%)과 비슷합니다.</p>
+    <div class="chart tall" data-draw="carbars" data-source="players"></div>
+    <h3><span class="ht">SOC 순위와 CAR 순위가 크게 다른 선수</span></h3>
+    <p class="muted">SOC 또는 SOC-CAR 100위 안 선수 중 순위 차이가 큰 순서입니다.</p>
+    <div class="tbl-wrap">
+      <table data-source="car_movers" data-row-key="id" aria-label="SOC와 SOC-CAR 순위 차이">
+        <thead><tr><th data-field="player">선수</th><th data-field="soc">SOC</th><th data-field="rank">SOC 순위</th><th data-field="car">SOC-CAR</th><th data-field="car_rank">CAR 순위</th><th data-field="move">변화</th><th data-field="best3">최고 3시즌</th></tr></thead>
+        <tbody data-draw="movertbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="peak-ratio">
+    <h2><span class="ht"><span class="nw">고점과 꾸준함:</span> <span class="hs"><span class="nw">10-peak가</span> <span class="nw">3-peak의</span> 몇 %인가</span></span></h2>
+    <p class="muted">10-peak ÷ 3-peak 비율. 100%에 가까울수록 최고 시즌 3개와 상위 10시즌의 높이가 비슷한 꾸준한 선수이고, 낮을수록 짧고 높은 전성기에 몰린 선수입니다. 시즌이 10개 이상인 선수만 비교합니다(10시즌이 안 되면 10-peak가 있는 시즌만의 평균이라 비율이 부풀기 때문). 차이 값 그대로는 점수가 높은 선수일수록 커지므로 비율로 봅니다.</p>
+    <p data-read lang="ko">시즌이 10개 이상인 <b data-draw="pr_n" data-source="peak_ratio_stats" data-where="stat=n" data-field="value">—</b>명의 비율 중앙값은 <b data-draw="pr_med" data-source="peak_ratio_stats" data-where="stat=median" data-field="value">—</b>%입니다. 비율이 낮은 쪽은 경력이 막 10시즌을 넘긴 현역이 많습니다. 유소년·하위 리그·임대 시절의 낮은 시즌이 10-peak에 섞이기 때문이고, 3-peak가 높은 요케레스·알바레스·기라시는 SOC-CAR 순위가 SOC 순위보다 크게 높습니다. 비율이 높은 쪽은 높은 수준을 오래 유지한 레반도프스키·아구에로·즐라탄과, 최고점은 높지 않지만 고르게 뛴 데포·긱스·디 마리아로 나뉩니다. 손흥민은 <b data-draw="pr_son" data-source="peak_ratio_stats" data-where="stat=son_ratio" data-field="value">—</b>%로 꾸준함 순위 <b data-draw="pr_sonrank" data-source="peak_ratio_stats" data-where="stat=son_rank" data-field="value">—</b>위입니다.</p>
+    <div class="two">
+      <div>
+        <h3><span class="ht">차이가 큰 10명 (고점형)</span></h3>
+        <div class="tbl-wrap">
+          <table data-source="peak_ratio_low" data-row-key="id" aria-label="10-peak ÷ 3-peak 비율이 낮은 10명">
+            <thead><tr><th data-field="player">선수</th><th data-field="best3">3-peak</th><th data-field="best10">10-peak</th><th data-field="ratio">비율</th><th data-field="rank">SOC 순위</th><th data-field="car_rank">CAR 순위</th></tr></thead>
+            <tbody data-draw="prlowtbl"></tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h3><span class="ht">차이가 작은 10명 (꾸준형)</span></h3>
+        <div class="tbl-wrap">
+          <table data-source="peak_ratio_high" data-row-key="id" aria-label="10-peak ÷ 3-peak 비율이 높은 10명">
+            <thead><tr><th data-field="player">선수</th><th data-field="best3">3-peak</th><th data-field="best10">10-peak</th><th data-field="ratio">비율</th><th data-field="rank">SOC 순위</th><th data-field="car_rank">CAR 순위</th></tr></thead>
+            <tbody data-draw="prhightbl"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="son">
+    <h2><span class="ht">손흥민의 위치</span></h2>
+    <p data-read lang="ko"><span data-draw="sp_soc_o" data-source="son_ranks" data-where="metric=soc" data-field="of">—</span>명 중 SOC 총량 <span data-draw="sp_soc_r" data-source="son_ranks" data-where="metric=soc" data-field="rank">—</span>위(상위 <span data-draw="sp_soc_p" data-source="son_ranks" data-where="metric=soc" data-field="pct">—</span>%)·90분당 <span data-draw="sp_p90_r" data-source="son_ranks" data-where="metric=p90" data-field="rank">—</span>위(상위 <span data-draw="sp_p90_p" data-source="son_ranks" data-where="metric=p90" data-field="pct">—</span>%)·커리어 점수(SOC-CAR) <span data-draw="sp_car_r" data-source="son_ranks" data-where="metric=car" data-field="rank">—</span>위(상위 <span data-draw="sp_car_p" data-source="son_ranks" data-where="metric=car" data-field="pct">—</span>%)로 모두 상위 4분의 1 안이고, 좌우 윙어 <span data-draw="sp_wg_soc_o" data-source="son_ranks" data-where="metric=wg_soc" data-field="of">—</span>명 중에서는 총량 <span data-draw="sp_wg_soc_r" data-source="son_ranks" data-where="metric=wg_soc" data-field="rank">—</span>위(상위 <span data-draw="sp_wg_soc_p" data-source="son_ranks" data-where="metric=wg_soc" data-field="pct">—</span>%)·SOC-CAR <span data-draw="sp_wg_car_r" data-source="son_ranks" data-where="metric=wg_car" data-field="rank">—</span>위(상위 <span data-draw="sp_wg_car_p" data-source="son_ranks" data-where="metric=wg_car" data-field="pct">—</span>%), 왼쪽 윙어 <span data-draw="sp_lw_soc_o" data-source="son_ranks" data-where="metric=lw_soc" data-field="of">—</span>명 중에서는 총량 <span data-draw="sp_lw_soc_r" data-source="son_ranks" data-where="metric=lw_soc" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_soc_p" data-source="son_ranks" data-where="metric=lw_soc" data-field="pct">—</span>%)·90분당 <span data-draw="sp_lw_p90_r" data-source="son_ranks" data-where="metric=lw_p90" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_p90_p" data-source="son_ranks" data-where="metric=lw_p90" data-field="pct">—</span>%)·SOC-CAR <span data-draw="sp_lw_car_r" data-source="son_ranks" data-where="metric=lw_car" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_car_p" data-source="son_ranks" data-where="metric=lw_car" data-field="pct">—</span>%)입니다. 전성기 높이(최고 3시즌 평균)는 <span data-draw="sp_best3_r" data-source="son_ranks" data-where="metric=best3" data-field="rank">—</span>위(상위 <span data-draw="sp_best3_p" data-source="son_ranks" data-where="metric=best3" data-field="pct">—</span>%)로 총량보다 조금 낮습니다. 평균 상대 수준은 상위권이라 같은 골 수라도 값이 깎이지 않았지만, 챔스 비중과 우승 기록이 적어 골 1개당 가치 배율은 중앙값(1.25) 바로 위(1.28)입니다.</p>
+    <div class="tbl-wrap">
+      <table data-source="son_ranks" data-row-key="metric" aria-label="손흥민 지표별 순위">
+        <thead><tr><th data-field="label">지표</th><th data-field="value">손흥민</th><th data-field="rank">순위</th><th data-field="of">대상</th><th data-field="median">중앙값</th></tr></thead>
+        <tbody data-draw="sontbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="two">
+    <section id="son-seasons">
+      <h2><span class="ht">손흥민 시즌별 SOC</span></h2>
+      <p class="muted">2012-13부터 2024-25까지 13시즌 연속 15 이상(LAFC로 옮긴 2025 반 시즌 14.7에서 끊김, 2026은 18.7). 전성기는 2019-20~2021-22. 2025·2026은 LAFC(미국 리그, 달력 연도 시즌)이고 2026은 진행 중입니다.</p>
+      <div class="chart" data-draw="seasons" data-source="son_seasons"></div>
+    </section>
+    <section id="lw">
+      <h2><span class="ht">왼쪽 윙어 59명</span></h2>
+      <p class="muted">계산기의 포지션 분류 기준. 호날두는 이 분류에서 왼쪽 윙어입니다.</p>
+      <div class="chart tall" data-draw="lwbars" data-source="players"></div>
+    </section>
+  </div>
+
+  <section id="peers">
+    <h2><span class="ht">프리미어리그 동시대 공격수와 비교</span></h2>
+    <div class="tbl-wrap">
+      <table data-source="players" data-row-key="id" aria-label="동시대 비교">
+        <thead><tr><th data-field="player">선수</th><th data-field="soc">SOC</th><th data-field="rank">순위</th><th data-field="goals">골</th><th data-field="assists">도움</th><th data-field="soc_per90">90분당</th><th data-field="best3">최고 3시즌</th><th data-field="multiplier">배율</th><th data-field="ucl_share">챔스 비중</th></tr></thead>
+        <tbody data-draw="peertbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details>
+    <summary>읽을 때 주의할 점</summary>
+    <ul>
+      <li>430명은 무작위 표본이 아니라 고른 스타 선수들이라, 순위와 상관계수는 이 집단 안에서만 의미가 있습니다.</li>
+      <li>일부 선수는 초기 경력의 경기 자료가 없어 실제보다 낮게 잡혔습니다(히바우두·카모라네시·주니뉴 등, 각 선수 설명 참고).</li>
+      <li>상대 수준은 상대 팀의 그 시즌 최종 순위를 리그 모형에 넣은 추정 Elo입니다.</li>
+      <li>선수의 팀이 프로 리그가 아니던 시즌(아마추어·하부 세미프로)의 기록은 넣지 않았습니다.</li>
+      <li>최고 3·5·10시즌(3·5·10-peak)은 출전 시간과 상관없이 시즌 SOC가 높은 시즌으로 고릅니다. 아래 '한 시즌 SOC 기준'의 비교는 900분 이상 시즌만 씁니다.</li>
+    </ul>
+  </details>
+
+  <section id="season-scale" style="gap:var(--cds-gap-lg)">
+    <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)"><span class="ht">한 시즌 SOC는 얼마면 잘한 걸까</span></h2>
+    <p data-read lang="ko">2021-22부터 2025-26까지 5시즌 동안 5대 리그에서 900분 이상 뛴 선수-시즌 <b data-draw="b5n" data-source="scale_stats" data-where="stat=big5_n" data-field="value">—</b>개의 시즌 SOC를 골·도움 기록으로 추정하면 중앙값은 <b data-draw="b5med" data-source="scale_stats" data-where="stat=big5_median" data-field="value">—</b>입니다. 시즌 20이면 상위 <b data-draw="b5p20" data-source="thresholds" data-where="t=20" data-field="pct_big5">—</b>%(한 시즌에 약 <b data-draw="b5c20" data-source="thresholds" data-where="t=20" data-field="per_season">—</b>명), 40이면 상위 <b data-draw="b5p40" data-source="thresholds" data-where="t=40" data-field="pct_big5">—</b>%(약 <b data-draw="b5c40" data-source="thresholds" data-where="t=40" data-field="per_season">—</b>명)입니다. 계산기에 수록된 스타 선수 430명의 시즌(900분 이상 <b data-draw="s150n" data-source="scale_stats" data-where="stat=s150_n" data-field="value">—</b>개) 중앙값이 <b data-draw="s150med" data-source="scale_stats" data-where="stat=s150_median" data-field="value">—</b>인데, 이 정도면 5대 리그 선수 전체에서는 이미 상위권입니다.</p>
+    <p class="muted">추정치는 Transfermarkt의 시즌별 구단 골·도움에 계산기의 상대 수준 모델과 대회별 골·도움 1개당 평균 가치를 곱한 값입니다. 경기 상황(동점골·결승골 여부)은 평균으로 처리했습니다. 본문 수치는 수비수·골키퍼까지 포함한 전체 선수 기준이고(아래 해석표에 수비수·골키퍼를 뺀 값, 그 아래에 포지션별 값이 있습니다), 한 시즌에 5대 리그 안에서 팀을 옮긴 선수는 한 시즌으로 합쳤습니다.</p>
+
+    <section id="scale-table">
+      <h2><span class="ht">시즌 SOC 해석표</span></h2>
+      <p class="muted">각 기준 이상인 시즌의 비율. 계산기 430명은 900분 이상 모든 시즌, 5대 리그는 5시즌 900분 이상 선수-시즌 전체(<span data-draw="b5n2" data-source="scale_stats" data-where="stat=big5_n" data-field="value">—</span>개), '수비수·골키퍼 제외'는 그중 공격수·윙어·미드필더(<span data-draw="attn" data-source="scale_stats" data-where="stat=att_n" data-field="value">—</span>개)입니다. '한 시즌에'는 5대 리그 전체의 5시즌 평균 인원입니다.</p>
+      <div class="tbl-wrap">
+        <table aria-label="시즌 SOC 기준별 비율">
+          <thead><tr><th>시즌 SOC</th><th>계산기 430명 중</th><th>5대 리그 전체 중</th><th>수비수·골키퍼 제외</th><th>한 시즌에</th><th style="text-align:left">해석</th></tr></thead>
+          <tbody>
+            <tr><td>10 이상</td><td>상위 <span data-draw="tp150_10" data-source="thresholds" data-where="t=10" data-field="pct_150">—</span>%</td><td>상위 <span data-draw="tpb5_10" data-source="thresholds" data-where="t=10" data-field="pct_big5">—</span>%</td><td>상위 <span data-draw="tpat_10" data-source="thresholds" data-where="t=10" data-field="pct_att">—</span>%</td><td>약 <span data-draw="tpc_10" data-source="thresholds" data-where="t=10" data-field="per_season">—</span>명</td><td style="text-align:left;white-space:normal;min-width:15em">빅리그 주전 공격 자원의 무난한 시즌. 스타 선수에게는 부진한 해</td></tr>
+            <tr><td>20 이상</td><td>상위 <span data-draw="tp150_20" data-source="thresholds" data-where="t=20" data-field="pct_150">—</span>%</td><td>상위 <span data-draw="tpb5_20" data-source="thresholds" data-where="t=20" data-field="pct_big5">—</span>%</td><td>상위 <span data-draw="tpat_20" data-source="thresholds" data-where="t=20" data-field="pct_att">—</span>%</td><td>약 <span data-draw="tpc_20" data-source="thresholds" data-where="t=20" data-field="per_season">—</span>명</td><td style="text-align:left;white-space:normal;min-width:15em">리그를 대표하는 공격수·윙어의 좋은 시즌</td></tr>
+            <tr><td>30 이상</td><td>상위 <span data-draw="tp150_30" data-source="thresholds" data-where="t=30" data-field="pct_150">—</span>%</td><td>상위 <span data-draw="tpb5_30" data-source="thresholds" data-where="t=30" data-field="pct_big5">—</span>%</td><td>상위 <span data-draw="tpat_30" data-source="thresholds" data-where="t=30" data-field="pct_att">—</span>%</td><td>약 <span data-draw="tpc_30" data-source="thresholds" data-where="t=30" data-field="per_season">—</span>명</td><td style="text-align:left;white-space:normal;min-width:15em">리그 정상급. 득점왕·도움왕 경쟁권</td></tr>
+            <tr><td>40 이상</td><td>상위 <span data-draw="tp150_40" data-source="thresholds" data-where="t=40" data-field="pct_150">—</span>%</td><td>상위 <span data-draw="tpb5_40" data-source="thresholds" data-where="t=40" data-field="pct_big5">—</span>%</td><td>상위 <span data-draw="tpat_40" data-source="thresholds" data-where="t=40" data-field="pct_att">—</span>%</td><td>약 <span data-draw="tpc_40" data-source="thresholds" data-where="t=40" data-field="per_season">—</span>명</td><td style="text-align:left;white-space:normal;min-width:15em">세계 정상급 시즌. 5대 리그 전체에서 한 해 10명 안팎</td></tr>
+            <tr><td>50 이상</td><td>상위 <span data-draw="tp150_50" data-source="thresholds" data-where="t=50" data-field="pct_150">—</span>%</td><td>상위 <span data-draw="tpb5_50" data-source="thresholds" data-where="t=50" data-field="pct_big5">—</span>%</td><td>상위 <span data-draw="tpat_50" data-source="thresholds" data-where="t=50" data-field="pct_att">—</span>%</td><td>약 <span data-draw="tpc_50" data-source="thresholds" data-where="t=50" data-field="per_season">—</span>명</td><td style="text-align:left;white-space:normal;min-width:15em">그해 최고 선수 몇 명만 닿는 시즌</td></tr>
+            <tr><td>65 이상</td><td>상위 <span data-draw="tp150_65" data-source="thresholds" data-where="t=65" data-field="pct_150">—</span>%</td><td>상위 <span data-draw="tpb5_65" data-source="thresholds" data-where="t=65" data-field="pct_big5">—</span>%</td><td>상위 <span data-draw="tpat_65" data-source="thresholds" data-where="t=65" data-field="pct_att">—</span>%</td><td>약 <span data-draw="tpc_65" data-source="thresholds" data-where="t=65" data-field="per_season">—</span>명</td><td style="text-align:left;white-space:normal;min-width:15em">발롱도르 경쟁 수준의 역사적 시즌</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 id="season-hist-h"><span class="ht">시즌 SOC 구간별 분포</span></h3>
+      <p class="muted">900분 이상 뛴 시즌을 시즌 SOC 5 단위 구간으로 나눠, 집단마다 각 구간에 든 시즌의 비율(%)을 보였습니다. 계산기 430명은 실제 계산값, 5대 리그 전체와 수비수·골키퍼 제외는 2021-22~2025-26 5대 리그 선수-시즌의 추정치입니다. 막대에 올리거나 누르면 비율과 시즌 수가 보입니다.</p>
+      <div style="display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap">
+        <label class="muted" for="histsel">보기</label>
+        <select class="dash-select" id="histsel" aria-label="히스토그램 집단 선택">
+          <option value="all">세 집단 함께</option>
+          <option value="s150">계산기 430명</option>
+          <option value="big5">5대 리그 전체</option>
+          <option value="att">수비수·골키퍼 제외</option>
+        </select>
+      </div>
+      <div class="chart tall" id="season-hist" data-draw="season_hist" data-source="season_hist"></div>
+    </section>
+
+    <section id="scale-pos">
+      <h2><span class="ht">포지션별로 보면</span></h2>
+      <p class="muted">5대 리그 5시즌 900분 이상 선수-시즌을 Transfermarkt 주 포지션으로 나눠, 각 기준 이상인 비율(상위 %)을 보였습니다. 처진 공격수는 중앙 공격수, 측면 MF는 중앙 MF, 왼쪽·오른쪽 풀백은 풀백에 넣었습니다(이름 짝이 안 맞은 수비수·미드필더 행 약 5%는 빠짐). '없음'은 5시즌 동안 그 기준에 닿은 시즌이 없다는 뜻입니다. 같은 시즌 SOC 20이라도 공격수에게는 좋은 시즌, 수비수에게는 드문 시즌입니다.</p>
+      <div class="tbl-wrap">
+        <table data-source="thresholds" data-row-key="t" aria-label="포지션별 시즌 SOC 기준 이상 비율">
+          <thead><tr><th data-field="t">시즌 SOC</th><th data-field="pos_cf">중앙 공격수</th><th data-field="pos_wg">윙어</th><th data-field="pos_am">공격형 MF</th><th data-field="pos_cm">중앙 MF</th><th data-field="pos_dm">수비형 MF</th><th data-field="pos_fb">풀백</th><th data-field="pos_cb">센터백</th><th data-field="pos_gk">골키퍼</th></tr></thead>
+          <tbody data-draw="postpct"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="scale-ratio">
+      <h2><span class="ht"><span class="nw">포지션 기준 비율:</span> <span class="hs">중앙 공격수를 100으로</span></span></h2>
+      <p class="muted">포지션마다 시즌 SOC가 얼마나 다른지를 중앙 공격수 대비 비율로 보였습니다. 900분 이상 시즌의 중앙값·위아래 10%를 뺀 평균·90분당 값이 거의 같은 비율을 가리키고, 이를 반올림한 것이 기준 비율입니다(출전 시간 중앙값은 포지션마다 약 2,000~2,400분으로 비슷).</p>
+      <div class="tbl-wrap">
+        <table data-source="pos_ratio" data-row-key="position" aria-label="포지션 기준 비율">
+          <thead><tr><th data-field="position">포지션</th><th data-field="n">시즌 수</th><th data-field="median">시즌 SOC 중앙값</th><th data-field="r_median">중앙값 비</th><th data-field="r_trim">절사평균 비</th><th data-field="r_p90">90분당 비</th><th data-field="std">기준 비율</th></tr></thead>
+          <tbody data-draw="ratiotbl"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="pos-adjust">
+      <h2><span class="ht"><span class="nw">포지션 보정:</span> <span class="hs">공격수 환산 SOC</span></span></h2>
+      <p class="muted">공격수 환산 SOC = SOC × 100 ÷ 기준 비율. 포지션마다 골·도움이 나오는 정도의 차이를 걷어 내고 공격수와 한 줄로 비교해 보는 참고값입니다. 경기마다 역할이 달라 선수 평가에는 쓰지 않으며, 계산기에는 넣지 않았습니다.</p>
+      <h3 id="adj-big5-h"><span class="ht"><span class="nw">5대 리그 표본:</span> <span class="hs">포지션 차이가 거의 사라집니다</span></span></h3>
+      <div class="tbl-wrap">
+        <table data-source="adj_big5" data-row-key="position" aria-label="5대 리그 포지션별 환산 전후">
+          <thead><tr><th data-field="position">포지션</th><th data-field="n">시즌 수</th><th data-field="med_raw">시즌 SOC 중앙값</th><th data-field="med_adj">환산 중앙값</th><th data-field="p20_raw">20 이상 비율</th><th data-field="p20_adj">환산 20 이상 비율</th></tr></thead>
+          <tbody data-draw="adjb5tbl"></tbody>
+        </table>
+      </div>
+      <h3 id="adj-calc-h"><span class="ht"><span class="nw">계산기 430명:</span> <span class="hs">고른 <span class="nw">미드필더·수비수가</span> 크게 오릅니다</span></span></h3>
+      <p class="muted">계산기 선수는 포지션마다 골·도움이 많은 스타를 골랐기 때문에, 미드필더·수비수는 같은 포지션 평균보다 훨씬 높고 환산하면 공격수보다 위로 올라갑니다. 계산기 포지션 분류 기준입니다(피를로·비에이라·기성용은 수비형 MF).</p>
+      <div class="tbl-wrap">
+        <table data-source="adj_calc" data-row-key="position" aria-label="계산기 포지션별 환산 전후">
+          <thead><tr><th data-field="position">포지션</th><th data-field="n">인원</th><th data-field="std">기준 비율</th><th data-field="med_raw">SOC 중앙값</th><th data-field="med_adj">환산 중앙값</th><th data-field="rank_raw">평균 SOC 순위</th><th data-field="rank_adj">평균 환산 순위</th></tr></thead>
+          <tbody data-draw="adjcalctbl"></tbody>
+        </table>
+      </div>
+      <h3 id="adj-top-h"><span class="ht">환산 상위 20명</span></h3>
+      <div class="tbl-wrap">
+        <table data-source="adj_top" data-row-key="id" aria-label="공격수 환산 SOC 상위 20명">
+          <thead><tr><th data-field="player">선수</th><th data-field="position">포지션</th><th data-field="soc">SOC</th><th data-field="rank">SOC 순위</th><th data-field="adj">환산 SOC</th><th data-field="arank">환산 순위</th></tr></thead>
+          <tbody data-draw="adjtoptbl"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="scale-curve">
+      <h2><span class="ht">상위 몇 %가 시즌 SOC 몇인가</span></h2>
+      <p class="muted">가로축은 상위 비율(로그 눈금)로, 오른쪽으로 갈수록 더 높은 순위입니다. 세로축은 그 순위의 시즌 SOC입니다. 선에 올리거나 누르면 그 비율에서 각 집단의 값이 보입니다. 계산기 430명 선은 실제 계산값, 나머지는 5시즌 추정치입니다.</p>
+      <div class="chart tall" data-draw="pctcurve" data-source="curve"></div>
+    </section>
+
+    <section id="scale-seasons">
+      <h2><span class="ht">시즌마다 기준이 얼마나 달라지나</span></h2>
+      <p class="muted">5대 리그 900분 이상 선수의 시즌별 분포. 해마다 거의 같아서 5시즌을 합쳐 기준으로 써도 무리가 없습니다.</p>
+      <div class="tbl-wrap">
+        <table data-source="season_stats" data-row-key="season" aria-label="시즌별 시즌 SOC 분포">
+          <thead><tr><th data-field="season">시즌</th><th data-field="n">인원</th><th data-field="median">중앙값</th><th data-field="p90">상위 10%</th><th data-field="p99">상위 1%</th><th data-field="n20">20 이상</th><th data-field="n30">30 이상</th><th data-field="n40">40 이상</th><th data-field="best">최고</th></tr></thead>
+          <tbody data-draw="seasontbl"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="scale-leagues">
+      <h2><span class="ht">리그별 시즌 SOC</span></h2>
+      <p class="muted">5시즌 합산, 900분 이상 선수. 리그·유럽대항전·국내 컵을 합한 값입니다. 시즌 중 리그를 옮긴 선수는 처음 리그로 셉니다. 프리미어리그·분데스리가는 리그 안 상대 수준 차이와 유럽대항전 성적 덕에 중앙값이 높습니다.</p>
+      <div class="tbl-wrap">
+        <table data-source="lg_stats" data-row-key="league" aria-label="리그별 시즌 SOC 통계">
+          <thead><tr><th data-field="league">리그</th><th data-field="n">선수-시즌</th><th data-field="median">중앙값</th><th data-field="mean">평균</th><th data-field="p90">상위 10%</th><th data-field="p99">상위 1%</th><th data-field="pct20">20 이상</th><th data-field="pct30">30 이상</th><th data-field="best">최고</th></tr></thead>
+          <tbody data-draw="lgtbl"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="scale-heat">
+      <h2><span class="ht">리그 × 포지션 중앙값</span></h2>
+      <p class="muted">5시즌 합산. 칸 색이 진할수록 중앙값이 높습니다. 칸에 올리거나 누르면 인원과 상위 10% 값이 보입니다. 센터백·골키퍼는 골·도움이 적어 대부분 2 이하입니다.</p>
+      <div class="chart" data-draw="heat" data-source="pos_lg"></div>
+    </section>
+
+    <section id="scale-top">
+      <h2><span class="ht">상위 선수</span></h2>
+      <div style="display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap">
+        <label class="muted" for="lgsel">리그</label>
+        <select class="dash-select" id="lgsel" aria-label="리그 선택">
+          <option value="">5대 리그 전체</option>
+          <option value="프리미어리그">프리미어리그</option>
+          <option value="라리가">라리가</option>
+          <option value="분데스리가">분데스리가</option>
+          <option value="세리에A">세리에A</option>
+          <option value="리그1">리그1</option>
+        </select>
+        <label class="muted" for="snsel">시즌</label>
+        <select class="dash-select" id="snsel" aria-label="시즌 선택">
+          <option value="">5시즌 전체</option>
+          <option value="25-26">2025-26</option>
+          <option value="24-25">2024-25</option>
+          <option value="23-24">2023-24</option>
+          <option value="22-23">2022-23</option>
+          <option value="21-22">2021-22</option>
+        </select>
+      </div>
+      <div class="tbl-wrap">
+        <table data-source="league5s" aria-label="시즌 SOC 추정 상위 선수">
+          <thead><tr><th data-field="player">선수</th><th data-field="season">시즌</th><th data-field="club">클럽</th><th data-field="position">포지션</th><th data-field="goals">골</th><th data-field="assists">도움</th><th data-field="minutes">출전 분</th><th data-field="soc_league">리그</th><th data-field="soc_europe">유럽</th><th data-field="soc_cup">컵</th><th data-field="soc">시즌 SOC</th></tr></thead>
+          <tbody data-draw="toptbl"></tbody>
+        </table>
+      </div>
+      <p class="muted">상위 20명. 골·도움은 모든 대회 합계, 리그·유럽·컵은 대회별 추정 SOC입니다.</p>
+    </section>
+
+    <section id="scale-calib">
+      <h2><span class="ht">추정치는 얼마나 맞나</span></h2>
+      <p data-read lang="ko">계산기에 있는 선수의 같은 시즌 실제 SOC <b data-draw="cbn" data-source="calib_stats" data-where="stat=n" data-field="value">—</b>개와 비교하면 추정/실제 비율의 중앙값은 <b data-draw="cbmed" data-source="calib_stats" data-where="stat=median" data-field="value">—</b>로 한쪽으로 치우치지 않았고, <b data-draw="cb15" data-source="calib_stats" data-where="stat=within15" data-field="value">—</b>%가 ±15% 안, <b data-draw="cb25" data-source="calib_stats" data-where="stat=within25" data-field="value">—</b>%가 ±25% 안입니다. 개인 한 시즌 값은 어긋날 수 있지만 분포 전체의 기준으로는 쓸 만합니다.</p>
+      <p class="muted">점 하나가 선수-시즌입니다(실제 SOC 5 이상). 대각선 위면 추정이 높고, 아래면 낮습니다. 결정적인 골이 많은 시즌(벤제마 2021-22 등)은 낮게 잡힙니다.</p>
+      <div class="chart" data-draw="calibplot" data-source="calib5"></div>
+    </section>
+
+    <details>
+      <summary>추정 방법과 한계</summary>
+      <ul>
+        <li>리그 골 1개 = 상황 보정 평균 0.91 × 그 클럽을 뺀 같은 리그 상대들의 평균 상대 보정(시즌 최종 순위별 추정 Elo, 계산기의 시즌별 리그 수준). 리그 도움 1개 = 0.6 × 0.91 × 같은 상대 보정.</li>
+        <li>유럽대항전·국내 컵은 계산기 기록에서 뽑은 대회별 골·도움 1개당 평균 SOC를 곱했습니다(챔스 골 1.68·도움 1.02, 유로파 1.07·0.63, 컨퍼런스 0.65·0.39, 국내 컵 0.67·0.43, 슈퍼컵은 결승이라 1.5배).</li>
+        <li>PK 골을 따로 구분하지 않아 PK가 많은 선수는 조금 높게, 결승골·동점골이 많은 선수는 낮게 잡힙니다.</li>
+        <li>실제 값과의 비교는 두 시즌 이상 같은 Transfermarkt 이름과 짝지어진 계산기 선수 164명만 썼습니다.</li>
+        <li>계산기 430명은 고른 스타 선수라 그 분포는 '정상급 선수의 시즌'의 기준이고, 5대 리그 분포는 '빅리그 1부 선수 전체'의 기준입니다. 두 선을 섞어 읽지 마세요.</li>
+        <li>Transfermarkt 기록 기준이라 계산기의 도움 판정(리바운드·PK 유도 제외)보다 도움이 조금 많을 수 있습니다. 같은 이름의 다른 선수가 같은 시즌에 5대 리그에 있었다면 한 시즌으로 잘못 합쳐졌을 수 있습니다.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="streaks" style="gap:var(--cds-gap-lg)">
+    <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)"><span class="ht"><span class="nw">꾸준함:</span> <span class="hs">시즌 SOC 연속 기록</span></span></h2>
+    <p data-read lang="ko">계산기 430명 중 시즌 SOC <b data-draw="stk_t">—</b> 이상을 가장 오래 이어 간 선수는 <b data-draw="stk_top" data-source="streaks">—</b>(<b data-draw="stk_topn" data-source="streaks">—</b>시즌 연속)입니다. 손흥민은 <b data-draw="stk_son" data-source="streaks">—</b>시즌 연속으로 430명 중 <b data-draw="stk_sonrk" data-source="streaks">—</b>위입니다.</p>
+    <div style="display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap">
+      <label class="muted" for="stksel">기준</label>
+      <select class="dash-select" id="stksel" aria-label="연속 기록 기준">
+        <option value="15">15 이상 (5대 리그 상위 약 11%)</option>
+        <option value="20">20 이상 (상위 약 6%)</option>
+        <option value="30">30 이상 (상위 약 2%)</option>
+        <option value="40">40 이상 (상위 약 0.7%)</option>
+      </select>
+    </div>
+    <p class="muted">줄 하나가 선수, 칸 하나가 시즌입니다. 진한 칸이 기준 이상인 시즌이고, 가장 긴 연속 구간에 테두리를 쳤습니다. 칸에 올리거나 누르면 그 시즌 값이 보입니다. 연속 기록이 긴 15명입니다.</p>
+    <div class="chart" data-draw="stkstrip" data-source="streaks seasons150"></div>
+    <div class="tbl-wrap">
+      <table data-source="streaks" data-row-key="player" aria-label="시즌 SOC 연속 기록">
+        <thead><tr><th data-field="player">선수</th><th data-field="streak">최장 연속</th><th data-field="start">시작</th><th data-field="end">끝</th><th data-field="total">기준 이상 시즌 수</th><th data-field="seasons">전체 시즌 수</th><th data-field="share">비율</th></tr></thead>
+        <tbody data-draw="stktbl"></tbody>
+      </table>
+    </div>
+    <details>
+      <summary>읽을 때 주의할 점</summary>
+      <ul>
+        <li>계산기 실제 SOC 기준이고, 출전 시간이 적은 시즌도 그대로 셉니다. 부상·이적으로 짧았던 시즌이 기준 아래면 연속이 끊깁니다.</li>
+        <li>5대 리그 밖 시즌도 들어 있습니다: 호날두(2023-24 이후 알나스르), 벤제마(2023-24 이후 알이티하드), 루니(2018·2019 DC 유나이티드), 레반도프스키·그리즈만·손흥민(2025·2026 MLS) 등.</li>
+        <li>진행 중인 시즌(2026-27, MLS 2026)도 포함합니다. 아직 기준에 못 미친 진행 중 시즌은 연속을 끊은 것으로 셉니다.</li>
+        <li>유럽식 시즌(2019-20)과 달력 연도 시즌(2019)이 섞인 선수는 시즌 중간 시점 순서로 이어 붙였습니다.</li>
+      </ul>
+    </details>
+  </section>
+
+  <button type="button" class="totop" aria-label="맨 위로" title="맨 위로">↑</button>
+</div>
+
+<script>
+window.SA = {
+  num: (v, d) => (v == null || isNaN(v)) ? '—' : d3.format(',.' + (d ?? 2) + 'f')(+v),
+  ok: (id) => { const r = dash.data(id); return r.status === 'ok' ? r : null; },
+  median: (a) => d3.median(a), mean: (a) => d3.mean(a),
+  pear: (x, y) => { const mx = d3.mean(x), my = d3.mean(y); let a = 0, b = 0, c = 0; for (let i = 0; i < x.length; i++) { a += (x[i]-mx)*(y[i]-my); b += (x[i]-mx)**2; c += (y[i]-my)**2; } return a / Math.sqrt(b*c); }
+};
+dash.loader('players', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
+dash.loader('son_seasons', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
+
+dash.calc('dist_stats', { inputs: ['players'], title: 'SOC 분포 통계', description: '430명 SOC의 평균·중앙값·사분위·표준편차·최고값',
+  fn: (players) => {
+    const s = players.map((r) => +r.soc).sort((a, b) => a - b);
+    const mean = d3.mean(s), sd = d3.deviation(s), max = d3.max(s);
+    return [
+      { stat: 'mean', value: mean }, { stat: 'median', value: d3.quantileSorted(s, 0.5) },
+      { stat: 'q1', value: d3.quantileSorted(s, 0.25) }, { stat: 'q3', value: d3.quantileSorted(s, 0.75) },
+      { stat: 'sd', value: sd }, { stat: 'max', value: max }, { stat: 'min', value: d3.min(s) },
+      { stat: 'z_max', value: (max - mean) / sd }
+    ];
+  } });
+
+dash.calc('reg', { inputs: ['players'], title: 'SOC ~ 골 + 도움 회귀', description: '최소제곱 회귀: 절편, 골·도움 기울기, 설명력(R²)',
+  fn: (players) => {
+    const X = players.map((r) => [1, +r.goals, +r.assists]), y = players.map((r) => +r.soc);
+    const XtX = [[0,0,0],[0,0,0],[0,0,0]], Xty = [0,0,0];
+    X.forEach((x, i) => { for (let a = 0; a < 3; a++) { Xty[a] += x[a]*y[i]; for (let b = 0; b < 3; b++) XtX[a][b] += x[a]*x[b]; } });
+    const M = XtX.map((row, i) => [...row, Xty[i]]);
+    for (let c = 0; c < 3; c++) { let p = c; for (let r = c+1; r < 3; r++) if (Math.abs(M[r][c]) > Math.abs(M[p][c])) p = r; [M[c], M[p]] = [M[p], M[c]];
+      for (let r = 0; r < 3; r++) if (r !== c) { const f = M[r][c] / M[c][c]; for (let k = c; k < 4; k++) M[r][k] -= f*M[c][k]; } }
+    const b = M.map((row, i) => row[3] / row[i]);
+    const my = d3.mean(y); let ss = 0, sr = 0; X.forEach((x, i) => { const p = b[0]+b[1]*x[1]+b[2]*x[2]; ss += (y[i]-my)**2; sr += (y[i]-p)**2; });
+    return [{ term: 'intercept', value: b[0] }, { term: 'goal', value: b[1] }, { term: 'assist', value: b[2] }, { term: 'r2', value: 1 - sr/ss }, { term: 'mean_assists', value: d3.mean(players, (r) => +r.assists) }];
+  } });
+
+dash.calc('corr', { inputs: ['players'], title: 'SOC와의 상관계수', description: '430명에서 SOC와 각 항목(SOC로 계산한 값은 제외)의 피어슨 상관계수',
+  fn: (players) => {
+    const y = players.map((r) => +r.soc);
+    const items = [['goals','골'],['assists','도움'],['ga','골+도움'],['minutes','출전 분'],['games','경기 수'],['trophies','클럽 우승 횟수'],['mean_S','평균 S(상황)'],['mean_O','평균 O(상대)'],['mean_C','평균 C(대회)']];
+    return items.map(([k, label]) => ({ item: k, label, r: SA.pear(players.map((r) => +r[k]), y) })).sort((a, b) => b.r - a.r);
+  } });
+
+dash.calc('pos_stats', { inputs: ['players'], title: '포지션별 평균', description: '계산기 포지션 분류별 인원·평균 SOC·평균 90분당 SOC·평균 최고 3시즌',
+  fn: (players) => d3.rollups(players, (v) => ({ n: v.length, mean_soc: d3.mean(v, (r) => +r.soc), mean_p90: d3.mean(v, (r) => +r.soc_per90), mean_best3: d3.mean(v, (r) => +r.best3) }), (r) => r.position)
+    .map(([position, o]) => ({ position, ...o })).sort((a, b) => b.mean_soc - a.mean_soc) });
+
+dash.calc('honours', { inputs: ['players'], title: '우승·수상 그룹별 중앙값', description: '발롱도르 수상 여부, 챔스 우승 여부로 나눈 SOC·최고 3시즌 중앙값',
+  fn: (players) => {
+    const g = (group, v) => ({ group, n: v.length, median_soc: d3.median(v, (r) => +r.soc), median_best3: d3.median(v, (r) => +r.best3) });
+    return [g('발롱도르 수상', players.filter((r) => +r.ballon_dor > 0)), g('발롱도르 없음', players.filter((r) => +r.ballon_dor === 0)),
+            g('챔스 우승 경험', players.filter((r) => +r.ucl_titles > 0)), g('챔스 우승 없음', players.filter((r) => +r.ucl_titles === 0))];
+  } });
+
+dash.calc('son_ranks', { inputs: ['players'], title: '손흥민 지표별 순위', description: '각 지표에서 손흥민의 값, 내림차순 순위, 대상 인원, 상위 비율(순위 ÷ 대상 × 100), 대상 중앙값',
+  fn: (players) => {
+    const son = players.find((r) => r.id === 'son'); if (!son) return [];
+    const lw = players.filter((r) => r.position === son.position), wg = players.filter((r) => /윙어/.test(r.position));
+    const one = (metric, label, key, pool) => { const v = pool.map((r) => +r[key]); const rank = 1 + v.filter((x) => x > +son[key]).length; return { metric, label, value: +son[key], rank, of: pool.length, pct: 100 * rank / pool.length, median: d3.median(v) }; };
+    return [one('soc', 'SOC', 'soc', players), one('p90', '90분당 SOC', 'soc_per90', players), one('best3', '최고 3시즌 평균', 'best3', players), one('best5', '최고 5시즌 평균', 'best5', players), one('best10', '최고 10시즌 평균', 'best10', players),
+            one('mult', '골 1개당 가치 배율', 'multiplier', players), one('elo', '평균 상대 수준(Elo)', 'avg_opp_elo', players), one('goals', '골', 'goals', players), one('ucl', '챔스 비중', 'ucl_share', players),
+            one('wg_soc', '윙어(좌·우) 중 SOC', 'soc', wg), one('lw_soc', '왼쪽 윙어 중 SOC', 'soc', lw), one('lw_p90', '왼쪽 윙어 중 90분당', 'soc_per90', lw),
+            one('car', 'SOC-CAR', 'car', players), one('wg_car', '윙어(좌·우) 중 SOC-CAR', 'car', wg), one('lw_car', '왼쪽 윙어 중 SOC-CAR', 'car', lw)];
+  } });
+
+dash.calc('car_stats', { inputs: ['players'], title: 'SOC-CAR 요약', description: '430명 SOC-CAR의 중앙값·사분위·SOC와의 상관계수, 10-peak 몫 비율',
+  fn: (players) => { const c = players.map((r) => +r.car).sort(d3.ascending);
+    return [{ stat: 'median', value: d3.quantileSorted(c, .5) }, { stat: 'q1', value: d3.quantileSorted(c, .25) }, { stat: 'q3', value: d3.quantileSorted(c, .75) },
+            { stat: 'r_soc', value: SA.pear(players.map((r) => +r.car), players.map((r) => +r.soc)) },
+            { stat: 'med_share10', value: 100 * d3.median(players, (r) => r.car10 / r.car) },
+            { stat: 'son_share10', value: 100 * d3.sum(players.filter((r) => r.id === 'son'), (r) => r.car10 / r.car) }]; } });
+
+const prPool = (players) => players.filter((r) => +r.best3 > 0 && Math.abs(r.car10 - r.best10) < 0.02).map((r) => ({ id: r.id, player: r.player, best3: +r.best3, best10: +r.best10, ratio: 100 * r.best10 / r.best3, rank: +r.rank, car_rank: +r.car_rank }));
+dash.calc('peak_ratio_low', { inputs: ['players'], title: '10-peak ÷ 3-peak 비율이 낮은 10명', description: '시즌이 10개 이상인 선수(10-peak가 0 채움 없이 계산된 선수) 중 10-peak ÷ 3-peak × 100이 가장 낮은 10명',
+  fn: (players) => prPool(players).sort((a, b) => a.ratio - b.ratio).slice(0, 10) });
+dash.calc('peak_ratio_high', { inputs: ['players'], title: '10-peak ÷ 3-peak 비율이 높은 10명', description: '시즌이 10개 이상인 선수 중 10-peak ÷ 3-peak × 100이 가장 높은 10명',
+  fn: (players) => prPool(players).sort((a, b) => b.ratio - a.ratio).slice(0, 10) });
+dash.calc('peak_ratio_stats', { inputs: ['players'], title: '10-peak ÷ 3-peak 비율 요약', description: '시즌 10개 이상 선수 수, 비율 중앙값(%), 손흥민의 비율과 높은 순 순위',
+  fn: (players) => { const v = prPool(players), s = v.find((r) => r.id === 'son'), sorted = v.slice().sort((a, b) => b.ratio - a.ratio);
+    return [{ stat: 'n', value: v.length }, { stat: 'median', value: d3.median(v, (r) => r.ratio) }, { stat: 'son_ratio', value: s ? s.ratio : null }, { stat: 'son_rank', value: s ? sorted.indexOf(s) + 1 : null }]; } });
+
+dash.calc('car_movers', { inputs: ['players'], title: 'SOC·SOC-CAR 순위 차이', description: 'SOC 또는 SOC-CAR 100위 안 선수 중 두 순위 차이가 큰 위·아래 각 8명(변화 = SOC 순위 − CAR 순위)',
+  fn: (players) => { const v = players.filter((r) => +r.rank <= 100 || +r.car_rank <= 100).map((r) => ({ id: r.id, player: r.player, soc: +r.soc, rank: +r.rank, car: +r.car, car_rank: +r.car_rank, move: r.rank - r.car_rank, best3: +r.best3 }));
+    const up = v.slice().sort((a, b) => b.move - a.move).slice(0, 8), dn = v.slice().sort((a, b) => a.move - b.move).slice(0, 8).reverse();
+    return [...up, ...dn]; } });
+
+function setText(el, id, k, v, field, d) {
+  const r = SA.ok(id); el.classList.toggle('dash-skeleton', dash.data(id).status === 'loading');
+  if (!r || !r.data) { el.textContent = '—'; return; }
+  const row = r.data.find((x) => String(x[k]) === v); el.textContent = row ? SA.num(row[field], d) : '—';
+}
+[['median','dist_stats','stat','median','value',1],['mean','dist_stats','stat','mean','value',1],['r2','reg','term','r2','value',3],
+ ['t_median','dist_stats','stat','median','value',1],['t_q1','dist_stats','stat','q1','value',0],['t_q3','dist_stats','stat','q3','value',0],
+ ['t_max','dist_stats','stat','max','value',1],['t_z','dist_stats','stat','z_max','value',1],['t_bg','reg','term','goal','value',2],['t_ba','reg','term','assist','value',2],
+ ['sonsoc','players','id','son','soc',1],['t_son','players','id','son','soc',1],['sonrank','players','id','son','rank',0],['t_sonrank','players','id','son','rank',0],
+ ['t_sonlw','son_ranks','metric','lw_soc','rank',0],['t_sonwg','son_ranks','metric','wg_soc','rank',0],['t_sonwgn','son_ranks','metric','wg_soc','of',0],['t_sonlwn','son_ranks','metric','lw_soc','of',0],
+ ['car_med','car_stats','stat','median','value',1],['car_r','car_stats','stat','r_soc','value',3],['car_son','players','id','son','car',1],['car_sonrank','players','id','son','car_rank',0],
+ ['car_socrank','players','id','son','rank',0],['car_wg','son_ranks','metric','wg_car','rank',0],['car_wgn','son_ranks','metric','wg_car','of',0],['car_lw','son_ranks','metric','lw_car','rank',0],['car_lwn','son_ranks','metric','lw_car','of',0],['car_son10','car_stats','stat','son_share10','value',0],['pr_n','peak_ratio_stats','stat','n','value',0],['pr_med','peak_ratio_stats','stat','median','value',0],['pr_son','peak_ratio_stats','stat','son_ratio','value',0],['pr_sonrank','peak_ratio_stats','stat','son_rank','value',0],['car_med10','car_stats','stat','med_share10','value',0]].forEach(([name, id, k, v, f, d]) => dash.draw(name, (el) => setText(el, id, k, v, f, d)));
+
+function fail(el, id) { const s = dash.data(id).status; el.replaceChildren(); const p = document.createElement('p'); p.className = 'muted'; p.textContent = s === 'error' ? '불러오지 못했습니다' : '—'; el.append(p); }
+function tipper(el) { let t = el.querySelector('.tip'); if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.append(t); } return {
+  show(lines, ev) { t.replaceChildren(...lines.map((l, i) => { const d = document.createElement('div'); d.textContent = l; if (i === 0) d.style.fontWeight = '600'; return d; })); t.hidden = false;
+    const touch = ev.pointerType === 'touch' || ev.pointerType === 'pen'; t.classList.toggle('touch', touch); t.dataset.sticky = touch ? '1' : '';
+    const b = el.getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, px = ev.clientX - b.left, py = ev.clientY - b.top; let x, y;
+    if (touch) { x = Math.min(Math.max(4, px - w / 2), Math.max(4, b.width - w - 4)); y = py - h - 18; if (y < 0) y = py + 26; }
+    else { x = px + 12; y = py + 12; if (x + w > b.width) x = Math.max(0, px - w - 12); }
+    t.style.left = x + 'px'; t.style.top = y + 'px'; },
+  hide() { if (!t.dataset.sticky) t.hidden = true; } }; }
+// 휴대폰: 누르면 툴팁이 손가락 위에 뜨고 손을 떼도 남음. 다른 곳을 누르면 닫힘. 작은 점은 가까운 것(28px 안)을 골라 줌.
+(function touchTips() {
+  if (window.__saTouchTips) return; window.__saTouchTips = true;
+  const hasMove = (n) => n && n.__on && n.__on.some((o) => o.type === 'pointermove');
+  const closeAll = () => document.querySelectorAll('.sa .tip').forEach((t) => { t.dataset.sticky = ''; t.hidden = true; });
+  document.addEventListener('pointerdown', (ev) => {
+    if (ev.pointerType !== 'touch' && ev.pointerType !== 'pen') return;
+    closeAll();
+    const chart = ev.target.closest && ev.target.closest('.sa .chart'); if (!chart) return;
+    let target = ev.target; while (target && target !== chart && !hasMove(target)) target = target.parentNode;
+    if (!target || target === chart) { target = null; let best = 28;
+      chart.querySelectorAll('svg *').forEach((n) => { if (!hasMove(n)) return; const r = n.getBoundingClientRect(); if (!r.width && !r.height) return;
+        const dx = Math.max(r.left - ev.clientX, 0, ev.clientX - r.right), dy = Math.max(r.top - ev.clientY, 0, ev.clientY - r.bottom), dd = Math.hypot(dx, dy);
+        if (dd < best) { best = dd; target = n; } }); }
+    if (target) target.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, clientX: ev.clientX, clientY: ev.clientY, pointerType: ev.pointerType, pointerId: ev.pointerId }));
+  }, true);
+  window.addEventListener('resize', closeAll);
+})();
+function svgOf(el, w, h, label) { el.replaceChildren(); const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('width', '100%').attr('role', 'img').attr('aria-label', label); return svg; }
+const C0 = () => dash.colors[0], C1 = () => dash.colors[1] || dash.colors[0];
+
+dash.draw('hist', (el) => {
+  const r = SA.ok('players'); if (!r) return fail(el, 'players');
+  const w = Math.max(300, el.clientWidth), h = 270, m = { l: 34, r: 10, t: 18, b: 32 };
+  const MARK = { son: '손흥민', messi: '메시', ronaldo: '호날두' }, marks = r.data.filter((x) => MARK[x.id]);
+  const top = Math.ceil((d3.max(r.data, (x) => +x.soc) + 1) / 50) * 50;
+  const bins = d3.bin().domain([0, top]).thresholds(d3.range(0, top + 1, 50)).value((x) => +x.soc)(r.data);
+  const x = d3.scaleLinear([0, top], [m.l, w - m.r]), y = d3.scaleLinear([0, d3.max(bins, (b) => b.length)], [h - m.b, m.t]).nice();
+  const hit = (b) => marks.some((p) => +p.soc >= b.x0 && +p.soc < b.x1);
+  const svg = svgOf(el, w, h, 'SOC 50 단위 구간별 선수 수 막대그래프');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 500 ? 6 : 12));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4));
+  const tip = tipper(el);
+  svg.append('g').selectAll('rect').data(bins).join('rect').attr('x', (b) => x(b.x0) + 1).attr('width', (b) => Math.max(0, x(b.x1) - x(b.x0) - 2))
+    .attr('y', (b) => y(b.length)).attr('height', (b) => y(0) - y(b.length)).attr('rx', 2)
+    .style('fill', (b) => hit(b) ? C1() : C0())
+    .on('pointermove', (ev, b) => tip.show([`${b.x0}~${b.x1}: ${b.length}명`, ...b.slice().sort((a, c) => c.soc - a.soc).slice(0, 6).map((p) => `${p.player} ${SA.num(p.soc, 1)}`), ...(b.length > 6 ? [`외 ${b.length - 6}명`] : [])], ev))
+    .on('pointerleave', () => tip.hide());
+  svg.append('g').selectAll('text').data(bins.filter((b) => b.length)).join('text').attr('class', 'lbl').attr('text-anchor', 'middle').attr('x', (b) => (x(b.x0) + x(b.x1)) / 2).attr('y', (b) => y(b.length) - 4).text((b) => b.length);
+  bins.filter(hit).forEach((b) => { const cx = (x(b.x0) + x(b.x1)) / 2, near = cx > w - m.r - 40;
+    marks.filter((p) => +p.soc >= b.x0 && +p.soc < b.x1).sort((a, c) => c.soc - a.soc).forEach((p, i, arr) => {
+      const ly = m.t + 8 + i * 14;
+      if (i === 0) svg.append('line').attr('x1', cx).attr('x2', cx).attr('y1', ly + 5 + (arr.length - 1) * 14).attr('y2', y(b.length) - 16).style('stroke', 'var(--cds-chart-axis)').style('stroke-dasharray', '2 3');
+      svg.append('text').attr('class', 'lbl').attr('x', near ? x(b.x1) - 2 : cx).attr('y', ly).attr('text-anchor', near ? 'end' : 'middle').style('font-weight', 600).text(MARK[p.id] + ' ' + SA.num(p.soc, 0)); }); });
+});
+
+dash.draw('scatter', (el) => {
+  const r = SA.ok('players'), g = SA.ok('reg'); if (!r || !g) return fail(el, r ? 'reg' : 'players');
+  const w = Math.max(300, el.clientWidth), h = 340, m = { l: 44, r: 14, t: 12, b: 36 };
+  const B = Object.fromEntries(g.data.map((d) => [d.term, d.value]));
+  const x = d3.scaleLinear([0, d3.max(r.data, (d) => +d.goals) * 1.03], [m.l, w - m.r]), y = d3.scaleLinear([0, d3.max(r.data, (d) => +d.soc) * 1.03], [h - m.b, m.t]);
+  const svg = svgOf(el, w, h, '골 수와 SOC 산점도, 회귀선과 손흥민 강조');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 500 ? 5 : 8));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
+  svg.append('text').attr('class', 'lbl').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').text('골');
+  svg.append('text').attr('class', 'lbl').attr('x', m.l + 4).attr('y', m.t + 10).text('SOC');
+  const fx = (gl) => B.intercept + B.goal * gl + B.assist * B.mean_assists;
+  const x0 = 0, x1 = x.domain()[1];
+  svg.append('line').attr('x1', x(x0)).attr('y1', y(fx(x0))).attr('x2', x(x1)).attr('y2', y(Math.min(fx(x1), y.domain()[1]))).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 4');
+  const tip = tipper(el);
+  const pts = r.data.slice().sort((a, b) => (a.id === 'son') - (b.id === 'son'));
+  svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (d) => x(+d.goals)).attr('cy', (d) => y(+d.soc)).attr('r', (d) => d.id === 'son' ? 6 : 4)
+    .style('fill', (d) => d.id === 'son' ? C1() : C0()).style('fill-opacity', (d) => d.id === 'son' ? 1 : .55).style('stroke', 'var(--color-bg)')
+    .on('pointermove', (ev, d) => { const pred = B.intercept + B.goal * d.goals + B.assist * d.assists; tip.show([d.player, `SOC ${SA.num(d.soc, 1)} · ${d.goals}골 ${d.assists}도움`, `골·도움으로 기대되는 값 ${SA.num(pred, 0)} (${d.soc - pred >= 0 ? '+' : ''}${SA.num(d.soc - pred, 0)})`], ev); })
+    .on('pointerleave', () => tip.hide());
+  const lab = r.data.filter((d) => ['son', 'messi', 'ronaldo', 'lewandowski', 'neymar', 'griezmann'].includes(d.id));
+  svg.append('g').selectAll('text').data(lab).join('text').attr('class', 'lbl').attr('x', (d) => x(+d.goals) + (d.id === 'messi' ? -8 : 8)).attr('y', (d) => y(+d.soc) + (d.id === 'ronaldo' ? 12 : 4))
+    .attr('text-anchor', (d) => d.id === 'messi' ? 'end' : 'start').style('font-weight', (d) => d.id === 'son' ? 600 : 400).text((d) => d.player)
+    .each(function (d) { if (x(+d.goals) + 8 + this.getComputedTextLength() > w - 2) d3.select(this).attr('text-anchor', 'end').attr('x', x(+d.goals) - 8); });
+});
+
+dash.draw('corr', (el) => {
+  const r = SA.ok('corr'); if (!r || !r.data) return fail(el, 'corr');
+  const rows = r.data, w = Math.max(300, el.clientWidth), bh = 24, m = { t: 6, b: 24 };
+  const h = m.t + m.b + rows.length * bh;
+  const svg = svgOf(el, w, h, 'SOC와 각 항목의 상관계수 막대그래프');
+  const lab = svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl').attr('x', 0).attr('y', (d, i) => m.t + i * bh + bh / 2 + 4).text((d) => d.label);
+  const lw = d3.max(lab.nodes(), (n) => n.getComputedTextLength()) || 110;
+  const x = d3.scaleLinear([Math.min(-0.2, d3.min(rows, (d) => d.r) - 0.05), 1], [lw + 10, w - 44]);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickSize(-(h - m.b - m.t)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5));
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (d) => x(Math.min(0, d.r))).attr('width', (d) => Math.abs(x(d.r) - x(0))).attr('y', (d, i) => m.t + i * bh + 4).attr('height', bh - 8).attr('rx', 2)
+    .style('fill', (d) => Math.abs(d.r) < 0.4 ? 'var(--cds-chart-muted)' : C0());
+  svg.append('g').selectAll('text.v').data(rows).join('text').attr('class', 'lbl').attr('x', (d) => x(Math.max(0, d.r)) + 4).attr('y', (d, i) => m.t + i * bh + bh / 2 + 4).text((d) => SA.num(d.r, 2));
+});
+
+dash.draw('carbars', (el) => {
+  const r = SA.ok('players'); if (!r) return fail(el, 'players');
+  const rows = r.data.slice().sort((a, b) => b.car - a.car).filter((d, i) => i < 20 || d.id === 'son');
+  const w = Math.max(300, el.clientWidth), bh = 20, m = { t: 6, b: 24 }, h = m.t + m.b + rows.length * bh;
+  const svg = svgOf(el, w, h, 'SOC-CAR 상위 20명과 손흥민 막대그래프, 10-peak·5-peak·3-peak 몫');
+  const lab = svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl').attr('x', 0).attr('y', (d, i) => m.t + i * bh + bh / 2 + 4)
+    .style('font-weight', (d) => d.id === 'son' ? 600 : 400).text((d) => d.car_rank + '. ' + d.player);
+  const lw = d3.max(lab.nodes(), (n) => n.getComputedTextLength()) || 120;
+  const x = d3.scaleLinear([0, d3.max(rows, (d) => +d.car) * 1.02], [lw + 10, w - 48]);
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickSize(-(h - m.b - m.t)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 500 ? 4 : 6));
+  const tip = tipper(el), col = (d) => d.id === 'son' ? C1() : C0();
+  const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d, i) => `translate(0,${m.t + i * bh + 3})`)
+    .on('pointermove', (ev, d) => tip.show([d.player, `SOC-CAR ${SA.num(d.car, 1)} (${d.car_rank}위)`, `10-peak 몫 ${SA.num(d.car10, 1)} · 5-peak 몫 ${SA.num(d.car5, 1)} · 3-peak 몫 ${SA.num(d.car3, 1)}`, `SOC ${SA.num(d.soc, 1)} (${d.rank}위)`], ev))
+    .on('pointerleave', () => tip.hide());
+  const seg = [['car10', 0, 1], ['car5', 1, .62], ['car3', 2, .3]], st = (d, k) => k === 0 ? 0 : k === 1 ? +d.car10 : +d.car10 + +d.car5;
+  seg.forEach(([f, k, op]) => g.append('rect').attr('x', (d) => x(st(d, k))).attr('width', (d) => Math.max(0, x(st(d, k) + +d[f]) - x(st(d, k)))).attr('height', bh - 6).attr('rx', 2).style('fill', col).style('fill-opacity', op));
+  g.append('text').attr('class', 'lbl').attr('x', (d) => x(+d.car) + 4).attr('y', bh / 2 + 1).text((d) => SA.num(d.car, 0));
+});
+dash.draw('prlowtbl', (tb) => fillRows(tb, 'peak_ratio_low', [['player'], ['best3', (v) => SA.num(v, 2)], ['best10', (v) => SA.num(v, 2)], ['ratio', (v) => SA.num(v, 0) + '%'], ['rank', (v) => v + '위'], ['car_rank', (v) => v + '위']], 'id', (d) => d.id === 'son'));
+dash.draw('prhightbl', (tb) => fillRows(tb, 'peak_ratio_high', [['player'], ['best3', (v) => SA.num(v, 2)], ['best10', (v) => SA.num(v, 2)], ['ratio', (v) => SA.num(v, 0) + '%'], ['rank', (v) => v + '위'], ['car_rank', (v) => v + '위']], 'id', (d) => d.id === 'son'));
+dash.draw('movertbl', (tb) => fillRows(tb, 'car_movers', [['player'], ['soc', (v) => SA.num(v, 1)], ['rank', (v) => v + '위'], ['car', (v) => SA.num(v, 1)], ['car_rank', (v) => v + '위'], ['move', (v) => (v > 0 ? '▲' + v : '▼' + (-v))], ['best3', (v) => SA.num(v, 1)]], 'id'));
+
+function fillRows(tb, id, cols, key, isSon) {
+  tb.replaceChildren(); const r = SA.ok(id); if (!r || !r.data) return;
+  r.data.forEach((d) => { const tr = document.createElement('tr'); tr.dataset.key = d[key]; if (isSon && isSon(d)) tr.className = 'son';
+    cols.forEach(([f, fmt]) => { const td = document.createElement('td'); td.textContent = fmt ? fmt(d[f], d) : d[f]; tr.append(td); }); tb.append(tr); });
+}
+dash.draw('postbl', (tb) => fillRows(tb, 'pos_stats', [['position'], ['n'], ['mean_soc', (v) => SA.num(v, 0)], ['mean_p90', (v) => SA.num(v, 2)], ['mean_best3', (v) => SA.num(v, 1)]], 'position'));
+dash.draw('hontbl', (tb) => fillRows(tb, 'honours', [['group'], ['n'], ['median_soc', (v) => SA.num(v, 0)], ['median_best3', (v) => SA.num(v, 1)]], 'group'));
+function pctTxt(p) { return p < 10 ? String(Math.round(p * 10) / 10) : String(Math.round(p)); }
+function sonRow(m) { const r = SA.ok('son_ranks'); return r && r.data ? r.data.find((x) => x.metric === m) : null; }
+['soc', 'p90', 'car', 'best3', 'wg_soc', 'wg_car', 'lw_soc', 'lw_p90', 'lw_car'].forEach((m) => {
+  const each = (f, fmt) => dash.draw('sp_' + m + '_' + f[0], (el) => { el.classList.toggle('dash-skeleton', dash.data('son_ranks').status === 'loading'); const row = sonRow(m); el.textContent = row ? fmt(row[f]) : '—'; });
+  each('rank', (v) => SA.num(v, 0)); each('pct', pctTxt); each('of', (v) => SA.num(v, 0));
+});
+const fmtSon = (v, d) => d.metric === 'ucl' ? SA.num(v * 100, 1) + '%' : d.metric === 'elo' ? SA.num(v, 0) : d.metric === 'goals' ? SA.num(v, 0) : d.metric.includes('p90') || d.metric === 'mult' ? SA.num(v, 3) : SA.num(v, 2);
+dash.draw('sontbl', (tb) => fillRows(tb, 'son_ranks', [['label'], ['value', fmtSon], ['rank', (v, d) => v + '위 (상위 ' + pctTxt(d.pct) + '%)'], ['of', (v) => v + '명'], ['median', fmtSon]], 'metric'));
+dash.draw('peertbl', (tb) => {
+  const r = SA.ok('players'); tb.replaceChildren(); if (!r) return;
+  const ids = ['kane', 'salah', 'debruyne', 'son', 'mane', 'hazard', 'sterling', 'saka'];
+  ids.map((i) => r.data.find((d) => d.id === i)).filter(Boolean).forEach((d) => { const tr = document.createElement('tr'); tr.dataset.key = d.id; if (d.id === 'son') tr.className = 'son';
+    [d.player, SA.num(d.soc, 1), d.rank, d.goals, d.assists, SA.num(d.soc_per90, 2), SA.num(d.best3, 1), SA.num(d.multiplier, 2), SA.num(d.ucl_share * 100, 0) + '%'].forEach((t) => { const td = document.createElement('td'); td.textContent = t; tr.append(td); }); tb.append(tr); });
+});
+
+dash.draw('seasons', (el) => {
+  const r = SA.ok('son_seasons'); if (!r) return fail(el, 'son_seasons');
+  const rows = r.data, w = Math.max(300, el.clientWidth), h = 260, m = { l: 34, r: 12, t: 14, b: 46 };
+  const x = d3.scalePoint(rows.map((d) => d.season), [m.l + 6, w - m.r - 6]), y = d3.scaleLinear([0, d3.max(rows, (d) => +d.soc) * 1.1], [h - m.b, m.t]).nice();
+  const svg = svgOf(el, w, h, '손흥민 시즌별 SOC 선그래프');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  const step = w < 520 ? 3 : 2;
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(rows.map((d) => d.season).filter((s, i) => i % step === 0 || i === rows.length - 1)))
+    .selectAll('text').attr('transform', 'rotate(-35)').attr('text-anchor', 'end').attr('dx', '-4').attr('dy', '6');
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4));
+  svg.append('path').datum(rows).attr('d', d3.line().x((d) => x(d.season)).y((d) => y(+d.soc))).style('fill', 'none').style('stroke', C1()).style('stroke-width', 2);
+  const tip = tipper(el);
+  svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (d) => x(d.season)).attr('cy', (d) => y(+d.soc)).attr('r', 4).style('fill', C1()).style('stroke', 'var(--color-bg)')
+    .on('pointermove', (ev, d) => tip.show([`${d.season} ${d.club}`, `SOC ${SA.num(d.soc, 1)}`, `출전 ${d3.format(',')(d.minutes)}분`], ev)).on('pointerleave', () => tip.hide());
+  const best = rows.reduce((a, b) => +b.soc > +a.soc ? b : a);
+  svg.append('text').attr('class', 'lbl').attr('x', x(best.season)).attr('y', y(+best.soc) - 8).attr('text-anchor', 'middle').text(SA.num(best.soc, 1));
+});
+
+dash.draw('lwbars', (el) => {
+  const r = SA.ok('players'); if (!r) return fail(el, 'players');
+  const son = r.data.find((d) => d.id === 'son'); const rows = r.data.filter((d) => son && d.position === son.position).sort((a, b) => b.soc - a.soc);
+  const w = Math.max(300, el.clientWidth), bh = 20, m = { t: 4, b: 22 }, h = m.t + m.b + rows.length * bh;
+  const svg = svgOf(el, w, h, '왼쪽 윙어 SOC 막대그래프, 손흥민 강조');
+  const lab = svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl').attr('x', 0).attr('y', (d, i) => m.t + i * bh + bh / 2 + 4).style('font-weight', (d) => d.id === 'son' ? 600 : 400).text((d) => d.player);
+  const lw = d3.max(lab.nodes(), (n) => n.getComputedTextLength()) || 100;
+  const x = d3.scaleLinear([0, d3.max(rows, (d) => +d.soc)], [lw + 8, w - 46]);
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(4));
+  const tip = tipper(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', x(0)).attr('width', (d) => x(+d.soc) - x(0)).attr('y', (d, i) => m.t + i * bh + 3).attr('height', bh - 6).attr('rx', 2)
+    .style('fill', (d) => d.id === 'son' ? C1() : C0()).style('fill-opacity', (d) => d.id === 'son' ? 1 : .7)
+    .on('pointermove', (ev, d) => tip.show([d.player, `SOC ${SA.num(d.soc, 1)} · 전체 ${d.rank}위`, `90분당 ${SA.num(d.soc_per90, 2)} · 최고 3시즌 ${SA.num(d.best3, 1)}`], ev)).on('pointerleave', () => tip.hide());
+  svg.append('g').selectAll('text.v').data(rows).join('text').attr('class', 'lbl').attr('x', (d) => x(+d.soc) + 4).attr('y', (d, i) => m.t + i * bh + bh / 2 + 4).text((d) => SA.num(d.soc, 0));
+});
+
+// ── 한 시즌 SOC 기준 (2021-22~2025-26 5대 리그 추정 · 계산기 430명 시즌) ──
+const MINS = 900, THRESH = [10, 20, 30, 40, 50, 65], TOPN = 20;
+const LG = (r) => String(r.league).split(' → ')[0];
+const LGS = ['프리미어리그', '분데스리가', '라리가', '리그1', '세리에A'];
+const POSS = ['중앙 공격수', '윙어', '공격형 MF', '중앙 MF', '수비형 MF', '풀백', '센터백', '골키퍼'];
+const ATTP = new Set(['중앙 공격수', '윙어', '공격형 MF', '중앙 MF', '수비형 MF']);
+const POS_STD = { '중앙 공격수': 100, '윙어': 75, '공격형 MF': 70, '중앙 MF': 35, '수비형 MF': 20, '풀백': 20, '센터백': 15 };
+const CALC_STD = { '중앙 공격수': 100, '처진 공격수': 100, '왼쪽 윙어': 75, '오른쪽 윙어': 75, '공격형 MF': 70, '중앙 MF': 35, '수비형 MF': 20, '왼쪽 풀백': 20, '오른쪽 풀백': 20, '중앙 수비수': 15 };
+dash.loader('league5s', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
+dash.loader('calib5', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
+dash.loader('seasons150', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
+const POSK5 = ['pos_cf', 'pos_wg', 'pos_am', 'pos_cm', 'pos_dm', 'pos_fb', 'pos_cb', 'pos_gk'];
+const pfmt = (v) => v == null || isNaN(v) ? '—' : v === 0 ? '0' : v < 1 ? SA.num(v, 2) : SA.num(v, 1);
+const share = (v, t) => 100 * v.filter((x) => x >= t).length / v.length;
+
+dash.calc('scale_stats', { inputs: ['league5s', 'seasons150'], title: '시즌 SOC 집단 요약', description: '900분 이상 기준 5대 리그 추정·계산기 430명 시즌의 인원과 중앙값',
+  fn: (lg, ss) => {
+    const a = lg.filter((r) => +r.minutes >= MINS).map((r) => +r.soc), b = ss.filter((r) => +r.minutes >= MINS).map((r) => +r.soc);
+    return [{ stat: 'att_n', value: lg.filter((r) => +r.minutes >= MINS && ATTP.has(r.position)).length }, { stat: 'big5_n', value: a.length }, { stat: 'big5_median', value: d3.median(a) }, { stat: 's150_n', value: b.length }, { stat: 's150_median', value: d3.median(b) }];
+  } });
+
+dash.calc('thresholds', { inputs: ['league5s', 'seasons150'], title: '기준별 상위 비율', description: '시즌 SOC가 10·20·30·40·50·65 이상인 비율(%): 계산기 430명·5대 리그 전체·수비수와 골키퍼를 뺀 5대 리그·5대 리그 포지션별, 5대 리그 한 시즌 평균 인원, 900분 이상 시즌만',
+  fn: (lg, ss) => {
+    const p = lg.filter((r) => +r.minutes >= MINS), a = p.map((r) => +r.soc), b = ss.filter((r) => +r.minutes >= MINS).map((r) => +r.soc), ns = new Set(p.map((r) => r.season)).size;
+    const att = p.filter((r) => ATTP.has(r.position)).map((r) => +r.soc), bp = Object.fromEntries(POSS.map((q, i) => [POSK5[i], p.filter((r) => r.position === q).map((r) => +r.soc)]));
+    return THRESH.map((t) => ({ t, pct_150: share(b, t), pct_big5: share(a, t), pct_att: share(att, t), per_season: a.filter((x) => x >= t).length / ns, ...Object.fromEntries(POSK5.map((k) => [k, share(bp[k], t)])) }));
+  } });
+
+// ── 시즌 SOC 구간별 분포(히스토그램) ──
+const HBIN = 5, HMAX = 65;
+const HGROUPS = [['s150', '계산기 430명'], ['big5', '5대 리그 전체'], ['att', '수비수·골키퍼 제외']];
+window.SA_HIST = window.SA_HIST || 'all';
+dash.calc('season_hist', { inputs: ['league5s', 'seasons150'], title: '시즌 SOC 구간별 분포', description: '900분 이상 시즌을 시즌 SOC 5 단위 구간(65 이상은 한 구간)으로 나눈 비율(%)과 시즌 수: 계산기 430명·5대 리그 전체·수비수와 골키퍼를 뺀 5대 리그',
+  fn: (lg, ss) => {
+    const p = lg.filter((r) => +r.minutes >= MINS);
+    const V = { s150: ss.filter((r) => +r.minutes >= MINS).map((r) => +r.soc), big5: p.map((r) => +r.soc), att: p.filter((r) => ATTP.has(r.position)).map((r) => +r.soc) };
+    const rows = [];
+    for (let lo = 0; lo <= HMAX; lo += HBIN) {
+      const hi = lo >= HMAX ? null : lo + HBIN, inb = (x) => x >= lo && (hi == null || x < hi);
+      const row = { bin: hi == null ? lo + ' 이상' : lo + '~' + hi, lo };
+      for (const [k] of HGROUPS) { const n = V[k].filter(inb).length; row['n_' + k] = n; row['pct_' + k] = V[k].length ? 100 * n / V[k].length : 0; }
+      rows.push(row);
+    }
+    return rows;
+  } });
+dash.draw('season_hist', (el) => {
+  const r = SA.ok('season_hist'); el.classList.toggle('dash-skeleton', dash.data('season_hist').status === 'loading'); if (!r || !r.data) return fail(el, 'season_hist');
+  const sel = window.SA_HIST, gs = HGROUPS.map((g, i) => [...g, i]).filter(([k]) => sel === 'all' || sel === k);
+  const rows = r.data, w = Math.max(300, el.clientWidth), narrow = w < 560, h = 340;
+  const m = { l: 44, r: 8, t: narrow ? 52 : 30, b: narrow ? 58 : 40 };
+  const x0 = d3.scaleBand(rows.map((d) => d.bin), [m.l, w - m.r]).paddingInner(0.18).paddingOuter(0.05);
+  const x1 = d3.scaleBand(gs.map((g) => g[0]), [0, x0.bandwidth()]).padding(0.08);
+  const y = d3.scaleLinear([0, d3.max(rows, (d) => d3.max(gs, (g) => d['pct_' + g[0]])) * 1.08 || 1], [h - m.b, m.t]).nice();
+  const col = (i) => dash.colors[i % dash.colors.length];
+  const svg = svgOf(el, w, h, '시즌 SOC 5 단위 구간별 시즌 비율 막대그래프: ' + gs.map((g) => g[1]).join(', '));
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat('')).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => v + '%'));
+  const xa = svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x0).tickValues(rows.map((d) => d.bin).filter((b, i) => !narrow || i % 2 === 0)));
+  xa.selectAll('text').attr('transform', narrow ? 'rotate(-40)' : null).attr('text-anchor', narrow ? 'end' : 'middle').attr('dx', narrow ? '-0.4em' : null).attr('dy', narrow ? '0.5em' : null);
+  svg.append('text').attr('class', 'lbl').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').text('시즌 SOC');
+  const lg = svg.append('g').attr('transform', `translate(${m.l},${narrow ? 12 : 14})`); let lx = 0, ly = 0;
+  gs.forEach(([k, name, i]) => { const t = lg.append('text').attr('class', 'lbl').attr('x', lx + 16).attr('y', ly + 4).text(name); const tw = (t.node().getComputedTextLength && t.node().getComputedTextLength()) || name.length * 11;
+    lg.append('rect').attr('x', lx).attr('y', ly - 5).attr('width', 11).attr('height', 11).attr('rx', 2).style('fill', col(i)); lx += tw + 34; if (narrow && lx > w - m.l - 120) { lx = 0; ly += 16; } });
+  const tip = tipper(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d) => `translate(${x0(d.bin)},0)`);
+  g.selectAll('rect').data((d) => gs.map(([k, name, i]) => ({ d, k, name, i }))).join('rect')
+    .attr('x', (q) => x1(q.k)).attr('width', x1.bandwidth()).attr('y', (q) => y(q.d['pct_' + q.k])).attr('height', (q) => Math.max(0, y(0) - y(q.d['pct_' + q.k]))).attr('rx', 1.5).style('fill', (q) => col(q.i));
+  g.append('rect').attr('x', 0).attr('y', m.t).attr('width', x0.bandwidth()).attr('height', h - m.b - m.t).style('fill', 'transparent')
+    .on('pointermove', (ev, d) => tip.show([`시즌 SOC ${d.bin}`, ...gs.map(([k, name]) => `${name} ${pfmt(d['pct_' + k])}% (${SA.num(d['n_' + k], 0)}시즌)`)], ev)).on('pointerleave', () => tip.hide());
+});
+document.querySelectorAll('#histsel').forEach((s) => { s.value = window.SA_HIST; s.addEventListener('change', () => { window.SA_HIST = s.value || 'all'; dash.draw('season_hist'); }); });
+
+// ── 포지션 기준 비율·공격수 환산 ──
+dash.calc('pos_ratio', { inputs: ['league5s'], title: '포지션 기준 비율', description: '900분 이상 선수-시즌의 포지션별 시즌 SOC 중앙값과 중앙 공격수 대비 비율(중앙값·위아래 10% 절사평균·90분당), 기준 비율은 이를 반올림해 정한 값',
+  fn: (lg) => {
+    const p = lg.filter((r) => +r.minutes >= MINS), tm = (v) => { v = v.slice().sort(d3.ascending); const k = Math.floor(v.length * 0.1); return d3.mean(v.slice(k, v.length - k)); };
+    const st = (q) => { const v = p.filter((r) => r.position === q); const s = v.map((r) => +r.soc); return { n: v.length, median: d3.median(s), trim: tm(s), p90: 90 * d3.sum(s) / d3.sum(v, (r) => +r.minutes) }; };
+    const b = st('중앙 공격수');
+    return Object.keys(POS_STD).map((q) => { const o = st(q); return { position: q, n: o.n, median: o.median, r_median: 100 * o.median / b.median, r_trim: 100 * o.trim / b.trim, r_p90: 100 * o.p90 / b.p90, std: POS_STD[q] }; });
+  } });
+dash.calc('adj_big5', { inputs: ['league5s'], title: '5대 리그 포지션별 환산 전후', description: '900분 이상 선수-시즌의 포지션별 시즌 SOC 중앙값·20 이상 비율(%)을 그대로와 공격수 환산(× 100 ÷ 기준 비율)으로',
+  fn: (lg) => { const p = lg.filter((r) => +r.minutes >= MINS);
+    return Object.keys(POS_STD).map((q) => { const s = p.filter((r) => r.position === q).map((r) => +r.soc), a = s.map((x) => x * 100 / POS_STD[q]);
+      return { position: q, n: s.length, med_raw: d3.median(s), med_adj: d3.median(a), p20_raw: 100 * s.filter((x) => x >= 20).length / s.length, p20_adj: 100 * a.filter((x) => x >= 20).length / a.length }; }); } });
+dash.calc('adj_calc', { inputs: ['players'], title: '계산기 포지션별 환산 전후', description: '계산기 선수의 포지션별 SOC 중앙값과 공격수 환산 SOC 중앙값, 430명 중 평균 순위(그대로·환산)',
+  fn: (players) => { const v = players.filter((r) => CALC_STD[r.position]).map((r) => ({ ...r, adj: +r.soc * 100 / CALC_STD[r.position] }));
+    v.slice().sort((a, b) => b.adj - a.adj).forEach((r, i) => { r.arank = i + 1; });
+    return Object.keys(CALC_STD).map((q) => { const g = v.filter((r) => r.position === q); return g.length ? { position: q, n: g.length, std: CALC_STD[q], med_raw: d3.median(g, (r) => +r.soc), med_adj: d3.median(g, (r) => r.adj), rank_raw: d3.mean(g, (r) => +r.rank), rank_adj: d3.mean(g, (r) => r.arank) } : null; }).filter(Boolean); } });
+dash.calc('adj_top', { inputs: ['players'], title: '공격수 환산 SOC 상위 20명', description: '계산기 선수를 공격수 환산 SOC(SOC × 100 ÷ 기준 비율) 순으로 정렬한 상위 20명과 원래 SOC 순위',
+  fn: (players) => players.filter((r) => CALC_STD[r.position]).map((r) => ({ id: r.id, player: r.player, position: r.position, soc: +r.soc, rank: +r.rank, adj: +r.soc * 100 / CALC_STD[r.position] }))
+    .sort((a, b) => b.adj - a.adj).map((r, i) => ({ ...r, arank: i + 1 })).slice(0, 20) });
+dash.draw('ratiotbl', (tb) => fillRows(tb, 'pos_ratio', [['position'], ['n', (v) => d3.format(',')(v)], ['median', (v) => SA.num(v, 2)], ['r_median', (v) => SA.num(v, 0)], ['r_trim', (v) => SA.num(v, 0)], ['r_p90', (v) => SA.num(v, 0)], ['std']], 'position'));
+dash.draw('adjb5tbl', (tb) => fillRows(tb, 'adj_big5', [['position'], ['n', (v) => d3.format(',')(v)], ['med_raw', (v) => SA.num(v, 1)], ['med_adj', (v) => SA.num(v, 1)], ['p20_raw', (v) => pfmt(v) + '%'], ['p20_adj', (v) => pfmt(v) + '%']], 'position'));
+dash.draw('adjcalctbl', (tb) => fillRows(tb, 'adj_calc', [['position'], ['n'], ['std'], ['med_raw', (v) => SA.num(v, 0)], ['med_adj', (v) => SA.num(v, 0)], ['rank_raw', (v) => SA.num(v, 0) + '위'], ['rank_adj', (v) => SA.num(v, 0) + '위']], 'position'));
+dash.draw('adjtoptbl', (tb) => fillRows(tb, 'adj_top', [['player'], ['position'], ['soc', (v) => SA.num(v, 1)], ['rank', (v) => v + '위'], ['adj', (v) => SA.num(v, 1)], ['arank', (v) => v + '위']], 'id'));
+
+dash.calc('curve', { inputs: ['league5s', 'seasons150'], title: '상위 비율별 시즌 SOC', description: '집단별로 상위 p%에 해당하는 시즌 SOC(분위수), 900분 이상',
+  fn: (lg, ss) => {
+    const P = [0.1, 0.2, 0.3, 0.5, 0.7, 1, 1.5, 2, 3, 4, 5, 7, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100];
+    const groups = [['계산기 430명 (실제)', ss], ['5대 리그 전체', lg], ...LGS.map((l) => [l, lg.filter((r) => LG(r) === l)])];
+    return groups.flatMap(([group, rows]) => { const v = rows.filter((r) => +r.minutes >= MINS).map((r) => +r.soc).sort(d3.ascending);
+      return P.filter((p) => p >= 100 / v.length || p === 100).map((p) => ({ group, top_pct: p, soc: d3.quantileSorted(v, 1 - p / 100) })); });
+  } });
+
+dash.calc('lg_stats', { inputs: ['league5s'], title: '리그별 시즌 SOC', description: '900분 이상 선수-시즌의 리그별 인원·중앙값·평균·상위 10%·상위 1%·20·30 이상 비율·최고 선수',
+  fn: (lg) => {
+    const pool = lg.filter((r) => +r.minutes >= MINS);
+    const one = (league, v) => { const s = v.map((r) => +r.soc).sort(d3.ascending), top = v.reduce((a, b) => +b.soc > +a.soc ? b : a);
+      return { league, n: s.length, median: d3.quantileSorted(s, .5), mean: d3.mean(s), p90: d3.quantileSorted(s, .9), p99: d3.quantileSorted(s, .99), pct20: share(s, 20), pct30: share(s, 30), best: top.player, best_season: top.season, best_soc: +top.soc }; };
+    return [...LGS.map((l) => one(l, pool.filter((r) => LG(r) === l))).sort((a, b) => b.median - a.median), one('5대 리그 전체', pool)];
+  } });
+
+dash.calc('pos_lg', { inputs: ['league5s'], title: '리그 × 포지션 중앙값', description: '900분 이상 선수-시즌의 리그·포지션별 인원, 시즌 SOC 중앙값, 상위 10%',
+  fn: (lg) => {
+    const pool = lg.filter((r) => +r.minutes >= MINS), out = [];
+    [...LGS, '5대 리그 전체'].forEach((l) => POSS.forEach((p) => { const s = pool.filter((r) => (l === '5대 리그 전체' || LG(r) === l) && r.position === p).map((r) => +r.soc).sort(d3.ascending);
+      if (s.length) out.push({ league: l, position: p, n: s.length, median: d3.quantileSorted(s, .5), p90: d3.quantileSorted(s, .9) }); }));
+    return out;
+  } });
+
+dash.calc('season_stats', { inputs: ['league5s'], title: '시즌별 분포', description: '900분 이상 선수의 시즌별 인원·중앙값·상위 10%·상위 1%·20·30·40 이상 인원·최고 선수',
+  fn: (lg) => d3.groups(lg.filter((r) => +r.minutes >= MINS), (r) => r.season).map(([season, v]) => { const s = v.map((r) => +r.soc).sort(d3.ascending), top = v.reduce((a, b) => +b.soc > +a.soc ? b : a);
+    return { season, n: s.length, median: d3.quantileSorted(s, .5), p90: d3.quantileSorted(s, .9), p99: d3.quantileSorted(s, .99), n20: s.filter((x) => x >= 20).length, n30: s.filter((x) => x >= 30).length, n40: s.filter((x) => x >= 40).length, best: top.player, best_soc: +top.soc }; }).sort((a, b) => d3.descending(a.season, b.season)) });
+
+dash.calc('calib_stats', { inputs: ['calib5'], title: '추정 오차', description: '실제 SOC 5 이상 선수-시즌의 추정/실제 비율 중앙값, ±15%·±25% 안 비율(%)',
+  fn: (c) => { const r = c.filter((d) => +d.actual >= 5).map((d) => d.est / d.actual);
+    return [{ stat: 'n', value: r.length }, { stat: 'median', value: d3.median(r) }, { stat: 'within15', value: 100 * r.filter((x) => x >= .85 && x <= 1.15).length / r.length }, { stat: 'within25', value: 100 * r.filter((x) => x >= .75 && x <= 1.25).length / r.length }]; } });
+
+[['b5n','scale_stats','stat','big5_n','value',0],['b5n2','scale_stats','stat','big5_n','value',0],['attn','scale_stats','stat','att_n','value',0],['b5med','scale_stats','stat','big5_median','value',1],['s150n','scale_stats','stat','s150_n','value',0],['s150med','scale_stats','stat','s150_median','value',1],
+ ['b5p20','thresholds','t','20','pct_big5',1],['b5c20','thresholds','t','20','per_season',0],['b5p40','thresholds','t','40','pct_big5',1],['b5c40','thresholds','t','40','per_season',0],
+ ['cbn','calib_stats','stat','n','value',0],['cbmed','calib_stats','stat','median','value',2],['cb15','calib_stats','stat','within15','value',0],['cb25','calib_stats','stat','within25','value',0],
+ ...THRESH.flatMap((t) => [['tpat_' + t,'thresholds','t',String(t),'pct_att',t >= 40 ? 2 : 1],['tp150_' + t,'thresholds','t',String(t),'pct_150',1],['tpb5_' + t,'thresholds','t',String(t),'pct_big5',t >= 40 ? 2 : 1],['tpc_' + t,'thresholds','t',String(t),'per_season',t >= 50 ? 1 : 0]])
+].forEach(([name, id, k, v, f, d]) => dash.draw(name, (el) => setText(el, id, k, v, f, d)));
+
+dash.draw('postpct', (tb) => fillRows(tb, 'thresholds', [['t', (v) => v + ' 이상'], ...POSK5.map((k) => [k, (v) => +v === 0 ? '없음' : '상위 ' + pfmt(v) + '%'])], 't'));
+
+dash.draw('pctcurve', (el) => {
+  const r = SA.ok('curve'); if (!r || !r.data) return fail(el, 'curve');
+  const groups = d3.groups(r.data, (d) => d.group), w = Math.max(300, el.clientWidth), narrow = w < 560;
+  const h = 340, m = { l: 40, r: narrow ? 12 : 140, t: 12, b: narrow ? 120 : 38 };
+  const x = d3.scaleLog([100, 0.1], [m.l, w - m.r]), y = d3.scaleLinear([0, d3.max(r.data, (d) => d.soc) * 1.05], [h - m.b, m.t]).nice();
+  const col = (i) => dash.colors[i % dash.colors.length];
+  const svg = svgOf(el, w, h, '집단별 상위 비율에 따른 시즌 SOC 선그래프');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues([0.1, 0.5, 1, 2, 5, 10, 20, 50, 100].filter((v) => [0.1, 1, 10, 100].includes(v) || (w - m.l - m.r) > 760)).tickFormat((v) => '상위 ' + v + '%'))
+    .selectAll('text').attr('transform', narrow ? 'rotate(-35)' : null).attr('text-anchor', narrow ? 'end' : 'middle');
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6));
+  THRESH.forEach((t) => { if (t < y.domain()[1]) svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '3 4'); });
+  const line = d3.line().x((d) => x(d.top_pct)).y((d) => y(d.soc));
+  groups.forEach(([g, v], i) => svg.append('path').datum(v).attr('d', line).style('fill', 'none').style('stroke', col(i)).style('stroke-width', i < 2 ? 3 : 1.5).style('stroke-dasharray', i === 0 ? null : i === 1 ? null : '5 3'));
+  if (!narrow) { const ends = groups.map(([g, v], i) => ({ g, i, y: y(v[0].soc) })).sort((a, b) => a.y - b.y); let last = -1e9; ends.forEach((e) => { e.ly = Math.max(e.y, last + 15); last = e.ly; });
+    let floor = h - m.b - 6; for (let k = ends.length - 1; k >= 0; k--) { if (ends[k].ly > floor) ends[k].ly = floor; floor = ends[k].ly - 15; }
+    svg.append('g').selectAll('text').data(ends).join('text').attr('class', 'lbl').attr('x', w - m.r + 6).attr('y', (e) => e.ly + 4).style('fill', (e) => col(e.i)).style('font-weight', (e) => e.i < 2 ? 600 : 400).text((e) => e.g); }
+  else { const lg = svg.append('g').attr('transform', `translate(${m.l},${h - m.b + 62})`);
+    groups.forEach(([g], i) => { const gx = (i % 2) * ((w - m.l) / 2), gy = Math.floor(i / 2) * 15; lg.append('rect').attr('x', gx).attr('y', gy - 8).attr('width', 12).attr('height', 3).style('fill', col(i)); lg.append('text').attr('class', 'lbl').attr('x', gx + 16).attr('y', gy - 3).text(g); }); }
+  const tip = tipper(el), guide = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-axis)').style('display', 'none');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', w - m.l - m.r).attr('height', h - m.t - m.b).style('fill', 'transparent')
+    .on('pointermove', (ev) => { const px = d3.pointer(ev)[0], p = x.invert(px); const near = groups[1][1].reduce((a, b) => Math.abs(Math.log(b.top_pct / p)) < Math.abs(Math.log(a.top_pct / p)) ? b : a).top_pct;
+      guide.attr('x1', x(near)).attr('x2', x(near)).style('display', null);
+      tip.show([`상위 ${near}%`, ...groups.map(([g, v]) => { const d = v.find((q) => q.top_pct === near); return d ? `${g} ${SA.num(d.soc, 1)}` : null; }).filter(Boolean)], ev); })
+    .on('pointerleave', () => { tip.hide(); guide.style('display', 'none'); });
+});
+
+dash.draw('lgtbl', (tb) => fillRows(tb, 'lg_stats', [['league'], ['n'], ['median', (v) => SA.num(v, 1)], ['mean', (v) => SA.num(v, 1)], ['p90', (v) => SA.num(v, 1)], ['p99', (v) => SA.num(v, 1)], ['pct20', (v) => SA.num(v, 1) + '%'], ['pct30', (v) => SA.num(v, 1) + '%'], ['best', (v, d) => `${v} ${d.best_season} ${SA.num(d.best_soc, 1)}`]], 'league', (d) => d.league === '5대 리그 전체'));
+
+dash.draw('heat', (el) => {
+  const r = SA.ok('pos_lg'); if (!r || !r.data) return fail(el, 'pos_lg');
+  const rowsL = [...LGS, '5대 리그 전체'], w = Math.max(300, el.clientWidth), narrow = w < 560;
+  const m = { l: narrow ? 74 : 104, t: narrow ? 60 : 30, r: 4, b: 4 }, ch = 34, h = m.t + m.b + rowsL.length * ch;
+  const cw = (w - m.l - m.r) / POSS.length, max = d3.max(r.data, (d) => d.median);
+  const svg = svgOf(el, w, h, '리그와 포지션별 시즌 SOC 중앙값 히트맵');
+  const op = d3.scaleLinear([0, max], [0.06, 0.95]);
+  svg.append('g').selectAll('text').data(POSS).join('text').attr('class', 'lbl').attr('text-anchor', narrow ? 'start' : 'middle')
+    .attr('transform', (p, i) => narrow ? `translate(${m.l + i * cw + cw / 2},${m.t - 6}) rotate(-40)` : `translate(${m.l + i * cw + cw / 2},${m.t - 10})`).text((p) => p);
+  svg.append('g').selectAll('text').data(rowsL).join('text').attr('class', 'lbl').attr('x', 0).attr('y', (l, i) => m.t + i * ch + ch / 2 + 4).style('font-weight', (l) => l === '5대 리그 전체' ? 600 : 400).text((l) => l);
+  const tip = tipper(el), cell = (l, p) => r.data.find((d) => d.league === l && d.position === p);
+  const data = rowsL.flatMap((l, i) => POSS.map((p, j) => ({ i, j, d: cell(l, p) }))).filter((c) => c.d);
+  const g = svg.append('g').selectAll('g').data(data).join('g').attr('transform', (c) => `translate(${m.l + c.j * cw},${m.t + c.i * ch})`);
+  g.append('rect').attr('x', 1).attr('y', 1).attr('width', cw - 2).attr('height', ch - 2).attr('rx', 3).style('fill', C0()).style('fill-opacity', (c) => op(c.d.median))
+    .on('pointermove', (ev, c) => tip.show([`${c.d.league} · ${c.d.position}`, `중앙값 ${SA.num(c.d.median, 1)} · 상위 10% ${SA.num(c.d.p90, 1)}`, `${c.d.n}명`], ev)).on('pointerleave', () => tip.hide());
+  g.append('text').attr('class', 'lbl').attr('x', cw / 2).attr('y', ch / 2 + 4).attr('text-anchor', 'middle').style('pointer-events', 'none')
+    .style('fill', (c) => op(c.d.median) > 0.55 ? 'var(--color-bg)' : 'var(--color-fg)').text((c) => SA.num(c.d.median, 1));
+});
+
+dash.draw('toptbl', (tb) => {
+  const r = SA.ok('league5s'); tb.replaceChildren(); if (!r) return;
+  const lg = dash.params().lg || '', sn = dash.params().sn || '';
+  r.data.filter((d) => +d.minutes >= MINS && (!lg || LG(d) === lg) && (!sn || d.season === sn)).sort((a, b) => b.soc - a.soc).slice(0, TOPN).forEach((d) => {
+    const tr = document.createElement('tr'); tr.dataset.key = d.season + '|' + d.player;
+    [d.player, d.season, lg ? d.club : `${d.club} (${d.league})`, d.position, d.goals, d.assists, d3.format(',')(d.minutes), SA.num(d.soc_league, 1), SA.num(d.soc_europe, 1), SA.num(d.soc_cup, 1), SA.num(d.soc, 1)]
+      .forEach((t, i) => { const td = document.createElement('td'); td.textContent = t; if (i === 10) td.style.fontWeight = '600'; tr.append(td); }); tb.append(tr); });
+});
+dash.draw('seasontbl', (tb) => fillRows(tb, 'season_stats', [['season', (v) => '20' + v.slice(0, 2) + '-' + v.slice(3)], ['n'], ['median', (v) => SA.num(v, 1)], ['p90', (v) => SA.num(v, 1)], ['p99', (v) => SA.num(v, 1)], ['n20'], ['n30'], ['n40'], ['best', (v, d) => `${v} ${SA.num(d.best_soc, 1)}`]], 'season'));
+dash.draw('calibplot', (el) => {
+  const r = SA.ok('calib5'); if (!r) return fail(el, 'calib5');
+  const pts = r.data.filter((d) => +d.actual >= 5), w = Math.max(300, el.clientWidth), h = Math.min(420, Math.max(280, w * 0.55)), m = { l: 40, r: 12, t: 12, b: 36 };
+  const mx = d3.max(pts, (d) => Math.max(+d.actual, +d.est)) * 1.05;
+  const x = d3.scaleLinear([0, mx], [m.l, w - m.r]), y = d3.scaleLinear([0, mx], [h - m.b, m.t]);
+  const svg = svgOf(el, w, h, '실제 SOC와 추정 SOC 산점도');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(6));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
+  svg.append('text').attr('class', 'lbl').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').text('계산기 실제 SOC');
+  svg.append('text').attr('class', 'lbl').attr('x', m.l + 4).attr('y', m.t + 10).text('추정 SOC');
+  svg.append('line').attr('x1', x(0)).attr('y1', y(0)).attr('x2', x(mx)).attr('y2', y(mx)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 4');
+  const tip = tipper(el);
+  svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (d) => x(+d.actual)).attr('cy', (d) => y(+d.est)).attr('r', 4).style('fill', C0()).style('fill-opacity', .6).style('stroke', 'var(--color-bg)')
+    .on('pointermove', (ev, d) => tip.show([`${d.player} ${d.season}`, `실제 ${SA.num(d.actual, 1)} · 추정 ${SA.num(d.est, 1)} (${SA.num(100 * (d.est / d.actual - 1), 0)}%)`, `${d.goals}골 ${d.assists}도움`], ev)).on('pointerleave', () => tip.hide());
+});
+document.querySelectorAll('#lgsel').forEach((s) => { s.value = dash.params().lg || ''; s.addEventListener('change', () => { dash.setParams({ lg: s.value || null }); dash.draw('toptbl'); }); });
+document.querySelectorAll('#snsel').forEach((s) => { s.value = dash.params().sn || ''; s.addEventListener('change', () => { dash.setParams({ sn: s.value || null }); dash.draw('toptbl'); }); });
+
+// ── 꾸준함: 시즌 SOC 연속 기록 ──
+const STK = [15, 20, 30, 40], STKN = 15;
+const stkT = () => { const v = +dash.params().stk; return STK.includes(v) ? v : 15; };
+const skey = (s) => +String(s).slice(0, 4) + (String(s).includes('-') ? 1 : 0.5);
+dash.calc('streaks', { inputs: ['seasons150'], title: '시즌 SOC 연속 기록', description: '선수·기준(15·20·30·40)별 기준 이상 시즌의 최장 연속 길이와 시작·끝 시즌, 기준 이상 시즌 수, 전체 시즌 수(시즌 중간 시점 순서)',
+  fn: (ss) => d3.groups(ss, (r) => r.player).flatMap(([player, rs]) => {
+    rs = rs.slice().sort((a, b) => skey(a.season) - skey(b.season));
+    return STK.map((t) => { let best = 0, bs = null, be = null, cur = 0, cs = null;
+      rs.forEach((r) => { if (+r.soc >= t) { if (!cur) cs = r.season; cur++; if (cur > best) { best = cur; bs = cs; be = r.season; } } else cur = 0; });
+      const total = rs.filter((r) => +r.soc >= t).length;
+      return { key: player + '|' + t, t, player, id: rs[0].id, streak: best, start: bs, end: be, total, seasons: rs.length, share: total / rs.length }; });
+  }) });
+function stkRows() { const r = SA.ok('streaks'); if (!r || !r.data) return null; const t = stkT();
+  return r.data.filter((d) => d.t === t).sort((a, b) => b.streak - a.streak || b.total - a.total || d3.ascending(a.player, b.player)); }
+dash.draw('stk_t', (el) => { el.textContent = stkT(); });
+dash.draw('stk_top', (el) => { const r = stkRows(); el.textContent = r && r.length ? r[0].player : '—'; });
+dash.draw('stk_topn', (el) => { const r = stkRows(); el.textContent = r && r.length ? r[0].streak : '—'; });
+dash.draw('stk_son', (el) => { const r = stkRows(); const s = r && r.find((d) => d.id === 'son'); el.textContent = s ? s.streak : '—'; });
+dash.draw('stk_sonrk', (el) => { const r = stkRows(); const s = r && r.find((d) => d.id === 'son'); el.textContent = s ? 1 + r.filter((d) => d.streak > s.streak).length : '—'; });
+dash.draw('stktbl', (tb) => {
+  tb.replaceChildren(); const r = stkRows(); if (!r) return;
+  const son = r.find((d) => d.id === 'son'), top = r.slice(0, STKN); if (son && !top.includes(son)) top.push(son);
+  top.forEach((d) => { const tr = document.createElement('tr'); tr.dataset.key = d.player; if (d.id === 'son') tr.className = 'son';
+    [d.player, d.streak + '시즌', d.start || '—', d.end || '—', d.total, d.seasons, SA.num(d.share * 100, 0) + '%'].forEach((t) => { const td = document.createElement('td'); td.textContent = t; tr.append(td); }); tb.append(tr); });
+});
+dash.draw('stkstrip', (el) => {
+  const r = stkRows(), s = SA.ok('seasons150'); if (!r || !s) return fail(el, s ? 'streaks' : 'seasons150');
+  const t = stkT(), son = r.find((d) => d.id === 'son'), top = r.slice(0, STKN); if (son && !top.includes(son)) top.push(son);
+  const byP = d3.group(s.data, (d) => d.player), w = Math.max(300, el.clientWidth), narrow = w < 560;
+  const rows = top.map((d) => ({ d, rs: (byP.get(d.player) || []).slice().sort((a, b) => skey(a.season) - skey(b.season)) }));
+  const maxN = d3.max(rows, (x) => x.rs.length), lw = narrow ? 92 : 150, bh = narrow ? 18 : 22, m = { t: 18, r: 4, b: 4 }, h = m.t + m.b + rows.length * bh;
+  const cw = Math.max(6, (w - lw - (narrow ? 4 : 26)) / maxN);
+  const svg = svgOf(el, w, h, `시즌 SOC ${t} 이상 시즌을 표시한 선수별 시즌 띠`);
+  svg.append('text').attr('class', 'lbl').attr('x', lw).attr('y', 11).text('데뷔 시즌부터 →');
+  const tip = tipper(el);
+  rows.forEach(({ d, rs }, i) => {
+    const y0 = m.t + i * bh, g = svg.append('g');
+    g.append('text').attr('class', 'lbl').attr('x', lw - 6).attr('y', y0 + bh / 2 + 4).attr('text-anchor', 'end').style('font-weight', d.id === 'son' ? 600 : 400).text(narrow ? d.player.split(' ').slice(-1)[0] : d.player);
+    let inRun = false, cnt = 0, runIdx = [];
+    rs.forEach((x, j) => { if (+x.soc >= t) { cnt++; if (cnt === d.streak && !runIdx.length) runIdx = [j - cnt + 1, j]; } else cnt = 0; });
+    g.selectAll('rect.c').data(rs).join('rect').attr('class', 'c').attr('x', (x, j) => lw + j * cw + 1).attr('y', y0 + 3).attr('width', cw - 2).attr('height', bh - 6).attr('rx', 2)
+      .style('fill', d.id === 'son' ? C1() : C0()).style('fill-opacity', (x) => +x.soc >= t ? 0.9 : 0.12)
+      .on('pointermove', (ev, x) => tip.show([`${d.player} ${x.season}`, `${x.club} · SOC ${SA.num(x.soc, 1)}`, `${x.goals}골 ${x.assists}도움 · ${d3.format(',')(x.minutes)}분`], ev)).on('pointerleave', () => tip.hide());
+    if (runIdx.length) g.append('rect').attr('x', lw + runIdx[0] * cw).attr('y', y0 + 1).attr('width', (runIdx[1] - runIdx[0] + 1) * cw).attr('height', bh - 2).attr('rx', 3)
+      .style('fill', 'none').style('stroke', 'var(--color-fg)').style('stroke-width', 1.2).style('pointer-events', 'none');
+    if (!narrow) g.append('text').attr('class', 'lbl').attr('x', lw + rs.length * cw + 4).attr('y', y0 + bh / 2 + 4).text(d.streak);
+  });
+});
+document.querySelectorAll('#stksel').forEach((s) => { s.value = String(stkT()); s.addEventListener('change', () => { dash.setParams({ stk: s.value === '15' ? null : s.value }); ['stk_t', 'stk_top', 'stk_topn', 'stk_son', 'stk_sonrk', 'stktbl', 'stkstrip'].forEach((n) => dash.draw(n)); }); });
+</script>
+
+<script>
+(() => {
+  const root = document.querySelector('.sa'); if (!root) return;
+  const go = (el) => { if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  root.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a && root.contains(a)) { const el = root.querySelector(a.getAttribute('href')); if (el) { e.preventDefault(); go(el); } }
+  });
+  const btn = root.querySelector('.totop'), top = root.querySelector('#top');
+  btn.addEventListener('click', () => go(top));
+  if (window.IntersectionObserver && top) new IntersectionObserver((es) => { btn.classList.toggle('show', !es[0].isIntersecting); }).observe(top);
+  else btn.classList.add('show');
+})();
+</script>

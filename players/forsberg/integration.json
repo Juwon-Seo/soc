@@ -1,0 +1,11 @@
+{"preset":"forsberg","name":"에밀 포르스베리","prefix":"EFO",
+ "clubs":[
+  {"key":"sunefo","name":"GIF 순스발","short":"순스발","years":"2009~2012","until":"2013-01-01"},
+  {"key":"malefo","name":"말뫼 FF","short":"말뫼","years":"2013~2014","until":"2015-01-01"},
+  {"key":"rblefo","name":"RB 라이프치히","short":"라이프치히","years":"2015~2023","until":"2024-01-01"},
+  {"key":"nyrefo","name":"뉴욕 레드불스","short":"뉴욕 RB","years":"2024~","until":null}],
+ "season":{"calendar":["sunefo","malefo","nyrefo"],"jul10":[],"jul1":[]},
+ "season_manual":"rblefo를 seasonOf의 바이에른 'bayt' 묶음(rblnk·rbldol과 같은 분기: 2020.7.1~8.31 = 2019-20, 그 밖에는 7월 10일 기준)에 손으로 추가해야 함",
+ "pos":"AM","flag":"SE","retired":false,
+ "hon":{"t":{"LG":["2014 말뫼","2013 말뫼"],"DC":["22/23 라이프치히","21/22 라이프치히"],"SC":["23/24 라이프치히","2014 말뫼","2013 말뫼"]},"o":[],"a":{"FOY":["2021 스웨덴"],"AST":["16/17 분데스리가"]}},
+ "colors":{"sunefo":["#0000FF","#FFFFFF","#FFD700"],"malefo":["#77BBFF","#FFFFFF"],"rblefo":["#FFFFFF","#E01837"],"nyrefo":["#FFFFFF","#B91F31"]}}

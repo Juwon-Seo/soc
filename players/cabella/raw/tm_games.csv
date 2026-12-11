@@ -1,0 +1,522 @@
+gameId,date_utc,date_local_tm_report,season_tm,seasonId,competitionId,competition_name,round,club_id,club,venue,opponent,opponent_id,score_club_opp,score_home_away,gameState,result_flag_report,isStarting,playedMinutes,goals,assists,penGoals,penMissed,ownGoals,yellow,red,teamGoalsOnPitch,oppGoalsOnPitch,gameDuration,report_saved,fotmobMatchId,level
+1042685,2010-12-04T18:00:00+00:00,,10/11,2010,FR1,Ligue 1,16,11300,AC Arles-Avignon,H,AS Nancy-Lorraine,1159,1-1,1-1,regularly_terminated,,False,11,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 1, ""actionId"": 300}",,0,0,90,0,830091,senior
+1043134,2010-12-22T18:00:00+00:00,,10/11,2010,FR1,Ligue 1,19,11300,AC Arles-Avignon,H,OGC Nice,417,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 82, ""minuteOvertime"": 0, ""actionId"": 300}",,0,0,90,0,830124,senior
+1072292,2011-01-08T16:00:00+00:00,2011-01-08,10/11,2010,FRC,Coupe de France,Fifth Round,11300,AC Arles-Avignon,H,CS Sedan-Ardennes,1081,3-5,3-5,penalty_shootout,pens,True,120,0,0,0,0,0,,,1,1,120,1,955723,senior
+1043154,2011-01-29T18:00:00+00:00,,10/11,2010,FR1,Ligue 1,21,11300,AC Arles-Avignon,H,Paris Saint-Germain,583,1-2,1-2,regularly_terminated,,False,29,0,0,0,0,0,,,0,0,90,0,830146,senior
+1043190,2011-02-05T18:00:00+00:00,,10/11,2010,FR1,Ligue 1,22,11300,AC Arles-Avignon,A,Olympique Marseille,244,0-1,1-0,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,0,830166,senior
+1043440,2011-02-12T18:00:00+00:00,,10/11,2010,FR1,Ligue 1,23,11300,AC Arles-Avignon,H,Montpellier HSC,969,0-0,0-0,regularly_terminated,,False,57,0,0,0,0,0,,,0,0,90,0,830175,senior
+1043460,2011-02-26T18:00:00+00:00,,10/11,2010,FR1,Ligue 1,25,11300,AC Arles-Avignon,H,Stade Brestois 29,3911,1-1,1-1,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,0,830230,senior
+1043474,2011-03-06T16:00:00+00:00,,10/11,2010,FR1,Ligue 1,26,11300,AC Arles-Avignon,A,Olympique Lyon,1041,0-5,5-0,regularly_terminated,,False,13,0,0,0,0,0,,,0,1,90,0,830286,senior
+1043480,2011-03-12T18:00:00+00:00,2011-03-12,10/11,2010,FR1,Ligue 1,27. Matchday,11300,AC Arles-Avignon,H,FC Lorient,1158,3-3,3-3,regularly_terminated,,False,31,1,0,0,0,0,,,2,0,90,1,830300,senior
+1043492,2011-03-20T16:00:00+00:00,,10/11,2010,FR1,Ligue 1,28,11300,AC Arles-Avignon,A,SM Caen,1162,0-2,2-0,regularly_terminated,,False,8,0,0,0,0,0,,,0,1,90,0,830327,senior
+1043500,2011-04-02T17:00:00+00:00,,10/11,2010,FR1,Ligue 1,29,11300,AC Arles-Avignon,H,AS Monaco,162,0-2,0-2,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,830344,senior
+1043520,2011-04-17T15:00:00+00:00,,10/11,2010,FR1,Ligue 1,31,11300,AC Arles-Avignon,H,Valenciennes FC,1423,0-1,0-1,regularly_terminated,,False,37,0,0,0,0,0,,,0,1,90,0,830385,senior
+1043538,2011-04-24T15:00:00+00:00,,10/11,2010,FR1,Ligue 1,32,11300,AC Arles-Avignon,A,AS Nancy-Lorraine,1159,0-0,0-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,0,90,0,830448,senior
+1043541,2011-04-30T17:00:00+00:00,,10/11,2010,FR1,Ligue 1,33,11300,AC Arles-Avignon,A,LOSC Lille,1082,0-5,5-0,regularly_terminated,,False,23,0,0,0,0,0,,,0,2,90,0,830458,senior
+1043904,2011-05-11T17:00:00+00:00,2011-05-11,10/11,2010,FR1,Ligue 1,35. Matchday,11300,AC Arles-Avignon,A,OGC Nice,417,2-3,3-2,regularly_terminated,,True,71,1,0,0,0,0,,,1,2,90,1,830496,senior
+1043910,2011-05-15T15:00:00+00:00,,10/11,2010,FR1,Ligue 1,36,11300,AC Arles-Avignon,H,FC Toulouse,415,1-0,1-0,regularly_terminated,,True,84,0,0,0,0,0,,,1,0,90,0,830506,senior
+1043921,2011-05-21T19:00:00+00:00,,10/11,2010,FR1,Ligue 1,37,11300,AC Arles-Avignon,A,RC Lens,826,1-0,0-1,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,0,830525,senior
+1043930,2011-05-29T19:00:00+00:00,2011-05-29,10/11,2010,FR1,Ligue 1,38. Matchday,11300,AC Arles-Avignon,H,FC Sochaux-Montbéliard,750,1-3,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,830539,senior
+1136051,2011-08-06T19:00:00+00:00,,11/12,2011,FR1,Ligue 1,1,969,Montpellier HSC,H,AJ Auxerre,290,3-1,3-1,regularly_terminated,,True,53,0,0,0,0,0,,,1,1,90,0,1019342,senior
+1141154,2011-09-11T15:00:00+00:00,,11/12,2011,FR1,Ligue 1,5,969,Montpellier HSC,H,OGC Nice,417,1-0,1-0,regularly_terminated,,False,31,0,0,0,0,0,,,1,0,90,0,1019410,senior
+1141169,2011-09-21T17:00:00+00:00,2011-09-21,11/12,2011,FR1,Ligue 1,7. Matchday,969,Montpellier HSC,A,AC Ajaccio,1147,3-1,1-3,regularly_terminated,,True,66,1,0,0,0,0,,,3,1,90,1,1019437,senior
+1141324,2011-09-24T19:00:00+00:00,,11/12,2011,FR1,Ligue 1,8,969,Montpellier HSC,H,Paris Saint-Germain,583,0-3,0-3,regularly_terminated,,False,28,0,0,0,0,0,,,0,1,90,0,1019467,senior
+1141331,2011-10-01T19:00:00+00:00,,11/12,2011,FR1,Ligue 1,9,969,Montpellier HSC,A,FC Girondins Bordeaux,40,2-2,2-2,regularly_terminated,,False,13,0,0,0,0,0,,,2,0,90,0,1019478,senior
+1141348,2011-10-15T17:00:00+00:00,2011-10-15,11/12,2011,FR1,Ligue 1,10. Matchday,969,Montpellier HSC,H,Dijon FCO,2969,5-3,5-3,regularly_terminated,,True,58,0,1,0,0,0,"{""minute"": 51, ""minuteOvertime"": 0, ""actionId"": 300}",,3,2,90,1,1019510,senior
+1149049,2011-10-26T16:45:00+00:00,2011-10-26,11/12,2011,FRL,Coupe de la Ligue,Round of 16,969,Montpellier HSC,H,FC Lorient,1158,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,1108174,senior
+1159806,2011-12-03T18:00:00+00:00,2011-12-03,11/12,2011,FR1,Ligue 1,16. Matchday,969,Montpellier HSC,H,FC Lorient,1158,4-0,4-0,regularly_terminated,,False,14,1,0,0,0,0,,,1,0,90,1,1019654,senior
+1159813,2011-12-10T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,17,969,Montpellier HSC,A,Valenciennes FC,1423,0-1,1-0,regularly_terminated,,False,10,0,0,0,0,0,,,0,0,90,0,1019690,senior
+1159826,2011-12-17T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,18,969,Montpellier HSC,H,FC Toulouse,415,1-1,1-1,regularly_terminated,,False,15,0,0,0,0,0,,,0,0,90,0,1019716,senior
+1159834,2011-12-21T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,19,969,Montpellier HSC,A,FC Évian Thonon Gaillard,14171,2-4,4-2,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,0,1019730,senior
+1174640,2012-01-08T19:30:00+00:00,2012-01-08,11/12,2011,FRC,Coupe de France,Fifth Round,969,Montpellier HSC,A,AS Prix-Lès-Mézières (- 2024),35011,4-0,0-4,regularly_terminated,,True,61,2,0,0,0,0,,,3,0,90,1,1142541,senior
+1163580,2012-01-14T20:00:00+00:00,,11/12,2011,FR1,Ligue 1,20,969,Montpellier HSC,H,Olympique Lyon,1041,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 78, ""minuteOvertime"": 0, ""actionId"": 300}",,1,0,90,0,1019784,senior
+1178208,2012-01-23T19:30:00+00:00,2012-01-23,11/12,2011,FRC,Coupe de France,Sixth Round,969,Montpellier HSC,A,Tours FC,3161,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 0, ""actionId"": 300}",,1,0,90,1,1155472,senior
+1163590,2012-01-28T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,21,969,Montpellier HSC,A,OGC Nice,417,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,1019815,senior
+1163599,2012-02-04T18:00:00+00:00,2012-02-04,11/12,2011,FR1,Ligue 1,22. Matchday,969,Montpellier HSC,H,Stade Brestois 29,3911,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,1019842,senior
+1182225,2012-02-08T19:00:00+00:00,2012-02-08,11/12,2011,FRC,Coupe de France,Round of 16,969,Montpellier HSC,A,LB Châteauroux,1175,2-0,0-2,regularly_terminated,,False,1,0,0,0,0,0,,,1,0,90,1,1162372,senior
+1163609,2012-02-11T14:00:00+00:00,2012-02-11,11/12,2011,FR1,Ligue 1,23. Matchday,969,Montpellier HSC,H,AC Ajaccio,1147,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,1019881,senior
+1163621,2012-02-19T20:00:00+00:00,,11/12,2011,FR1,Ligue 1,24,969,Montpellier HSC,A,Paris Saint-Germain,583,2-2,2-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,1019918,senior
+1163629,2012-02-25T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,25,969,Montpellier HSC,H,FC Girondins Bordeaux,40,1-0,1-0,regularly_terminated,,True,65,0,0,0,0,0,,,0,0,90,0,1019943,senior
+1163636,2012-03-03T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,26,969,Montpellier HSC,A,Dijon FCO,2969,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1019961,senior
+1163649,2012-03-11T20:00:00+00:00,,11/12,2011,FR1,Ligue 1,27,969,Montpellier HSC,H,SM Caen,1162,3-0,3-0,regularly_terminated,,True,86,0,0,0,0,0,,,2,0,90,0,1019992,senior
+1163660,2012-03-17T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,28,969,Montpellier HSC,A,AS Nancy-Lorraine,1159,0-1,1-0,regularly_terminated,,True,63,0,0,0,0,0,,,0,1,90,0,1020019,senior
+1186049,2012-03-21T16:00:00+00:00,2012-03-21,11/12,2011,FRC,Coupe de France,Quarter-Finals,969,Montpellier HSC,A,Gazélec Football Club Olympique Ajaccio,3558,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1174451,senior
+1163669,2012-03-24T18:00:00+00:00,,11/12,2011,FR1,Ligue 1,29,969,Montpellier HSC,H,AS Saint-Étienne,618,1-0,1-0,regularly_terminated,,False,15,0,0,0,0,0,,,1,0,90,0,1020038,senior
+1163690,2012-04-07T17:00:00+00:00,,11/12,2011,FR1,Ligue 1,31,969,Montpellier HSC,H,FC Sochaux-Montbéliard,750,2-1,2-1,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,0,1020111,senior
+1163679,2012-04-11T16:00:00+00:00,,11/12,2011,FR1,Ligue 1,30,969,Montpellier HSC,A,Olympique Marseille,244,3-1,1-3,regularly_terminated,,False,2,0,0,0,0,0,,,0,0,90,0,1020075,senior
+1163696,2012-04-15T15:00:00+00:00,,11/12,2011,FR1,Ligue 1,32,969,Montpellier HSC,A,FC Lorient,1158,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,1020120,senior
+1163711,2012-04-21T17:00:00+00:00,,11/12,2011,FR1,Ligue 1,33,969,Montpellier HSC,H,Valenciennes FC,1423,1-0,1-0,regularly_terminated,,False,11,0,0,0,0,0,,,0,0,90,0,1020162,senior
+1163722,2012-04-27T17:00:00+00:00,,11/12,2011,FR1,Ligue 1,34,969,Montpellier HSC,A,FC Toulouse,415,1-0,0-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,1020194,senior
+1163731,2012-05-01T19:00:00+00:00,,11/12,2011,FR1,Ligue 1,35,969,Montpellier HSC,H,FC Évian Thonon Gaillard,14171,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,1020205,senior
+1163739,2012-05-07T19:00:00+00:00,2012-05-07,11/12,2011,FR1,Ligue 1,36. Matchday,969,Montpellier HSC,A,Stade Rennais FC,273,2-0,0-2,regularly_terminated,,True,88,0,1,0,0,0,,,2,0,90,1,1020218,senior
+1163750,2012-05-13T19:00:00+00:00,,11/12,2011,FR1,Ligue 1,37,969,Montpellier HSC,H,LOSC Lille,1082,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,1020234,senior
+1163754,2012-05-20T19:00:00+00:00,,11/12,2011,FR1,Ligue 1,38,969,Montpellier HSC,A,AJ Auxerre,290,2-1,1-2,regularly_terminated,,True,71,0,0,0,0,0,,,1,1,90,0,1020241,senior
+2244655,2012-07-28T19:00:00+00:00,2012-07-28,12/13,2012,FRCH,Trophée des Champions,Final,969,Montpellier HSC,H,Olympique Lyon,1041,4-6,4-6,penalty_shootout,pens,True,65,0,0,0,0,0,,,2,1,90,1,1212962,senior
+2229837,2012-08-10T18:45:00+00:00,,12/13,2012,FR1,Ligue 1,1,969,Montpellier HSC,H,FC Toulouse,415,1-1,1-1,regularly_terminated,,True,42,0,0,0,0,0,"{""minute"": 36, ""minuteOvertime"": 0, ""actionId"": 300}",,1,0,90,0,1216803,senior
+2229848,2012-08-18T18:00:00+00:00,,12/13,2012,FR1,Ligue 1,2,969,Montpellier HSC,A,FC Lorient,1158,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1216826,senior
+2229862,2012-08-26T15:00:00+00:00,,12/13,2012,FR1,Ligue 1,3,969,Montpellier HSC,H,Olympique Marseille,244,0-1,0-1,regularly_terminated,,False,10,0,0,0,0,0,,,0,0,90,0,1216832,senior
+2223886,2012-09-01T18:00:00+00:00,2012-09-01,12/13,2012,FR1,Ligue 1,4. Matchday,969,Montpellier HSC,A,FC Sochaux-Montbéliard,750,3-1,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,1216848,senior
+2223855,2012-09-14T18:45:00+00:00,2012-09-14,12/13,2012,FR1,Ligue 1,5. Matchday,969,Montpellier HSC,A,Stade Reims,1421,1-3,3-1,regularly_terminated,,False,35,1,0,0,0,0,,,1,2,90,1,1216856,senior
+2262149,2012-09-18T18:45:00+00:00,2012-09-18,12/13,2012,CL,UEFA Champions League,Group B,969,Montpellier HSC,H,Arsenal FC,11,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,1322468,senior
+2223844,2012-09-21T18:45:00+00:00,2012-09-21,12/13,2012,FR1,Ligue 1,6. Matchday,969,Montpellier HSC,H,AS Saint-Étienne,618,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,1216866,senior
+2223868,2012-09-29T18:00:00+00:00,2012-09-29,12/13,2012,FR1,Ligue 1,7. Matchday,969,Montpellier HSC,A,AS Nancy-Lorraine,1159,2-0,0-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,1216874,senior
+2262175,2012-10-03T18:45:00+00:00,2012-10-03,12/13,2012,CL,UEFA Champions League,Group B,969,Montpellier HSC,A,FC Schalke 04,33,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,"{""minute"": 70, ""minuteOvertime"": 0, ""actionId"": 300}",,2,2,90,1,1322476,senior
+2223856,2012-10-06T15:00:00+00:00,,12/13,2012,FR1,Ligue 1,8,969,Montpellier HSC,H,FC Évian Thonon Gaillard,14171,2-3,2-3,regularly_terminated,,False,27,0,0,0,0,0,,,0,1,90,0,1216885,senior
+2223902,2012-10-20T18:00:00+00:00,,12/13,2012,FR1,Ligue 1,9,969,Montpellier HSC,A,Stade Rennais FC,273,1-2,2-1,regularly_terminated,,False,36,0,0,0,0,0,,,1,0,90,0,1216898,senior
+2262190,2012-10-24T18:45:00+00:00,2012-10-24,12/13,2012,CL,UEFA Champions League,Group B,969,Montpellier HSC,H,Olympiacos Piraeus,683,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,1322493,senior
+2223924,2012-10-27T18:00:00+00:00,2012-10-27,12/13,2012,FR1,Ligue 1,10. Matchday,969,Montpellier HSC,H,OGC Nice,417,3-1,3-1,regularly_terminated,,True,86,0,1,0,0,0,,,2,0,90,1,1216904,senior
+2223914,2012-11-03T19:00:00+00:00,2012-11-03,12/13,2012,FR1,Ligue 1,11. Matchday,969,Montpellier HSC,A,ESTAC Troyes,1095,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,1216919,senior
+2262198,2012-11-06T19:45:00+00:00,2012-11-06,12/13,2012,CL,UEFA Champions League,Group B,969,Montpellier HSC,A,Olympiacos Piraeus,683,1-3,3-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,1,90,1,1322502,senior
+2223935,2012-11-11T20:00:00+00:00,2012-11-11,12/13,2012,FR1,Ligue 1,12. Matchday,969,Montpellier HSC,H,Paris Saint-Germain,583,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,1216930,senior
+2223950,2012-11-17T19:00:00+00:00,,12/13,2012,FR1,Ligue 1,13,969,Montpellier HSC,A,Valenciennes FC,1423,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 58, ""minuteOvertime"": 0, ""actionId"": 300}",,1,1,90,0,1216939,senior
+2262223,2012-11-21T19:45:00+00:00,2012-11-21,12/13,2012,CL,UEFA Champions League,Group B,969,Montpellier HSC,A,Arsenal FC,11,0-2,2-0,regularly_terminated,,True,68,0,0,0,0,0,,,0,2,90,1,1322517,senior
+2223952,2012-11-25T13:00:00+00:00,2012-11-25,12/13,2012,FR1,Ligue 1,14. Matchday,969,Montpellier HSC,H,FC Girondins Bordeaux,40,1-0,1-0,regularly_terminated,,True,84,1,0,0,0,0,,,1,0,90,1,1216942,senior
+2277964,2012-11-28T16:00:00+00:00,2012-11-28,12/13,2012,FRL,Coupe de la Ligue,Quarter-Finals,969,Montpellier HSC,H,OGC Nice,417,3-2,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,1362566,senior
+2223964,2012-12-01T16:00:00+00:00,,12/13,2012,FR1,Ligue 1,15,969,Montpellier HSC,A,Olympique Lyon,1041,0-1,1-0,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,0,1216957,senior
+2262230,2012-12-04T19:45:00+00:00,2012-12-04,12/13,2012,CL,UEFA Champions League,Group B,969,Montpellier HSC,H,FC Schalke 04,33,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,1322526,senior
+2223968,2012-12-08T19:00:00+00:00,2012-12-08,12/13,2012,FR1,Ligue 1,16. Matchday,969,Montpellier HSC,H,AC Ajaccio,1147,3-0,3-0,regularly_terminated,,True,70,1,0,0,0,0,,,3,0,90,1,1216962,senior
+2223983,2012-12-12T18:00:00+00:00,,12/13,2012,FR1,Ligue 1,17,969,Montpellier HSC,A,Stade Brestois 29,3911,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 72, ""minuteOvertime"": 0, ""actionId"": 300}",,2,1,90,0,1216974,senior
+2223897,2012-12-15T19:00:00+00:00,,12/13,2012,FR1,Ligue 1,18,969,Montpellier HSC,H,SC Bastia,595,4-0,4-0,regularly_terminated,,True,78,0,0,0,0,0,,,4,0,90,0,1216981,senior
+2223997,2012-12-22T16:00:00+00:00,,12/13,2012,FR1,Ligue 1,19,969,Montpellier HSC,A,LOSC Lille,1082,1-4,4-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 33, ""minuteOvertime"": 0, ""actionId"": 300}",,1,4,90,0,1216995,senior
+2224002,2013-01-12T19:00:00+00:00,2013-01-12,12/13,2012,FR1,Ligue 1,20. Matchday,969,Montpellier HSC,H,FC Lorient,1158,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,1217002,senior
+2282317,2013-01-16T20:00:00+00:00,2013-01-16,12/13,2012,FRL,Coupe de la Ligue,Semi-Finals,969,Montpellier HSC,A,Stade Rennais FC,273,0-2,2-0,regularly_terminated,,True,61,0,0,0,0,0,,,0,2,90,1,1372792,senior
+2224026,2013-01-19T16:00:00+00:00,2013-01-19,12/13,2012,FR1,Ligue 1,21. Matchday,969,Montpellier HSC,A,Olympique Marseille,244,2-3,3-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,3,90,1,1217018,senior
+2286314,2013-01-23T16:00:00+00:00,2013-01-23,12/13,2012,FRC,Coupe de France,Seventh Round,969,Montpellier HSC,H,FC Sochaux-Montbéliard,750,2-3,2-3,extra_time,AET,True,120,0,0,0,0,0,,,2,3,120,1,1390592,senior
+2224031,2013-01-26T19:00:00+00:00,,12/13,2012,FR1,Ligue 1,22,969,Montpellier HSC,H,FC Sochaux-Montbéliard,750,2-0,2-0,regularly_terminated,,True,65,0,0,0,0,0,,,2,0,90,0,1217022,senior
+2224044,2013-02-09T16:00:00+00:00,2013-02-09,12/13,2012,FR1,Ligue 1,24. Matchday,969,Montpellier HSC,A,AS Saint-Étienne,618,1-4,4-1,regularly_terminated,,True,88,1,0,0,0,0,"{""minute"": 67, ""minuteOvertime"": 0, ""actionId"": 300}",,1,4,90,1,1217048,senior
+2224061,2013-03-29T19:30:00+00:00,,12/13,2012,FR1,Ligue 1,30,969,Montpellier HSC,A,Paris Saint-Germain,583,0-1,1-0,regularly_terminated,,True,62,0,0,0,0,0,,,0,0,90,0,1217107,senior
+2224168,2013-04-06T18:00:00+00:00,2013-04-06,12/13,2012,FR1,Ligue 1,31. Matchday,969,Montpellier HSC,H,Valenciennes FC,1423,3-1,3-1,regularly_terminated,,True,90,0,1,0,0,0,"{""minute"": 64, ""minuteOvertime"": 0, ""actionId"": 300}",,3,1,90,1,1217114,senior
+2224165,2013-04-13T18:00:00+00:00,2013-04-13,12/13,2012,FR1,Ligue 1,32. Matchday,969,Montpellier HSC,A,FC Girondins Bordeaux,40,2-4,4-2,regularly_terminated,,True,90,1,0,0,0,0,"{""minute"": 74, ""minuteOvertime"": 0, ""actionId"": 300}",,2,4,90,1,1217122,senior
+2224156,2013-04-19T18:30:00+00:00,,12/13,2012,FR1,Ligue 1,33,969,Montpellier HSC,H,Olympique Lyon,1041,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,1217133,senior
+2224128,2013-05-04T18:00:00+00:00,,12/13,2012,FR1,Ligue 1,35,969,Montpellier HSC,H,Stade Brestois 29,3911,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,1217152,senior
+2224108,2013-05-11T18:00:00+00:00,,12/13,2012,FR1,Ligue 1,36,969,Montpellier HSC,A,SC Bastia,595,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,1217162,senior
+2224188,2013-05-18T19:00:00+00:00,,12/13,2012,FR1,Ligue 1,37,969,Montpellier HSC,H,LOSC Lille,1082,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1217172,senior
+2224182,2013-05-26T19:00:00+00:00,,12/13,2012,FR1,Ligue 1,38,969,Montpellier HSC,A,FC Toulouse,415,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1217189,senior
+2331185,2013-08-09T18:30:00+00:00,2013-08-09,13/14,2013,FR1,Ligue 1,1. Matchday,969,Montpellier HSC,H,Paris Saint-Germain,583,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,1468113,senior
+2330825,2013-08-24T18:00:00+00:00,,13/14,2013,FR1,Ligue 1,3,969,Montpellier HSC,H,FC Sochaux-Montbéliard,750,2-1,2-1,regularly_terminated,,False,31,0,0,0,0,0,,,1,0,90,0,1468186,senior
+2330836,2013-09-01T15:00:00+00:00,,13/14,2013,FR1,Ligue 1,4,969,Montpellier HSC,A,OGC Nice,417,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 58, ""minuteOvertime"": 0, ""actionId"": 300}",,2,2,90,0,1468193,senior
+2330848,2013-09-14T18:00:00+00:00,,13/14,2013,FR1,Ligue 1,5,969,Montpellier HSC,H,Stade Reims,1421,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1468205,senior
+2330862,2013-09-21T18:00:00+00:00,2013-09-21,13/14,2013,FR1,Ligue 1,6. Matchday,969,Montpellier HSC,A,FC Évian Thonon Gaillard,14171,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,1468210,senior
+2330868,2013-09-26T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,7,969,Montpellier HSC,H,Stade Rennais FC,273,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1468225,senior
+2330918,2013-09-29T15:00:00+00:00,2013-09-29,13/14,2013,FR1,Ligue 1,8. Matchday,969,Montpellier HSC,A,AC Ajaccio,1147,1-1,1-1,regularly_terminated,,True,69,1,0,1,0,0,,,1,1,90,1,1468229,senior
+2330909,2013-10-06T12:00:00+00:00,2013-10-06,13/14,2013,FR1,Ligue 1,9. Matchday,969,Montpellier HSC,H,Olympique Lyon,1041,5-1,5-1,regularly_terminated,,True,76,2,3,1,0,0,,,5,1,90,1,1468245,senior
+2330902,2013-10-19T18:00:00+00:00,,13/14,2013,FR1,Ligue 1,10,969,Montpellier HSC,H,LOSC Lille,1082,0-1,0-1,regularly_terminated,,True,90,0,0,0,1,0,,,0,1,90,0,1468252,senior
+2330935,2013-10-27T13:00:00+00:00,,13/14,2013,FR1,Ligue 1,11,969,Montpellier HSC,A,FC Girondins Bordeaux,40,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1468260,senior
+2369987,2013-10-30T19:00:00+00:00,2013-10-30,13/14,2013,FRL,Coupe de la Ligue,Third Round,969,Montpellier HSC,A,FC Sochaux-Montbéliard,750,2-3,3-2,extra_time,AET,True,120,0,0,0,0,0,,,2,3,120,1,1587958,senior
+2330938,2013-11-03T16:00:00+00:00,,13/14,2013,FR1,Ligue 1,12,969,Montpellier HSC,H,FC Nantes,995,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1468273,senior
+2330907,2013-11-09T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,13,969,Montpellier HSC,A,Valenciennes FC,1423,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1468288,senior
+2330942,2013-11-23T19:00:00+00:00,2013-11-23,13/14,2013,FR1,Ligue 1,14. Matchday,969,Montpellier HSC,H,EA Guingamp,855,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{""minute"": 74, ""minuteOvertime"": 0, ""actionId"": 300}",,1,1,90,1,1468293,senior
+2330924,2013-11-29T19:30:00+00:00,,13/14,2013,FR1,Ligue 1,15,969,Montpellier HSC,A,Olympique Marseille,244,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1468303,senior
+2330971,2013-12-04T18:00:00+00:00,,13/14,2013,FR1,Ligue 1,16,969,Montpellier HSC,H,FC Lorient,1158,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1468344,senior
+2330954,2013-12-08T16:00:00+00:00,2013-12-08,13/14,2013,FR1,Ligue 1,17. Matchday,969,Montpellier HSC,A,FC Toulouse,415,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,1468337,senior
+2330959,2013-12-13T19:30:00+00:00,,13/14,2013,FR1,Ligue 1,18,969,Montpellier HSC,H,AS Saint-Étienne,618,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,1468325,senior
+2330975,2013-12-21T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,19,969,Montpellier HSC,A,SC Bastia,595,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1468309,senior
+2385157,2014-01-05T13:15:00+00:00,2014-01-05,13/14,2013,FRC,Coupe de France,Sixth Round,969,Montpellier HSC,A,Rodez AF,11273,2-0,0-2,regularly_terminated,,True,67,0,0,0,0,0,"{""minute"": 53, ""minuteOvertime"": 0, ""actionId"": 300}",,2,0,90,1,1623032,senior
+2330987,2014-01-10T19:30:00+00:00,,13/14,2013,FR1,Ligue 1,20,969,Montpellier HSC,H,AS Monaco,162,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1468390,senior
+2331024,2014-01-18T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,21,969,Montpellier HSC,A,FC Sochaux-Montbéliard,750,2-0,0-2,regularly_terminated,,True,80,0,0,0,0,0,,,2,0,90,0,1468398,senior
+2389082,2014-01-22T19:55:00+00:00,2014-01-22,13/14,2013,FRC,Coupe de France,Seventh Round,969,Montpellier HSC,A,Paris Saint-Germain,583,2-1,1-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,1637287,senior
+2331004,2014-01-25T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,22,969,Montpellier HSC,H,OGC Nice,417,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,1468410,senior
+2331010,2014-02-01T19:00:00+00:00,2014-02-01,13/14,2013,FR1,Ligue 1,23. Matchday,969,Montpellier HSC,A,Stade Reims,1421,4-2,2-4,regularly_terminated,,True,70,2,1,0,0,0,,,4,2,90,1,1468421,senior
+2331033,2014-02-08T19:00:00+00:00,2014-02-08,13/14,2013,FR1,Ligue 1,24. Matchday,969,Montpellier HSC,H,FC Évian Thonon Gaillard,14171,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,1468431,senior
+2422055,2014-02-11T17:30:00+00:00,2014-02-11,13/14,2013,FRC,Coupe de France,Round of 16,969,Montpellier HSC,A,AS Cannes,895,0-1,1-0,extra_time,AET,False,52,0,0,0,0,0,,,0,1,120,1,1649556,senior
+2331096,2014-02-15T19:00:00+00:00,2014-02-15,13/14,2013,FR1,Ligue 1,25. Matchday,969,Montpellier HSC,A,Stade Rennais FC,273,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,2,90,1,1468440,senior
+2331076,2014-02-22T19:00:00+00:00,2014-02-22,13/14,2013,FR1,Ligue 1,26. Matchday,969,Montpellier HSC,H,AC Ajaccio,1147,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,1468451,senior
+2331072,2014-03-02T16:00:00+00:00,,13/14,2013,FR1,Ligue 1,27,969,Montpellier HSC,A,Olympique Lyon,1041,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1468464,senior
+2331102,2014-03-09T13:00:00+00:00,,13/14,2013,FR1,Ligue 1,28,969,Montpellier HSC,A,LOSC Lille,1082,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1468474,senior
+2331066,2014-03-16T13:00:00+00:00,,13/14,2013,FR1,Ligue 1,29,969,Montpellier HSC,H,FC Girondins Bordeaux,40,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1468483,senior
+2331058,2014-03-22T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,30,969,Montpellier HSC,A,FC Nantes,995,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 84, ""minuteOvertime"": 0, ""actionId"": 300}",,1,2,90,0,1468491,senior
+2331142,2014-03-29T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,31,969,Montpellier HSC,H,Valenciennes FC,1423,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1468505,senior
+2331132,2014-04-05T18:00:00+00:00,,13/14,2013,FR1,Ligue 1,32,969,Montpellier HSC,A,EA Guingamp,855,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,1468517,senior
+2331121,2014-04-11T18:30:00+00:00,2014-04-11,13/14,2013,FR1,Ligue 1,33. Matchday,969,Montpellier HSC,H,Olympique Marseille,244,2-3,2-3,regularly_terminated,,True,90,1,1,0,0,0,,,2,3,90,1,1468525,senior
+2331118,2014-04-20T15:00:00+00:00,2014-04-20,13/14,2013,FR1,Ligue 1,34. Matchday,969,Montpellier HSC,A,FC Lorient,1158,4-4,4-4,regularly_terminated,,True,90,2,0,0,0,0,,,4,4,90,1,1468537,senior
+2331165,2014-04-26T18:00:00+00:00,2014-04-26,13/14,2013,FR1,Ligue 1,35. Matchday,969,Montpellier HSC,H,FC Toulouse,415,2-1,2-1,regularly_terminated,,True,90,1,0,1,0,0,,,2,1,90,1,1468544,senior
+2331152,2014-05-04T12:00:00+00:00,,13/14,2013,FR1,Ligue 1,36,969,Montpellier HSC,A,AS Saint-Étienne,618,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1468553,senior
+2331169,2014-05-10T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,37,969,Montpellier HSC,H,SC Bastia,595,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1468563,senior
+2331181,2014-05-17T19:00:00+00:00,,13/14,2013,FR1,Ligue 1,38,969,Montpellier HSC,A,Paris Saint-Germain,583,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,1468574,senior
+2460301,2014-08-17T15:00:00+00:00,,14/15,2014,GB1,Premier League,1,762,Newcastle United,H,Manchester City,281,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1723987,senior
+2478479,2014-08-23T11:45:00+00:00,,14/15,2014,GB1,Premier League,2,762,Newcastle United,A,Aston Villa,405,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1723992,senior
+2485826,2014-08-26T18:45:00+00:00,2014-08-26,14/15,2014,CGB,EFL Cup,Second Round,762,Newcastle United,A,Gillingham FC,2814,1-0,0-1,regularly_terminated,,False,30,0,0,0,0,0,,,0,0,90,1,1809092,senior
+2486492,2014-08-30T14:00:00+00:00,,14/15,2014,GB1,Premier League,3,762,Newcastle United,H,Crystal Palace,873,3-3,3-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,3,90,0,1724007,senior
+2486502,2014-09-13T14:00:00+00:00,,14/15,2014,GB1,Premier League,4,762,Newcastle United,A,Southampton FC,180,0-4,4-0,regularly_terminated,,True,69,0,0,0,0,0,,,0,3,90,0,1724018,senior
+2486512,2014-09-20T14:00:00+00:00,,14/15,2014,GB1,Premier League,5,762,Newcastle United,H,Hull City,3008,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 73, ""minuteOvertime"": null, ""actionId"": 311}",,2,2,90,0,1724027,senior
+2486528,2014-09-29T19:00:00+00:00,,14/15,2014,GB1,Premier League,6,762,Newcastle United,A,Stoke City,512,0-1,1-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,1,90,0,1724039,senior
+2486544,2014-10-18T15:00:00+00:00,,14/15,2014,GB1,Premier League,8,762,Newcastle United,H,Leicester City,1003,1-0,1-0,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,1724057,senior
+2486553,2014-10-26T13:30:00+00:00,2014-10-26,14/15,2014,GB1,Premier League,9. Matchday,762,Newcastle United,A,Tottenham Hotspur,148,2-1,1-2,regularly_terminated,,False,45,0,1,0,0,0,,,2,0,90,1,1724069,senior
+2486559,2014-11-01T12:45:00+00:00,,14/15,2014,GB1,Premier League,10,762,Newcastle United,H,Liverpool FC,31,1-0,1-0,regularly_terminated,,False,24,0,0,0,0,0,,,1,0,90,0,1724080,senior
+2486577,2014-11-09T13:30:00+00:00,,14/15,2014,GB1,Premier League,11,762,Newcastle United,A,West Bromwich Albion,984,2-0,0-2,regularly_terminated,,True,82,0,0,0,0,0,,,2,0,90,0,1724090,senior
+2486583,2014-11-22T15:00:00+00:00,,14/15,2014,GB1,Premier League,12,762,Newcastle United,H,Queens Park Rangers,1039,1-0,1-0,regularly_terminated,,True,68,0,0,0,0,0,,,0,0,90,0,1724100,senior
+2486595,2014-11-29T15:00:00+00:00,,14/15,2014,GB1,Premier League,13,762,Newcastle United,A,West Ham United,379,0-1,1-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,1724111,senior
+2486600,2014-12-02T19:45:00+00:00,,14/15,2014,GB1,Premier League,14,762,Newcastle United,A,Burnley FC,1132,1-1,1-1,regularly_terminated,,False,45,0,0,0,0,0,,,1,0,90,0,1724113,senior
+2486613,2014-12-06T12:45:00+00:00,,14/15,2014,GB1,Premier League,15,762,Newcastle United,H,Chelsea FC,631,2-1,2-1,regularly_terminated,,True,53,0,0,0,0,0,,,0,0,90,0,1724126,senior
+2486619,2014-12-13T17:30:00+00:00,,14/15,2014,GB1,Premier League,16,762,Newcastle United,A,Arsenal FC,11,1-4,4-1,regularly_terminated,,False,34,0,0,0,0,0,,,1,2,90,0,1724132,senior
+2508621,2014-12-17T19:45:00+00:00,2014-12-17,14/15,2014,CGB,EFL Cup,Quarter-Finals,762,Newcastle United,A,Tottenham Hotspur,148,0-4,4-0,regularly_terminated,,True,80,0,0,0,0,0,,,0,4,90,1,1858920,senior
+2486633,2014-12-21T13:30:00+00:00,,14/15,2014,GB1,Premier League,17,762,Newcastle United,H,Sunderland AFC,289,0-1,0-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,1,90,0,1724146,senior
+2486645,2014-12-26T15:00:00+00:00,,14/15,2014,GB1,Premier League,18,762,Newcastle United,A,Manchester United,985,1-3,3-1,regularly_terminated,,False,27,0,0,0,0,0,,,1,0,90,0,1724158,senior
+2486653,2014-12-28T16:15:00+00:00,,14/15,2014,GB1,Premier League,19,762,Newcastle United,H,Everton FC,29,3-2,3-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,1724166,senior
+2517338,2015-01-03T15:00:00+00:00,2015-01-03,14/15,2014,FAC,FA Cup,Third Round,762,Newcastle United,A,Leicester City,1003,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1873307,senior
+2486671,2015-01-10T15:00:00+00:00,,14/15,2014,GB1,Premier League,21,762,Newcastle United,A,Chelsea FC,631,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1724184,senior
+2486684,2015-01-17T17:30:00+00:00,,14/15,2014,GB1,Premier League,22,762,Newcastle United,H,Southampton FC,180,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,1724197,senior
+2486692,2015-01-31T12:45:00+00:00,2015-01-31,14/15,2014,GB1,Premier League,23. Matchday,762,Newcastle United,A,Hull City,3008,3-0,0-3,regularly_terminated,,True,72,1,0,0,0,0,,,2,0,90,1,1724205,senior
+2486704,2015-02-08T14:05:00+00:00,,14/15,2014,GB1,Premier League,24,762,Newcastle United,H,Stoke City,512,1-1,1-1,regularly_terminated,,True,69,0,0,0,0,0,,,0,0,90,0,1724217,senior
+2486713,2015-02-11T20:00:00+00:00,,14/15,2014,GB1,Premier League,25,762,Newcastle United,A,Crystal Palace,873,1-1,1-1,regularly_terminated,,True,86,0,0,0,0,0,,,1,1,90,0,1724226,senior
+2486753,2015-03-15T16:00:00+00:00,,14/15,2014,GB1,Premier League,29,762,Newcastle United,A,Everton FC,29,0-3,3-0,regularly_terminated,,False,32,0,0,0,0,0,,,0,1,90,0,1724266,senior
+2486763,2015-03-21T15:00:00+00:00,2015-03-21,14/15,2014,GB1,Premier League,30. Matchday,762,Newcastle United,H,Arsenal FC,11,1-2,1-2,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,1724276,senior
+2486776,2015-04-05T15:00:00+00:00,,14/15,2014,GB1,Premier League,31,762,Newcastle United,A,Sunderland AFC,289,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,1724289,senior
+2486780,2015-04-13T19:00:00+00:00,,14/15,2014,GB1,Premier League,32,762,Newcastle United,A,Liverpool FC,31,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,1724293,senior
+2486797,2015-04-19T15:00:00+00:00,,14/15,2014,GB1,Premier League,33,762,Newcastle United,H,Tottenham Hotspur,148,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 63, ""minuteOvertime"": null, ""actionId"": 301}",,1,3,90,0,1724310,senior
+2486804,2015-04-25T14:00:00+00:00,,14/15,2014,GB1,Premier League,34,762,Newcastle United,H,Swansea City,2288,2-3,2-3,regularly_terminated,,True,74,0,0,0,0,0,,,1,3,90,0,1724317,senior
+2486827,2015-05-09T14:00:00+00:00,,14/15,2014,GB1,Premier League,36,762,Newcastle United,H,West Bromwich Albion,984,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1724340,senior
+2486832,2015-05-16T14:00:00+00:00,,14/15,2014,GB1,Premier League,37,762,Newcastle United,A,Queens Park Rangers,1039,1-2,2-1,regularly_terminated,,True,73,0,0,0,0,0,,,1,2,90,0,1724345,senior
+2586792,2015-08-23T19:00:00+00:00,2015-08-23,15/16,2015,FR1,Ligue 1,3. Matchday,244,Olympique Marseille,H,ESTAC Troyes,1095,6-0,6-0,regularly_terminated,,True,75,0,1,0,0,0,,,4,0,90,1,1989803,senior
+2586799,2015-08-28T18:30:00+00:00,,15/16,2015,FR1,Ligue 1,4,244,Olympique Marseille,A,EA Guingamp,855,0-2,2-0,regularly_terminated,,True,77,0,0,0,0,0,,,0,1,90,0,1989811,senior
+2586812,2015-09-13T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,5,244,Olympique Marseille,H,SC Bastia,595,4-1,4-1,regularly_terminated,,True,64,0,0,0,0,0,,,2,0,90,0,1989821,senior
+2586841,2015-09-20T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,6,244,Olympique Marseille,H,Olympique Lyon,1041,1-1,1-1,regularly_terminated,,True,45,0,0,0,0,0,"{""minute"": 14, ""minuteOvertime"": null, ""actionId"": 301}",,0,1,90,0,1989833,senior
+2586873,2015-09-23T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,7,244,Olympique Marseille,A,FC Toulouse,415,1-1,1-1,regularly_terminated,,True,60,0,0,0,0,0,,,0,0,90,0,1989846,senior
+2586901,2015-09-27T12:00:00+00:00,,15/16,2015,FR1,Ligue 1,8,244,Olympique Marseille,H,Angers SCO,1420,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 38, ""minuteOvertime"": null, ""actionId"": 300}",,1,2,90,0,1989852,senior
+2618759,2015-10-01T19:05:00+00:00,2015-10-01,15/16,2015,EL,UEFA Europa League,Group F,244,Olympique Marseille,H,FC Slovan Liberec,697,0-1,0-1,regularly_terminated,,True,71,0,0,0,0,0,,,0,0,90,1,2089486,senior
+2586915,2015-10-04T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,9,244,Olympique Marseille,A,Paris Saint-Germain,583,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,1989866,senior
+2586940,2015-10-18T12:00:00+00:00,,15/16,2015,FR1,Ligue 1,10,244,Olympique Marseille,H,FC Lorient,1158,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1989871,senior
+2618949,2015-10-22T19:05:00+00:00,2015-10-22,15/16,2015,EL,UEFA Europa League,Group F,244,Olympique Marseille,A,SC Braga,1075,2-3,3-2,regularly_terminated,,False,26,0,0,0,0,0,,,2,2,90,1,2089488,senior
+2586966,2015-10-25T16:00:00+00:00,,15/16,2015,FR1,Ligue 1,11,244,Olympique Marseille,A,LOSC Lille,1082,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 48, ""minuteOvertime"": null, ""actionId"": null}",,2,1,90,0,1989882,senior
+2586984,2015-11-01T20:00:00+00:00,,15/16,2015,FR1,Ligue 1,12,244,Olympique Marseille,A,FC Nantes,995,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 2, ""actionId"": 0}",,1,0,90,0,1989892,senior
+2618959,2015-11-05T18:00:00+00:00,2015-11-05,15/16,2015,EL,UEFA Europa League,Group F,244,Olympique Marseille,H,SC Braga,1075,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 0, ""actionId"": 301}",,1,0,90,1,2089490,senior
+2587008,2015-11-22T20:00:00+00:00,,15/16,2015,FR1,Ligue 1,14,244,Olympique Marseille,A,AS Saint-Étienne,618,2-0,0-2,regularly_terminated,,True,84,0,0,0,0,0,,,2,0,90,0,1989916,senior
+2618970,2015-11-26T20:05:00+00:00,2015-11-26,15/16,2015,EL,UEFA Europa League,Group F,244,Olympique Marseille,H,FC Groningen,202,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,2089493,senior
+2587014,2015-11-29T20:00:00+00:00,,15/16,2015,FR1,Ligue 1,15,244,Olympique Marseille,H,AS Monaco,162,3-3,3-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,3,90,0,1989922,senior
+2600604,2015-12-03T20:00:00+00:00,2015-12-03,15/16,2015,FR1,Ligue 1,16. Matchday,244,Olympique Marseille,A,Stade Rennais FC,273,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,"{""minute"": 25, ""minuteOvertime"": 0, ""actionId"": 0}",,1,0,90,1,1989936,senior
+2600619,2015-12-06T13:00:00+00:00,2015-12-06,15/16,2015,FR1,Ligue 1,17. Matchday,244,Olympique Marseille,H,Montpellier HSC,969,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,1989943,senior
+2618984,2015-12-10T18:00:00+00:00,2015-12-10,15/16,2015,EL,UEFA Europa League,Group F,244,Olympique Marseille,A,FC Slovan Liberec,697,4-2,2-4,regularly_terminated,,True,54,0,0,0,0,0,"{""minute"": 28, ""minuteOvertime"": 0, ""actionId"": 0}",,3,0,90,1,2089494,senior
+2600627,2015-12-13T16:00:00+00:00,2015-12-13,15/16,2015,FR1,Ligue 1,18. Matchday,244,Olympique Marseille,H,Gazélec Ajaccio,3558,1-1,1-1,regularly_terminated,,True,81,0,1,0,0,0,"{""minute"": 33, ""minuteOvertime"": 0, ""actionId"": 300}",,1,1,90,1,1989950,senior
+2637062,2015-12-16T17:45:00+00:00,2015-12-16,15/16,2015,FRL,Coupe de la Ligue,Round of 16,244,Olympique Marseille,A,Football Bourg-en-Bresse Péronnas 01,2972,3-2,2-3,regularly_terminated,,True,77,1,0,0,0,0,,,3,1,90,1,2134690,senior
+2600637,2015-12-20T20:00:00+00:00,,15/16,2015,FR1,Ligue 1,19,244,Olympique Marseille,A,FC Girondins Bordeaux,40,1-1,1-1,regularly_terminated,,True,89,0,0,0,0,0,,,1,1,90,0,1989959,senior
+2609678,2016-01-17T16:00:00+00:00,,15/16,2015,FR1,Ligue 1,21,244,Olympique Marseille,A,SM Caen,1162,3-1,1-3,regularly_terminated,,False,8,0,0,0,0,0,,,1,0,90,0,1989988,senior
+2654393,2016-01-20T20:00:00+00:00,2016-01-20,15/16,2015,FRC,Coupe de France,Sixth Round,244,Olympique Marseille,H,Montpellier HSC,969,2-0,2-0,regularly_terminated,,True,69,0,0,0,0,0,"{""minute"": 38, ""minuteOvertime"": 0, ""actionId"": 300}",,2,0,90,1,2160633,senior
+2609686,2016-01-24T20:00:00+00:00,2016-01-24,15/16,2015,FR1,Ligue 1,22. Matchday,244,Olympique Marseille,A,Olympique Lyon,1041,1-1,1-1,regularly_terminated,,True,85,1,0,0,0,0,,,1,1,90,1,1989996,senior
+2609696,2016-01-29T19:30:00+00:00,,15/16,2015,FR1,Ligue 1,23,244,Olympique Marseille,H,LOSC Lille,1082,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1990006,senior
+2609704,2016-02-02T20:00:00+00:00,,15/16,2015,FR1,Ligue 1,24,244,Olympique Marseille,A,Montpellier HSC,969,1-0,0-1,regularly_terminated,,True,86,0,0,0,0,0,"{""minute"": 86, ""minuteOvertime"": 0, ""actionId"": 0}",,1,0,90,0,1990114,senior
+2609716,2016-02-07T20:00:00+00:00,2016-02-07,15/16,2015,FR1,Ligue 1,25. Matchday,244,Olympique Marseille,H,Paris Saint-Germain,583,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,1990126,senior
+2609725,2016-02-14T20:00:00+00:00,,15/16,2015,FR1,Ligue 1,26,244,Olympique Marseille,A,OGC Nice,417,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,1990135,senior
+2609735,2016-02-21T13:00:00+00:00,,15/16,2015,FR1,Ligue 1,27,244,Olympique Marseille,H,AS Saint-Étienne,618,1-1,1-1,regularly_terminated,,True,71,0,0,0,0,0,,,0,0,90,0,1990145,senior
+2646028,2016-02-25T18:00:00+00:00,2016-02-25,15/16,2015,EL,UEFA Europa League,intermediate stage 2nd leg,244,Olympique Marseille,A,Athletic Bilbao,621,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,2148532,senior
+2664512,2016-03-03T20:00:00+00:00,2016-03-03,15/16,2015,FRC,Coupe de France,Quarter-Finals,244,Olympique Marseille,A,US Granville,41128,1-0,0-1,regularly_terminated,,False,20,0,0,0,0,0,,,0,0,90,1,2186757,senior
+2609754,2016-03-06T13:00:00+00:00,,15/16,2015,FR1,Ligue 1,29,244,Olympique Marseille,H,FC Toulouse,415,1-1,1-1,regularly_terminated,,True,87,0,0,0,0,0,,,1,1,90,0,1990014,senior
+2609744,2016-03-09T17:30:00+00:00,2016-03-09,15/16,2015,FR1,Ligue 1,28. Matchday,244,Olympique Marseille,A,Gazélec Ajaccio,3558,1-1,1-1,regularly_terminated,,True,83,1,0,0,0,0,"{""minute"": 64, ""minuteOvertime"": 0, ""actionId"": 0}",,1,0,90,1,1990154,senior
+2609763,2016-03-12T16:00:00+00:00,,15/16,2015,FR1,Ligue 1,30,244,Olympique Marseille,A,FC Lorient,1158,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 68, ""minuteOvertime"": 0, ""actionId"": 0}",,1,1,90,0,1990023,senior
+2609775,2016-03-18T19:30:00+00:00,,15/16,2015,FR1,Ligue 1,31,244,Olympique Marseille,H,Stade Rennais FC,273,2-5,2-5,regularly_terminated,,True,90,0,0,0,0,0,,,2,5,90,0,1990035,senior
+2609787,2016-04-03T15:00:00+00:00,2016-04-03,15/16,2015,FR1,Ligue 1,32. Matchday,244,Olympique Marseille,A,SC Bastia,595,1-2,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,1990047,senior
+2609796,2016-04-10T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,33,244,Olympique Marseille,H,FC Girondins Bordeaux,40,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,1990056,senior
+2609800,2016-04-17T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,34,244,Olympique Marseille,A,AS Monaco,162,1-2,2-1,regularly_terminated,,True,77,0,0,0,0,0,,,0,2,90,0,1990060,senior
+2671678,2016-04-20T19:00:00+00:00,2016-04-20,15/16,2015,FRC,Coupe de France,Semi-Finals,244,Olympique Marseille,A,FC Sochaux-Montbéliard,750,1-0,0-1,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,1,2197922,senior
+2609817,2016-04-24T12:00:00+00:00,,15/16,2015,FR1,Ligue 1,35,244,Olympique Marseille,H,FC Nantes,995,1-1,1-1,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,0,1990077,senior
+2609820,2016-05-01T15:00:00+00:00,,15/16,2015,FR1,Ligue 1,36,244,Olympique Marseille,A,Angers SCO,1420,1-0,0-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,1990080,senior
+2609836,2016-05-07T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,37,244,Olympique Marseille,H,Stade Reims,1421,1-0,1-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,1990096,senior
+2609844,2016-05-14T19:00:00+00:00,,15/16,2015,FR1,Ligue 1,38,244,Olympique Marseille,A,ESTAC Troyes,1095,1-1,1-1,regularly_terminated,,True,74,0,0,0,0,0,,,1,1,90,0,1990104,senior
+2684535,2016-05-21T19:00:00+00:00,2016-05-21,15/16,2015,FRC,Coupe de France,Final,244,Olympique Marseille,H,Paris Saint-Germain,583,2-4,2-4,regularly_terminated,,False,30,0,0,0,0,0,,,1,1,90,1,2232805,senior
+2698553,2016-08-14T18:45:00+00:00,,16/17,2016,FR1,Ligue 1,1,244,Olympique Marseille,H,FC Toulouse,415,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 83, ""minuteOvertime"": 0, ""actionId"": 301}",,0,0,90,0,2241331,senior
+2701609,2016-08-21T13:00:00+00:00,,16/17,2016,FR1,Ligue 1,2,244,Olympique Marseille,A,EA Guingamp,855,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,2241346,senior
+2701615,2016-08-26T18:45:00+00:00,2016-08-26,16/17,2016,FR1,Ligue 1,3. Matchday,244,Olympique Marseille,H,FC Lorient,1158,2-0,2-0,regularly_terminated,,True,90,1,1,0,0,0,,,2,0,90,1,2241352,senior
+2701635,2016-09-18T18:45:00+00:00,,16/17,2016,FR1,Ligue 1,5,244,Olympique Marseille,H,Olympique Lyon,1041,0-0,0-0,regularly_terminated,,False,31,0,0,0,0,0,,,0,0,90,0,2241372,senior
+2701646,2016-09-21T19:00:00+00:00,,16/17,2016,FR1,Ligue 1,6,244,Olympique Marseille,A,Stade Rennais FC,273,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 3, ""actionId"": 301}",,2,3,90,0,2241383,senior
+2701655,2016-09-25T18:45:00+00:00,,16/17,2016,FR1,Ligue 1,7,244,Olympique Marseille,H,FC Nantes,995,2-1,2-1,regularly_terminated,,True,85,0,0,0,0,0,,,2,1,90,0,2241392,senior
+2701665,2016-10-02T13:00:00+00:00,,16/17,2016,FR1,Ligue 1,8,244,Olympique Marseille,A,Angers SCO,1420,1-1,1-1,regularly_terminated,,True,70,0,0,0,0,0,,,1,0,90,0,2241402,senior
+2702736,2016-10-30T19:45:00+00:00,,16/17,2016,FR1,Ligue 1,11,244,Olympique Marseille,H,FC Girondins Bordeaux,40,0-0,0-0,regularly_terminated,,False,31,0,0,0,0,0,,,0,0,90,0,2241432,senior
+2702749,2016-11-04T19:45:00+00:00,,16/17,2016,FR1,Ligue 1,12,244,Olympique Marseille,A,Montpellier HSC,969,1-3,3-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,2,90,0,2241438,senior
+2702777,2016-11-26T16:10:00+00:00,,16/17,2016,FR1,Ligue 1,14,244,Olympique Marseille,A,AS Monaco,162,0-4,4-0,regularly_terminated,,False,23,0,0,0,0,0,,,0,1,90,0,2241463,senior
+2702782,2016-11-30T18:00:00+00:00,,16/17,2016,FR1,Ligue 1,15,244,Olympique Marseille,A,AS Saint-Étienne,618,0-0,0-0,regularly_terminated,,True,83,0,0,0,0,0,,,0,0,90,0,2241468,senior
+2702814,2016-12-18T16:00:00+00:00,,16/17,2016,FR1,Ligue 1,18,244,Olympique Marseille,H,LOSC Lille,1082,2-0,2-0,regularly_terminated,,False,4,0,0,0,0,0,,,0,0,90,0,2241500,senior
+2702826,2016-12-21T19:50:00+00:00,2016-12-21,16/17,2016,FR1,Ligue 1,19. Matchday,244,Olympique Marseille,A,SC Bastia,595,2-1,1-2,regularly_terminated,,True,89,0,1,0,0,0,,,1,1,90,1,2241512,senior
+2814002,2017-01-08T13:15:00+00:00,2017-01-08,16/17,2016,FRC,Coupe de France,Fifth Round,244,Olympique Marseille,A,FC Toulouse,415,2-1,1-2,extra_time,AET,True,120,2,0,0,0,0,,,2,1,120,1,2418622,senior
+2716699,2017-01-15T20:00:00+00:00,,16/17,2016,FR1,Ligue 1,20,244,Olympique Marseille,H,AS Monaco,162,1-4,1-4,regularly_terminated,,True,57,0,0,0,0,0,,,1,4,90,0,2241522,senior
+2716706,2017-01-22T20:00:00+00:00,,16/17,2016,FR1,Ligue 1,21,244,Olympique Marseille,A,Olympique Lyon,1041,1-3,3-1,regularly_terminated,,False,24,0,0,0,0,0,,,1,1,90,0,2241529,senior
+2717376,2017-01-27T19:45:00+00:00,2017-01-27,16/17,2016,FR1,Ligue 1,22. Matchday,244,Olympique Marseille,H,Montpellier HSC,969,5-1,5-1,regularly_terminated,,True,90,0,2,0,0,0,,,5,1,90,1,2241540,senior
+2814017,2017-01-31T20:05:00+00:00,2017-01-31,16/17,2016,FRC,Coupe de France,Sixth Round,244,Olympique Marseille,H,Olympique Lyon,1041,2-1,2-1,extra_time,AET,True,120,0,1,0,0,0,"{""minute"": 89, ""minuteOvertime"": 0, ""actionId"": 300}",,2,1,120,1,2440353,senior
+2735510,2017-02-03T19:45:00+00:00,,16/17,2016,FR1,Ligue 1,23,244,Olympique Marseille,A,FC Metz,347,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,2241556,senior
+2735514,2017-02-08T20:00:00+00:00,,16/17,2016,FR1,Ligue 1,24,244,Olympique Marseille,H,EA Guingamp,855,2-0,2-0,regularly_terminated,,False,20,0,0,0,0,0,,,1,0,90,0,2241560,senior
+2735529,2017-02-12T20:00:00+00:00,,16/17,2016,FR1,Ligue 1,25,244,Olympique Marseille,A,FC Nantes,995,2-3,3-2,regularly_terminated,,True,30,0,0,0,0,0,,,0,2,90,0,2241575,senior
+2735534,2017-02-18T16:00:00+00:00,,16/17,2016,FR1,Ligue 1,26,244,Olympique Marseille,H,Stade Rennais FC,273,2-0,2-0,regularly_terminated,,False,11,0,0,0,0,0,,,0,0,90,0,2241580,senior
+2735545,2017-02-26T20:00:00+00:00,,16/17,2016,FR1,Ligue 1,27,244,Olympique Marseille,H,Paris Saint-Germain,583,1-5,1-5,regularly_terminated,,False,38,0,0,0,0,0,"{""minute"": 84, ""minuteOvertime"": 0, ""actionId"": 301}",,1,2,90,0,2241591,senior
+2836507,2017-03-01T20:05:00+00:00,2017-03-01,16/17,2016,FRC,Coupe de France,Round of 16,244,Olympique Marseille,H,AS Monaco,162,3-4,3-4,extra_time,AET,False,43,2,0,0,0,0,,,2,2,120,1,2453826,senior
+2735551,2017-03-05T14:00:00+00:00,,16/17,2016,FR1,Ligue 1,28,244,Olympique Marseille,A,FC Lorient,1158,4-1,1-4,regularly_terminated,,True,75,0,0,0,0,0,,,4,1,90,0,2241597,senior
+2735566,2017-03-10T19:45:00+00:00,2017-03-10,16/17,2016,FR1,Ligue 1,29. Matchday,244,Olympique Marseille,H,Angers SCO,1420,3-0,3-0,regularly_terminated,,True,67,1,0,0,0,0,,,2,0,90,1,2241612,senior
+2735573,2017-03-17T19:45:00+00:00,,16/17,2016,FR1,Ligue 1,30,244,Olympique Marseille,A,LOSC Lille,1082,0-0,0-0,regularly_terminated,,True,60,0,0,0,0,0,,,0,0,90,0,2241619,senior
+2735584,2017-04-01T15:00:00+00:00,,16/17,2016,FR1,Ligue 1,31,244,Olympique Marseille,H,Dijon FCO,2969,1-1,1-1,regularly_terminated,,False,14,0,0,0,0,0,,,0,1,90,0,2241630,senior
+2735598,2017-04-09T13:00:00+00:00,,16/17,2016,FR1,Ligue 1,32,244,Olympique Marseille,A,FC Toulouse,415,0-0,0-0,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,0,2241644,senior
+2735611,2017-04-21T18:45:00+00:00,,16/17,2016,FR1,Ligue 1,34,244,Olympique Marseille,A,AS Nancy-Lorraine,1159,0-0,0-0,regularly_terminated,,False,29,0,0,0,0,0,,,0,0,90,0,2241657,senior
+2735635,2017-05-07T19:00:00+00:00,,16/17,2016,FR1,Ligue 1,36,244,Olympique Marseille,H,OGC Nice,417,2-1,2-1,regularly_terminated,,False,71,0,0,0,0,0,"{""minute"": 34, ""minuteOvertime"": 0, ""actionId"": 301}",,2,1,90,0,2241681,senior
+2735654,2017-05-20T19:00:00+00:00,,16/17,2016,FR1,Ligue 1,38,244,Olympique Marseille,H,SC Bastia,595,1-0,1-0,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,0,2241700,senior
+2891824,2017-08-12T15:00:00+00:00,,17/18,2017,FR1,Ligue 1,2,244,Olympique Marseille,A,FC Nantes,995,1-0,0-1,regularly_terminated,,False,4,0,0,0,0,0,,,1,0,90,0,2525103,senior
+2904770,2017-08-17T18:45:00+00:00,2017-08-17,17/18,2017,ELQ,UEFA Europa League Qualifying,4th round 1st leg,244,Olympique Marseille,A,NK Domzale,6248,1-1,1-1,regularly_terminated,,False,3,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 1, ""actionId"": 0}",,0,0,90,1,2600475,senior
+2901017,2017-08-20T15:00:00+00:00,,17/18,2017,FR1,Ligue 1,3,244,Olympique Marseille,H,Angers SCO,1420,1-1,1-1,regularly_terminated,,False,13,0,0,0,0,0,,,0,0,90,0,2525110,senior
+2901090,2017-08-27T19:00:00+00:00,2017-08-27,17/18,2017,FR1,Ligue 1,4. Matchday,244,Olympique Marseille,A,AS Monaco,162,1-6,6-1,regularly_terminated,,False,45,1,0,0,0,0,,,1,2,90,1,2525124,senior
+2901115,2017-09-10T13:00:00+00:00,2017-09-10,17/18,2017,FR1,Ligue 1,5. Matchday,618,AS Saint-Étienne,H,Angers SCO,1420,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,2525135,senior
+2901120,2017-09-16T18:00:00+00:00,,17/18,2017,FR1,Ligue 1,6,618,AS Saint-Étienne,A,Dijon FCO,2969,1-0,0-1,regularly_terminated,,True,82,0,0,0,0,0,,,1,0,90,0,2525140,senior
+2901148,2017-09-24T13:00:00+00:00,,17/18,2017,FR1,Ligue 1,7,618,AS Saint-Étienne,H,Stade Rennais FC,273,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,2525156,senior
+2901323,2017-10-01T13:00:00+00:00,2017-10-01,17/18,2017,FR1,Ligue 1,8. Matchday,618,AS Saint-Étienne,A,ESTAC Troyes,1095,1-2,2-1,regularly_terminated,,True,90,0,1,0,0,0,"{""minute"": 79, ""minuteOvertime"": 0, ""actionId"": 300}",,1,2,90,1,2525167,senior
+2903933,2017-10-14T18:00:00+00:00,,17/18,2017,FR1,Ligue 1,9,618,AS Saint-Étienne,H,FC Metz,347,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,2525175,senior
+2903943,2017-10-20T18:45:00+00:00,,17/18,2017,FR1,Ligue 1,10,618,AS Saint-Étienne,H,Montpellier HSC,969,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,2525186,senior
+2942701,2017-12-03T14:00:00+00:00,,17/18,2017,FR1,Ligue 1,16,618,AS Saint-Étienne,H,FC Nantes,995,1-1,1-1,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,0,2525245,senior
+2942720,2017-12-15T19:45:00+00:00,,17/18,2017,FR1,Ligue 1,18,618,AS Saint-Étienne,H,AS Monaco,162,0-4,0-4,regularly_terminated,,True,88,0,0,0,0,0,,,0,4,90,0,2525265,senior
+2942731,2017-12-20T19:50:00+00:00,2017-12-20,17/18,2017,FR1,Ligue 1,19. Matchday,618,AS Saint-Étienne,A,EA Guingamp,855,1-2,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,2525271,senior
+2978645,2018-01-07T13:15:00+00:00,2018-01-07,17/18,2017,FRC,Coupe de France,Fifth Round,618,AS Saint-Étienne,H,Nîmes Olympique,1160,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,2678127,senior
+2942740,2018-01-14T14:00:00+00:00,,17/18,2017,FR1,Ligue 1,20,618,AS Saint-Étienne,H,FC Toulouse,415,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,2525285,senior
+2942752,2018-01-17T18:00:00+00:00,,17/18,2017,FR1,Ligue 1,21,618,AS Saint-Étienne,A,FC Metz,347,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,2525294,senior
+2942764,2018-01-21T14:00:00+00:00,,17/18,2017,FR1,Ligue 1,22,618,AS Saint-Étienne,A,OGC Nice,417,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,2525304,senior
+2942770,2018-01-27T19:00:00+00:00,2018-01-27,17/18,2017,FR1,Ligue 1,23. Matchday,618,AS Saint-Étienne,H,SM Caen,1162,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,2525316,senior
+2942787,2018-02-03T19:00:00+00:00,2018-02-03,17/18,2017,FR1,Ligue 1,24. Matchday,618,AS Saint-Étienne,A,Amiens SC,1416,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,2525318,senior
+2942808,2018-02-17T19:00:00+00:00,,17/18,2017,FR1,Ligue 1,26,618,AS Saint-Étienne,A,Angers SCO,1420,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 57, ""minuteOvertime"": 0, ""actionId"": 309}",,1,0,90,0,2525340,senior
+2942815,2018-02-25T16:00:00+00:00,2018-02-25,17/18,2017,FR1,Ligue 1,27. Matchday,618,AS Saint-Étienne,A,Olympique Lyon,1041,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,2525353,senior
+2942821,2018-03-03T19:00:00+00:00,,17/18,2017,FR1,Ligue 1,28,618,AS Saint-Étienne,H,Dijon FCO,2969,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,2525367,senior
+2942839,2018-03-10T19:00:00+00:00,,17/18,2017,FR1,Ligue 1,29,618,AS Saint-Étienne,A,Stade Rennais FC,273,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,2525376,senior
+2942841,2018-03-18T16:00:00+00:00,2018-03-18,17/18,2017,FR1,Ligue 1,30. Matchday,618,AS Saint-Étienne,H,EA Guingamp,855,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,2525387,senior
+2942853,2018-04-01T15:00:00+00:00,2018-04-01,17/18,2017,FR1,Ligue 1,31. Matchday,618,AS Saint-Étienne,A,FC Nantes,995,3-0,0-3,regularly_terminated,,True,90,2,1,0,0,0,,,3,0,90,1,2525394,senior
+2942861,2018-04-06T18:45:00+00:00,2018-04-06,17/18,2017,FR1,Ligue 1,32. Matchday,618,AS Saint-Étienne,H,Paris Saint-Germain,583,1-1,1-1,regularly_terminated,,True,90,1,0,0,1,0,,,1,1,90,1,2525407,senior
+2942879,2018-04-14T18:00:00+00:00,,17/18,2017,FR1,Ligue 1,33,618,AS Saint-Étienne,A,RC Strasbourg Alsace,667,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 1, ""actionId"": 301}",,1,0,90,0,2525417,senior
+2942880,2018-04-22T15:00:00+00:00,,17/18,2017,FR1,Ligue 1,34,618,AS Saint-Étienne,H,ESTAC Troyes,1095,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,2525427,senior
+2942893,2018-04-27T18:45:00+00:00,2018-04-27,17/18,2017,FR1,Ligue 1,35. Matchday,618,AS Saint-Étienne,A,Montpellier HSC,969,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,2525434,senior
+2942900,2018-05-06T13:00:00+00:00,2018-05-06,17/18,2017,FR1,Ligue 1,36. Matchday,618,AS Saint-Étienne,H,FC Girondins Bordeaux,40,1-3,1-3,regularly_terminated,,True,90,1,0,1,1,0,,,1,3,90,1,2525447,senior
+2942910,2018-05-12T19:00:00+00:00,,17/18,2017,FR1,Ligue 1,37,618,AS Saint-Étienne,A,AS Monaco,162,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,2525454,senior
+3047449,2018-08-19T13:00:00+00:00,,18/19,2018,FR1,Ligue 1,2,618,AS Saint-Étienne,A,RC Strasbourg Alsace,667,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,2773917,senior
+3047456,2018-08-25T18:00:00+00:00,,18/19,2018,FR1,Ligue 1,3,618,AS Saint-Étienne,A,Montpellier HSC,969,0-0,0-0,regularly_terminated,,True,86,0,0,0,0,0,,,0,0,90,0,2773924,senior
+3047469,2018-09-02T13:00:00+00:00,,18/19,2018,FR1,Ligue 1,4,618,AS Saint-Étienne,H,Amiens SC,1416,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,2773936,senior
+3047519,2018-09-22T18:00:00+00:00,,18/19,2018,FR1,Ligue 1,6,618,AS Saint-Étienne,H,SM Caen,1162,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,2773956,senior
+3047530,2018-09-25T19:00:00+00:00,2018-09-25,18/19,2018,FR1,Ligue 1,7. Matchday,618,AS Saint-Étienne,A,FC Toulouse,415,3-2,2-3,regularly_terminated,,True,90,1,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 0, ""actionId"": 301}",,3,2,90,1,2773968,senior
+3047539,2018-09-28T18:45:00+00:00,,18/19,2018,FR1,Ligue 1,8,618,AS Saint-Étienne,H,AS Monaco,162,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,2773977,senior
+3047545,2018-10-06T15:00:00+00:00,2018-10-06,18/19,2018,FR1,Ligue 1,9. Matchday,618,AS Saint-Étienne,A,LOSC Lille,1082,1-3,3-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,3,90,1,2773983,senior
+3047559,2018-10-21T15:00:00+00:00,,18/19,2018,FR1,Ligue 1,10,618,AS Saint-Étienne,H,Stade Rennais FC,273,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,2773997,senior
+3047568,2018-10-26T18:45:00+00:00,2018-10-26,18/19,2018,FR1,Ligue 1,11. Matchday,618,AS Saint-Étienne,A,Nîmes Olympique,1160,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{""minute"": 83, ""minuteOvertime"": 0, ""actionId"": 300}",,1,1,90,1,2774005,senior
+3047579,2018-11-04T16:00:00+00:00,2018-11-04,18/19,2018,FR1,Ligue 1,12. Matchday,618,AS Saint-Étienne,H,Angers SCO,1420,4-3,4-3,regularly_terminated,,True,90,0,2,0,0,0,,,4,3,90,1,2774017,senior
+3047589,2018-11-10T19:00:00+00:00,,18/19,2018,FR1,Ligue 1,13,618,AS Saint-Étienne,H,Stade Reims,1421,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,2774026,senior
+3047594,2018-11-23T20:00:00+00:00,,18/19,2018,FR1,Ligue 1,14,618,AS Saint-Étienne,A,Olympique Lyon,1041,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,2774032,senior
+3106373,2018-11-27T18:00:00+00:00,2018-11-27,18/19,2018,FRL,Coupe de la Ligue,Third Round,618,AS Saint-Étienne,A,Nîmes Olympique,1160,3-5,5-3,penalty_shootout,pens,False,29,0,0,0,0,0,,,1,1,90,1,2888323,senior
+3047609,2018-11-30T19:45:00+00:00,,18/19,2018,FR1,Ligue 1,15,618,AS Saint-Étienne,H,FC Nantes,995,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 60, ""minuteOvertime"": 0, ""actionId"": 300}",,3,0,90,0,2774047,senior
+3047612,2018-12-05T18:00:00+00:00,2018-12-05,18/19,2018,FR1,Ligue 1,16. Matchday,618,AS Saint-Étienne,A,FC Girondins Bordeaux,40,2-3,3-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,3,90,1,2774050,senior
+3047708,2018-12-22T20:00:00+00:00,,18/19,2018,FR1,Ligue 1,19,618,AS Saint-Étienne,H,Dijon FCO,2969,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,3,0,90,0,2774087,senior
+3133332,2019-01-06T16:15:00+00:00,2019-01-06,18/19,2018,FRC,Coupe de France,Fifth Round,618,AS Saint-Étienne,A,Olympique Strasbourg,71040,6-0,0-6,regularly_terminated,,True,90,2,0,0,0,0,,,6,0,90,1,2944740,senior
+3047714,2019-01-12T19:00:00+00:00,,18/19,2018,FR1,Ligue 1,20,618,AS Saint-Étienne,A,EA Guingamp,855,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,2774092,senior
+3047658,2019-01-16T20:00:00+00:00,,18/19,2018,FR1,Ligue 1,17,618,AS Saint-Étienne,H,Olympique Marseille,244,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,2774066,senior
+3047730,2019-01-20T20:00:00+00:00,,18/19,2018,FR1,Ligue 1,21,618,AS Saint-Étienne,H,Olympique Lyon,1041,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,2774108,senior
+3142691,2019-01-23T17:30:00+00:00,2019-01-23,18/19,2018,FRC,Coupe de France,Sixth Round,618,AS Saint-Étienne,H,Dijon FCO,2969,3-6,3-6,regularly_terminated,,True,90,0,0,0,0,0,,,3,6,90,1,2961395,senior
+3047736,2019-01-30T20:00:00+00:00,2019-01-30,18/19,2018,FR1,Ligue 1,22. Matchday,618,AS Saint-Étienne,A,FC Nantes,995,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,2774114,senior
+3047758,2019-02-10T16:00:00+00:00,,18/19,2018,FR1,Ligue 1,24,618,AS Saint-Étienne,A,Stade Rennais FC,273,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,2774136,senior
+3047750,2019-02-13T18:00:00+00:00,,18/19,2018,FR1,Ligue 1,23,618,AS Saint-Étienne,H,RC Strasbourg Alsace,667,2-1,2-1,regularly_terminated,,True,62,0,0,0,0,0,,,2,0,90,0,2774127,senior
+3047770,2019-02-17T20:00:00+00:00,,18/19,2018,FR1,Ligue 1,25,618,AS Saint-Étienne,H,Paris Saint-Germain,583,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,2774148,senior
+3047772,2019-02-22T18:00:00+00:00,,18/19,2018,FR1,Ligue 1,26,618,AS Saint-Étienne,A,Dijon FCO,2969,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,2774150,senior
+3047787,2019-03-03T20:00:00+00:00,,18/19,2018,FR1,Ligue 1,27,618,AS Saint-Étienne,A,Olympique Marseille,244,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,2774165,senior
+3047798,2019-03-10T14:00:00+00:00,,18/19,2018,FR1,Ligue 1,28,618,AS Saint-Étienne,H,LOSC Lille,1082,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,2774176,senior
+3047803,2019-03-16T19:00:00+00:00,2019-03-16,18/19,2018,FR1,Ligue 1,29. Matchday,618,AS Saint-Étienne,A,SM Caen,1162,5-0,0-5,regularly_terminated,,True,90,0,1,0,0,0,,,5,0,90,1,2774181,senior
+3047817,2019-04-01T18:30:00+00:00,2019-04-01,18/19,2018,FR1,Ligue 1,30. Matchday,618,AS Saint-Étienne,H,Nîmes Olympique,1160,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,2774196,senior
+3047820,2019-04-06T18:00:00+00:00,2019-04-06,18/19,2018,FR1,Ligue 1,31. Matchday,618,AS Saint-Étienne,A,Amiens SC,1416,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,2774199,senior
+3047838,2019-04-14T15:00:00+00:00,,18/19,2018,FR1,Ligue 1,32,618,AS Saint-Étienne,H,FC Girondins Bordeaux,40,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 46, ""minuteOvertime"": 0, ""actionId"": 300}",,3,0,90,0,2774217,senior
+3047847,2019-04-21T15:00:00+00:00,2019-04-21,18/19,2018,FR1,Ligue 1,33. Matchday,618,AS Saint-Étienne,A,Stade Reims,1421,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,2774225,senior
+3047859,2019-04-28T15:00:00+00:00,,18/19,2018,FR1,Ligue 1,34,618,AS Saint-Étienne,H,FC Toulouse,415,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,2774238,senior
+3047863,2019-05-05T15:00:00+00:00,2019-05-05,18/19,2018,FR1,Ligue 1,35. Matchday,618,AS Saint-Étienne,A,AS Monaco,162,3-2,2-3,regularly_terminated,,True,90,1,1,0,0,0,,,3,2,90,1,2774242,senior
+3047879,2019-05-10T18:45:00+00:00,,18/19,2018,FR1,Ligue 1,36,618,AS Saint-Étienne,H,Montpellier HSC,969,0-1,0-1,regularly_terminated,,True,62,0,0,0,0,0,"{""minute"": 51, ""minuteOvertime"": 0, ""actionId"": 300}",,0,0,90,0,2774257,senior
+3047891,2019-05-24T19:05:00+00:00,,18/19,2018,FR1,Ligue 1,38,618,AS Saint-Étienne,A,Angers SCO,1420,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,2774270,senior
+3224725,2019-08-03T18:30:00+00:00,,19/20,2019,RU1,Premier Liga,4,16704,FC Krasnodar,A,Zenit St. Petersburg,964,1-1,1-1,regularly_terminated,,True,57,0,0,0,0,0,"{""minute"": 54, ""minuteOvertime"": 0, ""actionId"": 301}",,0,0,90,0,3051822,senior
+3229799,2019-08-07T17:00:00+00:00,2019-08-07,19/20,2019,CLQ,UEFA Champions League Qualifying,3rd round 1st leg,16704,FC Krasnodar,H,FC Porto,720,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,3123843,senior
+3234727,2019-08-10T13:30:00+00:00,2019-08-10,19/20,2019,RU1,Premier Liga,5. Matchday,16704,FC Krasnodar,H,Rubin Kazan,2698,1-0,1-0,regularly_terminated,,True,88,0,1,0,0,0,"{""minute"": 13, ""minuteOvertime"": 0, ""actionId"": 301}",,1,0,90,1,3051831,senior
+3229801,2019-08-13T19:00:00+00:00,2019-08-13,19/20,2019,CLQ,UEFA Champions League Qualifying,3rd round 2nd leg,16704,FC Krasnodar,A,FC Porto,720,3-2,2-3,regularly_terminated,,True,80,0,0,0,0,0,,,3,2,90,1,3123844,senior
+3244662,2019-08-21T19:00:00+00:00,2019-08-21,19/20,2019,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,16704,FC Krasnodar,A,Olympiacos Piraeus,683,0-4,4-0,regularly_terminated,,True,26,0,0,0,0,0,,,0,0,90,1,3143298,senior
+3334898,2020-07-01T17:00:00+00:00,,19/20,2019,RU1,Premier Liga,25,16704,FC Krasnodar,A,FC Rostov,1083,1-1,1-1,regularly_terminated,,False,15,0,0,0,0,0,,,0,1,90,0,3051992,senior
+3335162,2020-07-05T17:30:00+00:00,,19/20,2019,RU1,Premier Liga,26,16704,FC Krasnodar,H,Zenit St. Petersburg,964,2-4,2-4,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,0,3052001,senior
+3335167,2020-07-09T17:30:00+00:00,,19/20,2019,RU1,Premier Liga,27,16704,FC Krasnodar,A,Rubin Kazan,2698,0-1,1-0,regularly_terminated,,True,63,0,0,0,0,0,,,0,1,90,0,3052012,senior
+3335173,2020-07-12T17:30:00+00:00,2020-07-12,19/20,2019,RU1,Premier Liga,28. Matchday,16704,FC Krasnodar,H,Ural Yekaterinburg,11127,3-0,3-0,regularly_terminated,,False,15,1,0,1,0,0,,,1,0,90,1,3052016,senior
+3335186,2020-07-15T15:00:00+00:00,,19/20,2019,RU1,Premier Liga,29,16704,FC Krasnodar,A,Krylya Sovetov Samara,2696,0-0,0-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,3052029,senior
+3298485,2020-07-19T17:30:00+00:00,,19/20,2019,RU1,Premier Liga,23,16704,FC Krasnodar,H,Dinamo Moscow,121,0-2,0-2,regularly_terminated,,True,20,0,0,0,0,0,,,0,0,90,0,3051976,senior
+3335189,2020-07-22T16:00:00+00:00,2020-07-22,19/20,2019,RU1,Premier Liga,30. Matchday,16704,FC Krasnodar,H,Akhmat Grozny,3725,4-0,4-0,regularly_terminated,,True,66,1,0,0,0,0,,,4,0,90,1,3052033,senior
+3406884,2020-08-09T14:00:00+00:00,2020-08-09,20/21,2020,RU1,Premier Liga,1. Matchday,16704,FC Krasnodar,A,FC Ufa,28095,3-0,0-3,regularly_terminated,,True,68,2,0,0,0,0,,,3,0,90,1,3385321,senior
+3406927,2020-08-15T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,2,16704,FC Krasnodar,A,Lokomotiv Moscow,932,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,3385314,senior
+3409220,2020-08-18T17:00:00+00:00,,20/21,2020,RU1,Premier Liga,3,16704,FC Krasnodar,H,Arsenal Tula,3729,2-0,2-0,regularly_terminated,,True,45,0,0,0,0,0,,,1,0,90,0,3385327,senior
+3409258,2020-08-30T17:00:00+00:00,,20/21,2020,RU1,Premier Liga,6,16704,FC Krasnodar,H,FC Rostov,1083,1-1,1-1,regularly_terminated,,False,24,0,0,0,0,0,,,1,0,90,0,3385355,senior
+3431119,2020-09-18T17:00:00+00:00,2020-09-18,20/21,2020,RU1,Premier Liga,8. Matchday,16704,FC Krasnodar,H,FC Khimki,3719,7-2,7-2,regularly_terminated,,True,69,1,1,0,0,0,,,5,2,90,1,3385371,senior
+3450454,2020-09-22T19:00:00+00:00,2020-09-22,20/21,2020,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,16704,FC Krasnodar,H,PAOK Thessaloniki,1091,2-1,2-1,regularly_terminated,,True,81,1,1,0,0,0,,,2,1,90,1,3425328,senior
+3434737,2020-09-26T17:00:00+00:00,,20/21,2020,RU1,Premier Liga,9,16704,FC Krasnodar,A,FC Sochi,41231,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3385378,senior
+3450463,2020-09-30T19:00:00+00:00,2020-09-30,20/21,2020,CLQ,UEFA Champions League Qualifying,Qualifying Round 2nd leg,16704,FC Krasnodar,A,PAOK Thessaloniki,1091,2-1,1-2,regularly_terminated,,True,85,1,0,0,0,0,,,2,1,90,1,3425334,senior
+3434750,2020-10-04T17:00:00+00:00,,20/21,2020,RU1,Premier Liga,10,16704,FC Krasnodar,A,Dynamo Moscow,121,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,3385389,senior
+3464137,2020-10-17T13:30:00+00:00,2020-10-17,20/21,2020,RU1,Premier Liga,11. Matchday,16704,FC Krasnodar,H,Rubin Kazan,2698,3-1,3-1,regularly_terminated,,True,72,1,0,1,0,0,,,2,0,90,1,3385380,senior
+3464288,2020-11-08T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,14,16704,FC Krasnodar,A,Zenit St. Petersburg,964,1-3,3-1,regularly_terminated,,False,29,0,0,0,0,0,,,0,3,90,0,3385425,senior
+3464291,2020-11-21T11:00:00+00:00,2020-11-21,20/21,2020,RU1,Premier Liga,15. Matchday,16704,FC Krasnodar,H,PFK Tambov,41201,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,3385416,senior
+3461773,2020-11-24T17:55:00+00:00,2020-11-24,20/21,2020,CL,UEFA Champions League,Group E,16704,FC Krasnodar,H,Sevilla FC,368,1-2,1-2,regularly_terminated,,True,85,0,0,0,0,0,,,1,1,90,1,3461747,senior
+3464305,2020-11-28T13:30:00+00:00,,20/21,2020,RU1,Premier Liga,16,16704,FC Krasnodar,A,FC Khimki,3719,0-1,1-0,regularly_terminated,,True,77,0,0,0,0,0,,,0,1,90,0,3385432,senior
+3461784,2020-12-02T17:55:00+00:00,2020-12-02,20/21,2020,CL,UEFA Champions League,Group E,16704,FC Krasnodar,H,Stade Rennais FC,273,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,3461748,senior
+3464308,2020-12-05T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,17,16704,FC Krasnodar,H,Rotor Volgograd,3609,5-0,5-0,regularly_terminated,,False,45,0,0,0,0,0,,,2,0,90,0,3385444,senior
+3461816,2020-12-08T20:00:00+00:00,2020-12-08,20/21,2020,CL,UEFA Champions League,Group E,16704,FC Krasnodar,A,Chelsea FC,631,1-1,1-1,regularly_terminated,,True,80,1,0,0,0,0,,,1,1,90,1,3461750,senior
+3464322,2020-12-13T13:30:00+00:00,2020-12-13,20/21,2020,RU1,Premier Liga,18. Matchday,16704,FC Krasnodar,H,Lokomotiv Moscow,932,5-0,5-0,regularly_terminated,,True,65,1,0,0,0,0,,,2,0,90,1,3385461,senior
+3490912,2020-12-17T15:00:00+00:00,2020-12-17,20/21,2020,RU1,Premier Liga,19. Matchday,16704,FC Krasnodar,H,FC Ufa,28095,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,3385453,senior
+3496477,2021-02-18T17:55:00+00:00,2021-02-18,20/21,2020,EL,UEFA Europa League,intermediate stage 1st leg,16704,FC Krasnodar,H,GNK Dinamo Zagreb,419,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,3497195,senior
+3485737,2021-02-21T14:00:00+00:00,2021-02-21,20/21,2020,RUP,Russian Cup,Round of 16,16704,FC Krasnodar,H,FC Sochi,41231,1-2,1-2,regularly_terminated,,False,27,0,0,0,0,0,,,1,1,90,1,3480614,senior
+3496492,2021-02-25T20:00:00+00:00,2021-02-25,20/21,2020,EL,UEFA Europa League,intermediate stage 2nd leg,16704,FC Krasnodar,A,GNK Dinamo Zagreb,419,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,3497196,senior
+3497453,2021-02-28T16:00:00+00:00,2021-02-28,20/21,2020,RU1,Premier Liga,20. Matchday,16704,FC Krasnodar,H,Ural Yekaterinburg,11127,2-2,2-2,regularly_terminated,,False,18,1,0,0,0,0,,,1,0,90,1,3385468,senior
+3522820,2021-03-07T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,21,16704,FC Krasnodar,A,Spartak Moscow,232,1-6,6-1,regularly_terminated,,True,68,0,0,0,0,0,,,1,4,90,0,3385477,senior
+3522857,2021-03-14T13:30:00+00:00,2021-03-14,20/21,2020,RU1,Premier Liga,22. Matchday,16704,FC Krasnodar,A,PFK Tambov,41201,4-0,0-4,regularly_terminated,,True,84,1,0,0,0,0,"{""minute"": 26, ""minuteOvertime"": 0, ""actionId"": 309}",,3,0,90,1,3385485,senior
+3522866,2021-03-18T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,23,16704,FC Krasnodar,H,Dynamo Moscow,121,2-3,2-3,regularly_terminated,,True,21,0,0,0,0,0,,,1,0,90,0,3385494,senior
+3522869,2021-04-03T13:30:00+00:00,,20/21,2020,RU1,Premier Liga,24,16704,FC Krasnodar,H,Akhmat Grozny,3725,0-5,0-5,regularly_terminated,,True,90,0,0,0,0,0,,,0,5,90,0,3385496,senior
+3522880,2021-04-11T11:00:00+00:00,,20/21,2020,RU1,Premier Liga,25,16704,FC Krasnodar,A,Arsenal Tula,3729,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 53, ""minuteOvertime"": 0, ""actionId"": 300}",,0,1,90,0,3385503,senior
+3522884,2021-04-17T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,26,16704,FC Krasnodar,H,Zenit St. Petersburg,964,2-2,2-2,regularly_terminated,,True,70,0,0,0,0,0,,,2,0,90,0,3385499,senior
+3522896,2021-04-25T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,27,16704,FC Krasnodar,A,Rubin Kazan,2698,1-0,0-1,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,0,3385521,senior
+3522902,2021-05-01T16:00:00+00:00,,20/21,2020,RU1,Premier Liga,28,16704,FC Krasnodar,H,FC Sochi,41231,1-3,1-3,regularly_terminated,,True,79,0,0,0,0,0,"{""minute"": 49, ""minuteOvertime"": 0, ""actionId"": 302}",,1,1,90,0,3385516,senior
+3522916,2021-05-16T11:00:00+00:00,,20/21,2020,RU1,Premier Liga,30,16704,FC Krasnodar,A,FC Rostov,1083,3-1,1-3,regularly_terminated,,True,83,0,0,0,0,0,,,2,1,90,0,3385536,senior
+3582984,2021-07-25T14:30:00+00:00,2021-07-25,21/22,2021,RU1,Premier Liga,1. Matchday,16704,FC Krasnodar,A,Ural Yekaterinburg,11127,3-0,0-3,regularly_terminated,,False,30,0,1,0,0,0,,,3,0,90,1,3609184,senior
+3589521,2021-08-01T17:00:00+00:00,,21/22,2021,RU1,Premier Liga,2,16704,FC Krasnodar,H,FC Khimki,3719,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 10, ""actionId"": 309}",,0,1,90,0,3609188,senior
+3602414,2021-08-07T14:00:00+00:00,,21/22,2021,RU1,Premier Liga,3,16704,FC Krasnodar,A,Zenit St. Petersburg,964,2-3,3-2,regularly_terminated,,True,70,0,0,0,0,0,,,1,3,90,0,3609196,senior
+3602432,2021-08-15T17:00:00+00:00,2021-08-15,21/22,2021,RU1,Premier Liga,4. Matchday,16704,FC Krasnodar,H,Arsenal Tula,3729,3-2,3-2,regularly_terminated,,True,76,1,0,0,0,0,,,3,1,90,1,3609207,senior
+3602440,2021-08-22T13:00:00+00:00,,21/22,2021,RU1,Premier Liga,5,16704,FC Krasnodar,A,Lokomotiv Moscow,932,1-2,2-1,regularly_terminated,,True,84,0,0,0,0,0,"{""minute"": 78, ""minuteOvertime"": 0, ""actionId"": 317}",,1,2,90,0,3609215,senior
+3602448,2021-08-27T17:30:00+00:00,2021-08-27,21/22,2021,RU1,Premier Liga,6. Matchday,16704,FC Krasnodar,H,Rubin Kazan,2698,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,3609223,senior
+3602456,2021-09-13T16:30:00+00:00,,21/22,2021,RU1,Premier Liga,7,16704,FC Krasnodar,A,FC Rostov,1083,1-1,1-1,regularly_terminated,,True,66,0,0,0,1,0,,,1,1,90,0,3609232,senior
+3602464,2021-09-18T16:00:00+00:00,2021-09-18,21/22,2021,RU1,Premier Liga,8. Matchday,16704,FC Krasnodar,A,Akhmat Grozny,3725,2-0,0-2,regularly_terminated,,True,89,1,1,0,0,0,,,2,0,90,1,3609241,senior
+3646599,2021-09-22T13:00:00+00:00,2021-09-22,21/22,2021,RUP,Russian Cup,Group 1,16704,FC Krasnodar,A,FC Leningradets ,67107,2-0,0-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,3702285,senior
+3602473,2021-09-26T16:00:00+00:00,2021-09-26,21/22,2021,RU1,Premier Liga,9. Matchday,16704,FC Krasnodar,H,FC Sochi,41231,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,3609250,senior
+3602479,2021-10-02T16:00:00+00:00,,21/22,2021,RU1,Premier Liga,10,16704,FC Krasnodar,A,CSKA Moscow,2410,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,3609256,senior
+3602487,2021-10-17T16:00:00+00:00,,21/22,2021,RU1,Premier Liga,11,16704,FC Krasnodar,H,FC Ufa,28095,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3609264,senior
+3602500,2021-10-23T11:00:00+00:00,2021-10-23,21/22,2021,RU1,Premier Liga,12. Matchday,16704,FC Krasnodar,A,FC Nizhniy Novgorod,49702,4-1,1-4,regularly_terminated,,True,83,0,1,0,0,0,,,4,1,90,1,3609277,senior
+3646610,2021-10-27T16:30:00+00:00,2021-10-27,21/22,2021,RUP,Russian Cup,Group 1,16704,FC Krasnodar,A,Kuban Krasnodar,67241,0-3,3-0,regularly_terminated,,True,51,0,0,0,0,0,,"{""minute"": 51, ""minuteOvertime"": 0, ""actionId"": 305}",0,2,90,1,3702315,senior
+3602504,2021-10-30T16:00:00+00:00,,21/22,2021,RU1,Premier Liga,13,16704,FC Krasnodar,H,Krylya Sovetov Samara,2696,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 45, ""minuteOvertime"": 4, ""actionId"": 301}",,0,1,90,0,3609281,senior
+3602513,2021-11-06T13:30:00+00:00,,21/22,2021,RU1,Premier Liga,14,16704,FC Krasnodar,A,Dynamo Moscow,121,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,3609290,senior
+3602520,2021-11-20T16:00:00+00:00,2021-11-20,21/22,2021,RU1,Premier Liga,15. Matchday,16704,FC Krasnodar,H,Spartak Moscow,232,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,3609297,senior
+3602533,2021-11-27T16:00:00+00:00,2021-11-27,21/22,2021,RU1,Premier Liga,16. Matchday,16704,FC Krasnodar,A,FC Khimki,3719,3-3,3-3,regularly_terminated,,True,90,1,1,0,0,0,,,3,3,90,1,3609311,senior
+3589503,2022-04-10T19:00:00+00:00,,21/22,2021,FR1,Ligue 1,31,969,Montpellier HSC,A,Olympique Marseille,244,0-2,2-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,3626132,senior
+3589527,2022-04-17T13:00:00+00:00,,21/22,2021,FR1,Ligue 1,32,969,Montpellier HSC,H,Stade Reims,1421,0-0,0-0,regularly_terminated,,False,33,0,0,0,0,0,,,0,0,90,0,3626139,senior
+3589537,2022-04-20T19:00:00+00:00,,21/22,2021,FR1,Ligue 1,33,969,Montpellier HSC,A,RC Lens,826,0-2,2-0,regularly_terminated,,True,88,0,0,0,0,0,,,0,2,90,0,3626149,senior
+3589553,2022-04-23T15:00:00+00:00,,21/22,2021,FR1,Ligue 1,34,969,Montpellier HSC,A,Olympique Lyon,1041,2-5,5-2,regularly_terminated,,True,75,0,0,0,0,0,,,2,4,90,0,3626158,senior
+3589567,2022-05-01T13:00:00+00:00,,21/22,2021,FR1,Ligue 1,35,969,Montpellier HSC,H,FC Metz,347,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,3626172,senior
+3839730,2022-08-07T13:00:00+00:00,2022-08-07,22/23,2022,FR1,Ligue 1,1. Matchday,1082,LOSC Lille,H,AJ Auxerre,290,4-1,4-1,regularly_terminated,,True,90,0,2,0,0,0,,,4,1,90,1,3904386,senior
+3839778,2022-08-12T19:00:00+00:00,,22/23,2022,FR1,Ligue 1,2,1082,LOSC Lille,A,FC Nantes,995,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3904403,senior
+3840011,2022-09-04T11:00:00+00:00,2022-09-04,22/23,2022,FR1,Ligue 1,6. Matchday,1082,LOSC Lille,A,Montpellier HSC,969,3-1,1-3,regularly_terminated,,True,59,0,2,0,0,0,,,2,1,90,1,3904494,senior
+3840043,2022-10-02T11:00:00+00:00,,22/23,2022,FR1,Ligue 1,9,1082,LOSC Lille,A,FC Lorient,1158,1-2,2-1,regularly_terminated,,False,45,0,0,0,0,0,,,1,1,90,0,3904575,senior
+3840065,2022-10-14T19:00:00+00:00,2022-10-14,22/23,2022,FR1,Ligue 1,11. Matchday,1082,LOSC Lille,A,RC Strasbourg Alsace,667,3-0,0-3,regularly_terminated,,True,84,1,0,0,0,0,,,3,0,90,1,3904597,senior
+3840072,2022-10-23T18:45:00+00:00,2022-10-23,22/23,2022,FR1,Ligue 1,12. Matchday,1082,LOSC Lille,H,AS Monaco,162,4-3,4-3,regularly_terminated,,True,90,2,0,0,0,0,,,4,3,90,1,3904604,senior
+3840083,2022-10-30T19:45:00+00:00,,22/23,2022,FR1,Ligue 1,13,1082,LOSC Lille,A,Olympique Lyon,1041,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,3904615,senior
+3840093,2022-11-06T16:05:00+00:00,,22/23,2022,FR1,Ligue 1,14,1082,LOSC Lille,H,Stade Rennais FC,273,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3904625,senior
+3840101,2022-11-13T14:00:00+00:00,2022-11-13,22/23,2022,FR1,Ligue 1,15. Matchday,1082,LOSC Lille,H,Angers SCO,1420,1-0,1-0,regularly_terminated,,True,87,0,1,0,0,0,,,1,0,90,1,3904633,senior
+3840111,2022-12-28T18:00:00+00:00,,22/23,2022,FR1,Ligue 1,16,1082,LOSC Lille,A,Clermont Foot 63,3524,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 72, ""minuteOvertime"": 0, ""actionId"": 301}",,1,0,90,0,3904643,senior
+3840122,2023-01-02T16:00:00+00:00,,22/23,2022,FR1,Ligue 1,17,1082,LOSC Lille,H,Stade Reims,1421,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3904654,senior
+3969291,2023-01-08T19:45:00+00:00,2023-01-08,22/23,2022,FRC,Coupe de France,Fifth Round,1082,LOSC Lille,H,ESTAC Troyes,1095,2-0,2-0,regularly_terminated,,True,75,0,0,0,0,0,,,2,0,90,1,4068718,senior
+3840137,2023-01-11T18:00:00+00:00,,22/23,2022,FR1,Ligue 1,18,1082,LOSC Lille,A,Stade Brestois 29,3911,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,3904669,senior
+3840141,2023-01-15T12:00:00+00:00,2023-01-15,22/23,2022,FR1,Ligue 1,19. Matchday,1082,LOSC Lille,H,ESTAC Troyes,1095,5-1,5-1,regularly_terminated,,False,24,0,1,0,0,0,,,2,0,90,1,3904673,senior
+3998074,2023-01-22T17:30:00+00:00,2023-01-22,22/23,2022,FRC,Coupe de France,Sixth Round,1082,LOSC Lille,H,Pau FC,3166,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,4095002,senior
+3840153,2023-01-29T12:00:00+00:00,,22/23,2022,FR1,Ligue 1,20,1082,LOSC Lille,A,OGC Nice,417,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,3904444,senior
+3840162,2023-02-01T18:00:00+00:00,,22/23,2022,FR1,Ligue 1,21,1082,LOSC Lille,H,Clermont Foot 63,3524,0-0,0-0,regularly_terminated,,True,65,0,0,0,0,0,,,0,0,90,0,3904453,senior
+3840177,2023-02-04T20:00:00+00:00,2023-02-04,22/23,2022,FR1,Ligue 1,22. Matchday,1082,LOSC Lille,A,Stade Rennais FC,273,3-1,1-3,regularly_terminated,,False,27,1,0,0,0,0,,,2,0,90,1,3904468,senior
+4007543,2023-02-08T17:15:00+00:00,2023-02-08,22/23,2022,FRC,Coupe de France,Round of 16,1082,LOSC Lille,A,Olympique Lyon,1041,4-6,6-4,penalty_shootout,pens,True,90,0,1,0,0,0,,,2,2,90,1,4108995,senior
+3840183,2023-02-12T14:00:00+00:00,,22/23,2022,FR1,Ligue 1,23,1082,LOSC Lille,H,RC Strasbourg Alsace,667,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,3904474,senior
+3840192,2023-02-19T12:00:00+00:00,,22/23,2022,FR1,Ligue 1,24,1082,LOSC Lille,A,Paris Saint-Germain,583,3-4,4-3,regularly_terminated,,True,88,0,0,0,0,0,,,3,3,90,0,3904483,senior
+3840205,2023-02-24T20:00:00+00:00,,22/23,2022,FR1,Ligue 1,25,1082,LOSC Lille,H,Stade Brestois 29,3911,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 4, ""actionId"": 316}",,2,1,90,0,3904527,senior
+3840213,2023-03-04T16:00:00+00:00,,22/23,2022,FR1,Ligue 1,26,1082,LOSC Lille,A,RC Lens,826,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3904535,senior
+3840226,2023-03-10T20:00:00+00:00,,22/23,2022,FR1,Ligue 1,27,1082,LOSC Lille,H,Olympique Lyon,1041,3-3,3-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,3,90,0,3904548,senior
+3840237,2023-03-18T16:00:00+00:00,,22/23,2022,FR1,Ligue 1,28,1082,LOSC Lille,A,FC Toulouse,415,2-0,0-2,regularly_terminated,,True,79,0,0,0,0,0,,,0,0,90,0,3904559,senior
+3840251,2023-04-02T11:00:00+00:00,2023-04-02,22/23,2022,FR1,Ligue 1,29. Matchday,1082,LOSC Lille,H,FC Lorient,1158,3-1,3-1,regularly_terminated,,True,75,1,0,0,0,0,,,1,0,90,1,3904566,senior
+3840257,2023-04-08T15:00:00+00:00,,22/23,2022,FR1,Ligue 1,30,1082,LOSC Lille,A,Angers SCO,1420,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,3904682,senior
+3840269,2023-04-16T11:00:00+00:00,2023-04-16,22/23,2022,FR1,Ligue 1,31. Matchday,1082,LOSC Lille,H,Montpellier HSC,969,2-1,2-1,regularly_terminated,,True,90,1,1,0,0,0,,,2,1,90,1,3904694,senior
+3840277,2023-04-22T15:00:00+00:00,,22/23,2022,FR1,Ligue 1,32,1082,LOSC Lille,A,AJ Auxerre,290,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3904702,senior
+3840288,2023-04-29T15:00:00+00:00,2023-04-29,22/23,2022,FR1,Ligue 1,33. Matchday,1082,LOSC Lille,H,AC Ajaccio,1147,3-0,3-0,regularly_terminated,,True,79,1,2,0,0,0,,,3,0,90,1,3904713,senior
+3840413,2023-05-06T17:00:00+00:00,,22/23,2022,FR1,Ligue 1,34,1082,LOSC Lille,A,Stade Reims,1421,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,3904729,senior
+3840415,2023-05-14T15:05:00+00:00,,22/23,2022,FR1,Ligue 1,35,1082,LOSC Lille,A,AS Monaco,162,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,3904731,senior
+3840429,2023-05-20T19:00:00+00:00,2023-05-20,22/23,2022,FR1,Ligue 1,36. Matchday,1082,LOSC Lille,H,Olympique Marseille,244,2-1,2-1,regularly_terminated,,False,23,0,1,0,0,0,,,1,0,90,1,3904745,senior
+3840437,2023-05-27T19:00:00+00:00,,22/23,2022,FR1,Ligue 1,37,1082,LOSC Lille,H,FC Nantes,995,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,3904753,senior
+3840454,2023-06-03T19:00:00+00:00,,22/23,2022,FR1,Ligue 1,38,1082,LOSC Lille,A,ESTAC Troyes,1095,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,3904770,senior
+4094582,2023-08-11T19:00:00+00:00,,23/24,2023,FR1,Ligue 1,1,1082,LOSC Lille,A,OGC Nice,417,1-1,1-1,regularly_terminated,,True,81,0,0,0,0,0,,,0,1,90,0,4219159,senior
+4094590,2023-08-20T11:00:00+00:00,,23/24,2023,FR1,Ligue 1,2,1082,LOSC Lille,H,FC Nantes,995,2-0,2-0,regularly_terminated,,True,81,0,0,0,0,0,,,1,0,90,0,4219268,senior
+4162621,2023-08-24T18:00:00+00:00,2023-08-24,23/24,2023,ECLQ,UEFA Conference League Qualifying,Qualifying Round 1st leg,1082,LOSC Lille,H,HNK Rijeka,144,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,4287935,senior
+4094600,2023-08-27T15:05:00+00:00,,23/24,2023,FR1,Ligue 1,3,1082,LOSC Lille,A,FC Lorient,1158,1-4,4-1,regularly_terminated,,False,50,0,0,0,0,0,,,1,2,90,0,4219278,senior
+4162645,2023-08-31T18:15:00+00:00,2023-08-31,23/24,2023,ECLQ,UEFA Conference League Qualifying,Qualifying Round 2nd leg,1082,LOSC Lille,A,HNK Rijeka,144,1-1,1-1,extra_time,AET,True,115,0,0,0,0,0,,,1,1,120,1,4287957,senior
+4094607,2023-09-03T13:00:00+00:00,,23/24,2023,FR1,Ligue 1,4,1082,LOSC Lille,H,Montpellier HSC,969,1-0,1-0,regularly_terminated,,True,70,0,0,0,0,0,,,1,0,90,0,4219285,senior
+4094616,2023-09-16T15:00:00+00:00,2023-09-16,23/24,2023,FR1,Ligue 1,5. Matchday,1082,LOSC Lille,A,Stade Rennais FC,273,2-2,2-2,regularly_terminated,,True,89,0,1,0,0,0,,,2,2,90,1,4219294,senior
+4172230,2023-09-20T14:30:00+00:00,2023-09-20,23/24,2023,UCOL,UEFA Conference League,Group A,1082,LOSC Lille,H,NK Olimpija Ljubljana,4772,2-0,2-0,regularly_terminated,,False,21,0,0,0,0,0,,,1,0,90,1,4315343,senior
+4094625,2023-09-26T19:00:00+00:00,,23/24,2023,FR1,Ligue 1,6,1082,LOSC Lille,H,Stade Reims,1421,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,4219303,senior
+4094640,2023-10-01T13:00:00+00:00,,23/24,2023,FR1,Ligue 1,7,1082,LOSC Lille,A,Le Havre AC,738,2-0,0-2,regularly_terminated,,True,77,0,0,0,0,0,,,2,0,90,0,4219318,senior
+4094646,2023-10-08T15:05:00+00:00,,23/24,2023,FR1,Ligue 1,8,1082,LOSC Lille,A,RC Lens,826,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,4219324,senior
+4094654,2023-10-22T13:00:00+00:00,,23/24,2023,FR1,Ligue 1,9,1082,LOSC Lille,H,Stade Brestois 29,3911,1-0,1-0,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,0,4219332,senior
+4172924,2023-10-26T16:45:00+00:00,2023-10-26,23/24,2023,UCOL,UEFA Conference League,Group A,1082,LOSC Lille,H,Slovan Bratislava,540,2-1,2-1,regularly_terminated,,True,90,1,1,0,0,0,,,2,1,90,1,4315260,senior
+4094661,2023-10-29T14:00:00+00:00,,23/24,2023,FR1,Ligue 1,10,1082,LOSC Lille,H,AS Monaco,162,2-0,2-0,regularly_terminated,,False,4,0,0,0,0,0,,,0,0,90,0,4219339,senior
+4094671,2023-11-04T20:00:00+00:00,,23/24,2023,FR1,Ligue 1,11,1082,LOSC Lille,A,Olympique Marseille,244,0-0,0-0,regularly_terminated,,False,11,0,0,0,0,0,,,0,0,90,0,4219349,senior
+4172232,2023-11-09T20:00:00+00:00,2023-11-09,23/24,2023,UCOL,UEFA Conference League,Group A,1082,LOSC Lille,A,Slovan Bratislava,540,1-1,1-1,regularly_terminated,,True,86,0,0,0,0,0,,,1,1,90,1,4315263,senior
+4094678,2023-11-12T14:00:00+00:00,,23/24,2023,FR1,Ligue 1,12,1082,LOSC Lille,H,FC Toulouse,415,1-1,1-1,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,0,4219356,senior
+4094690,2023-11-26T19:45:00+00:00,,23/24,2023,FR1,Ligue 1,13,1082,LOSC Lille,A,Olympique Lyon,1041,2-0,0-2,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,0,4219368,senior
+4172235,2023-11-30T17:45:00+00:00,2023-11-30,23/24,2023,UCOL,UEFA Conference League,Group A,1082,LOSC Lille,A,NK Olimpija Ljubljana,4772,2-0,0-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,0,90,1,4315295,senior
+4094698,2023-12-03T16:05:00+00:00,,23/24,2023,FR1,Ligue 1,14,1082,LOSC Lille,H,FC Metz,347,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,4219376,senior
+4094710,2023-12-10T14:00:00+00:00,,23/24,2023,FR1,Ligue 1,15,1082,LOSC Lille,A,Clermont Foot 63,3524,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,4219388,senior
+4172231,2023-12-14T20:00:00+00:00,2023-12-14,23/24,2023,UCOL,UEFA Conference League,Group A,1082,LOSC Lille,H,KÍ Klaksvík,6170,3-0,3-0,regularly_terminated,,True,90,0,2,0,0,0,,,3,0,90,1,4315262,senior
+4094717,2023-12-17T19:45:00+00:00,,23/24,2023,FR1,Ligue 1,16,1082,LOSC Lille,H,Paris Saint-Germain,583,1-1,1-1,regularly_terminated,,False,19,0,0,0,0,0,,,1,0,90,0,4219395,senior
+4094723,2023-12-20T20:00:00+00:00,,23/24,2023,FR1,Ligue 1,17,1082,LOSC Lille,A,RC Strasbourg Alsace,667,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,4219401,senior
+4094734,2024-01-14T12:00:00+00:00,2024-01-14,23/24,2023,FR1,Ligue 1,18. Matchday,1082,LOSC Lille,H,FC Lorient,1158,3-0,3-0,regularly_terminated,,False,13,1,0,0,0,0,,,2,0,90,1,4219194,senior
+4094752,2024-02-04T14:00:00+00:00,,23/24,2023,FR1,Ligue 1,20,1082,LOSC Lille,H,Clermont Foot 63,3524,4-0,4-0,regularly_terminated,,False,25,0,0,0,0,0,,,0,0,90,0,4219212,senior
+4094758,2024-02-10T20:00:00+00:00,,23/24,2023,FR1,Ligue 1,21,1082,LOSC Lille,A,Paris Saint-Germain,583,1-3,3-1,regularly_terminated,,False,23,0,0,0,0,0,,,0,1,90,0,4219219,senior
+4094770,2024-02-17T16:00:00+00:00,,23/24,2023,FR1,Ligue 1,22,1082,LOSC Lille,H,Le Havre AC,738,3-0,3-0,regularly_terminated,,True,75,0,0,0,0,0,,,3,0,90,0,4219231,senior
+4295566,2024-03-07T17:45:00+00:00,2024-03-07,23/24,2023,UCOL,UEFA Conference League,Last 16 1st Leg,1082,LOSC Lille,A,SK Sturm Graz,122,3-0,0-3,regularly_terminated,,False,26,0,0,0,0,0,,,1,0,90,1,4430924,senior
+4094798,2024-03-10T16:05:00+00:00,,23/24,2023,FR1,Ligue 1,25,1082,LOSC Lille,H,Stade Rennais FC,273,2-2,2-2,regularly_terminated,,False,32,0,0,0,0,0,,,2,0,90,0,4219413,senior
+4295574,2024-03-14T20:00:00+00:00,2024-03-14,23/24,2023,UCOL,UEFA Conference League,Last 16 2nd Leg,1082,LOSC Lille,H,SK Sturm Graz,122,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,4430932,senior
+4094815,2024-03-29T20:00:00+00:00,,23/24,2023,FR1,Ligue 1,27,1082,LOSC Lille,H,RC Lens,826,2-1,2-1,regularly_terminated,,False,4,0,0,0,0,0,,,0,0,90,0,4219430,senior
+4094824,2024-04-05T19:00:00+00:00,2024-04-05,23/24,2023,FR1,Ligue 1,28. Matchday,1082,LOSC Lille,H,Olympique Marseille,244,3-1,3-1,regularly_terminated,,True,78,1,0,0,0,0,,,2,0,90,1,4219439,senior
+4312075,2024-04-11T19:00:00+00:00,2024-04-11,23/24,2023,UCOL,UEFA Conference League,Quarter-Finals 1st Leg,1082,LOSC Lille,A,Aston Villa,405,1-2,2-1,regularly_terminated,,False,11,0,1,0,0,0,,,1,0,90,1,4446444,senior
+4312079,2024-04-18T16:45:00+00:00,2024-04-18,23/24,2023,UCOL,UEFA Conference League,Quarter-Finals 2nd Leg,1082,LOSC Lille,H,Aston Villa,405,5-5,5-5,penalty_shootout,pens,False,30,0,0,0,0,0,,,0,0,120,1,4446448,senior
+4094841,2024-04-21T13:00:00+00:00,2024-04-21,23/24,2023,FR1,Ligue 1,30. Matchday,1082,LOSC Lille,H,RC Strasbourg Alsace,667,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,4219506,senior
+4094834,2024-04-24T19:00:00+00:00,,23/24,2023,FR1,Ligue 1,29,1082,LOSC Lille,A,AS Monaco,162,0-1,1-0,regularly_terminated,,False,24,0,0,0,0,0,,,0,0,90,0,4219499,senior
+4094855,2024-04-28T11:00:00+00:00,,23/24,2023,FR1,Ligue 1,31,1082,LOSC Lille,A,FC Metz,347,2-1,1-2,regularly_terminated,,True,88,0,0,0,0,0,,,2,1,90,0,4219520,senior
+4094859,2024-05-06T19:00:00+00:00,,23/24,2023,FR1,Ligue 1,32,1082,LOSC Lille,H,Olympique Lyon,1041,3-4,3-4,regularly_terminated,,False,32,0,0,0,0,0,,,1,4,90,0,4219524,senior
+4094872,2024-05-12T19:00:00+00:00,,23/24,2023,FR1,Ligue 1,33,1082,LOSC Lille,A,FC Nantes,995,2-1,1-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,4219556,senior
+4094878,2024-05-19T19:00:00+00:00,,23/24,2023,FR1,Ligue 1,34,1082,LOSC Lille,H,OGC Nice,417,2-2,2-2,regularly_terminated,,False,18,0,0,0,0,0,,,1,1,90,0,4219173,senior
+4417410,2024-08-06T18:30:00+00:00,2024-08-06,24/25,2024,CLQ,UEFA Champions League Qualifying,3rd round 1st leg,1082,LOSC Lille,H,Fenerbahce,36,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,4570198,senior
+4417412,2024-08-13T17:00:00+00:00,2024-08-13,24/25,2024,CLQ,UEFA Champions League Qualifying,3rd round 2nd leg,1082,LOSC Lille,A,Fenerbahce,36,1-1,1-1,extra_time,AET,True,69,0,0,0,0,0,,,0,0,120,1,4570208,senior
+4363748,2024-08-17T17:00:00+00:00,,24/25,2024,FR1,Ligue 1,1,1082,LOSC Lille,A,Stade Reims,1421,2-0,0-2,regularly_terminated,,True,87,0,0,0,0,0,,,1,0,90,0,4513012,senior
+4431090,2024-08-20T19:00:00+00:00,2024-08-20,24/25,2024,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,1082,LOSC Lille,H,SK Slavia Prague,62,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,4590799,senior
+4363756,2024-08-24T17:00:00+00:00,2024-08-24,24/25,2024,FR1,Ligue 1,2. Matchday,1082,LOSC Lille,H,Angers SCO,1420,2-0,2-0,regularly_terminated,,False,22,0,1,0,0,0,,,1,0,90,1,4513870,senior
+4431089,2024-08-28T19:00:00+00:00,2024-08-28,24/25,2024,CLQ,UEFA Champions League Qualifying,Qualifying Round 2nd leg,1082,LOSC Lille,A,SK Slavia Prague,62,1-2,2-1,regularly_terminated,,True,81,0,0,0,0,0,,,1,1,90,1,4590800,senior
+4363761,2024-09-01T18:45:00+00:00,,24/25,2024,FR1,Ligue 1,3,1082,LOSC Lille,H,Paris Saint-Germain,583,1-3,1-3,regularly_terminated,,False,5,0,0,0,0,0,,,0,1,90,0,4513875,senior
+4363776,2024-09-13T18:45:00+00:00,,24/25,2024,FR1,Ligue 1,4,1082,LOSC Lille,A,AS Saint-Étienne,618,0-1,1-0,regularly_terminated,,True,57,0,0,0,0,0,,,0,1,90,0,4513890,senior
+4445110,2024-09-17T19:00:00+00:00,2024-09-17,24/25,2024,CL,UEFA Champions League,Group Stage,1082,LOSC Lille,A,Sporting CP,336,0-2,2-0,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,1,4621628,senior
+4363785,2024-09-21T15:00:00+00:00,,24/25,2024,FR1,Ligue 1,5,1082,LOSC Lille,H,RC Strasbourg Alsace,667,3-3,3-3,regularly_terminated,,True,73,0,0,0,0,0,,,2,3,90,0,4513899,senior
+4363793,2024-09-28T17:00:00+00:00,,24/25,2024,FR1,Ligue 1,6,1082,LOSC Lille,A,Le Havre AC,738,3-0,0-3,regularly_terminated,,False,16,0,0,0,0,0,,,1,0,90,0,4513907,senior
+4445120,2024-10-02T19:00:00+00:00,2024-10-02,24/25,2024,CL,UEFA Champions League,Group Stage,1082,LOSC Lille,H,Real Madrid,418,1-0,1-0,regularly_terminated,,True,72,0,0,0,0,0,,,1,0,90,1,4621547,senior
+4363799,2024-10-05T17:00:00+00:00,,24/25,2024,FR1,Ligue 1,7,1082,LOSC Lille,H,FC Toulouse,415,2-1,2-1,regularly_terminated,,False,9,0,0,0,0,0,,,0,0,90,0,4513951,senior
+4363811,2024-10-18T18:45:00+00:00,,24/25,2024,FR1,Ligue 1,8,1082,LOSC Lille,A,AS Monaco,162,0-0,0-0,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,4513963,senior
+4445074,2024-10-23T19:00:00+00:00,2024-10-23,24/25,2024,CL,UEFA Champions League,Group Stage,1082,LOSC Lille,A,Atlético de Madrid,13,3-1,1-3,regularly_terminated,,True,16,0,0,0,0,0,,,0,1,90,1,4621570,senior
+4363840,2024-11-10T14:00:00+00:00,,24/25,2024,FR1,Ligue 1,11,1082,LOSC Lille,A,OGC Nice,417,2-2,2-2,regularly_terminated,,False,11,0,0,0,0,0,,,0,1,90,0,4513992,senior
+4363846,2024-11-24T14:00:00+00:00,,24/25,2024,FR1,Ligue 1,12,1082,LOSC Lille,H,Stade Rennais FC,273,1-0,1-0,regularly_terminated,,True,81,0,0,0,0,0,,,1,0,90,0,4514069,senior
+4363856,2024-12-01T14:00:00+00:00,2024-12-01,24/25,2024,FR1,Ligue 1,13. Matchday,1082,LOSC Lille,A,Montpellier HSC,969,2-2,2-2,regularly_terminated,,True,68,0,1,0,0,0,"{""minute"": 52, ""minuteOvertime"": 0, ""actionId"": 307}",,2,1,90,1,4514078,senior
+4363864,2024-12-06T18:00:00+00:00,,24/25,2024,FR1,Ligue 1,14,1082,LOSC Lille,H,Stade Brestois 29,3911,3-1,3-1,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,0,4514087,senior
+4445123,2024-12-11T17:45:00+00:00,2024-12-11,24/25,2024,CL,UEFA Champions League,Group Stage,1082,LOSC Lille,H,SK Sturm Graz,122,3-2,3-2,regularly_terminated,,True,68,0,0,0,0,0,,,2,2,90,1,4621642,senior
+4363876,2024-12-14T16:00:00+00:00,2024-12-14,24/25,2024,FR1,Ligue 1,15. Matchday,1082,LOSC Lille,A,Olympique Marseille,244,1-1,1-1,regularly_terminated,,False,9,0,1,0,0,0,,,1,0,90,1,4514099,senior
+4502423,2024-12-20T20:00:00+00:00,2024-12-20,24/25,2024,FRC,Coupe de France,Fifth Round,1082,LOSC Lille,A,FC Rouen 1899,1564,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,4684114,senior
+4363883,2025-01-04T18:00:00+00:00,,24/25,2024,FR1,Ligue 1,16,1082,LOSC Lille,H,FC Nantes,995,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,4514106,senior
+4363889,2025-01-10T20:05:00+00:00,,24/25,2024,FR1,Ligue 1,17,1082,LOSC Lille,A,AJ Auxerre,290,0-0,0-0,regularly_terminated,,True,84,0,0,0,0,0,,,0,0,90,0,4514112,senior
+4515303,2025-01-14T20:10:00+00:00,2025-01-14,24/25,2024,FRC,Coupe de France,Sixth Round,1082,LOSC Lille,A,Olympique Marseille,244,5-4,4-5,penalty_shootout,pens,True,90,0,0,0,0,0,,,1,1,90,1,4698379,senior
+4363898,2025-01-17T20:05:00+00:00,,24/25,2024,FR1,Ligue 1,18,1082,LOSC Lille,H,OGC Nice,417,2-1,2-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,1,90,0,4513832,senior
+4445049,2025-01-21T20:00:00+00:00,2025-01-21,24/25,2024,CL,UEFA Champions League,Group Stage,1082,LOSC Lille,A,Liverpool FC,31,1-2,2-1,regularly_terminated,,True,63,0,0,0,0,0,,,1,1,90,1,4621553,senior
+4363905,2025-01-25T18:00:00+00:00,,24/25,2024,FR1,Ligue 1,19,1082,LOSC Lille,A,RC Strasbourg Alsace,667,1-2,2-1,regularly_terminated,,False,10,0,0,0,0,0,,,0,0,90,0,4513839,senior
+4445122,2025-01-29T20:00:00+00:00,2025-01-29,24/25,2024,CL,UEFA Champions League,Group Stage,1082,LOSC Lille,H,Feyenoord Rotterdam,234,6-1,6-1,regularly_terminated,,True,83,1,1,0,0,0,"{""minute"": 80, ""minuteOvertime"": 0, ""actionId"": 303}",,6,1,90,1,4621625,senior
+4363917,2025-02-01T20:05:00+00:00,,24/25,2024,FR1,Ligue 1,20,1082,LOSC Lille,H,AS Saint-Étienne,618,4-1,4-1,regularly_terminated,,True,64,0,0,0,0,0,,,2,1,90,0,4513851,senior
+4541905,2025-02-04T18:00:00+00:00,2025-02-04,24/25,2024,FRC,Coupe de France,Round of 16,1082,LOSC Lille,H,USL Dunkerque,9202,5-6,5-6,penalty_shootout,pens,True,63,0,0,0,0,0,,,0,0,90,1,4715240,senior
+4363926,2025-02-08T18:00:00+00:00,,24/25,2024,FR1,Ligue 1,21,1082,LOSC Lille,H,Le Havre AC,738,1-2,1-2,regularly_terminated,,True,45,0,0,0,0,0,,,0,1,90,0,4513860,senior
+4363965,2025-03-08T18:00:00+00:00,,24/25,2024,FR1,Ligue 1,25,1082,LOSC Lille,H,Montpellier HSC,969,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,4513946,senior
+4547640,2025-03-12T17:45:00+00:00,2025-03-12,24/25,2024,CL,UEFA Champions League,Last 16 2nd Leg 6,1082,LOSC Lille,H,Borussia Dortmund,16,1-2,1-2,regularly_terminated,,True,67,0,0,0,0,0,,,1,2,90,1,4737557,senior
+4363975,2025-03-15T16:00:00+00:00,,24/25,2024,FR1,Ligue 1,26,1082,LOSC Lille,A,FC Nantes,995,0-1,1-0,regularly_terminated,,False,5,0,0,0,0,0,,,0,0,90,0,4514035,senior
+4364038,2025-05-10T19:00:00+00:00,,24/25,2024,FR1,Ligue 1,33,1082,LOSC Lille,A,Stade Brestois 29,3911,0-2,2-0,regularly_terminated,,False,24,0,0,0,0,0,,,0,0,90,0,4514153,senior
+4364044,2025-05-17T19:00:00+00:00,2025-05-17,24/25,2024,FR1,Ligue 1,34. Matchday,1082,LOSC Lille,H,Stade Reims,1421,2-1,2-1,regularly_terminated,,True,89,1,0,0,0,0,,,2,1,90,1,4513021,senior
+4664989,2025-08-30T16:00:00+00:00,,25/26,2025,GR1,Super League 1,2,683,Olympiacos Piraeus,A,Volos NFC,60949,2-0,0-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,4859012,senior
+4664983,2025-09-13T15:00:00+00:00,2025-09-13,25/26,2025,GR1,Super League 1,3. Matchday,683,Olympiacos Piraeus,H,Panserraikos,3385,5-0,5-0,regularly_terminated,,True,68,0,1,0,0,0,,,2,0,90,1,4859018,senior
+4665074,2025-09-21T18:00:00+00:00,,25/26,2025,GR1,Super League 1,4,683,Olympiacos Piraeus,A,Panathinaikos,265,1-1,1-1,regularly_terminated,,True,80,0,0,0,0,0,"{""minute"": 35, ""minuteOvertime"": 0, ""actionId"": 306}",,0,1,90,0,4859023,senior
+4718721,2025-09-24T14:00:00+00:00,2025-09-24,25/26,2025,GRP,Kypello Elladas,Group Stage,683,Olympiacos Piraeus,A,Asteras Aktor,6676,2-1,1-2,regularly_terminated,,True,65,0,0,0,0,0,,,2,0,90,1,4955865,senior
+4665053,2025-09-27T15:00:00+00:00,,25/26,2025,GR1,Super League 1,5,683,Olympiacos Piraeus,H,Levadiakos,2672,3-2,3-2,regularly_terminated,,False,14,0,0,0,0,0,,,1,1,90,0,4859032,senior
+4665023,2025-10-18T14:00:00+00:00,,25/26,2025,GR1,Super League 1,7,683,Olympiacos Piraeus,A,AE Larisa,4603,2-0,0-2,regularly_terminated,,False,32,0,0,0,0,0,,,0,0,90,0,4859042,senior
+4665030,2025-10-26T19:00:00+00:00,,25/26,2025,GR1,Super League 1,8,683,Olympiacos Piraeus,H,AEK Athens,2441,2-0,2-0,regularly_terminated,,True,63,0,0,0,0,0,,,1,0,90,0,4859051,senior
+4718744,2025-10-29T15:30:00+00:00,2025-10-29,25/26,2025,GRP,Kypello Elladas,Group Stage,683,Olympiacos Piraeus,H,Volos NFC,60949,5-0,5-0,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,1,4955877,senior
+4665016,2025-11-09T13:00:00+00:00,,25/26,2025,GR1,Super League 1,10,683,Olympiacos Piraeus,A,AE Kifisia,30120,3-1,1-3,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,0,4859064,senior
+4718755,2025-12-03T11:30:00+00:00,2025-12-03,25/26,2025,GRP,Kypello Elladas,Group Stage,683,Olympiacos Piraeus,A,Ellas Syros,85955,5-2,2-5,regularly_terminated,,True,80,0,1,0,0,0,,,3,2,90,1,4955886,senior
+4635158,2026-01-04T14:00:00+00:00,2026-01-04,25/26,2025,FR1,Ligue 1,17. Matchday,995,FC Nantes,A,Olympique Marseille,244,2-0,0-2,regularly_terminated,,False,32,1,0,1,0,0,,,1,0,90,1,4830606,senior
+4788534,2026-01-11T17:00:00+00:00,2026-01-11,25/26,2025,FRC,Coupe de France,Round of 32,995,FC Nantes,H,OGC Nice,417,4-6,4-6,penalty_shootout,pens,True,90,0,1,0,0,0,,,1,1,90,1,5108155,senior
+4635164,2026-01-18T16:15:00+00:00,,25/26,2025,FR1,Ligue 1,18,995,FC Nantes,H,Paris FC,10004,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,4830615,senior
+4635175,2026-01-25T14:00:00+00:00,,25/26,2025,FR1,Ligue 1,19,995,FC Nantes,H,OGC Nice,417,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,4830626,senior
+4635181,2026-01-31T18:00:00+00:00,,25/26,2025,FR1,Ligue 1,20,995,FC Nantes,A,FC Lorient,1158,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{""minute"": 90, ""minuteOvertime"": 1, ""actionId"": 302}",,1,2,90,0,4830631,senior
+4635191,2026-02-07T20:05:00+00:00,,25/26,2025,FR1,Ligue 1,21,995,FC Nantes,H,Olympique Lyon,1041,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,4830644,senior
+4635201,2026-02-13T20:05:00+00:00,,25/26,2025,FR1,Ligue 1,22,995,FC Nantes,A,AS Monaco,162,1-3,3-1,regularly_terminated,,True,66,0,0,0,0,0,,,1,3,90,0,4830653,senior
+4635218,2026-03-01T16:15:00+00:00,,25/26,2025,FR1,Ligue 1,24,995,FC Nantes,A,LOSC Lille,1082,0-1,1-0,regularly_terminated,,False,15,0,0,0,0,0,,,0,1,90,0,4830666,senior
+4635229,2026-03-07T16:00:00+00:00,,25/26,2025,FR1,Ligue 1,25,995,FC Nantes,H,Angers SCO,1420,0-1,0-1,regularly_terminated,,False,15,0,0,0,0,0,,,0,0,90,0,4830679,senior
+4635243,2026-03-22T19:45:00+00:00,,25/26,2025,FR1,Ligue 1,27,995,FC Nantes,H,RC Strasbourg Alsace,667,2-3,2-3,regularly_terminated,,False,4,0,0,0,0,0,,,0,1,90,0,4830696,senior
+4635265,2026-04-11T17:00:00+00:00,,25/26,2025,FR1,Ligue 1,29,995,FC Nantes,A,AJ Auxerre,290,0-0,0-0,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,4830710,senior
+4635286,2026-05-02T13:00:00+00:00,2026-05-02,25/26,2025,FR1,Ligue 1,32. Matchday,995,FC Nantes,H,Olympique Marseille,244,3-0,3-0,regularly_terminated,,True,69,1,0,0,0,0,,,3,0,90,1,4830741,senior
+4635303,2026-05-17T19:00:00+00:00,,25/26,2025,FR1,Ligue 1,34,995,FC Nantes,H,FC Toulouse,415,0-0,0-0,regularly_terminated,,True,22,0,0,0,0,0,,,0,0,22,0,4830760,senior
+4973532,2026-10-11T16:00:00+00:00,,26/27,2026,GR1,Super League 1,6,60949,NFC Volos,A,Aris Thessaloniki,605,2-3,3-2,regularly_terminated,,False,45,0,0,0,0,0,,,2,0,90,0,5943261,senior
+4973561,2026-10-17T14:00:00+00:00,,26/27,2026,GR1,Super League 1,7,60949,NFC Volos,A,Levadiakos,2672,0-0,0-0,regularly_terminated,,True,61,0,0,0,0,0,,,0,0,90,0,5943270,senior
+4973568,2026-10-25T16:00:00+00:00,,26/27,2026,GR1,Super League 1,8,60949,NFC Volos,H,Panathinaikos,265,0-1,0-1,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,5943280,senior
+5033914,2026-10-29T16:00:00+00:00,2026-10-29,26/27,2026,GRP,Kypello Elladas,Group Stage,60949,NFC Volos,H,Atromitos Athens,3060,1-3,1-3,regularly_terminated,,True,45,0,0,0,0,0,,,1,3,90,1,6106093,senior
+4973572,2026-11-02T16:00:00+00:00,,26/27,2026,GR1,Super League 1,9,60949,NFC Volos,A,Atromitos Athens,3060,0-3,3-0,regularly_terminated,,True,56,0,0,0,0,0,,,0,1,90,0,5943281,senior

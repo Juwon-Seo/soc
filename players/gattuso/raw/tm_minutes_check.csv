@@ -1,0 +1,584 @@
+gameId,date_local,competitionId,opponent,gameState,addition,additionType,duration,api_isStarting,json_lineup,api_playedMinutes,minutes_from_subs,subs,red_minute,flag,other_check
+2583712,1996-03-10,IT2,Palermo FC,regularly_terminated,none,none,90,0,bench,1,0,in 90,,,
+2613357,1996-05-26,IT2,Venezia FC,regularly_terminated,none,none,90,0,bench,25,25,in 65,,,
+2214950,1996-12-22,IT1,Bologna FC 1909,regularly_terminated,none,none,90,0,bench,51,51,in 39,,,
+2214956,1997-01-05,IT1,AC Reggiana 1919,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214964,1997-01-12,IT1,AS Roma,regularly_terminated,none,none,90,0,bench,30,30,in 60,,,
+2214974,1997-01-19,IT1,Piacenza Calcio 1919,regularly_terminated,none,none,90,0,bench,11,11,in 79,,,
+2214993,1997-02-02,IT1,Inter Milan,regularly_terminated,none,none,90,0,bench,1,0,in 90,,,
+2215004,1997-02-16,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,53,53,out 53,,,
+2215015,1997-02-23,IT1,AC Milan,regularly_terminated,none,none,90,0,bench,16,16,in 74,,,
+2215033,1997-03-09,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,0,bench,45,44,in 46,,,
+4150233,1997-08-04,SC1,Heart of Midlothian FC,regularly_terminated,none,none,90,0,bench,10,10,in 80,,,fitbastats sub on 81
+4510876,1997-08-07,SCP,Hamilton Academical FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4510875,1997-08-19,SCP,Falkirk FC,regularly_terminated,none,none,90,0,bench,7,7,in 83,,,fitbastats sub on 83
+4150246,1997-08-23,SC1,Dundee United FC,regularly_terminated,none,none,90,0,bench,18,18,in 72,,,fitbastats sub on 72
+4256805,1997-09-09,SCP,Dundee United FC,extra_time,n.V.,after_extra_time,120,1,start,120,120,,,extra time/pens: check minutes (n.V.),"fitbastats start; fitbastats: Rangers subs on 77, 99, 101 -> extra time played; Gattuso start, no sub-off listed"
+4150256,1997-09-13,SC1,Aberdeen FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+2267013,1997-09-16,UEFA,RC Strasbourg Alsace,regularly_terminated,none,none,90,1,start,45,46,out 46,,,fitbastats start
+4150242,1997-09-20,SC1,St. Johnstone FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4150258,1997-09-24,SC1,Kilmarnock FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4168349,1997-09-27,SC1,Motherwell FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+2267014,1997-09-30,UEFA,RC Strasbourg Alsace,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4168352,1997-10-04,SC1,Hibernian FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4168359,1997-10-18,SC1,Dunfermline Athletic FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4168362,1997-10-28,SC1,Dundee United FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4168369,1997-11-01,SC1,Kilmarnock FC,regularly_terminated,none,none,90,1,start,81,81,out 81,,,fitbastats start
+4168376,1997-11-08,SC1,Celtic FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4169666,1997-11-15,SC1,Aberdeen FC,regularly_terminated,none,none,90,1,start,84,84,out 84,,,fitbastats start
+4150251,1997-11-19,SC1,Celtic FC,regularly_terminated,none,none,90,1,start,77,77,out 77,,,fitbastats start
+4181863,1997-11-29,SC1,St. Johnstone FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4181871,1997-12-07,SC1,Hibernian FC,regularly_terminated,none,none,90,1,start,77,77,out 77,,,fitbastats start
+4181873,1997-12-13,SC1,Dunfermline Athletic FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4181877,1997-12-20,SC1,Heart of Midlothian FC,regularly_terminated,none,none,90,1,start,70,70,,70,,fitbastats start
+4182201,1998-01-02,SC1,Celtic FC,regularly_terminated,none,none,90,1,start,59,59,out 59,,,fitbastats start
+4183497,1998-01-31,SC1,St. Johnstone FC,regularly_terminated,none,none,90,1,start,73,73,out 73,,,fitbastats start
+4183502,1998-02-07,SC1,Dunfermline Athletic FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4256582,1998-02-14,SFA,Motherwell FC,regularly_terminated,none,none,90,1,start,45,46,out 46,,,fitbastats start
+4183538,1998-03-14,SC1,Motherwell FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4256571,1998-03-18,SFA,Dundee FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4183553,1998-03-21,SC1,St. Johnstone FC,regularly_terminated,none,none,90,0,bench,19,19,in 71,,,fitbastats sub on 71
+4183526,1998-03-28,SC1,Dunfermline Athletic FC,regularly_terminated,none,none,90,0,bench,1,1,in 89,,,fitbastats sub on 89
+4183524,1998-04-01,SC1,Hibernian FC,regularly_terminated,none,none,90,0,bench,17,17,in 73,,,fitbastats sub on 73
+4072632,1998-04-05,SFA,Celtic FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4181859,1998-04-12,SC1,Celtic FC,regularly_terminated,none,none,90,0,bench,19,19,in 71,,,fitbastats sub on 71
+4181839,1998-04-19,SC1,Aberdeen FC,regularly_terminated,none,none,90,0,bench,32,32,in 58,,,fitbastats sub on 58
+4181832,1998-04-25,SC1,Heart of Midlothian FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4181820,1998-05-02,SC1,Kilmarnock FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4181814,1998-05-09,SC1,Dundee United FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+2372141,1998-05-16,SFA,Heart of Midlothian FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+3664648,1998-07-22,UEQ,Shelbourne FC,regularly_terminated,none,none,90,1,start,45,46,out 46,,,fitbastats start
+3664649,1998-07-29,UEQ,Shelbourne FC,regularly_terminated,none,none,90,0,bench,27,27,in 63,,,fitbastats sub on 62
+4086389,1998-08-02,SC1,Heart of Midlothian FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+3664650,1998-08-11,UEQ,PAOK Thessaloniki,regularly_terminated,none,none,90,0,bench,11,11,in 79,,,fitbastats sub on 78
+4086396,1998-08-22,SC1,Kilmarnock FC,regularly_terminated,none,none,90,0,bench,10,10,in 80,,,fitbastats sub on 80
+3664651,1998-08-25,UEQ,PAOK Thessaloniki,regularly_terminated,none,none,90,0,bench,9,9,in 81,,,fitbastats sub on 81
+4086845,1998-09-23,SC1,Aberdeen FC,regularly_terminated,none,none,90,0,bench,3,3,in 87,,,fitbastats sub on 87
+4087610,1998-09-26,SC1,Dunfermline Athletic FC,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+2266703,1998-09-29,UEFA,Beitar Jerusalem,regularly_terminated,none,none,90,1,start,90,90,,,,fitbastats start
+4087616,1998-10-04,SC1,Dundee FC,regularly_terminated,none,none,90,1,start,45,46,out 46,,,fitbastats start
+2214261,1998-10-25,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214269,1998-11-01,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214274,1998-11-08,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214291,1998-11-15,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214295,1998-11-22,IT1,Venezia FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214301,1998-11-29,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214316,1998-12-06,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214325,1998-12-13,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214332,1998-12-20,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214344,1999-01-06,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214347,1999-01-10,IT1,LR Vicenza,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214357,1999-01-17,IT1,Piacenza Calcio 1919,regularly_terminated,none,none,90,1,start,80,80,,80,,
+2214384,1999-02-07,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,75,75,out 75,,,
+2214408,1999-02-21,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,0,bench,14,14,in 76,,,
+2214417,1999-02-28,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214425,1999-03-07,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214431,1999-03-14,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214439,1999-03-21,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,90,,
+2214455,1999-04-11,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,out 90+2,,,
+2214468,1999-04-18,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214477,1999-04-25,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214485,1999-05-02,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214493,1999-05-09,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214502,1999-05-16,IT1,LR Vicenza,regularly_terminated,none,none,90,1,start,90,90,,,,
+2214515,1999-05-23,IT1,Piacenza Calcio 1919,regularly_terminated,none,none,90,1,start,90,90,,,,
+984042,1999-09-15,CL,Chelsea FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211308,1999-09-18,IT1,SSC Bari,regularly_terminated,none,none,90,0,bench,28,28,in 62,,,
+984043,1999-09-21,CL,Galatasaray,regularly_terminated,none,none,90,1,start,90,90,,,,
+947854,1999-09-28,CL,Hertha BSC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211328,1999-10-03,IT1,SS Lazio,regularly_terminated,none,none,90,0,bench,4,4,in 86,,,sub partner Gattuso came on for partner: she.js 86 min (expected 86)
+2211343,1999-10-23,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+984046,1999-10-26,CL,Chelsea FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211356,1999-10-31,IT1,Hellas Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+984047,1999-11-03,CL,Galatasaray,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211376,1999-11-21,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,57,57,out 57,,,
+2211387,1999-11-28,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,0,bench,12,12,in 78,,,
+2211391,1999-12-05,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211397,1999-12-11,IT1,Torino FC,regularly_terminated,none,none,90,0,bench,9,9,in 81,,,
+2211436,2000-01-16,IT1,Udinese Calcio,regularly_terminated,none,none,90,0,bench,27,27,in 63,,,
+2428137,2000-01-27,CIT,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211456,2000-01-30,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,86,86,out 86,,,
+2211470,2000-02-12,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211481,2000-02-20,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+2211493,2000-02-27,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211502,2000-03-05,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211508,2000-03-12,IT1,Hellas Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211520,2000-03-19,IT1,Venezia FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211523,2000-03-24,IT1,Juventus FC,regularly_terminated,none,none,90,0,bench,18,18,in 72,,,
+2211544,2000-04-09,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211567,2000-04-22,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211572,2000-04-30,IT1,Piacenza Calcio 1919,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211585,2000-05-07,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+2211588,2000-05-14,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,75,75,out 75,,,
+1160565,2000-08-09,CLQ,GNK Dinamo Zagreb,regularly_terminated,none,none,90,1,start,90,90,,,,
+1160579,2000-08-22,CLQ,GNK Dinamo Zagreb,regularly_terminated,none,none,90,1,start,90,90,,,,
+990113,2000-09-26,CL,FC Barcelona,regularly_terminated,none,none,90,1,start,90,90,out 90,,,
+1153405,2000-10-01,IT1,LR Vicenza,regularly_terminated,none,none,90,1,start,90,90,,,,
+1153410,2000-10-15,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+990127,2000-10-18,CL,FC Barcelona,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217284,2000-10-21,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+990140,2000-10-24,CL,Beşiktaş JK,regularly_terminated,none,none,90,1,start,84,84,out 84,,,
+2217290,2000-11-01,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217305,2000-11-05,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,,,,
+990154,2000-11-08,CL,Leeds United,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217312,2000-11-12,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217323,2000-11-18,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+990166,2000-11-21,CL,Galatasaray,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217329,2000-11-25,IT1,SSC Napoli,regularly_terminated,none,none,90,0,bench,11,11,in 79,,,
+2428025,2000-11-28,CIT,Atalanta BC,regularly_terminated,none,none,90,0,bench,45,44,in 46,,,
+2217335,2000-12-03,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+990183,2000-12-06,CL,Deportivo A Coruña,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217342,2000-12-10,IT1,US Lecce,regularly_terminated,none,none,90,1,start,90,90,,,,
+2428030,2000-12-13,CIT,Atalanta BC,regularly_terminated,none,none,90,0,bench,24,24,in 66,,,
+2217352,2000-12-17,IT1,Hellas Verona,regularly_terminated,none,none,90,1,start,86,86,out 86,,,
+2217368,2000-12-23,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217377,2001-01-07,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217430,2001-02-17,IT1,Bologna FC 1909,regularly_terminated,none,none,90,0,bench,31,31,in 59,,,
+990206,2001-02-20,CL,Paris Saint-Germain,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217437,2001-02-25,IT1,Juventus FC,regularly_terminated,none,none,90,0,bench,19,19,in 71,,,
+2217458,2001-03-10,IT1,Atalanta BC,regularly_terminated,none,none,90,0,bench,45,44,in 46,,,
+990223,2001-03-13,CL,Deportivo A Coruña,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217465,2001-03-18,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217487,2001-04-14,IT1,Udinese Calcio,regularly_terminated,none,none,90,0,bench,10,10,in 80,,,
+2217503,2001-04-22,IT1,US Lecce,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217506,2001-04-29,IT1,Hellas Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217517,2001-05-06,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217522,2001-05-11,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217537,2001-05-17,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+2217556,2001-06-10,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,90,90,,,,
+1124216,2001-08-26,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,90,90,,,,
+1124295,2001-09-09,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+1127561,2001-09-16,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,75,75,out 75,,,
+1173242,2001-09-20,UEFA,BATE Borisov,regularly_terminated,none,none,90,0,bench,62,62,in 28,,,
+1127570,2001-09-23,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,out 90+1,,,
+1133196,2001-09-30,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133214,2001-10-14,IT1,Venezia FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1173335,2001-10-18,UEFA,CSKA Sofia,regularly_terminated,none,none,90,0,bench,45,44,in 46,,,
+1133362,2001-10-21,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133368,2001-10-28,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,45,46,out 46,,,
+1173336,2001-11-01,UEFA,CSKA Sofia,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133388,2001-11-04,IT1,Torino FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2427653,2001-11-13,CIT,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133239,2001-11-18,IT1,Piacenza Calcio 1919,regularly_terminated,none,none,90,1,start,60,60,out 60,,,
+1173373,2001-11-22,UEFA,Sporting CP,regularly_terminated,none,none,90,1,start,89,89,out 89,,,
+2427655,2001-11-28,CIT,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133259,2001-12-02,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+1173374,2001-12-06,UEFA,Sporting CP,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133271,2001-12-09,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133280,2001-12-16,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133207,2001-12-19,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133286,2001-12-23,IT1,Hellas Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133290,2002-01-05,IT1,US Lecce,regularly_terminated,none,none,90,1,start,90,90,,,,
+2218676,2002-01-13,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,90,90,,,,
+2427668,2002-01-16,CIT,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133316,2002-01-20,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,75,75,,75,,
+2427670,2002-01-23,CIT,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133335,2002-02-03,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,73,73,out 73,,,sub partner partner came on for Gattuso: apl.js 17 min (expected 17)
+2427672,2002-02-06,CIT,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133349,2002-02-10,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133398,2002-02-16,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,57,57,out 57,,,
+1173397,2002-02-19,UEFA,Roda JC Kerkrade,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133407,2002-02-24,IT1,Venezia FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1173398,2002-02-28,UEFA,Roda JC Kerkrade,penalty_shootout,n.E.,after_shootout,120,1,start,120,120,,,extra time/pens: check minutes (n.E.),
+1133438,2002-03-03,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133510,2002-03-10,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133521,2002-03-17,IT1,Torino FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1173404,2002-03-21,UEFA,Hapoel Tel Aviv,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133523,2002-03-24,IT1,Piacenza Calcio 1919,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133535,2002-03-30,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,90,90,,,,
+990500,2002-04-04,UEFA,Borussia Dortmund,regularly_terminated,none,none,90,1,start,61,61,out 61,,,sub partner partner came on for Gattuso: rui.js 29 min (expected 29)
+1133546,2002-04-07,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+990502,2002-04-11,UEFA,Borussia Dortmund,regularly_terminated,none,none,90,1,start,66,66,out 66,,,
+1133553,2002-04-14,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1133561,2002-04-21,IT1,AS Roma,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+1133569,2002-04-28,IT1,Hellas Verona,regularly_terminated,none,none,90,1,start,58,58,out 58,,,
+1133579,2002-05-05,IT1,US Lecce,regularly_terminated,none,none,90,1,start,75,75,out 75,,,
+1160236,2002-08-14,CLQ,FC Slovan Liberec,regularly_terminated,none,none,90,1,start,90,90,,,,
+1160250,2002-08-28,CLQ,FC Slovan Liberec,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022414,2002-09-14,IT1,Modena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+985056,2002-09-18,CL,RC Lens,regularly_terminated,none,none,90,1,start,90,90,,,,
+988676,2002-09-24,CL,Deportivo A Coruña,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022430,2002-09-28,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: apl.js 45 min (expected 44)
+942386,2002-10-01,CL,FC Bayern Munich,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022440,2002-10-06,IT1,Torino FC,regularly_terminated,none,none,90,1,start,75,75,out 75,,,
+1022452,2002-10-20,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,,,,
+942387,2002-10-23,CL,FC Bayern Munich,regularly_terminated,none,none,90,0,bench,45,44,in 46,,,
+1022456,2002-10-26,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,57,57,out 57,,,
+1022468,2002-11-03,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022405,2002-11-06,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,71,71,out 71,,,
+1022493,2002-11-23,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+985076,2002-11-26,CL,Real Madrid,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022505,2002-12-01,IT1,FC Empoli,regularly_terminated,none,none,90,1,start,19,19,out 19,,,sub partner partner came on for Gattuso: see.js 71 min (expected 71)
+1022532,2002-12-22,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,83,83,out 83,,,
+1022541,2003-01-12,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022552,2003-01-19,IT1,Piacenza Calcio 1919,regularly_terminated,none,none,90,0,bench,1,1,in 89,,,sub partner Gattuso came on for partner: inz.js 89 min (expected 89)
+2427640,2003-01-22,CIT,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022563,2003-01-26,IT1,Udinese Calcio,regularly_terminated,none,none,90,0,bench,45,44,in 46,,,sub partner Gattuso came on for partner: apl.js 45 min (expected 46)
+1022569,2003-02-02,IT1,Modena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022575,2003-02-09,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022590,2003-02-16,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: inz.js 45 min (expected 44)
+1019602,2003-02-19,CL,Lokomotiv Moscow,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022592,2003-02-22,IT1,Torino FC,suspended,none,none,63,1,start,63,63,,,,
+1019610,2003-02-25,CL,Lokomotiv Moscow,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022606,2003-03-02,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022617,2003-03-09,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022618,2003-03-15,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,81,81,out 81,,,sub partner partner came on for Gattuso: she.js 9 min (expected 9)
+1019626,2003-03-18,CL,Borussia Dortmund,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022628,2003-03-22,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022637,2003-04-05,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,82,82,out 82,,,
+985118,2003-04-08,CL,Ajax Amsterdam,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022646,2003-04-12,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+2427644,2003-04-15,CIT,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022675,2003-05-03,IT1,Como 1907,regularly_terminated,none,none,90,1,start,90,90,,,,
+985126,2003-05-07,CL,Inter Milan,regularly_terminated,none,none,90,1,start,78,78,out 78,,,
+985128,2003-05-13,CL,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+1022693,2003-05-17,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+985129,2003-05-28,CL,Juventus FC,penalty_shootout,n.E.,after_shootout,120,1,start,120,120,,,extra time/pens: check minutes (n.E.),
+2265593,2003-05-31,CIT,AS Roma,regularly_terminated,none,none,90,1,start,89,89,out 89,,,
+2426520,2003-08-03,SCI,Juventus FC,penalty_shootout,n.E.,after_shootout,120,1,start,43,43,out 43,,extra time/pens: check minutes (n.E.),
+986533,2003-08-29,USC,FC Porto,regularly_terminated,none,none,90,1,start,90,90,,,,
+510,2003-09-01,IT1,Ancona Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+710,2003-09-13,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+16,2003-09-16,CL,Ajax Amsterdam,regularly_terminated,none,none,90,1,start,90,90,,90,,
+915,2003-09-21,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,53,53,out 53,,,sub partner partner came on for Gattuso: apl.js 37 min (expected 37)
+1112,2003-09-28,IT1,US Lecce,regularly_terminated,none,none,90,1,start,90,90,,,,
+1316,2003-10-05,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+1515,2003-10-19,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1714,2003-10-26,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+1905,2003-11-01,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+205,2003-11-04,CL,Club Brugge KV,regularly_terminated,none,none,90,1,start,90,90,,,,
+2108,2003-11-09,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,90,90,,,,
+2312,2003-11-23,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+206,2003-11-26,CL,Ajax Amsterdam,regularly_terminated,none,none,90,1,start,90,90,,,,
+2508,2003-11-30,IT1,Modena FC,regularly_terminated,none,none,90,0,bench,36,36,in 54,,,sub partner Gattuso came on for partner: see.js 54 min (expected 54)
+2702,2003-12-06,IT1,FC Empoli,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+1169667,2003-12-14,WEPO,CA Boca Juniors,penalty_shootout,n.E.,after_shootout,120,1,start,102,102,out 102,,extra time/pens: check minutes (n.E.),
+3103,2003-12-21,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+3307,2004-01-06,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+3500,2004-01-11,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,86,86,out 86,,,
+3694,2004-01-18,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,63,63,out 63,,,
+2427454,2004-01-22,CIT,AS Roma,regularly_terminated,none,none,90,0,bench,40,40,in 50,,,
+3852,2004-01-25,IT1,Ancona Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2910,2004-01-28,IT1,Siena FC,regularly_terminated,none,none,90,0,bench,12,12,in 78,,,sub partner Gattuso came on for partner: see.js 78 min (expected 78)
+4034,2004-02-01,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+4224,2004-02-08,IT1,AC Perugia Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2427457,2004-02-11,CIT,SS Lazio,regularly_terminated,none,none,90,0,bench,21,21,in 69,,,
+4416,2004-02-15,IT1,US Lecce,regularly_terminated,none,none,90,1,start,68,68,out 68,,,
+4566,2004-02-21,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+273,2004-02-24,CL,AC Sparta Praha,regularly_terminated,none,none,90,1,start,90,90,,,,
+4784,2004-02-29,IT1,SS Lazio,regularly_terminated,none,none,90,0,bench,23,23,in 67,,,sub partner Gattuso came on for partner: rui.js 67 min (expected 67)
+4994,2004-03-07,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+279,2004-03-10,CL,AC Sparta Praha,regularly_terminated,none,none,90,1,start,90,90,,,,
+5194,2004-03-14,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+5379,2004-03-20,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,90,90,,,,
+287,2004-03-23,CL,Deportivo A Coruña,regularly_terminated,none,none,90,1,start,90,90,,,,
+5606,2004-03-28,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,66,66,out 66,,,
+5833,2004-04-04,IT1,Modena FC,regularly_terminated,none,none,90,0,bench,64,64,in 26,,,
+291,2004-04-07,CL,Deportivo A Coruña,regularly_terminated,none,none,90,1,start,90,90,,,,
+6007,2004-04-10,IT1,FC Empoli,regularly_terminated,none,none,90,1,start,63,63,out 63,,,
+6201,2004-04-17,IT1,Siena FC,regularly_terminated,none,none,90,1,start,89,89,out 89,,,
+6433,2004-04-25,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+6649,2004-05-02,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+7055,2004-05-16,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,63,63,out 63,,,
+2426521,2004-08-21,SCI,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+27531,2004-09-11,IT1,US Livorno 1915,regularly_terminated,none,none,90,0,bench,18,18,in 72,,,sub partner Gattuso came on for partner: rui.js 72 min (expected 72)
+27455,2004-09-14,CL,Shakhtar Donetsk,regularly_terminated,none,none,90,1,start,71,71,out 71,,,
+27541,2004-09-19,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,90,90,,,,
+27553,2004-09-22,IT1,ACR Messina,regularly_terminated,none,none,90,1,start,61,61,out 61,,,
+27565,2004-09-26,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: apl.js 45 min (expected 44)
+27457,2004-09-29,CL,Celtic FC,regularly_terminated,none,none,90,1,start,87,87,out 87,,,sub partner partner came on for Gattuso: rui.js 3 min (expected 3)
+27572,2004-10-03,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+27586,2004-10-17,IT1,Cagliari Calcio,regularly_terminated,none,none,90,0,bench,1,1,in 89,,,sub partner Gattuso came on for partner: rui.js 89 min (expected 89)
+27458,2004-10-20,CL,FC Barcelona,regularly_terminated,none,none,90,1,start,90,90,,,,
+27595,2004-10-24,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+27612,2004-10-30,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,73,73,out 73,,,sub partner partner came on for Gattuso: apl.js 17 min (expected 17)
+27460,2004-11-02,CL,FC Barcelona,regularly_terminated,none,none,90,1,start,90,90,,,,
+27625,2004-11-07,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+27646,2004-11-14,IT1,Siena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2427410,2004-11-20,CIT,Palermo FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+27463,2004-11-24,CL,Shakhtar Donetsk,regularly_terminated,none,none,90,1,start,84,84,out 84,,,
+27654,2004-11-28,IT1,Chievo Verona,regularly_terminated,none,none,90,0,bench,12,12,in 78,,,sub partner Gattuso came on for partner: see.js 78 min (expected 78)
+27661,2004-12-04,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,69,69,out 69,,,
+27671,2004-12-12,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+27686,2004-12-18,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+27691,2005-01-06,IT1,US Lecce,regularly_terminated,none,none,90,1,start,72,72,out 72,,,
+27701,2005-01-09,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,67,67,out 67,,,sub partner partner came on for Gattuso: see.js 23 min (expected 23)
+2427418,2005-01-12,CIT,Palermo FC,regularly_terminated,none,none,90,0,bench,9,9,in 81,,,
+27711,2005-01-16,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+27726,2005-01-23,IT1,US Livorno 1915,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: see.js 45 min (expected 44)
+27737,2005-01-30,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,63,63,out 63,,,
+27746,2005-02-02,IT1,ACR Messina,regularly_terminated,none,none,90,1,start,90,90,,,,
+27758,2005-02-06,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+27765,2005-02-13,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+30836,2005-02-23,CL,Manchester United,regularly_terminated,none,none,90,1,start,90,90,,,,
+27785,2005-02-27,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+30852,2005-03-08,CL,Manchester United,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+27802,2005-03-13,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+27812,2005-03-20,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+31087,2005-04-06,CL,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+27827,2005-04-09,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,88,88,out 88,,,sub partner partner came on for Gattuso: crs.js 2 min (expected 2)
+27831,2005-04-17,IT1,Siena FC,regularly_terminated,none,none,90,1,start,76,76,out 76,,,
+27841,2005-04-20,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+31188,2005-04-26,CL,PSV Eindhoven,regularly_terminated,none,none,90,1,start,90,90,,,,
+27861,2005-04-30,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+31189,2005-05-04,CL,PSV Eindhoven,regularly_terminated,none,none,90,1,start,90,90,,,,
+27874,2005-05-08,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+27881,2005-05-15,IT1,US Lecce,regularly_terminated,none,none,90,1,start,90,90,,,,
+31195,2005-05-25,CL,Liverpool FC,penalty_shootout,n.E.,after_shootout,120,1,start,112,112,out 112,,extra time/pens: check minutes (n.E.),sub partner partner came on for Gattuso: rui.js 8 min (expected 8)
+27901,2005-05-29,IT1,Udinese Calcio,regularly_terminated,none,none,90,0,bench,20,20,in 70,,,
+37212,2005-09-10,IT1,Siena FC,regularly_terminated,none,none,90,0,bench,23,23,in 67,,,sub partner Gattuso came on for partner: see.js 67 min (expected 67)
+35583,2005-09-13,CL,Fenerbahce,regularly_terminated,none,none,90,1,start,71,71,out 71,,,
+40919,2005-09-18,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,62,62,out 62,,,
+40929,2005-09-21,IT1,SS Lazio,regularly_terminated,none,none,90,0,bench,15,15,in 75,,,sub partner Gattuso came on for partner: see.js 75 min (expected 75)
+40940,2005-09-25,IT1,Treviso FBC 1993,regularly_terminated,none,none,90,1,start,90,90,,,,
+35631,2005-09-28,CL,FC Schalke 04,regularly_terminated,none,none,90,1,start,90,90,,,,
+40950,2005-10-02,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+40955,2005-10-16,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+35633,2005-10-19,CL,PSV Eindhoven,regularly_terminated,none,none,90,1,start,90,90,,,,
+40969,2005-10-23,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,74,74,out 74,,,sub partner partner came on for Gattuso: see.js 16 min (expected 16)
+40976,2005-10-26,IT1,FC Empoli,regularly_terminated,none,none,90,0,bench,30,30,in 60,,,
+40988,2005-10-29,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+35635,2005-11-01,CL,PSV Eindhoven,regularly_terminated,none,none,90,1,start,45,46,out 46,,,
+41000,2005-11-06,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+41005,2005-11-20,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+35638,2005-11-23,CL,Fenerbahce,regularly_terminated,none,none,90,1,start,80,80,out 80,,,
+41020,2005-11-26,IT1,US Lecce,regularly_terminated,none,none,90,1,start,80,80,out 80,,,
+2427375,2005-11-29,CIT,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: apl.js 45 min (expected 44)
+41024,2005-12-03,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+35639,2005-12-06,CL,FC Schalke 04,regularly_terminated,none,none,90,1,start,90,90,,,,
+49377,2005-12-11,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,71,71,out 71,,,
+49360,2005-12-18,IT1,ACR Messina,regularly_terminated,none,none,90,1,start,90,90,,,,
+41059,2005-12-21,IT1,US Livorno 1915,regularly_terminated,none,none,90,1,start,90,90,,,,
+41068,2006-01-08,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,90,90,,,,
+2427385,2006-01-11,CIT,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,75,75,out 75,,,sub partner partner came on for Gattuso: apl.js 15 min (expected 15)
+41082,2006-01-15,IT1,AS Roma,regularly_terminated,none,none,90,1,start,66,66,out 66,,,
+41089,2006-01-18,IT1,Ascoli Calcio,regularly_terminated,none,none,90,0,bench,47,47,in 43,,,
+41102,2006-01-22,IT1,Siena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2427393,2006-01-25,CIT,Palermo FC,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: apl.js 45 min (expected 44)
+41109,2006-01-28,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,75,75,out 75,,,sub partner partner came on for Gattuso: caf.js 15 min (expected 15)
+41118,2006-02-05,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+41130,2006-02-08,IT1,Treviso FBC 1993,regularly_terminated,none,none,90,1,start,90,90,,,,
+41140,2006-02-12,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+41149,2006-02-18,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+49844,2006-02-21,CL,FC Bayern Munich,regularly_terminated,none,none,90,1,start,85,85,out 85,,,
+41160,2006-02-26,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,73,73,out 73,,,sub partner partner came on for Gattuso: see.js 17 min (expected 17)
+41169,2006-03-04,IT1,FC Empoli,regularly_terminated,none,none,90,1,start,90,90,,,,
+41178,2006-03-12,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,69,69,,69,,
+41200,2006-03-25,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+53420,2006-03-29,CL,Olympique Lyon,regularly_terminated,none,none,90,1,start,90,90,,,,
+53424,2006-04-04,CL,Olympique Lyon,regularly_terminated,none,none,90,1,start,78,78,out 78,,,sub partner partner came on for Gattuso: pml.js 12 min (expected 12)
+41220,2006-04-09,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+41229,2006-04-14,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+53455,2006-04-18,CL,FC Barcelona,regularly_terminated,none,none,90,1,start,74,74,out 74,,,
+41240,2006-04-22,IT1,ACR Messina,regularly_terminated,none,none,90,1,start,90,90,,,,
+53457,2006-04-26,CL,FC Barcelona,regularly_terminated,none,none,90,1,start,68,68,out 68,,,sub partner partner came on for Gattuso: rui.js 22 min (expected 22)
+41248,2006-04-30,IT1,US Livorno 1915,regularly_terminated,none,none,90,1,start,90,90,,,,
+41261,2006-05-07,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,90,90,,,,
+41268,2006-05-14,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+63093,2006-08-09,CLQ,Red Star Belgrade,regularly_terminated,none,none,90,1,start,90,90,,,,
+63795,2006-08-22,CLQ,Red Star Belgrade,regularly_terminated,none,none,90,1,start,90,90,,,,
+64829,2006-09-13,CL,AEK Athens,regularly_terminated,none,none,90,1,start,90,90,,,,
+65187,2006-09-17,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,72,72,out 72,,,
+65200,2006-09-20,IT1,Ascoli Calcio,regularly_terminated,none,none,90,0,bench,9,9,in 81,,,sub partner Gattuso came on for partner: gou.js 81 min (expected 81)
+65206,2006-09-23,IT1,US Livorno 1915,regularly_terminated,none,none,90,1,start,69,69,out 69,,,sub partner partner came on for Gattuso: apl.js 21 min (expected 21)
+64845,2006-09-26,CL,LOSC Lille,regularly_terminated,none,none,90,1,start,90,90,,,,
+65215,2006-10-01,IT1,Siena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+65228,2006-10-14,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+66375,2006-10-17,CL,RSC Anderlecht,regularly_terminated,none,none,90,1,start,90,90,,,,
+65237,2006-10-22,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,73,73,out 73,,,
+65242,2006-10-25,IT1,Chievo Verona,regularly_terminated,none,none,90,0,bench,23,23,in 67,,,
+65258,2006-10-28,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,90,90,,,,
+66378,2006-11-01,CL,RSC Anderlecht,regularly_terminated,none,none,90,0,bench,24,24,in 66,,,sub partner Gattuso came on for partner: gou.js 66 min (expected 66)
+65261,2006-11-05,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,,,,
+65317,2006-12-10,IT1,Torino FC,regularly_terminated,none,none,90,0,bench,29,29,in 61,,,sub partner Gattuso came on for partner: gou.js 61 min (expected 61)
+65323,2006-12-16,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+65337,2006-12-20,IT1,Catania FC,regularly_terminated,none,none,90,1,start,89,89,out 89,,,sub partner partner came on for Gattuso: gou.js 1 min (expected 1)
+65350,2006-12-23,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2366694,2007-01-11,CIT,SS Arezzo,regularly_terminated,none,none,90,1,start,90,90,,,,
+2366255,2007-01-18,CIT,SS Arezzo,regularly_terminated,none,none,90,1,start,90,90,,,,
+65365,2007-01-21,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+2366251,2007-01-25,CIT,AS Roma,regularly_terminated,none,none,90,1,start,72,72,out 72,,,
+65376,2007-01-28,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,90,90,,,,
+2366248,2007-01-31,CIT,AS Roma,regularly_terminated,none,none,90,0,bench,30,30,in 60,,,sub partner Gattuso came on for partner: apl.js 60 min (expected 60)
+65396,2007-02-11,IT1,US Livorno 1915,regularly_terminated,none,none,90,1,start,90,90,,,,
+65410,2007-02-17,IT1,Siena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+66497,2007-02-20,CL,Celtic FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+65418,2007-02-25,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+65422,2007-02-28,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+65438,2007-03-03,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,79,79,out 79,,,sub partner partner came on for Gattuso: see.js 11 min (expected 11)
+67339,2007-03-07,CL,Celtic FC,extra_time,n.V.,after_extra_time,120,1,start,79,79,out 79,,extra time/pens: check minutes (n.V.),
+65444,2007-03-11,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,79,79,out 79,,,sub partner partner came on for Gattuso: gou.js 11 min (expected 11)
+65457,2007-03-18,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,,,,
+65468,2007-03-31,IT1,AS Roma,regularly_terminated,none,none,90,0,bench,11,11,in 79,,,sub partner Gattuso came on for partner: rno.js 79 min (expected 79)
+67385,2007-04-03,CL,FC Bayern Munich,regularly_terminated,none,none,90,1,start,90,90,,,,
+65475,2007-04-07,IT1,FC Empoli,regularly_terminated,none,none,90,1,start,90,90,,,,
+67389,2007-04-11,CL,FC Bayern Munich,regularly_terminated,none,none,90,1,start,87,87,out 87,,,sub partner partner came on for Gattuso: caf.js 3 min (expected 3)
+65486,2007-04-15,IT1,ACR Messina,regularly_terminated,none,none,90,1,start,90,90,,,,
+65381,2007-04-18,IT1,Ascoli Calcio,regularly_terminated,none,none,90,0,bench,45,44,in 46,,,sub partner Gattuso came on for partner: kak.js 45 min (expected 46)
+65496,2007-04-21,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,68,68,out 68,,,
+68028,2007-04-24,CL,Manchester United,regularly_terminated,none,none,90,1,start,53,53,out 53,,,
+68030,2007-05-02,CL,Manchester United,regularly_terminated,none,none,90,1,start,84,84,out 84,,,sub partner partner came on for Gattuso: caf.js 6 min (expected 6)
+65517,2007-05-06,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,76,76,out 76,,,
+65522,2007-05-13,IT1,Catania FC,regularly_terminated,none,none,90,1,start,80,80,out 80,,,sub partner partner came on for Gattuso: gou.js 10 min (expected 10)
+68267,2007-05-23,CL,Liverpool FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+65547,2007-05-27,IT1,Reggina 1914,regularly_terminated,none,none,90,0,bench,22,22,in 68,,,sub partner Gattuso came on for partner: apl.js 68 min (expected 68)
+82679,2007-08-26,IT1,Genoa CFC,regularly_terminated,none,none,90,1,start,74,74,out 74,,,
+948831,2007-08-31,USC,Sevilla FC,regularly_terminated,none,none,90,1,start,73,73,out 73,,,
+82694,2007-09-03,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+83659,2007-09-15,IT1,Siena FC,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: inz.js 45 min (expected 44)
+83329,2007-09-18,CL,SL Benfica,regularly_terminated,none,none,90,1,start,90,90,,,,
+83951,2007-09-26,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+83965,2007-09-30,IT1,Catania FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+83347,2007-10-03,CL,Celtic FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+83975,2007-10-07,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,82,82,out 82,,,
+83984,2007-10-21,IT1,FC Empoli,regularly_terminated,none,none,90,1,start,63,63,out 63,,,
+83358,2007-10-24,CL,Shakhtar Donetsk,regularly_terminated,none,none,90,1,start,90,90,,,,
+83998,2007-10-28,IT1,AS Roma,regularly_terminated,none,none,90,1,start,74,74,out 74,,,
+84005,2007-10-31,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,67,67,out 67,,,sub partner partner came on for Gattuso: gou.js 23 min (expected 23)
+83371,2007-11-06,CL,Shakhtar Donetsk,regularly_terminated,none,none,90,1,start,90,90,,,,
+84029,2007-11-25,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,80,80,out 80,,,
+83390,2007-11-28,CL,SL Benfica,regularly_terminated,none,none,90,1,start,90,90,,,,
+84048,2007-12-01,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+83392,2007-12-04,CL,Celtic FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+991936,2007-12-13,KLUB,Urawa Red Diamonds,regularly_terminated,none,none,90,1,start,90,90,,,,
+991938,2007-12-16,KLUB,CA Boca Juniors,regularly_terminated,none,none,90,1,start,65,65,out 65,,,
+84078,2007-12-23,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,45,46,out 46,,,
+927209,2008-01-16,CIT,Catania FC,regularly_terminated,none,none,90,0,bench,12,12,in 66,78,,
+84098,2008-01-20,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+84019,2008-01-23,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,83,83,out 83,,,sub partner partner came on for Gattuso: gou.js 7 min (expected 7)
+84104,2008-01-27,IT1,Genoa CFC,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+84057,2008-01-30,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+84063,2008-02-13,IT1,US Livorno 1915,regularly_terminated,none,none,90,1,start,90,90,,,,
+84136,2008-02-16,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: apl.js 45 min (expected 44)
+88394,2008-02-20,CL,Arsenal FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+84143,2008-02-24,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+84150,2008-02-27,IT1,Catania FC,regularly_terminated,none,none,90,0,bench,11,11,in 79,,,
+84163,2008-03-01,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,90,90,,,,
+88402,2008-03-04,CL,Arsenal FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+84186,2008-03-15,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+84195,2008-03-19,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+84207,2008-03-22,IT1,Torino FC,regularly_terminated,none,none,90,1,start,67,67,out 67,,,
+84216,2008-03-30,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,,,,
+84222,2008-04-05,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,66,66,out 66,,,
+84232,2008-04-12,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,83,83,out 83,,,sub partner partner came on for Gattuso: gil.js 7 min (expected 7)
+84243,2008-04-20,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,80,80,out 80,,,sub partner partner came on for Gattuso: gou.js 10 min (expected 10)
+84253,2008-04-27,IT1,US Livorno 1915,regularly_terminated,none,none,90,1,start,59,59,out 59,,,
+84268,2008-05-04,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,67,67,out 67,,,
+84274,2008-05-11,IT1,SSC Napoli,regularly_terminated,none,none,90,1,start,68,68,out 68,,,
+924785,2008-09-21,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,79,79,out 79,,,
+925632,2008-09-24,IT1,Reggina 1914,regularly_terminated,none,none,90,1,start,90,90,,,,
+926048,2008-09-28,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+926461,2008-10-02,UEFA,FC Zürich,regularly_terminated,none,none,90,0,bench,14,14,in 76,,,sub partner Gattuso came on for partner: see.js 76 min (expected 76)
+926360,2008-10-05,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,80,80,out 80,,,
+926765,2008-10-23,UEFA,SC Heerenveen,regularly_terminated,none,none,90,1,start,90,90,,,,
+927687,2008-10-26,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,90,90,out 90,,,
+927701,2008-10-29,IT1,Siena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+928485,2008-11-02,IT1,SSC Napoli,regularly_terminated,none,none,90,1,start,90,90,,,,
+927292,2008-11-06,UEFA,SC Braga,regularly_terminated,none,none,90,1,start,90,90,,,,
+928659,2008-11-09,IT1,US Lecce,regularly_terminated,none,none,90,1,start,90,90,,,,
+929567,2008-11-16,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+929794,2008-11-23,IT1,Torino FC,regularly_terminated,none,none,90,1,start,79,79,out 79,,,sub partner partner came on for Gattuso: she.js 11 min (expected 11)
+927309,2008-11-27,UEFA,Portsmouth FC,regularly_terminated,none,none,90,1,start,65,65,out 65,,,sub partner partner came on for Gattuso: see.js 25 min (expected 25)
+931445,2008-12-07,IT1,Catania FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+932227,2009-05-31,IT1,ACF Fiorentina,regularly_terminated,none,none,90,0,bench,6,6,in 84,,,sub partner Gattuso came on for partner: bec.js 84 min (expected 84)
+964278,2009-08-22,IT1,Siena FC,regularly_terminated,none,none,90,1,start,60,60,out 60,,,
+964287,2009-08-29,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,40,40,,40,,
+972436,2009-09-15,CL,Olympique Marseille,regularly_terminated,none,none,90,0,bench,32,32,in 58,,,
+964306,2009-09-20,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,62,62,out 62,,,
+964323,2009-09-23,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,59,59,out 59,,,
+964329,2009-09-27,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,90,90,,,,
+964334,2009-10-04,IT1,Atalanta BC,regularly_terminated,none,none,90,1,start,67,67,out 67,,,
+964374,2009-10-31,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,74,74,out 74,,,
+964444,2010-01-06,IT1,Genoa CFC,regularly_terminated,none,none,90,1,start,90,90,,,,
+964456,2010-01-10,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,65,65,out 65,,,
+964469,2010-01-17,IT1,Siena FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+964477,2010-01-24,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: see.js 45 min (expected 44)
+992177,2010-01-27,CIT,Udinese Calcio,regularly_terminated,none,none,90,1,start,71,71,out 71,,,
+964506,2010-02-12,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+964515,2010-02-21,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,81,81,out 81,,,sub partner partner came on for Gattuso: bec.js 9 min (expected 9)
+964435,2010-02-24,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,79,79,out 79,,,sub partner partner came on for Gattuso: hun.js 11 min (expected 11)
+964530,2010-02-28,IT1,Atalanta BC,regularly_terminated,none,none,90,0,bench,24,24,in 66,,,
+964547,2010-03-14,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,61,61,out 61,,,sub partner partner came on for Gattuso: inz.js 29 min (expected 29)
+964572,2010-03-24,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,74,74,out 74,,,sub partner partner came on for Gattuso: hun.js 16 min (expected 16)
+964591,2010-04-03,IT1,Cagliari Calcio,regularly_terminated,none,none,90,0,bench,17,17,in 73,,,sub partner Gattuso came on for partner: apl.js 73 min (expected 73)
+964612,2010-04-18,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+964621,2010-04-24,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+964643,2010-05-09,IT1,Genoa CFC,regularly_terminated,none,none,90,1,start,57,57,out 57,,,sub partner partner came on for Gattuso: see.js 33 min (expected 33)
+964650,2010-05-15,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047330,2010-08-29,IT1,US Lecce,regularly_terminated,none,none,90,0,bench,19,19,in 71,,,
+1047337,2010-09-11,IT1,Cesena FC,regularly_terminated,none,none,90,1,start,64,64,out 64,,,sub partner partner came on for Gattuso: inz.js 26 min (expected 26)
+1047346,2010-09-18,IT1,Catania FC,regularly_terminated,none,none,90,0,bench,1,0,in 90,,,sub partner Gattuso came on for partner: see.js 90 min (expected 90)
+1047360,2010-09-22,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,69,69,out 69,,,
+1047371,2010-09-25,IT1,Genoa CFC,regularly_terminated,none,none,90,1,start,67,67,out 67,,,
+1050088,2010-09-28,CL,Ajax Amsterdam,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047380,2010-10-02,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,77,77,out 77,,,
+1047388,2010-10-16,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+1050104,2010-10-19,CL,Real Madrid,regularly_terminated,none,none,90,1,start,59,59,out 59,,,
+1047398,2010-10-25,IT1,SSC Napoli,regularly_terminated,none,none,90,1,start,87,87,out 87,,,
+1047411,2010-10-30,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1050129,2010-11-03,CL,Real Madrid,regularly_terminated,none,none,90,1,start,84,84,out 84,,,sub partner partner came on for Gattuso: see.js 6 min (expected 6)
+1047425,2010-11-07,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047436,2010-11-14,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,45,46,out 46,,,sub partner partner came on for Gattuso: apl.js 45 min (expected 44)
+1047452,2010-11-20,IT1,ACF Fiorentina,regularly_terminated,none,none,90,1,start,90,90,,,,
+1050137,2010-11-23,CL,AJ Auxerre,regularly_terminated,none,none,90,1,start,90,90,out 90+2,,,
+1047461,2010-11-27,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047472,2010-12-04,IT1,Brescia Calcio (- 2025),regularly_terminated,none,none,90,1,start,90,90,,,,
+1047481,2010-12-12,IT1,Bologna FC 1909,regularly_terminated,none,none,90,1,start,53,53,out 53,,,
+1047494,2010-12-18,IT1,AS Roma,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047499,2011-01-06,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,57,57,out 57,,,
+1047513,2011-01-09,IT1,Udinese Calcio,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047516,2011-01-16,IT1,US Lecce,regularly_terminated,none,none,90,1,start,90,90,,,,
+1067571,2011-01-20,CIT,SSC Bari,regularly_terminated,none,none,90,1,start,45,46,out 46,,,
+1047561,2011-02-06,IT1,Genoa CFC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047573,2011-02-12,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,1,start,63,63,out 63,,,
+1069432,2011-02-15,CL,Tottenham Hotspur,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047581,2011-02-20,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047595,2011-02-28,IT1,SSC Napoli,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047604,2011-03-05,IT1,Juventus FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047609,2011-03-13,IT1,SSC Bari,regularly_terminated,none,none,90,1,start,81,81,out 81,,,sub partner partner came on for Gattuso: see.js 9 min (expected 9)
+1047618,2011-03-19,IT1,Palermo FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+1047627,2011-04-02,IT1,Inter Milan,regularly_terminated,none,none,90,1,start,51,51,out 51,,,
+1047640,2011-04-10,IT1,ACF Fiorentina,regularly_terminated,none,none,90,0,bench,13,13,in 77,,,
+1047654,2011-04-16,IT1,UC Sampdoria,regularly_terminated,none,none,90,1,start,90,90,,,,
+1076007,2011-04-20,CIT,Palermo FC,regularly_terminated,none,none,90,0,bench,9,9,in 81,,,
+1047679,2011-05-07,IT1,AS Roma,regularly_terminated,none,none,90,1,start,45,46,out 46,,,
+1047686,2011-05-14,IT1,Cagliari Calcio,regularly_terminated,none,none,90,1,start,61,61,out 61,,,
+1122460,2011-08-06,SCI,Inter Milan,regularly_terminated,none,none,90,1,start,75,75,out 75,,,
+1133602,2011-09-09,IT1,SS Lazio,regularly_terminated,none,none,90,1,start,20,20,out 20,,,
+1137349,2012-03-17,IT1,Parma Calcio 1913,regularly_terminated,none,none,90,0,bench,1,0,in 90+1,,,
+1137385,2012-04-10,IT1,Chievo Verona,regularly_terminated,none,none,90,1,start,62,62,out 62,,,sub partner partner came on for Gattuso: els.js 28 min (expected 28)
+1137421,2012-04-29,IT1,Siena FC,regularly_terminated,none,none,90,1,start,75,75,out 75,,,
+1137430,2012-05-02,IT1,Atalanta BC,regularly_terminated,none,none,90,0,bench,13,13,in 77,,,
+1137450,2012-05-13,IT1,Novara FC,regularly_terminated,none,none,90,1,start,90,90,,,,
+2225093,2012-07-15,C1,Grasshopper Club Zurich,regularly_terminated,none,none,90,1,start,64,64,out 64,,,
+2225100,2012-07-22,C1,Servette FC,regularly_terminated,none,none,90,1,start,74,74,out 74,,,
+2225109,2012-07-29,C1,FC Luzern,regularly_terminated,none,none,90,1,start,81,81,out 81,,,
+2225124,2012-08-04,C1,FC Basel 1893,regularly_terminated,none,none,90,1,start,78,78,out 78,,,
+2225116,2012-08-11,C1,FC Lausanne-Sport,regularly_terminated,none,none,90,1,start,84,84,out 84,,,
+2225104,2012-08-19,C1,BSC Young Boys,regularly_terminated,none,none,90,1,start,76,76,out 76,,,
+2225120,2012-08-26,C1,FC Zürich,regularly_terminated,none,none,90,1,start,90,90,,,,
+2225155,2012-09-01,C1,FC St. Gallen 1879,regularly_terminated,none,none,90,1,start,90,90,,,,
+2256247,2012-09-16,SCC,FC Richemond FR,regularly_terminated,none,none,90,1,start,90,90,,,,
+2225161,2012-09-22,C1,FC Thun,regularly_terminated,none,none,90,1,start,78,78,out 78,,,
+2225150,2012-09-26,C1,FC Basel 1893,regularly_terminated,none,none,90,1,start,90,90,,,,
+2225142,2012-09-30,C1,FC Zürich,regularly_terminated,none,none,90,1,start,54,54,out 54,,,
+2225147,2012-10-07,C1,FC Luzern,regularly_terminated,none,none,90,1,start,84,84,out 84,,,
+2225136,2012-10-20,C1,FC Thun,regularly_terminated,none,none,90,1,start,90,90,,,,
+2225163,2012-11-04,C1,FC St. Gallen 1879,regularly_terminated,none,none,90,1,start,57,57,out 57,,,
+2265353,2012-11-11,SCC,FC Hergiswil,regularly_terminated,none,none,90,0,bench,78,78,in 12,,,
+2225180,2012-11-18,C1,Servette FC,regularly_terminated,none,none,90,0,bench,35,35,in 55,,,
+2225178,2012-11-24,C1,Grasshopper Club Zurich,regularly_terminated,none,none,90,0,bench,34,34,in 56,,,
+2225167,2012-12-02,C1,BSC Young Boys,regularly_terminated,none,none,90,1,start,90,90,,,,
+2275707,2013-02-03,SCC,SC Kriens,regularly_terminated,none,none,90,1,start,90,90,,,,
+2225195,2013-02-10,C1,FC Basel 1893,regularly_terminated,none,none,90,1,start,90,90,,,,
+2225210,2013-02-16,C1,FC St. Gallen 1879,regularly_terminated,none,none,90,1,start,77,77,out 77,,,
+2225206,2013-02-24,C1,FC Thun,regularly_terminated,none,none,90,1,start,77,77,out 77,,,
+2289367,2013-02-27,SCC,FC Lausanne-Sport,regularly_terminated,none,none,90,1,start,86,86,out 86,,,
+2225212,2013-03-02,C1,FC Zürich,regularly_terminated,none,none,90,1,start,80,80,out 80,,,
+2225185,2013-03-17,C1,BSC Young Boys,regularly_terminated,none,none,90,1,start,88,88,out 88,,,
+2225257,2013-04-06,C1,FC Luzern,regularly_terminated,none,none,90,1,start,73,73,out 73,,,
+2225228,2013-04-14,C1,Grasshopper Club Zurich,regularly_terminated,none,none,90,1,start,90,90,,,,
+2299190,2013-04-17,SCC,FC Basel 1893,regularly_terminated,none,none,90,1,start,69,69,out 69,,,
+2225236,2013-04-21,C1,BSC Young Boys,regularly_terminated,none,none,90,1,start,69,69,out 69,,,
+2225219,2013-05-05,C1,FC Basel 1893,regularly_terminated,none,none,90,1,start,45,46,out 46,,,
+2225222,2013-05-08,C1,FC Lausanne-Sport,regularly_terminated,none,none,90,1,start,61,61,out 61,,,

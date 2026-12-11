@@ -1,0 +1,689 @@
+gameId,date_utc,date_local_tm_report,season_tm,seasonId,competitionId,competition_name,round,club_id,club,venue,opponent,opponent_id,score_club_opp,score_home_away,gameState,result_flag_report,isStarting,playedMinutes,goals,assists,penGoals,penMissed,ownGoals,yellow,red,teamGoalsOnPitch,oppGoalsOnPitch,gameDuration,report_saved,fotmobMatchId,level
+2544150,1997-01-25T23:00:00+00:00,1997-01-26,96/97,1996,IT2,Serie B,19. Matchday,749,Empoli,H,US Cremonese,2239,0-0,0-0,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,1,,senior
+3819935,1997-09-07T12:00:00+00:00,1997-09-07,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,2. Matchday,25376,Iperzola,H,US Viterbese,22294,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+3819946,1997-09-14T12:00:00+00:00,1997-09-14,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,3. Matchday,25376,Iperzola,A,US Città di Pontedera,14888,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+3819953,1997-09-21T12:00:00+00:00,1997-09-21,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,4. Matchday,25376,Iperzola,H,USC Baracca Lugo 1909,4105,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+3819963,1997-09-28T12:00:00+00:00,1997-09-28,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,5. Matchday,25376,Iperzola,H,AC Pisa 1909,4172,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+3819971,1997-10-05T12:00:00+00:00,1997-10-05,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,6. Matchday,25376,Iperzola,A,Calcio Castel San Pietro Terme,19130,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+3820557,1997-10-12T12:00:00+00:00,1997-10-12,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,7. Matchday,25376,Iperzola,H,Spezia Calcio 1906,3522,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+3820565,1997-10-26T13:00:00+00:00,1997-10-26,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,8. Matchday,25376,Iperzola,A,AC Arezzo,4255,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+3820574,1997-11-02T13:00:00+00:00,1997-11-02,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,9. Matchday,25376,Iperzola,H,Fano Calcio,5615,0-4,0-4,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,1,,senior
+3820588,1997-11-09T13:00:00+00:00,1997-11-09,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,10. Matchday,25376,Iperzola,A,Rimini FC,4111,0-0,0-0,regularly_terminated,,True,88,0,0,0,0,0,,,0,0,90,1,,senior
+3820597,1997-11-16T13:00:00+00:00,1997-11-16,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,11. Matchday,25376,Iperzola,A,US Tempio,22036,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+3820797,1997-11-23T13:00:00+00:00,1997-11-23,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,12. Matchday,25376,Iperzola,H,AC Nuova Maceratese,21474,1-2,1-2,regularly_terminated,,True,78,0,0,0,0,0,,,1,2,90,1,,senior
+3820808,1997-12-07T13:00:00+00:00,1997-12-07,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,13. Matchday,25376,Iperzola,A,Teramo Calcio,1415,1-2,2-1,regularly_terminated,,False,26,0,0,0,0,0,,,0,0,90,1,,senior
+3820862,1997-12-14T13:00:00+00:00,1997-12-14,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,14. Matchday,25376,Iperzola,H,Vis Pesaro 1898,7030,2-3,2-3,regularly_terminated,,False,37,0,0,0,0,0,,,2,2,90,1,,senior
+3820874,1997-12-21T13:00:00+00:00,1997-12-21,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,15. Matchday,25376,Iperzola,A,Tolentino Calcio,22055,2-0,0-2,regularly_terminated,,True,56,1,0,0,0,0,,,2,0,90,1,,senior
+3820878,1997-12-28T13:00:00+00:00,1997-12-28,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,16. Matchday,25376,Iperzola,H,AC Viareggio,4104,1-0,1-0,regularly_terminated,,True,76,0,0,0,0,0,,,0,0,90,1,,senior
+3820890,1998-01-11T13:00:00+00:00,1998-01-11,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,17. Matchday,25376,Iperzola,A,Polisportiva Sassari Torres,2253,0-1,1-0,regularly_terminated,,True,69,0,0,0,0,0,,,0,1,90,1,,senior
+3820913,1998-01-18T13:00:00+00:00,1998-01-18,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,18. Matchday,25376,Iperzola,H,SP Ars et Labor,2722,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+3820924,1998-01-25T13:00:00+00:00,1998-01-25,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,19. Matchday,25376,Iperzola,A,US Viterbese,22294,1-2,2-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,2,90,1,,senior
+3820941,1998-02-01T13:00:00+00:00,1998-02-01,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,20. Matchday,25376,Iperzola,H,US Città di Pontedera,14888,0-0,0-0,regularly_terminated,,True,73,0,0,0,0,0,,,0,0,90,1,,senior
+3820954,1998-02-08T13:00:00+00:00,1998-02-08,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,21. Matchday,25376,Iperzola,A,USC Baracca Lugo 1909,4105,2-1,1-2,regularly_terminated,,False,25,1,0,0,0,0,,,1,0,90,1,,senior
+3820970,1998-02-15T13:00:00+00:00,1998-02-15,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,22. Matchday,25376,Iperzola,A,AC Pisa 1909,4172,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+3820978,1998-02-22T13:00:00+00:00,1998-02-22,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,23. Matchday,25376,Iperzola,H,Calcio Castel San Pietro Terme,19130,1-0,1-0,regularly_terminated,,True,64,0,0,0,0,0,,,1,0,90,1,,senior
+3820987,1998-03-08T13:00:00+00:00,1998-03-08,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,24. Matchday,25376,Iperzola,A,Spezia Calcio 1906,3522,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+3820995,1998-03-15T13:00:00+00:00,1998-03-15,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,25. Matchday,25376,Iperzola,H,AC Arezzo,4255,1-4,1-4,regularly_terminated,,True,80,1,0,1,0,0,,,1,3,90,1,,senior
+3821004,1998-03-22T13:00:00+00:00,1998-03-22,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,26. Matchday,25376,Iperzola,A,Fano Calcio,5615,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+3821018,1998-03-29T12:00:00+00:00,1998-03-29,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,27. Matchday,25376,Iperzola,H,Rimini FC,4111,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+3821027,1998-04-04T12:00:00+00:00,1998-04-04,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,28. Matchday,25376,Iperzola,H,US Tempio,22036,1-2,1-2,regularly_terminated,,False,45,0,0,0,0,0,,,0,2,90,1,,senior
+3821034,1998-04-11T12:00:00+00:00,1998-04-11,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,29. Matchday,25376,Iperzola,A,AC Nuova Maceratese,21474,2-3,3-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,3,90,1,,senior
+3821045,1998-04-19T12:00:00+00:00,1998-04-19,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,30. Matchday,25376,Iperzola,H,Teramo Calcio,1415,2-4,2-4,regularly_terminated,,True,72,0,0,0,0,0,,,2,3,90,1,,senior
+3821052,1998-04-26T12:00:00+00:00,1998-04-26,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,31. Matchday,25376,Iperzola,A,Vis Pesaro 1898,7030,2-0,0-2,regularly_terminated,,True,85,0,0,0,0,0,,,2,0,90,1,,senior
+3821064,1998-05-03T12:00:00+00:00,1998-05-03,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,32. Matchday,25376,Iperzola,H,Tolentino Calcio,22055,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+3821076,1998-05-10T12:00:00+00:00,1998-05-10,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,33. Matchday,25376,Iperzola,A,AC Viareggio,4104,1-4,4-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,4,90,1,,senior
+3821107,1998-05-17T12:00:00+00:00,1998-05-17,97/98,1997,IT4Y,Lega Pro Seconda Divisione - Girone B,34. Matchday,25376,Iperzola,H,Polisportiva Sassari Torres,2253,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,1,,senior
+3822789,1998-05-31T12:00:00+00:00,1998-05-31,97/98,1997,IT4W,Play-off/out Lega Pro 2a Divisione,Final 1st Leg,25376,Iperzola,H,Polisportiva Sassari Torres,2253,2-3,2-3,regularly_terminated,,True,90,2,0,0,0,0,,,2,3,90,1,,senior
+3822805,1998-06-07T12:00:00+00:00,1998-06-07,97/98,1997,IT4W,Play-off/out Lega Pro 2a Divisione,Final 2nd Leg,25376,Iperzola,A,Polisportiva Sassari Torres,2253,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+2948603,1998-09-06T14:00:00+00:00,1998-09-06,98/99,1998,IT3A,Serie C - Girone A,1. Matchday,4361,Varese,A,Aquila Montevarchi 1902,4339,0-0,0-0,regularly_terminated,,False,37,0,0,0,0,0,,,0,0,90,1,,senior
+2948614,1998-09-13T14:00:00+00:00,1998-09-13,98/99,1998,IT3A,Serie C - Girone A,2. Matchday,4361,Varese,H,AS Livorno,1210,0-1,0-1,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,1,,senior
+2948619,1998-09-20T14:00:00+00:00,1998-09-20,98/99,1998,IT3A,Serie C - Girone A,3. Matchday,4361,Varese,A,Calcio Lecco 1912,5514,0-0,0-0,regularly_terminated,,False,33,0,0,0,0,0,,,0,0,90,1,,senior
+2948632,1998-09-27T14:00:00+00:00,1998-09-27,98/99,1998,IT3A,Serie C - Girone A,4. Matchday,4361,Varese,H,US Brescello,5179,0-0,0-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,,senior
+3807936,1998-10-11T12:00:00+00:00,1998-10-11,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,6. Matchday,4104,Viareggio,H,US Fiorenzuola 1922,4163,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+3807940,1998-10-18T12:00:00+00:00,1998-10-18,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,7. Matchday,4104,Viareggio,A,Mantova Calcio 1994,2581,0-0,0-0,regularly_terminated,,True,55,0,0,0,0,0,,,0,0,90,1,,senior
+3808350,1998-10-25T13:00:00+00:00,1998-10-25,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,8. Matchday,4104,Viareggio,H,Spezia Calcio 1906,3522,1-1,1-1,regularly_terminated,,True,63,0,0,0,0,0,,,1,1,90,1,,senior
+3808355,1998-11-01T13:00:00+00:00,1998-11-01,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,9. Matchday,4104,Viareggio,A,US Città di Pontedera,14888,1-0,0-1,regularly_terminated,,True,89,0,0,0,0,0,,,1,0,90,1,,senior
+3808368,1998-11-08T13:00:00+00:00,1998-11-08,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,10. Matchday,4104,Viareggio,H,US Pro Vercelli,26789,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+3809131,1998-11-22T13:00:00+00:00,1998-11-22,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,11. Matchday,4104,Viareggio,A,Pro Patria Gallaratese GB,4146,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+3809143,1998-11-29T13:00:00+00:00,1998-11-29,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,12. Matchday,4104,Viareggio,H,UC AlbinoLeffe,4541,1-0,1-0,regularly_terminated,,True,86,0,0,0,0,0,,,1,0,90,1,,senior
+3809146,1998-12-06T13:00:00+00:00,1998-12-06,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,13. Matchday,4104,Viareggio,A,Novara Calcio 1908,6692,3-0,0-3,regularly_terminated,,True,77,2,0,0,0,0,,,3,0,90,1,,senior
+3809480,1998-12-13T13:00:00+00:00,1998-12-13,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,14. Matchday,4104,Viareggio,H,AC Prato,2250,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+3809484,1998-12-20T13:00:00+00:00,1998-12-20,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,15. Matchday,4104,Viareggio,A,AC Pisa 1909,4172,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,,senior
+3810068,1998-12-23T13:00:00+00:00,1998-12-23,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,16. Matchday,4104,Viareggio,H,AS Biellese,4082,5-0,5-0,regularly_terminated,,True,90,3,0,0,0,0,,,5,0,90,1,,senior
+3810076,1999-01-06T13:00:00+00:00,1999-01-06,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,17. Matchday,4104,Viareggio,A,Sanremese Calcio,10390,3-1,1-3,regularly_terminated,,True,85,2,0,0,0,0,,,3,1,90,1,,senior
+3811000,1999-01-10T13:00:00+00:00,1999-01-10,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,18. Matchday,4104,Viareggio,A,AC Voghera,22266,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+3811006,1999-01-17T13:00:00+00:00,1999-01-17,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,19. Matchday,4104,Viareggio,H,AC Pro Sesto,2254,4-1,4-1,regularly_terminated,,False,31,0,0,0,0,0,,,2,0,90,1,,senior
+3811018,1999-01-24T13:00:00+00:00,1999-01-24,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,20. Matchday,4104,Viareggio,A,US Alessandria Calcio,2721,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+3811021,1999-01-30T13:00:00+00:00,1999-01-30,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,21. Matchday,4104,Viareggio,H,Cremapergo Calcio,22184,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+3812748,1999-02-14T13:00:00+00:00,1999-02-14,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,23. Matchday,4104,Viareggio,A,US Fiorenzuola 1922,4163,4-3,3-4,regularly_terminated,,True,85,2,0,0,0,0,,,4,1,90,1,,senior
+3812752,1999-02-28T13:00:00+00:00,1999-02-28,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,24. Matchday,4104,Viareggio,H,Mantova Calcio 1994,2581,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+3813176,1999-03-14T13:00:00+00:00,1999-03-14,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,26. Matchday,4104,Viareggio,H,US Città di Pontedera,14888,1-1,1-1,regularly_terminated,,True,75,1,0,0,0,0,,,1,0,90,1,,senior
+3813189,1999-03-21T13:00:00+00:00,1999-03-21,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,27. Matchday,4104,Viareggio,A,US Pro Vercelli,26789,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+3813195,1999-03-28T12:00:00+00:00,1999-03-28,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,28. Matchday,4104,Viareggio,H,Pro Patria Gallaratese GB,4146,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+3813207,1999-04-11T12:00:00+00:00,1999-04-11,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,29. Matchday,4104,Viareggio,A,UC AlbinoLeffe,4541,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+3813503,1999-05-02T12:00:00+00:00,1999-05-02,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,32. Matchday,4104,Viareggio,H,AC Pisa 1909,4172,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+3813517,1999-05-09T12:00:00+00:00,1999-05-09,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,33. Matchday,4104,Viareggio,A,AS Biellese,4082,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+3813798,1999-05-16T12:00:00+00:00,1999-05-16,98/99,1998,IT4X,Lega Pro Seconda Divisione - Girone A,34. Matchday,4104,Viareggio,H,Sanremese Calcio,10390,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2684464,1999-08-15T18:45:00+00:00,1999-08-15,99/00,1999,CIT,Italy Cup,Group C,749,Empoli,A,Calcio Monza,2919,4-1,1-4,regularly_terminated,,False,29,1,0,0,0,0,,,2,1,90,1,,senior
+2684465,1999-08-18T18:45:00+00:00,1999-08-18,99/00,1999,CIT,Italy Cup,Group C,749,Empoli,H,Genoa CFC,252,1-1,1-1,regularly_terminated,,False,46,0,0,0,0,0,,,1,0,90,1,,senior
+2684469,1999-08-25T18:30:00+00:00,1999-08-25,99/00,1999,CIT,Italy Cup,Group C,749,Empoli,A,AC Lumezzane,4103,1-2,2-1,regularly_terminated,,False,32,0,0,0,0,0,,,0,0,90,1,,senior
+2684471,1999-09-01T18:45:00+00:00,1999-09-01,99/00,1999,CIT,Italy Cup,Group C,749,Empoli,H,Calcio Monza,2919,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+2422237,1999-09-12T13:00:00+00:00,1999-09-12,99/00,1999,IT2,Serie B,3. Matchday,749,Empoli,H,UC Sampdoria,1038,1-0,1-0,regularly_terminated,,True,67,1,0,0,0,0,,,1,0,90,1,,senior
+2684473,1999-09-15T18:45:00+00:00,1999-09-15,99/00,1999,CIT,Italy Cup,Group C,749,Empoli,A,Genoa CFC,252,1-5,5-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,1,90,1,,senior
+2422532,1999-09-19T13:00:00+00:00,1999-09-19,99/00,1999,IT2,Serie B,4. Matchday,749,Empoli,A,Calcio Monza,2919,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2423067,1999-09-26T13:00:00+00:00,1999-09-26,99/00,1999,IT2,Serie B,5. Matchday,749,Empoli,H,AC Cesena,1429,2-1,2-1,regularly_terminated,,True,75,0,0,0,0,0,,,2,0,90,1,,senior
+2423075,1999-10-01T18:30:00+00:00,1999-10-01,99/00,1999,IT2,Serie B,6. Matchday,749,Empoli,A,Vicenza Calcio,2655,0-6,6-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,6,90,1,,senior
+2423315,1999-10-10T22:00:00+00:00,1999-10-11,99/00,1999,IT2,Serie B,7. Matchday,749,Empoli,A,AC Pistoiese,1307,0-2,2-0,regularly_terminated,,True,68,0,0,0,0,0,,,0,1,90,1,,senior
+2423612,1999-10-23T22:00:00+00:00,1999-10-24,99/00,1999,IT2,Serie B,8. Matchday,749,Empoli,H,Pescara Calcio,2921,1-1,1-1,regularly_terminated,,False,17,1,0,0,0,0,,,1,1,90,1,,senior
+2423696,1999-10-28T22:00:00+00:00,1999-10-29,99/00,1999,IT2,Serie B,9. Matchday,749,Empoli,A,Cosenza Calcio 1914,4031,0-0,0-0,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,1,,senior
+2423761,1999-11-18T23:00:00+00:00,1999-11-19,99/00,1999,IT2,Serie B,12. Matchday,749,Empoli,A,Genoa CFC,252,1-3,3-1,regularly_terminated,,False,20,0,0,0,0,0,,,0,1,90,1,,senior
+2423845,1999-11-27T23:00:00+00:00,1999-11-28,99/00,1999,IT2,Serie B,13. Matchday,749,Empoli,H,US Salernitana,380,0-3,0-3,regularly_terminated,,False,21,0,0,0,0,0,,,0,1,90,1,,senior
+2424173,1999-12-09T23:00:00+00:00,1999-12-10,99/00,1999,IT2,Serie B,15. Matchday,749,Empoli,H,Atalanta BC,800,0-0,0-0,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,1,,senior
+2424190,1999-12-18T23:00:00+00:00,1999-12-19,99/00,1999,IT2,Serie B,16. Matchday,749,Empoli,A,Ternana Calcio,1103,1-1,1-1,regularly_terminated,,False,14,0,0,0,0,0,,,1,0,90,1,,senior
+2424208,2000-01-05T23:00:00+00:00,2000-01-06,99/00,1999,IT2,Serie B,17. Matchday,749,Empoli,A,Alzano Virescit,4338,1-2,2-1,regularly_terminated,,False,34,0,0,0,0,0,,,0,0,90,1,,senior
+2424276,2000-01-09T23:00:00+00:00,2000-01-10,99/00,1999,IT2,Serie B,18. Matchday,749,Empoli,H,Brescia Calcio,19,2-0,2-0,regularly_terminated,,False,35,0,0,0,0,0,,,1,0,90,1,,senior
+2425166,2000-01-15T23:00:00+00:00,2000-01-16,99/00,1999,IT2,Serie B,19. Matchday,749,Empoli,A,Chievo Verona,862,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+2425174,2000-01-22T23:00:00+00:00,2000-01-23,99/00,1999,IT2,Serie B,20. Matchday,749,Empoli,A,Fermana Calcio 1920,4033,1-1,1-1,regularly_terminated,,False,32,0,0,0,0,0,,,1,0,90,1,,senior
+2427565,2000-03-11T23:00:00+00:00,2000-03-12,99/00,1999,IT2,Serie B,26. Matchday,749,Empoli,H,AC Pistoiese,1307,2-5,2-5,regularly_terminated,,True,45,1,0,0,0,0,,,1,4,90,1,,senior
+2437577,2000-03-25T23:00:00+00:00,2000-03-26,99/00,1999,IT2,Serie B,28. Matchday,749,Empoli,H,Cosenza Calcio 1914,4031,3-2,3-2,regularly_terminated,,False,41,0,0,0,0,0,,,0,1,90,1,,senior
+2437589,2000-04-01T22:00:00+00:00,2000-04-02,99/00,1999,IT2,Serie B,29. Matchday,749,Empoli,A,US Ravenna,1105,1-1,1-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,1,,senior
+2445736,2000-04-08T22:00:00+00:00,2000-04-09,99/00,1999,IT2,Serie B,30. Matchday,749,Empoli,A,Treviso FBC 1993,2251,0-0,0-0,regularly_terminated,,False,85,0,0,0,0,0,,,0,0,90,1,,senior
+2445904,2000-04-21T22:00:00+00:00,2000-04-22,99/00,1999,IT2,Serie B,31. Matchday,749,Empoli,H,Genoa CFC,252,0-0,0-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,1,,senior
+2447638,2000-05-07T22:00:00+00:00,2000-05-08,99/00,1999,IT2,Serie B,33. Matchday,749,Empoli,H,SSC Napoli,6195,4-1,4-1,regularly_terminated,,False,19,0,0,0,0,0,,,1,1,90,1,,senior
+2447641,2000-05-13T22:00:00+00:00,2000-05-14,99/00,1999,IT2,Serie B,34. Matchday,749,Empoli,A,Atalanta BC,800,1-1,1-1,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,1,,senior
+2447786,2000-05-27T22:00:00+00:00,2000-05-28,99/00,1999,IT2,Serie B,36. Matchday,749,Empoli,H,Alzano Virescit,4338,2-1,2-1,regularly_terminated,,False,45,0,0,0,0,0,,,2,1,90,1,,senior
+2447972,2000-06-03T22:00:00+00:00,2000-06-04,99/00,1999,IT2,Serie B,37. Matchday,749,Empoli,A,Brescia Calcio,19,0-1,1-0,regularly_terminated,,False,28,0,0,0,0,0,,,0,0,90,1,,senior
+2448787,2000-06-10T22:00:00+00:00,2000-06-11,99/00,1999,IT2,Serie B,38. Matchday,749,Empoli,H,Chievo Verona,862,4-2,4-2,regularly_terminated,,True,90,2,0,0,0,0,,,4,2,90,1,,senior
+2663986,2000-08-13T18:45:00+00:00,2000-08-13,00/01,2000,CIT,Italy Cup,Group 2,749,Empoli,A,FC Crotone,4083,3-1,1-3,regularly_terminated,,True,79,1,0,0,0,0,,,3,1,90,1,,senior
+2663988,2000-08-17T18:30:00+00:00,2000-08-17,00/01,2000,CIT,Italy Cup,Group 2,749,Empoli,H,Fermana Calcio 1920,4033,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,1,,senior
+2663991,2000-08-20T18:45:00+00:00,2000-08-20,00/01,2000,CIT,Italy Cup,Group 2,749,Empoli,A,UC Sampdoria,1038,3-4,4-3,regularly_terminated,,False,45,0,0,0,0,0,,,1,2,90,1,,senior
+2381911,2000-09-09T22:00:00+00:00,2000-09-10,00/01,2000,IT2,Serie B,2. Matchday,749,Empoli,A,Pescara Calcio,2921,3-1,1-3,regularly_terminated,,True,77,0,0,0,0,0,,,2,1,90,1,,senior
+2381939,2000-09-17T13:00:00+00:00,2000-09-17,00/01,2000,IT2,Serie B,3. Matchday,749,Empoli,H,Genoa CFC,252,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2382151,2000-09-24T13:00:00+00:00,2000-09-24,00/01,2000,IT2,Serie B,4. Matchday,749,Empoli,A,Ternana Calcio,1103,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+2382275,2000-10-01T13:00:00+00:00,2000-10-01,00/01,2000,IT2,Serie B,5. Matchday,749,Empoli,H,Piacenza FC,1408,1-0,1-0,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,1,,senior
+2382291,2000-10-08T13:00:00+00:00,2000-10-08,00/01,2000,IT2,Serie B,6. Matchday,749,Empoli,A,UC Sampdoria,1038,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+2382323,2000-10-22T13:00:00+00:00,2000-10-22,00/01,2000,IT2,Serie B,7. Matchday,749,Empoli,H,Cosenza Calcio 1914,4031,0-1,0-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,,senior
+2382328,2000-10-27T18:45:00+00:00,2000-10-27,00/01,2000,IT2,Serie B,8. Matchday,749,Empoli,H,US Ravenna,1105,3-2,3-2,regularly_terminated,,False,14,0,0,0,0,0,,,1,0,90,1,,senior
+2382415,2000-11-05T14:00:00+00:00,2000-11-05,00/01,2000,IT2,Serie B,10. Matchday,749,Empoli,H,Treviso FBC 1993,2251,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+2382425,2000-11-12T14:00:00+00:00,2000-11-12,00/01,2000,IT2,Serie B,11. Matchday,749,Empoli,A,AS Cittadella Padova,4084,2-2,2-2,regularly_terminated,,False,45,1,0,0,0,0,,,2,0,90,1,,senior
+2382442,2000-11-17T19:45:00+00:00,2000-11-17,00/01,2000,IT2,Serie B,12. Matchday,749,Empoli,H,AC Siena,1387,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,,senior
+2382456,2000-11-26T14:00:00+00:00,2000-11-26,00/01,2000,IT2,Serie B,13. Matchday,749,Empoli,A,FC Crotone,4083,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+2382593,2000-12-03T14:00:00+00:00,2000-12-03,00/01,2000,IT2,Serie B,14. Matchday,749,Empoli,H,Cagliari Calcio,1390,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+2382625,2000-12-10T14:00:00+00:00,2000-12-10,00/01,2000,IT2,Serie B,15. Matchday,749,Empoli,A,US Salernitana,380,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2382638,2000-12-17T14:00:00+00:00,2000-12-17,00/01,2000,IT2,Serie B,16. Matchday,749,Empoli,A,Torino Calcio,416,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2383773,2000-12-22T23:00:00+00:00,2000-12-23,00/01,2000,IT2,Serie B,17. Matchday,749,Empoli,H,Calcio Monza,2919,4-2,4-2,regularly_terminated,,True,66,0,0,0,0,0,,,2,0,90,1,,senior
+2384381,2001-01-15T19:45:00+00:00,2001-01-15,00/01,2000,IT2,Serie B,18. Matchday,749,Empoli,A,Ancona Calcio,1388,0-1,1-0,regularly_terminated,,False,26,0,0,0,0,0,,,0,0,90,1,,senior
+2384414,2001-01-21T14:00:00+00:00,2001-01-21,00/01,2000,IT2,Serie B,19. Matchday,749,Empoli,H,AC Venezia 1907,607,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,,senior
+2384430,2001-01-29T19:45:00+00:00,2001-01-29,00/01,2000,IT2,Serie B,20. Matchday,749,Empoli,A,AC Pistoiese,1307,2-1,1-2,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,1,,senior
+2384442,2001-02-04T14:00:00+00:00,2001-02-04,00/01,2000,IT2,Serie B,21. Matchday,749,Empoli,H,Pescara Calcio,2921,2-1,2-1,regularly_terminated,,True,80,1,0,0,0,0,,,2,1,90,1,,senior
+2384451,2001-02-11T14:00:00+00:00,2001-02-11,00/01,2000,IT2,Serie B,22. Matchday,749,Empoli,A,Genoa CFC,252,2-1,1-2,regularly_terminated,,True,85,2,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,1,90,1,,senior
+2384530,2001-02-19T19:45:00+00:00,2001-02-19,00/01,2000,IT2,Serie B,23. Matchday,749,Empoli,H,Ternana Calcio,1103,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2384563,2001-02-25T14:00:00+00:00,2001-02-25,00/01,2000,IT2,Serie B,24. Matchday,749,Empoli,A,Piacenza FC,1408,0-2,2-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,1,90,1,,senior
+2384571,2001-03-01T23:00:00+00:00,2001-03-02,00/01,2000,IT2,Serie B,25. Matchday,749,Empoli,H,UC Sampdoria,1038,0-0,0-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,,senior
+2385063,2001-03-11T14:00:00+00:00,2001-03-11,00/01,2000,IT2,Serie B,26. Matchday,749,Empoli,A,Cosenza Calcio 1914,4031,1-1,1-1,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,1,,senior
+2385077,2001-03-17T23:00:00+00:00,2001-03-18,00/01,2000,IT2,Serie B,27. Matchday,749,Empoli,A,US Ravenna,1105,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+2386711,2001-03-26T18:45:00+00:00,2001-03-26,00/01,2000,IT2,Serie B,28. Matchday,749,Empoli,H,Chievo Verona,862,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+2389629,2001-04-08T13:00:00+00:00,2001-04-08,00/01,2000,IT2,Serie B,30. Matchday,749,Empoli,H,AS Cittadella Padova,4084,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+2394689,2001-04-13T22:00:00+00:00,2001-04-14,00/01,2000,IT2,Serie B,31. Matchday,749,Empoli,A,AC Siena,1387,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+2398246,2001-04-20T18:45:00+00:00,2001-04-20,00/01,2000,IT2,Serie B,32. Matchday,749,Empoli,H,FC Crotone,4083,4-2,4-2,regularly_terminated,,True,26,1,0,0,0,0,,"{'minute': 26, 'minuteOvertime': 0, 'actionId': 300}",2,1,90,1,,senior
+2387614,2001-05-03T18:45:00+00:00,2001-05-03,00/01,2000,IT2,Serie B,29. Matchday,749,Empoli,A,Treviso FBC 1993,2251,1-1,1-1,regularly_terminated,,True,62,0,0,0,0,0,,,1,1,90,1,,senior
+2413580,2001-05-12T13:00:00+00:00,2001-05-12,00/01,2000,IT2,Serie B,34. Matchday,749,Empoli,H,US Salernitana,380,2-1,2-1,regularly_terminated,,True,89,0,0,0,0,0,,,2,1,90,1,,senior
+2421876,2001-05-19T22:00:00+00:00,2001-05-20,00/01,2000,IT2,Serie B,35. Matchday,749,Empoli,H,Torino Calcio,416,2-1,2-1,regularly_terminated,,True,84,0,0,0,0,0,,,2,1,90,1,,senior
+2421911,2001-05-26T22:00:00+00:00,2001-05-27,00/01,2000,IT2,Serie B,36. Matchday,749,Empoli,A,Calcio Monza,2919,1-0,0-1,regularly_terminated,,True,58,0,0,0,0,0,,,1,0,90,1,,senior
+2421928,2001-06-02T22:00:00+00:00,2001-06-03,00/01,2000,IT2,Serie B,37. Matchday,749,Empoli,H,Ancona Calcio,1388,3-1,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+2421945,2001-06-09T22:00:00+00:00,2001-06-10,00/01,2000,IT2,Serie B,38. Matchday,749,Empoli,A,AC Venezia 1907,607,2-2,2-2,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,1,,senior
+2804645,2001-08-12T18:30:00+00:00,2001-08-12,01/02,2001,CIT,Italy Cup,Group 8,749,Empoli,H,Ancona Calcio,1388,1-0,1-0,regularly_terminated,,True,78,1,0,0,0,0,,,1,0,90,1,,senior
+2804662,2001-08-19T15:30:00+00:00,2001-08-19,01/02,2001,CIT,Italy Cup,Group 8,749,Empoli,A,Calcio Catania,1627,1-1,1-1,regularly_terminated,,True,45,0,1,0,0,0,,,1,0,90,1,,senior
+2366216,2001-08-26T13:00:00+00:00,2001-08-26,01/02,2001,IT2,Serie B,1. Matchday,749,Empoli,H,US Palermo,458,5-3,5-3,regularly_terminated,,True,90,1,0,0,0,0,,,5,3,90,1,,senior
+2804678,2001-08-29T18:30:00+00:00,2001-08-29,01/02,2001,CIT,Italy Cup,Group 8,749,Empoli,H,US Salernitana,380,3-0,3-0,regularly_terminated,,True,58,1,0,0,0,0,,,2,0,90,1,,senior
+2367561,2001-09-02T13:00:00+00:00,2001-09-02,01/02,2001,IT2,Serie B,2. Matchday,749,Empoli,A,AS Bari,332,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+2376262,2001-09-09T13:00:00+00:00,2001-09-09,01/02,2001,IT2,Serie B,3. Matchday,749,Empoli,H,FC Messina Peloro,1104,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+2376348,2001-09-16T13:00:00+00:00,2001-09-16,01/02,2001,IT2,Serie B,4. Matchday,749,Empoli,A,UC Sampdoria,1038,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+2804685,2001-09-19T18:30:00+00:00,2001-09-19,01/02,2001,CIT,Italy Cup,First Round 1st leg,749,Empoli,H,Bologna FC 1909,1025,1-4,1-4,regularly_terminated,,False,28,0,0,0,0,0,,,0,2,90,1,,senior
+2366404,2001-09-23T13:00:00+00:00,2001-09-23,01/02,2001,IT2,Serie B,5. Matchday,749,Empoli,H,SSC Napoli,6195,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+2378426,2001-09-30T13:00:00+00:00,2001-09-30,01/02,2001,IT2,Serie B,6. Matchday,749,Empoli,A,AS Cittadella Padova,4084,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+2378444,2001-10-07T13:00:00+00:00,2001-10-07,01/02,2001,IT2,Serie B,7. Matchday,749,Empoli,H,AC Pistoiese,1307,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+2378573,2001-10-14T13:00:00+00:00,2001-10-14,01/02,2001,IT2,Serie B,9. Matchday,749,Empoli,A,Reggina Calcio,1386,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2378610,2001-10-27T22:00:00+00:00,2001-10-28,01/02,2001,IT2,Serie B,10. Matchday,749,Empoli,H,FC Crotone,4083,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+2378617,2001-11-02T19:45:00+00:00,2001-11-02,01/02,2001,IT2,Serie B,11. Matchday,749,Empoli,A,Modena FC,1385,1-0,0-1,regularly_terminated,,True,89,1,0,0,0,0,,,1,0,90,1,,senior
+2378629,2001-11-10T23:00:00+00:00,2001-11-11,01/02,2001,IT2,Serie B,12. Matchday,749,Empoli,H,US Salernitana,380,3-1,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+2378665,2001-11-17T23:00:00+00:00,2001-11-18,01/02,2001,IT2,Serie B,13. Matchday,749,Empoli,A,Ternana Calcio,1103,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+2378716,2001-11-24T23:00:00+00:00,2001-11-25,01/02,2001,IT2,Serie B,14. Matchday,749,Empoli,H,AC Siena,1387,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+2378730,2001-12-02T14:00:00+00:00,2001-12-02,01/02,2001,IT2,Serie B,15. Matchday,749,Empoli,A,Vicenza Calcio,2655,2-1,1-2,regularly_terminated,,False,39,1,0,0,0,0,,,2,0,90,1,,senior
+2378976,2001-12-09T14:00:00+00:00,2001-12-09,01/02,2001,IT2,Serie B,16. Matchday,749,Empoli,H,Como Calcio,1047,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2379007,2001-12-16T14:00:00+00:00,2001-12-16,01/02,2001,IT2,Serie B,17. Matchday,749,Empoli,A,Genoa CFC,252,3-3,3-3,regularly_terminated,,True,83,0,0,0,0,0,,,3,3,90,1,,senior
+2378460,2001-12-19T14:00:00+00:00,2001-12-19,01/02,2001,IT2,Serie B,8. Matchday,749,Empoli,H,Cagliari Calcio,1390,2-1,2-1,regularly_terminated,,False,45,0,0,0,0,0,,,2,1,90,1,,senior
+2379024,2001-12-23T14:00:00+00:00,2001-12-23,01/02,2001,IT2,Serie B,18. Matchday,749,Empoli,H,Ancona Calcio,1388,5-0,5-0,regularly_terminated,,False,27,0,0,0,0,0,,,2,0,90,1,,senior
+2379666,2002-01-04T19:45:00+00:00,2002-01-04,01/02,2001,IT2,Serie B,19. Matchday,749,Empoli,A,Cosenza Calcio 1914,4031,3-0,0-3,regularly_terminated,,False,34,1,0,0,0,0,,,2,0,90,1,,senior
+2379680,2002-01-13T14:00:00+00:00,2002-01-13,01/02,2001,IT2,Serie B,20. Matchday,749,Empoli,A,US Palermo,458,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2379688,2002-01-20T14:00:00+00:00,2002-01-20,01/02,2001,IT2,Serie B,21. Matchday,749,Empoli,H,AS Bari,332,5-1,5-1,regularly_terminated,,True,90,1,0,0,0,0,,,5,1,90,1,,senior
+2379719,2002-02-02T23:00:00+00:00,2002-02-03,01/02,2001,IT2,Serie B,22. Matchday,749,Empoli,A,FC Messina Peloro,1104,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2380267,2002-02-10T14:00:00+00:00,2002-02-10,01/02,2001,IT2,Serie B,23. Matchday,749,Empoli,H,UC Sampdoria,1038,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+2366423,2002-02-18T19:45:00+00:00,2002-02-18,01/02,2001,IT2,Serie B,24. Matchday,749,Empoli,A,SSC Napoli,6195,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,1,,senior
+2380338,2002-02-24T14:00:00+00:00,2002-02-24,01/02,2001,IT2,Serie B,25. Matchday,749,Empoli,H,AS Cittadella Padova,4084,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2380371,2002-03-03T14:00:00+00:00,2002-03-03,01/02,2001,IT2,Serie B,26. Matchday,749,Empoli,A,AC Pistoiese,1307,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+2380393,2002-03-10T14:00:00+00:00,2002-03-10,01/02,2001,IT2,Serie B,27. Matchday,749,Empoli,A,Cagliari Calcio,1390,3-1,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,1,,senior
+2380414,2002-03-17T14:00:00+00:00,2002-03-17,01/02,2001,IT2,Serie B,28. Matchday,749,Empoli,H,Reggina Calcio,1386,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+2380441,2002-03-29T23:00:00+00:00,2002-03-30,01/02,2001,IT2,Serie B,29. Matchday,749,Empoli,A,FC Crotone,4083,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+2380759,2002-04-07T13:00:00+00:00,2002-04-07,01/02,2001,IT2,Serie B,30. Matchday,749,Empoli,H,Modena FC,1385,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2381035,2002-04-12T18:45:00+00:00,2002-04-12,01/02,2001,IT2,Serie B,31. Matchday,749,Empoli,A,US Salernitana,380,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2381049,2002-04-21T13:00:00+00:00,2002-04-21,01/02,2001,IT2,Serie B,32. Matchday,749,Empoli,H,Ternana Calcio,1103,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+2381118,2002-04-29T18:45:00+00:00,2002-04-29,01/02,2001,IT2,Serie B,33. Matchday,749,Empoli,A,AC Siena,1387,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+2381122,2002-05-05T13:00:00+00:00,2002-05-05,01/02,2001,IT2,Serie B,34. Matchday,749,Empoli,H,Vicenza Calcio,2655,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+2381799,2002-05-11T22:00:00+00:00,2002-05-12,01/02,2001,IT2,Serie B,35. Matchday,749,Empoli,A,Como Calcio,1047,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+2381829,2002-05-18T22:00:00+00:00,2002-05-19,01/02,2001,IT2,Serie B,36. Matchday,749,Empoli,H,Genoa CFC,252,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+2381838,2002-05-25T22:00:00+00:00,2002-05-26,01/02,2001,IT2,Serie B,37. Matchday,749,Empoli,A,Ancona Calcio,1388,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,,senior
+2381851,2002-06-01T22:00:00+00:00,2002-06-02,01/02,2001,IT2,Serie B,38. Matchday,749,Empoli,H,Cosenza Calcio 1914,4031,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+2777974,2002-08-18T18:30:00+00:00,2002-08-18,02/03,2002,CIT,Italy Cup,Group 4,749,Empoli,A,AC Pistoiese,1307,1-2,2-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,2,90,1,,senior
+2777991,2002-08-25T18:30:00+00:00,2002-08-25,02/03,2002,CIT,Italy Cup,Group 4,749,Empoli,H,AS Livorno,1210,2-1,2-1,regularly_terminated,,False,30,0,0,0,0,0,,,0,0,90,1,,senior
+2778006,2002-09-08T15:00:00+00:00,2002-09-08,02/03,2002,CIT,Italy Cup,Group 4,749,Empoli,H,Cagliari Calcio,1390,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': None}",,3,0,90,1,,senior
+1022413,2002-09-14T16:00:00+00:00,2002-09-14,02/03,2002,IT1,Serie A,2. Matchday,749,Empoli,A,Como Calcio,1047,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1022421,2002-09-21T18:30:00+00:00,2002-09-21,02/03,2002,IT1,Serie A,3. Matchday,749,Empoli,H,Juventus FC,506,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+2551533,2002-09-26T16:00:00+00:00,2002-09-26,02/03,2002,CIT,Italy Cup,Second Round 1st leg,749,Empoli,H,Torino Calcio,416,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+1022435,2002-09-29T13:00:00+00:00,2002-09-29,02/03,2002,IT1,Serie A,4. Matchday,749,Empoli,A,AC Perugia,839,3-1,1-3,regularly_terminated,,True,71,1,1,0,0,0,,,3,1,90,1,,senior
+1022444,2002-10-06T13:00:00+00:00,2002-10-06,02/03,2002,IT1,Serie A,5. Matchday,749,Empoli,H,Bologna FC 1909,1025,0-0,0-0,regularly_terminated,,True,79,0,0,0,0,0,,,0,0,90,1,,senior
+1022447,2002-10-19T16:00:00+00:00,2002-10-19,02/03,2002,IT1,Serie A,6. Matchday,749,Empoli,H,AS Roma,12,1-3,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+2549643,2002-10-24T16:00:00+00:00,2002-10-24,02/03,2002,CIT,Italy Cup,Second Round 2nd leg,749,Empoli,A,Torino Calcio,416,2-1,1-2,regularly_terminated,,False,23,0,0,0,0,0,,,1,0,90,1,,senior
+1022463,2002-10-27T14:00:00+00:00,2002-10-27,02/03,2002,IT1,Serie A,7. Matchday,749,Empoli,A,Piacenza FC,1408,2-1,1-2,regularly_terminated,,True,90,0,2,0,0,0,,,2,1,90,1,,senior
+1022471,2002-11-03T14:00:00+00:00,2002-11-03,02/03,2002,IT1,Serie A,8. Matchday,749,Empoli,H,SS Lazio,398,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+1022410,2002-11-06T19:30:00+00:00,2002-11-06,02/03,2002,IT1,Serie A,1. Matchday,749,Empoli,H,Inter Milan,46,3-4,3-4,regularly_terminated,,True,90,1,0,0,0,0,,,3,4,90,1,,senior
+1022480,2002-11-10T14:00:00+00:00,2002-11-10,02/03,2002,IT1,Serie A,9. Matchday,749,Empoli,A,Brescia Calcio,19,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1022485,2002-11-17T14:00:00+00:00,2002-11-17,02/03,2002,IT1,Serie A,10. Matchday,749,Empoli,H,Reggina Calcio,1386,4-2,4-2,regularly_terminated,,True,90,3,0,0,0,0,,,4,2,90,1,,senior
+1022499,2002-11-24T14:00:00+00:00,2002-11-24,02/03,2002,IT1,Serie A,11. Matchday,749,Empoli,A,Chievo Verona,862,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+1022546,2003-01-18T17:00:00+00:00,2003-01-18,02/03,2002,IT1,Serie A,17. Matchday,749,Empoli,A,AC Parma,130,0-2,2-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,1,,senior
+1022562,2003-01-26T14:00:00+00:00,2003-01-26,02/03,2002,IT1,Serie A,18. Matchday,749,Empoli,A,Inter Milan,46,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+1022571,2003-02-02T14:00:00+00:00,2003-02-02,02/03,2002,IT1,Serie A,19. Matchday,749,Empoli,H,Como Calcio,1047,0-0,0-0,regularly_terminated,,False,33,0,0,0,0,0,,,0,0,90,1,,senior
+1022574,2003-02-08T19:30:00+00:00,2003-02-08,02/03,2002,IT1,Serie A,20. Matchday,749,Empoli,A,Juventus FC,506,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+1022588,2003-02-16T14:00:00+00:00,2003-02-16,02/03,2002,IT1,Serie A,21. Matchday,749,Empoli,H,AC Perugia,839,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+1022596,2003-02-23T14:00:00+00:00,2003-02-23,02/03,2002,IT1,Serie A,22. Matchday,749,Empoli,A,Bologna FC 1909,1025,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+1022605,2003-03-02T14:00:00+00:00,2003-03-02,02/03,2002,IT1,Serie A,23. Matchday,749,Empoli,A,AS Roma,12,1-3,3-1,regularly_terminated,,True,19,1,0,0,0,0,,,1,0,90,1,,senior
+1022633,2003-03-23T14:00:00+00:00,2003-03-23,02/03,2002,IT1,Serie A,26. Matchday,749,Empoli,H,Brescia Calcio,19,0-0,0-0,regularly_terminated,,False,3,0,0,0,0,0,,,0,0,90,1,,senior
+1022639,2003-04-06T13:00:00+00:00,2003-04-06,02/03,2002,IT1,Serie A,27. Matchday,749,Empoli,A,Reggina Calcio,1386,0-1,1-0,regularly_terminated,,False,30,0,0,0,0,0,,,0,0,90,1,,senior
+1022652,2003-04-13T13:00:00+00:00,2003-04-13,02/03,2002,IT1,Serie A,28. Matchday,749,Empoli,H,Chievo Verona,862,2-1,2-1,regularly_terminated,,True,81,0,0,0,0,0,,,2,1,90,1,,senior
+1022659,2003-04-19T13:00:00+00:00,2003-04-19,02/03,2002,IT1,Serie A,29. Matchday,749,Empoli,A,AC Milan,5,1-0,0-1,regularly_terminated,,True,86,1,0,0,0,0,,,1,0,90,1,,senior
+1022670,2003-04-27T13:00:00+00:00,2003-04-27,02/03,2002,IT1,Serie A,30. Matchday,749,Empoli,H,Udinese Calcio,410,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+1022674,2003-05-03T13:00:00+00:00,2003-05-03,02/03,2002,IT1,Serie A,31. Matchday,749,Empoli,A,Modena FC,1385,1-1,1-1,regularly_terminated,,True,82,1,0,0,0,0,,,1,1,90,1,,senior
+1022688,2003-05-10T13:00:00+00:00,2003-05-10,02/03,2002,IT1,Serie A,32. Matchday,749,Empoli,H,Atalanta BC,800,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+1022695,2003-05-17T13:00:00+00:00,2003-05-17,02/03,2002,IT1,Serie A,33. Matchday,749,Empoli,A,Torino Calcio,416,1-1,1-1,regularly_terminated,,True,68,1,0,0,0,0,,,1,0,90,1,,senior
+1022706,2003-05-24T13:00:00+00:00,2003-05-24,02/03,2002,IT1,Serie A,34. Matchday,749,Empoli,H,AC Parma,130,0-2,0-2,regularly_terminated,,False,15,0,0,0,0,0,,,0,1,90,1,,senior
+505,2003-08-31T13:00:00+00:00,2003-08-31,03/04,2003,IT1,Serie A,1. Matchday,749,Empoli,A,Juventus FC,506,1-5,5-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,5,90,1,,senior
+711,2003-09-14T13:00:00+00:00,2003-09-14,03/04,2003,IT1,Serie A,2. Matchday,749,Empoli,H,Reggina Calcio,1386,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+908,2003-09-20T16:00:00+00:00,2003-09-20,03/04,2003,IT1,Serie A,3. Matchday,749,Empoli,A,AC Siena,1387,0-4,4-0,regularly_terminated,,True,64,0,0,0,0,0,,,0,3,90,1,,senior
+1117,2003-09-28T18:30:00+00:00,2003-09-28,03/04,2003,IT1,Serie A,4. Matchday,749,Empoli,H,SS Lazio,398,2-2,2-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,2,90,1,,senior
+2628804,2003-10-01T18:30:00+00:00,2003-10-01,03/04,2003,CIT,Italy Cup,First Round 1st leg,749,Empoli,A,AC Venezia 1907,607,0-2,2-0,regularly_terminated,,False,28,0,0,0,0,0,,,0,1,90,1,,senior
+1309,2003-10-05T13:00:00+00:00,2003-10-05,03/04,2003,IT1,Serie A,5. Matchday,749,Empoli,H,Modena FC,1385,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+1514,2003-10-19T13:00:00+00:00,2003-10-19,03/04,2003,IT1,Serie A,6. Matchday,749,Empoli,A,Udinese Calcio,410,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+1706,2003-10-25T18:30:00+00:00,2003-10-25,03/04,2003,IT1,Serie A,7. Matchday,749,Empoli,H,Chievo Verona,862,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2505131,2003-10-28T19:30:00+00:00,2003-10-28,03/04,2003,CIT,Italy Cup,First Round 2nd leg,749,Empoli,H,AC Venezia 1907,607,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+1911,2003-11-02T14:00:00+00:00,2003-11-02,03/04,2003,IT1,Serie A,8. Matchday,749,Empoli,A,US Lecce,1005,1-2,2-1,regularly_terminated,,True,66,0,0,0,0,0,,,1,2,90,1,,senior
+2105,2003-11-08T17:00:00+00:00,2003-11-08,03/04,2003,IT1,Serie A,9. Matchday,749,Empoli,A,UC Sampdoria,1038,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+2310,2003-11-23T14:00:00+00:00,2003-11-23,03/04,2003,IT1,Serie A,10. Matchday,749,Empoli,H,AC Parma,130,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+2509,2003-11-30T14:00:00+00:00,2003-11-30,03/04,2003,IT1,Serie A,11. Matchday,749,Empoli,A,AC Perugia,839,1-1,1-1,regularly_terminated,,True,64,0,1,0,0,0,,,1,1,90,1,,senior
+2702,2003-12-06T17:00:00+00:00,2003-12-06,03/04,2003,IT1,Serie A,12. Matchday,749,Empoli,H,AC Milan,5,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2907,2003-12-14T14:00:00+00:00,2003-12-14,03/04,2003,IT1,Serie A,13. Matchday,749,Empoli,A,Brescia Calcio,19,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+3102,2003-12-20T19:30:00+00:00,2003-12-20,03/04,2003,IT1,Serie A,14. Matchday,749,Empoli,H,AS Roma,12,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,2,90,1,,senior
+3300,2004-01-06T14:00:00+00:00,2004-01-06,03/04,2003,IT1,Serie A,15. Matchday,749,Empoli,A,Bologna FC 1909,1025,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+3501,2004-01-11T14:00:00+00:00,2004-01-11,03/04,2003,IT1,Serie A,16. Matchday,749,Empoli,H,Ancona Calcio,1388,2-0,2-0,regularly_terminated,,True,88,1,0,0,0,0,,,2,0,90,1,,senior
+3690,2004-01-18T14:00:00+00:00,2004-01-18,03/04,2003,IT1,Serie A,17. Matchday,749,Empoli,A,Inter Milan,46,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+3858,2004-01-25T19:30:00+00:00,2004-01-25,03/04,2003,IT1,Serie A,18. Matchday,749,Empoli,H,Juventus FC,506,3-3,3-3,regularly_terminated,,True,90,0,1,0,0,0,,,3,3,90,1,,senior
+4016,2004-01-31T17:00:00+00:00,2004-01-31,03/04,2003,IT1,Serie A,19. Matchday,749,Empoli,A,Reggina Calcio,1386,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+4226,2004-02-08T14:00:00+00:00,2004-02-08,03/04,2003,IT1,Serie A,20. Matchday,749,Empoli,H,AC Siena,1387,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+4392,2004-02-14T17:00:00+00:00,2004-02-14,03/04,2003,IT1,Serie A,21. Matchday,749,Empoli,A,SS Lazio,398,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+4583,2004-02-22T14:00:00+00:00,2004-02-22,03/04,2003,IT1,Serie A,22. Matchday,749,Empoli,A,Modena FC,1385,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+4766,2004-02-28T19:30:00+00:00,2004-02-28,03/04,2003,IT1,Serie A,23. Matchday,749,Empoli,H,Udinese Calcio,410,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 61, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,,senior
+4991,2004-03-07T14:00:00+00:00,2004-03-07,03/04,2003,IT1,Serie A,24. Matchday,749,Empoli,A,Chievo Verona,862,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+5174,2004-03-13T19:30:00+00:00,2004-03-13,03/04,2003,IT1,Serie A,25. Matchday,749,Empoli,H,US Lecce,1005,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+5395,2004-03-21T14:00:00+00:00,2004-03-21,03/04,2003,IT1,Serie A,26. Matchday,749,Empoli,H,UC Sampdoria,1038,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+5607,2004-03-28T13:00:00+00:00,2004-03-28,03/04,2003,IT1,Serie A,27. Matchday,749,Empoli,A,AC Parma,130,0-4,4-0,regularly_terminated,,True,90,0,0,0,1,0,,,0,4,90,1,,senior
+5829,2004-04-04T13:00:00+00:00,2004-04-04,03/04,2003,IT1,Serie A,28. Matchday,749,Empoli,H,AC Perugia,839,1-0,1-0,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,1,,senior
+6224,2004-04-18T13:00:00+00:00,2004-04-18,03/04,2003,IT1,Serie A,30. Matchday,749,Empoli,H,Brescia Calcio,19,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+6431,2004-04-25T13:00:00+00:00,2004-04-25,03/04,2003,IT1,Serie A,31. Matchday,749,Empoli,A,AS Roma,12,0-3,3-0,regularly_terminated,,True,59,0,0,0,0,0,,,0,1,90,1,,senior
+6643,2004-05-02T13:00:00+00:00,2004-05-02,03/04,2003,IT1,Serie A,32. Matchday,749,Empoli,H,Bologna FC 1909,1025,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+6845,2004-05-09T13:00:00+00:00,2004-05-09,03/04,2003,IT1,Serie A,33. Matchday,749,Empoli,A,Ancona Calcio,1388,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+7056,2004-05-16T13:00:00+00:00,2004-05-16,03/04,2003,IT1,Serie A,34. Matchday,749,Empoli,H,Inter Milan,46,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,,senior
+2498866,2004-08-14T18:30:00+00:00,2004-08-14,04/05,2004,CIT,Italy Cup,Group 1,749,Empoli,H,Genoa CFC,252,0-2,0-2,regularly_terminated,,True,72,0,0,0,0,0,,,0,2,90,1,,senior
+27534,2004-09-12T13:00:00+00:00,2004-09-12,04/05,2004,IT1,Serie A,1. Matchday,410,Udinese,A,Reggina Calcio,1386,0-0,0-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,,senior
+27527,2004-09-16T18:00:00+00:00,2004-09-16,04/05,2004,UEFA,UEFA-Cup (- 2009),First Round 1st leg,410,Udinese,A,Panionios FC,169,1-3,3-1,regularly_terminated,,False,34,0,0,0,0,0,,,0,1,90,1,,senior
+27547,2004-09-19T18:30:00+00:00,2004-09-19,04/05,2004,IT1,Serie A,2. Matchday,410,Udinese,H,Parma FC,130,4-0,4-0,regularly_terminated,,True,62,1,0,0,0,0,,,1,0,90,1,,senior
+27551,2004-09-22T18:30:00+00:00,2004-09-22,04/05,2004,IT1,Serie A,3. Matchday,410,Udinese,A,Chievo Verona,862,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+27560,2004-09-26T13:00:00+00:00,2004-09-26,04/05,2004,IT1,Serie A,4. Matchday,410,Udinese,H,Brescia Calcio,19,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+27928,2004-09-30T19:00:00+00:00,2004-09-30,04/05,2004,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,410,Udinese,H,Panionios FC,169,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+27575,2004-10-03T13:00:00+00:00,2004-10-03,04/05,2004,IT1,Serie A,5. Matchday,410,Udinese,H,Juventus FC,506,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+27585,2004-10-17T13:00:00+00:00,2004-10-17,04/05,2004,IT1,Serie A,6. Matchday,410,Udinese,A,Inter Milan,46,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,,senior
+27590,2004-10-24T13:00:00+00:00,2004-10-24,04/05,2004,IT1,Serie A,7. Matchday,410,Udinese,H,ACF Fiorentina,430,2-2,2-2,regularly_terminated,,False,28,0,0,0,0,0,,,0,1,90,1,,senior
+27607,2004-10-27T18:30:00+00:00,2004-10-27,04/05,2004,IT1,Serie A,8. Matchday,410,Udinese,A,Bologna FC 1909,1025,1-0,0-1,regularly_terminated,,False,15,0,0,0,0,0,,,0,0,90,1,,senior
+27610,2004-10-31T19:30:00+00:00,2004-10-31,04/05,2004,IT1,Serie A,9. Matchday,410,Udinese,H,US Palermo,458,1-0,1-0,regularly_terminated,,False,33,0,0,0,0,0,,,1,0,90,1,,senior
+27626,2004-11-07T14:00:00+00:00,2004-11-07,04/05,2004,IT1,Serie A,10. Matchday,410,Udinese,A,US Lecce,1005,4-3,3-4,regularly_terminated,,False,31,1,0,0,0,0,,,3,1,90,1,,senior
+27636,2004-11-10T19:30:00+00:00,2004-11-10,04/05,2004,IT1,Serie A,11. Matchday,410,Udinese,A,AS Roma,12,3-0,0-3,regularly_terminated,,False,15,0,0,0,0,0,,,1,0,90,1,,senior
+27640,2004-11-14T14:00:00+00:00,2004-11-14,04/05,2004,IT1,Serie A,12. Matchday,410,Udinese,H,FC Messina Peloro,1104,1-1,1-1,regularly_terminated,,True,85,0,0,0,0,0,,,1,1,90,1,,senior
+2427409,2004-11-20T14:00:00+00:00,2004-11-20,04/05,2004,CIT,Italy Cup,Last 16 1st Leg,410,Udinese,A,US Lecce,1005,5-4,4-5,regularly_terminated,,True,90,2,1,0,0,0,,,5,4,90,1,,senior
+27651,2004-11-27T17:00:00+00:00,2004-11-27,04/05,2004,IT1,Serie A,13. Matchday,410,Udinese,A,AS Livorno,1210,2-1,1-2,regularly_terminated,,True,61,0,0,0,0,0,,,2,0,90,1,,senior
+27660,2004-12-05T14:00:00+00:00,2004-12-05,04/05,2004,IT1,Serie A,14. Matchday,410,Udinese,H,AC Siena,1387,1-0,1-0,regularly_terminated,,True,50,1,0,0,0,0,,,1,0,90,1,,senior
+27677,2004-12-11T17:00:00+00:00,2004-12-11,04/05,2004,IT1,Serie A,15. Matchday,410,Udinese,A,Atalanta BC,800,1-0,0-1,regularly_terminated,,True,55,0,0,0,0,0,,,1,0,90,1,,senior
+27689,2004-12-19T14:00:00+00:00,2004-12-19,04/05,2004,IT1,Serie A,16. Matchday,410,Udinese,H,SS Lazio,398,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,3,0,90,1,,senior
+27690,2005-01-06T14:00:00+00:00,2005-01-06,04/05,2004,IT1,Serie A,17. Matchday,410,Udinese,A,UC Sampdoria,1038,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+27700,2005-01-09T14:00:00+00:00,2005-01-09,04/05,2004,IT1,Serie A,18. Matchday,410,Udinese,H,Cagliari Calcio,1390,2-0,2-0,regularly_terminated,,True,89,1,0,0,0,0,,,2,0,90,1,,senior
+2427417,2005-01-13T14:00:00+00:00,2005-01-13,04/05,2004,CIT,Italy Cup,Last 16 2nd Leg,410,Udinese,H,US Lecce,1005,3-4,3-4,regularly_terminated,,False,29,1,0,0,0,0,,,2,2,90,1,,senior
+27711,2005-01-16T14:00:00+00:00,2005-01-16,04/05,2004,IT1,Serie A,19. Matchday,410,Udinese,A,AC Milan,5,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+27722,2005-01-23T14:00:00+00:00,2005-01-23,04/05,2004,IT1,Serie A,20. Matchday,410,Udinese,H,Reggina Calcio,1386,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+2427422,2005-01-26T20:00:00+00:00,2005-01-26,04/05,2004,CIT,Italy Cup,Quarter-Finals 1st Leg,410,Udinese,A,AC Milan,5,2-3,3-2,regularly_terminated,,False,16,0,0,0,0,0,,,0,1,90,1,,senior
+27730,2005-01-29T19:30:00+00:00,2005-01-29,04/05,2004,IT1,Serie A,21. Matchday,410,Udinese,A,Parma FC,130,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+27743,2005-02-02T19:30:00+00:00,2005-02-02,04/05,2004,IT1,Serie A,22. Matchday,410,Udinese,H,Chievo Verona,862,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,3,0,90,1,,senior
+27751,2005-02-06T14:00:00+00:00,2005-02-06,04/05,2004,IT1,Serie A,23. Matchday,410,Udinese,A,Brescia Calcio,19,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+27760,2005-02-13T14:00:00+00:00,2005-02-13,04/05,2004,IT1,Serie A,24. Matchday,410,Udinese,A,Juventus FC,506,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+27779,2005-02-19T19:30:00+00:00,2005-02-19,04/05,2004,IT1,Serie A,25. Matchday,410,Udinese,H,Inter Milan,46,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+27780,2005-02-26T19:30:00+00:00,2005-02-26,04/05,2004,IT1,Serie A,26. Matchday,410,Udinese,A,ACF Fiorentina,430,2-2,2-2,regularly_terminated,,True,82,1,0,0,0,0,,,2,2,90,1,,senior
+27797,2005-03-06T14:00:00+00:00,2005-03-06,04/05,2004,IT1,Serie A,27. Matchday,410,Udinese,H,Bologna FC 1909,1025,0-1,0-1,regularly_terminated,,True,72,0,0,0,0,0,,,0,1,90,1,,senior
+2427426,2005-03-16T20:00:00+00:00,2005-03-16,04/05,2004,CIT,Italy Cup,Quarter-Finals 2nd Leg,410,Udinese,H,AC Milan,5,4-1,4-1,regularly_terminated,,True,60,0,0,0,0,0,,,1,0,90,1,,senior
+27811,2005-03-20T14:00:00+00:00,2005-03-20,04/05,2004,IT1,Serie A,29. Matchday,410,Udinese,H,US Lecce,1005,2-1,2-1,regularly_terminated,,False,23,0,1,0,0,0,,,1,0,90,1,,senior
+27822,2005-04-10T13:00:00+00:00,2005-04-10,04/05,2004,IT1,Serie A,30. Matchday,410,Udinese,H,AS Roma,12,3-3,3-3,regularly_terminated,,True,82,1,0,0,0,0,,,3,3,90,1,,senior
+27836,2005-04-16T16:00:00+00:00,2005-04-16,04/05,2004,IT1,Serie A,31. Matchday,410,Udinese,A,FC Messina Peloro,1104,0-1,1-0,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,1,,senior
+27880,2005-05-15T13:00:00+00:00,2005-05-15,04/05,2004,IT1,Serie A,36. Matchday,410,Udinese,H,UC Sampdoria,1038,1-1,1-1,regularly_terminated,,False,10,0,0,0,0,0,,,0,0,90,1,,senior
+2427430,2005-05-19T19:00:00+00:00,2005-05-19,04/05,2004,CIT,Italy Cup,Semi-Finals 2nd Leg,410,Udinese,H,AS Roma,12,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+27891,2005-05-22T13:00:00+00:00,2005-05-22,04/05,2004,IT1,Serie A,37. Matchday,410,Udinese,A,Cagliari Calcio,1390,1-1,1-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,1,,senior
+27901,2005-05-29T13:00:00+00:00,2005-05-29,04/05,2004,IT1,Serie A,38. Matchday,410,Udinese,H,AC Milan,5,1-1,1-1,regularly_terminated,,False,5,0,0,0,0,0,,,0,1,90,1,,senior
+43284,2005-08-10T20:15:00+00:00,2005-08-10,05/06,2005,CLQ,UEFA Champions League Qualifying,3rd round 1st leg,410,Udinese,A,Sporting CP,336,1-0,0-1,regularly_terminated,,True,79,0,0,0,0,0,"{'minute': 59, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+43289,2005-08-23T18:45:00+00:00,2005-08-23,05/06,2005,CLQ,UEFA Champions League Qualifying,3rd round 2nd leg,410,Udinese,H,Sporting CP,336,3-2,3-2,regularly_terminated,,True,81,0,0,0,0,0,,,2,1,90,1,,senior
+35507,2005-08-28T13:00:00+00:00,2005-08-28,05/06,2005,IT1,Serie A,1. Matchday,410,Udinese,H,FC Empoli,749,1-0,1-0,regularly_terminated,,True,66,0,0,0,0,0,,,1,0,90,1,,senior
+37208,2005-09-11T13:00:00+00:00,2005-09-11,05/06,2005,IT1,Serie A,2. Matchday,410,Udinese,A,AS Roma,12,1-0,0-1,regularly_terminated,,True,85,0,1,0,0,0,,,1,0,90,1,,senior
+35580,2005-09-14T18:45:00+00:00,2005-09-14,05/06,2005,CL,UEFA Champions League,Group C,410,Udinese,H,Panathinaikos,265,3-0,3-0,regularly_terminated,,True,79,0,1,0,0,0,,,3,0,90,1,,senior
+40922,2005-09-18T13:00:00+00:00,2005-09-18,05/06,2005,IT1,Serie A,3. Matchday,410,Udinese,A,ACF Fiorentina,430,2-4,4-2,regularly_terminated,,True,52,0,1,0,0,0,,,1,2,90,1,,senior
+40933,2005-09-21T18:30:00+00:00,2005-09-21,05/06,2005,IT1,Serie A,4. Matchday,410,Udinese,H,Juventus FC,506,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+35611,2005-09-27T18:45:00+00:00,2005-09-27,05/06,2005,CL,UEFA Champions League,Group C,410,Udinese,A,FC Barcelona,131,1-4,4-1,regularly_terminated,,True,51,0,0,0,0,0,,,1,3,90,1,,senior
+40953,2005-10-01T18:30:00+00:00,2005-10-01,05/06,2005,IT1,Serie A,6. Matchday,410,Udinese,H,SS Lazio,398,3-0,3-0,regularly_terminated,,False,18,1,0,0,0,0,,,2,0,90,1,,senior
+35614,2005-10-18T18:45:00+00:00,2005-10-18,05/06,2005,CL,UEFA Champions League,Group C,410,Udinese,H,SV Werder Bremen,86,1-1,1-1,regularly_terminated,,False,14,1,0,0,0,0,,,1,0,90,1,,senior
+40973,2005-10-23T13:00:00+00:00,2005-10-23,05/06,2005,IT1,Serie A,8. Matchday,410,Udinese,H,Inter Milan,46,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+40974,2005-10-26T18:30:00+00:00,2005-10-26,05/06,2005,IT1,Serie A,9. Matchday,410,Udinese,A,Ascoli Calcio 1898,408,1-1,1-1,regularly_terminated,,False,22,0,0,0,0,0,,,1,0,90,1,,senior
+40993,2005-10-30T19:30:00+00:00,2005-10-30,05/06,2005,IT1,Serie A,10. Matchday,410,Udinese,H,US Palermo,458,0-0,0-0,regularly_terminated,,True,72,0,0,0,0,0,,,0,0,90,1,,senior
+35616,2005-11-02T19:45:00+00:00,2005-11-02,05/06,2005,CL,UEFA Champions League,Group C,410,Udinese,A,SV Werder Bremen,86,3-4,4-3,regularly_terminated,,False,60,2,1,0,0,0,,,3,2,90,1,,senior
+41000,2005-11-06T14:00:00+00:00,2005-11-06,05/06,2005,IT1,Serie A,11. Matchday,410,Udinese,A,AC Milan,5,1-5,5-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,5,90,1,,senior
+41013,2005-11-19T17:00:00+00:00,2005-11-19,05/06,2005,IT1,Serie A,12. Matchday,410,Udinese,H,FC Messina Peloro,1104,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+35618,2005-11-22T19:45:00+00:00,2005-11-22,05/06,2005,CL,UEFA Champions League,Group C,410,Udinese,A,Panathinaikos,265,2-1,1-2,regularly_terminated,,True,62,0,0,0,0,0,,,0,1,90,1,,senior
+41033,2005-12-04T14:00:00+00:00,2005-12-04,05/06,2005,IT1,Serie A,14. Matchday,410,Udinese,H,AS Livorno,1210,0-2,0-2,regularly_terminated,,False,30,0,0,0,0,0,,,0,1,90,1,,senior
+35620,2005-12-07T19:45:00+00:00,2005-12-07,05/06,2005,CL,UEFA Champions League,Group C,410,Udinese,H,FC Barcelona,131,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+49376,2005-12-11T14:00:00+00:00,2005-12-11,05/06,2005,IT1,Serie A,15. Matchday,410,Udinese,H,US Lecce,1005,1-2,1-2,regularly_terminated,,False,38,1,0,0,0,0,,,1,1,90,1,,senior
+49364,2005-12-18T14:00:00+00:00,2005-12-18,05/06,2005,IT1,Serie A,16. Matchday,410,Udinese,A,Chievo Verona,862,0-2,2-0,regularly_terminated,,True,68,0,0,0,0,0,,,0,2,90,1,,senior
+41063,2005-12-21T19:30:00+00:00,2005-12-21,05/06,2005,IT1,Serie A,17. Matchday,410,Udinese,H,UC Sampdoria,1038,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+41064,2006-01-08T14:00:00+00:00,2006-01-08,05/06,2005,IT1,Serie A,18. Matchday,410,Udinese,A,Cagliari Calcio,1390,1-2,2-1,regularly_terminated,,True,78,0,0,0,0,0,,,1,1,90,1,,senior
+2427386,2006-01-11T16:30:00+00:00,2006-01-11,05/06,2005,CIT,Italy Cup,Last 16 2nd Leg,410,Udinese,H,Atalanta BC,800,3-1,3-1,regularly_terminated,,True,90,1,1,1,0,0,,,3,1,90,1,,senior
+41083,2006-01-15T14:00:00+00:00,2006-01-15,05/06,2005,IT1,Serie A,19. Matchday,410,Udinese,H,Treviso FBC 1993,2251,2-2,2-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,2,90,1,,senior
+41086,2006-01-18T19:30:00+00:00,2006-01-18,05/06,2005,IT1,Serie A,20. Matchday,410,Udinese,A,FC Empoli,749,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+41103,2006-01-22T14:00:00+00:00,2006-01-22,05/06,2005,IT1,Serie A,21. Matchday,410,Udinese,H,AS Roma,12,1-4,1-4,regularly_terminated,,True,90,1,0,0,0,0,,,1,4,90,1,,senior
+2427392,2006-01-25T17:00:00+00:00,2006-01-25,05/06,2005,CIT,Italy Cup,Quarter-Finals 1st Leg,410,Udinese,H,UC Sampdoria,1038,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+41113,2006-01-29T14:00:00+00:00,2006-01-29,05/06,2005,IT1,Serie A,22. Matchday,410,Udinese,H,ACF Fiorentina,430,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2427396,2006-02-01T16:30:00+00:00,2006-02-01,05/06,2005,CIT,Italy Cup,Quarter-Finals 2nd Leg,410,Udinese,A,UC Sampdoria,1038,2-2,2-2,regularly_terminated,,True,60,1,1,0,0,0,,,2,0,90,1,,senior
+41117,2006-02-05T14:00:00+00:00,2006-02-05,05/06,2005,IT1,Serie A,23. Matchday,410,Udinese,A,Juventus FC,506,0-1,1-0,regularly_terminated,,True,47,0,0,0,0,0,,,0,0,90,1,,senior
+41133,2006-02-08T19:30:00+00:00,2006-02-08,05/06,2005,IT1,Serie A,24. Matchday,410,Udinese,H,Reggina Calcio,1386,1-2,1-2,regularly_terminated,,True,68,0,0,0,0,0,,,1,2,90,1,,senior
+41137,2006-02-11T19:30:00+00:00,2006-02-11,05/06,2005,IT1,Serie A,25. Matchday,410,Udinese,A,SS Lazio,398,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+49868,2006-02-15T19:45:00+00:00,2006-02-15,05/06,2005,UEFA,UEFA-Cup (- 2009),intermediate stage 1st leg,410,Udinese,H,RC Lens,826,3-0,3-0,regularly_terminated,,True,55,1,0,0,0,0,,,1,0,90,1,,senior
+41153,2006-02-19T14:00:00+00:00,2006-02-19,05/06,2005,IT1,Serie A,26. Matchday,410,Udinese,H,AC Siena,1387,1-2,1-2,regularly_terminated,,True,81,0,0,0,0,0,,,1,2,90,1,,senior
+41157,2006-02-26T14:00:00+00:00,2006-02-26,05/06,2005,IT1,Serie A,27. Matchday,410,Udinese,A,Inter Milan,46,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,,senior
+41173,2006-03-05T14:00:00+00:00,2006-03-05,05/06,2005,IT1,Serie A,28. Matchday,410,Udinese,H,Ascoli Calcio 1898,408,1-1,1-1,regularly_terminated,,False,14,1,0,0,0,0,,,1,1,90,1,,senior
+52453,2006-03-09T19:45:00+00:00,2006-03-09,05/06,2005,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,410,Udinese,H,Levski Sofia,156,0-0,0-0,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,1,,senior
+41181,2006-03-12T14:00:00+00:00,2006-03-12,05/06,2005,IT1,Serie A,29. Matchday,410,Udinese,A,US Palermo,458,0-2,2-0,regularly_terminated,,False,30,0,0,0,0,0,,,0,1,90,1,,senior
+41193,2006-03-19T14:00:00+00:00,2006-03-19,05/06,2005,IT1,Serie A,30. Matchday,410,Udinese,H,AC Milan,5,0-4,0-4,regularly_terminated,,True,78,0,0,0,0,0,,,0,4,90,1,,senior
+41199,2006-03-26T13:00:00+00:00,2006-03-26,05/06,2005,IT1,Serie A,31. Matchday,410,Udinese,A,FC Messina Peloro,1104,1-1,1-1,regularly_terminated,,True,76,0,0,0,0,0,,,1,1,90,1,,senior
+41213,2006-04-02T13:00:00+00:00,2006-04-02,05/06,2005,IT1,Serie A,32. Matchday,410,Udinese,H,Parma FC,130,2-0,2-0,regularly_terminated,,True,90,1,1,0,0,0,"{'minute': 77, 'minuteOvertime': 0, 'actionId': 302}",,2,0,90,1,,senior
+41218,2006-04-08T16:00:00+00:00,2006-04-08,05/06,2005,IT1,Serie A,33. Matchday,410,Udinese,A,AS Livorno,1210,2-0,0-2,regularly_terminated,,True,67,0,1,0,0,0,,,2,0,90,1,,senior
+41228,2006-04-15T13:00:00+00:00,2006-04-15,05/06,2005,IT1,Serie A,34. Matchday,410,Udinese,A,US Lecce,1005,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+41243,2006-04-22T13:00:00+00:00,2006-04-22,05/06,2005,IT1,Serie A,35. Matchday,410,Udinese,H,Chievo Verona,862,1-1,1-1,regularly_terminated,,True,87,1,0,0,0,0,,,1,0,90,1,,senior
+41251,2006-04-30T13:00:00+00:00,2006-04-30,05/06,2005,IT1,Serie A,36. Matchday,410,Udinese,A,UC Sampdoria,1038,1-1,1-1,regularly_terminated,,True,74,1,0,0,0,0,,,1,1,90,1,,senior
+41263,2006-05-07T13:00:00+00:00,2006-05-07,05/06,2005,IT1,Serie A,37. Matchday,410,Udinese,H,Cagliari Calcio,1390,2-0,2-0,regularly_terminated,,True,77,0,2,0,0,0,,,2,0,90,1,,senior
+41273,2006-05-14T13:00:00+00:00,2006-05-14,05/06,2005,IT1,Serie A,38. Matchday,410,Udinese,A,Treviso FBC 1993,2251,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+2495933,2006-08-19T15:00:00+00:00,2006-08-19,06/07,2006,CIT,Italy Cup,First Round,410,Udinese,A,AS Melfi,10670,4-0,0-4,regularly_terminated,,True,90,2,0,0,0,0,,,4,0,90,1,,senior
+2495795,2006-08-23T18:30:00+00:00,2006-08-23,06/07,2006,CIT,Italy Cup,Second Round,410,Udinese,A,UC AlbinoLeffe,4541,2-1,1-2,extra_time,AET,True,32,0,0,0,0,0,,,0,0,120,1,,senior
+65190,2006-09-17T13:00:00+00:00,2006-09-17,06/07,2006,IT1,Serie A,2. Matchday,410,Udinese,H,Torino FC,416,2-0,2-0,regularly_terminated,,True,80,1,1,0,0,0,,,2,0,90,1,,senior
+65193,2006-09-20T18:30:00+00:00,2006-09-20,06/07,2006,IT1,Serie A,3. Matchday,410,Udinese,A,UC Sampdoria,1038,3-3,3-3,regularly_terminated,,True,90,1,2,0,0,0,,,3,3,90,1,,senior
+65210,2006-09-24T18:30:00+00:00,2006-09-24,06/07,2006,IT1,Serie A,4. Matchday,410,Udinese,H,ACF Fiorentina,430,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+65219,2006-10-01T13:00:00+00:00,2006-10-01,06/07,2006,IT1,Serie A,5. Matchday,410,Udinese,H,Ascoli Calcio 1898,408,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 8, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,1,,senior
+65226,2006-10-15T13:00:00+00:00,2006-10-15,06/07,2006,IT1,Serie A,6. Matchday,410,Udinese,A,Parma FC,130,3-0,0-3,regularly_terminated,,True,90,0,1,0,0,0,,,3,0,90,1,,senior
+65240,2006-10-22T13:00:00+00:00,2006-10-22,06/07,2006,IT1,Serie A,7. Matchday,410,Udinese,H,Inter Milan,46,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+65243,2006-10-25T18:30:00+00:00,2006-10-25,06/07,2006,IT1,Serie A,8. Matchday,410,Udinese,A,FC Empoli,749,1-1,1-1,regularly_terminated,,True,63,0,0,0,0,0,,,1,1,90,1,,senior
+65260,2006-10-28T16:00:00+00:00,2006-10-28,06/07,2006,IT1,Serie A,9. Matchday,410,Udinese,H,AS Roma,12,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+65265,2006-11-05T14:00:00+00:00,2006-11-05,06/07,2006,IT1,Serie A,10. Matchday,410,Udinese,A,AS Livorno,1210,0-1,1-0,regularly_terminated,,True,69,0,0,0,0,0,"{'minute': 20, 'minuteOvertime': 0, 'actionId': 300}","{'minute': 69, 'minuteOvertime': 0, 'actionId': 309}",0,0,90,1,,senior
+65293,2006-11-25T17:00:00+00:00,2006-11-25,06/07,2006,IT1,Serie A,13. Matchday,410,Udinese,A,Chievo Verona,862,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+65310,2006-12-03T14:00:00+00:00,2006-12-03,06/07,2006,IT1,Serie A,14. Matchday,410,Udinese,H,Reggina Calcio,1386,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+65313,2006-12-10T14:00:00+00:00,2006-12-10,06/07,2006,IT1,Serie A,15. Matchday,410,Udinese,A,Calcio Catania,1627,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+65330,2006-12-16T19:30:00+00:00,2006-12-16,06/07,2006,IT1,Serie A,16. Matchday,410,Udinese,H,Cagliari Calcio,1390,3-1,3-1,regularly_terminated,,True,80,0,1,0,0,0,,,3,0,90,1,,senior
+65331,2006-12-20T19:30:00+00:00,2006-12-20,06/07,2006,IT1,Serie A,17. Matchday,410,Udinese,A,Atalanta BC,800,2-1,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+65350,2006-12-23T14:00:00+00:00,2006-12-23,06/07,2006,IT1,Serie A,18. Matchday,410,Udinese,H,AC Milan,5,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+65358,2007-01-14T14:00:00+00:00,2007-01-14,06/07,2006,IT1,Serie A,19. Matchday,410,Udinese,A,US Palermo,458,0-2,2-0,regularly_terminated,,True,73,0,0,0,0,0,,,0,1,90,1,,senior
+65370,2007-01-21T14:00:00+00:00,2007-01-21,06/07,2006,IT1,Serie A,20. Matchday,410,Udinese,H,FC Messina Peloro,1104,1-0,1-0,regularly_terminated,,True,89,0,0,0,0,0,,,1,0,90,1,,senior
+65380,2007-01-27T17:00:00+00:00,2007-01-27,06/07,2006,IT1,Serie A,21. Matchday,410,Udinese,A,Torino FC,416,3-2,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,2,90,1,,senior
+65420,2007-02-25T15:00:00+00:00,2007-02-25,06/07,2006,IT1,Serie A,25. Matchday,410,Udinese,H,Parma FC,130,3-3,3-3,regularly_terminated,,True,90,2,0,1,0,0,,,3,3,90,1,,senior
+65430,2007-02-28T19:30:00+00:00,2007-02-28,06/07,2006,IT1,Serie A,26. Matchday,410,Udinese,A,Inter Milan,46,1-1,1-1,regularly_terminated,,True,71,0,0,0,0,0,,,1,1,90,1,,senior
+65440,2007-03-04T14:00:00+00:00,2007-03-04,06/07,2006,IT1,Serie A,27. Matchday,410,Udinese,H,FC Empoli,749,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+65447,2007-03-11T19:30:00+00:00,2007-03-11,06/07,2006,IT1,Serie A,28. Matchday,410,Udinese,A,AS Roma,12,1-3,3-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,3,90,1,,senior
+65460,2007-03-18T15:00:00+00:00,2007-03-18,06/07,2006,IT1,Serie A,29. Matchday,410,Udinese,H,AS Livorno,1210,4-0,4-0,regularly_terminated,,True,79,2,0,0,0,0,,,3,0,90,1,,senior
+65470,2007-04-01T18:30:00+00:00,2007-04-01,06/07,2006,IT1,Serie A,30. Matchday,410,Udinese,H,SS Lazio,398,2-4,2-4,regularly_terminated,,True,90,1,0,1,0,0,"{'minute': 19, 'minuteOvertime': 0, 'actionId': 300}",,2,4,90,1,,senior
+65480,2007-04-07T13:00:00+00:00,2007-04-07,06/07,2006,IT1,Serie A,31. Matchday,410,Udinese,A,AC Siena,1387,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+65490,2007-04-14T18:30:00+00:00,2007-04-14,06/07,2006,IT1,Serie A,32. Matchday,410,Udinese,H,Chievo Verona,862,2-1,2-1,regularly_terminated,,True,77,1,0,0,0,0,,,2,1,90,1,,senior
+65390,2007-04-18T15:30:00+00:00,2007-04-18,06/07,2006,IT1,Serie A,22. Matchday,410,Udinese,H,UC Sampdoria,1038,1-0,1-0,regularly_terminated,,True,64,0,0,0,0,0,,,1,0,90,1,,senior
+65498,2007-04-22T13:00:00+00:00,2007-04-22,06/07,2006,IT1,Serie A,33. Matchday,410,Udinese,A,Reggina Calcio,1386,1-1,1-1,regularly_terminated,,True,64,0,0,0,0,0,,,1,0,90,1,,senior
+65510,2007-04-29T13:00:00+00:00,2007-04-29,06/07,2006,IT1,Serie A,34. Matchday,410,Udinese,H,Calcio Catania,1627,0-1,0-1,regularly_terminated,,True,54,0,0,0,0,0,"{'minute': 54, 'minuteOvertime': 0, 'actionId': 302}","{'minute': 54, 'minuteOvertime': 0, 'actionId': 302}",0,1,90,1,,senior
+65537,2007-05-19T16:00:00+00:00,2007-05-19,06/07,2006,IT1,Serie A,37. Matchday,410,Udinese,A,AC Milan,5,3-2,2-3,regularly_terminated,,True,81,1,1,0,0,0,,,3,2,90,1,,senior
+65550,2007-05-27T13:00:00+00:00,2007-05-27,06/07,2006,IT1,Serie A,38. Matchday,410,Udinese,H,US Palermo,458,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+927191,2007-08-29T18:30:00+00:00,2007-08-29,07/08,2007,CIT,Italy Cup,Third Round,410,Udinese,H,AS Bari,332,3-0,3-0,regularly_terminated,,True,73,1,0,1,0,0,,,2,0,90,1,,senior
+82692,2007-09-02T13:00:00+00:00,2007-09-02,07/08,2007,IT1,Serie A,2. Matchday,410,Udinese,H,SSC Napoli,6195,0-5,0-5,regularly_terminated,,False,34,0,0,0,0,0,,,0,3,90,1,,senior
+83653,2007-09-16T13:00:00+00:00,2007-09-16,07/08,2007,IT1,Serie A,3. Matchday,410,Udinese,A,Juventus FC,506,1-0,0-1,regularly_terminated,,True,85,1,0,0,0,0,,,1,0,90,1,,senior
+83669,2007-09-22T16:00:00+00:00,2007-09-22,07/08,2007,IT1,Serie A,4. Matchday,410,Udinese,H,Reggina Calcio,1386,2-0,2-0,regularly_terminated,,True,84,2,0,0,0,0,,,2,0,90,1,,senior
+83956,2007-09-26T18:30:00+00:00,2007-09-26,07/08,2007,IT1,Serie A,5. Matchday,410,Udinese,A,Genoa CFC,252,2-3,3-2,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 60, 'minuteOvertime': 0, 'actionId': 300}",,2,3,90,1,,senior
+83959,2007-09-30T13:00:00+00:00,2007-09-30,07/08,2007,IT1,Serie A,6. Matchday,410,Udinese,H,Parma FC,130,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+83988,2007-10-21T13:00:00+00:00,2007-10-21,07/08,2007,IT1,Serie A,8. Matchday,410,Udinese,H,US Palermo,458,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+83992,2007-10-28T14:00:00+00:00,2007-10-28,07/08,2007,IT1,Serie A,9. Matchday,410,Udinese,A,SS Lazio,398,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+84007,2007-10-31T19:30:00+00:00,2007-10-31,07/08,2007,IT1,Serie A,10. Matchday,410,Udinese,H,Torino FC,416,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+84014,2007-11-04T14:00:00+00:00,2007-11-04,07/08,2007,IT1,Serie A,11. Matchday,410,Udinese,A,AS Livorno,1210,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+84020,2007-11-11T14:10:00+00:00,2007-11-11,07/08,2007,IT1,Serie A,12. Matchday,410,Udinese,A,ACF Fiorentina,430,2-1,1-2,regularly_terminated,,True,87,1,0,0,0,0,,,2,1,90,1,,senior
+84038,2007-11-25T14:00:00+00:00,2007-11-25,07/08,2007,IT1,Serie A,13. Matchday,410,Udinese,H,AC Siena,1387,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 6, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,,senior
+84044,2007-12-02T14:00:00+00:00,2007-12-02,07/08,2007,IT1,Serie A,14. Matchday,410,Udinese,A,AS Roma,12,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+84058,2007-12-09T14:00:00+00:00,2007-12-09,07/08,2007,IT1,Serie A,15. Matchday,410,Udinese,H,UC Sampdoria,1038,3-2,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,,senior
+84061,2007-12-15T17:00:00+00:00,2007-12-15,07/08,2007,IT1,Serie A,16. Matchday,410,Udinese,A,Calcio Catania,1627,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+84077,2007-12-23T14:00:00+00:00,2007-12-23,07/08,2007,IT1,Serie A,17. Matchday,410,Udinese,H,FC Empoli,749,2-2,2-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,2,90,1,,senior
+84080,2008-01-13T14:00:00+00:00,2008-01-13,07/08,2007,IT1,Serie A,18. Matchday,410,Udinese,A,Cagliari Calcio,1390,1-0,0-1,regularly_terminated,,True,84,0,1,0,0,0,,,1,0,90,1,,senior
+84098,2008-01-20T14:00:00+00:00,2008-01-20,07/08,2007,IT1,Serie A,19. Matchday,410,Udinese,H,AC Milan,5,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+84108,2008-01-27T14:00:00+00:00,2008-01-27,07/08,2007,IT1,Serie A,20. Matchday,410,Udinese,H,Inter Milan,46,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+84114,2008-02-02T19:30:00+00:00,2008-02-02,07/08,2007,IT1,Serie A,21. Matchday,410,Udinese,A,SSC Napoli,6195,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,,senior
+84128,2008-02-10T14:00:00+00:00,2008-02-10,07/08,2007,IT1,Serie A,22. Matchday,410,Udinese,H,Juventus FC,506,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+84137,2008-02-17T14:00:00+00:00,2008-02-17,07/08,2007,IT1,Serie A,23. Matchday,410,Udinese,A,Reggina Calcio,1386,3-1,1-3,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,1,,senior
+84148,2008-02-24T14:00:00+00:00,2008-02-24,07/08,2007,IT1,Serie A,24. Matchday,410,Udinese,H,Genoa CFC,252,3-5,3-5,regularly_terminated,,True,90,2,0,2,0,0,,,3,5,90,1,,senior
+84157,2008-02-27T19:30:00+00:00,2008-02-27,07/08,2007,IT1,Serie A,25. Matchday,410,Udinese,A,Parma FC,130,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+84168,2008-03-02T14:00:00+00:00,2008-03-02,07/08,2007,IT1,Serie A,26. Matchday,410,Udinese,H,Atalanta BC,800,2-0,2-0,regularly_terminated,,True,74,1,0,0,0,0,,,2,0,90,1,,senior
+84175,2008-03-08T19:30:00+00:00,2008-03-08,07/08,2007,IT1,Serie A,27. Matchday,410,Udinese,A,US Palermo,458,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+84188,2008-03-15T17:00:00+00:00,2008-03-15,07/08,2007,IT1,Serie A,28. Matchday,410,Udinese,H,SS Lazio,398,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 300}",,2,2,90,1,,senior
+84198,2008-03-19T19:30:00+00:00,2008-03-19,07/08,2007,IT1,Serie A,29. Matchday,410,Udinese,A,Torino FC,416,1-0,0-1,regularly_terminated,,True,74,0,0,0,0,0,,,1,0,90,1,,senior
+84208,2008-03-22T14:00:00+00:00,2008-03-22,07/08,2007,IT1,Serie A,30. Matchday,410,Udinese,H,AS Livorno,1210,2-0,2-0,regularly_terminated,,True,85,1,0,0,0,0,,,2,0,90,1,,senior
+84218,2008-03-30T13:00:00+00:00,2008-03-30,07/08,2007,IT1,Serie A,31. Matchday,410,Udinese,H,ACF Fiorentina,430,3-1,3-1,regularly_terminated,,True,75,1,0,0,0,0,,,2,1,90,1,,senior
+84227,2008-04-06T13:00:00+00:00,2008-04-06,07/08,2007,IT1,Serie A,32. Matchday,410,Udinese,A,AC Siena,1387,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+84238,2008-04-13T13:00:00+00:00,2008-04-13,07/08,2007,IT1,Serie A,33. Matchday,410,Udinese,H,AS Roma,12,1-3,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+84246,2008-04-20T13:00:00+00:00,2008-04-20,07/08,2007,IT1,Serie A,34. Matchday,410,Udinese,A,UC Sampdoria,1038,0-3,3-0,regularly_terminated,,True,71,0,0,0,0,0,,,0,3,90,1,,senior
+84258,2008-04-27T13:00:00+00:00,2008-04-27,07/08,2007,IT1,Serie A,35. Matchday,410,Udinese,H,Calcio Catania,1627,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+84262,2008-05-04T13:00:00+00:00,2008-05-04,07/08,2007,IT1,Serie A,36. Matchday,410,Udinese,A,FC Empoli,749,1-0,0-1,regularly_terminated,,True,54,0,0,0,0,0,,,1,0,90,1,,senior
+84278,2008-05-11T13:00:00+00:00,2008-05-11,07/08,2007,IT1,Serie A,37. Matchday,410,Udinese,H,Cagliari Calcio,1390,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+84281,2008-05-18T13:00:00+00:00,2008-05-18,07/08,2007,IT1,Serie A,38. Matchday,410,Udinese,A,AC Milan,5,1-4,4-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,4,90,1,,senior
+918605,2008-08-30T16:00:00+00:00,2008-08-30,08/09,2008,IT1,Serie A,1. Matchday,410,Udinese,H,US Palermo,458,3-1,3-1,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,1,,senior
+924225,2008-09-14T18:30:00+00:00,2008-09-14,08/09,2008,IT1,Serie A,2. Matchday,410,Udinese,A,Juventus FC,506,0-1,1-0,regularly_terminated,,True,58,0,0,0,0,0,,,0,0,90,1,,senior
+923759,2008-09-18T18:45:00+00:00,2008-09-18,08/09,2008,UEFA,UEFA-Cup (- 2009),First Round 1st leg,410,Udinese,A,Borussia Dortmund,16,2-0,0-2,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,1,,senior
+924784,2008-09-21T13:00:00+00:00,2008-09-21,08/09,2008,IT1,Serie A,3. Matchday,410,Udinese,H,SSC Napoli,6195,0-0,0-0,regularly_terminated,,True,65,0,0,0,0,0,,,0,0,90,1,,senior
+926047,2008-09-28T13:00:00+00:00,2008-09-28,08/09,2008,IT1,Serie A,5. Matchday,410,Udinese,H,AC Siena,1387,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+926463,2008-10-02T18:45:00+00:00,2008-10-02,08/09,2008,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,410,Udinese,H,Borussia Dortmund,16,4-3,4-3,penalty_shootout,pens,True,90,0,0,0,0,0,,,0,1,120,1,,senior
+926359,2008-10-05T13:00:00+00:00,2008-10-05,08/09,2008,IT1,Serie A,6. Matchday,410,Udinese,H,Torino FC,416,2-0,2-0,regularly_terminated,,False,23,0,0,0,0,0,,,1,0,90,1,,senior
+926763,2008-10-23T17:10:00+00:00,2008-10-23,08/09,2008,UEFA,UEFA-Cup (- 2009),Group D,410,Udinese,H,Tottenham Hotspur,148,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,,,2,0,90,1,,senior
+927693,2008-10-26T14:00:00+00:00,2008-10-26,08/09,2008,IT1,Serie A,8. Matchday,410,Udinese,H,AS Roma,12,3-1,3-1,regularly_terminated,,True,83,2,0,1,0,0,,,3,1,90,1,,senior
+928484,2008-11-02T14:00:00+00:00,2008-11-02,08/09,2008,IT1,Serie A,10. Matchday,410,Udinese,H,Genoa CFC,252,2-2,2-2,regularly_terminated,,False,19,0,0,0,0,0,,,1,0,90,1,,senior
+929785,2008-11-22T17:00:00+00:00,2008-11-22,08/09,2008,IT1,Serie A,13. Matchday,410,Udinese,A,ACF Fiorentina,430,2-4,4-2,regularly_terminated,,False,15,1,0,1,0,0,,,1,2,90,1,,senior
+931181,2008-11-30T14:00:00+00:00,2008-11-30,08/09,2008,IT1,Serie A,14. Matchday,410,Udinese,H,Chievo Verona,862,0-1,0-1,regularly_terminated,,True,58,0,0,0,0,0,,"{'minute': 58, 'minuteOvertime': 0, 'actionId': 300}",0,0,90,1,,senior
+927322,2008-12-03T17:00:00+00:00,2008-12-03,08/09,2008,UEFA,UEFA-Cup (- 2009),Group D,410,Udinese,H,GNK Dinamo Zagreb,419,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+931912,2008-12-14T14:00:00+00:00,2008-12-14,08/09,2008,IT1,Serie A,16. Matchday,410,Udinese,H,SS Lazio,398,3-3,3-3,regularly_terminated,,True,90,2,1,0,0,0,,,3,3,90,1,,senior
+932271,2008-12-21T19:30:00+00:00,2008-12-21,08/09,2008,IT1,Serie A,17. Matchday,410,Udinese,A,AC Milan,5,1-5,5-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,5,90,1,,senior
+932294,2009-01-11T14:00:00+00:00,2009-01-11,08/09,2008,IT1,Serie A,18. Matchday,410,Udinese,H,UC Sampdoria,1038,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+934067,2009-01-21T17:00:00+00:00,2009-01-21,08/09,2008,CIT,Italy Cup,Quarter-Finals,410,Udinese,H,UC Sampdoria,1038,2-5,2-5,penalty_shootout,pens,True,120,1,0,1,1,0,,,1,1,120,1,,senior
+932322,2009-01-25T14:00:00+00:00,2009-01-25,08/09,2008,IT1,Serie A,20. Matchday,410,Udinese,A,US Palermo,458,2-3,3-2,regularly_terminated,,False,32,1,0,0,0,0,,,1,0,90,1,,senior
+932334,2009-01-28T19:30:00+00:00,2009-01-28,08/09,2008,IT1,Serie A,21. Matchday,410,Udinese,H,Juventus FC,506,2-1,2-1,regularly_terminated,,True,81,1,1,0,0,0,,,2,1,90,1,,senior
+932721,2009-01-31T17:15:00+00:00,2009-01-31,08/09,2008,IT1,Serie A,22. Matchday,410,Udinese,A,SSC Napoli,6195,2-2,2-2,regularly_terminated,,True,66,1,0,1,0,0,,,2,2,90,1,,senior
+932424,2009-02-08T14:00:00+00:00,2009-02-08,08/09,2008,IT1,Serie A,23. Matchday,410,Udinese,H,Bologna FC 1909,1025,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+932434,2009-02-15T14:00:00+00:00,2009-02-15,08/09,2008,IT1,Serie A,24. Matchday,410,Udinese,A,AC Siena,1387,1-1,1-1,regularly_terminated,,True,88,1,0,0,0,0,"{'minute': 36, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+932413,2009-02-22T14:00:00+00:00,2009-02-22,08/09,2008,IT1,Serie A,25. Matchday,410,Udinese,A,Torino FC,416,0-1,1-0,regularly_terminated,,True,79,0,0,0,0,0,,,0,0,90,1,,senior
+933668,2009-02-26T19:45:00+00:00,2009-02-26,08/09,2008,UEFA,UEFA-Cup (- 2009),3rd round 2nd leg,410,Udinese,H,Lech Poznań,238,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+932400,2009-03-01T14:00:00+00:00,2009-03-01,08/09,2008,IT1,Serie A,26. Matchday,410,Udinese,H,US Lecce,1005,2-0,2-0,regularly_terminated,,False,20,0,0,0,0,0,,,2,0,90,1,,senior
+932391,2009-03-07T15:00:00+00:00,2009-03-07,08/09,2008,IT1,Serie A,27. Matchday,410,Udinese,A,AS Roma,12,1-1,1-1,regularly_terminated,,True,70,0,1,0,0,0,"{'minute': 21, 'minuteOvertime': 0, 'actionId': 301}",,1,1,90,1,,senior
+937702,2009-03-12T19:45:00+00:00,2009-03-12,08/09,2008,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,410,Udinese,H,Zenit St. Petersburg,964,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,,,2,0,90,1,,senior
+932354,2009-03-15T14:00:00+00:00,2009-03-15,08/09,2008,IT1,Serie A,28. Matchday,410,Udinese,H,Calcio Catania,1627,1-1,1-1,regularly_terminated,,False,45,0,0,0,0,0,,,1,0,90,1,,senior
+937710,2009-03-19T17:30:00+00:00,2009-03-19,08/09,2008,UEFA,UEFA-Cup (- 2009),Last 16 2nd Leg,410,Udinese,A,Zenit St. Petersburg,964,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+932336,2009-03-22T14:00:00+00:00,2009-03-22,08/09,2008,IT1,Serie A,29. Matchday,410,Udinese,A,Genoa CFC,252,0-2,2-0,regularly_terminated,,False,10,0,0,0,0,0,,,0,1,90,1,,senior
+964279,2009-08-23T18:45:00+00:00,2009-08-23,09/10,2009,IT1,Serie A,1. Matchday,410,Udinese,H,Parma FC,130,2-2,2-2,regularly_terminated,,True,90,2,0,1,0,0,,,2,2,90,1,,senior
+964292,2009-08-30T18:45:00+00:00,2009-08-30,09/10,2009,IT1,Serie A,2. Matchday,410,Udinese,A,UC Sampdoria,1038,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 60, 'minuteOvertime': 0, 'actionId': 300}",,1,3,90,1,,senior
+964299,2009-09-13T13:00:00+00:00,2009-09-13,09/10,2009,IT1,Serie A,3. Matchday,410,Udinese,H,Calcio Catania,1627,4-2,4-2,regularly_terminated,,True,90,3,0,1,0,0,,,4,2,90,1,,senior
+964311,2009-09-19T16:00:00+00:00,2009-09-19,09/10,2009,IT1,Serie A,4. Matchday,410,Udinese,A,SSC Napoli,6195,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+964323,2009-09-23T18:45:00+00:00,2009-09-23,09/10,2009,IT1,Serie A,5. Matchday,410,Udinese,H,AC Milan,5,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 31, 'minuteOvertime': 0, 'actionId': 302}",,1,0,90,1,,senior
+964333,2009-09-27T13:00:00+00:00,2009-09-27,09/10,2009,IT1,Serie A,6. Matchday,410,Udinese,H,Genoa CFC,252,2-0,2-0,regularly_terminated,,True,84,1,0,0,0,0,,,1,0,90,1,,senior
+964336,2009-10-03T18:45:00+00:00,2009-10-03,09/10,2009,IT1,Serie A,7. Matchday,410,Udinese,A,Inter Milan,46,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+964353,2009-10-18T13:00:00+00:00,2009-10-18,09/10,2009,IT1,Serie A,8. Matchday,410,Udinese,H,Atalanta BC,800,1-3,1-3,regularly_terminated,,False,23,0,0,0,0,0,,,0,2,90,1,,senior
+964360,2009-10-25T14:00:00+00:00,2009-10-25,09/10,2009,IT1,Serie A,9. Matchday,410,Udinese,A,US Palermo,458,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+964373,2009-10-28T19:45:00+00:00,2009-10-28,09/10,2009,IT1,Serie A,10. Matchday,410,Udinese,H,AS Roma,12,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 87, 'minuteOvertime': 0, 'actionId': 300}",,2,1,90,1,,senior
+964375,2009-11-01T14:00:00+00:00,2009-11-01,09/10,2009,IT1,Serie A,11. Matchday,410,Udinese,A,Chievo Verona,862,1-1,1-1,regularly_terminated,,False,49,0,0,0,0,0,,,0,1,90,1,,senior
+964393,2009-11-08T14:00:00+00:00,2009-11-08,09/10,2009,IT1,Serie A,12. Matchday,410,Udinese,H,ACF Fiorentina,430,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 87, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,1,,senior
+964413,2009-11-28T17:00:00+00:00,2009-11-28,09/10,2009,IT1,Serie A,14. Matchday,410,Udinese,H,AS Livorno,1210,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+964415,2009-12-06T14:00:00+00:00,2009-12-06,09/10,2009,IT1,Serie A,15. Matchday,410,Udinese,A,Bologna FC 1909,1025,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+964463,2010-01-10T14:00:00+00:00,2010-01-10,09/10,2009,IT1,Serie A,19. Matchday,410,Udinese,H,SS Lazio,398,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+964471,2010-01-17T14:00:00+00:00,2010-01-17,09/10,2009,IT1,Serie A,20. Matchday,410,Udinese,A,Parma FC,130,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 38, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,1,,senior
+964483,2010-01-24T14:00:00+00:00,2010-01-24,09/10,2009,IT1,Serie A,21. Matchday,410,Udinese,H,UC Sampdoria,1038,2-3,2-3,regularly_terminated,,True,90,1,0,1,0,0,,,2,3,90,1,,senior
+992177,2010-01-27T20:00:00+00:00,2010-01-27,09/10,2009,CIT,Italy Cup,Quarter-Finals,410,Udinese,A,AC Milan,5,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+964486,2010-01-31T14:00:00+00:00,2010-01-31,09/10,2009,IT1,Serie A,22. Matchday,410,Udinese,A,Calcio Catania,1627,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+995322,2010-02-04T20:00:00+00:00,2010-02-04,09/10,2009,CIT,Italy Cup,Semi-Finals 1st Leg,410,Udinese,A,AS Roma,12,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+964499,2010-02-07T14:00:00+00:00,2010-02-07,09/10,2009,IT1,Serie A,23. Matchday,410,Udinese,H,SSC Napoli,6195,3-1,3-1,regularly_terminated,,True,90,3,0,0,1,0,,,1,1,90,1,,senior
+964506,2010-02-12T19:45:00+00:00,2010-02-12,09/10,2009,IT1,Serie A,24. Matchday,410,Udinese,A,AC Milan,5,2-3,3-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,3,90,1,,senior
+964519,2010-02-20T17:00:00+00:00,2010-02-20,09/10,2009,IT1,Serie A,25. Matchday,410,Udinese,A,Genoa CFC,252,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+964443,2010-02-24T17:30:00+00:00,2010-02-24,09/10,2009,IT1,Serie A,17. Matchday,410,Udinese,H,Cagliari Calcio,1390,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+964533,2010-02-28T14:00:00+00:00,2010-02-28,09/10,2009,IT1,Serie A,26. Matchday,410,Udinese,H,Inter Milan,46,2-3,2-3,regularly_terminated,,True,90,1,1,1,0,0,,,2,3,90,1,,senior
+964534,2010-03-07T14:00:00+00:00,2010-03-07,09/10,2009,IT1,Serie A,27. Matchday,410,Udinese,A,Atalanta BC,800,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+964553,2010-03-14T14:00:00+00:00,2010-03-14,09/10,2009,IT1,Serie A,28. Matchday,410,Udinese,H,US Palermo,458,3-2,3-2,regularly_terminated,,True,90,0,2,0,0,0,,,3,2,90,1,,senior
+964561,2010-03-20T19:45:00+00:00,2010-03-20,09/10,2009,IT1,Serie A,29. Matchday,410,Udinese,A,AS Roma,12,2-4,4-2,regularly_terminated,,True,90,2,0,1,0,0,,,2,4,90,1,,senior
+964573,2010-03-24T19:45:00+00:00,2010-03-24,09/10,2009,IT1,Serie A,30. Matchday,410,Udinese,H,Chievo Verona,862,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+964575,2010-03-28T13:00:00+00:00,2010-03-28,09/10,2009,IT1,Serie A,31. Matchday,410,Udinese,A,ACF Fiorentina,430,1-4,4-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,4,90,1,,senior
+964589,2010-04-03T19:00:00+00:00,2010-04-03,09/10,2009,IT1,Serie A,32. Matchday,410,Udinese,H,Juventus FC,506,3-0,3-0,regularly_terminated,,True,82,1,0,0,0,0,,,3,0,90,1,,senior
+964599,2010-04-11T13:00:00+00:00,2010-04-11,09/10,2009,IT1,Serie A,33. Matchday,410,Udinese,A,AS Livorno,1210,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+964613,2010-04-18T13:00:00+00:00,2010-04-18,09/10,2009,IT1,Serie A,34. Matchday,410,Udinese,H,Bologna FC 1909,1025,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 90, 'minuteOvertime': 2, 'actionId': 300}",,1,1,90,1,,senior
+995324,2010-04-21T16:00:00+00:00,2010-04-21,09/10,2009,CIT,Italy Cup,Semi-Finals 2nd Leg,410,Udinese,H,AS Roma,12,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+964623,2010-04-25T13:00:00+00:00,2010-04-25,09/10,2009,IT1,Serie A,35. Matchday,410,Udinese,H,AC Siena,1387,4-1,4-1,regularly_terminated,,True,90,1,0,1,0,0,,,4,1,90,1,,senior
+964631,2010-05-02T13:00:00+00:00,2010-05-02,09/10,2009,IT1,Serie A,36. Matchday,410,Udinese,A,Cagliari Calcio,1390,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+964641,2010-05-09T13:00:00+00:00,2010-05-09,09/10,2009,IT1,Serie A,37. Matchday,410,Udinese,H,AS Bari,332,3-3,3-3,regularly_terminated,,True,75,2,1,0,0,0,,,3,2,90,1,,senior
+964649,2010-05-15T18:45:00+00:00,2010-05-15,09/10,2009,IT1,Serie A,38. Matchday,410,Udinese,A,SS Lazio,398,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,,senior
+1047326,2010-08-28T16:00:00+00:00,2010-08-28,10/11,2010,IT1,Serie A,1. Matchday,410,Udinese,H,Genoa CFC,252,0-1,0-1,regularly_terminated,,True,79,0,0,0,0,0,,,0,0,90,1,888162,senior
+1047343,2010-09-11T16:00:00+00:00,2010-09-11,10/11,2010,IT1,Serie A,2. Matchday,410,Udinese,A,Inter Milan,46,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 69, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,1,888174,senior
+1047347,2010-09-19T13:00:00+00:00,2010-09-19,10/11,2010,IT1,Serie A,3. Matchday,410,Udinese,H,Juventus FC,506,0-4,0-4,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,1,888180,senior
+1047356,2010-09-22T18:45:00+00:00,2010-09-22,10/11,2010,IT1,Serie A,4. Matchday,410,Udinese,A,Bologna FC 1909,1025,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,888199,senior
+1047366,2010-09-26T13:00:00+00:00,2010-09-26,10/11,2010,IT1,Serie A,5. Matchday,410,Udinese,A,UC Sampdoria,1038,0-0,0-0,regularly_terminated,,True,72,0,0,0,0,0,,,0,0,90,1,888200,senior
+1047385,2010-10-02T16:00:00+00:00,2010-10-02,10/11,2010,IT1,Serie A,6. Matchday,410,Udinese,H,AC Cesena,1429,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,888213,senior
+1047393,2010-10-17T13:00:00+00:00,2010-10-17,10/11,2010,IT1,Serie A,7. Matchday,410,Udinese,A,Brescia Calcio,19,1-0,0-1,regularly_terminated,,True,69,0,0,0,0,0,,,0,0,90,1,888228,senior
+1047397,2010-10-24T13:00:00+00:00,2010-10-24,10/11,2010,IT1,Serie A,8. Matchday,410,Udinese,H,US Palermo,458,2-1,2-1,regularly_terminated,,True,77,1,0,1,0,0,,,2,0,90,1,888232,senior
+1047410,2010-10-31T14:00:00+00:00,2010-10-31,10/11,2010,IT1,Serie A,9. Matchday,410,Udinese,A,AS Bari,332,2-0,0-2,regularly_terminated,,True,72,0,0,0,0,0,,,2,0,90,1,888249,senior
+1047419,2010-11-07T14:00:00+00:00,2010-11-07,10/11,2010,IT1,Serie A,10. Matchday,410,Udinese,H,Cagliari Calcio,1390,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,888253,senior
+1047438,2010-11-14T14:00:00+00:00,2010-11-14,10/11,2010,IT1,Serie A,12. Matchday,410,Udinese,H,US Lecce,1005,4-0,4-0,regularly_terminated,,True,86,3,0,0,0,0,,,4,0,90,1,888279,senior
+1047450,2010-11-20T17:00:00+00:00,2010-11-20,10/11,2010,IT1,Serie A,13. Matchday,410,Udinese,A,AS Roma,12,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,888287,senior
+1047462,2010-11-28T14:00:00+00:00,2010-11-28,10/11,2010,IT1,Serie A,14. Matchday,410,Udinese,H,SSC Napoli,6195,3-1,3-1,regularly_terminated,,True,70,3,0,1,0,0,,,3,1,90,1,888292,senior
+1047474,2010-12-05T14:00:00+00:00,2010-12-05,10/11,2010,IT1,Serie A,15. Matchday,410,Udinese,A,Parma FC,130,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,888303,senior
+1047482,2010-12-11T17:00:00+00:00,2010-12-11,10/11,2010,IT1,Serie A,16. Matchday,410,Udinese,H,ACF Fiorentina,430,2-1,2-1,regularly_terminated,,True,82,1,0,0,0,0,,,2,1,90,1,888313,senior
+1047492,2010-12-19T11:30:00+00:00,2010-12-19,10/11,2010,IT1,Serie A,17. Matchday,410,Udinese,A,SS Lazio,398,2-3,3-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,3,90,1,888324,senior
+1047504,2011-01-06T14:00:00+00:00,2011-01-06,10/11,2010,IT1,Serie A,18. Matchday,410,Udinese,H,Chievo Verona,862,2-0,2-0,regularly_terminated,,True,62,1,0,0,1,0,,,2,0,90,1,888339,senior
+1047513,2011-01-09T14:00:00+00:00,2011-01-09,10/11,2010,IT1,Serie A,19. Matchday,410,Udinese,A,AC Milan,5,4-4,4-4,regularly_terminated,,True,84,2,0,0,0,0,,,3,3,90,1,888347,senior
+1047519,2011-01-16T14:00:00+00:00,2011-01-16,10/11,2010,IT1,Serie A,20. Matchday,410,Udinese,A,Genoa CFC,252,4-2,2-4,regularly_terminated,,True,81,1,0,0,0,0,,,3,2,90,1,888353,senior
+1067572,2011-01-19T16:30:00+00:00,2011-01-19,10/11,2010,CIT,Italy Cup,Round of 16,410,Udinese,A,UC Sampdoria,1038,4-5,5-4,penalty_shootout,pens,True,46,0,0,0,0,0,,,0,1,120,1,953276,senior
+1047527,2011-01-23T11:30:00+00:00,2011-01-23,10/11,2010,IT1,Serie A,21. Matchday,410,Udinese,H,Inter Milan,46,3-1,3-1,regularly_terminated,,True,88,1,0,0,0,0,,,3,1,90,1,888361,senior
+1047542,2011-01-30T19:45:00+00:00,2011-01-30,10/11,2010,IT1,Serie A,22. Matchday,410,Udinese,A,Juventus FC,506,2-1,1-2,regularly_terminated,,True,70,0,0,0,0,0,,,1,1,90,1,888372,senior
+1047550,2011-02-02T19:45:00+00:00,2011-02-02,10/11,2010,IT1,Serie A,23. Matchday,410,Udinese,H,Bologna FC 1909,1025,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,888381,senior
+1047560,2011-02-05T17:00:00+00:00,2011-02-05,10/11,2010,IT1,Serie A,24. Matchday,410,Udinese,H,UC Sampdoria,1038,2-0,2-0,regularly_terminated,,True,66,1,1,0,0,0,"{'minute': 40, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,888391,senior
+1047567,2011-02-13T14:00:00+00:00,2011-02-13,10/11,2010,IT1,Serie A,25. Matchday,410,Udinese,A,AC Cesena,1429,3-0,0-3,regularly_terminated,,True,84,2,1,0,0,0,,,3,0,90,1,888400,senior
+1047583,2011-02-20T14:00:00+00:00,2011-02-20,10/11,2010,IT1,Serie A,26. Matchday,410,Udinese,H,Brescia Calcio,19,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,888410,senior
+1047588,2011-02-27T14:00:00+00:00,2011-02-27,10/11,2010,IT1,Serie A,27. Matchday,410,Udinese,A,US Palermo,458,7-0,0-7,regularly_terminated,,True,90,3,1,1,0,0,,,7,0,90,1,888428,senior
+1047601,2011-03-06T14:00:00+00:00,2011-03-06,10/11,2010,IT1,Serie A,28. Matchday,410,Udinese,H,AS Bari,332,1-0,1-0,regularly_terminated,,True,86,1,0,1,0,0,,,1,0,90,1,888439,senior
+1047613,2011-03-13T14:00:00+00:00,2011-03-13,10/11,2010,IT1,Serie A,29. Matchday,410,Udinese,A,Cagliari Calcio,1390,4-0,0-4,regularly_terminated,,True,84,2,1,0,0,0,,,4,0,90,1,888440,senior
+1047624,2011-03-20T14:00:00+00:00,2011-03-20,10/11,2010,IT1,Serie A,30. Matchday,410,Udinese,H,Calcio Catania,1627,2-0,2-0,regularly_terminated,,True,88,1,0,1,0,0,,,2,0,90,1,888457,senior
+1047631,2011-04-03T13:00:00+00:00,2011-04-03,10/11,2010,IT1,Serie A,31. Matchday,410,Udinese,A,US Lecce,1005,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,888462,senior
+1047645,2011-04-09T18:45:00+00:00,2011-04-09,10/11,2010,IT1,Serie A,32. Matchday,410,Udinese,H,AS Roma,12,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,1,888470,senior
+1047665,2011-04-23T13:00:00+00:00,2011-04-23,10/11,2010,IT1,Serie A,34. Matchday,410,Udinese,H,Parma FC,130,0-2,0-2,regularly_terminated,,False,32,0,0,0,0,0,,,0,1,90,1,888497,senior
+1047675,2011-05-01T13:00:00+00:00,2011-05-01,10/11,2010,IT1,Serie A,35. Matchday,410,Udinese,A,ACF Fiorentina,430,2-5,5-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,5,90,1,888505,senior
+1047683,2011-05-08T13:00:00+00:00,2011-05-08,10/11,2010,IT1,Serie A,36. Matchday,410,Udinese,H,SS Lazio,398,2-1,2-1,regularly_terminated,,True,71,2,0,0,0,0,,,2,0,90,1,888512,senior
+1047695,2011-05-15T13:00:00+00:00,2011-05-15,10/11,2010,IT1,Serie A,37. Matchday,410,Udinese,A,Chievo Verona,862,2-0,0-2,regularly_terminated,,True,86,0,0,0,0,0,,,2,0,90,1,888521,senior
+1047698,2011-05-22T18:45:00+00:00,2011-05-22,10/11,2010,IT1,Serie A,38. Matchday,410,Udinese,H,AC Milan,5,0-0,0-0,regularly_terminated,,True,90,0,0,0,1,0,,,0,0,90,1,888536,senior
+1135755,2011-08-16T18:45:00+00:00,2011-08-16,11/12,2011,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,410,Udinese,A,Arsenal FC,11,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1090073,senior
+1135756,2011-08-24T18:45:00+00:00,2011-08-24,11/12,2011,CLQ,UEFA Champions League Qualifying,Qualifying Round 2nd leg,410,Udinese,H,Arsenal FC,11,1-2,1-2,regularly_terminated,,True,90,1,0,0,1,0,,,1,2,90,1,1090074,senior
+1133601,2011-09-11T13:00:00+00:00,2011-09-11,11/12,2011,IT1,Serie A,2. Matchday,410,Udinese,A,US Lecce,1005,2-0,0-2,regularly_terminated,,True,77,1,0,0,0,0,,,2,0,90,1,1082952,senior
+1144853,2011-09-15T19:05:00+00:00,2011-09-15,11/12,2011,EL,UEFA Europa League,Group I,410,Udinese,H,Stade Rennais FC,273,2-1,2-1,regularly_terminated,,True,66,1,0,0,0,0,,,1,1,90,1,1104969,senior
+1133614,2011-09-18T13:00:00+00:00,2011-09-18,11/12,2011,IT1,Serie A,3. Matchday,410,Udinese,H,ACF Fiorentina,430,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,,,2,0,90,1,1082974,senior
+1133621,2011-09-21T18:45:00+00:00,2011-09-21,11/12,2011,IT1,Serie A,4. Matchday,410,Udinese,A,AC Milan,5,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,1082982,senior
+1137115,2011-09-25T13:00:00+00:00,2011-09-25,11/12,2011,IT1,Serie A,5. Matchday,410,Udinese,A,Cagliari Calcio,1390,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,1082991,senior
+1137132,2011-10-02T13:00:00+00:00,2011-10-02,11/12,2011,IT1,Serie A,6. Matchday,410,Udinese,H,Bologna FC 1909,1025,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,,,2,0,90,1,1083010,senior
+1137133,2011-10-16T13:00:00+00:00,2011-10-16,11/12,2011,IT1,Serie A,7. Matchday,410,Udinese,A,Atalanta BC,800,0-0,0-0,regularly_terminated,,True,82,0,0,0,0,0,,,0,0,90,1,1083013,senior
+1137152,2011-10-23T13:00:00+00:00,2011-10-23,11/12,2011,IT1,Serie A,8. Matchday,410,Udinese,H,Novara Calcio 1908,6692,3-0,3-0,regularly_terminated,,True,90,2,1,0,0,0,,,3,0,90,1,1083043,senior
+1137172,2011-10-30T14:00:00+00:00,2011-10-30,11/12,2011,IT1,Serie A,10. Matchday,410,Udinese,H,US Palermo,458,1-0,1-0,regularly_terminated,,True,89,1,0,0,0,0,,,1,0,90,1,1083089,senior
+1137182,2011-11-06T14:00:00+00:00,2011-11-06,11/12,2011,IT1,Serie A,11. Matchday,410,Udinese,H,AC Siena,1387,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,1083102,senior
+1137190,2011-11-20T14:00:00+00:00,2011-11-20,11/12,2011,IT1,Serie A,12. Matchday,410,Udinese,A,Parma FC,130,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,1083121,senior
+1137202,2011-11-25T19:45:00+00:00,2011-11-25,11/12,2011,IT1,Serie A,13. Matchday,410,Udinese,H,AS Roma,12,2-0,2-0,regularly_terminated,,True,88,1,0,0,0,0,,,1,0,90,1,1083150,senior
+1137208,2011-12-03T19:45:00+00:00,2011-12-03,11/12,2011,IT1,Serie A,14. Matchday,410,Udinese,A,Inter Milan,46,1-0,0-1,regularly_terminated,,True,90,0,0,0,1,0,,,1,0,90,1,1083222,senior
+1137222,2011-12-11T14:00:00+00:00,2011-12-11,11/12,2011,IT1,Serie A,15. Matchday,410,Udinese,H,Chievo Verona,862,2-1,2-1,regularly_terminated,,True,90,1,1,0,0,0,,,2,1,90,1,1083252,senior
+1146234,2011-12-15T20:05:00+00:00,2011-12-15,11/12,2011,EL,UEFA Europa League,Group I,410,Udinese,H,Celtic FC,371,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,1105043,senior
+1137229,2011-12-18T19:45:00+00:00,2011-12-18,11/12,2011,IT1,Serie A,16. Matchday,410,Udinese,A,SS Lazio,398,2-2,2-2,regularly_terminated,,False,25,0,1,0,0,0,,,1,0,90,1,1083269,senior
+1133594,2011-12-21T17:00:00+00:00,2011-12-21,11/12,2011,IT1,Serie A,1. Matchday,410,Udinese,H,Juventus FC,506,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,1082907,senior
+1137242,2012-01-08T11:30:00+00:00,2012-01-08,11/12,2011,IT1,Serie A,17. Matchday,410,Udinese,H,AC Cesena,1429,4-1,4-1,regularly_terminated,,True,83,2,0,0,0,0,,,4,1,90,1,1083295,senior
+1168802,2012-01-11T16:30:00+00:00,2012-01-11,11/12,2011,CIT,Italy Cup,Round of 16,410,Udinese,H,Chievo Verona,862,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,1137746,senior
+1137247,2012-01-15T14:00:00+00:00,2012-01-15,11/12,2011,IT1,Serie A,18. Matchday,410,Udinese,A,Genoa CFC,252,2-3,3-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,3,90,1,1083300,senior
+1137262,2012-01-22T14:00:00+00:00,2012-01-22,11/12,2011,IT1,Serie A,19. Matchday,410,Udinese,H,Calcio Catania,1627,2-1,2-1,regularly_terminated,,True,79,1,0,0,0,0,,,2,0,90,1,1083326,senior
+1137268,2012-01-28T19:45:00+00:00,2012-01-28,11/12,2011,IT1,Serie A,20. Matchday,410,Udinese,A,Juventus FC,506,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 2, 'actionId': 300}",,1,2,90,1,1083343,senior
+1137282,2012-02-01T19:45:00+00:00,2012-02-01,11/12,2011,IT1,Serie A,21. Matchday,410,Udinese,H,US Lecce,1005,2-1,2-1,regularly_terminated,,True,90,1,1,0,0,0,,,2,1,90,1,1083360,senior
+1137285,2012-02-05T14:00:00+00:00,2012-02-05,11/12,2011,IT1,Serie A,22. Matchday,410,Udinese,A,ACF Fiorentina,430,2-3,3-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,3,90,1,1083378,senior
+1137302,2012-02-11T17:00:00+00:00,2012-02-11,11/12,2011,IT1,Serie A,23. Matchday,410,Udinese,H,AC Milan,5,1-2,1-2,regularly_terminated,,True,76,1,0,0,0,0,,,1,0,90,1,1083391,senior
+1137314,2012-02-26T19:45:00+00:00,2012-02-26,11/12,2011,IT1,Serie A,25. Matchday,410,Udinese,A,Bologna FC 1909,1025,3-1,1-3,regularly_terminated,,True,68,1,1,1,0,0,,,2,0,90,1,1083399,senior
+1137332,2012-03-04T14:00:00+00:00,2012-03-04,11/12,2011,IT1,Serie A,26. Matchday,410,Udinese,H,Atalanta BC,800,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,1083356,senior
+1187755,2012-03-08T20:05:00+00:00,2012-03-08,11/12,2011,EL,UEFA Europa League,Last 16 1st Leg,410,Udinese,A,AZ Alkmaar,1090,0-2,2-0,regularly_terminated,,False,10,0,0,0,0,0,,,0,1,90,1,1146757,senior
+1137341,2012-03-11T19:45:00+00:00,2012-03-11,11/12,2011,IT1,Serie A,27. Matchday,410,Udinese,A,Novara Calcio 1908,6692,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1083353,senior
+1187763,2012-03-15T18:00:00+00:00,2012-03-15,11/12,2011,EL,UEFA Europa League,Last 16 2nd Leg,410,Udinese,H,AZ Alkmaar,1090,2-1,2-1,regularly_terminated,,True,90,2,0,1,0,0,,,2,1,90,1,1146758,senior
+1137352,2012-03-18T19:45:00+00:00,2012-03-18,11/12,2011,IT1,Serie A,28. Matchday,410,Udinese,H,SSC Napoli,6195,2-2,2-2,regularly_terminated,,True,73,1,0,0,0,0,,,2,0,90,1,1083331,senior
+1137362,2012-03-24T19:45:00+00:00,2012-03-24,11/12,2011,IT1,Serie A,29. Matchday,410,Udinese,A,US Palermo,458,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,1083282,senior
+1137372,2012-04-01T13:00:00+00:00,2012-04-01,11/12,2011,IT1,Serie A,30. Matchday,410,Udinese,A,AC Siena,1387,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1083268,senior
+1137382,2012-04-07T13:00:00+00:00,2012-04-07,11/12,2011,IT1,Serie A,31. Matchday,410,Udinese,H,Parma FC,130,3-1,3-1,regularly_terminated,,True,90,1,1,0,0,0,,,3,1,90,1,1083248,senior
+1137392,2012-04-11T18:45:00+00:00,2012-04-11,11/12,2011,IT1,Serie A,32. Matchday,410,Udinese,A,AS Roma,12,1-3,3-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,3,90,1,1083227,senior
+1137405,2012-04-21T16:00:00+00:00,2012-04-21,11/12,2011,IT1,Serie A,34. Matchday,410,Udinese,A,Chievo Verona,862,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,1083197,senior
+1137402,2012-04-25T13:00:00+00:00,2012-04-25,11/12,2011,IT1,Serie A,33. Matchday,410,Udinese,H,Inter Milan,46,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,1083204,senior
+1137422,2012-04-29T18:45:00+00:00,2012-04-29,11/12,2011,IT1,Serie A,35. Matchday,410,Udinese,H,SS Lazio,398,2-0,2-0,regularly_terminated,,True,78,1,0,0,0,0,"{'minute': 74, 'minuteOvertime': 0, 'actionId': 306}",,1,0,90,1,1083181,senior
+1137424,2012-05-02T18:45:00+00:00,2012-05-02,11/12,2011,IT1,Serie A,36. Matchday,410,Udinese,A,AC Cesena,1429,1-0,0-1,regularly_terminated,,True,80,0,0,0,0,0,,,1,0,90,1,1083168,senior
+1137442,2012-05-06T13:00:00+00:00,2012-05-06,11/12,2011,IT1,Serie A,37. Matchday,410,Udinese,H,Genoa CFC,252,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,1083139,senior
+1137443,2012-05-13T18:45:00+00:00,2012-05-13,11/12,2011,IT1,Serie A,38. Matchday,410,Udinese,A,Calcio Catania,1627,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,1083115,senior
+2254399,2012-08-22T18:45:00+00:00,2012-08-22,12/13,2012,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,410,Udinese,A,SC Braga,1075,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 21, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,1305416,senior
+2254400,2012-08-28T18:45:00+00:00,2012-08-28,12/13,2012,CLQ,UEFA Champions League Qualifying,Qualifying Round 2nd leg,410,Udinese,H,SC Braga,1075,5-6,5-6,penalty_shootout,pens,True,90,0,0,0,0,0,"{'minute': 75, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,1305428,senior
+2251282,2012-09-02T16:00:00+00:00,2012-09-02,12/13,2012,IT1,Serie A,2. Matchday,410,Udinese,H,Juventus FC,506,1-4,1-4,regularly_terminated,,True,76,0,0,0,0,0,,,0,4,90,1,1286986,senior
+2251291,2012-09-16T13:00:00+00:00,2012-09-16,12/13,2012,IT1,Serie A,3. Matchday,410,Udinese,A,AC Siena,1387,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,1286995,senior
+2262381,2012-09-20T17:00:00+00:00,2012-09-20,12/13,2012,EL,UEFA Europa League,Group A,410,Udinese,H,Anzhi Makhachkala,2700,1-1,1-1,regularly_terminated,,False,32,1,0,0,0,0,,,1,0,90,1,1323706,senior
+2251302,2012-09-23T13:00:00+00:00,2012-09-23,12/13,2012,IT1,Serie A,4. Matchday,410,Udinese,H,AC Milan,5,2-1,2-1,regularly_terminated,,True,87,1,0,1,0,0,,,2,1,90,1,1287006,senior
+2262417,2012-10-04T19:05:00+00:00,2012-10-04,12/13,2012,EL,UEFA Europa League,Group A,410,Udinese,A,Liverpool FC,31,3-2,2-3,regularly_terminated,,True,85,1,1,0,0,0,,,3,2,90,1,1323727,senior
+2251328,2012-10-07T18:45:00+00:00,2012-10-07,12/13,2012,IT1,Serie A,7. Matchday,410,Udinese,A,SSC Napoli,6195,1-2,2-1,regularly_terminated,,True,79,0,0,0,0,0,,,1,2,90,1,1287032,senior
+2251342,2012-10-21T13:00:00+00:00,2012-10-21,12/13,2012,IT1,Serie A,8. Matchday,410,Udinese,H,Delfino Pescara 1936,2921,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,1287046,senior
+2262440,2012-10-25T19:05:00+00:00,2012-10-25,12/13,2012,EL,UEFA Europa League,Group A,410,Udinese,A,BSC Young Boys,452,1-3,3-1,regularly_terminated,,False,45,0,0,0,0,0,,,1,2,90,1,1323730,senior
+2251349,2012-10-28T19:45:00+00:00,2012-10-28,12/13,2012,IT1,Serie A,9. Matchday,410,Udinese,A,AS Roma,12,3-2,2-3,regularly_terminated,,True,90,2,0,1,0,0,,,3,2,90,1,1287053,senior
+2251362,2012-10-31T19:45:00+00:00,2012-10-31,12/13,2012,IT1,Serie A,10. Matchday,410,Udinese,H,Calcio Catania,1627,2-2,2-2,regularly_terminated,,True,90,2,0,1,0,0,,,2,2,90,1,1287066,senior
+2251363,2012-11-04T14:00:00+00:00,2012-11-04,12/13,2012,IT1,Serie A,11. Matchday,410,Udinese,A,Bologna FC 1909,1025,1-1,1-1,regularly_terminated,,True,79,1,0,0,0,0,,,1,1,90,1,1287067,senior
+2262453,2012-11-08T18:00:00+00:00,2012-11-08,12/13,2012,EL,UEFA Europa League,Group A,410,Udinese,H,BSC Young Boys,452,2-3,2-3,regularly_terminated,,True,90,1,0,0,1,0,,,2,3,90,1,1323747,senior
+2251375,2012-11-11T14:00:00+00:00,2012-11-11,12/13,2012,IT1,Serie A,12. Matchday,410,Udinese,A,Chievo Verona,862,2-2,2-2,regularly_terminated,,True,65,0,0,0,0,0,"{'minute': 45, 'minuteOvertime': 4, 'actionId': 300}",,1,1,90,1,1287079,senior
+2251392,2012-11-18T14:00:00+00:00,2012-11-18,12/13,2012,IT1,Serie A,13. Matchday,410,Udinese,H,Parma FC,130,2-2,2-2,regularly_terminated,,True,83,1,0,0,0,0,,,2,1,90,1,1287096,senior
+2262476,2012-11-22T17:00:00+00:00,2012-11-22,12/13,2012,EL,UEFA Europa League,Group A,410,Udinese,A,Anzhi Makhachkala,2700,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 66, 'minuteOvertime': 0, 'actionId': 300}",,0,2,90,1,1323749,senior
+2251396,2012-11-27T19:45:00+00:00,2012-11-27,12/13,2012,IT1,Serie A,14. Matchday,410,Udinese,A,SS Lazio,398,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,1287100,senior
+2251412,2012-12-02T14:00:00+00:00,2012-12-02,12/13,2012,IT1,Serie A,15. Matchday,410,Udinese,H,Cagliari Calcio,1390,4-1,4-1,regularly_terminated,,True,90,0,1,0,0,0,,,4,1,90,1,1287116,senior
+2262500,2012-12-06T18:00:00+00:00,2012-12-06,12/13,2012,EL,UEFA Europa League,Group A,410,Udinese,H,Liverpool FC,31,0-1,0-1,regularly_terminated,,False,4,0,0,0,0,0,,,0,0,90,1,1323768,senior
+2251420,2012-12-10T18:00:00+00:00,2012-12-10,12/13,2012,IT1,Serie A,16. Matchday,410,Udinese,A,UC Sampdoria,1038,2-0,0-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,0,90,1,1287124,senior
+2251432,2012-12-15T17:00:00+00:00,2012-12-15,12/13,2012,IT1,Serie A,17. Matchday,410,Udinese,H,US Palermo,458,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,1287136,senior
+2283363,2012-12-19T16:30:00+00:00,2012-12-19,12/13,2012,CIT,Italy Cup,Round of 16,410,Udinese,H,ACF Fiorentina,430,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1372622,senior
+2251433,2012-12-22T14:00:00+00:00,2012-12-22,12/13,2012,IT1,Serie A,18. Matchday,410,Udinese,A,Atalanta BC,800,1-1,1-1,regularly_terminated,,False,23,0,0,0,0,0,,,0,0,90,1,1287137,senior
+2252318,2013-01-06T11:30:00+00:00,2013-01-06,12/13,2012,IT1,Serie A,19. Matchday,410,Udinese,H,Inter Milan,46,3-0,3-0,regularly_terminated,,True,87,2,0,0,0,0,,,3,0,90,1,1287156,senior
+2251445,2013-01-13T14:00:00+00:00,2013-01-13,12/13,2012,IT1,Serie A,20. Matchday,410,Udinese,H,ACF Fiorentina,430,3-1,3-1,regularly_terminated,,True,90,2,0,1,0,0,"{'minute': 45, 'minuteOvertime': 3, 'actionId': 300}",,3,1,90,1,1287159,senior
+2251462,2013-01-19T19:45:00+00:00,2013-01-19,12/13,2012,IT1,Serie A,21. Matchday,410,Udinese,A,Juventus FC,506,0-4,4-0,regularly_terminated,,False,39,0,0,0,0,0,,,0,3,90,1,1287176,senior
+2251471,2013-01-27T14:00:00+00:00,2013-01-27,12/13,2012,IT1,Serie A,22. Matchday,410,Udinese,H,AC Siena,1387,1-0,1-0,regularly_terminated,,True,87,0,0,0,0,0,,,1,0,90,1,1287185,senior
+2251482,2013-02-03T19:45:00+00:00,2013-02-03,12/13,2012,IT1,Serie A,23. Matchday,410,Udinese,A,AC Milan,5,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,1287196,senior
+2251492,2013-02-10T14:00:00+00:00,2013-02-10,12/13,2012,IT1,Serie A,24. Matchday,410,Udinese,H,Torino FC,416,1-0,1-0,regularly_terminated,,True,84,0,0,0,0,0,,,1,0,90,1,1287206,senior
+2251502,2013-02-17T14:00:00+00:00,2013-02-17,12/13,2012,IT1,Serie A,25. Matchday,410,Udinese,A,Genoa CFC,252,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1287216,senior
+2251508,2013-02-25T18:00:00+00:00,2013-02-25,12/13,2012,IT1,Serie A,26. Matchday,410,Udinese,H,SSC Napoli,6195,0-0,0-0,regularly_terminated,,True,78,0,0,0,0,0,,,0,0,90,1,1287222,senior
+2251522,2013-03-03T14:00:00+00:00,2013-03-03,12/13,2012,IT1,Serie A,27. Matchday,410,Udinese,A,Delfino Pescara 1936,2921,1-0,0-1,regularly_terminated,,True,85,1,0,0,0,0,,,1,0,90,1,1287236,senior
+2251529,2013-03-09T19:45:00+00:00,2013-03-09,12/13,2012,IT1,Serie A,28. Matchday,410,Udinese,H,AS Roma,12,1-1,1-1,regularly_terminated,,True,84,0,0,0,0,0,,,1,1,90,1,1287243,senior
+2251543,2013-03-30T14:00:00+00:00,2013-03-30,12/13,2012,IT1,Serie A,30. Matchday,410,Udinese,H,Bologna FC 1909,1025,0-0,0-0,regularly_terminated,,True,90,0,0,0,1,0,,,0,0,90,1,1287257,senior
+2251555,2013-04-07T13:00:00+00:00,2013-04-07,12/13,2012,IT1,Serie A,31. Matchday,410,Udinese,H,Chievo Verona,862,3-1,3-1,regularly_terminated,,True,89,2,1,0,0,0,"{'minute': 22, 'minuteOvertime': 0, 'actionId': 303}",,3,1,90,1,1287269,senior
+2251576,2013-04-20T18:45:00+00:00,2013-04-20,12/13,2012,IT1,Serie A,33. Matchday,410,Udinese,H,SS Lazio,398,1-0,1-0,regularly_terminated,,True,80,1,0,0,0,0,,,1,0,90,1,1287290,senior
+2251592,2013-04-27T16:00:00+00:00,2013-04-27,12/13,2012,IT1,Serie A,34. Matchday,410,Udinese,A,Cagliari Calcio,1390,1-0,0-1,regularly_terminated,,True,84,0,0,0,0,0,,,1,0,90,1,1287306,senior
+2251600,2013-05-05T10:30:00+00:00,2013-05-05,12/13,2012,IT1,Serie A,35. Matchday,410,Udinese,H,UC Sampdoria,1038,3-1,3-1,regularly_terminated,,True,90,2,0,0,0,0,"{'minute': 59, 'minuteOvertime': 0, 'actionId': 300}",,3,1,90,1,1287314,senior
+2251612,2013-05-08T18:45:00+00:00,2013-05-08,12/13,2012,IT1,Serie A,36. Matchday,410,Udinese,A,US Palermo,458,3-2,2-3,regularly_terminated,,True,67,0,1,0,1,0,,,2,1,90,1,1287326,senior
+2251613,2013-05-12T13:00:00+00:00,2013-05-12,12/13,2012,IT1,Serie A,37. Matchday,410,Udinese,H,Atalanta BC,800,2-1,2-1,regularly_terminated,,True,89,2,0,0,0,0,,,2,1,90,1,1287327,senior
+2251632,2013-05-19T18:45:00+00:00,2013-05-19,12/13,2012,IT1,Serie A,38. Matchday,410,Udinese,A,Inter Milan,46,5-2,2-5,regularly_terminated,,True,90,1,0,0,0,0,,,5,2,90,1,1287346,senior
+2351356,2013-08-01T18:45:00+00:00,2013-08-01,13/14,2013,ELQ,UEFA Europa League Qualifying,3rd round 1st leg,410,Udinese,A,NK Siroki Brijeg,1242,3-1,1-3,regularly_terminated,,True,85,1,1,0,1,0,,,3,1,90,1,1520712,senior
+2351357,2013-08-08T18:45:00+00:00,2013-08-08,13/14,2013,ELQ,UEFA Europa League Qualifying,3rd round 2nd leg,410,Udinese,H,NK Siroki Brijeg,1242,4-0,4-0,regularly_terminated,,True,67,1,0,0,0,0,,,1,0,90,1,1520761,senior
+2360933,2013-08-22T18:45:00+00:00,2013-08-22,13/14,2013,ELQ,UEFA Europa League Qualifying,Qualifying Round 1st leg,410,Udinese,H,FC Slovan Liberec,697,1-3,1-3,regularly_terminated,,True,90,0,1,0,0,0,,,1,3,90,1,1547468,senior
+2355582,2013-08-25T18:45:00+00:00,2013-08-25,13/14,2013,IT1,Serie A,1. Matchday,410,Udinese,A,SS Lazio,398,1-2,2-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,2,90,1,1536518,senior
+2360977,2013-08-29T17:00:00+00:00,2013-08-29,13/14,2013,ELQ,UEFA Europa League Qualifying,Qualifying Round 2nd leg,410,Udinese,A,FC Slovan Liberec,697,1-1,1-1,regularly_terminated,,True,80,0,0,0,0,0,,,1,1,90,1,1547499,senior
+2359224,2013-09-01T18:45:00+00:00,2013-09-01,13/14,2013,IT1,Serie A,2. Matchday,410,Udinese,H,Parma FC,130,3-1,3-1,regularly_terminated,,True,69,0,0,0,0,0,,,1,0,90,1,1536539,senior
+2359234,2013-09-15T13:00:00+00:00,2013-09-15,13/14,2013,IT1,Serie A,3. Matchday,410,Udinese,H,Bologna FC 1909,1025,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,1536549,senior
+2359239,2013-09-21T16:00:00+00:00,2013-09-21,13/14,2013,IT1,Serie A,4. Matchday,410,Udinese,A,Chievo Verona,862,1-2,2-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,1536554,senior
+2359254,2013-09-24T18:45:00+00:00,2013-09-24,13/14,2013,IT1,Serie A,5. Matchday,410,Udinese,H,Genoa CFC,252,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 36, 'minuteOvertime': 0, 'actionId': 301}",,1,0,90,1,1536569,senior
+2359255,2013-09-29T13:00:00+00:00,2013-09-29,13/14,2013,IT1,Serie A,6. Matchday,410,Udinese,A,Atalanta BC,800,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,1536570,senior
+2359274,2013-10-06T13:00:00+00:00,2013-10-06,13/14,2013,IT1,Serie A,7. Matchday,410,Udinese,H,Cagliari Calcio,1390,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,1536589,senior
+2359281,2013-10-19T18:45:00+00:00,2013-10-19,13/14,2013,IT1,Serie A,8. Matchday,410,Udinese,A,AC Milan,5,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1536596,senior
+2359294,2013-10-27T14:00:00+00:00,2013-10-27,13/14,2013,IT1,Serie A,9. Matchday,410,Udinese,H,AS Roma,12,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1536609,senior
+2359304,2013-10-30T19:45:00+00:00,2013-10-30,13/14,2013,IT1,Serie A,10. Matchday,410,Udinese,A,US Sassuolo,6574,2-1,1-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,1,90,1,1536619,senior
+2359314,2013-11-03T14:00:00+00:00,2013-11-03,13/14,2013,IT1,Serie A,11. Matchday,410,Udinese,H,Inter Milan,46,0-3,0-3,regularly_terminated,,True,57,0,0,0,0,0,,,0,2,90,1,1536629,senior
+2359334,2013-11-24T14:00:00+00:00,2013-11-24,13/14,2013,IT1,Serie A,13. Matchday,410,Udinese,H,ACF Fiorentina,430,1-0,1-0,regularly_terminated,,True,77,0,0,0,0,0,,,1,0,90,1,1536649,senior
+2359342,2013-12-01T17:30:00+00:00,2013-12-01,13/14,2013,IT1,Serie A,14. Matchday,410,Udinese,A,Juventus FC,506,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1536657,senior
+2359364,2013-12-15T14:00:00+00:00,2013-12-15,13/14,2013,IT1,Serie A,16. Matchday,410,Udinese,H,Torino FC,416,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,1536679,senior
+2359370,2013-12-21T17:00:00+00:00,2013-12-21,13/14,2013,IT1,Serie A,17. Matchday,410,Udinese,A,AS Livorno,1210,2-1,1-2,regularly_terminated,,True,76,0,0,0,0,0,,,2,1,90,1,1536685,senior
+2359384,2014-01-06T14:00:00+00:00,2014-01-06,13/14,2013,IT1,Serie A,18. Matchday,410,Udinese,H,Hellas Verona,276,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,1536699,senior
+2359392,2014-01-13T18:00:00+00:00,2014-01-13,13/14,2013,IT1,Serie A,19. Matchday,410,Udinese,A,UC Sampdoria,1038,0-3,3-0,regularly_terminated,,True,86,0,0,0,0,0,,,0,2,90,1,1536707,senior
+2359399,2014-01-19T11:30:00+00:00,2014-01-19,13/14,2013,IT1,Serie A,20. Matchday,410,Udinese,H,SS Lazio,398,2-3,2-3,regularly_terminated,,True,58,1,0,1,0,0,,,1,0,90,1,1536714,senior
+2359414,2014-01-26T14:00:00+00:00,2014-01-26,13/14,2013,IT1,Serie A,21. Matchday,410,Udinese,A,Parma FC,130,0-1,1-0,regularly_terminated,,False,11,0,0,0,0,0,,,0,0,90,1,1536729,senior
+2359424,2014-02-01T17:00:00+00:00,2014-02-01,13/14,2013,IT1,Serie A,22. Matchday,410,Udinese,A,Bologna FC 1909,1025,2-0,0-2,regularly_terminated,,True,75,1,0,1,0,0,,,1,0,90,1,1536739,senior
+2423327,2014-02-04T20:00:00+00:00,2014-02-04,13/14,2013,CIT,Italy Cup,Semi-Finals 1st Leg,410,Udinese,H,ACF Fiorentina,430,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 45, 'minuteOvertime': 1, 'actionId': 302}",,2,1,90,1,1649558,senior
+2359429,2014-02-08T17:00:00+00:00,2014-02-08,13/14,2013,IT1,Serie A,23. Matchday,410,Udinese,H,Chievo Verona,862,3-0,3-0,regularly_terminated,,True,81,1,0,0,0,0,,,2,0,90,1,1536744,senior
+2423330,2014-02-11T20:00:00+00:00,2014-02-11,13/14,2013,CIT,Italy Cup,Semi-Finals 2nd Leg,410,Udinese,A,ACF Fiorentina,430,0-2,2-0,regularly_terminated,,True,80,0,0,0,0,0,,,0,2,90,1,1649559,senior
+2359444,2014-02-16T14:00:00+00:00,2014-02-16,13/14,2013,IT1,Serie A,24. Matchday,410,Udinese,A,Genoa CFC,252,3-3,3-3,regularly_terminated,,False,3,0,0,0,0,0,,,0,0,90,1,1536759,senior
+2359445,2014-02-23T14:00:00+00:00,2014-02-23,13/14,2013,IT1,Serie A,25. Matchday,410,Udinese,H,Atalanta BC,800,1-1,1-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,1,90,1,1536760,senior
+2359464,2014-03-02T11:30:00+00:00,2014-03-02,13/14,2013,IT1,Serie A,26. Matchday,410,Udinese,A,Cagliari Calcio,1390,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,1536779,senior
+2359471,2014-03-08T17:00:00+00:00,2014-03-08,13/14,2013,IT1,Serie A,27. Matchday,410,Udinese,H,AC Milan,5,1-0,1-0,regularly_terminated,,True,77,1,0,0,0,0,,,1,0,90,1,1536786,senior
+2359484,2014-03-17T20:00:00+00:00,2014-03-17,13/14,2013,IT1,Serie A,28. Matchday,410,Udinese,A,AS Roma,12,2-3,3-2,regularly_terminated,,True,79,0,0,0,0,0,,,1,3,90,1,1536799,senior
+2359494,2014-03-23T14:00:00+00:00,2014-03-23,13/14,2013,IT1,Serie A,29. Matchday,410,Udinese,H,US Sassuolo,6574,1-0,1-0,regularly_terminated,,True,78,1,0,0,1,0,,,1,0,90,1,1536809,senior
+2359507,2014-03-31T17:00:00+00:00,2014-03-31,13/14,2013,IT1,Serie A,31. Matchday,410,Udinese,H,Calcio Catania,1627,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,1536822,senior
+2359532,2014-04-14T18:45:00+00:00,2014-04-14,13/14,2013,IT1,Serie A,33. Matchday,410,Udinese,H,Juventus FC,506,0-2,0-2,regularly_terminated,,True,78,0,0,0,0,0,,,0,2,90,1,1536847,senior
+2359560,2014-05-04T13:00:00+00:00,2014-05-04,13/14,2013,IT1,Serie A,36. Matchday,410,Udinese,H,AS Livorno,1210,5-3,5-3,regularly_terminated,,True,64,2,0,0,1,0,,,5,2,90,1,1536875,senior
+2359574,2014-05-10T16:00:00+00:00,2014-05-10,13/14,2013,IT1,Serie A,37. Matchday,410,Udinese,A,Hellas Verona,276,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,1536889,senior
+2359582,2014-05-17T18:45:00+00:00,2014-05-17,13/14,2013,IT1,Serie A,38. Matchday,410,Udinese,H,UC Sampdoria,1038,3-3,3-3,regularly_terminated,,True,90,3,0,0,0,0,,,3,3,90,1,1536897,senior
+2486237,2014-08-24T19:00:00+00:00,2014-08-24,14/15,2014,CIT,Italy Cup,Third Round,410,Udinese,H,Ternana Calcio,1103,5-1,5-1,regularly_terminated,,True,80,4,0,0,0,0,,,5,1,90,1,1811379,senior
+2478597,2014-08-31T18:45:00+00:00,2014-08-31,14/15,2014,IT1,Serie A,1. Matchday,410,Udinese,H,FC Empoli,749,2-0,2-0,regularly_terminated,,True,84,2,0,0,0,0,,,2,0,90,1,1785979,senior
+2478603,2014-09-13T18:45:00+00:00,2014-09-13,14/15,2014,IT1,Serie A,2. Matchday,410,Udinese,A,Juventus FC,506,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,1785986,senior
+2478617,2014-09-21T16:00:00+00:00,2014-09-21,14/15,2014,IT1,Serie A,3. Matchday,410,Udinese,H,SSC Napoli,6195,1-0,1-0,regularly_terminated,,True,82,0,0,0,0,0,,,1,0,90,1,1786000,senior
+2478624,2014-09-25T18:45:00+00:00,2014-09-25,14/15,2014,IT1,Serie A,4. Matchday,410,Udinese,A,SS Lazio,398,1-0,0-1,regularly_terminated,,False,25,0,0,0,0,0,,,0,0,90,1,1786008,senior
+2478637,2014-09-29T17:00:00+00:00,2014-09-29,14/15,2014,IT1,Serie A,5. Matchday,410,Udinese,H,Parma FC,130,4-2,4-2,regularly_terminated,,True,71,2,0,0,0,0,,,3,2,90,1,1786021,senior
+2478647,2014-10-05T13:00:00+00:00,2014-10-05,14/15,2014,IT1,Serie A,6. Matchday,410,Udinese,H,AC Cesena,1429,1-1,1-1,regularly_terminated,,True,87,0,1,0,0,0,,,1,0,90,1,1786031,senior
+2478657,2014-10-19T13:00:00+00:00,2014-10-19,14/15,2014,IT1,Serie A,7. Matchday,410,Udinese,A,Torino FC,416,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1786041,senior
+2478667,2014-10-26T14:00:00+00:00,2014-10-26,14/15,2014,IT1,Serie A,8. Matchday,410,Udinese,H,Atalanta BC,800,2-0,2-0,regularly_terminated,,True,87,1,1,0,0,0,,,2,0,90,1,1786052,senior
+2478670,2014-10-29T19:45:00+00:00,2014-10-29,14/15,2014,IT1,Serie A,9. Matchday,410,Udinese,A,ACF Fiorentina,430,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,1786055,senior
+2478687,2014-11-02T14:00:00+00:00,2014-11-02,14/15,2014,IT1,Serie A,10. Matchday,410,Udinese,H,Genoa CFC,252,2-4,2-4,regularly_terminated,,True,90,1,1,0,0,0,,,2,4,90,1,1786072,senior
+2478707,2014-11-23T14:00:00+00:00,2014-11-23,14/15,2014,IT1,Serie A,12. Matchday,410,Udinese,H,Chievo Verona,862,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 31, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,1786092,senior
+2478713,2014-11-30T14:00:00+00:00,2014-11-30,14/15,2014,IT1,Serie A,13. Matchday,410,Udinese,A,AC Milan,5,0-2,2-0,regularly_terminated,,True,66,0,0,0,0,0,,,0,1,90,1,1786098,senior
+2478723,2014-12-07T19:45:00+00:00,2014-12-07,14/15,2014,IT1,Serie A,14. Matchday,410,Udinese,A,Inter Milan,46,2-1,1-2,regularly_terminated,,True,64,0,0,0,0,0,,,1,1,90,1,1786108,senior
+2478737,2014-12-14T14:00:00+00:00,2014-12-14,14/15,2014,IT1,Serie A,15. Matchday,410,Udinese,H,Hellas Verona,276,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 90, 'minuteOvertime': None, 'actionId': 300}",,1,2,90,1,1786122,senior
+2478745,2014-12-21T14:00:00+00:00,2014-12-21,14/15,2014,IT1,Serie A,16. Matchday,410,Udinese,A,UC Sampdoria,1038,2-2,2-2,regularly_terminated,,False,3,0,0,0,0,0,,,0,0,90,1,1786130,senior
+2478757,2015-01-06T11:30:00+00:00,2015-01-06,14/15,2014,IT1,Serie A,17. Matchday,410,Udinese,H,AS Roma,12,0-1,0-1,regularly_terminated,,True,68,0,0,0,0,0,"{'minute': 21, 'minuteOvertime': None, 'actionId': 300}",,0,1,90,1,1786142,senior
+2478777,2015-01-18T14:00:00+00:00,2015-01-18,14/15,2014,IT1,Serie A,19. Matchday,410,Udinese,H,Cagliari Calcio,1390,2-2,2-2,regularly_terminated,,True,87,0,1,0,0,0,,,2,1,90,1,1786162,senior
+2478787,2015-01-26T18:00:00+00:00,2015-01-26,14/15,2014,IT1,Serie A,20. Matchday,410,Udinese,A,FC Empoli,749,2-1,1-2,regularly_terminated,,True,67,1,0,0,0,0,,,2,1,90,1,1786210,senior
+2478793,2015-02-01T14:00:00+00:00,2015-02-01,14/15,2014,IT1,Serie A,21. Matchday,410,Udinese,H,Juventus FC,506,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 87, 'minuteOvertime': None, 'actionId': 300}",,0,0,90,1,1786216,senior
+2478814,2015-02-15T14:00:00+00:00,2015-02-15,14/15,2014,IT1,Serie A,23. Matchday,410,Udinese,H,SS Lazio,398,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1786237,senior
+2478837,2015-03-01T14:15:00+00:00,2015-03-01,14/15,2014,IT1,Serie A,25. Matchday,410,Udinese,A,AC Cesena,1429,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1786260,senior
+2478847,2015-03-08T14:00:00+00:00,2015-03-08,14/15,2014,IT1,Serie A,26. Matchday,410,Udinese,H,Torino FC,416,3-2,3-2,regularly_terminated,,True,90,1,1,0,0,0,,,3,2,90,1,1786270,senior
+2478857,2015-03-15T14:00:00+00:00,2015-03-15,14/15,2014,IT1,Serie A,27. Matchday,410,Udinese,A,Atalanta BC,800,0-0,0-0,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,1,1786280,senior
+2478860,2015-03-22T19:45:00+00:00,2015-03-22,14/15,2014,IT1,Serie A,28. Matchday,410,Udinese,H,ACF Fiorentina,430,2-2,2-2,regularly_terminated,,True,80,0,1,0,0,0,,,2,2,90,1,1786283,senior
+2478877,2015-04-04T13:00:00+00:00,2015-04-04,14/15,2014,IT1,Serie A,29. Matchday,410,Udinese,A,Genoa CFC,252,1-1,1-1,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,1,1786300,senior
+2478827,2015-04-08T16:30:00+00:00,2015-04-08,14/15,2014,IT1,Serie A,24. Matchday,410,Udinese,A,Parma FC,130,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,1786250,senior
+2478884,2015-04-12T13:00:00+00:00,2015-04-12,14/15,2014,IT1,Serie A,30. Matchday,410,Udinese,H,US Palermo,458,1-3,1-3,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,1,1786307,senior
+2478897,2015-04-19T13:00:00+00:00,2015-04-19,14/15,2014,IT1,Serie A,31. Matchday,410,Udinese,A,Chievo Verona,862,1-1,1-1,regularly_terminated,,False,29,0,0,0,0,0,,,1,0,90,1,1786320,senior
+2478903,2015-04-25T16:00:00+00:00,2015-04-25,14/15,2014,IT1,Serie A,32. Matchday,410,Udinese,H,AC Milan,5,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,1786326,senior
+2478913,2015-04-28T18:45:00+00:00,2015-04-28,14/15,2014,IT1,Serie A,33. Matchday,410,Udinese,H,Inter Milan,46,1-2,1-2,regularly_terminated,,True,61,1,0,0,0,0,,,1,1,90,1,1786336,senior
+2478927,2015-05-03T13:00:00+00:00,2015-05-03,14/15,2014,IT1,Serie A,34. Matchday,410,Udinese,A,Hellas Verona,276,1-0,0-1,regularly_terminated,,False,31,1,0,0,0,0,,,1,0,90,1,1786350,senior
+2478935,2015-05-10T13:00:00+00:00,2015-05-10,14/15,2014,IT1,Serie A,35. Matchday,410,Udinese,H,UC Sampdoria,1038,1-4,1-4,regularly_terminated,,True,90,1,0,1,0,0,,,1,4,90,1,1786358,senior
+2478956,2015-05-24T13:00:00+00:00,2015-05-24,14/15,2014,IT1,Serie A,37. Matchday,410,Udinese,H,US Sassuolo,6574,0-1,0-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,1,1786379,senior
+2611206,2015-08-16T16:30:00+00:00,2015-08-16,15/16,2015,CIT,Italy Cup,Third Round,410,Udinese,H,Novara Calcio 1908,6692,3-1,3-1,regularly_terminated,,True,71,0,1,0,0,0,,,2,0,90,1,2075465,senior
+2603979,2015-08-23T16:00:00+00:00,2015-08-23,15/16,2015,IT1,Serie A,1. Matchday,410,Udinese,A,Juventus FC,506,1-0,0-1,regularly_terminated,,True,66,0,0,0,0,0,,,0,0,90,1,2060260,senior
+2603993,2015-08-30T18:45:00+00:00,2015-08-30,15/16,2015,IT1,Serie A,2. Matchday,410,Udinese,H,US Palermo,458,0-1,0-1,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,1,2060275,senior
+2604000,2015-09-13T16:00:00+00:00,2015-09-13,15/16,2015,IT1,Serie A,3. Matchday,410,Udinese,A,SS Lazio,398,0-2,2-0,regularly_terminated,,False,19,0,0,0,0,0,,,0,1,90,1,2060282,senior
+2604013,2015-09-19T16:00:00+00:00,2015-09-19,15/16,2015,IT1,Serie A,4. Matchday,410,Udinese,H,FC Empoli,749,1-2,1-2,regularly_terminated,,True,67,0,1,0,0,0,,,1,0,90,1,2060325,senior
+2604022,2015-09-22T18:45:00+00:00,2015-09-22,15/16,2015,IT1,Serie A,5. Matchday,410,Udinese,H,AC Milan,5,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,2060345,senior
+2604025,2015-09-27T13:00:00+00:00,2015-09-27,15/16,2015,IT1,Serie A,6. Matchday,410,Udinese,A,Bologna FC 1909,1025,2-1,1-2,regularly_terminated,,False,31,0,0,0,0,0,,,2,0,90,1,2060365,senior
+2604043,2015-10-04T13:00:00+00:00,2015-10-04,15/16,2015,IT1,Serie A,7. Matchday,410,Udinese,H,Genoa CFC,252,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,2060393,senior
+2604048,2015-10-18T13:00:00+00:00,2015-10-18,15/16,2015,IT1,Serie A,8. Matchday,410,Udinese,A,Hellas Verona,276,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,2060408,senior
+2604063,2015-10-25T14:00:00+00:00,2015-10-25,15/16,2015,IT1,Serie A,9. Matchday,410,Udinese,H,Frosinone Calcio,8970,1-0,1-0,regularly_terminated,,True,78,0,0,0,0,0,,,1,0,90,1,2060433,senior
+2604083,2015-11-01T14:00:00+00:00,2015-11-01,15/16,2015,IT1,Serie A,11. Matchday,410,Udinese,H,US Sassuolo,6574,0-0,0-0,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,1,2060473,senior
+2604103,2015-11-22T14:00:00+00:00,2015-11-22,15/16,2015,IT1,Serie A,13. Matchday,410,Udinese,H,UC Sampdoria,1038,1-0,1-0,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,1,2060513,senior
+2604104,2015-11-29T14:00:00+00:00,2015-11-29,15/16,2015,IT1,Serie A,14. Matchday,410,Udinese,A,Chievo Verona,862,3-2,2-3,regularly_terminated,,False,17,0,1,0,0,0,,,1,0,90,1,2060524,senior
+2614373,2015-12-02T20:00:00+00:00,2015-12-02,15/16,2015,CIT,Italy Cup,Fourth Round,410,Udinese,H,Atalanta BC,800,3-1,3-1,regularly_terminated,,True,79,2,0,1,0,0,,,3,1,90,1,2082770,senior
+2604117,2015-12-06T14:00:00+00:00,2015-12-06,15/16,2015,IT1,Serie A,15. Matchday,410,Udinese,A,ACF Fiorentina,430,0-3,3-0,regularly_terminated,,False,32,0,0,0,0,0,,,0,2,90,1,2060547,senior
+2604133,2015-12-12T19:45:00+00:00,2015-12-12,15/16,2015,IT1,Serie A,16. Matchday,410,Udinese,H,Inter Milan,46,0-4,0-4,regularly_terminated,,True,79,0,0,0,0,0,,,0,2,90,1,2060573,senior
+2604143,2015-12-20T17:00:00+00:00,2015-12-20,15/16,2015,IT1,Serie A,17. Matchday,410,Udinese,A,Torino FC,416,1-0,0-1,regularly_terminated,,True,66,0,0,0,0,0,,,1,0,90,1,2060593,senior
+2604156,2016-01-09T14:00:00+00:00,2016-01-09,15/16,2015,IT1,Serie A,19. Matchday,410,Udinese,A,Carpi FC 1909,4102,1-2,2-1,regularly_terminated,,False,38,0,0,0,0,0,,,1,1,90,1,2060628,senior
+2604169,2016-01-17T14:00:00+00:00,2016-01-17,15/16,2015,IT1,Serie A,20. Matchday,410,Udinese,H,Juventus FC,506,0-4,0-4,regularly_terminated,,True,59,0,0,0,0,0,,,0,4,90,1,2060291,senior
+2604215,2016-02-14T14:00:00+00:00,2016-02-14,15/16,2015,IT1,Serie A,25. Matchday,410,Udinese,H,Bologna FC 1909,1025,0-1,0-1,regularly_terminated,,False,13,0,0,0,0,0,,,0,1,90,1,2060375,senior
+2604233,2016-02-21T14:00:00+00:00,2016-02-21,15/16,2015,IT1,Serie A,26. Matchday,410,Udinese,A,Genoa CFC,252,1-2,2-1,regularly_terminated,,False,16,0,0,0,1,0,,,0,0,90,1,2060403,senior
+2604238,2016-02-28T14:00:00+00:00,2016-02-28,15/16,2015,IT1,Serie A,27. Matchday,410,Udinese,H,Hellas Verona,276,2-0,2-0,regularly_terminated,,True,75,0,2,0,0,0,,,2,0,90,1,2060418,senior
+2604253,2016-03-06T14:00:00+00:00,2016-03-06,15/16,2015,IT1,Serie A,28. Matchday,410,Udinese,A,Frosinone Calcio,8970,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,2060443,senior
+2604267,2016-03-20T14:00:00+00:00,2016-03-20,15/16,2015,IT1,Serie A,30. Matchday,410,Udinese,A,US Sassuolo,6574,1-1,1-1,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,1,2060483,senior
+2604346,2016-05-15T18:45:00+00:00,2016-05-15,15/16,2015,IT1,Serie A,38. Matchday,410,Udinese,H,Carpi FC 1909,4102,1-2,1-2,regularly_terminated,,False,12,1,0,1,0,0,,,1,0,90,1,2060638,senior

@@ -1,0 +1,29 @@
+{
+ "preset": "maddison",
+ "name": "제임스 매디슨",
+ "prefix": "JMD",
+ "clubs": [
+  {"key": "covjmd", "name": "코번트리 시티", "short": "코번트리", "years": "2014~2016", "until": "2016-07-01"},
+  {"key": "norjmd", "name": "노리치 시티", "short": "노리치", "years": "2016~2018", "until": "2016-09-01"},
+  {"key": "abejmd", "name": "애버딘", "short": "애버딘", "years": "2016", "until": "2017-01-01"},
+  {"key": "norjmd", "name": "노리치 시티", "short": "노리치", "years": "2016~2018", "until": "2018-07-01"},
+  {"key": "leijmd", "name": "레스터 시티", "short": "레스터", "years": "2018~2023", "until": "2023-07-01"},
+  {"key": "totjmd", "name": "토트넘 홋스퍼", "short": "토트넘", "years": "2023~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "AM",
+ "flag": "ENG",
+ "retired": false,
+ "hon": {
+  "t": {"DC": ["2021 레스터"], "SC": ["21/22 레스터"], "UEL": ["24/25 토트넘"]},
+  "o": [],
+  "a": {"XI": ["17/18 챔피언십 · 사무국", "17/18 챔피언십 · PFA(선수협회)"]}
+ },
+ "colors": {
+  "covjmd": ["#59CBE8", "#FFFFFF"],
+  "norjmd": ["#FFF200", "#009A40"],
+  "abejmd": ["#E2001A", "#FFFFFF"],
+  "leijmd": ["#003090", "#FFFFFF"],
+  "totjmd": ["#FFFFFF", "#132257"]
+ }
+}

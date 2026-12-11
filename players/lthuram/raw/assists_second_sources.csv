@@ -1,0 +1,19 @@
+gameId,date_local,opponent,scorer,tm_minute,tm_assist_type,second_source,second_source_url,second_source_says,status
+1012604,1992-09-25,FC Nantes,Jérôme Gnako,68,Pass,,,"deux-zero, StatMuse and asmbystf give the scorer and minute (68) but no assister",unconfirmed (TM only)
+1012007,1995-05-20,AS Cannes,Dan Petersen,69,(blank),deux-zero,https://www.deux-zero.com,Petersen 68 (no assister),unconfirmed (TM only); minute 68/69
+2842624,1997-08-13,Widzew Lodz,Enrico Chiesa,49,Pass,"footballdatabase.eu (search snippet only, site 403)",https://www.footballdatabase.eu/en/match/overview/1026167-widzew_lodz-parme,page not readable,unconfirmed; crs.js (Crespo file) has the same goal timing consistent with TM
+2214311,1998-12-05,UC Sampdoria,Enrico Chiesa,47,Pass,,,no report found naming an assister,unconfirmed (TM only)
+2214352,1999-01-10,Piacenza,Alain Boghossian,13,Pass,,,minute 13 confirmed by reports; assister not named,unconfirmed (TM only)
+2214422,1999-03-07,ACF Fiorentina,Mario Stanic,64,Cross,,,no report found naming an assister,unconfirmed (TM only)
+938642,1999-11-25,SK Sturm Graz,Mario Stanic,62,Pass,it.wikipedia 1999-2000 Parma season,,Stanic 62 (no assister),unconfirmed (TM only)
+2211482,2000-02-20,Hellas Verona,Diego Fuser,21,Pass,hellastory.net,https://www.hellastory.net/verona/flashback/20_febbraio_2000_verona_parma-2022-01-13-1210/,"Fuser finished after a powerful Thuram run (describes a run/action, not an explicit pass)","second source partial (run vs pass, judgement needed)"
+2211590,2000-05-14,US Lecce,Mario Stanic,85,Cross,tuttofotosport.it / wlecce.it,https://www.tuttofotosport.it/2026/04/21/parma-lecce-1999-2000-4-1/,Stanic header confirmed; crosser not named,unconfirmed (cross provider not named)
+2428026,2000-11-29,Inter Milan (CIT QF1),Johan Micoud,33,Pass,storiainter.com,https://storiainter.com/Notes/CoppaItalia/Ita0001/andParma0001.htm,"""Thuram regala il pallone a Micoud""; same report: Thuram off 67 for F. Cannavaro (TM 67 min, consistent)",confirmed (2 sources)
+1133289,2001-12-23,Brescia,David Trezeguet,30,Cross,,,Trezeguet header 30 in trz.js; assister not found,unconfirmed (TM only)
+1133414,2002-02-24,Torino FC,Enzo Maresca,89,Cross,tuttomercatoweb.com; goal.com; fantagazzetta.com,https://www.tuttomercatoweb.com/accadde-oggi/24-febbraio-2002-le-corna-di-maresca-nel-derby-tra-torino-e-juventus-2205973,Maresca header from Thuram cross on the right,confirmed (2+ sources)
+1022608,2003-03-02,Inter Milan,Pavel Nedved,34,Pass,juventus.com,https://www.juventus.com/en/news/articles/a-look-back-at-juve-inter-in-2003,goal came from a Thuram pass; ned.js has Nedved 34,confirmed (2 sources)
+2107,2003-11-09,Udinese,Marco Di Vaio,79,Cross,juventus.com (article found; myjuve 403),https://www.juventus.com/it/news/articoli/juve-udinese-vittorie-da-ricordare,assister not named in readable text,unconfirmed (TM only)
+2427453,2004-01-21,AC Perugia (CIT QF2),Fabrizio Miccoli,40,(blank),footballcritic / skysports lineups,https://www.footballcritic.com/serie-a-ac-perugia-calcio-juventus-fc/match-report/111992,minute 39 vs 40 conflict; Perugia-side page dates match 22 Jan; assister not named,unconfirmed (TM only); date/minute conflict
+27619,2004-10-31,Chievo Verona,Zlatan Ibrahimovic,79,Pass,,,ibr.js has Ibrahimovic 79; assister not found,unconfirmed (TM only)
+40997,2005-11-06,US Livorno,Zlatan Ibrahimovic,58,Cross,"footballdatabase.eu (search snippet only, site 403)",https://www.footballdatabase.eu/en/match/overview/7931-juventus_turin-livourne,snippet credits Thuram with the assist; ibr.js 58,second source via search snippet only
+58756,2007-05-20,Atlético de Madrid,Gianluca Zambrotta,43,Pass,ESPN roster (goalAssists=1); footballdatabase.eu caption (snippet),https://www.espn.com/soccer/match/_/gameId/204111/barcelona-atletico-madrid,"ESPN credits Thuram 1 assist; footballdatabase ""Passe de Lilian Thuram""; infoatleti lists no assister",confirmed (ESPN + snippet)

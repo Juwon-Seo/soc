@@ -1,0 +1,479 @@
+gameId,date_utc,date_local_tm_report,date_tm_schedule,season_tm,seasonId,competitionId,competition_name,round,club_id,club,venue,opponent,opponent_id,score_club_opp,score_home_away,gameState,result_flag_report,isStarting,playedMinutes,goals,assists,penGoals,penMissed,ownGoals,yellow,red,teamGoalsOnPitch,oppGoalsOnPitch,gameDuration,report_saved,fotmobMatchId,level
+2944034,1991-06-08T22:00:00+00:00,,Sun 09/06/1991,90/91,1990,IT3A,Serie C - Girone A,34,749,Empoli,H,Varese FC,4361,2-1,2-1,regularly_terminated,,True,86,0,0,0,0,0,,,1,1,90,0,,senior
+2944400,1991-10-20T14:00:00+00:00,,Sun 20/10/1991,91/92,1991,IT3A,Serie C - Girone A,6,749,Empoli,A,Vicenza Calcio,2655,0-2,2-0,regularly_terminated,,False,16,0,0,0,0,0,,,0,1,90,0,,senior
+2944594,1992-04-19T14:00:00+00:00,,Sun 19/04/1992,91/92,1991,IT3A,Serie C - Girone A,28,749,Empoli,A,AC Palazzolo,4552,1-1,1-1,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+2944611,1992-05-03T14:00:00+00:00,,Sun 03/05/1992,91/92,1991,IT3A,Serie C - Girone A,30,749,Empoli,A,Chievo Verona,862,1-1,1-1,regularly_terminated,,True,87,0,0,0,0,0,,,1,1,90,0,,senior
+2944620,1992-05-10T14:00:00+00:00,,Sun 10/05/1992,91/92,1991,IT3A,Serie C - Girone A,31,749,Empoli,A,US Arezzo,4255,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,0,,senior
+2944634,1992-05-17T14:00:00+00:00,,Sun 17/05/1992,91/92,1991,IT3A,Serie C - Girone A,32,749,Empoli,H,AC Spezia,3522,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,0,,senior
+2944636,1992-05-24T14:30:00+00:00,,Sun 24/05/1992,91/92,1991,IT3A,Serie C - Girone A,33,749,Empoli,A,AS Casale,4147,3-3,3-3,regularly_terminated,,True,90,2,0,0,0,0,,,3,3,90,0,,senior
+2944646,1992-05-31T14:30:00+00:00,,Sun 31/05/1992,91/92,1991,IT3A,Serie C - Girone A,34,749,Empoli,H,AC Carpi,4102,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2838629,1992-08-22T22:00:00+00:00,,,92/93,1992,CIT,,API gameDay 1,749,Empoli,H,AS Bari,332,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2944962,1992-08-29T22:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 1,749,Empoli,H,AC Palazzolo,4552,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,0,,senior
+2944970,1992-09-06T14:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 2,749,Empoli,A,AC Pro Sesto,2254,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,0,,senior
+2944977,1992-09-13T14:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 3,749,Empoli,H,Chievo Verona,862,3-1,3-1,regularly_terminated,,True,66,0,0,0,0,0,,,2,0,90,0,,senior
+2944983,1992-09-19T22:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 4,749,Empoli,A,Carrarese Calcio 1908,4159,1-0,0-1,regularly_terminated,,True,66,0,0,0,0,0,,,1,0,90,0,,senior
+2945002,1992-10-03T23:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 6,749,Empoli,H,AC Carpi,4102,2-0,2-0,regularly_terminated,,True,85,0,0,0,0,0,,,1,0,90,0,,senior
+2945007,1992-10-17T23:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 7,749,Empoli,A,US Alessandria Calcio,2721,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2945162,1993-03-27T23:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 26,749,Empoli,A,AC Spezia,3522,0-1,1-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,0,,senior
+2945171,1993-04-03T22:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 27,749,Empoli,H,AC Siena,1387,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2945190,1993-04-24T22:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 29,749,Empoli,H,Vis Pesaro 1898 [name from tmapi /club; no TM schedule/report saved],7030,1-0,1-0,regularly_terminated,,True,71,1,0,1,0,0,,,1,0,90,0,,senior
+2945194,1993-05-01T22:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 30,749,Empoli,A,Vicenza Calcio,2655,1-2,2-1,regularly_terminated,,True,85,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 0}",,0,2,90,0,,senior
+2945201,1993-05-08T22:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 31,749,Empoli,H,Società Calcio Leffe [name from tmapi /club; no TM schedule/report saved],25265,0-1,0-1,regularly_terminated,,True,70,0,0,0,0,0,,,0,1,90,0,,senior
+2945211,1993-05-16T14:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 32,749,Empoli,A,US Triestina,4271,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,0,,senior
+2945219,1993-05-22T22:00:00+00:00,,,92/93,1992,IT3A,,API gameDay 33,749,Empoli,H,Ravenna FC [name from tmapi /club; no TM schedule/report saved],1105,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+3518892,1994-06-05T12:00:00+00:00,,,93/94,1993,IT3O,,API gameDay 1,749,Empoli,H,US Alessandria Calcio,2721,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+3518896,1994-06-12T12:00:00+00:00,,,93/94,1993,IT3O,,API gameDay 2,749,Empoli,A,US Alessandria Calcio,2721,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2946458,1994-08-27T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 1,749,Empoli,H,Casarano Calcio [name from tmapi /club; no TM schedule/report saved],6089,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,0,,senior
+2946466,1994-09-02T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 2,749,Empoli,A,AS Lodigiani Calcio 1972 [name from tmapi /club; no TM schedule/report saved],4086,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,0,,senior
+2946476,1994-09-10T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 3,749,Empoli,H,Chieti FC 1922 [name from tmapi /club; no TM schedule/report saved],5543,3-1,3-1,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,0,,senior
+2946487,1994-09-17T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 4,749,Empoli,A,Reggina Calcio,1386,2-3,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,0,,senior
+2946493,1994-09-24T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 5,749,Empoli,H,Atletico Catania [name from tmapi /club; no TM schedule/report saved],4087,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+2946501,1994-10-01T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 6,749,Empoli,A,US Avellino 1912 [name from tmapi /club; no TM schedule/report saved],2331,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2946509,1994-10-08T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 7,749,Empoli,A,Barletta 1922 [name from tmapi /club; no TM schedule/report saved],5585,2-0,0-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,0,,senior
+2946521,1994-10-15T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 8,749,Empoli,H,Sora Calcio 1907 [name from tmapi /club; no TM schedule/report saved],4544,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2946530,1994-10-22T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 9,749,Empoli,A,SS Juve Stabia [name from tmapi /club; no TM schedule/report saved],5587,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,0,,senior
+2946538,1994-11-05T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 10,749,Empoli,H,FC Nola 1925 [name from tmapi /club; no TM schedule/report saved],38991,2-2,2-2,regularly_terminated,,False,15,0,0,0,0,0,,,0,0,90,0,,senior
+2946548,1994-11-12T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 11,749,Empoli,H,FC Turris 1944 [name from tmapi /club; no TM schedule/report saved],4096,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2946557,1994-11-19T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 12,749,Empoli,A,Ischia Isola Verde [name from tmapi /club; no TM schedule/report saved],22330,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2946566,1994-11-26T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 13,749,Empoli,H,AS Gualdo Casacastalda [name from tmapi /club; no TM schedule/report saved],4090,3-0,3-0,regularly_terminated,,True,90,2,0,1,0,0,,,3,0,90,0,,senior
+2946575,1994-12-03T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 14,749,Empoli,A,US Città di Pontedera [name from tmapi /club; no TM schedule/report saved],14888,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,0,,senior
+2946583,1994-12-10T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 15,749,Empoli,H,FC Trapani 1905 [name from tmapi /club; no TM schedule/report saved],4331,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2946595,1994-12-17T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 16,749,Empoli,A,AC Siena,1387,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2946602,1994-12-30T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 17,749,Empoli,H,Siracusa Calcio [name from tmapi /club; no TM schedule/report saved],8373,0-0,0-0,regularly_terminated,,False,20,0,0,0,0,0,,,0,0,90,0,,senior
+2946611,1995-01-07T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 18,749,Empoli,A,Casarano Calcio [name from tmapi /club; no TM schedule/report saved],6089,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2946619,1995-01-21T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 19,749,Empoli,H,AS Lodigiani Calcio 1972 [name from tmapi /club; no TM schedule/report saved],4086,0-0,0-0,regularly_terminated,,True,72,0,0,0,0,0,,,0,0,90,0,,senior
+2946629,1995-01-28T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 20,749,Empoli,A,Chieti FC 1922 [name from tmapi /club; no TM schedule/report saved],5543,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2946640,1995-02-18T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 21,749,Empoli,H,Reggina Calcio,1386,0-0,0-0,regularly_terminated,,True,61,0,0,0,0,0,,,0,0,90,0,,senior
+2946646,1995-02-25T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 22,749,Empoli,A,Atletico Catania [name from tmapi /club; no TM schedule/report saved],4087,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,0,,senior
+2946654,1995-03-04T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 23,749,Empoli,H,US Avellino 1912 [name from tmapi /club; no TM schedule/report saved],2331,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2946662,1995-03-11T23:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 24,749,Empoli,H,Barletta 1922 [name from tmapi /club; no TM schedule/report saved],5585,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2946691,1995-04-01T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 27,749,Empoli,A,FC Nola 1925 [name from tmapi /club; no TM schedule/report saved],38991,2-0,0-2,regularly_terminated,,True,75,2,0,0,0,0,,,2,0,90,0,,senior
+2946701,1995-04-08T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 28,749,Empoli,A,FC Turris 1944 [name from tmapi /club; no TM schedule/report saved],4096,0-0,0-0,regularly_terminated,,True,76,0,0,0,0,0,,,0,0,90,0,,senior
+2946710,1995-04-22T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 29,749,Empoli,H,Ischia Isola Verde [name from tmapi /club; no TM schedule/report saved],22330,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2946728,1995-05-06T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 31,749,Empoli,H,US Città di Pontedera [name from tmapi /club; no TM schedule/report saved],14888,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,0,,senior
+2946736,1995-05-13T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 32,749,Empoli,A,FC Trapani 1905 [name from tmapi /club; no TM schedule/report saved],4331,1-1,1-1,regularly_terminated,,True,75,1,0,0,0,0,,,1,1,90,0,,senior
+2946748,1995-05-20T22:00:00+00:00,,,94/95,1994,IT3B,,API gameDay 33,749,Empoli,H,AC Siena,1387,2-3,2-3,regularly_terminated,,True,90,2,0,1,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': None}",,2,3,90,0,,senior
+2815977,1995-08-19T22:00:00+00:00,,,95/96,1995,CIT,,API gameDay 1,252,Genoa,A,AS Gualdo Casacastalda [name from tmapi /club; no TM schedule/report saved],4090,4-0,0-4,regularly_terminated,,True,90,2,0,0,0,0,,,4,0,90,0,,senior
+2493642,1995-08-26T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 1,252,Genoa,A,Hellas Verona,276,0-2,2-0,regularly_terminated,,True,78,0,0,0,0,0,,,0,1,90,0,,senior
+2815993,1995-08-30T18:30:00+00:00,,,95/96,1995,CIT,,API gameDay 2,252,Genoa,A,Udinese Calcio,410,0-3,3-0,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,0,,senior
+2496077,1995-09-02T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 2,252,Genoa,H,Reggina Calcio,1386,7-0,7-0,regularly_terminated,,True,90,3,0,1,0,0,,,7,0,90,0,,senior
+2560894,1995-09-09T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 3,252,Genoa,H,FC Pistoiese [name from tmapi /club; no TM schedule/report saved],1307,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,0,,senior
+2561337,1995-09-16T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 4,252,Genoa,A,AC Perugia,839,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,0,,senior
+2561453,1995-09-23T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 5,252,Genoa,H,AC Reggiana 1919 [name from tmapi /club; no TM schedule/report saved],5621,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2561537,1995-09-30T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 6,252,Genoa,A,Chievo Verona,862,1-0,0-1,regularly_terminated,,False,23,0,0,0,1,0,,,0,0,90,0,,senior
+2561549,1995-10-07T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 7,252,Genoa,H,Lucchese Calcio [name from tmapi /club; no TM schedule/report saved],1253,2-1,2-1,regularly_terminated,,False,29,0,0,0,0,0,,,1,0,90,0,,senior
+2561558,1995-10-14T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 8,252,Genoa,H,Cesena FC [name from tmapi /club; no TM schedule/report saved],1429,2-1,2-1,regularly_terminated,,True,80,1,0,0,0,0,,,1,1,90,0,,senior
+2563456,1995-10-21T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 9,252,Genoa,A,Cosenza Calcio [name from tmapi /club; no TM schedule/report saved],4031,1-1,1-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,1,90,0,,senior
+2563957,1995-10-28T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 10,252,Genoa,H,Delfino Pescara 1936 [name from tmapi /club; no TM schedule/report saved],2921,5-1,5-1,regularly_terminated,,True,90,3,0,0,0,0,,,5,1,90,0,,senior
+2565611,1995-11-04T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 11,252,Genoa,A,Brescia Calcio,19,0-2,2-0,regularly_terminated,,True,56,0,0,0,0,0,,,0,2,90,0,,senior
+2566440,1995-11-11T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 12,252,Genoa,H,US Palermo,458,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2567167,1995-11-25T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 13,252,Genoa,A,US Salernitana 1919 [name from tmapi /club; no TM schedule/report saved],380,1-3,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,3,90,0,,senior
+2568551,1995-12-02T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 14,252,Genoa,H,Bologna FC 1909,1025,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2573454,1995-12-09T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 15,252,Genoa,A,US Avellino 1912 [name from tmapi /club; no TM schedule/report saved],2331,3-3,3-3,regularly_terminated,,True,90,1,0,0,0,0,,,3,3,90,0,,senior
+2573466,1995-12-16T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 16,252,Genoa,H,Ancona Calcio,1388,2-1,2-1,regularly_terminated,,True,90,2,0,1,0,0,,,2,1,90,0,,senior
+2573702,1995-12-21T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 17,252,Genoa,A,Calcio Foggia 1920 [name from tmapi /club; no TM schedule/report saved],704,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,0,,senior
+2573797,1996-01-06T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 18,252,Genoa,H,AC Venezia 1907,607,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2577254,1996-01-13T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 19,252,Genoa,A,Fidelis Andria 2018 [name from tmapi /club; no TM schedule/report saved],4085,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,,senior
+2581091,1996-01-20T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 20,252,Genoa,H,Hellas Verona,276,2-2,2-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,2,90,0,,senior
+2581100,1996-01-27T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 21,252,Genoa,A,Reggina Calcio,1386,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,0,,senior
+2582750,1996-02-03T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 22,252,Genoa,A,FC Pistoiese [name from tmapi /club; no TM schedule/report saved],1307,0-0,0-0,regularly_terminated,,True,79,0,0,0,0,0,,,0,0,90,0,,senior
+2583677,1996-03-02T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 25,252,Genoa,H,Chievo Verona,862,3-1,3-1,regularly_terminated,,True,65,2,0,1,0,0,,,2,1,90,0,,senior
+2583711,1996-03-09T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 26,252,Genoa,A,Lucchese Calcio [name from tmapi /club; no TM schedule/report saved],1253,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2584666,1996-03-23T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 27,252,Genoa,A,Cesena FC [name from tmapi /club; no TM schedule/report saved],1429,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2585327,1996-03-30T23:00:00+00:00,,,95/96,1995,IT2,,API gameDay 28,252,Genoa,H,Cosenza Calcio [name from tmapi /club; no TM schedule/report saved],4031,3-0,3-0,regularly_terminated,,True,62,0,0,0,0,0,,,1,0,90,0,,senior
+2585961,1996-04-05T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 29,252,Genoa,A,Delfino Pescara 1936 [name from tmapi /club; no TM schedule/report saved],2921,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2585979,1996-04-13T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 30,252,Genoa,H,Brescia Calcio,19,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,0,,senior
+2586023,1996-04-19T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 31,252,Genoa,A,US Palermo,458,0-4,4-0,regularly_terminated,,True,75,0,0,0,0,0,,,0,3,90,0,,senior
+2606469,1996-04-26T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 32,252,Genoa,H,US Salernitana 1919 [name from tmapi /club; no TM schedule/report saved],380,1-0,1-0,regularly_terminated,,True,78,0,0,0,0,0,,,1,0,90,0,,senior
+2611295,1996-05-04T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 33,252,Genoa,A,Bologna FC 1909,1025,1-2,2-1,regularly_terminated,,False,40,0,0,0,0,0,,,1,1,90,0,,senior
+2612408,1996-05-11T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 34,252,Genoa,H,US Avellino 1912 [name from tmapi /club; no TM schedule/report saved],2331,3-0,3-0,regularly_terminated,,True,82,1,0,1,0,0,,,3,0,90,0,,senior
+2612560,1996-05-18T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 35,252,Genoa,A,Ancona Calcio,1388,3-2,2-3,regularly_terminated,,False,45,0,0,0,0,0,,,2,1,90,0,,senior
+2613354,1996-05-25T22:00:00+00:00,,,95/96,1995,IT2,,API gameDay 36,252,Genoa,H,Calcio Foggia 1920 [name from tmapi /club; no TM schedule/report saved],704,1-1,1-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,0,,senior
+2214831,1996-09-08T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 1,1038,Sampdoria,A,AC Perugia,839,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2428373,1996-09-17T22:00:00+00:00,,,96/97,1996,CIT,,API gameDay 2,1038,Sampdoria,A,Genoa CFC,252,2-2,2-2,regularly_terminated,,True,60,2,0,1,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 0}",,2,2,90,0,,senior
+2214848,1996-09-21T18:30:00+00:00,,,96/97,1996,IT1,,API gameDay 3,1038,Sampdoria,A,AS Roma,12,4-1,1-4,regularly_terminated,,False,36,2,0,0,0,0,,,4,1,90,0,,senior
+2214857,1996-09-29T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 4,1038,Sampdoria,H,SSC Napoli,6195,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2428388,1996-10-01T22:00:00+00:00,,,96/97,1996,CIT,,API gameDay 3,1038,Sampdoria,H,Genoa CFC,252,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2214869,1996-10-13T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 5,1038,Sampdoria,A,Bologna FC 1909,1025,1-2,2-1,regularly_terminated,,True,75,0,0,0,0,0,,,0,2,90,0,,senior
+2214917,1996-12-01T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 11,1038,Sampdoria,A,Hellas Verona,276,1-1,1-1,regularly_terminated,,True,84,1,0,0,0,0,,,1,1,90,0,,senior
+2214928,1996-12-08T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 12,1038,Sampdoria,H,Juventus FC,506,0-1,0-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,0,,senior
+2214940,1996-12-15T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 13,1038,Sampdoria,A,Inter Milan,46,4-3,3-4,regularly_terminated,,True,90,2,0,0,0,0,,,4,3,90,0,,senior
+2214945,1996-12-22T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 14,1038,Sampdoria,H,Vicenza Calcio,2655,2-1,2-1,regularly_terminated,,True,78,2,0,0,0,0,,,2,0,90,0,,senior
+2214955,1997-01-05T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 15,1038,Sampdoria,A,Udinese Calcio,410,5-4,4-5,regularly_terminated,,True,83,2,0,0,0,0,,,5,3,90,0,,senior
+2214963,1997-01-12T19:30:00+00:00,,,96/97,1996,IT1,,API gameDay 16,1038,Sampdoria,H,Cagliari Calcio,1390,4-1,4-1,regularly_terminated,,True,90,2,0,0,0,0,,,4,0,90,0,,senior
+2214976,1997-01-19T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 17,1038,Sampdoria,A,ACF Fiorentina,430,1-1,1-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,1,90,0,,senior
+2214983,1997-01-26T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 18,1038,Sampdoria,H,AC Perugia,839,5-2,5-2,regularly_terminated,,True,90,1,0,1,0,0,,,5,2,90,0,,senior
+2214994,1997-02-02T13:30:00+00:00,,,96/97,1996,IT1,,API gameDay 19,1038,Sampdoria,A,AC Milan,5,3-2,2-3,regularly_terminated,,True,24,0,1,0,0,0,,,1,0,90,0,,senior
+2214998,1997-02-16T14:00:00+00:00,1997-02-16,,96/97,1996,IT1,,20. Matchday,1038,Sampdoria,H,AS Roma,12,1-2,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+2215011,1997-02-23T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 21,1038,Sampdoria,A,SSC Napoli,6195,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2215017,1997-03-02T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 22,1038,Sampdoria,H,Bologna FC 1909,1025,1-2,1-2,regularly_terminated,,True,78,1,0,0,0,0,,,1,1,90,0,,senior
+2215032,1997-03-09T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 23,1038,Sampdoria,A,Atalanta BC,800,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,,senior
+2215036,1997-03-16T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 24,1038,Sampdoria,H,AC Reggiana 1919 [name from tmapi /club; no TM schedule/report saved],5621,3-0,3-0,regularly_terminated,,True,90,2,1,1,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,3,0,90,0,,senior
+2215051,1997-03-23T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 25,1038,Sampdoria,A,Piacenza FC,1408,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,0,,senior
+2215055,1997-04-06T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 26,1038,Sampdoria,A,Parma FC,130,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2215063,1997-04-13T14:00:00+00:00,1997-04-13,,96/97,1996,IT1,,27. Matchday,1038,Sampdoria,H,SS Lazio,398,1-0,1-0,regularly_terminated,,True,90,1,0,1,0,0,,,1,0,90,1,,senior
+2215072,1997-04-20T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 28,1038,Sampdoria,H,Hellas Verona,276,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2215081,1997-05-04T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 29,1038,Sampdoria,A,Juventus FC,506,0-0,0-0,regularly_terminated,,True,77,0,0,0,0,0,,,0,0,90,0,,senior
+2215092,1997-05-11T14:00:00+00:00,,,96/97,1996,IT1,,API gameDay 30,1038,Sampdoria,H,Inter Milan,46,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2215099,1997-05-15T18:30:00+00:00,,,96/97,1996,IT1,,API gameDay 31,1038,Sampdoria,A,Vicenza Calcio,2655,1-1,1-1,regularly_terminated,,True,65,0,0,0,0,0,,,1,1,90,0,,senior
+2215113,1997-05-18T14:30:00+00:00,,,96/97,1996,IT1,,API gameDay 32,1038,Sampdoria,H,Udinese Calcio,410,4-0,4-0,regularly_terminated,,True,90,2,0,1,0,0,,,4,0,90,0,,senior
+2215132,1997-05-25T14:30:00+00:00,,,96/97,1996,IT1,,API gameDay 33,1038,Sampdoria,A,Cagliari Calcio,1390,4-3,3-4,regularly_terminated,,True,88,1,0,0,0,0,,,3,3,90,0,,senior
+2215118,1997-06-01T14:30:00+00:00,,,96/97,1996,IT1,,API gameDay 34,1038,Sampdoria,H,ACF Fiorentina,430,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,0,,senior
+2214523,1997-08-31T18:30:00+00:00,,,97/98,1997,IT1,,API gameDay 1,1038,Sampdoria,H,Vicenza Calcio,2655,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+2428216,1997-09-02T22:00:00+00:00,,,97/98,1997,CIT,,API gameDay 3,1038,Sampdoria,A,Torino FC,416,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,0,,senior
+2214527,1997-09-13T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 2,1038,Sampdoria,A,Brescia Calcio,19,3-3,3-3,regularly_terminated,,True,90,2,0,0,0,0,,,3,3,90,0,,senior
+2267001,1997-09-16T18:30:00+00:00,,,97/98,1997,UEFA,,API gameDay 1,1038,Sampdoria,H,Athletic Bilbao [name from tmapi /club; no TM schedule/report saved],621,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2214540,1997-09-21T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 3,1038,Sampdoria,A,Atalanta BC,800,2-0,0-2,regularly_terminated,,True,86,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,0,,senior
+2428233,1997-09-23T22:00:00+00:00,,,97/98,1997,CIT,,API gameDay 4,1038,Sampdoria,H,Torino FC,416,3-1,3-1,regularly_terminated,,True,78,0,1,0,0,0,,,3,1,90,0,,senior
+2214544,1997-09-27T14:00:00+00:00,1997-09-27,,97/98,1997,IT1,,4. Matchday,1038,Sampdoria,H,Juventus FC,506,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+2267002,1997-09-30T18:30:00+00:00,,,97/98,1997,UEFA,,API gameDay 2,1038,Sampdoria,A,Athletic Bilbao [name from tmapi /club; no TM schedule/report saved],621,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2214556,1997-10-05T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 5,1038,Sampdoria,A,Udinese Calcio,410,2-3,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,0,,senior
+2428244,1997-10-16T18:45:00+00:00,1997-10-16,,97/98,1997,CIT,,Last 16 1st Leg,1038,Sampdoria,A,AC Milan,5,2-3,3-2,regularly_terminated,,True,69,0,0,0,0,0,,,2,1,90,1,,senior
+2214566,1997-10-19T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 6,1038,Sampdoria,H,Piacenza FC,1408,3-1,3-1,regularly_terminated,,True,90,1,0,1,0,0,,,3,1,90,0,,senior
+2214577,1997-11-02T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 7,1038,Sampdoria,H,AC Milan,5,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2214580,1997-11-09T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 8,1038,Sampdoria,A,SS Lazio,398,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2428252,1997-11-18T23:00:00+00:00,1997-11-19,,97/98,1997,CIT,,Last 16 2nd Leg,1038,Sampdoria,H,AC Milan,5,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,1,,senior
+2214596,1997-11-23T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 9,1038,Sampdoria,H,AS Bari,332,1-0,1-0,regularly_terminated,,True,90,0,0,0,1,0,,,1,0,90,0,,senior
+2214603,1997-11-30T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 10,1038,Sampdoria,A,Bologna FC 1909,1025,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+2214608,1997-12-06T13:30:00+00:00,1997-12-06,,97/98,1997,IT1,,11. Matchday,1038,Sampdoria,H,Inter Milan,46,1-1,1-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,1,90,1,,senior
+2214621,1997-12-14T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 12,1038,Sampdoria,A,FC Empoli,749,1-4,4-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,4,90,0,,senior
+2214628,1997-12-21T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 13,1038,Sampdoria,H,SSC Napoli,6195,6-3,6-3,regularly_terminated,,True,90,3,0,2,0,0,,,6,3,90,0,,senior
+2214639,1998-01-04T13:30:00+00:00,1998-01-04,,97/98,1997,IT1,,14. Matchday,1038,Sampdoria,A,AC Fiorentina,430,1-1,1-1,regularly_terminated,,True,90,1,0,0,1,0,,,1,1,90,1,,senior
+2214644,1998-01-11T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 15,1038,Sampdoria,H,Parma FC,130,5-2,5-2,regularly_terminated,,True,90,1,0,0,0,0,,,5,2,90,0,,senior
+2214660,1998-01-18T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 16,1038,Sampdoria,A,US Lecce,1005,3-1,1-3,regularly_terminated,,True,90,2,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,3,1,90,0,,senior
+2214663,1998-01-25T19:30:00+00:00,,,97/98,1997,IT1,,API gameDay 17,1038,Sampdoria,H,AS Roma,12,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2214673,1998-02-01T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 18,1038,Sampdoria,A,Vicenza Calcio,2655,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2214685,1998-02-08T13:30:00+00:00,,,97/98,1997,IT1,,API gameDay 19,1038,Sampdoria,H,Brescia Calcio,19,2-1,2-1,regularly_terminated,,True,90,1,0,1,0,0,,,2,1,90,0,,senior
+2214694,1998-02-11T19:30:00+00:00,,,97/98,1997,IT1,,API gameDay 20,1038,Sampdoria,H,Atalanta BC,800,2-0,2-0,regularly_terminated,,True,86,0,0,0,0,0,,,2,0,90,0,,senior
+2214698,1998-02-15T19:30:00+00:00,,,97/98,1997,IT1,,API gameDay 21,1038,Sampdoria,A,Juventus FC,506,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,3,90,0,,senior
+2214720,1998-03-01T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 23,1038,Sampdoria,A,Piacenza FC,1408,0-1,1-0,regularly_terminated,,True,90,0,0,0,1,0,,,0,1,90,0,,senior
+2214725,1998-03-08T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 24,1038,Sampdoria,A,AC Milan,5,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2214735,1998-03-14T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 25,1038,Sampdoria,H,SS Lazio,398,0-4,0-4,regularly_terminated,,True,90,0,0,0,1,0,,,0,4,90,0,,senior
+2214743,1998-03-22T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 26,1038,Sampdoria,A,AS Bari,332,1-0,0-1,regularly_terminated,,True,89,1,0,0,0,0,,,1,0,90,0,,senior
+2214754,1998-03-29T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 27,1038,Sampdoria,H,Bologna FC 1909,1025,2-3,2-3,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,3,90,0,,senior
+2214764,1998-04-05T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 28,1038,Sampdoria,A,Inter Milan,46,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2214769,1998-04-11T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 29,1038,Sampdoria,H,FC Empoli,749,3-0,3-0,regularly_terminated,,True,90,2,1,0,0,0,,,3,0,90,0,,senior
+2214780,1998-04-19T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 30,1038,Sampdoria,A,SSC Napoli,6195,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+2214791,1998-04-26T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 31,1038,Sampdoria,H,ACF Fiorentina,430,2-0,2-0,regularly_terminated,,True,90,2,0,0,0,0,,,2,0,90,0,,senior
+2214799,1998-05-03T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 32,1038,Sampdoria,A,Parma FC,130,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,2,90,0,,senior
+2214813,1998-05-10T14:00:00+00:00,,,97/98,1997,IT1,,API gameDay 33,1038,Sampdoria,H,US Lecce,1005,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2214815,1998-05-16T14:30:00+00:00,,,97/98,1997,IT1,,API gameDay 34,1038,Sampdoria,A,AS Roma,12,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,2,90,0,,senior
+2234396,1998-07-04T18:30:00+00:00,,,98/99,1998,UI,,API gameDay 3,1038,Sampdoria,H,MSK Rimavska Sobota [name from tmapi /club; no TM schedule/report saved],13903,2-0,2-0,regularly_terminated,,False,32,0,0,0,0,0,,,1,0,90,0,,senior
+2234397,1998-07-11T14:30:00+00:00,,,98/99,1998,UI,,API gameDay 4,1038,Sampdoria,A,MSK Rimavska Sobota [name from tmapi /club; no TM schedule/report saved],13903,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 78, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,0,,senior
+2233654,1998-07-18T16:00:00+00:00,,,98/99,1998,UI,,API gameDay 5,1038,Sampdoria,A,KRC Zuid-West-Vlaanderen (-2002) [name from tmapi /club; no TM schedule/report saved],2478,1-0,0-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,0,90,0,,senior
+2233655,1998-07-25T18:45:00+00:00,,,98/99,1998,UI,,API gameDay 6,1038,Sampdoria,H,KRC Zuid-West-Vlaanderen (-2002) [name from tmapi /club; no TM schedule/report saved],2478,3-0,3-0,regularly_terminated,,True,90,2,1,1,0,0,,,3,0,90,0,,senior
+2233650,1998-07-29T18:45:00+00:00,,,98/99,1998,UI,,API gameDay 7,1038,Sampdoria,A,Bologna FC 1909,1025,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2233651,1998-08-05T18:45:00+00:00,,,98/99,1998,UI,,API gameDay 8,1038,Sampdoria,H,Bologna FC 1909,1025,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,0,,senior
+2428147,1998-09-09T18:30:00+00:00,,,98/99,1998,CIT,,API gameDay 3,1038,Sampdoria,H,Hellas Verona,276,2-0,2-0,regularly_terminated,,True,66,1,0,0,0,0,,,2,0,90,0,,senior
+2214212,1998-09-12T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 1,1038,Sampdoria,A,Udinese Calcio,410,2-2,2-2,regularly_terminated,,True,78,1,0,0,0,0,,,2,2,90,0,,senior
+2214228,1998-09-20T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 2,1038,Sampdoria,H,AC Perugia,839,1-1,1-1,regularly_terminated,,True,80,0,0,0,1,0,,,1,1,90,0,,senior
+2214341,1999-01-06T13:30:00+00:00,,,98/99,1998,IT1,,API gameDay 15,1038,Sampdoria,A,ACF Fiorentina,430,0-1,1-0,regularly_terminated,,False,32,0,0,0,0,0,,,0,0,90,0,,senior
+2214345,1999-01-10T13:30:00+00:00,,,98/99,1998,IT1,,API gameDay 16,1038,Sampdoria,H,Bologna FC 1909,1025,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2214361,1999-01-17T13:30:00+00:00,,,98/99,1998,IT1,,API gameDay 17,1038,Sampdoria,A,AS Bari,332,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2214365,1999-01-24T13:30:00+00:00,,,98/99,1998,IT1,,API gameDay 18,1038,Sampdoria,H,Udinese Calcio,410,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2214381,1999-01-31T13:30:00+00:00,,,98/99,1998,IT1,,API gameDay 19,1038,Sampdoria,A,AC Perugia,839,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2214388,1999-02-07T13:30:00+00:00,,,98/99,1998,IT1,,API gameDay 20,1038,Sampdoria,H,Cagliari Calcio,1390,0-0,0-0,regularly_terminated,,True,87,0,0,0,0,0,,,0,0,90,0,,senior
+2214399,1999-02-14T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 21,1038,Sampdoria,A,AS Roma,12,1-3,3-1,regularly_terminated,,True,81,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,0,,senior
+2214401,1999-02-21T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 22,1038,Sampdoria,H,Piacenza FC,1408,3-2,3-2,regularly_terminated,,True,90,1,1,1,0,0,,,3,2,90,0,,senior
+2214414,1999-02-28T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 23,1038,Sampdoria,A,FC Empoli,749,1-0,0-1,regularly_terminated,,True,58,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,0,,senior
+2214421,1999-03-07T19:30:00+00:00,,,98/99,1998,IT1,,API gameDay 24,1038,Sampdoria,H,Juventus FC,506,1-2,1-2,regularly_terminated,,True,80,0,0,0,0,0,,,1,1,90,0,,senior
+2214431,1999-03-14T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 25,1038,Sampdoria,A,US Salernitana 1919 [name from tmapi /club; no TM schedule/report saved],380,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2214440,1999-03-21T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 26,1038,Sampdoria,H,Inter Milan,46,4-0,4-0,regularly_terminated,,True,75,3,1,1,0,0,,,4,0,90,0,,senior
+2214448,1999-04-03T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 27,1038,Sampdoria,A,Vicenza Calcio,2655,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2214457,1999-04-11T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 28,1038,Sampdoria,H,AC Venezia 1907,607,2-1,2-1,regularly_terminated,,True,89,1,0,1,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,1,90,0,,senior
+2214463,1999-04-17T18:30:00+00:00,,,98/99,1998,IT1,,API gameDay 29,1038,Sampdoria,A,Parma FC,130,1-1,1-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,1,90,0,,senior
+2214479,1999-04-25T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 30,1038,Sampdoria,H,SS Lazio,398,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2214483,1999-05-02T14:00:00+00:00,,,98/99,1998,IT1,,API gameDay 31,1038,Sampdoria,A,AC Milan,5,2-3,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,0,,senior
+2214498,1999-05-09T14:00:00+00:00,1999-05-09,,98/99,1998,IT1,,32. Matchday,1038,Sampdoria,H,AC Fiorentina,430,3-2,3-2,regularly_terminated,,True,90,2,1,0,0,0,,,3,2,90,1,,senior
+2214507,1999-05-16T14:30:00+00:00,,,98/99,1998,IT1,,API gameDay 33,1038,Sampdoria,A,Bologna FC 1909,1025,2-2,2-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,2,90,0,,senior
+2214509,1999-05-23T14:30:00+00:00,,,98/99,1998,IT1,,API gameDay 34,1038,Sampdoria,H,AS Bari,332,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,0,,senior
+2211294,1999-08-29T13:00:00+00:00,,Sun 29/08/1999,99/00,1999,IT1,Serie A,1,12,Roma,A,Piacenza FC,1408,1-1,1-1,regularly_terminated,,True,84,0,0,0,0,0,,,1,1,90,0,,senior
+2211301,1999-09-12T18:30:00+00:00,,Sun 12/09/1999,99/00,1999,IT1,Serie A,2,12,Roma,H,Inter Milan,46,0-0,0-0,regularly_terminated,,True,63,0,0,0,0,0,,,0,0,90,0,,senior
+938540,1999-09-16T19:30:00+00:00,,Thu 16/09/1999,99/00,1999,UEFA,UEFA-Cup (- 2009),First Round 1st leg,12,Roma,H,Vitória Setúbal FC,1085,7-0,7-0,regularly_terminated,,True,74,1,1,0,0,0,,,6,0,90,0,,senior
+2211311,1999-09-19T13:00:00+00:00,,Sun 19/09/1999,99/00,1999,IT1,Serie A,3,12,Roma,A,AC Venezia 1907,607,3-1,1-3,regularly_terminated,,True,55,0,0,0,0,0,,,2,0,90,0,,senior
+2211318,1999-09-26T13:00:00+00:00,1999-09-26,Sun 26/09/1999,99/00,1999,IT1,Serie A,4. Matchday,12,Roma,H,AC Perugia,839,3-1,3-1,regularly_terminated,,True,90,1,0,0,0,0,,,3,1,90,1,,senior
+2211333,1999-10-03T13:00:00+00:00,,Sun 03/10/1999,99/00,1999,IT1,Serie A,5,12,Roma,A,AC Fiorentina,430,3-1,1-3,regularly_terminated,,True,68,0,0,0,0,0,,,3,0,90,0,,senior
+2211337,1999-10-17T18:30:00+00:00,,Sun 17/10/1999,99/00,1999,IT1,Serie A,6,12,Roma,H,Juventus FC,506,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+938598,1999-10-21T17:00:00+00:00,1999-10-21,Thu 21/10/1999,99/00,1999,UEFA,UEFA-Cup (- 2009),Second Round 1st leg,12,Roma,A,IFK Göteborg,801,2-0,0-2,regularly_terminated,,True,61,2,0,0,0,0,,,2,0,90,1,,senior
+2211348,1999-10-24T18:30:00+00:00,,Sun 24/10/1999,99/00,1999,IT1,Serie A,7,12,Roma,A,Torino Calcio,416,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2211358,1999-10-31T14:00:00+00:00,1999-10-31,Sun 31/10/1999,99/00,1999,IT1,Serie A,8. Matchday,12,Roma,H,Cagliari Calcio,1390,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+938621,1999-11-04T17:00:00+00:00,1999-11-04,Thu 04/11/1999,99/00,1999,UEFA,UEFA-Cup (- 2009),Second Round 2nd leg,12,Roma,H,IFK Göteborg,801,1-0,1-0,regularly_terminated,,True,54,0,0,0,0,0,,,0,0,90,1,,senior
+2211365,1999-11-07T14:00:00+00:00,1999-11-07,Sun 07/11/1999,99/00,1999,IT1,Serie A,9. Matchday,12,Roma,A,Reggina Calcio,1386,4-0,0-4,regularly_terminated,,True,84,1,0,1,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,4,0,90,1,,senior
+2211375,1999-11-21T14:00:00+00:00,1999-11-21,Sun 21/11/1999,99/00,1999,IT1,Serie A,10. Matchday,12,Roma,H,SS Lazio,398,4-1,4-1,regularly_terminated,,True,90,2,0,0,0,0,,,4,1,90,1,,senior
+938650,1999-11-25T20:15:00+00:00,1999-11-25,Thu 25/11/1999,99/00,1999,UEFA,UEFA-Cup (- 2009),3rd round 1st leg,12,Roma,H,Newcastle United,762,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+2211382,1999-11-28T14:00:00+00:00,,Sun 28/11/1999,99/00,1999,IT1,Serie A,11,12,Roma,A,Udinese Calcio,410,2-0,0-2,regularly_terminated,,True,57,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,0,,senior
+2211393,1999-12-05T14:00:00+00:00,1999-12-05,Sun 05/12/1999,99/00,1999,IT1,Serie A,12. Matchday,12,Roma,H,US Lecce,1005,3-2,3-2,regularly_terminated,,True,89,0,1,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,3,2,90,1,,senior
+938666,1999-12-09T20:15:00+00:00,1999-12-09,Thu 09/12/1999,99/00,1999,UEFA,UEFA-Cup (- 2009),3rd round 2nd leg,12,Roma,A,Newcastle United,762,0-0,0-0,regularly_terminated,,True,65,0,0,0,0,0,,,0,0,90,1,,senior
+2211404,1999-12-12T14:00:00+00:00,,Sun 12/12/1999,99/00,1999,IT1,Serie A,13,12,Roma,A,Bologna FC 1909,1025,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,0,,senior
+2428127,1999-12-14T23:00:00+00:00,,Wed 15/12/1999,99/00,1999,CIT,Italy Cup,Last 16 2nd Leg,12,Roma,A,Piacenza FC,1408,3-0,0-3,extra_time,,True,120,0,1,0,0,0,,,3,0,120,0,,senior
+2211419,2000-01-06T14:00:00+00:00,2000-01-06,Thu 06/01/2000,99/00,1999,IT1,Serie A,15. Matchday,12,Roma,H,AS Bari,332,3-1,3-1,regularly_terminated,,True,87,3,0,1,0,0,,,3,1,90,1,,senior
+2211427,2000-01-09T19:30:00+00:00,2000-01-09,Sun 09/01/2000,99/00,1999,IT1,Serie A,16. Matchday,12,Roma,A,AC Milan,5,2-2,2-2,regularly_terminated,,True,73,1,0,0,0,0,,,2,2,90,1,,senior
+2428131,2000-01-11T23:00:00+00:00,2000-01-12,Wed 12/01/2000,99/00,1999,CIT,Italy Cup,Quarter-Finals 1st Leg,12,Roma,H,Cagliari Calcio,1390,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,1,,senior
+2211437,2000-01-16T14:00:00+00:00,2000-01-16,Sun 16/01/2000,99/00,1999,IT1,Serie A,17. Matchday,12,Roma,H,Hellas Verona,276,3-1,3-1,regularly_terminated,,True,90,1,1,0,0,0,,,3,1,90,1,,senior
+2211443,2000-01-22T14:00:00+00:00,,Sat 22/01/2000,99/00,1999,IT1,Serie A,18,12,Roma,H,Piacenza FC,1408,2-1,2-1,regularly_terminated,,True,78,0,0,0,0,0,,,2,1,90,0,,senior
+2428134,2000-01-24T23:00:00+00:00,2000-01-25,Tue 25/01/2000,99/00,1999,CIT,Italy Cup,Quarter-Finals 2nd Leg,12,Roma,A,Cagliari Calcio,1390,0-1,1-0,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,1,,senior
+2211457,2000-01-30T19:30:00+00:00,,Sun 30/01/2000,99/00,1999,IT1,Serie A,19,12,Roma,A,Inter Milan,46,1-2,2-1,regularly_terminated,,True,84,0,0,0,0,0,,,1,2,90,0,,senior
+2211468,2000-02-06T14:00:00+00:00,2000-02-06,Sun 06/02/2000,99/00,1999,IT1,Serie A,20. Matchday,12,Roma,H,AC Venezia 1907,607,5-0,5-0,regularly_terminated,,True,60,1,1,0,0,0,,,3,0,90,1,,senior
+2211471,2000-02-13T14:00:00+00:00,2000-02-13,Sun 13/02/2000,99/00,1999,IT1,Serie A,21. Matchday,12,Roma,A,AC Perugia,839,2-2,2-2,regularly_terminated,,True,82,1,1,1,0,0,,,2,2,90,1,,senior
+2211478,2000-02-19T19:30:00+00:00,,Sat 19/02/2000,99/00,1999,IT1,Serie A,22,12,Roma,H,AC Fiorentina,430,4-0,4-0,regularly_terminated,,True,90,3,0,0,0,0,,,4,0,90,0,,senior
+2211490,2000-02-27T19:30:00+00:00,,Sun 27/02/2000,99/00,1999,IT1,Serie A,23,12,Roma,A,Juventus FC,506,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+938672,2000-03-02T17:00:00+00:00,2000-03-02,Thu 02/03/2000,99/00,1999,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,12,Roma,H,Leeds United,399,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2211499,2000-03-05T14:00:00+00:00,,Sun 05/03/2000,99/00,1999,IT1,Serie A,24,12,Roma,H,Torino Calcio,416,1-0,1-0,regularly_terminated,,True,67,0,0,0,0,0,,,1,0,90,0,,senior
+938683,2000-03-09T20:00:00+00:00,2000-03-09,Thu 09/03/2000,99/00,1999,UEFA,UEFA-Cup (- 2009),Last 16 2nd Leg,12,Roma,A,Leeds United,399,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+2211512,2000-03-12T14:00:00+00:00,,Sun 12/03/2000,99/00,1999,IT1,Serie A,25,12,Roma,A,Cagliari Calcio,1390,0-1,1-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,0,,senior
+2211518,2000-03-19T14:00:00+00:00,,Sun 19/03/2000,99/00,1999,IT1,Serie A,26,12,Roma,H,Reggina Calcio,1386,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2211524,2000-03-25T14:00:00+00:00,2000-03-25,Sat 25/03/2000,99/00,1999,IT1,Serie A,27. Matchday,12,Roma,A,SS Lazio,398,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,1,,senior
+2211557,2000-04-16T13:00:00+00:00,2000-04-16,Sun 16/04/2000,99/00,1999,IT1,Serie A,30. Matchday,12,Roma,H,Bologna FC 1909,1025,2-0,2-0,regularly_terminated,,True,90,1,0,1,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,,senior
+2211566,2000-04-22T13:00:00+00:00,,Sat 22/04/2000,99/00,1999,IT1,Serie A,31,12,Roma,H,AC Parma,130,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2211571,2000-04-30T13:00:00+00:00,,Sun 30/04/2000,99/00,1999,IT1,Serie A,32,12,Roma,A,AS Bari,332,0-0,0-0,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,0,,senior
+2211585,2000-05-07T13:00:00+00:00,,Sun 07/05/2000,99/00,1999,IT1,Serie A,33,12,Roma,H,AC Milan,5,1-1,1-1,regularly_terminated,,True,73,0,0,0,0,0,,,1,0,90,0,,senior
+2211594,2000-05-14T13:00:00+00:00,,Sun 14/05/2000,99/00,1999,IT1,Serie A,34,12,Roma,A,Hellas Verona,276,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,0,,senior
+2264619,2000-09-14T13:45:00+00:00,2000-09-14,Thu 14/09/2000,00/01,2000,UEFA,UEFA-Cup (- 2009),First Round 1st leg,12,Roma,A,ND Gorica,5862,4-1,1-4,regularly_terminated,,True,90,0,1,0,1,0,,,4,1,90,1,,senior
+2428014,2000-09-17T19:00:00+00:00,2000-09-17,Sun 17/09/2000,00/01,2000,CIT,Italy Cup,Last 16 1st Leg,12,Roma,H,Atalanta BC,800,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+2428017,2000-09-22T19:00:00+00:00,2000-09-22,Fri 22/09/2000,00/01,2000,CIT,Italy Cup,Last 16 2nd Leg,12,Roma,A,Atalanta BC,800,2-4,4-2,regularly_terminated,,True,79,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 301}",,1,3,90,1,,senior
+2264620,2000-09-28T16:30:00+00:00,2000-09-28,Thu 28/09/2000,00/01,2000,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,12,Roma,H,ND Gorica,5862,7-0,7-0,regularly_terminated,,True,45,2,1,0,0,0,,,5,0,90,1,,senior
+2217279,2000-10-22T13:00:00+00:00,2000-10-22,Sun 22/10/2000,00/01,2000,IT1,Serie A,3. Matchday,12,Roma,H,Vicenza Calcio,2655,3-1,3-1,regularly_terminated,,False,30,1,0,0,0,0,,,2,1,90,1,,senior
+2264727,2000-10-26T20:30:00+00:00,2000-10-26,Thu 26/10/2000,00/01,2000,UEFA,UEFA-Cup (- 2009),Second Round 1st leg,12,Roma,A,Boavista FC,2503,1-0,0-1,regularly_terminated,,True,84,1,0,0,0,0,,,1,0,90,1,,senior
+2217288,2000-11-01T19:30:00+00:00,,Wed 01/11/2000,00/01,2000,IT1,Serie A,4,12,Roma,A,Inter Milan,46,0-2,2-0,regularly_terminated,,False,23,0,0,0,0,0,,,0,1,90,0,,senior
+2264728,2000-11-09T17:15:00+00:00,2000-11-09,Thu 09/11/2000,00/01,2000,UEFA,UEFA-Cup (- 2009),Second Round 2nd leg,12,Roma,H,Boavista FC,2503,1-1,1-1,regularly_terminated,,True,65,0,0,0,0,0,,,1,1,90,1,,senior
+2217308,2000-11-12T14:00:00+00:00,2000-11-12,Sun 12/11/2000,00/01,2000,IT1,Serie A,6. Matchday,12,Roma,H,Reggina Calcio,1386,2-1,2-1,regularly_terminated,,True,85,1,0,0,0,0,,,2,1,90,1,,senior
+2217317,2000-11-19T14:00:00+00:00,,Sun 19/11/2000,00/01,2000,IT1,Serie A,7,12,Roma,A,Hellas Verona,276,4-1,1-4,regularly_terminated,,False,17,0,0,0,0,0,,,1,0,90,0,,senior
+940774,2000-11-23T19:45:00+00:00,2000-11-23,Thu 23/11/2000,00/01,2000,UEFA,UEFA-Cup (- 2009),3rd round 1st leg,12,Roma,H,Hamburger SV,41,1-0,1-0,regularly_terminated,,True,79,0,0,0,0,0,,,1,0,90,1,,senior
+2217324,2000-11-26T19:30:00+00:00,,Sun 26/11/2000,00/01,2000,IT1,Serie A,8,12,Roma,H,AC Fiorentina,430,1-0,1-0,regularly_terminated,,False,22,0,0,0,0,0,,,1,0,90,0,,senior
+2217336,2000-12-03T14:00:00+00:00,,Sun 03/12/2000,00/01,2000,IT1,Serie A,9,12,Roma,A,AC Perugia,839,0-0,0-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,,senior
+940780,2000-12-07T19:00:00+00:00,2000-12-07,Thu 07/12/2000,00/01,2000,UEFA,UEFA-Cup (- 2009),3rd round 2nd leg,12,Roma,A,Hamburger SV,41,3-0,0-3,regularly_terminated,,True,90,0,2,0,0,0,,,3,0,90,1,,senior
+2217344,2000-12-10T14:00:00+00:00,,Sun 10/12/2000,00/01,2000,IT1,Serie A,10,12,Roma,H,Udinese Calcio,410,2-1,2-1,regularly_terminated,,False,5,0,0,0,0,0,,,0,0,90,0,,senior
+2217362,2000-12-22T19:30:00+00:00,,Fri 22/12/2000,00/01,2000,IT1,Serie A,12,12,Roma,H,Juventus FC,506,0-0,0-0,regularly_terminated,,False,5,0,0,0,0,0,,,0,0,90,0,,senior
+2217376,2001-01-07T14:00:00+00:00,2001-01-07,Sun 07/01/2001,00/01,2000,IT1,Serie A,13. Matchday,12,Roma,A,Atalanta BC,800,2-0,0-2,regularly_terminated,,True,69,0,1,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,,senior
+2217380,2001-01-14T14:00:00+00:00,,Sun 14/01/2001,00/01,2000,IT1,Serie A,14,12,Roma,H,AS Bari,332,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2217391,2001-01-21T19:30:00+00:00,,Sun 21/01/2001,00/01,2000,IT1,Serie A,15,12,Roma,A,AC Milan,5,2-3,3-2,regularly_terminated,,False,29,0,0,0,0,0,,,1,0,90,0,,senior
+2217408,2001-02-04T14:00:00+00:00,,Sun 04/02/2001,00/01,2000,IT1,Serie A,17,12,Roma,A,AC Parma,130,2-1,1-2,regularly_terminated,,False,29,0,0,0,0,0,,,2,0,90,0,,senior
+2217415,2001-02-11T14:00:00+00:00,,Sun 11/02/2001,00/01,2000,IT1,Serie A,18,12,Roma,A,Bologna FC 1909,1025,2-1,1-2,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,0,,senior
+2264751,2001-02-15T13:00:00+00:00,2001-02-15,Thu 15/02/2001,00/01,2000,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,12,Roma,H,Liverpool FC,31,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+2217426,2001-02-18T14:00:00+00:00,,Sun 18/02/2001,00/01,2000,IT1,Serie A,19,12,Roma,H,US Lecce,1005,1-0,1-0,regularly_terminated,,True,84,0,0,0,0,0,,,1,0,90,0,,senior
+2264752,2001-02-22T13:00:00+00:00,2001-02-22,Thu 22/02/2001,00/01,2000,UEFA,UEFA-Cup (- 2009),Last 16 2nd Leg,12,Roma,A,Liverpool FC,31,1-0,0-1,regularly_terminated,,True,78,0,0,0,0,0,"{'minute': 4, 'minuteOvertime': 0, 'actionId': None}",,1,0,90,1,,senior
+2217432,2001-02-25T14:00:00+00:00,2001-02-25,Sun 25/02/2001,00/01,2000,IT1,Serie A,20. Matchday,12,Roma,A,Vicenza Calcio,2655,2-0,0-2,regularly_terminated,,False,56,1,0,0,0,0,,,2,0,90,1,,senior
+2217441,2001-03-04T19:30:00+00:00,2001-03-04,Sun 04/03/2001,00/01,2000,IT1,Serie A,21. Matchday,12,Roma,H,Inter Milan,46,3-2,3-2,regularly_terminated,,True,88,2,0,0,0,0,,,3,2,90,1,,senior
+2217457,2001-03-11T14:00:00+00:00,2001-03-11,Sun 11/03/2001,00/01,2000,IT1,Serie A,22. Matchday,12,Roma,H,Brescia Calcio,19,3-1,3-1,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,1,,senior
+2217461,2001-03-18T19:30:00+00:00,,Sun 18/03/2001,00/01,2000,IT1,Serie A,23,12,Roma,A,Reggina Calcio,1386,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2217471,2001-04-01T13:00:00+00:00,2001-04-01,Sun 01/04/2001,00/01,2000,IT1,Serie A,24. Matchday,12,Roma,H,Hellas Verona,276,3-1,3-1,regularly_terminated,,True,81,1,0,0,0,0,,,3,1,90,1,,senior
+2217484,2001-04-09T13:00:00+00:00,,Mon 09/04/2001,00/01,2000,IT1,Serie A,25,12,Roma,A,AC Fiorentina,430,1-3,3-1,regularly_terminated,,False,31,0,0,0,0,0,,,0,1,90,0,,senior
+2217486,2001-04-14T13:00:00+00:00,,Sat 14/04/2001,00/01,2000,IT1,Serie A,26,12,Roma,H,AC Perugia,839,2-2,2-2,regularly_terminated,,False,45,0,0,0,0,0,,,2,1,90,0,,senior
+2217497,2001-04-22T13:00:00+00:00,,Sun 22/04/2001,00/01,2000,IT1,Serie A,27,12,Roma,A,Udinese Calcio,410,3-1,1-3,regularly_terminated,,True,82,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 303}",,3,1,90,0,,senior
+2217515,2001-05-06T18:30:00+00:00,2001-05-06,Sun 06/05/2001,00/01,2000,IT1,Serie A,29. Matchday,12,Roma,A,Juventus FC,506,2-2,2-2,regularly_terminated,,False,45,1,0,0,0,0,,,2,0,90,1,,senior
+2217528,2001-05-12T13:00:00+00:00,2001-05-12,Sat 12/05/2001,00/01,2000,IT1,Serie A,30. Matchday,12,Roma,H,Atalanta BC,800,1-0,1-0,regularly_terminated,,True,83,1,0,0,0,0,,,1,0,90,1,,senior
+2217534,2001-05-19T22:00:00+00:00,,Sun 20/05/2001,00/01,2000,IT1,Serie A,31,12,Roma,A,AS Bari,332,4-1,1-4,regularly_terminated,,True,78,0,0,0,0,0,,,3,0,90,0,,senior
+2217540,2001-05-27T18:30:00+00:00,2001-05-27,Sun 27/05/2001,00/01,2000,IT1,Serie A,32. Matchday,12,Roma,H,AC Milan,5,1-1,1-1,regularly_terminated,,False,45,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+2217551,2001-06-10T13:00:00+00:00,,Sun 10/06/2001,00/01,2000,IT1,Serie A,33,12,Roma,A,SSC Napoli,6195,2-2,2-2,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+2217565,2001-06-17T13:00:00+00:00,2001-06-17,Sun 17/06/2001,00/01,2000,IT1,Serie A,34. Matchday,12,Roma,H,AC Parma,130,3-1,3-1,regularly_terminated,,True,80,1,1,0,0,0,,,3,0,90,1,,senior
+2426518,2001-08-19T18:45:00+00:00,2001-08-19,Sun 19/08/2001,01/02,2001,SCI,Supercoppa Italiana,Final,12,Roma,H,AC Fiorentina,430,3-0,3-0,regularly_terminated,,True,61,1,0,0,0,0,,,2,0,90,1,,senior
+1124218,2001-08-26T18:30:00+00:00,,Sun 26/08/2001,01/02,2001,IT1,Serie A,1,12,Roma,A,Hellas Verona,276,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1023460,2001-09-11T18:45:00+00:00,2001-09-11,Tue 11/09/2001,01/02,2001,CL,UEFA Champions League,Group A,12,Roma,H,Real Madrid,418,1-2,1-2,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,1,,senior
+1127554,2001-09-16T13:00:00+00:00,,Sun 16/09/2001,01/02,2001,IT1,Serie A,3,12,Roma,A,Piacenza FC,1408,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1023484,2001-09-19T18:45:00+00:00,2001-09-19,Wed 19/09/2001,01/02,2001,CL,UEFA Champions League,Group A,12,Roma,A,RSC Anderlecht,58,0-0,0-0,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,1,,senior
+1127563,2001-09-23T13:00:00+00:00,,Sun 23/09/2001,01/02,2001,IT1,Serie A,4,12,Roma,H,AC Fiorentina,430,2-1,2-1,regularly_terminated,,True,60,0,0,0,0,0,,,1,1,90,0,,senior
+1023502,2001-09-26T18:45:00+00:00,2001-09-26,Wed 26/09/2001,01/02,2001,CL,UEFA Champions League,Group A,12,Roma,H,Lokomotiv Moskau,932,2-1,2-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,1,,senior
+1133192,2001-09-29T18:30:00+00:00,2001-09-29,Sat 29/09/2001,01/02,2001,IT1,Serie A,5. Matchday,12,Roma,A,Juventus FC,506,2-0,0-2,regularly_terminated,,False,11,0,1,0,0,0,,,1,0,90,1,,senior
+1133211,2001-10-13T18:30:00+00:00,,Sat 13/10/2001,01/02,2001,IT1,Serie A,7,12,Roma,A,AC Perugia,839,0-0,0-0,regularly_terminated,,True,83,0,0,0,0,0,,,0,0,90,0,,senior
+1133310,2002-01-20T14:00:00+00:00,2002-01-20,Sun 20/01/2002,01/02,2001,IT1,Serie A,19. Matchday,12,Roma,A,Udinese Calcio,410,1-1,1-1,regularly_terminated,,False,35,0,1,0,0,0,,,1,0,90,1,,senior
+1133334,2002-02-03T14:00:00+00:00,,Sun 03/02/2002,01/02,2001,IT1,Serie A,21,12,Roma,A,AC Fiorentina,430,2-2,2-2,regularly_terminated,,False,24,0,0,0,0,0,,,1,0,90,0,,senior
+1133404,2002-02-17T14:00:00+00:00,,Sun 17/02/2002,01/02,2001,IT1,Serie A,23,12,Roma,A,Brescia Calcio,19,0-0,0-0,regularly_terminated,,True,69,0,0,0,0,0,,,0,0,90,0,,senior
+1133406,2002-02-23T19:30:00+00:00,2002-02-23,Sat 23/02/2002,01/02,2001,IT1,Serie A,24. Matchday,12,Roma,H,AC Perugia,839,1-0,1-0,regularly_terminated,,True,70,1,0,0,0,0,,,1,0,90,1,,senior
+1023582,2002-02-26T19:45:00+00:00,2002-02-26,Tue 26/02/2002,01/02,2001,CL,UEFA Champions League,Group 2,12,Roma,H,FC Barcelona,131,3-0,3-0,regularly_terminated,,False,45,1,0,0,0,0,,,3,0,90,1,,senior
+1133434,2002-03-03T14:00:00+00:00,,Sun 03/03/2002,01/02,2001,IT1,Serie A,25,12,Roma,A,US Lecce,1005,1-1,1-1,regularly_terminated,,True,70,0,0,0,0,0,,,1,0,90,0,,senior
+1133512,2002-03-10T19:30:00+00:00,2002-03-10,Sun 10/03/2002,01/02,2001,IT1,Serie A,26. Matchday,12,Roma,A,SS Lazio,398,5-1,1-5,regularly_terminated,,True,75,4,0,0,0,0,,,5,1,90,1,,senior
+1023594,2002-03-13T19:45:00+00:00,2002-03-13,Wed 13/03/2002,01/02,2001,CL,UEFA Champions League,Group 2,12,Roma,H,Galatasaray,141,1-1,1-1,regularly_terminated,,True,55,0,0,0,0,0,"{'minute': 23, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+1133513,2002-03-16T19:30:00+00:00,2002-03-16,Sat 16/03/2002,01/02,2001,IT1,Serie A,27. Matchday,12,Roma,H,Atalanta BC,800,3-1,3-1,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,1,,senior
+1023598,2002-03-19T19:45:00+00:00,2002-03-19,Tue 19/03/2002,01/02,2001,CL,UEFA Champions League,Group 2,12,Roma,A,Liverpool FC,31,0-2,2-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,1,,senior
+1133530,2002-03-24T19:30:00+00:00,2002-03-24,Sun 24/03/2002,01/02,2001,IT1,Serie A,28. Matchday,12,Roma,A,Inter Milan,46,1-3,3-1,regularly_terminated,,True,81,0,1,0,0,0,,,1,3,90,1,,senior
+1133531,2002-03-30T14:00:00+00:00,2002-03-30,Sat 30/03/2002,01/02,2001,IT1,Serie A,29. Matchday,12,Roma,H,Bologna FC 1909,1025,3-1,3-1,regularly_terminated,,True,89,1,1,0,0,0,,,3,1,90,1,,senior
+1133542,2002-04-07T13:00:00+00:00,2002-04-07,Sun 07/04/2002,01/02,2001,IT1,Serie A,30. Matchday,12,Roma,A,AC Venezia 1907,607,2-2,2-2,regularly_terminated,,False,36,2,0,2,0,0,,,2,2,90,1,,senior
+1133549,2002-04-14T13:00:00+00:00,,Sun 14/04/2002,01/02,2001,IT1,Serie A,31,12,Roma,H,AC Parma,130,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,,senior
+1133561,2002-04-21T13:00:00+00:00,,Sun 21/04/2002,01/02,2001,IT1,Serie A,32,12,Roma,A,AC Milan,5,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1133567,2002-04-28T13:00:00+00:00,2002-04-28,Sun 28/04/2002,01/02,2001,IT1,Serie A,33. Matchday,12,Roma,H,Chievo Verona,862,5-0,5-0,regularly_terminated,,True,77,3,0,1,0,0,,,4,0,90,1,,senior
+1133577,2002-05-05T13:00:00+00:00,2002-05-05,Sun 05/05/2002,01/02,2001,IT1,Serie A,34. Matchday,12,Roma,A,Torino Calcio,416,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+1022412,2002-09-14T13:00:00+00:00,,Sat 14/09/2002,02/03,2002,IT1,Serie A,2,12,Roma,A,Bologna FC 1909,1025,1-2,2-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,2,90,0,,senior
+985062,2002-09-17T18:45:00+00:00,2002-09-17,Tue 17/09/2002,02/03,2002,CL,UEFA Champions League,Group C,12,Roma,H,Real Madrid,418,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 34, 'minuteOvertime': 0, 'actionId': 300}",,0,3,90,1,,senior
+1022428,2002-09-22T18:30:00+00:00,,Sun 22/09/2002,02/03,2002,IT1,Serie A,3,12,Roma,H,Modena FC,1385,1-2,1-2,regularly_terminated,,True,60,0,0,0,0,0,,,1,1,90,0,,senior
+1019515,2002-09-25T18:45:00+00:00,2002-09-25,Wed 25/09/2002,02/03,2002,CL,UEFA Champions League,Group C,12,Roma,A,AEK Athens,2441,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+1022433,2002-09-29T13:00:00+00:00,,Sun 29/09/2002,02/03,2002,IT1,Serie A,4,12,Roma,A,Brescia Calcio,19,3-2,2-3,regularly_terminated,,True,67,0,0,0,0,0,,,2,1,90,0,,senior
+1019525,2002-10-02T18:45:00+00:00,2002-10-02,Wed 02/10/2002,02/03,2002,CL,UEFA Champions League,Group C,12,Roma,A,KRC Genk,1184,1-0,0-1,regularly_terminated,,False,22,0,0,0,0,0,,,1,0,90,1,,senior
+1022439,2002-10-05T18:30:00+00:00,2002-10-05,Sat 05/10/2002,02/03,2002,IT1,Serie A,5. Matchday,12,Roma,H,Udinese Calcio,410,4-1,4-1,regularly_terminated,,True,77,1,0,0,0,0,,,2,1,90,1,,senior
+1022447,2002-10-19T16:00:00+00:00,,Sat 19/10/2002,02/03,2002,IT1,Serie A,6,12,Roma,A,FC Empoli,749,3-1,1-3,regularly_terminated,,False,19,0,0,0,0,0,,,1,1,90,0,,senior
+1019535,2002-10-22T18:45:00+00:00,2002-10-22,Tue 22/10/2002,02/03,2002,CL,UEFA Champions League,Group C,12,Roma,H,KRC Genk,1184,0-0,0-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,,senior
+1022464,2002-10-27T19:30:00+00:00,,Sun 27/10/2002,02/03,2002,IT1,Serie A,7,12,Roma,A,SS Lazio,398,2-2,2-2,regularly_terminated,,True,62,0,0,0,0,0,,,1,1,90,0,,senior
+1019553,2002-10-30T19:45:00+00:00,2002-10-30,Wed 30/10/2002,02/03,2002,CL,UEFA Champions League,Group C,12,Roma,A,Real Madrid,418,1-0,0-1,regularly_terminated,,True,72,0,1,0,0,0,,,1,0,90,1,,senior
+1022467,2002-11-03T14:00:00+00:00,,Sun 03/11/2002,02/03,2002,IT1,Serie A,8,12,Roma,H,AC Perugia,839,2-2,2-2,regularly_terminated,,True,38,0,0,0,0,0,,,0,0,90,0,,senior
+1022475,2002-11-09T19:30:00+00:00,,Sat 09/11/2002,02/03,2002,IT1,Serie A,9,12,Roma,A,Piacenza FC,1408,1-1,1-1,regularly_terminated,,False,11,0,0,0,0,0,,,0,0,90,0,,senior
+1019570,2002-11-12T19:45:00+00:00,2002-11-12,Tue 12/11/2002,02/03,2002,CL,UEFA Champions League,Group C,12,Roma,H,AEK Athens,2441,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+1022484,2002-11-16T19:30:00+00:00,2002-11-16,Sat 16/11/2002,02/03,2002,IT1,Serie A,10. Matchday,12,Roma,H,Inter Milan,46,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,,senior
+1022496,2002-11-24T14:00:00+00:00,,Sun 24/11/2002,02/03,2002,IT1,Serie A,11,12,Roma,A,AC Parma,130,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+985074,2002-11-27T19:45:00+00:00,2002-11-27,Wed 27/11/2002,02/03,2002,CL,UEFA Champions League,Group 2,12,Roma,H,Arsenal FC,11,1-3,1-3,regularly_terminated,,False,26,0,0,0,0,0,,,0,2,90,1,,senior
+2427622,2002-12-04T17:15:00+00:00,2002-12-04,Wed 04/12/2002,02/03,2002,CIT,Italy Cup,Last 16 1st Leg,12,Roma,A,US Triestina,4271,1-1,1-1,regularly_terminated,,True,74,0,0,0,0,0,,,0,1,90,1,,senior
+1022510,2002-12-07T19:30:00+00:00,,Sat 07/12/2002,02/03,2002,IT1,Serie A,13,12,Roma,A,AC Milan,5,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1019582,2002-12-10T19:45:00+00:00,2002-12-10,Tue 10/12/2002,02/03,2002,CL,UEFA Champions League,Group 2,12,Roma,A,Ajax Amsterdam,610,1-2,2-1,regularly_terminated,,False,28,0,0,0,0,0,,,1,1,90,1,,senior
+1022521,2002-12-15T14:00:00+00:00,2002-12-15,Sun 15/12/2002,02/03,2002,IT1,Serie A,14. Matchday,12,Roma,H,Reggina Calcio,1386,3-0,3-0,regularly_terminated,,False,35,1,0,0,0,0,,,1,0,90,1,,senior
+2427626,2002-12-17T16:30:00+00:00,2002-12-17,Tue 17/12/2002,02/03,2002,CIT,Italy Cup,Last 16 2nd Leg,12,Roma,H,US Triestina,4271,5-2,5-2,penalty_shootout,pens,True,120,0,0,0,0,0,,,1,1,120,1,,senior
+1022529,2002-12-21T19:30:00+00:00,,Sat 21/12/2002,02/03,2002,IT1,Serie A,15,12,Roma,A,Torino Calcio,416,1-0,0-1,regularly_terminated,,True,68,0,0,0,0,0,,,1,0,90,0,,senior
+1022540,2003-01-12T14:00:00+00:00,,Sun 12/01/2003,02/03,2002,IT1,Serie A,16,12,Roma,H,Chievo Verona,862,0-1,0-1,regularly_terminated,,True,60,0,0,0,0,0,,,0,0,90,0,,senior
+2427637,2003-01-16T20:00:00+00:00,2003-01-16,Thu 16/01/2003,02/03,2002,CIT,Italy Cup,Quarter-Finals 1st Leg,12,Roma,A,Vicenza Calcio,2655,2-1,1-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,1,90,1,,senior
+1022548,2003-01-19T14:00:00+00:00,2003-01-19,Sun 19/01/2003,02/03,2002,IT1,Serie A,17. Matchday,12,Roma,A,Atalanta BC,800,1-2,2-1,regularly_terminated,,True,45,0,1,0,0,0,,,1,1,90,1,,senior
+1022556,2003-01-25T19:30:00+00:00,,Sat 25/01/2003,02/03,2002,IT1,Serie A,18,12,Roma,A,Como Calcio,1047,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1022565,2003-02-01T19:30:00+00:00,2003-02-01,Sat 01/02/2003,02/03,2002,IT1,Serie A,19. Matchday,12,Roma,H,Bologna FC 1909,1025,3-1,3-1,regularly_terminated,,True,59,1,0,0,0,0,,,2,1,90,1,,senior
+2427642,2003-02-04T23:00:00+00:00,2003-02-05,Wed 05/02/2003,02/03,2002,CIT,Italy Cup,Semi-Finals 1st Leg,12,Roma,A,SS Lazio,398,2-1,1-2,regularly_terminated,,False,9,0,0,0,0,0,,,0,0,90,1,,senior
+1022577,2003-02-09T14:00:00+00:00,,Sun 09/02/2003,02/03,2002,IT1,Serie A,20,12,Roma,A,Modena FC,1385,1-1,1-1,regularly_terminated,,True,59,0,0,0,0,0,,,0,1,90,0,,senior
+1022583,2003-02-15T19:30:00+00:00,,Sat 15/02/2003,02/03,2002,IT1,Serie A,21,12,Roma,H,Brescia Calcio,19,0-0,0-0,regularly_terminated,,False,28,0,0,0,0,0,,,0,0,90,0,,senior
+1019601,2003-02-18T19:45:00+00:00,2003-02-18,Tue 18/02/2003,02/03,2002,CL,UEFA Champions League,Group 2,12,Roma,H,Valencia CF,1049,0-1,0-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,1,,senior
+1022595,2003-02-23T14:00:00+00:00,2003-02-23,Sun 23/02/2003,02/03,2002,IT1,Serie A,22. Matchday,12,Roma,A,Udinese Calcio,410,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+1022605,2003-03-02T14:00:00+00:00,2003-03-02,Sun 02/03/2003,02/03,2002,IT1,Serie A,23. Matchday,12,Roma,H,FC Empoli,749,3-1,3-1,regularly_terminated,,True,81,2,0,0,0,0,,,3,1,90,1,,senior
+1022610,2003-03-08T19:30:00+00:00,,Sat 08/03/2003,02/03,2002,IT1,Serie A,24,12,Roma,H,SS Lazio,398,1-1,1-1,regularly_terminated,,True,69,0,0,0,0,0,,,0,1,90,0,,senior
+1019617,2003-03-11T19:45:00+00:00,2003-03-11,Tue 11/03/2003,02/03,2002,CL,UEFA Champions League,Group 2,12,Roma,A,Arsenal FC,11,1-1,1-1,regularly_terminated,,False,28,0,0,0,0,0,,,0,0,90,1,,senior
+1022620,2003-03-16T14:00:00+00:00,,Sun 16/03/2003,02/03,2002,IT1,Serie A,25,12,Roma,A,AC Perugia,839,0-1,1-0,regularly_terminated,,True,83,0,0,0,0,0,,,0,1,90,0,,senior
+1019624,2003-03-19T19:45:00+00:00,2003-03-19,Wed 19/03/2003,02/03,2002,CL,UEFA Champions League,Group 2,12,Roma,H,Ajax Amsterdam,610,1-1,1-1,regularly_terminated,,False,24,0,0,0,0,0,,,0,0,90,1,,senior
+1022644,2003-04-06T18:30:00+00:00,2003-04-06,Sun 06/04/2003,02/03,2002,IT1,Serie A,27. Matchday,12,Roma,A,Inter Milan,46,3-3,3-3,regularly_terminated,,False,30,1,0,0,0,0,,,2,1,90,1,,senior
+1022649,2003-04-13T13:00:00+00:00,,Sun 13/04/2003,02/03,2002,IT1,Serie A,28,12,Roma,H,AC Parma,130,2-1,2-1,regularly_terminated,,False,35,0,0,0,0,0,,,1,0,90,0,,senior
+2427645,2003-04-16T18:45:00+00:00,2003-04-16,Wed 16/04/2003,02/03,2002,CIT,Italy Cup,Semi-Finals 2nd Leg,12,Roma,H,SS Lazio,398,1-0,1-0,regularly_terminated,,False,45,1,0,0,0,0,,,1,0,90,1,,senior
+1022662,2003-04-19T18:30:00+00:00,2003-04-19,Sat 19/04/2003,02/03,2002,IT1,Serie A,29. Matchday,12,Roma,A,Juventus FC,506,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+1022664,2003-04-26T18:30:00+00:00,2003-04-26,Sat 26/04/2003,02/03,2002,IT1,Serie A,30. Matchday,12,Roma,H,AC Milan,5,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+1022672,2003-05-03T13:00:00+00:00,,Sat 03/05/2003,02/03,2002,IT1,Serie A,31,12,Roma,A,Reggina Calcio,1386,3-2,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,2,90,0,,senior
+1022691,2003-05-17T13:00:00+00:00,,Sat 17/05/2003,02/03,2002,IT1,Serie A,33,12,Roma,A,Chievo Verona,862,0-0,0-0,regularly_terminated,,True,13,0,0,0,0,0,,,0,0,90,0,,senior
+508,2003-08-31T13:00:00+00:00,2003-08-31,Sun 31/08/2003,03/04,2003,IT1,Serie A,1. Matchday,12,Roma,A,Udinese Calcio,410,2-1,1-2,regularly_terminated,,False,31,1,0,0,0,0,,,1,0,90,1,,senior
+715,2003-09-14T13:00:00+00:00,2003-09-14,Sun 14/09/2003,03/04,2003,IT1,Serie A,2. Matchday,12,Roma,H,Brescia Calcio,19,5-0,5-0,regularly_terminated,,True,70,1,0,0,0,0,,,4,0,90,1,,senior
+916,2003-09-21T18:30:00+00:00,,Sun 21/09/2003,03/04,2003,IT1,Serie A,3,12,Roma,A,Juventus FC,506,2-2,2-2,regularly_terminated,,True,45,0,0,0,0,0,"{'minute': 40, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,0,,senior
+1115,2003-09-28T13:00:00+00:00,2003-09-28,Sun 28/09/2003,03/04,2003,IT1,Serie A,4. Matchday,12,Roma,H,Ancona Calcio,1388,3-0,3-0,regularly_terminated,,False,45,1,0,0,0,0,"{'minute': 53, 'minuteOvertime': 0, 'actionId': 300}",,3,0,90,1,,senior
+1314,2003-10-05T13:00:00+00:00,,Sun 05/10/2003,03/04,2003,IT1,Serie A,5,12,Roma,A,AC Siena,1387,0-0,0-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,,senior
+1708,2003-10-26T19:30:00+00:00,,Sun 26/10/2003,03/04,2003,IT1,Serie A,7,12,Roma,A,Inter Milan,46,0-0,0-0,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,,senior
+1913,2003-11-02T14:00:00+00:00,2003-11-02,Sun 02/11/2003,03/04,2003,IT1,Serie A,8. Matchday,12,Roma,H,Reggina Calcio,1386,2-0,2-0,regularly_terminated,,True,60,1,0,0,0,0,,,1,0,90,1,,senior
+239,2003-11-06T20:00:00+00:00,2003-11-06,Thu 06/11/2003,03/04,2003,UEFA,UEFA-Cup (- 2009),Second Round 1st leg,12,Roma,H,HNK Hajduk Split,447,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 75, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+2111,2003-11-09T19:30:00+00:00,,Sun 09/11/2003,03/04,2003,IT1,Serie A,9,12,Roma,H,SS Lazio,398,2-0,2-0,regularly_terminated,,True,73,0,0,0,0,0,,,0,0,90,0,,senior
+2309,2003-11-23T14:00:00+00:00,2003-11-23,Sun 23/11/2003,03/04,2003,IT1,Serie A,10. Matchday,12,Roma,A,Bologna FC 1909,1025,4-0,0-4,regularly_terminated,,True,90,1,0,0,0,0,,,4,0,90,1,,senior
+986250,2004-03-11T20:30:00+00:00,2004-03-11,Thu 11/03/2004,03/04,2003,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,12,Roma,A,Villarreal CF,1050,0-2,2-0,regularly_terminated,,True,45,0,0,0,0,0,,,0,2,90,1,,senior
+5191,2004-03-14T14:00:00+00:00,,Sun 14/03/2004,03/04,2003,IT1,Serie A,25,12,Roma,A,Reggina Calcio,1386,0-0,0-0,regularly_terminated,,False,23,0,0,0,0,0,,,0,0,90,0,,senior
+986258,2004-03-25T19:45:00+00:00,2004-03-25,Thu 25/03/2004,03/04,2003,UEFA,UEFA-Cup (- 2009),Last 16 2nd Leg,12,Roma,H,Villarreal CF,1050,2-1,2-1,regularly_terminated,,False,23,0,0,0,0,0,,,0,0,90,1,,senior
+5605,2004-03-28T13:00:00+00:00,,Sun 28/03/2004,03/04,2003,IT1,Serie A,27,12,Roma,H,Bologna FC 1909,1025,1-2,1-2,regularly_terminated,,False,20,0,0,0,0,0,,,0,1,90,0,,senior
+27535,2004-09-12T13:00:00+00:00,2004-09-12,Sun 12/09/2004,04/05,2004,IT1,Serie A,1. Matchday,12,Roma,H,ACF Fiorentina,430,1-0,1-0,regularly_terminated,,False,45,1,0,0,0,0,,,1,0,90,1,,senior
+27419,2004-09-15T18:45:00+00:00,2004-09-15,Wed 15/09/2004,04/05,2004,CL,UEFA Champions League,Group B,12,Roma,H,Dynamo Kyiv,338,0-3,0-3,suspended,,True,45,0,0,0,0,0,,,0,1,45,1,,senior
+27545,2004-09-19T13:00:00+00:00,,Sun 19/09/2004,04/05,2004,IT1,Serie A,2,12,Roma,A,FC Messina Peloro,1104,3-4,4-3,regularly_terminated,,True,73,3,0,0,0,0,,,3,2,90,0,,senior
+27556,2004-09-22T18:30:00+00:00,2004-09-22,Wed 22/09/2004,04/05,2004,IT1,Serie A,3. Matchday,12,Roma,H,US Lecce,1005,2-2,2-2,regularly_terminated,,True,58,0,1,0,0,0,,,1,1,90,1,,senior
+27567,2004-09-25T17:00:00+00:00,,Sat 25/09/2004,04/05,2004,IT1,Serie A,4,12,Roma,A,Bologna FC 1909,1025,1-3,3-1,regularly_terminated,,False,35,0,0,0,0,0,,,1,0,90,0,,senior
+27579,2004-10-03T18:30:00+00:00,2004-10-03,Sun 03/10/2004,04/05,2004,IT1,Serie A,5. Matchday,12,Roma,H,Inter Milan,46,3-3,3-3,regularly_terminated,,True,71,1,0,0,0,0,"{'minute': 14, 'minuteOvertime': 0, 'actionId': 300}",,2,3,90,1,,senior
+27584,2004-10-16T16:00:00+00:00,2004-10-16,Sat 16/10/2004,04/05,2004,IT1,Serie A,6. Matchday,12,Roma,A,AS Livorno,1210,2-0,0-2,regularly_terminated,,True,81,1,1,0,0,0,,,2,0,90,1,,senior
+27422,2004-10-19T18:45:00+00:00,2004-10-19,Tue 19/10/2004,04/05,2004,CL,UEFA Champions League,Group B,12,Roma,A,Bayer 04 Leverkusen,15,1-3,3-1,regularly_terminated,,True,50,0,0,0,0,0,,,1,1,90,1,,senior
+27591,2004-10-24T13:00:00+00:00,,Sun 24/10/2004,04/05,2004,IT1,Serie A,7,12,Roma,H,US Palermo,458,1-1,1-1,regularly_terminated,,True,81,0,0,0,0,0,,,1,1,90,0,,senior
+27605,2004-10-28T18:30:00+00:00,,Thu 28/10/2004,04/05,2004,IT1,Serie A,8,12,Roma,A,Juventus FC,506,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+27611,2004-10-31T14:00:00+00:00,2004-10-31,Sun 31/10/2004,04/05,2004,IT1,Serie A,9. Matchday,12,Roma,H,Cagliari Calcio,1390,5-1,5-1,regularly_terminated,,False,45,2,1,0,0,0,"{'minute': 49, 'minuteOvertime': 0, 'actionId': 307}",,3,0,90,1,,senior
+27425,2004-11-03T19:45:00+00:00,2004-11-03,Wed 03/11/2004,04/05,2004,CL,UEFA Champions League,Group B,12,Roma,H,Bayer 04 Leverkusen,15,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 36, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+27625,2004-11-07T19:30:00+00:00,2004-11-07,Sun 07/11/2004,04/05,2004,IT1,Serie A,10. Matchday,12,Roma,A,AC Milan,5,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+27636,2004-11-10T19:30:00+00:00,,Wed 10/11/2004,04/05,2004,IT1,Serie A,11,12,Roma,H,Udinese Calcio,410,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+27643,2004-11-14T14:00:00+00:00,,Sun 14/11/2004,04/05,2004,IT1,Serie A,12,12,Roma,A,Reggina Calcio,1386,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 75, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,0,,senior
+27650,2004-11-27T19:30:00+00:00,2004-11-27,Sat 27/11/2004,04/05,2004,IT1,Serie A,13. Matchday,12,Roma,A,AC Siena,1387,4-0,0-4,regularly_terminated,,True,83,2,0,0,0,0,,,3,0,90,1,,senior
+27663,2004-12-05T19:30:00+00:00,,Sun 05/12/2004,04/05,2004,IT1,Serie A,14,12,Roma,H,UC Sampdoria,1038,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+27679,2004-12-12T14:00:00+00:00,,Sun 12/12/2004,04/05,2004,IT1,Serie A,15,12,Roma,A,Brescia Calcio,19,1-0,0-1,regularly_terminated,,True,61,0,0,0,0,0,,,0,0,90,0,,senior
+27685,2004-12-19T14:00:00+00:00,2004-12-19,Sun 19/12/2004,04/05,2004,IT1,Serie A,16. Matchday,12,Roma,H,Parma FC,130,5-1,5-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 35, 'minuteOvertime': 0, 'actionId': 300}",,5,1,90,1,,senior
+27702,2005-01-09T14:00:00+00:00,2005-01-09,Sun 09/01/2005,04/05,2004,IT1,Serie A,18. Matchday,12,Roma,H,Atalanta BC,800,2-1,2-1,regularly_terminated,,True,90,2,0,0,0,0,,,2,1,90,1,,senior
+2427415,2005-01-13T16:30:00+00:00,2005-01-13,Thu 13/01/2005,04/05,2004,CIT,Italy Cup,Last 16 2nd Leg,12,Roma,A,AC Siena,1387,5-1,1-5,regularly_terminated,,True,59,1,0,0,0,0,,,4,1,90,1,,senior
+27714,2005-01-16T14:00:00+00:00,2005-01-16,Sun 16/01/2005,04/05,2004,IT1,Serie A,19. Matchday,12,Roma,A,Chievo Verona,862,2-2,2-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,2,90,1,,senior
+27725,2005-01-23T19:30:00+00:00,2005-01-23,Sun 23/01/2005,04/05,2004,IT1,Serie A,20. Matchday,12,Roma,A,ACF Fiorentina,430,2-1,1-2,regularly_terminated,,True,89,1,0,0,0,0,,,2,1,90,1,,senior
+2427421,2005-01-26T17:00:00+00:00,2005-01-26,Wed 26/01/2005,04/05,2004,CIT,Italy Cup,Quarter-Finals 1st Leg,12,Roma,H,ACF Fiorentina,430,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+27732,2005-01-30T14:00:00+00:00,2005-01-30,Sun 30/01/2005,04/05,2004,IT1,Serie A,21. Matchday,12,Roma,H,FC Messina Peloro,1104,3-2,3-2,regularly_terminated,,True,90,0,2,0,0,0,,,3,2,90,1,,senior
+27745,2005-02-02T19:30:00+00:00,,Wed 02/02/2005,04/05,2004,IT1,Serie A,22,12,Roma,A,US Lecce,1005,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+27757,2005-02-06T14:00:00+00:00,2005-02-06,Sun 06/02/2005,04/05,2004,IT1,Serie A,23. Matchday,12,Roma,H,Bologna FC 1909,1025,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+27762,2005-02-12T19:30:00+00:00,,Sat 12/02/2005,04/05,2004,IT1,Serie A,24,12,Roma,A,Inter Milan,46,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+27770,2005-02-20T14:00:00+00:00,2005-02-20,Sun 20/02/2005,04/05,2004,IT1,Serie A,25. Matchday,12,Roma,H,AS Livorno,1210,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,,senior
+27781,2005-02-27T14:00:00+00:00,,Sun 27/02/2005,04/05,2004,IT1,Serie A,26,12,Roma,A,US Palermo,458,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+27795,2005-03-05T19:30:00+00:00,,Sat 05/03/2005,04/05,2004,IT1,Serie A,27,12,Roma,H,Juventus FC,506,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 87, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,0,,senior
+27801,2005-03-13T14:00:00+00:00,,Sun 13/03/2005,04/05,2004,IT1,Serie A,28,12,Roma,A,Cagliari Calcio,1390,0-3,3-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,3,90,0,,senior
+2427425,2005-03-16T16:30:00+00:00,2005-03-16,Wed 16/03/2005,04/05,2004,CIT,Italy Cup,Quarter-Finals 2nd Leg,12,Roma,A,ACF Fiorentina,430,7-7,7-7,penalty_shootout,pens,True,98,0,0,0,0,0,,,0,1,120,1,,senior
+27812,2005-03-20T19:30:00+00:00,,Sun 20/03/2005,04/05,2004,IT1,Serie A,29,12,Roma,H,AC Milan,5,0-2,0-2,regularly_terminated,,True,62,0,0,0,0,0,,,0,0,90,0,,senior
+27822,2005-04-10T13:00:00+00:00,2005-04-10,Sun 10/04/2005,04/05,2004,IT1,Serie A,30. Matchday,12,Roma,A,Udinese Calcio,410,3-3,3-3,regularly_terminated,,True,72,1,0,0,0,0,"{'minute': 24, 'minuteOvertime': 0, 'actionId': None}",,3,2,90,1,,senior
+27833,2005-04-16T18:30:00+00:00,,Sat 16/04/2005,04/05,2004,IT1,Serie A,31,12,Roma,H,Reggina Calcio,1386,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+27842,2005-04-20T18:30:00+00:00,,Wed 20/04/2005,04/05,2004,IT1,Serie A,32,12,Roma,H,AC Siena,1387,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+27855,2005-04-24T13:00:00+00:00,2005-04-24,Sun 24/04/2005,04/05,2004,IT1,Serie A,33. Matchday,12,Roma,A,UC Sampdoria,1038,1-2,2-1,regularly_terminated,,True,90,1,0,1,0,0,,,1,2,90,1,,senior
+27869,2005-05-01T13:00:00+00:00,,Sun 01/05/2005,04/05,2004,IT1,Serie A,34,12,Roma,H,Brescia Calcio,19,2-2,2-2,regularly_terminated,,True,90,0,0,0,1,0,,,2,2,90,0,,senior
+27875,2005-05-08T13:00:00+00:00,,Sun 08/05/2005,04/05,2004,IT1,Serie A,35,12,Roma,A,Parma FC,130,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+27885,2005-05-15T13:00:00+00:00,,Sun 15/05/2005,04/05,2004,IT1,Serie A,36,12,Roma,H,SS Lazio,398,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2427430,2005-05-19T19:00:00+00:00,2005-05-19,Thu 19/05/2005,04/05,2004,CIT,Italy Cup,Semi-Finals 2nd Leg,12,Roma,A,Udinese Calcio,410,2-1,1-2,regularly_terminated,,False,28,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+27895,2005-05-22T13:00:00+00:00,,Sun 22/05/2005,04/05,2004,IT1,Serie A,37,12,Roma,A,Atalanta BC,800,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+27904,2005-05-29T13:00:00+00:00,,Sun 29/05/2005,04/05,2004,IT1,Serie A,38,12,Roma,H,Chievo Verona,862,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2265588,2005-06-12T19:30:00+00:00,2005-06-12,Sun 12/06/2005,04/05,2004,CIT,Italy Cup,Final 1st Leg,12,Roma,H,Inter Milan,46,0-2,0-2,regularly_terminated,,False,32,0,0,0,0,0,,,0,0,90,1,,senior
+2265589,2005-06-15T18:45:00+00:00,2005-06-15,Wed 15/06/2005,04/05,2004,CIT,Italy Cup,Final 2nd Leg,12,Roma,A,Inter Milan,46,0-1,1-0,regularly_terminated,,False,26,0,0,0,0,0,,,0,1,90,1,,senior
+35505,2005-08-28T13:00:00+00:00,,Sun 28/08/2005,05/06,2005,IT1,Serie A,1,12,Roma,A,Reggina Calcio,1386,3-0,0-3,regularly_terminated,,True,74,0,0,0,0,0,,,2,0,90,0,,senior
+37208,2005-09-11T13:00:00+00:00,,Sun 11/09/2005,05/06,2005,IT1,Serie A,2,12,Roma,H,Udinese Calcio,410,0-1,0-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,1,90,0,,senior
+38285,2005-09-15T19:00:00+00:00,2005-09-15,Thu 15/09/2005,05/06,2005,UEFA,UEFA-Cup (- 2009),First Round 1st leg,12,Roma,H,Aris Thessaloniki,605,5-1,5-1,regularly_terminated,,True,72,1,1,0,0,0,,,5,1,90,1,,senior
+40923,2005-09-18T18:30:00+00:00,,Sun 18/09/2005,05/06,2005,IT1,Serie A,3,12,Roma,A,AS Livorno,1210,0-0,0-0,regularly_terminated,,True,55,0,0,0,0,0,,,0,0,90,0,,senior
+40956,2005-10-16T13:00:00+00:00,,Sun 16/10/2005,05/06,2005,IT1,Serie A,7,12,Roma,A,FC Empoli,749,0-1,1-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,0,,senior
+40970,2005-10-23T18:30:00+00:00,,Sun 23/10/2005,05/06,2005,IT1,Serie A,8,12,Roma,H,SS Lazio,398,1-1,1-1,regularly_terminated,,True,83,0,0,0,0,0,,,1,1,90,0,,senior
+40977,2005-10-26T18:30:00+00:00,2005-10-26,Wed 26/10/2005,05/06,2005,IT1,Serie A,9. Matchday,12,Roma,A,Inter Milan,46,3-2,2-3,regularly_terminated,,True,60,1,0,0,0,0,,,3,0,90,1,,senior
+40990,2005-10-30T14:00:00+00:00,,Sun 30/10/2005,05/06,2005,IT1,Serie A,10,12,Roma,H,Ascoli Calcio 1898,408,2-1,2-1,regularly_terminated,,True,79,0,0,0,0,0,,,1,0,90,0,,senior
+40999,2005-11-06T14:00:00+00:00,2005-11-06,Sun 06/11/2005,05/06,2005,IT1,Serie A,11. Matchday,12,Roma,A,FC Messina Peloro,1104,2-0,0-2,regularly_terminated,,True,59,0,1,0,0,0,,,1,0,90,1,,senior
+41010,2005-11-19T19:30:00+00:00,,Sat 19/11/2005,05/06,2005,IT1,Serie A,12,12,Roma,H,Juventus FC,506,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+41022,2005-11-27T19:30:00+00:00,,Sun 27/11/2005,05/06,2005,IT1,Serie A,13,12,Roma,H,ACF Fiorentina,430,1-1,1-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+41132,2006-02-08T19:30:00+00:00,,Wed 08/02/2006,05/06,2005,IT1,Serie A,24,12,Roma,H,Cagliari Calcio,1390,4-3,4-3,regularly_terminated,,False,26,0,0,0,0,0,,,2,0,90,0,,senior
+49871,2006-02-15T19:45:00+00:00,,Wed 15/02/2006,05/06,2005,UEFA,UEFA-Cup (- 2009),intermediate stage 1st leg,12,Roma,A,Club Brugge KV,2282,2-1,1-2,regularly_terminated,,True,66,0,0,0,0,0,,,1,1,90,0,,senior
+41150,2006-02-19T14:00:00+00:00,,Sun 19/02/2006,05/06,2005,IT1,Serie A,26,12,Roma,H,FC Empoli,749,1-0,1-0,regularly_terminated,,False,78,0,0,0,0,0,,,1,0,90,0,,senior
+49887,2006-02-23T20:00:00+00:00,,Thu 23/02/2006,05/06,2005,UEFA,UEFA-Cup (- 2009),intermediate stage 2nd leg,12,Roma,H,Club Brugge KV,2282,2-1,2-1,regularly_terminated,,True,73,0,1,0,0,0,,,2,1,90,0,,senior
+41159,2006-02-26T19:30:00+00:00,,Sun 26/02/2006,05/06,2005,IT1,Serie A,27,12,Roma,A,SS Lazio,398,2-0,0-2,regularly_terminated,,True,68,0,0,0,0,0,"{'minute': 34, 'minuteOvertime': 0, 'actionId': 301}",,2,0,90,0,,senior
+65171,2006-09-09T16:00:00+00:00,,Sat 09/09/2006,06/07,2006,IT1,Serie A,1,12,Roma,H,AS Livorno,1210,2-0,2-0,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+64821,2006-09-12T18:45:00+00:00,2006-09-12,Tue 12/09/2006,06/07,2006,CL,UEFA Champions League,Group D,12,Roma,H,Shakhtar Donetsk,660,4-0,4-0,regularly_terminated,,False,10,0,0,0,0,0,,,1,0,90,1,,senior
+65192,2006-09-20T18:30:00+00:00,,Wed 20/09/2006,06/07,2006,IT1,Serie A,3,12,Roma,H,Inter Milan,46,0-1,0-1,regularly_terminated,,False,65,0,0,0,0,0,,,0,1,90,0,,senior
+65207,2006-09-24T13:00:00+00:00,2006-09-24,Sun 24/09/2006,06/07,2006,IT1,Serie A,4. Matchday,12,Roma,A,Parma FC,130,4-0,0-4,regularly_terminated,,True,79,1,1,0,0,0,"{'minute': 15, 'minuteOvertime': 0, 'actionId': 300}",,3,0,90,1,,senior
+64838,2006-09-27T18:45:00+00:00,2006-09-27,Wed 27/09/2006,06/07,2006,CL,UEFA Champions League,Group D,12,Roma,A,Valencia CF,1049,1-2,2-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,,senior
+65216,2006-10-01T13:00:00+00:00,2006-10-01,Sun 01/10/2006,06/07,2006,IT1,Serie A,5. Matchday,12,Roma,H,FC Empoli,749,1-0,1-0,regularly_terminated,,True,84,1,0,0,0,0,,,1,0,90,1,,senior
+65227,2006-10-15T13:00:00+00:00,,Sun 15/10/2006,06/07,2006,IT1,Serie A,6,12,Roma,A,Reggina Calcio,1386,0-1,1-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,,senior
+65239,2006-10-22T13:00:00+00:00,,Sun 22/10/2006,06/07,2006,IT1,Serie A,7,12,Roma,H,Chievo Verona,862,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+65247,2006-10-25T18:30:00+00:00,,Wed 25/10/2006,06/07,2006,IT1,Serie A,8,12,Roma,H,Ascoli Calcio 1898,408,2-2,2-2,regularly_terminated,,True,56,0,0,0,0,0,,,1,1,90,0,,senior
+2372455,2006-11-08T19:30:00+00:00,,Wed 08/11/2006,06/07,2006,CIT,Italy Cup,Last 16 1st Leg,12,Roma,A,US Triestina,4271,2-1,1-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,1,90,0,,senior
+65288,2006-11-19T14:00:00+00:00,2006-11-19,Sun 19/11/2006,06/07,2006,IT1,Serie A,12. Matchday,12,Roma,H,Calcio Catania,1627,7-0,7-0,regularly_terminated,,False,39,1,0,0,0,0,,,2,0,90,1,,senior
+66348,2006-11-22T20:45:00+00:00,2006-11-22,Wed 22/11/2006,06/07,2006,CL,UEFA Champions League,Group D,12,Roma,A,Shakhtar Donetsk,660,0-1,1-0,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,1,,senior
+65299,2006-11-26T14:00:00+00:00,,Sun 26/11/2006,06/07,2006,IT1,Serie A,13,12,Roma,A,UC Sampdoria,1038,4-2,2-4,regularly_terminated,,False,10,0,0,0,0,0,,,0,1,90,0,,senior
+2366697,2006-11-29T16:00:00+00:00,,Wed 29/11/2006,06/07,2006,CIT,Italy Cup,Last 16 2nd Leg,12,Roma,H,US Triestina,4271,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,0,,senior
+65308,2006-12-02T19:30:00+00:00,,Sat 02/12/2006,06/07,2006,IT1,Serie A,14,12,Roma,H,Atalanta BC,800,2-1,2-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,1,90,0,,senior
+65340,2006-12-20T19:30:00+00:00,,Wed 20/12/2006,06/07,2006,IT1,Serie A,17,12,Roma,A,Torino FC,416,2-1,1-2,regularly_terminated,,False,23,0,0,0,0,0,"{'minute': 74, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,0,,senior
+65348,2006-12-23T14:00:00+00:00,,Sat 23/12/2006,06/07,2006,IT1,Serie A,18,12,Roma,H,Cagliari Calcio,1390,2-0,2-0,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,0,,senior
+66792,2007-01-06T15:00:00+00:00,,,06/07,2006,FAC,,API gameDay 5,931,Fulham,A,Leicester City [name from tmapi /club; no TM schedule/report saved],1003,2-2,2-2,regularly_terminated,,False,19,0,0,0,0,0,,,1,2,90,0,,senior
+55665,2007-01-13T16:00:00+00:00,,,06/07,2006,GB1,,API gameDay 23,931,Fulham,A,West Ham United [name from tmapi /club; no TM schedule/report saved],379,3-3,3-3,regularly_terminated,,False,24,0,0,0,0,0,,,1,0,90,0,,senior
+66811,2007-01-17T19:45:00+00:00,,,06/07,2006,FAC,,API gameDay 6,931,Fulham,H,Leicester City [name from tmapi /club; no TM schedule/report saved],1003,4-3,4-3,regularly_terminated,,False,45,2,0,0,0,0,,,3,1,90,0,,senior
+55668,2007-01-20T16:00:00+00:00,,,06/07,2006,GB1,,API gameDay 24,931,Fulham,H,Tottenham Hotspur [name from tmapi /club; no TM schedule/report saved],148,1-1,1-1,regularly_terminated,,False,19,1,0,1,0,0,,,1,1,90,0,,senior
+66822,2007-01-27T15:00:00+00:00,,,06/07,2006,FAC,,API gameDay 7,931,Fulham,H,Stoke City [name from tmapi /club; no TM schedule/report saved],512,3-0,3-0,regularly_terminated,,True,61,1,1,0,0,0,,,3,0,90,0,,senior
+55680,2007-01-30T20:45:00+00:00,,,06/07,2006,GB1,,API gameDay 25,931,Fulham,A,Sheffield United [name from tmapi /club; no TM schedule/report saved],350,0-2,2-0,regularly_terminated,,True,32,0,0,0,0,0,,,0,2,90,0,,senior
+55689,2007-02-03T16:00:00+00:00,,,06/07,2006,GB1,,API gameDay 26,931,Fulham,H,Newcastle United,762,2-1,2-1,regularly_terminated,,False,10,0,0,0,0,0,,,0,1,90,0,,senior
+55697,2007-02-11T13:30:00+00:00,,,06/07,2006,GB1,,API gameDay 27,931,Fulham,A,Bolton Wanderers [name from tmapi /club; no TM schedule/report saved],355,1-2,2-1,regularly_terminated,,False,23,0,0,0,0,0,,,0,0,90,0,,senior
+66841,2007-02-18T16:00:00+00:00,2007-02-18,,06/07,2006,FAC,,Fifth Round,931,Fulham,H,Tottenham Hotspur,148,0-4,0-4,regularly_terminated,,False,29,0,0,0,0,0,,"{""redCard"": {""minute"": 90, ""minuteOvertime"": 2, ""actionId"": 307}}",0,3,90,1,,senior
+55739,2007-03-31T14:00:00+00:00,,,06/07,2006,GB1,,API gameDay 31,931,Fulham,H,Portsmouth FC [name from tmapi /club; no TM schedule/report saved],1020,1-1,1-1,regularly_terminated,,False,28,0,0,0,0,0,,,1,0,90,0,,senior
+55759,2007-04-09T14:00:00+00:00,,,06/07,2006,GB1,,API gameDay 33,931,Fulham,H,Manchester City [name from tmapi /club; no TM schedule/report saved],281,1-3,1-3,regularly_terminated,,False,32,0,0,0,0,0,,,1,1,90,0,,senior
+55773,2007-04-14T14:00:00+00:00,,,06/07,2006,GB1,,API gameDay 34,931,Fulham,A,Reading FC [name from tmapi /club; no TM schedule/report saved],1032,0-1,1-0,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+55779,2007-04-21T14:00:00+00:00,,,06/07,2006,GB1,,API gameDay 35,931,Fulham,H,Blackburn Rovers [name from tmapi /club; no TM schedule/report saved],164,1-1,1-1,regularly_terminated,,True,72,1,0,0,0,0,,,1,1,90,0,,senior
+55800,2007-05-05T14:00:00+00:00,,,06/07,2006,GB1,,API gameDay 37,931,Fulham,H,Liverpool FC,31,1-0,1-0,regularly_terminated,,True,53,0,0,0,0,0,,,0,0,90,0,,senior
+76214,2007-07-28T18:45:00+00:00,,Sat 28/07/2007,07/08,2007,UI,UEFA Intertoto Cup (-2009),3rd round 2nd leg,1038,Sampdoria,H,Cherno More Varna,967,1-0,1-0,regularly_terminated,,False,23,0,0,0,0,0,,,1,0,90,0,,senior
+81122,2007-08-16T17:45:00+00:00,,Thu 16/08/2007,07/08,2007,UEQ,UEFA-Cup Qualifikation,Second Round 1st leg,1038,Sampdoria,A,HNK Hajduk Split,447,1-0,0-1,regularly_terminated,,False,27,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,0,,senior
+82682,2007-08-26T13:00:00+00:00,,Sun 26/08/2007,07/08,2007,IT1,Serie A,1,1038,Sampdoria,A,AC Siena,1387,2-1,1-2,regularly_terminated,,False,26,1,0,0,0,0,,,1,1,90,0,,senior
+81186,2007-08-30T18:45:00+00:00,,Thu 30/08/2007,07/08,2007,UEQ,UEFA-Cup Qualifikation,Second Round 2nd leg,1038,Sampdoria,H,HNK Hajduk Split,447,1-1,1-1,regularly_terminated,,True,71,1,0,1,0,0,,,1,0,90,0,,senior
+82693,2007-09-02T18:30:00+00:00,,Sun 02/09/2007,07/08,2007,IT1,Serie A,2,1038,Sampdoria,H,SS Lazio,398,0-0,0-0,regularly_terminated,,False,30,0,0,0,0,0,,,0,0,90,0,,senior
+83655,2007-09-16T13:00:00+00:00,,Sun 16/09/2007,07/08,2007,IT1,Serie A,3,1038,Sampdoria,A,SSC Napoli,6195,0-2,2-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,1,90,0,,senior
+84518,2007-09-20T17:45:00+00:00,2007-09-20,Thu 20/09/2007,07/08,2007,UEFA,UEFA-Cup (- 2009),First Round 1st leg,1038,Sampdoria,H,Aalborg BK,1053,2-2,2-2,regularly_terminated,,False,35,0,1,0,0,0,,,1,1,90,1,,senior
+83667,2007-09-23T18:30:00+00:00,,Sun 23/09/2007,07/08,2007,IT1,Serie A,4,1038,Sampdoria,H,Genoa CFC,252,0-0,0-0,regularly_terminated,,True,76,0,0,0,0,0,,,0,0,90,0,,senior
+83961,2007-09-30T13:00:00+00:00,2007-09-30,Sun 30/09/2007,07/08,2007,IT1,Serie A,6. Matchday,1038,Sampdoria,H,Atalanta BC,800,3-0,3-0,regularly_terminated,,True,90,0,2,0,0,0,,,3,0,90,1,,senior
+84519,2007-10-04T16:00:00+00:00,2007-10-04,Thu 04/10/2007,07/08,2007,UEFA,UEFA-Cup (- 2009),First Round 2nd leg,1038,Sampdoria,A,Aalborg BK,1053,0-0,0-0,regularly_terminated,,False,29,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,1,,senior
+83969,2007-10-07T13:00:00+00:00,,Sun 07/10/2007,07/08,2007,IT1,Serie A,7,1038,Sampdoria,A,Torino FC,416,0-1,1-0,regularly_terminated,,True,58,0,0,0,0,0,,,0,0,90,0,,senior
+83987,2007-10-21T13:00:00+00:00,,Sun 21/10/2007,07/08,2007,IT1,Serie A,8,1038,Sampdoria,H,Parma FC,130,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 51, 'minuteOvertime': 0, 'actionId': 300}",,3,0,90,0,,senior
+83989,2007-10-28T14:00:00+00:00,,Sun 28/10/2007,07/08,2007,IT1,Serie A,9,1038,Sampdoria,A,Calcio Catania,1627,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+84005,2007-10-31T19:30:00+00:00,,Wed 31/10/2007,07/08,2007,IT1,Serie A,10,1038,Sampdoria,H,AC Milan,5,0-5,0-5,regularly_terminated,,True,90,0,0,0,0,0,,,0,5,90,0,,senior
+84025,2007-11-10T17:00:00+00:00,,Sat 10/11/2007,07/08,2007,IT1,Serie A,12,1038,Sampdoria,H,FC Empoli,749,3-0,3-0,regularly_terminated,,True,79,1,0,0,0,0,,,2,0,90,0,,senior
+84265,2008-05-04T13:00:00+00:00,,Sun 04/05/2008,07/08,2007,IT1,Serie A,36,1038,Sampdoria,H,AS Roma,12,0-3,0-3,regularly_terminated,,False,6,0,0,0,0,0,,,0,1,90,0,,senior
+84275,2008-05-11T13:00:00+00:00,,Sun 11/05/2008,07/08,2007,IT1,Serie A,37,1038,Sampdoria,A,US Palermo,458,2-0,0-2,regularly_terminated,,False,17,0,0,0,0,0,,,1,0,90,0,,senior
+84283,2008-05-17T13:00:00+00:00,2008-05-17,Sat 17/05/2008,07/08,2007,IT1,Serie A,38. Matchday,1038,Sampdoria,H,Juventus FC,506,3-3,3-3,regularly_terminated,,False,19,1,0,0,0,0,,,1,0,90,1,,senior
+924220,2008-09-13T16:00:00+00:00,,Sat 13/09/2008,08/09,2008,IT1,Serie A,2,12,Roma,A,US Palermo,458,1-3,3-1,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,0,,senior
+923730,2008-09-16T18:45:00+00:00,2008-09-16,Tue 16/09/2008,08/09,2008,CL,UEFA Champions League,Group A,12,Roma,H,CFR Cluj,7769,1-2,1-2,regularly_terminated,,False,13,0,0,0,0,0,,,0,0,90,1,,senior
+925627,2008-09-24T18:30:00+00:00,,Wed 24/09/2008,08/09,2008,IT1,Serie A,4,12,Roma,A,Genoa CFC,252,1-3,3-1,regularly_terminated,,False,7,0,0,0,0,0,,,0,1,90,0,,senior
+927693,2008-10-26T14:00:00+00:00,,Sun 26/10/2008,08/09,2008,IT1,Serie A,8,12,Roma,A,Udinese Calcio,410,1-3,3-1,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,0,,senior
+931906,2008-12-14T14:00:00+00:00,,Sun 14/12/2008,08/09,2008,IT1,Serie A,16,12,Roma,H,Cagliari Calcio,1390,3-2,3-2,regularly_terminated,,False,12,0,0,0,0,0,,,1,0,90,0,,senior
+926473,2008-12-17T20:00:00+00:00,2008-12-17,Wed 17/12/2008,08/09,2008,CIT,Italy Cup,Round of 16,12,Roma,H,Bologna FC 1909,1025,2-0,2-0,regularly_terminated,,True,72,0,0,0,0,0,,,0,0,90,1,,senior
+932405,2009-02-21T17:00:00+00:00,,Sat 21/02/2009,08/09,2008,IT1,Serie A,25,12,Roma,H,AC Siena,1387,1-0,1-0,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+932391,2009-03-07T15:00:00+00:00,2009-03-07,Sat 07/03/2009,08/09,2008,IT1,Serie A,27. Matchday,12,Roma,H,Udinese Calcio,410,1-1,1-1,regularly_terminated,,False,47,0,1,0,0,0,,,1,1,90,1,,senior
+933248,2009-03-11T19:45:00+00:00,2009-03-11,Wed 11/03/2009,08/09,2008,CL,UEFA Champions League,Last 16 2nd Leg,12,Roma,H,Arsenal FC,11,7-7,7-7,penalty_shootout,pens,False,1,0,0,0,0,0,,,0,0,120,1,,senior
+932351,2009-03-15T14:00:00+00:00,,Sun 15/03/2009,08/09,2008,IT1,Serie A,28,12,Roma,A,UC Sampdoria,1038,2-2,2-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+932343,2009-03-21T19:30:00+00:00,,Sat 21/03/2009,08/09,2008,IT1,Serie A,29,12,Roma,H,Juventus FC,506,1-4,1-4,regularly_terminated,,False,28,0,0,0,0,0,,,0,2,90,0,,senior
+932224,2009-04-05T13:00:00+00:00,,Sun 05/04/2009,08/09,2008,IT1,Serie A,30,12,Roma,H,Bologna FC 1909,1025,2-1,2-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+932196,2009-04-19T13:00:00+00:00,,Sun 19/04/2009,08/09,2008,IT1,Serie A,32,12,Roma,H,US Lecce,1005,3-2,3-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+932276,2009-05-10T13:00:00+00:00,,Sun 10/05/2009,08/09,2008,IT1,Serie A,35,12,Roma,A,Cagliari Calcio,1390,2-2,2-2,regularly_terminated,,False,25,0,0,0,0,0,,,1,0,90,0,,senior
+932256,2009-05-16T16:00:00+00:00,,Sat 16/05/2009,08/09,2008,IT1,Serie A,36,12,Roma,H,Calcio Catania,1627,4-3,4-3,regularly_terminated,,False,5,0,0,0,0,0,,,1,0,90,0,,senior
