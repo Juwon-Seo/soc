@@ -53,7 +53,8 @@ def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 def opp(g):
     o = re.sub(r"\s*\(\s*-\s*\d{4}\)", "", g["opponent"]).strip()
     o = re.sub(r"\s*\(\s*\d{4}\s*-\s*\d{4}\)", "", o).strip()
-    return o
+    return OPP_NAME.get(o, o)
+OPP_NAME = {"Delfino Pescara 1936": "Pescara Calcio"}   # 다른 선수 자료(바조 등)와 같은 표기 — 5대 리그 승점 표 이름 맞춤
 def rnd_of(g): return g["round"] or ""
 
 # ---------------------------------------------------------------- 대회 코드
