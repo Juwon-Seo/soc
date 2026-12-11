@@ -100,6 +100,7 @@ const SAME = {
   'CA Bragantino': 'Red Bull Bragantino', 'SC Veendam (- 2013)': 'BV Veendam' };
 // v1.362: 같은 팀의 다른 표기·개명·연고 이전(직접 확인) → 대표 표기
 const SAME_V1362 = {
+  "SP Ars et Labor": "SPAL", "Virtus Ciserano Bergamo 1909": "Alzano Virescit",
 "FC København": "FC Copenhagen",
 "Red Bull New York": "New York Red Bulls",
 "MetroStars": "New York Red Bulls",
