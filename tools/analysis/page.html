@@ -33,6 +33,10 @@
   .sa details summary { cursor: pointer; color: var(--color-fg-muted); }
   .sa details ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.6; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   [data-dash-source-state=refreshing] { opacity: .5; }
+  .sa h1, .sa h2, .sa h3, .sa .toc a, .sa .tile .lab, .sa th { word-break: keep-all; overflow-wrap: break-word; }
+  .sa h2, .sa h3 { text-wrap: balance; }
+  .sa .nw { white-space: nowrap; }
+  .sa .hs { display: inline-block; }
   .sa { counter-reset: chap; }
   .sa section, .sa .toc { scroll-margin-top: 16px; }
   .sa > section:not(#summary) { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-xl); }
@@ -64,7 +68,7 @@
   </header>
 
   <nav class="toc" aria-label="목차">
-    <h2 class="toc-h">목차</h2>
+    <h2 class="toc-h"><span class="ht">목차</span></h2>
     <ol class="toc-list">
       <li><a href="#distribution"><span class="toc-n">1</span><span>SOC 분포</span></a></li>
       <li><a href="#goals"><span class="toc-n">2</span><span>골 수와 SOC</span></a></li>
@@ -88,19 +92,19 @@
   </section>
 
   <section id="distribution">
-    <h2>SOC 분포: 절반이 약 160~340 사이, 위로 꼬리가 깁니다</h2>
+    <h2><span class="ht"><span class="nw">SOC 분포:</span> <span class="hs">절반이 약 160~340 사이, 위로 꼬리가 깁니다</span></span></h2>
     <p class="muted">50 단위 구간별 선수 수. 손흥민과 메시·호날두가 속한 구간을 강조했습니다. 막대에 올리거나 누르면 그 구간의 선수가 보입니다.</p>
     <div class="chart" data-draw="hist" data-source="players"></div>
   </section>
 
   <section id="goals">
-    <h2>골 수와 SOC: 거의 한 직선 위에 있습니다</h2>
+    <h2><span class="ht"><span class="nw">골 수와 SOC:</span> <span class="hs">거의 한 직선 위에 있습니다</span></span></h2>
     <p class="muted">점 하나가 선수 한 명입니다. 선은 SOC ≈ 절편 + 기울기 × 골 + 기울기 × 도움 회귀식을 도움 평균에서 그은 것입니다. 선보다 위에 있으면 골 수에 비해 중요한 골·강한 상대·큰 대회 기록이 많은 선수입니다.</p>
     <div class="chart tall" data-draw="scatter" data-source="players reg"></div>
   </section>
 
   <section id="drivers">
-    <h2>무엇이 SOC와 함께 움직이나</h2>
+    <h2><span class="ht">무엇이 SOC와 함께 움직이나</span></h2>
     <p class="muted">430명에서 SOC와 각 항목의 상관계수(피어슨 r, 1이면 완전히 같이 움직임, 0 아래면 반대로 움직임). SOC로 계산한 값(최고 시즌 평균·90분당 SOC·배율)은 빼고 입력값만 넣었습니다. 평균 S·O·C는 선수의 골·도움 기록 하나하나에 붙은 상황·상대·대회 보정값의 평균입니다.</p>
     <p data-read lang="ko">SOC 총량은 골+도움 개수로 거의 다 설명되고(r 0.97), 출전 시간·경기 수가 그다음입니다. 평균 보정값(S·O·C)은 총량과 관계가 약합니다. 오래 많이 넣은 선수일수록 평범한 상황·상대의 골도 많이 쌓여 평균은 1 근처로 모이기 때문입니다. 평균 S는 오히려 약한 음(−0.14)입니다. 골을 많이 넣는 선수일수록 이미 크게 앞선 경기의 추가골(상황 가치가 낮은 골)도 많기 때문으로 보입니다.</p>
     <div class="chart" data-draw="corr" data-source="corr"></div>
@@ -108,7 +112,7 @@
 
   <div class="two">
     <section id="positions">
-      <h2>포지션별 평균 SOC</h2>
+      <h2><span class="ht">포지션별 평균 SOC</span></h2>
       <p class="muted">골이 도움보다 무거워 중앙 공격수가 구조적으로 유리합니다.</p>
       <div class="tbl-wrap">
         <table data-source="pos_stats" data-row-key="position" aria-label="포지션별 평균">
@@ -118,7 +122,7 @@
       </div>
     </section>
     <section id="honours">
-      <h2>우승·수상과의 관계</h2>
+      <h2><span class="ht"><span class="nw">우승·수상과의</span> 관계</span></h2>
       <p class="muted">우승은 팀 성적이라 개인 골의 상황 가치인 SOC와는 약하게만 겹칩니다. 발롱도르 수상자는 총량보다 전성기(최고 3시즌) 차이가 뚜렷합니다.</p>
       <div class="tbl-wrap">
         <table data-source="honours" data-row-key="group" aria-label="우승·수상 그룹별 중앙값">
@@ -130,11 +134,11 @@
   </div>
 
   <section id="car">
-    <h2>SOC-CAR: 지속성·전성기·고점을 합친 커리어 점수</h2>
+    <h2><span class="ht"><span class="nw">SOC-CAR:</span> <span class="hs"><span class="nw">지속성·전성기·고점을</span> 합친 커리어 점수</span></span></h2>
     <p class="muted">SOC-CAR = 10-peak 평균(지속성) + 5-peak 평균(전성기) + 3-peak 평균(고점). 출전 시간과 상관없이 시즌 SOC가 높은 시즌 10·5·3개를 골라 각각 평균하고, 시즌이 모자라면 빈자리를 0으로 채워 나눕니다(예: 시즌이 6개면 10-peak 몫은 6시즌 합 ÷ 10). 그래서 최고 3시즌은 한 시즌마다 약 0.63, 4·5번째 시즌은 0.3, 6~10번째 시즌은 0.1의 무게를 받습니다. 막대는 상위 20명과 손흥민이고, 진한 부분부터 10-peak·5-peak·3-peak 몫입니다.</p>
     <p data-read lang="ko">430명 중앙값은 <b data-draw="car_med" data-source="car_stats" data-where="stat=median" data-field="value">—</b>이고, 누적 SOC와의 상관은 <b data-draw="car_r" data-source="car_stats" data-where="stat=r_soc" data-field="value">—</b>입니다. 누적 SOC가 오래 뛰며 쌓은 양이라면, SOC-CAR는 가장 좋은 시즌 몇 개가 얼마나 높았는지로 정해지고 오래 뛴 몫은 10-peak로만 들어갑니다. 그래서 알바레스·비니시우스·왓킨스처럼 최근 몇 시즌이 높은 선수는 SOC 순위보다 70~100계단 높고, 긱스·데포·고미스·지냑처럼 오래 뛰며 쌓은 선수는 60~110계단 낮습니다. 손흥민은 <b data-draw="car_son" data-source="players" data-where="id=son" data-field="car">—</b>로 430명 중 <b data-draw="car_sonrank" data-source="players" data-where="id=son" data-field="car_rank">—</b>위(SOC <b data-draw="car_socrank" data-source="players" data-where="id=son" data-field="rank">—</b>위), 윙어 <b data-draw="car_wgn" data-source="son_ranks" data-where="metric=wg_car" data-field="of">—</b>명 중 <b data-draw="car_wg" data-source="son_ranks" data-where="metric=wg_car" data-field="rank">—</b>위, 왼쪽 윙어 <b data-draw="car_lwn" data-source="son_ranks" data-where="metric=lw_car" data-field="of">—</b>명 중 <b data-draw="car_lw" data-source="son_ranks" data-where="metric=lw_car" data-field="rank">—</b>위입니다. 점수 중 10-peak 몫은 <b data-draw="car_son10" data-source="car_stats" data-where="stat=son_share10" data-field="value">—</b>%로 중앙값(<b data-draw="car_med10" data-source="car_stats" data-where="stat=med_share10" data-field="value">—</b>%)과 비슷합니다.</p>
     <div class="chart tall" data-draw="carbars" data-source="players"></div>
-    <h3>SOC 순위와 CAR 순위가 크게 다른 선수</h3>
+    <h3><span class="ht">SOC 순위와 CAR 순위가 크게 다른 선수</span></h3>
     <p class="muted">SOC 또는 SOC-CAR 100위 안 선수 중 순위 차이가 큰 순서입니다.</p>
     <div class="tbl-wrap">
       <table data-source="car_movers" data-row-key="id" aria-label="SOC와 SOC-CAR 순위 차이">
@@ -145,12 +149,12 @@
   </section>
 
   <section id="peak-ratio">
-    <h2>고점과 꾸준함: 10-peak가 3-peak의 몇 %인가</h2>
+    <h2><span class="ht"><span class="nw">고점과 꾸준함:</span> <span class="hs"><span class="nw">10-peak가</span> <span class="nw">3-peak의</span> 몇 %인가</span></span></h2>
     <p class="muted">10-peak ÷ 3-peak 비율. 100%에 가까울수록 최고 시즌 3개와 상위 10시즌의 높이가 비슷한 꾸준한 선수이고, 낮을수록 짧고 높은 전성기에 몰린 선수입니다. 시즌이 10개 이상인 선수만 비교합니다(10시즌이 안 되면 10-peak가 있는 시즌만의 평균이라 비율이 부풀기 때문). 차이 값 그대로는 점수가 높은 선수일수록 커지므로 비율로 봅니다.</p>
     <p data-read lang="ko">시즌이 10개 이상인 <b data-draw="pr_n" data-source="peak_ratio_stats" data-where="stat=n" data-field="value">—</b>명의 비율 중앙값은 <b data-draw="pr_med" data-source="peak_ratio_stats" data-where="stat=median" data-field="value">—</b>%입니다. 비율이 낮은 쪽은 경력이 막 10시즌을 넘긴 현역이 많습니다. 유소년·하위 리그·임대 시절의 낮은 시즌이 10-peak에 섞이기 때문이고, 3-peak가 높은 요케레스·알바레스·기라시는 SOC-CAR 순위가 SOC 순위보다 크게 높습니다. 비율이 높은 쪽은 높은 수준을 오래 유지한 레반도프스키·아구에로·즐라탄과, 최고점은 높지 않지만 고르게 뛴 데포·긱스·디 마리아로 나뉩니다. 손흥민은 <b data-draw="pr_son" data-source="peak_ratio_stats" data-where="stat=son_ratio" data-field="value">—</b>%로 꾸준함 순위 <b data-draw="pr_sonrank" data-source="peak_ratio_stats" data-where="stat=son_rank" data-field="value">—</b>위입니다.</p>
     <div class="two">
       <div>
-        <h3>차이가 큰 10명 (고점형)</h3>
+        <h3><span class="ht">차이가 큰 10명 (고점형)</span></h3>
         <div class="tbl-wrap">
           <table data-source="peak_ratio_low" data-row-key="id" aria-label="10-peak ÷ 3-peak 비율이 낮은 10명">
             <thead><tr><th data-field="player">선수</th><th data-field="best3">3-peak</th><th data-field="best10">10-peak</th><th data-field="ratio">비율</th><th data-field="rank">SOC 순위</th><th data-field="car_rank">CAR 순위</th></tr></thead>
@@ -159,7 +163,7 @@
         </div>
       </div>
       <div>
-        <h3>차이가 작은 10명 (꾸준형)</h3>
+        <h3><span class="ht">차이가 작은 10명 (꾸준형)</span></h3>
         <div class="tbl-wrap">
           <table data-source="peak_ratio_high" data-row-key="id" aria-label="10-peak ÷ 3-peak 비율이 높은 10명">
             <thead><tr><th data-field="player">선수</th><th data-field="best3">3-peak</th><th data-field="best10">10-peak</th><th data-field="ratio">비율</th><th data-field="rank">SOC 순위</th><th data-field="car_rank">CAR 순위</th></tr></thead>
@@ -171,7 +175,7 @@
   </section>
 
   <section id="son">
-    <h2>손흥민의 위치</h2>
+    <h2><span class="ht">손흥민의 위치</span></h2>
     <p data-read lang="ko"><span data-draw="sp_soc_o" data-source="son_ranks" data-where="metric=soc" data-field="of">—</span>명 중 SOC 총량 <span data-draw="sp_soc_r" data-source="son_ranks" data-where="metric=soc" data-field="rank">—</span>위(상위 <span data-draw="sp_soc_p" data-source="son_ranks" data-where="metric=soc" data-field="pct">—</span>%)·90분당 <span data-draw="sp_p90_r" data-source="son_ranks" data-where="metric=p90" data-field="rank">—</span>위(상위 <span data-draw="sp_p90_p" data-source="son_ranks" data-where="metric=p90" data-field="pct">—</span>%)·커리어 점수(SOC-CAR) <span data-draw="sp_car_r" data-source="son_ranks" data-where="metric=car" data-field="rank">—</span>위(상위 <span data-draw="sp_car_p" data-source="son_ranks" data-where="metric=car" data-field="pct">—</span>%)로 모두 상위 4분의 1 안이고, 좌우 윙어 <span data-draw="sp_wg_soc_o" data-source="son_ranks" data-where="metric=wg_soc" data-field="of">—</span>명 중에서는 총량 <span data-draw="sp_wg_soc_r" data-source="son_ranks" data-where="metric=wg_soc" data-field="rank">—</span>위(상위 <span data-draw="sp_wg_soc_p" data-source="son_ranks" data-where="metric=wg_soc" data-field="pct">—</span>%)·SOC-CAR <span data-draw="sp_wg_car_r" data-source="son_ranks" data-where="metric=wg_car" data-field="rank">—</span>위(상위 <span data-draw="sp_wg_car_p" data-source="son_ranks" data-where="metric=wg_car" data-field="pct">—</span>%), 왼쪽 윙어 <span data-draw="sp_lw_soc_o" data-source="son_ranks" data-where="metric=lw_soc" data-field="of">—</span>명 중에서는 총량 <span data-draw="sp_lw_soc_r" data-source="son_ranks" data-where="metric=lw_soc" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_soc_p" data-source="son_ranks" data-where="metric=lw_soc" data-field="pct">—</span>%)·90분당 <span data-draw="sp_lw_p90_r" data-source="son_ranks" data-where="metric=lw_p90" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_p90_p" data-source="son_ranks" data-where="metric=lw_p90" data-field="pct">—</span>%)·SOC-CAR <span data-draw="sp_lw_car_r" data-source="son_ranks" data-where="metric=lw_car" data-field="rank">—</span>위(상위 <span data-draw="sp_lw_car_p" data-source="son_ranks" data-where="metric=lw_car" data-field="pct">—</span>%)입니다. 전성기 높이(최고 3시즌 평균)는 <span data-draw="sp_best3_r" data-source="son_ranks" data-where="metric=best3" data-field="rank">—</span>위(상위 <span data-draw="sp_best3_p" data-source="son_ranks" data-where="metric=best3" data-field="pct">—</span>%)로 총량보다 조금 낮습니다. 평균 상대 수준은 상위권이라 같은 골 수라도 값이 깎이지 않았지만, 챔스 비중과 우승 기록이 적어 골 1개당 가치 배율은 중앙값(1.25) 바로 위(1.28)입니다.</p>
     <div class="tbl-wrap">
       <table data-source="son_ranks" data-row-key="metric" aria-label="손흥민 지표별 순위">
@@ -183,19 +187,19 @@
 
   <div class="two">
     <section id="son-seasons">
-      <h2>손흥민 시즌별 SOC</h2>
+      <h2><span class="ht">손흥민 시즌별 SOC</span></h2>
       <p class="muted">2012-13부터 2024-25까지 13시즌 연속 15 이상(LAFC로 옮긴 2025 반 시즌 14.7에서 끊김, 2026은 18.7). 전성기는 2019-20~2021-22. 2025·2026은 LAFC(미국 리그, 달력 연도 시즌)이고 2026은 진행 중입니다.</p>
       <div class="chart" data-draw="seasons" data-source="son_seasons"></div>
     </section>
     <section id="lw">
-      <h2>왼쪽 윙어 59명</h2>
+      <h2><span class="ht">왼쪽 윙어 59명</span></h2>
       <p class="muted">계산기의 포지션 분류 기준. 호날두는 이 분류에서 왼쪽 윙어입니다.</p>
       <div class="chart tall" data-draw="lwbars" data-source="players"></div>
     </section>
   </div>
 
   <section id="peers">
-    <h2>프리미어리그 동시대 공격수와 비교</h2>
+    <h2><span class="ht">프리미어리그 동시대 공격수와 비교</span></h2>
     <div class="tbl-wrap">
       <table data-source="players" data-row-key="id" aria-label="동시대 비교">
         <thead><tr><th data-field="player">선수</th><th data-field="soc">SOC</th><th data-field="rank">순위</th><th data-field="goals">골</th><th data-field="assists">도움</th><th data-field="soc_per90">90분당</th><th data-field="best3">최고 3시즌</th><th data-field="multiplier">배율</th><th data-field="ucl_share">챔스 비중</th></tr></thead>
@@ -216,12 +220,12 @@
   </details>
 
   <section id="season-scale" style="gap:var(--cds-gap-lg)">
-    <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">한 시즌 SOC는 얼마면 잘한 걸까</h2>
+    <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)"><span class="ht">한 시즌 SOC는 얼마면 잘한 걸까</span></h2>
     <p data-read lang="ko">2021-22부터 2025-26까지 5시즌 동안 5대 리그에서 900분 이상 뛴 선수-시즌 <b data-draw="b5n" data-source="scale_stats" data-where="stat=big5_n" data-field="value">—</b>개의 시즌 SOC를 골·도움 기록으로 추정하면 중앙값은 <b data-draw="b5med" data-source="scale_stats" data-where="stat=big5_median" data-field="value">—</b>입니다. 시즌 20이면 상위 <b data-draw="b5p20" data-source="thresholds" data-where="t=20" data-field="pct_big5">—</b>%(한 시즌에 약 <b data-draw="b5c20" data-source="thresholds" data-where="t=20" data-field="per_season">—</b>명), 40이면 상위 <b data-draw="b5p40" data-source="thresholds" data-where="t=40" data-field="pct_big5">—</b>%(약 <b data-draw="b5c40" data-source="thresholds" data-where="t=40" data-field="per_season">—</b>명)입니다. 계산기에 수록된 스타 선수 430명의 시즌(900분 이상 <b data-draw="s150n" data-source="scale_stats" data-where="stat=s150_n" data-field="value">—</b>개) 중앙값이 <b data-draw="s150med" data-source="scale_stats" data-where="stat=s150_median" data-field="value">—</b>인데, 이 정도면 5대 리그 선수 전체에서는 이미 상위권입니다.</p>
     <p class="muted">추정치는 Transfermarkt의 시즌별 구단 골·도움에 계산기의 상대 수준 모델과 대회별 골·도움 1개당 평균 가치를 곱한 값입니다. 경기 상황(동점골·결승골 여부)은 평균으로 처리했습니다. 본문 수치는 수비수·골키퍼까지 포함한 전체 선수 기준이고(아래 해석표에 수비수·골키퍼를 뺀 값, 그 아래에 포지션별 값이 있습니다), 한 시즌에 5대 리그 안에서 팀을 옮긴 선수는 한 시즌으로 합쳤습니다.</p>
 
     <section id="scale-table">
-      <h2>시즌 SOC 해석표</h2>
+      <h2><span class="ht">시즌 SOC 해석표</span></h2>
       <p class="muted">각 기준 이상인 시즌의 비율. 계산기 430명은 900분 이상 모든 시즌, 5대 리그는 5시즌 900분 이상 선수-시즌 전체(<span data-draw="b5n2" data-source="scale_stats" data-where="stat=big5_n" data-field="value">—</span>개), '수비수·골키퍼 제외'는 그중 공격수·윙어·미드필더(<span data-draw="attn" data-source="scale_stats" data-where="stat=att_n" data-field="value">—</span>개)입니다. '한 시즌에'는 5대 리그 전체의 5시즌 평균 인원입니다.</p>
       <div class="tbl-wrap">
         <table aria-label="시즌 SOC 기준별 비율">
@@ -236,7 +240,7 @@
           </tbody>
         </table>
       </div>
-      <h3 id="season-hist-h">시즌 SOC 구간별 분포</h3>
+      <h3 id="season-hist-h"><span class="ht">시즌 SOC 구간별 분포</span></h3>
       <p class="muted">900분 이상 뛴 시즌을 시즌 SOC 5 단위 구간으로 나눠, 집단마다 각 구간에 든 시즌의 비율(%)을 보였습니다. 계산기 430명은 실제 계산값, 5대 리그 전체와 수비수·골키퍼 제외는 2021-22~2025-26 5대 리그 선수-시즌의 추정치입니다. 막대에 올리거나 누르면 비율과 시즌 수가 보입니다.</p>
       <div style="display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap">
         <label class="muted" for="histsel">보기</label>
@@ -251,7 +255,7 @@
     </section>
 
     <section id="scale-pos">
-      <h2>포지션별로 보면</h2>
+      <h2><span class="ht">포지션별로 보면</span></h2>
       <p class="muted">5대 리그 5시즌 900분 이상 선수-시즌을 Transfermarkt 주 포지션으로 나눠, 각 기준 이상인 비율(상위 %)을 보였습니다. 처진 공격수는 중앙 공격수, 측면 MF는 중앙 MF, 왼쪽·오른쪽 풀백은 풀백에 넣었습니다(이름 짝이 안 맞은 수비수·미드필더 행 약 5%는 빠짐). '없음'은 5시즌 동안 그 기준에 닿은 시즌이 없다는 뜻입니다. 같은 시즌 SOC 20이라도 공격수에게는 좋은 시즌, 수비수에게는 드문 시즌입니다.</p>
       <div class="tbl-wrap">
         <table data-source="thresholds" data-row-key="t" aria-label="포지션별 시즌 SOC 기준 이상 비율">
@@ -262,7 +266,7 @@
     </section>
 
     <section id="scale-ratio">
-      <h2>포지션 기준 비율: 중앙 공격수를 100으로</h2>
+      <h2><span class="ht"><span class="nw">포지션 기준 비율:</span> <span class="hs">중앙 공격수를 100으로</span></span></h2>
       <p class="muted">포지션마다 시즌 SOC가 얼마나 다른지를 중앙 공격수 대비 비율로 보였습니다. 900분 이상 시즌의 중앙값·위아래 10%를 뺀 평균·90분당 값이 거의 같은 비율을 가리키고, 이를 반올림한 것이 기준 비율입니다(출전 시간 중앙값은 포지션마다 약 2,000~2,400분으로 비슷).</p>
       <div class="tbl-wrap">
         <table data-source="pos_ratio" data-row-key="position" aria-label="포지션 기준 비율">
@@ -273,16 +277,16 @@
     </section>
 
     <section id="pos-adjust">
-      <h2>포지션 보정: 공격수 환산 SOC</h2>
+      <h2><span class="ht"><span class="nw">포지션 보정:</span> <span class="hs">공격수 환산 SOC</span></span></h2>
       <p class="muted">공격수 환산 SOC = SOC × 100 ÷ 기준 비율. 포지션마다 골·도움이 나오는 정도의 차이를 걷어 내고 공격수와 한 줄로 비교해 보는 참고값입니다. 경기마다 역할이 달라 선수 평가에는 쓰지 않으며, 계산기에는 넣지 않았습니다.</p>
-      <h3 id="adj-big5-h">5대 리그 표본: 포지션 차이가 거의 사라집니다</h3>
+      <h3 id="adj-big5-h"><span class="ht"><span class="nw">5대 리그 표본:</span> <span class="hs">포지션 차이가 거의 사라집니다</span></span></h3>
       <div class="tbl-wrap">
         <table data-source="adj_big5" data-row-key="position" aria-label="5대 리그 포지션별 환산 전후">
           <thead><tr><th data-field="position">포지션</th><th data-field="n">시즌 수</th><th data-field="med_raw">시즌 SOC 중앙값</th><th data-field="med_adj">환산 중앙값</th><th data-field="p20_raw">20 이상 비율</th><th data-field="p20_adj">환산 20 이상 비율</th></tr></thead>
           <tbody data-draw="adjb5tbl"></tbody>
         </table>
       </div>
-      <h3 id="adj-calc-h">계산기 430명: 고른 미드필더·수비수가 크게 오릅니다</h3>
+      <h3 id="adj-calc-h"><span class="ht"><span class="nw">계산기 430명:</span> <span class="hs">고른 <span class="nw">미드필더·수비수가</span> 크게 오릅니다</span></span></h3>
       <p class="muted">계산기 선수는 포지션마다 골·도움이 많은 스타를 골랐기 때문에, 미드필더·수비수는 같은 포지션 평균보다 훨씬 높고 환산하면 공격수보다 위로 올라갑니다. 계산기 포지션 분류 기준입니다(피를로·비에이라·기성용은 수비형 MF).</p>
       <div class="tbl-wrap">
         <table data-source="adj_calc" data-row-key="position" aria-label="계산기 포지션별 환산 전후">
@@ -290,7 +294,7 @@
           <tbody data-draw="adjcalctbl"></tbody>
         </table>
       </div>
-      <h3 id="adj-top-h">환산 상위 20명</h3>
+      <h3 id="adj-top-h"><span class="ht">환산 상위 20명</span></h3>
       <div class="tbl-wrap">
         <table data-source="adj_top" data-row-key="id" aria-label="공격수 환산 SOC 상위 20명">
           <thead><tr><th data-field="player">선수</th><th data-field="position">포지션</th><th data-field="soc">SOC</th><th data-field="rank">SOC 순위</th><th data-field="adj">환산 SOC</th><th data-field="arank">환산 순위</th></tr></thead>
@@ -300,13 +304,13 @@
     </section>
 
     <section id="scale-curve">
-      <h2>상위 몇 %가 시즌 SOC 몇인가</h2>
+      <h2><span class="ht">상위 몇 %가 시즌 SOC 몇인가</span></h2>
       <p class="muted">가로축은 상위 비율(로그 눈금)로, 오른쪽으로 갈수록 더 높은 순위입니다. 세로축은 그 순위의 시즌 SOC입니다. 선에 올리거나 누르면 그 비율에서 각 집단의 값이 보입니다. 계산기 430명 선은 실제 계산값, 나머지는 5시즌 추정치입니다.</p>
       <div class="chart tall" data-draw="pctcurve" data-source="curve"></div>
     </section>
 
     <section id="scale-seasons">
-      <h2>시즌마다 기준이 얼마나 달라지나</h2>
+      <h2><span class="ht">시즌마다 기준이 얼마나 달라지나</span></h2>
       <p class="muted">5대 리그 900분 이상 선수의 시즌별 분포. 해마다 거의 같아서 5시즌을 합쳐 기준으로 써도 무리가 없습니다.</p>
       <div class="tbl-wrap">
         <table data-source="season_stats" data-row-key="season" aria-label="시즌별 시즌 SOC 분포">
@@ -317,7 +321,7 @@
     </section>
 
     <section id="scale-leagues">
-      <h2>리그별 시즌 SOC</h2>
+      <h2><span class="ht">리그별 시즌 SOC</span></h2>
       <p class="muted">5시즌 합산, 900분 이상 선수. 리그·유럽대항전·국내 컵을 합한 값입니다. 시즌 중 리그를 옮긴 선수는 처음 리그로 셉니다. 프리미어리그·분데스리가는 리그 안 상대 수준 차이와 유럽대항전 성적 덕에 중앙값이 높습니다.</p>
       <div class="tbl-wrap">
         <table data-source="lg_stats" data-row-key="league" aria-label="리그별 시즌 SOC 통계">
@@ -328,13 +332,13 @@
     </section>
 
     <section id="scale-heat">
-      <h2>리그 × 포지션 중앙값</h2>
+      <h2><span class="ht">리그 × 포지션 중앙값</span></h2>
       <p class="muted">5시즌 합산. 칸 색이 진할수록 중앙값이 높습니다. 칸에 올리거나 누르면 인원과 상위 10% 값이 보입니다. 센터백·골키퍼는 골·도움이 적어 대부분 2 이하입니다.</p>
       <div class="chart" data-draw="heat" data-source="pos_lg"></div>
     </section>
 
     <section id="scale-top">
-      <h2>상위 선수</h2>
+      <h2><span class="ht">상위 선수</span></h2>
       <div style="display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap">
         <label class="muted" for="lgsel">리그</label>
         <select class="dash-select" id="lgsel" aria-label="리그 선택">
@@ -365,7 +369,7 @@
     </section>
 
     <section id="scale-calib">
-      <h2>추정치는 얼마나 맞나</h2>
+      <h2><span class="ht">추정치는 얼마나 맞나</span></h2>
       <p data-read lang="ko">계산기에 있는 선수의 같은 시즌 실제 SOC <b data-draw="cbn" data-source="calib_stats" data-where="stat=n" data-field="value">—</b>개와 비교하면 추정/실제 비율의 중앙값은 <b data-draw="cbmed" data-source="calib_stats" data-where="stat=median" data-field="value">—</b>로 한쪽으로 치우치지 않았고, <b data-draw="cb15" data-source="calib_stats" data-where="stat=within15" data-field="value">—</b>%가 ±15% 안, <b data-draw="cb25" data-source="calib_stats" data-where="stat=within25" data-field="value">—</b>%가 ±25% 안입니다. 개인 한 시즌 값은 어긋날 수 있지만 분포 전체의 기준으로는 쓸 만합니다.</p>
       <p class="muted">점 하나가 선수-시즌입니다(실제 SOC 5 이상). 대각선 위면 추정이 높고, 아래면 낮습니다. 결정적인 골이 많은 시즌(벤제마 2021-22 등)은 낮게 잡힙니다.</p>
       <div class="chart" data-draw="calibplot" data-source="calib5"></div>
@@ -385,7 +389,7 @@
   </section>
 
   <section id="streaks" style="gap:var(--cds-gap-lg)">
-    <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)">꾸준함: 시즌 SOC 연속 기록</h2>
+    <h2 style="font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title)"><span class="ht"><span class="nw">꾸준함:</span> <span class="hs">시즌 SOC 연속 기록</span></span></h2>
     <p data-read lang="ko">계산기 430명 중 시즌 SOC <b data-draw="stk_t">—</b> 이상을 가장 오래 이어 간 선수는 <b data-draw="stk_top" data-source="streaks">—</b>(<b data-draw="stk_topn" data-source="streaks">—</b>시즌 연속)입니다. 손흥민은 <b data-draw="stk_son" data-source="streaks">—</b>시즌 연속으로 430명 중 <b data-draw="stk_sonrk" data-source="streaks">—</b>위입니다.</p>
     <div style="display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap">
       <label class="muted" for="stksel">기준</label>
