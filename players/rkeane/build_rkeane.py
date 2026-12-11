@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""게리 네빌 (Gary Neville, Transfermarkt 3403, soccerbase 5826): raw/ -> gneville.json + players/gneville/gnv.js (판정 근거는 judgments.md)
+"""로이 킨 (Roy Keane, Transfermarkt 3396, soccerbase 4076): raw/ -> rkeane.json + players/rkeane/ryk.js (판정 근거는 judgments.md)
 
-  python3 players/gneville/build_gneville.py [--out <data 폴더>]   # 스크래치 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
-  python3 players/gneville/build_gneville.py --debug | --stat | --ties
+  python3 players/rkeane/build_rkeane.py [--out <data 폴더>]   # 스크래치 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
+  python3 players/rkeane/build_rkeane.py --debug | --stat | --ties
 
-비디치 build 스크립트(같은 수집기 raw 형식)를 네빌에 맞춰 고친 것. 경기·출전 분은 Transfermarkt performance-game,
-mufcinfo 라인업·soccerbase·StatMuse·ESPN과 대조. 골·도움은 Transfermarkt 경기 기록(2014.8 이전 선례), StatMuse·ESPN 문자중계·기사와 대조.
+게리 네빌 build(같은 수집기 raw 형식, 같은 맨유 시기)를 킨에 맞춰 고친 것. 경기·출전 분은 Transfermarkt performance-game,
+mufcinfo 라인업·soccerbase·StatMuse·ESPN·영어 위키백과와 대조. 골·도움은 Transfermarkt 경기 기록(2014.8 이전 선례), 위키백과·mufcinfo·StatMuse·ESPN과 대조.
+노팅엄 포레스트(1990-93) · 맨유(1993-2005) · 셀틱(2006). 코브 램블러스(1989-90, 아일랜드 2부)는 경기 단위 기록이 없어 넣지 않음.
 """
 import csv, json, os, re, sys, unicodedata, collections, glob, subprocess, io, contextlib, functools
 
@@ -14,18 +15,17 @@ RAW = os.path.join(HERE, "raw")
 ROOT = os.environ.get("SOC_ROOT") or os.path.dirname(os.path.dirname(HERE))
 ELO = os.path.join(ROOT, "elo")
 OUT_DIR = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else HERE
-OUT_JS = os.path.join(OUT_DIR, "gnv.js")
-OUT_JSON = os.path.join(HERE, "gneville.json")
-ME = "3403"
-ME_KO = "게리 네빌"
+OUT_JS = os.path.join(OUT_DIR, "ryk.js")
+OUT_JSON = os.path.join(HERE, "rkeane.json")
+ME = "3396"
+ME_KO = "로이 킨"
 GAP = "2014-08-01"
 
 def rd(n):
     with open(os.path.join(RAW, n), encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
-# 1998.8.26 챔스 예선 2차전 ŁKS 원정: TM은 게리 선발 90분이지만 mufcinfo 라인업·RSSSF·soccerbase는 필 네빌(게리 없음) → 뺌(judgments.md 1절)
-G_EXCL = {"1160682": "1998.8.26 ŁKS 원정 — mufcinfo·RSSSF 라인업은 필 네빌, soccerbase 게리 경기 목록에 없음"}
+G_EXCL = {}
 GAMES = [g for g in rd("tm_games.csv") if g["team_level"] == "senior" and g["gameId"] not in G_EXCL]
 G = {g["gameId"]: g for g in GAMES}
 MI = {r["gameId"]: r for r in rd("tm_match_info.csv")}
@@ -34,14 +34,15 @@ for e in rd("tm_events.csv"): EVS[e["gameId"]].append(e)
 TIES_X = {r["gameId"]: r for r in rd("tm_two_leg_ties.csv")}
 
 # ---------------------------------------------------------------- 날짜·출전 분
-# TM 날짜가 하루(또는 달·일 뒤바뀜) 다른 맨유 경기: 기존 맨유 선수 자료·soccerbase·mufcinfo 날짜로(비디치·퍼디낸드 판정과 같음)
-DATE_FIX = {"1055185": "1999-08-30",   # 뉴캐슬 홈 5-1(월요일, 스콜스·긱스·베컴 자료와 같음)
-            "2815694": "2003-03-02",   # 리그컵 결승 리버풀(카디프), TM 2003-02-03
-            "38072": "2006-04-14",     # 선덜랜드 홈 0-0(성금요일)
-            "55666": "2007-01-21",     # 아스널 원정 1-2
-            "55693": "2007-02-04"}     # 토트넘 원정 4-0
-# 1995.4.9 FA컵 준결승 크리스털 팰리스(빌라 파크, 2-2 연장): TM 90분 → 120분(mufcinfo·soccerbase 선발, 교체 없음; 팰리스터 동점골이 연장 97분 무렵)
-MIN_FIX = {"2301891": 120}
+# TM 날짜(베를린 자정 자리표시 등)가 실제와 다른 경기: mufcinfo·StatMuse·위키백과·다른 맨유 선수 자료 날짜
+DATE_FIX = {"1149629": "1998-09-09",   # 찰턴 홈 4-1(수요일; psc·bec·ogs 자료·mufcinfo·StatMuse 9.9)
+            "2815694": "2003-03-02",   # 리그컵 결승 리버풀(카디프), TM 2003-02-03 (gnv·gig·psc 자료와 같음)
+            "28627": "2005-04-24"}     # 뉴캐슬 홈 2-1(일요일; mufcinfo·StatMuse·프리미어리그 공식, 다른 선수 자료는 4.23 — 보고)
+MIN_FIX = {"2301891": 120,   # 1995.4.9 FA컵 준결승 팰리스(2-2 연장): TM 90 → mufcinfo 선발·교체 없음·연장(gnv.js 120과 같음)
+           "1112511": 45,    # 1995.3.4 입스위치 9-0: TM 15분 교체 → mufcinfo '샤프 46분 킨 대신 투입'·StatMuse 45분(킨 16분 골이라 15분 교체는 불가)
+           "1149783": 66,    # 1998.12.26 포레스트 3-0: TM 90 → mufcinfo '그리닝 66분 킨 대신'·soccerbase 66분 교체
+           "2319843": 90,    # 2003.8.10 커뮤니티 실드: 연장 없이 바로 승부차기(위키 '90분 1-1', ESPN 90)
+           "4249326": 61}    # 2006.3.19 스코틀랜드 리그컵 결승: TM 52 → 위키 결승 라인업·soccerbase 61분 교체
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 def opp(g):
     o = re.sub(r"\s*\(\s*-\s*\d{4}\)", "", g["opponent"]).strip()
@@ -50,23 +51,25 @@ def opp(g):
 def rnd_of(g): return g["round"] or ""
 
 # ---------------------------------------------------------------- 대회 코드
-LEAGUE = {"GB1"}
+LEAGUE = {"GB1", "EFD1", "SC1"}
 def comp_of(cid, rnd):
     r = rnd.lower()
     if cid in LEAGUE: return "lg"
     if cid in ("GBCS", "USC"): return "df"                  # 채리티·커뮤니티 실드·UEFA 슈퍼컵 = 국내컵 결승 비중(기존 선수 자료와 같음)
-    if cid in ("KLUB", "WEPO"): return "cwc"                # 클럽 월드 챔피언십 2000·클럽 월드컵 2008·인터콘티넨털컵 1999(베컴·긱스 자료와 같음)
-    if cid in ("FAC", "CGB"):
+    if cid in ("KLUB", "WEPO"): return "cwc"                # 클럽 월드 챔피언십 2000·인터콘티넨털컵 1999(긱스·네빌 자료와 같음)
+    if cid == "ZDS": return "dc"                            # 풀 멤버스컵(제니스 데이터 시스템스컵, 1부·2부 팀 대회): 결승까지 모두 국내컵(16강까지) 비중
+    if cid in ("FAC", "CGB", "SCP", "SFA"):
         if r.startswith("final"): return "df"
         if r.startswith("semi"): return "dsf"               # 준결승·재경기('Deciders')
         if r.startswith("quarter") or r.startswith("sixth") or r.startswith("6th"): return "dk"   # FA컵 6라운드(재경기 포함)·리그컵 8강
-        return "dc"                                         # 3·4·5라운드(TM 'Round of 16' = FA컵 5라운드·리그컵 4라운드)·재경기·리그컵 2라운드(두 경기)
+        if cid == "CGB" and r.startswith("fifth"): return "dk"   # 리그컵 5라운드 = 8강(1992.2.5 팰리스 재경기)
+        return "dc"                                         # FA컵 3·4·5라운드·재경기, 리그컵 2~4라운드, 스코틀랜드컵 3라운드
     if cid == "CLQ": return "clq"
     if cid == "UEFA":
-        if r.startswith("first round"): return "elq"        # UEFA컵 1라운드(1992·1995) = 유로파 예선(비디치 선례)
+        if r.startswith("first round"): return "elq"        # UEFA컵 1라운드(1995) = 유로파 예선(네빌 선례)
         sys.exit("모르는 UEFA컵 단계 " + rnd)
     if cid == "CL":
-        if r.startswith("second round"): return "clq"       # 1993-94 챔스 2라운드(조별 전 녹아웃, 긱스 자료 clq)
+        if r.startswith("first round") or r.startswith("second round"): return "clq"   # 1993-94 챔스 1·2라운드(조별 전 녹아웃, 긱스 자료 clq)
         if r.startswith("group"): return "clg"              # 조별(1999-2003 2차 조별 포함)
         if r.startswith("last 16"): return "cl16"
         if r.startswith("quarter"): return "clk"
@@ -77,14 +80,14 @@ def comp_of(cid, rnd):
 def ko_of(cid, rnd):
     r = rnd.lower()
     if cid in LEAGUE: return 0
-    if cid == "FAC": return 1                               # FA컵 재경기는 단판
+    if cid in ("FAC", "SFA"): return 1                      # FA컵 재경기는 단판
     if "leg" in r: return 0
     if r.startswith("group"): return 0
     return 1
 
 def tie_rule(cid, d, rnd):
     """(원정 다득점, 연장)"""
-    if cid in ("CGB", "UEFA", "CLQ", "CL"): return (1, 1)   # 리그컵 두 경기 합산·UEFA 대회: 원정 다득점·연장
+    if cid in ("CGB", "UEFA", "CLQ", "CL"): return (1, 1)   # 리그컵 두 경기 합산·UEFA 대회: 원정 다득점·연장(네빌 선례)
     sys.exit("합산 규칙 없음 " + cid)
 
 def side_of(gid):
@@ -111,9 +114,9 @@ def tie_of(gid):
     return [2, 1 if s == "h" else 0, ours, theirs, ag, et]
 
 # ---------------------------------------------------------------- 클럽·시즌
-# 맨유 유스 → 1992.9.16 1군 데뷔 → 2011.2.2 은퇴(맨유 한 클럽)
-CLUBS = [("mnugnv", None)]
-TM_CLUB = {"985": "mnugnv"}
+# 코브 램블러스(1989-90, 넣지 않음) → 노팅엄 포레스트 1990.6 → 맨유 1993.7 → 셀틱 2005.12.15 → 2006.6.12 은퇴
+CLUBS = [("nforyk", "1993-07-01"), ("munryk", "2005-12-01"), ("celryk", None)]
+TM_CLUB = {"703": "nforyk", "985": "munryk", "371": "celryk"}
 CAL = set(); JUL10 = set()
 def club_of(d):
     for k, u in CLUBS:
@@ -128,8 +131,16 @@ def season_of(d): return eu(d)
 M = []
 for g in sorted(GAMES, key=lambda g: (ldate(g), g["gameId"])):
     M.append([ldate(g), opp(g), comp_of(g["competitionId"], rnd_of(g)), MIN_FIX.get(g["gameId"], int(g["playedMinutes"]))])
-ADD_M = []
-ADD_G = []
+# TM에 없는 출전(경기 단위 근거가 있는 것만, judgments.md 1절). 다섯째 값 1 = 출전 분 90분 추정
+ADD_M = [["1991-11-19", "Aston Villa", "dc", 90, 1],          # 풀 멤버스컵 북부 8강 빌라 원정 0-2 승: avdb(애스턴 빌라 기록) 상대 선발 명단 Roy Keane
+         ["1991-12-10", "Tranmere Rovers", "dc", 90, 1],      # 풀 멤버스컵 북부 준결승 트랜미어 원정 0-2 승: 킨 2골(위키 시즌 문서·stevesfootballstats)
+         ["1992-03-29", "Southampton FC", "dc", 120],         # 풀 멤버스컵 결승(웸블리) 3-2 연장 승: 위키 결승 문서 선발 6번, 교체 표시 없음
+         ["1995-03-12", "Queens Park Rangers", "dk", 45]]     # FA컵 6라운드 QPR 홈 2-0: TM 벤치, mufcinfo '킨 46분 긱스 대신 투입'(위키 1994-95 FA컵 7경기)
+M += ADD_M
+M.sort(key=lambda m: m[0])
+# TM에 없는 골: (날짜, 상대, 대회, 분, 득점 전 우리, 상대, PK, ko) — 시각은 추정(경기 전체 구간을 고르게 나눔), 순서는 두 골 모두 킨
+ADD_G = [("1991-12-10", "Tranmere Rovers", "dc", 30, 0, 0, 0, 1),
+         ("1991-12-10", "Tranmere Rovers", "dc", 60, 1, 0, 0, 1)]
 
 # ---------------------------------------------------------------- 골·도움
 def mstr(e): return e["minute"] + ("+" + e["addedTime"] if e["addedTime"] not in ("", "0") else "")
@@ -146,18 +157,21 @@ def norm(n):
     n = re.sub(r"[^a-z0-9 ]", " ", n)
     return " ".join(n.split())
 
-# 골 시각 고침: 1995.4.9 팰리스터 동점골 — TM '90+6'(연장 골을 추가시간 칸에 적음), mufcinfo 97분·연장 → 연장 96분
-EV_MIN_FIX = {("2301891", "90+6", "106917"): ("96", 1)}
+# 골 시각 고침(key = gameId, TM 분 문자열, 득점자 id) -> (분, 득점 전 스코어(우리, 상대) 또는 None)
+EV_MIN_FIX = {
+    ("2301891", "90+6", "106917"): ("96", None),    # 1995.4.9 팰리스터 동점골: TM '90+6'(연장 골을 추가시간 칸에), mufcinfo 97분·연장 → 연장 96분(네빌 판정과 같음)
+    ("2636004", "0", ME): ("61", None),             # 1991.3.9 FA컵 8강 노리치 원정 1-0: TM 분 없음(0), 위키 시즌 문서 61분
+    ("2527803", "90", ME): ("74", (3, 0)),          # 1991.8.24 노츠 카운티 원정 4-0: TM 네 골 모두 90분(자리표시), 위키 경기 상자 크로스비 55·찰스 64·셰링엄 68·킨 74 → 네 번째 골
+    ("2549330", "45", ME): ("11", None),            # 1991.9.14 윔블던 4-2: TM 45·90분(자리표시), 위키 11·47분. 골 순서는 TM(킨·블랙·맥기·킨)
+    ("2549330", "90", ME): ("47", None),
+    ("1112374", "38", ME): ("45", None),            # 1994.12.10 QPR 원정 3-2: TM 38, 위키·mufcinfo 45(골 순서 같음)
+}
 G_DROP = {}
 
 SEC = {(r["date_local"], r["tm_minute"]): r for r in rd("assists_second_sources.csv")}
 # 개별 판정한 TM 도움(key = gameId|분): (넣음?, 근거)
 A_CHECK = {
- "948880|55": (False, "2006.2.26 리그컵 결승 위건전 사아 골 — ESPN 문자중계: 네빌 낮은 크로스를 사아가 슈팅, 필런이 막은 공을 사아가 다시 넣음(본인 슈팅 리바운드, 네빌 패스가 골로 바로 이어지지 않음)"),
- "2301891|96": (True, "1995.4.9 FA컵 준결승 팰리스전 팰리스터 연장 동점골(스로인) — TM 단독, 두 번째 출처 없음, 2014.8 이전 선례대로 넣음"),
- "1069379|30": (True, "1997.11.5 페예노르트 원정 콜 첫 골 — Irish Times '네빌의 높은 스루패스'(슈팅이 수비수 맞고 들어감: 패스 굴절이 아니라 도움 유지)"),
- "10|83": (True, "2003.9.16 파나티나이코스전 젬바젬바 골 — ESPN 문자중계 '네빌 크로스, 긱스가 플릭을 시도, 젬바젬바가 받아 넣음'(긱스 터치 여부 불확실, TM 도움 유지)"),
- "66826|83": (True, "2007.1.27 FA컵 포츠머스전 루니 두 번째 골 — Irish Times·Irish Examiner·BBC '네빌의 패스를 받아 칩슛'(TM 유형 크로스)"),
+ "28627|57": (False, "2005.4.24 뉴캐슬전 루니 발리 골 — 킨의 패스 뒤 뉴캐슬 수비수 피터 라미지가 머리로 걷어낸 공을 루니가 발리(상대 터치 뒤 골), StatMuse 그 경기 도움 0"),
 }
 A_STATUS = []
 def assist_reason(e, d, gid, mi):
@@ -173,7 +187,7 @@ def assist_reason(e, d, gid, mi):
     if t == "Shot on goal": return "슈팅 리바운드('Shot on goal')"
     if t == "Deflected": return "굴절"
     s = SEC.get((d if d not in DATE_BACK else DATE_BACK[d], e["minute"]))
-    st = s["status"] if s else "두 번째 출처 표 없음"
+    st = s["second_sources"] if s else "두 번째 출처 표 없음"
     if d < GAP:
         A_STATUS.append((d, gid, mi, e["scorer"], "TM(유형 " + (t or "빈칸") + ") · " + st)); return None
     sys.exit("2014.8 이후 판정 없는 도움 " + k)
@@ -195,6 +209,7 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
         gf, ga = (before[0], before[1]) if side == "h" else (before[1], before[0])
         fx = EV_MIN_FIX.get((gid, mstr(e), e["scorer_id"]))
         mi, dm = mins(fx[0] if fx else mstr(e))
+        if fx and fx[1]: gf, ga = fx[1]
         if is_a:
             if sd != side:
                 judg.append(("상대 골 도움 칸(도움 아님)", ldate(g), opp(g), mstr(e), e["scorer"], e["assist_type"])); continue
@@ -242,7 +257,7 @@ TRACKED = set(subprocess.run(["git", "-C", "/home/user/soc", "ls-files", "src/da
 OTHERS = {}
 for fn in sorted(glob.glob(os.path.join(ROOT, "src", "data", "*.js"))):
     b = os.path.basename(fn)
-    if b in ("hon.js", "clubcolors.js", "finals.js", "gnv.js") or "src/data/" + b not in TRACKED: continue
+    if b in ("hon.js", "clubcolors.js", "finals.js", "ryk.js") or "src/data/" + b not in TRACKED: continue
     P, oe, om = load_js(fn)
     OTHERS[b] = (oe, om)
 PAR = {}   # 이번 회차 병렬 판정(읽기만)
@@ -300,7 +315,7 @@ def lv_value(lv, d, o=None):
 
 MAN = {}   # 순위표 밖 상대: (key, 시즌) -> lv
 def man(o, s, lv): MAN[(key(o), s)] = lv
-exec(open(os.path.join(HERE, "man_gneville.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
+exec(open(os.path.join(HERE, "man_rkeane.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
 
 def seasons_for(cid, d):
     return [eu(d), d[:4]]
@@ -325,9 +340,9 @@ def opp_elo(o, d, cid):
     MISS.append((o, d, cid, eu(d))); return 0, "?"
 
 E = []
-for d, o, mi, gf, ga, pk in ADD_G:
-    elo, lv = opp_elo(o, d, "GB1")
-    E.append(["g", o, elo, "lg", mi, gf, ga, 0, pk, d, 0, 0, lv, 0])
+for d, o, comp, mi, gf, ga, pk, ko in ADD_G:
+    elo, lv = opp_elo(o, d, "ZDS")
+    E.append(["g", o, elo, comp, mi, gf, ga, ko, pk, d, 0, 0, lv, 0])
 for typ, gid, mi, dm, gf, ga, pk, note in raw_rows:
     g = G[gid]; d = ldate(g); cid, rnd = g["competitionId"], rnd_of(g)
     comp = comp_of(cid, rnd); ko = ko_of(cid, rnd)
@@ -354,10 +369,10 @@ if "--ties" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- ESPN·StatMuse 골 대조
-GAE = rd("gneville_goal_assist_events.csv")
+GAE = rd("rkeane_goal_assist_events.csv")
 ESPN_G = [(r["date_local"], r["tm_minute"], r["espn_events_near_minute"][:80]) for r in GAE if r["role"] == "goal"]
-ESPN_N = sum(1 for r in GAE if r["role"] == "goal" and "Gary Neville,,Goal" in r["espn_events_near_minute"])
-ESPN_DIFF = [x for x in ESPN_G if not x[2].startswith("no ESPN") and "Gary Neville" not in x[2]]
+ESPN_N = sum(1 for r in GAE if r["role"] == "goal" and "Roy Keane" in r["espn_events_near_minute"])
+ESPN_DIFF = [x for x in ESPN_G if x[2] and not x[2].startswith("no ESPN") and "Roy Keane" not in x[2]]
 ESPN_MIN = []
 
 # ---------------------------------------------------------------- 같은 경기 다른 선수 자료 대조(수정 없음)
@@ -372,19 +387,19 @@ def cmp_rows(a, b):
     if a[10] != b[10]: d.append("연장")
     return d
 CROSS = []
-VRE = re.compile(r"Gary Neville|게리 네빌")
+VRE = re.compile(r"Roy Keane|로이 킨")
 G_DATES = {m[0] for m in M}
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
     for x in oe:
         if x[0] == "a" and VRE.search(str(x[13] or "")) and x[9] in G_DATES:
             hit = [r for r in E if r[0] == "g" and r[9] == x[9] and abs(r[4] - x[4]) <= 2]
-            CROSS.append(("타인 도움(네빌 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
+            CROSS.append(("타인 도움(킨 골)", b, x[9], x[4], x[1], "없음" if not hit else (cmp_rows(hit[0], x) or "같음")))
     OED = collections.defaultdict(list)
     for x in oe: OED[x[9]].append(x)
     for r in E:
         if r[0] == "a":
             hit = [x for x in OED.get(r[9], []) if x[0] == "g" and abs(x[4] - r[4]) <= 2 and same_team(x[1], r[1])]
-            if hit: CROSS.append(("네빌 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
+            if hit: CROSS.append(("킨 도움→타인 골", b, r[9], r[4], r[13], cmp_rows(r, hit[0]) or "같음"))
             ha = [x for x in OED.get(r[9], []) if x[0] == "a" and abs(x[4] - r[4]) <= 2 and same_team(x[1], r[1])]
             if ha: CROSS.append(("같은 골에 다른 도움자", b, r[9], r[4], r[13], [x[13] for x in ha]))
         if r[0] == "g":
@@ -406,7 +421,7 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
         if x[0] == "g":
             for j in judg:
                 if j[0] == "도움 제외" and j[1] == x[9] and abs(mins(j[3])[0] - x[4]) <= 2 and same_team(x[1], j[2]):
-                    CROSS.append(("TM 네빌 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:60]))
+                    CROSS.append(("TM 킨 도움을 뺀 타인 골", b, x[9], x[4], j[4], j[5][:60]))
 _seen = set(); CROSS = [c for c in CROSS if not (str(c) in _seen or _seen.add(str(c)))]
 SHARED = collections.Counter()
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
@@ -428,7 +443,7 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
 for g in GAMES:
     if club_of(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"])
     if "/" in g["season"] and ldate(g)[5:7] != "07" and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
-CLUB_KO = {"mnugnv": ("맨체스터 유나이티드", "1992~2011")}
+CLUB_KO = {"nforyk": ("노팅엄 포리스트", "1990~1993"), "munryk": ("맨체스터 유나이티드", "1993~2005"), "celryk": ("셀틱", "2006")}
 def per(k_):
     inr = lambda d: club_of(d) == k_
     return [sum(1 for m in M if inr(m[0])), sum(1 for r in E if r[0] == "g" and inr(r[9])),
@@ -458,7 +473,7 @@ if "--stat" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- 설명(NOTE)
-exec(open(os.path.join(HERE, "note_gneville.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "note_rkeane.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
 for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "cwc", "clg", "cl16", "clq"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
@@ -492,7 +507,7 @@ for m in M:
 
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
 if __name__ == "__main__":
-    open(OUT_JS, "w", encoding="utf-8").write(f"const GNV_E={J(E)};\nconst GNV_M={J(M)};\nconst GNV_NOTE={J(NOTE)};\n")
+    open(OUT_JS, "w", encoding="utf-8").write(f"const RYK_E={J(E)};\nconst RYK_M={J(M)};\nconst RYK_NOTE={J(NOTE)};\n")
     keys = ["type", "opp", "elo", "comp", "min", "gf", "ga", "ko", "pk", "date", "et", "dm", "lv", "note", "tie"]
     json.dump({"E": [dict(zip(keys, r)) for r in E], "M": M, "note": NOTE, "judgments": judg, "assist_status": A_STATUS,
                "cross_check": CROSS, "espn_goal_diffs": ESPN_DIFF, "elo_sources": ELO_SRC,
