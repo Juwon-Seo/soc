@@ -124,7 +124,7 @@ man("Bünder SV", "1980-81", "독일 3부 1980-81 18위/18팀 (Oberliga Westfale
 man("SV Atlas Delmenhorst", "1980-81", "독일 3부 1980-81 7위/18팀 (Oberliga Nord)")
 man("SSV Dillenburg", "1981-82", "독일 4부 1981-82 순위 없음 (Landesliga Hessen, 1981년 오버리가 헤센에서 강등, 리그 수준 추정)")
 man("Arminia Hannover", "1981-82", "독일 3부 1981-82 2위/18팀 (Oberliga Nord)")
-man("SpVgg Greuther Fürth", "1983-84", "독일 3부 1983-84 순위 없음 (Oberliga Bayern, 1983년 2. 분데스리가에서 강등, 리그 수준 추정)")
+man("SpVgg Greuther Fürth", "1983-84", "독일 3부 1983-84 5위/20팀 (Bayernliga, 1983년 2. 분데스리가에서 강등)")
 man("TSV Friesen Hänigsen", "1984-85", "독일 4부 1984-85 순위 없음 (Verbandsliga Niedersachsen, 리그 수준 추정)")
 man("Kickers Offenbach", "1985-86", "독일 3부 1985-86 1위/18팀 (Oberliga Hessen)")
 man("SV Werder Bremen II", "1993-94", "독일 3부 1993-94 8위/16팀 (Oberliga Nord)")
