@@ -711,7 +711,7 @@ gameId,date_local,competitionId,opponent,gameState,addition,additionType,api_isS
 4112859,2024-01-03,ES1,Girona FC,regularly_terminated,none,none,0,bench,1,1,90,in 89,,,
 4240831,2024-01-06,CDR,CD Lugo,regularly_terminated,none,none,1,start,90,90,90,,,,
 4259012,2024-01-10,SUC,Real Madrid,extra_time,n.V.,after_extra_time,0,bench,15,15,120,in 105,,extra time: TM minutes may be capped at 90,ESPN status AET periods 1 2 3 4: extra time played=yes; minutes with real duration=15 (see extra_time_shootout_check.csv)
-4259187,2024-01-18,CDR,Real Madrid,extra_time,n.V.,after_extra_time,0,bench,11,11,120,out 116 in 105,,extra time: TM minutes may be capped at 90,ESPN status AET periods 1 2 3 4: extra time played=yes; minutes with real duration=116 (see extra_time_shootout_check.csv)
+4259187,2024-01-18,CDR,Real Madrid,extra_time,n.V.,after_extra_time,0,bench,11,11,120,out 116 in 105,,extra time: TM minutes may be capped at 90,"ESPN status AET periods 1 2 3 4: extra time played=yes; minutes with real duration=11 (in 105, out 116) (see extra_time_shootout_check.csv)"
 4243699,2024-03-13,CL,Inter Milan,penalty_shootout,n.E.,after_shootout,0,bench,22,22,120,in 98,,extra time: TM minutes may be capped at 90,ESPN status FT-Pens periods 1 2 3 4 5: extra time played=yes; minutes with real duration=22 (see extra_time_shootout_check.csv)
 4112982,2024-04-01,ES1,Villarreal CF,regularly_terminated,none,none,0,bench,24,24,90,in 66,,,
 4312022,2024-04-10,CL,Borussia Dortmund,regularly_terminated,none,none,1,start,90,90,90,,,,
