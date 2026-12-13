@@ -333,10 +333,10 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import league_points as PTS
 MAPNEED = []
 def lv_value(lv, d, o=None):
-    mm = re.match(r"^(\S+) (\d)부 (\d{4})(?:-(\d{2}))? 순위 없음", lv)
-    if mm:
-        cal = mm.group(4) is None; y = int(mm.group(3)) + (0 if cal else 1)
-        return int(round(_LRA["base"](_LRA["KO"][mm.group(1)], int(mm.group(2)), y, cal)))
+    if _LRA["NORANK"].match(lv):
+        v = _LRA["norank_value"](lv)        # 브라질 '5부' = 세리에 D 기준점(tools/league_rank_apply.py와 같은 계산)
+        if v is None: sys.exit("순위 없음 라벨 값 없음 " + lv)
+        return v
     p = _LRA["parse"](lv, d)
     if not p: sys.exit("라벨 해석 실패 " + lv)
     v = _LRA["value"](*p)
