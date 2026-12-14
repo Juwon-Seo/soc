@@ -17,6 +17,7 @@ ADD = [  # (승점 표 키, 데이터 팀 이름, 라벨 순위)
     ("챔피언십 2011-12", "Middlesbrough FC", 7),
     ("챔피언십 2012-13", "Millwall FC", 20), ("챔피언십 2012-13", "Sheffield Wednesday", 18), ("챔피언십 2012-13", "Cardiff City", 1),
     ("잉글랜드 3부 2013-14", "Preston North End", 5),
+    ("챔피언십 2013-14", "Reading FC", 7),
     ("잉글랜드 3부 2015-16", "Colchester United", 23),
 ]
 def n(x):
