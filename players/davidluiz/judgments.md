@@ -102,3 +102,8 @@
 - final_scores: `davidluiz:DLZ:46741`.
 - 다른 선수 파일과의 차이(고치지 않음): hlk.js·god.js 2022-02-20 120분(→90), luk.js·mld.js 2011-09-21 90분(연장 경기), dim.js 2009-02-15 86' 골 전 1-1(TM 2-1).
 - 이미 있는 도구 이동량: league_second_tier.py 드라이런 '포르투갈 2부'가 정본에서도 −3~+2(이 선수와 무관, 정본 상태 그대로).
+
+## 8. 검증(복사본)
+- 복사본 build + verify check: 기준 440명 → 새 441명, 추가 다비드 루이스, 탭 표 글자 달라진 선수 0, 콘솔 오류 없음 → **통과(기존 선수 수치 동일)**.
+- league_rank_apply 드라이런 바뀌는 행 0; league_era_normalize·league_world_normalize·league_second_tier_x 이동 0; league_second_tier 포르투갈 2부 −6~+2는 정본에도 있는 기존 상태(이 선수 무관).
+- node tools/elo_table.js: 선수 441명, 값이 여럿인 팀-시즌 0.
