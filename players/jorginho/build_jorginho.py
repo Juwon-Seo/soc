@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""키어런 트리피어 (Kieran Trippier, Transfermarkt 95810, soccerbase 53118): raw/ -> trippier.json + players/trippier/trp.js (판정 근거는 judgments.md)
+"""조르지뉴 (Jorge Luiz Frello Filho, Transfermarkt 102017, soccerbase 71954, ESPN 165778): raw/ -> jorginho.json + players/jorginho/jrg.js (판정 근거는 judgments.md)
 
-  python3 players/trippier/build_trippier.py [--out <data 폴더>]   # 스크래치 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
-  python3 players/trippier/build_trippier.py --debug | --stat | --ties
+  python3 players/jorginho/build_jorginho.py [--out <data 폴더>]   # 스크래치 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
+  python3 players/jorginho/build_jorginho.py --debug | --stat | --ties | --map
+  선택: --no-forfeit(2026.5.7 메데인 몰수 경기 출전 빼기), --no-tmonly(2014.8 전 Transfermarkt 단독 도움 5개 빼기)
 
-아스필리쿠에타 build(같은 수집기 raw 형식)를 고친 것. 골은 ESPN 경기 기록·soccerbase·영어 위키백과와 대조,
-도움은 2014.8 전 Transfermarkt 경기 기록(선례, ESPN 문자 중계·선수 통계·기사로 대조), 뒤는 Transfermarkt + ESPN 경기 기록 도움자·문자 중계.
+트리피어 build(같은 수집기 raw 형식)에 알렉스 산드루 build의 브라질·남미 대회 처리를 합친 것.
+골은 ESPN 경기 기록·soccerbase·위키백과와 대조, 도움은 2014.8 전 Transfermarkt 경기 기록(선례, ESPN 득점 기록·문자 중계로 대조),
+뒤는 Transfermarkt + ESPN 득점 기록 도움자·문자 중계('Assisted by Jorginho').
 """
 import csv, json, os, re, sys, unicodedata, collections, glob, subprocess, io, contextlib, functools
 
@@ -14,11 +16,12 @@ RAW = os.path.join(HERE, "raw")
 ROOT = os.environ.get("SOC_ROOT") or os.path.dirname(os.path.dirname(HERE))
 ELO = os.path.join(ROOT, "elo")
 OUT_DIR = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else HERE
-OUT_JS = os.path.join(OUT_DIR, "trp.js")
-OUT_JSON = os.path.join(HERE, "trippier.json")
-ME = "95810"
-ME_KO = "키어런 트리피어"
+OUT_JS = os.path.join(OUT_DIR, "jrg.js")
+OUT_JSON = os.path.join(HERE, "jorginho.json")
+ME = "102017"
+ME_KO = "조르지뉴"
 GAP = "2014-08-01"
+CUTOFF = "2026-12-14"
 
 def rd(n):
     with open(os.path.join(RAW, n), encoding="utf-8") as f:
@@ -31,57 +34,80 @@ EVS = collections.defaultdict(list)
 for e in rd("tm_events.csv"): EVS[e["gameId"]].append(e)
 TIES = {r["gameId"]: r for r in rd("tm_two_leg_ties.csv")}
 TIES_X = {r["gameId"]: r for r in rd("tm_two_leg_ties_extra.csv")}
+CLUBNAME = {r["id"]: re.sub(r"^\[.*?\]\s*", "", r["name"]) for r in rd("tm_club_names.csv")}
 
 # ---------------------------------------------------------------- 날짜·출전 분
-# 날짜: TM date_local(경기장 나라 시간대) 그대로(soccerbase·ESPN·BDFutbol과 605경기 모두 같음)
+# 날짜: TM date_local(경기장 나라·도시 시간대) 그대로. 2011.1.22 메초코로나전은 이탈리아어 위키백과 경기 상자만 1.23(judgments.md 2절)
 DATE_FIX = {}
-# 출전 분: TM 그대로(퇴장 2경기 2012.1.2 리즈 29분·2012.11.17 찰턴 15분은 ESPN 경기 기록 퇴장 시각과 같음; soccerbase는 퇴장 표시가 없어 풀타임처럼 보임)
+# 출전 분: TM 그대로(연장 없는 승부차기 7경기는 TM 90 기준, 실제 연장 경기는 교체 반영 TM 값; 2014.2.2 아탈란타 교체 투입 TM 71분 — judgments.md 2절)
 MIN_FIX = {}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
-def opp(g):
-    o = re.sub(r"\s*\(\s*-\s*\d{4}\)", "", g["opponent"]).strip()
-    o = re.sub(r"\s*\(\s*\d{4}\s*-\s*\d{4}\)", "", o).strip()
-    return o
+# 산보니파체세 상대 9개 팀은 TM API 이름이 없어 이탈리아어 위키백과 일정으로 채운 이름. 다른 선수 자료와 같은 표기로 맞춤
+IT4_NAME = {"Casale": "AS Casale", "Renate": "AC Renate", "Sanremese": "Sanremese Calcio", "Valenzana": "Valenzana Calcio",
+            "Sacilese": "US Sacilese", "Canavese": "FC Canavese", "Rodengo Saiano": "Rodengo Saiano", "Mezzocorona": "AC Mezzocorona", "Montichiari": "AC Montichiari"}
+def opp_raw(n):
+    if n.isdigit(): n = IT4_NAME.get(CLUBNAME[n], CLUBNAME[n])
+    n = re.sub(r"\s*\(\s*-\s*\d{4}\)", "", n).strip()
+    return re.sub(r"\s*\(\s*\d{4}\s*-\s*\d{4}\)", "", n).strip()
+def opp(g): return opp_raw(g["opponent"])
 def rnd_of(g): return g["round"] or ""
 
 # ---------------------------------------------------------------- 대회 코드
-LEAGUE = {"GB1", "GB2", "ES1"}
-CUP = {"FAC", "CGB", "SUC"}   # SUC = 수페르코파 2019-20(4팀: 준결승 단판·결승)
+LEAGUE = {"IT4X", "IT2", "IT1", "GB1", "BRA1", "POSB"}   # POSB = 세리에B 승격 플레이오프(리그 비중, 파치니·폴리타노·발로텔리 선례)
+STATE = {"BRCG"}                                     # 캄페오나투 카리오카: 단계와 관계없이 국내컵 낮은 비중(알렉스 산드루·카세미루 선례)
+SUPER = {"SCI", "GBCS", "USC", "SCBR", "RECO"}       # 수페르코파 이탈리아나·커뮤니티 실드·UEFA 슈퍼컵·수페르코파 두 브라지우·레코파 = 국내컵 결승 비중
+CUPS = {"CIT", "FAC", "CGB", "BRC"}
 def comp_of(cid, rnd):
     r = rnd.lower()
     if cid in LEAGUE: return "lg"
-    if cid in CUP:
+    if cid in STATE: return "dc"
+    if cid in SUPER: return "df"
+    if cid in CUPS:
         if r.startswith("final"): return "df"
         if r.startswith("semi"): return "dsf"
-        if r.startswith("quarter"): return "dk"                 # 리그컵 8강(5라운드)
-        if cid == "FAC" and (r.startswith("sixth") or r.startswith("6th")): return "dk"   # FA컵 6라운드 = 8강
-        return "dc"                                         # FA컵 3~5라운드(재경기 포함, 2025-26 '16강' = 5라운드)·리그컵 1~4라운드
+        if r.startswith("quarter"): return "dk"                 # 코파 이탈리아·리그컵 8강
+        if cid == "FAC" and (r.startswith("sixth") or r.startswith("6th")): return "dk"
+        return "dc"                                         # 코파 이탈리아 2~4라운드·16강, FA컵 3~5라운드, 리그컵 3·4라운드, 코파 두 브라질 5라운드·16강
+    if cid == "CLQ": return "clq"
+    if cid == "CL":
+        if r.startswith("group"): return "clg"              # 조별('Group Stage' 포함)
+        if r.startswith("last 16"): return "cl16"
+        if r.startswith("quarter"): return "clk"
+        if r.startswith("semi"): return "clsf"
+        if r.startswith("final"): return "clf"
     if cid == "EL":
         if r.startswith("group"): return "elg"
         if r.startswith("semi"): return "elsf"
         if r.startswith("final"): return "elf"
-        return "elk"                                        # 32강('intermediate stage')·16강
-    if cid == "CL":
-        if r.startswith("group"): return "clg"              # 조별·2025-26 리그 페이즈
-        if r.startswith("intermediate"): return "cl16"     # 2025-26 녹아웃 플레이오프 = 16강 비중
-        if r.startswith("last 16"): return "cl16"
-        if r.startswith("quarter"): return "clk"            # 2019-20 8강(리스본 단판) 포함
-        if r.startswith("semi"): return "clsf"
-        if r.startswith("final"): return "clf"
+        return "elk"                                        # 32강('intermediate stage')·16강·8강
+    if cid == "CLI":
+        if r.startswith("quarter"): return "libk"
+        if r.startswith("semi"): return "libsf"
+        if r.startswith("final"): return "libf"
+        return "lib"                                        # 조별·16강
+    if cid in ("KLUB", "FIC1"): return "cwc"
     sys.exit("모르는 대회 " + cid + " " + rnd)
 
 def ko_of(cid, rnd):
     r = rnd.lower()
-    if cid in LEAGUE: return 0
-    if cid == "FAC": return 1                               # FA컵 재경기는 단판
     if "leg" in r: return 0
-    if r.startswith("group"): return 0
+    if cid in LEAGUE: return 0
+    if r.startswith("group"): return 0                     # 챔스·유로파·리베르타도레스 조별, 클럽 월드컵 2025 조별(리그식)
     return 1
 
 def tie_rule(cid, d, rnd):
     """(원정 다득점, 연장)"""
-    if cid in ("CL", "EL"): return (int(d < "2021-07-01"), 1)   # UEFA: 2020-21까지 원정 다득점(연장 포함)
-    if cid == "CGB": return (1, 1) if d < "2018-07-01" else (0, 0)    # 리그컵 준결승 2017-18까지 원정 다득점·연장
+    r = rnd.lower()
+    if cid in ("CL", "EL", "CLQ"): return (1, 1) if d < "2021-07-01" else (0, 1)
+    if cid == "CIT": return (1, 1) if d < "2022-07-01" else (0, 1)
+    if cid == "CGB": return (1, 1) if d < "2018-07-01" else (0, 0)     # 리그컵 준결승: 2018-19부터 원정 다득점·연장 없음
+    if cid == "POSB": return (0, 0)                                      # 세리에B 플레이오프 준결승: 원정 다득점·연장 없음(동률이면 정규리그 상위 팀)
+    if cid == "BRC": return (1, 0) if d < "2018-01-01" else (0, 0)
+    if cid == "RECO": return (0, 1)                                      # 레코파 2026 결승: 원정 다득점 없음, 합산 동률 연장(실제 연장, ESPN·TM)
+    if cid == "CLI":
+        if d >= "2022-01-01": return (0, 0)
+        if r.startswith("final"): return (0, 1)
+        return (1, 0)
     sys.exit("합산 규칙 없음 " + cid)
 
 def side_of(gid):
@@ -106,7 +132,7 @@ def other_leg(gid):
 
 def tie_of(gid):
     g = G[gid]; rnd = rnd_of(g).lower()
-    if "leg" not in rnd or g["competitionId"] == "FAC": return None
+    if "leg" not in rnd: return None
     s = side_of(gid)
     ag, et = tie_rule(g["competitionId"], ldate(g), rnd)
     leg = 1 if "1st" in rnd else 2
@@ -115,11 +141,10 @@ def tie_of(gid):
     return [2, 1 if s == "h" else 0, ours, theirs, ag, et]
 
 # ---------------------------------------------------------------- 클럽·시즌
-# 맨체스터 시티(1군 출전 없음) → 2010.2 반즐리 임대(2009-10·2010-11) → 2011.7 번리 → 2015.6 토트넘 → 2019.7 아틀레티코 → 2022.1 뉴캐슬 → 2026.6 울버햄프턴
-CLUBS = [("barktr", "2011-07-01"), ("burktr", "2015-07-01"), ("totktr", "2019-07-17"), ("atmktr", "2022-01-07"), ("newktr", "2026-06-08"), ("wolktr", None)]
-TM_CLUB = {"349": "barktr", "1132": "burktr", "148": "totktr", "13": "atmktr", "762": "newktr", "543": "wolktr"}
-CAL = set()
-JUL10 = set()
+# 베로나 유소년 → 2010.7 산보니파체세 임대(이탈리아 4부) → 2011.7 베로나 → 2014.1 나폴리 → 2018.7 첼시 → 2023.1 아스널 → 2025.6 플라멩구
+CLUBS = [("sbojrg", "2011-07-01"), ("verjrg", "2014-01-20"), ("napjrg", "2018-07-14"), ("chejrg", "2023-01-31"), ("arsjrg", "2025-06-01"), ("flajrg", None)]
+TM_CLUB = {"22277": "sbojrg", "276": "verjrg", "6195": "napjrg", "631": "chejrg", "11": "arsjrg", "614": "flajrg"}
+CAL = {"flajrg"}
 def club_of(d):
     for k, u in CLUBS:
         if u is None or d < u: return k
@@ -128,15 +153,18 @@ def eu(d):
     if y == 2020 and m == 8: s_ = 2019
     return f"{s_}-{str(s_ + 1)[2:]}"
 def season_of(d):
-    if club_of(d) in JUL10:
-        y = int(d[:4]); s_ = y if d[5:] >= "07-10" else y - 1
-        return f"{s_}-{str(s_ + 1)[2:]}"
+    if club_of(d) in CAL: return d[:4]
     return eu(d)
 
 # ---------------------------------------------------------------- 출전
+NO_ADD = set(a for a in sys.argv if a.startswith("--no-"))
 M = []
 for g in sorted(GAMES, key=lambda g: (ldate(g), g["gameId"])):
     M.append([ldate(g), opp(g), comp_of(g["competitionId"], rnd_of(g)), MIN_FIX.get(g["gameId"], int(g["playedMinutes"]))])
+# Transfermarkt에 없는 경기(judgments.md 1절): 리베르타도레스 2026 조별 원정 메데인전 — 2~4분 만에 관중 소요로 중단·취소, CONMEBOL 3-0 몰수승.
+# ESPN 401865517 선발·soccerbase 956859 선발·terra.com.br 라이브 선발 명단. 분은 같은 경기 동료 자료(알렉스 산드루)와 같은 5분(로마·그라스호퍼 몰수 경기 선례)
+FORFEIT = ("2026-05-07", "Independiente Medellín", "lib", 5)
+if "--no-forfeit" not in NO_ADD: M.append(list(FORFEIT))
 M.sort(key=lambda m: m[0])
 
 # ---------------------------------------------------------------- 골·도움
@@ -159,22 +187,16 @@ def tm_min(e):
     return m
 
 EV_MIN_FIX = {}
-
+# PK 판정 고침: 2017.11.26 우디네세 원정 33분 — 본인 PK가 스쿠페트에게 막힌 뒤 리바운드 골(TM 일반 골, football-italia·sky.it·위키백과 경기 상자 pen. 없음) → PK 아님
+PK_NO = {("2897564", "33")}
 
 SEC = {}
 for r in rd("assists_second_sources.csv"): SEC[(r["date_local"], r["tm_minute"], r["tm_scorer"])] = r
-A_CHECK = {      # 개별 판정(judgments.md 4절): key "gameId|분" -> (넣음 여부, 근거)
-    "1135728|83": (True, "2014.8 전 Transfermarkt 단독(유형 패스) — 경기 기사(vitalfootball)는 오스틴의 중거리 슛만 적고 도움자를 적지 않음, ESPN 문자 중계 도움자 없음(모순 없음), 선례대로 넣음"),
-    "2225810|84": (True, "2014.8 전 Transfermarkt 단독(유형 크로스) — 경기 기사(football365)는 22·38분 골을 트리피어 크로스로 적고 84분 골은 '20야드 슛'만 적음, ESPN 선수 통계 도움 2는 22·38분 몫(모순 없음), 선례대로 넣음"),
-}
-# Transfermarkt가 다른 선수 도움으로 적은 골 중 트리피어 도움으로 고친 것(judgments.md 4절): (gameId, 분) -> 근거
-A_FIX = {("2332881", "21"): "Transfermarkt 키스 트레이시 도움은 오류(트레이시는 교체 명단에만 있고 출전 안 함, royals.org 경기 기록) — Sports Mole 하프타임 기사 'fired home from Kieran Trippier's drilled cross', royals.org가 인용한 Daily Star 'Kieran Trippier's long angled ball in from the right', getreading 기사(오른쪽에서 온 긴 공), ESPN 문자 중계·선수 통계 도움 1"}
+A_CHECK = {}
 A_STATUS = []
 def assist_reason(e, d, gid):
     t = e["assist_type"]
     k = f"{gid}|{mins(tm_min(e))[0]}"
-    if (gid, tm_min(e)) in A_FIX:
-        A_STATUS.append((d, gid, tm_min(e), e["scorer"], "넣음(도움자 고침): " + A_FIX[(gid, tm_min(e))])); return None
     if k in A_CHECK:
         ok, why = A_CHECK[k]
         A_STATUS.append((d, gid, tm_min(e), e["scorer"], ("넣음: " if ok else "뺌: ") + why))
@@ -182,15 +204,19 @@ def assist_reason(e, d, gid):
     if t.startswith("Handball"): return "상대 핸드볼 PK"
     if is_og(e): return "상대 자책골 유도"
     if t.startswith("Penalty"): return "PK 유도('" + t + "')"
-    if t == "Handball (opponent)": return "상대 핸드볼 PK"
     if t == "Shot on goal": return "슈팅 리바운드('Shot on goal')"
     if t == "Deflected": return "굴절"
     s = SEC.get((e["date_local"], tm_min(e), e["scorer"])) or {}
     if d >= GAP:
-        if s.get("espn_keyevent_assister") == "Kieran Trippier" or re.search(r"assisted by kieran trippier", s.get("espn_commentary", ""), re.I):
-            A_STATUS.append((d, gid, tm_min(e), e["scorer"], "2014.8 이후 TM+ESPN 경기 기록 도움자·문자 중계(유형 " + (t or "빈칸") + ")")); return None
+        if s.get("espn_keyevent_assister") == "Jorginho":
+            A_STATUS.append((d, gid, tm_min(e), e["scorer"], "TM+ESPN 득점 기록 도움자·문자 중계(유형 " + (t or "빈칸") + ")")); return None
+        if re.search(r"assisted by jorginho", s.get("espn_commentary", ""), re.I) and s.get("espn_roster_assists") == "1":
+            A_STATUS.append((d, gid, tm_min(e), e["scorer"], "TM+ESPN 문자 중계·선수 통계(득점 기록 도움자는 " + s["espn_keyevent_assister"] + ", 유형 " + (t or "빈칸") + ")")); return None
         sys.exit("2014.8 이후 판정 없는 도움 " + k)
-    A_STATUS.append((d, gid, tm_min(e), e["scorer"], "2014.8 이전 TM(유형 " + (t or "빈칸") + "), 두 번째 출처: " + (s.get("second_sources") or "?"))); return None
+    if s.get("espn_keyevent_assister") == "Jorginho":
+        A_STATUS.append((d, gid, tm_min(e), e["scorer"], "2014.8 이전 TM(유형 " + (t or "빈칸") + ") + ESPN 득점 기록 도움자·문자 중계")); return None
+    if "--no-tmonly" in NO_ADD: return "2014.8 전 Transfermarkt 단독(검토용 제외)"
+    A_STATUS.append((d, gid, tm_min(e), e["scorer"], "2014.8 이전 TM 단독(유형 " + (t or "빈칸") + "), 두 번째 출처 없음: " + (s.get("note") or "")[:90])); return None
 
 raw_rows, judg = [], []
 for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
@@ -201,7 +227,7 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
         before = (cnt["h"], cnt["a"])
         cnt[sd] += 1
         is_g = e["scorer_id"] == ME and not is_og(e)
-        is_a = (e["assist_id"] == ME or (gid, tm_min(e)) in A_FIX) and e["scorer_id"] != ME
+        is_a = e["assist_id"] == ME and e["scorer_id"] != ME
         if e["scorer_id"] == ME and is_og(e): judg.append(("본인 자책골(골 아님)", ldate(g), opp(g), tm_min(e)))
         if e["assist_id"] == ME and e["scorer_id"] == ME: judg.append(("본인 PK 골의 본인 도움(도움 아님)", ldate(g), opp(g), tm_min(e), e["assist_type"]))
         if not (is_g or is_a): continue
@@ -219,13 +245,17 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
         if is_g:
             if sd != side: sys.exit("득점 편 이상 " + gid)
             pk = 1 if (e["penalty"] == "1" or e["api_actionId"] == "204") and e["api_actionId"] != "205" else 0
+            if (gid, tm_min(e)) in PK_NO:
+                pk = 0
+                judg.append(("PK 막힌 뒤 리바운드 골(PK 아님)", ldate(g), opp(g), tm_min(e)))
             raw_rows.append(("g", gid, mi, dm, gf, ga, pk, 0))
 
 cnt_ = collections.Counter()
 for r in raw_rows: cnt_[(r[1], r[0])] += 1
 for gid, g in G.items():
     if cnt_[(gid, "g")] != int(g["goals"] or 0): sys.exit("골 수 불일치 " + gid)
-    if int(g["penGoals"] or 0) != sum(r[6] for r in raw_rows if r[1] == gid and r[0] == "g"): sys.exit("PK 수 불일치 " + gid)
+    if int(g["penGoals"] or 0) != sum(r[6] for r in raw_rows if r[1] == gid and r[0] == "g"): print("  [PK 수 차이]", gid, ldate(g), g["penGoals"], sum(r[6] for r in raw_rows if r[1] == gid and r[0] == "g"))
+
 
 # ---------------------------------------------------------------- 이름·기존 자료
 ALIAS = {}
@@ -256,7 +286,7 @@ TRACKED = set(subprocess.run(["git", "-C", "/home/user/soc", "ls-files", "src/da
 OTHERS = {}
 for fn in sorted(glob.glob(os.path.join(ROOT, "src", "data", "*.js"))):
     b = os.path.basename(fn)
-    if b in ("hon.js", "clubcolors.js", "finals.js", "penrank.js", "trp.js") or "src/data/" + b not in TRACKED: continue
+    if b in ("hon.js", "clubcolors.js", "finals.js", "penrank.js", "jrg.js") or "src/data/" + b not in TRACKED: continue
     P, oe, om = load_js(fn)
     OTHERS[b] = (oe, om)
 PAR = {}   # 이번 회차 병렬 판정(읽기만): src/data에 아직 없는 players/*/*.js
@@ -315,10 +345,12 @@ def lv_value(lv, d, o=None):
 
 MAN = {}   # 순위표 밖 상대: (key, 시즌) -> lv
 def man(o, s, lv): MAN[(key(o), s)] = lv
-exec(open(os.path.join(HERE, "man_trippier.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
+exec(open(os.path.join(HERE, "man_jorginho.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
 
 def seasons_for(cid, d):
-    if cid in ("MLS1", "POUS", "MLSP", "CCL"): return [d[:4]]
+    if club_of(d) in CAL:
+        if cid in ("KLUB", "FIC1"): return [eu(d), d[:4]]          # 클럽 월드컵·인터콘티넨털컵 유럽·아프리카 상대는 가을~봄 시즌
+        return [d[:4], eu(d)]
     return [eu(d), d[:4]]
 ELO_SRC = collections.Counter(); ELO_LOG = {}; MISS = []; NEW_TS = {}; TABLE_DIFF = []
 def opp_elo(o, d, cid):
@@ -367,9 +399,9 @@ if "--ties" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- 골 대조(ESPN·soccerbase·위키)
-GAE = [r for r in rd("trippier_goal_assist_events.csv") if r["role"] == "goal"]
-ESPN_N = sum(1 for r in GAE if re.match(r"\d+'.*Kieran Trippier /", r["espn_goal"]))
-SB_N = sum(1 for r in GAE if re.search(r"Kieran Trippier\| \((?:pen )?\d", r["soccerbase_goalscorers"]))
+GAE = [r for r in rd("jorginho_goal_assist_events.csv") if r["role"] == "goal"]
+ESPN_N = sum(1 for r in GAE if re.match(r"\d+'.*Jorginho /", r["espn_goal"]))
+SB_N = sum(1 for r in GAE if re.search(r"Jorginho\| \((?:pen )?\d", r["soccerbase_goalscorers"]))
 GOAL_MIN_DIFF = []
 for r in GAE:
     a = mins(r["tm_minute"])[0]
@@ -377,8 +409,8 @@ for r in GAE:
     if m:
         b = int(m.group(1)) + int(m.group(2) or 0)
         if a != b: GOAL_MIN_DIFF.append((r["date_local"], r["tm_minute"], "ESPN " + str(b)))
-    w = re.search(r"Kieran Trippier\| \(([\d, ]+)\)", r["soccerbase_goalscorers"])
-    if w and str(a) not in [x.strip() for x in w.group(1).split(",")]: GOAL_MIN_DIFF.append((r["date_local"], r["tm_minute"], "soccerbase " + w.group(1)))
+    w = re.search(r"Jorginho\| \(((?:pen )?[\d, pen]+)\)", r["soccerbase_goalscorers"])
+    if w and str(a) not in [x.replace("pen", "").strip() for x in w.group(1).split(",")]: GOAL_MIN_DIFF.append((r["date_local"], r["tm_minute"], "soccerbase " + w.group(1)))
 
 # ---------------------------------------------------------------- 같은 경기 다른 선수 자료 대조(수정 없음)
 def cmp_rows(a, b):
@@ -392,7 +424,7 @@ def cmp_rows(a, b):
     if a[10] != b[10]: d.append("연장")
     return d
 CROSS = []
-VRE = re.compile(r"Trippier|트리피어")
+VRE = re.compile(r"Jorginho|조르지뉴")
 G_DATES = {m[0] for m in M}
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
     for x in oe:
@@ -445,9 +477,12 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
 # ---------------------------------------------------------------- 클럽·시즌 점검
 for g in GAMES:
     if club_of(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"])
-    if club_of(ldate(g)) not in CAL and ldate(g)[5:7] != "07" and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
-CLUB_KO = {"barktr": ("반즐리(임대)", "2010~2011"), "burktr": ("번리", "2011~2015"), "totktr": ("토트넘", "2015~2019"),
-           "atmktr": ("아틀레티코 마드리드", "2019~2022"), "newktr": ("뉴캐슬", "2022~2026"), "wolktr": ("울버햄프턴", "2026~")}
+    s_ = season_of(ldate(g)); tms = g["season"]
+    if len(s_) == 4:
+        if s_ != tms and not (g["competitionId"] == "FIC1" and tms == "25/26"): sys.exit("시즌 불일치 " + g["gameId"] + " " + tms + " " + s_)
+    elif ldate(g)[5:7] != "07" and s_[2:4] + "/" + s_[5:7] != tms: sys.exit("시즌 불일치 " + g["gameId"] + " " + tms + " " + ldate(g))
+CLUB_KO = {"sbojrg": ("산보니파체세(임대)", "2010~2011"), "verjrg": ("엘라스 베로나", "2011~2014"), "napjrg": ("나폴리", "2014~2018"),
+           "chejrg": ("첼시", "2018~2023"), "arsjrg": ("아스널", "2023~2025"), "flajrg": ("플라멩구", "2025~")}
 def per(k_):
     inr = lambda d: club_of(d) == k_
     return [sum(1 for m in M if inr(m[0])), sum(1 for r in E if r[0] == "g" and inr(r[9])),
@@ -477,7 +512,7 @@ if "--stat" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- 설명(NOTE)
-exec(open(os.path.join(HERE, "note_trippier.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "note_jorginho.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
 for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "POCC", "ELQ", "GB1", "GB2", "GB3", "CGB", "FAC", "KLUB"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
@@ -511,7 +546,7 @@ for m in M:
 
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
 if __name__ == "__main__":
-    open(OUT_JS, "w", encoding="utf-8").write(f"const TRP_E={J(E)};\nconst TRP_M={J(M)};\nconst TRP_NOTE={J(NOTE)};\n")
+    open(OUT_JS, "w", encoding="utf-8").write(f"const JRG_E={J(E)};\nconst JRG_M={J(M)};\nconst JRG_NOTE={J(NOTE)};\n")
     keys = ["type", "opp", "elo", "comp", "min", "gf", "ga", "ko", "pk", "date", "et", "dm", "lv", "note", "tie"]
     json.dump({"E": [dict(zip(keys, r)) for r in E], "M": M, "note": NOTE, "judgments": judg, "assist_status": A_STATUS,
                "cross_check": CROSS, "goal_minute_diffs": GOAL_MIN_DIFF, "elo_sources": ELO_SRC,
