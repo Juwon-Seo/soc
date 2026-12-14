@@ -223,7 +223,7 @@ tr.newrec td:first-child{box-shadow:inset 3px 0 0 var(--pitch)}
 th.num .thbtn{justify-content:flex-end}
 .thbtn:hover{color:var(--fg)}
 .posth .possel{display:inline-block;margin-left:4px;padding:0 5px;border-radius:4px;background:var(--pitch-soft);color:var(--pitch);font-weight:700}
-#posMenu{position:fixed;z-index:60;min-width:200px;overflow:auto;padding:4px;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+#posMenu{position:fixed;z-index:60;min-width:200px;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 #posMenu button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;width:100%;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:.85rem}
 #posMenu button:hover,#posMenu button:focus-visible{background:var(--pitch-soft)}
 #posMenu button[aria-checked="true"]{background:var(--pitch-soft);color:var(--pitch)}
@@ -459,7 +459,7 @@ table.hon td:first-child{word-break:keep-all}
 <div class="wrap">
   <header>
     <button type="button" class="reload" id="reloadBtn" title="페이지를 새로 불러옵니다" aria-label="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg><span>새로고침</span></button>
-    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.389</span></h1>
+    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.390</span></h1>
     <p>국가대표 SOC 계산기와 같은 방식으로 클럽 경력의 누적 기여도를 셉니다. 골·도움마다 그 순간 팀의 기대 승점이 얼마나 올랐는지(S), 상대 팀의 수준을 추정 Elo로 환산한 상대 보정(O), 리그·컵·대륙 대회의 비중(C)을 곱해 값어치를 매기고 클럽 경력 전체를 더합니다.</p>
     <div class="formula">SOC = Σ 기본값 × S × O × C<br>기본값 = 골 1.0 (PK 골 <span id="fPk">0.8</span>) · 도움 <span id="fAst">0.6</span><br>S = [ 골 넣은 뒤 기대 승점 − 골 넣기 전 기대 승점 ] ÷ 평균적인 골 1개의 기대 승점 증가량 · 리그는 무승부 1점, 단판 토너먼트는 1.5점<br>두 경기 합산 토너먼트의 S = [ 골 뒤 진출 기대값 − 골 전 진출 기대값 ] ÷ 평균적인 골 1개의 기대 승점 증가량(단판과 같은 기준, 최대 2.83) · 진출 기대값 = 3 × 진출 확률 (원정 다득점·연장·승부차기 반영)<br>O = e^(계수 × (상대 추정 Elo − 기준 Elo)) · 추정 Elo = 리그 수준 + 그 시즌 최종 순위 (리그 표가 없는 상대는 당시 수준 추정)<br>C = (대회 중요도 ÷ 25)^강도 · 국내컵 &lt; 리그 = 유로파 &lt; 챔스 리그·조별 &lt; 챔스 토너먼트 · 준결승·결승은 가산</div>
   </header>
@@ -2099,11 +2099,11 @@ function cmpCell(k,s){const n=x=>x==null?"–":f2(x);
 var CMP_SUBBASE;
 function posMenuClose(){const m=document.getElementById("posMenu");if(m)m.remove();document.querySelectorAll("#compareTbl [data-posmenu]").forEach(b=>b.setAttribute("aria-expanded","false"))}
 var POSBTN=null;
-function posMenuPlace(){const m=document.getElementById("posMenu"),btn=POSBTN;if(!m||!btn||!btn.isConnected){posMenuClose();return}const r=btn.getBoundingClientRect(),w=m.offsetWidth,vw=document.documentElement.clientWidth,vh=window.innerHeight;if(r.bottom<0||r.top>vh){posMenuClose();return}m.style.maxHeight="";const h0=m.scrollHeight,below=vh-r.bottom-12,above=r.top-12;let left=Math.min(Math.max(8,r.left),vw-w-8),top,mh;if(h0<=below||below>=above){top=r.bottom+4;mh=Math.min(h0,below)}else{mh=Math.min(h0,above);top=r.top-4-mh}m.style.maxHeight=Math.max(120,mh)+"px";m.style.left=left+"px";m.style.top=top+"px"}
+function posMenuPlace(){const m=document.getElementById("posMenu"),btn=POSBTN;if(!m||!btn||!btn.isConnected){posMenuClose();return}const r=btn.getBoundingClientRect(),w=m.offsetWidth,vw=document.documentElement.clientWidth,vh=window.innerHeight;if(r.bottom<0||r.top>vh){posMenuClose();return}const h0=m.scrollHeight,below=vh-r.bottom-12,above=r.top-12;let left=Math.min(Math.max(8,r.left),vw-w-8),top,mh;if(h0<=below||below>=above){top=r.bottom+4;mh=Math.min(h0,below)}else{mh=Math.min(h0,above);top=r.top-4-mh}m.style.maxHeight=Math.max(120,mh)+"px";m.style.left=left+"px";m.style.top=top+"px"}
 function posMenuToggle(btn){if(document.getElementById("posMenu")){posMenuClose();return}const fp=st.cmpPos||"",cur=(st.cmpSub&&(!fp||POSG[st.cmpSub]===fp))?st.cmpSub:"";const cnt={};(CMP_SUBBASE||[]).forEach(x=>{const c=x.p.preset?POS_OF[x.p.preset]:null;if(c)cnt[c]=(cnt[c]||0)+1});const codes=Object.keys(POSN).filter(c=>cnt[c]);const m=document.createElement("div");m.id="posMenu";m.setAttribute("role","menu");m.setAttribute("aria-label","세부 포지션");m.innerHTML=`<button type="button" role="menuitemradio" aria-checked="${!cur}" data-sub=""><b>모든 세부 포지션</b><span>${(CMP_SUBBASE||[]).length}</span></button>`+codes.map(c=>`<button type="button" role="menuitemradio" aria-checked="${c===cur}" data-sub="${c}"><b>${c}</b><i>${POSN[c]}</i><span>${cnt[c]}</span></button>`).join("");document.body.appendChild(m);POSBTN=btn;posMenuPlace();btn.setAttribute("aria-expanded","true");m.addEventListener("click",e=>{const b=e.target.closest("button[data-sub]");if(!b)return;st.cmpSub=b.dataset.sub;posMenuClose();save();renderCompare()});const f=m.querySelector('[aria-checked="true"]')||m.querySelector("button");if(f)f.focus({preventScroll:true})}
 document.addEventListener("click",e=>{const m=document.getElementById("posMenu");if(m&&!m.contains(e.target)&&!e.target.closest("[data-posmenu]"))posMenuClose()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.getElementById("posMenu"))posMenuClose()});
-window.addEventListener("scroll",()=>posMenuPlace(),{passive:true,capture:true});window.addEventListener("resize",()=>posMenuPlace());
+window.addEventListener("scroll",e=>{const m=document.getElementById("posMenu");if(m&&(e.target===m||m.contains(e.target)))return;posMenuPlace()},{passive:true,capture:true});window.addEventListener("resize",()=>posMenuPlace());
 function cmpVal(k,s){if(k==="name")return s.p.name;if(k==="clubs")return s.clubs;if(k==="pos"){if(st.cmpPos){const x=s.p.preset?POS_OF[s.p.preset]:null;return x?String(Object.keys(POSN).indexOf(x)).padStart(2,"0")+x:"~"}return posGrp(s.p)}if(k==="best")return s.best?s.best[1]:-1;if(k==="pk3"||k==="pk5"||k==="pk10")return s[k]?s[k].v:-1;if(k==="car")return s.car?s.car.v:-1;if(k==="fp")return s.fin?s.fin.pts:-1;const v=s[k];return v==null?-1e9:v}
 // 비교 표: 기본 10명 높이, 표 안을 끝까지 스크롤한 뒤에 페이지가 움직임(overscroll 기본 동작)
 const CMP_ROWS=10;
