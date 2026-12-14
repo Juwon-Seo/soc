@@ -481,7 +481,7 @@ for g in GAMES:
     if len(s_) == 4:
         if s_ != tms and not (g["competitionId"] == "FIC1" and tms == "25/26"): sys.exit("시즌 불일치 " + g["gameId"] + " " + tms + " " + s_)
     elif ldate(g)[5:7] != "07" and s_[2:4] + "/" + s_[5:7] != tms: sys.exit("시즌 불일치 " + g["gameId"] + " " + tms + " " + ldate(g))
-CLUB_KO = {"sbojrg": ("산보니파체세(임대)", "2010~2011"), "verjrg": ("엘라스 베로나", "2011~2014"), "napjrg": ("나폴리", "2014~2018"),
+CLUB_KO = {"sbojrg": ("산보니파체세 임대", "2010~2011"), "verjrg": ("엘라스 베로나", "2011~2014"), "napjrg": ("나폴리", "2014~2018"),
            "chejrg": ("첼시", "2018~2023"), "arsjrg": ("아스널", "2023~2025"), "flajrg": ("플라멩구", "2025~")}
 def per(k_):
     inr = lambda d: club_of(d) == k_
