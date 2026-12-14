@@ -1,8 +1,8 @@
 # 키어런 트리피어 (Kieran Trippier) 판정 기록
 
 - Transfermarkt 95810(API /player/95810: Kieran Trippier, 1990-09-19 Bury), soccerbase 53118. 접두어 **TRP**(src/data/trp.js·TRP_ 상수 미사용 확인, tri.js는 다른 선수), 프리셋 `trippier`, RB(Transfermarkt 주 포지션 Right-Back, 보조 positionId 8·4 = Right Midfield·Left-Back → POS_SUB `RM`,`LB`; tools/tm_positions.json에는 항목 없음), 국기 ENG, 현역(울버햄프턴, 챔피언십, 2026-12-12 밀월전까지 반영).
-- 결과: **605경기 14골(PK 0) 104도움 49,443분**. 반즐리(임대) 44·2·6(3,642분), 번리 185·6·35(16,535분), 토트넘 114·2·22(9,172분), 아틀레티코 86·0·11(7,016분), 뉴캐슬 160·4·28(11,825분), 울버햄프턴 16·0·2(1,253분). 골·도움 기록 118행, 두 경기 합산 5행(5경기).
-- 빌드: `python3 players/trippier/build_trippier.py` (스크래치: `SOC_ROOT=<복사본> … --out <복사본>/src/data`). 아스필리쿠에타 build를 고친 것(같은 수집기 raw 형식). 직접 라벨 `man_trippier.py`(14 팀×시즌), 설명 `note_trippier.py`. 정본 동반 변경 `canon_patch.py <루트>`(7절, league_points map 13줄).
+- 결과: **605경기 14골(PK 0) 105도움 49,443분**. 반즐리(임대) 44·2·6(3,642분), 번리 185·6·36(16,535분), 토트넘 114·2·22(9,172분), 아틀레티코 86·0·11(7,016분), 뉴캐슬 160·4·28(11,825분), 울버햄프턴 16·0·2(1,253분). 골·도움 기록 119행, 두 경기 합산 5행(5경기).
+- 빌드: `python3 players/trippier/build_trippier.py` (스크래치: `SOC_ROOT=<복사본> … --out <복사본>/src/data`). 아스필리쿠에타 build를 고친 것(같은 수집기 raw 형식). 직접 라벨 `man_trippier.py`(15 팀×시즌), 설명 `note_trippier.py`. 정본 동반 변경 `canon_patch.py <루트>`(7절, league_points map 14줄).
 - 클럽 키(모두 새 키): barktr → burktr → totktr → atmktr → newktr → wolktr. 경계 2011-07-01 / 2015-07-01 / 2019-07-17 / 2022-01-07 / 2026-06-08.
 - 시즌: 모든 클럽 8월 1일 기준(seasonOf 예외 없음). 2020-08-13 챔스 8강 라이프치히전 = 2019-20(기본 2020-08 규칙). 7월 경기 없음.
 
@@ -26,25 +26,27 @@
 - 본인 자책골 4(2014-05-03 레딩 16', 2015-02-28 스완지 64' — ESPN·soccerbase는 히턴 자책골, 2019-02-27 첼시 84', 2023-05-28 첼시 27') → SOC 무관, 설명에만.
 - 골 시각 수정·추정 없음(ESPN·soccerbase 시각 모두 같음).
 
-## 4. 도움 (TM 108 → 104)
+## 4. 도움 (TM 108 → 105: 4개 빼고 도움자 고친 1개 더함)
 - **뺌 4**: 상대 자책골 유도 3(2013-10-01 돈캐스터 87' 롭 존스, 2014-03-15 리즈 38' 제이슨 피어스, 2022-12-20 리그컵 본머스 67' 애덤 스미스), PK 유도 1(2016-09-21 리그컵 질링엄 51' 얀선 PK, TM 'Penalty won').
-- **2014.8 이전 36개 넣음**(TM 기준 선례):
+- **2014.8 이전 37개 넣음**(아래 레딩전 1개 포함)(TM 기준 선례):
   - 34개는 ESPN 문자 중계 'That last goal was assisted by Kieran Trippier' + ESPN 선수 통계 도움으로 두 번째 출처 있음. TM 도움 유형 빈칸 13개(2012-11-06·2012-12-26·2013-01-19·2013-04-06·2013-04-20·2013-04-27·2013-08-10·2013-12-07·2014-01-01 41'·2014-01-04·2014-02-08 29'·62'·2015-01-14(2014.8 뒤, ESPN 문자 중계)) 모두 ESPN 문자 중계가 트리피어 도움 → 넣음.
-  - **2011-08-09 리그컵 버턴 83' 찰리 오스틴 — TM 단독**(유형 Pass). vitalfootball 기사 "with seven minutes left after a stunning shot"(도움자 없음), ESPN 문자 중계 도움자 없음·선수 통계 도움 0. 모순 없어 선례대로 넣음. **빼면 103도움.**
-  - **2012-10-02 셰필드 웬즈데이 84' 오스틴 — TM 단독**(유형 Cross). ESPN 선수 통계 도움 2는 22'·38' 몫(문자 중계 둘 다 트리피어), football365 기사는 22'·38'를 트리피어 크로스로 적고 84'는 "rifled home from 20 yards"(도움자 없음). 모순 없어 선례대로 넣음. **빼면 103도움(둘 다 빼면 102).**
+  - **2011-08-09 리그컵 버턴 83' 찰리 오스틴 — TM 단독**(유형 Pass). vitalfootball 기사 "with seven minutes left after a stunning shot"(도움자 없음), ESPN 문자 중계 도움자 없음·선수 통계 도움 0. 모순 없어 선례대로 넣음. **빼면 104도움.**
+  - **2012-10-02 셰필드 웬즈데이 84' 오스틴 — TM 단독**(유형 Cross). ESPN 선수 통계 도움 2는 22'·38' 몫(문자 중계 둘 다 트리피어), football365 기사는 22'·38'를 트리피어 크로스로 적고 84'는 "rifled home from 20 yards"(도움자 없음). 모순 없어 선례대로 넣음. **빼면 104도움(둘 다 빼면 103).**
 - **2014.8 이후 68개**: 모두 TM + ESPN keyEvent 도움자 또는 문자 중계 'Assisted by Kieran Trippier'. 2017-05-21 헐 13' 케인(ESPN keyEvent 에릭센)·87' 알데르베이럴트(keyEvent 완야마), 2018-11-03 울브스 30' 루카스 모우라(keyEvent 손흥민)는 문자 중계·선수 통계가 트리피어 → 넣음(kan.js·luc.js 같은 골과 일치, eri.js 2017-05-21 11' 케인 골 도움은 다른 골).
-- **ESPN만 트리피어 도움인 3골(넣지 않음)**: TM은 다른 선수 도움, 단일 출처 도움은 다른 출처 2곳이 확인한 것만 규칙.
+- **2013-10-05 레딩전 21' 대니 잉스 — 넣음(TM 도움자 오류로 고침, 사용자 결정)**: TM은 키스 트레이시(유형 빈칸) 도움이나 트레이시는 번리 교체 명단에만 있고 출전하지 않음(royals.org 경기 기록 https://www.royals.org/matdoc/051013.html). Sports Mole 하프타임 기사(burnley-ahead-against-reading_109295) "fired home from Kieran Trippier's drilled cross", 경기 기사(burnley-cruise-past-reading_109320) "tucked home Kieran Trippier's delivery", royals.org가 인용한 Daily Star "Kieran Trippier's long angled ball in from the right", getreading 기사(오른쪽에서 온 긴 공), ESPN 문자 중계·선수 통계 도움 1. build의 `A_FIX`로 처리. 상대 라벨 '챔피언십 2013-14 7위/24팀'(감점 없음, 승점 표 map 'Reading FC' [0,6] 추가) 1542.
+- **ESPN만 트리피어 도움인 나머지 2골(넣지 않음)**: TM은 다른 선수 도움, 단일 출처 도움은 다른 출처 2곳이 확인한 것만 규칙.
   - 2011-11-26 헐 원정 82' 데이비드 에드가(TM 보크스 헤더) — ESPN 문자 중계뿐 → 뺌.
-  - **2013-10-05 레딩전 21' 대니 잉스**(TM 키스 트레이시, 유형 빈칸) — ESPN 문자 중계·선수 통계 도움 1 + Sports Mole 기사 "tucked home Kieran Trippier's delivery". ESPN 쪽 확인 출처는 Sports Mole 1곳뿐이고 2014.8 전 기준인 TM이 다른 선수 → 뺌. **넣으면 105도움.**
+  - (레딩전 21'은 위에서 넣음)
   - 2013-11-09 본머스전 84' 잉스(TM 보크스 헤더) — ESPN뿐(Sports Mole은 도움자 없음) → 뺌.
 - 같은 경기 다른 선수 자료와 도움·득점 시각 모두 일치(aco·amo·bgu·cwd·isa·kan·llo·luc·son·sua). 대조 표의 'eri 2017-05-21 13'·2018-08-27 50'', 'kan 2017-05-21 13' 스코어', 'luc 2018-08-27 50' 스코어'는 2분 안 다른 골과 짝지어진 오탐.
 
 ## 5. 상대 Elo
-- 골·도움 118행: 같은 경기 다른 선수 자료 48, 기존 팀×시즌 52, 직접 라벨 18(14 팀×시즌, raw/league_tables_wiki.csv·opponent_league_rank.csv).
+- 골·도움 119행: 같은 경기 다른 선수 자료 48, 기존 팀×시즌 52, 직접 라벨 19(15 팀×시즌, raw/league_tables_wiki.csv·opponent_league_rank.csv).
 - 직접 라벨(영어 위키 순위표):
   - 챔피언십 2010-11(감점 없음): 노리치 2위, 노팅엄 포리스트 6위, 미들즈브러 12위, 브리스틀 시티 15위, 돈캐스터 21위.
   - 챔피언십 2011-12: 미들즈브러 7위(포츠머스 감점은 18~22위만 영향).
   - 챔피언십 2012-13(감점 없음): 카디프 1위, 셰필드 웬즈데이 18위, 밀월 20위.
+  - 챔피언십 2013-14(감점 없음): 레딩 7위.
   - 잉글랜드 4부 2011-12: 버턴 17위, 바넷 22위(포트베일 10점 감점은 9~12위만 영향; 수집 표의 바넷 '감점 무시 21위'는 대거넘 행 파싱 오류 때문, 실제 22위 그대로).
   - 잉글랜드 3부 2013-14: 프레스턴 5위(코번트리 10점 감점은 9~18위만 영향).
   - 잉글랜드 3부 2015-16: 콜체스터 23위(베리 3점 감점은 14~16위만 영향).
@@ -59,7 +61,7 @@
 - FA컵 2015-01-14 3라운드 재경기 토트넘전은 단판.
 
 ## 7. 정본에 같이 반영할 것(`canon_patch.py`로 복사본에 적용해 검증, 다른 선수 수치 무변)
-- elo/league_points_other.json map 13줄: 챔피언십 2010-11 Bristol City [0,14]·Middlesbrough FC [0,11]·Norwich City [0,1]·Nottingham Forest [0,5]·Doncaster Rovers [0,20], 챔피언십 2011-12 Middlesbrough FC [0,6], 챔피언십 2012-13 Millwall FC [0,19]·Sheffield Wednesday [0,17]·Cardiff City [0,0], 잉글랜드 4부 2011-12 Burton Albion [0,16]·Barnet FC [0,21], 잉글랜드 3부 2013-14 Preston North End [0,4], 잉글랜드 3부 2015-16 Colchester United [0,22].
+- elo/league_points_other.json map 14줄(13줄은 정본 반영됨, **챔피언십 2013-14 Reading FC [0,6] 추가 필요**): 챔피언십 2010-11 Bristol City [0,14]·Middlesbrough FC [0,11]·Norwich City [0,1]·Nottingham Forest [0,5]·Doncaster Rovers [0,20], 챔피언십 2011-12 Middlesbrough FC [0,6], 챔피언십 2012-13 Millwall FC [0,19]·Sheffield Wednesday [0,17]·Cardiff City [0,0], 잉글랜드 4부 2011-12 Burton Albion [0,16]·Barnet FC [0,21], 잉글랜드 3부 2013-14 Preston North End [0,4], 잉글랜드 3부 2015-16 Colchester United [0,22].
 - 기존 빈칸(고치지 않음): 챔피언십 2017-18 map에 'Barnsley FC' 없음(다른 선수 라벨 22위, 값 1473 순위 곡선) — 넣으면 기존 선수 값이 바뀜.
 - 감점 시즌 새 후보(penalty_seasons.json에 없음, 고치지 않음): 잉글랜드 4부 2011-12(포트베일 10점 감점 → 감점 전 9위: 옥스퍼드 9→10, 로더럼 10→11, 올더숏 11→12 — brb·owe·pjs·val.js의 올더숏 '11위' 라벨이 해당), 잉글랜드 3부 2013-14(코번트리 10점 감점 → 감점 전 61점, 포트베일과 동점이라 골득실로 9 또는 10위; 9~18위 이동 — asp.js 올덤 15위·caz.js 코번트리 18위 해당), 잉글랜드 3부 2015-16(베리 3점 감점 → 감점 전 14위: 사우스엔드 14→15, 스윈던 15→16 — akr.js 베리 16위 해당). 근거: 영어 위키 시즌 순위표(raw/league_tables_wiki.csv의 adj 열).
 - clubcolors: barktr ["#E2231A","#FFFFFF","#000000"](기존 반즐리 bnscwd), burktr ["#6C1D45","#99D6EA"], totktr ["#FFFFFF","#132257"], atmktr ["#CB3524","#FFFFFF","#272E61"], newktr ["#000000","#FFFFFF"], wolktr ["#FDB913","#231F20"](기존 같은 클럽 색).
@@ -67,8 +69,8 @@
 - final_scores: `trippier:TRP:95810`.
 
 ## 8. 사용자 확인 항목
-1. 2013-10-05 레딩전 21' 잉스 골 도움(뺌: ESPN + Sports Mole vs TM 트레이시). 넣으면 105도움.
-2. 2011-08-09 버턴 83'·2012-10-02 셰필드 웬즈데이 84' 오스틴 골 도움(넣음, TM 단독·2014.8 이전 선례, 기사와 모순 없음). 빼면 각각 −1(둘 다 102).
+1. 2013-10-05 레딩전 21' 잉스 골 도움 — 사용자 결정으로 넣음(TM 도움자 오류, 105도움).
+2. 2011-08-09 버턴 83'·2012-10-02 셰필드 웬즈데이 84' 오스틴 골 도움(넣음, TM 단독·2014.8 이전 선례, 기사와 모순 없음). 빼면 각각 −1(둘 다 103).
 3. 2013-10-01 돈캐스터 87' — 골 아님(상대 자책골), 도움도 아님(자책골 유도). 트리피어 골로 셀 경우 15골.
 4. 챔피언십 2026-27 진행 중 순위 라벨 시점 통일(QPR 9위 12-11 기준 vs 위키 12-13 14위, 카디프 16위는 12-13 기준).
 5. 소속별 올해의 선수 FOY에 번리 2011-12·뉴캐슬 2022-23 넣음(아스필리쿠에타 첼시 선례) — 빼도 수치 무관. 리그컵 표기는 뉴캐슬 동료 자료와 같은 '2025 뉴캐슬'.
