@@ -49,6 +49,7 @@ DATE_FIX = {
     "1067634": "1996-03-06",   # 챔스 8강 1차 도르트문트 원정: TM 03-05(자정 자리표시) — UEFA API·영어 위키 상자 03-06, AD 03-06 '어제 저녁 마지막 훈련에서 부상, 오늘 밤 출전', 03-07 결과
 }
 MIN_FIX = {
+    "1019784": 81,             # 1994-11-23 챔스 밀란 원정: TM 60 — UEFA 경기 기록 81분 교체 아웃, 신문 3건 '80. Overmars'
     "1095882": 88,             # 1993-05-02 빌럼 II 원정: TM playedMinutes 0(선발) — 신문 6건 'Rode kaart: 88. Davids'(직접 퇴장)
 }
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])

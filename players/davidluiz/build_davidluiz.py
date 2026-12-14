@@ -227,8 +227,8 @@ EV_MIN_FIX = {}
 
 A_CHECK = {      # 개별 판정(judgments.md 4절): key "gameId|분" -> (넣음 여부, 근거)
     # 2014.8 이전 쟁점
-    "1131408|25": (True, "2014.8 전 Transfermarkt 단독(유형 빈칸) — ESPN 2011-12 경기 기록은 도움자를 적지 않음, 경기 기사(astamfordbridgetoofar)는 스터리지의 가장자리 슈팅이 골키퍼 맞고 들어갔다고만 적고 도움자를 적지 않음(반박 아님), 선례대로 넣음(사용자 확인 항목)"),
-    "2305765|66": (False, "상대 걷어내기 실패 뒤 골 — westlondonsport·CNN: 루이스가 앞으로 길게 찬 공을 콤파니가 토레스와 경합하며 완전히 걷어내지 못했고 바가 발리슛, ESPN 도움자 없음(아센시오·바렐라·코레아 선례: 상대가 걷어낸 공은 도움 아님, 사용자 확인 항목)"),
+    "1131408|25": (True, "2014.8 전 Transfermarkt(유형 빈칸) + 경기 기사 chelseafcblog 문자 중계 '루이스가 찔러 준 공을 스터리지가 슈팅, 골키퍼 보그단 손에 맞고 들어감' — 굴절은 슈팅이 골키퍼에 맞은 것이라 도움 제외 유형 아님(RTÉ·AP도 보그단 실수로 서술)"),
+    "2305765|66": (False, "상대 걷어내기 실패 뒤 골 — westlondonsport·CNN: 루이스가 앞으로 길게 찬 공을 콤파니가 토레스와 경합하며 완전히 걷어내지 못했고 바가 발리슛, ESPN 도움자 없음(아센시오·바렐라·코레아 선례: 상대가 걷어낸 공은 도움 아님)"),
     "2366616|94": (True, "2014.8 전 Transfermarkt(유형 패스) + westlondonsport 경기 기사 '루이스가 수비 둘을 끌고 나와 아자르에게 연결'(연장 93분)"),
     # 2014.8 이후: TM + 두 번째 출처
     "2529698|19": (False, "2014.8 이후 Transfermarkt 단독(유형 프리킥) — ESPN 경기 기록 카바니 골 도움자 없음, 다른 출처 확인 못 함"),
@@ -240,10 +240,10 @@ A_CHECK = {      # 개별 판정(judgments.md 4절): key "gameId|분" -> (넣음
     "3219183|33": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a through ball'·keyEvent 도움자"),
     "3825370|47": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a headed pass'·keyEvent 도움자"),
     "4061521|23": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a headed pass'·keyEvent 도움자"),
-    "4672191|22": (False, "2014.8 이후 Transfermarkt 단독 — ESPN 경기 기록(키프로스 리그는 득점자만), 키프로스 축구협회 경기 상세(도움 칸 없음)·영어 위키 경기 상자 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
-    "4676254|85": (False, "2014.8 이후 Transfermarkt 단독 — ESPN·키프로스 축구협회 경기 상세·영어 위키 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
-    "4676257|20": (False, "2014.8 이후 Transfermarkt 단독 — ESPN·키프로스 축구협회 경기 상세·영어 위키 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
-    "4676257|47": (False, "2014.8 이후 Transfermarkt 단독 — ESPN·키프로스 축구협회 경기 상세·영어 위키 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
+    "4672191|22": (True, "2014.8 이후 Transfermarkt + 경기 기사 alphanews '다비드 루이스의 긴 패스를 코헤이아가 살려 골'(ant1live·cyprustimes 검색 요약도 루이스 패스)"),
+    "4676254|85": (True, "2014.8 이후 Transfermarkt + 경기 기사 alphanews '다비드 루이스의 긴 패스 뒤 자자가 골키퍼 키를 넘김'·24sports '루이스가 자자에게 훌륭한 패스'"),
+    "4676257|20": (True, "2014.8 이후 Transfermarkt + 경기 기사 sigmalive '루이스가 수비 뒤 공간으로 코헤이아를 찾음'·athlitiki '첫 두 골 코헤이아·순지치 골을 도움'"),
+    "4676257|47": (True, "2014.8 이후 Transfermarkt + 경기 기사 politis '루이스의 헤더 패스를 순지치가 마무리해 0-2'·athlitiki '첫 두 골 도움'"),
     "5013846|116": (True, "2014.8 이후 Transfermarkt(유형 빈칸) + ESPN 문자 중계 'Assisted by David Luiz following a corner'·keyEvent 도움자"),
 }
 SEC = {}
