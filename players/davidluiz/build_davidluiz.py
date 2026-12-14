@@ -514,6 +514,7 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
 for g in GAMES:
     if club_of(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"])
     if club_of(ldate(g)) not in CAL and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
+    if club_of(ldate(g)) in CAL and season_of(ldate(g)) != g["season"] and not (g["competitionId"] == "KLUB" and season_of(ldate(g)) == "2023"): sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
 CLUB_KO = {"vitdlz": "비토리아", "bendlz": "벤피카", "chedlz": "첼시", "psgdlz": "PSG", "arsdlz": "아스널", "fladlz": "플라멩구", "fordlz": "포르탈레자", "pafdlz": "파포스"}
 SPELLS = []   # (클럽 키, 시작, 끝) — 첼시는 두 번
 _st = "0000"
