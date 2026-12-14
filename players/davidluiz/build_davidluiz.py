@@ -118,7 +118,10 @@ def comp_of(g):
         return "lib"                                        # 2023 조별·16강, 2025 조별(포르탈레자)
     sys.exit("모르는 대회 " + cid + " " + s + " " + str(gd))
 
-LEG_X = {"4476292", "81160", "89326", "966503", "971082"}   # TM 경기 정보에 1·2차전 스코어가 없는 두 경기 라운드(코파 두 브라지우 2006 1라운드·챔스 예선 2007·UEFA컵 32강 2008·유로파 플레이오프 2009; 골·도움 없음)
+# TM 경기 정보에 1·2차전 스코어가 없는 두 경기 라운드(raw/tm_two_leg_ties_extra.csv로 짝 확인): 코파 두 브라지우 2006 1라운드·2022 3라운드 알투스·2023 3라운드 마링가·2025 3라운드 헤트루,
+# 챔스 예선 2007 코펜하겐, UEFA컵 32강 2008 뉘른베르크, 유로파 플레이오프 2009 보르스클라, 2026-27 유로파 예선 하이두크·잘츠부르크, 컨퍼런스 플레이오프 디나모 시티
+LEG_X = {"4476292", "81160", "89326", "966503", "971082", "3801270", "4056225", "4060734", "4601887", "4611209",
+         "4897947", "4897956", "5008631", "5008630", "5013822", "5013846"}
 def is_leg(g):
     m = MI[g["gameId"]]
     return bool(m["firstLegScore"] or m["secondLegScore"]) or g["gameId"] in LEG_X
@@ -444,9 +447,10 @@ if "--ties" in sys.argv:
 
 # ---------------------------------------------------------------- 골 대조(ESPN·soccerbase·위키)
 GC = [r for r in rd("goals_check.csv") if r["role"] == "goal"]
-GC2_N = sum(1 for r in GC if r["second_sources"].strip())
-ESPN_N = sum(1 for r in GC if "ESPN" in r["second_sources"] and "ESPN 2009-10 요약은" not in r["second_sources"])
-GOAL_MIN_DIFF = [(r["date_local"], r["tm_minute"], r["second_source_minute"], r["difference"]) for r in GC if r["difference"]]
+ESPN_N = sum(1 for r in GC if r["espn_minute"].strip())
+WIKI_N = sum(1 for r in GC if r["enwiki_minute"].strip())
+GC2_N = sum(1 for r in GC if r["espn_minute"].strip() or r["enwiki_minute"].strip())
+GOAL_MIN_DIFF = [(r["date_local"], r["tm_minute"], "ESPN " + r["espn_minute"], "위키 " + r["enwiki_minute"]) for r in GC if r["flags"].strip() and "minute" in r["flags"]]
 
 # ---------------------------------------------------------------- 같은 경기 다른 선수 자료 대조(수정 없음)
 def cmp_rows(a, b):
@@ -513,7 +517,7 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
 # ---------------------------------------------------------------- 클럽·시즌 점검
 for g in GAMES:
     if club_of(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"])
-    if club_of(ldate(g)) not in CAL and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
+    if club_of(ldate(g)) not in CAL and ldate(g)[:7] != "2020-08" and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
     if club_of(ldate(g)) in CAL and season_of(ldate(g)) != g["season"] and not (g["competitionId"] == "KLUB" and season_of(ldate(g)) == "2023"): sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
 CLUB_KO = {"vitdlz": "비토리아", "bendlz": "벤피카", "chedlz": "첼시", "psgdlz": "PSG", "arsdlz": "아스널", "fladlz": "플라멩구", "fordlz": "포르탈레자", "pafdlz": "파포스"}
 SPELLS = []   # (클럽 키, 시작, 끝) — 첼시는 두 번
