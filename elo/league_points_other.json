@@ -25921,6 +25921,10 @@
 "Barnsley FC": [
 0,
 1
+],
+"Blackpool FC": [
+0,
+9
 ]
 },
 "note": "",
@@ -45446,6 +45450,10 @@
 "Wigan Athletic": [
 0,
 22
+],
+"Watford FC": [
+0,
+1
 ]
 },
 "note": "합침: 챔피언십(2부) 2014-15",
@@ -59084,11 +59092,173 @@
 60
 ]
 ]
+},
+{
+"name": "Groupe B",
+"rows": [
+[
+"Lyon Reserves",
+32,
+19,
+9,
+4,
+72,
+35
+],
+[
+"Bourg-Péronnas",
+32,
+18,
+8,
+6,
+56,
+26
+],
+[
+"Lyon Duchère",
+32,
+17,
+10,
+5,
+56,
+33
+],
+[
+"Raon-l'Étape",
+32,
+16,
+5,
+11,
+50,
+29
+],
+[
+"Metz Reserves",
+32,
+13,
+8,
+11,
+58,
+40
+],
+[
+"Valence",
+32,
+12,
+11,
+9,
+40,
+31
+],
+[
+"Yzeure",
+32,
+11,
+12,
+9,
+42,
+36
+],
+[
+"Mulhouse",
+32,
+10,
+13,
+9,
+44,
+40
+],
+[
+"Moulins",
+32,
+11,
+10,
+11,
+31,
+30
+],
+[
+"Nancy Reserves",
+32,
+10,
+12,
+10,
+34,
+42
+],
+[
+"Belfort",
+32,
+9,
+12,
+11,
+38,
+42
+],
+[
+"Villefranche",
+32,
+9,
+10,
+13,
+28,
+51
+],
+[
+"Sochaux Reserves",
+32,
+8,
+11,
+13,
+40,
+45
+],
+[
+"Monts d'Or Azergues",
+32,
+9,
+7,
+16,
+28,
+49
+],
+[
+"Amnéville",
+32,
+7,
+12,
+13,
+50,
+61
+],
+[
+"Sarre-Union",
+32,
+6,
+9,
+17,
+33,
+69
+],
+[
+"Jura Sud",
+32,
+4,
+7,
+21,
+31,
+73
+]
+]
 }
 ],
 "map": {
 "Vendée Luçon Football": [
 0,
+1
+],
+"Football Bourg-en-Bresse Péronnas 01": [
+1,
 1
 ]
 },
@@ -100699,6 +100869,10 @@
 "FC Basel 1893": [
 0,
 1
+],
+"SR Delémont": [
+0,
+10
 ]
 },
 "note": "정규 단계+스플릿/플레이오프 그룹 합산(Championship round / Table:8팀), 순서는 정규 단계 순위 구간을 그대로 차지하는 그룹(챔피언·유럽·강등 그룹 등)은 그 그룹 최종 순위, 섞인 그룹(예: 플레이오프 II A/B조)은 정규 단계 순",
@@ -100799,6 +100973,18 @@
 "FC Basel 1893": [
 0,
 0
+],
+"FC St. Gallen 1879": [
+0,
+6
+],
+"FC Aarau": [
+0,
+7
+],
+"FC Schaffhausen": [
+0,
+8
 ]
 },
 "note": "경기 수가 크게 적은 팀(시즌 중 퇴출·탈퇴) 표에서 제외: Servette",
@@ -190532,6 +190718,10 @@
 "FC Penafiel": [
 0,
 17
+],
+"CF Os Belenenses": [
+0,
+5
 ]
 },
 "note": "",
@@ -199390,6 +199580,10 @@
 "Torpedo Moscow": [
 0,
 10
+],
+"CSKA Moscow": [
+0,
+4
 ]
 },
 "note": "1단계 2개 조(18경기)+2단계 우승 그룹(8팀 14경기)·하위 그룹(12팀 22경기) 합계, 순서는 2단계 최종 순위",
@@ -326026,182 +326220,182 @@
 "rows": [
 [
 "CR Flamengo",
-36,
+38,
 24,
-8,
+10,
 4,
-74,
-31
+76,
+33
 ],
 [
 "SE Palmeiras",
-36,
+38,
 21,
-11,
-4,
-64,
-26
+12,
+5,
+65,
+30
 ],
 [
 "Cruzeiro EC",
-36,
-20,
+38,
+22,
 6,
 10,
-59,
-50
+63,
+52
 ],
 [
 "Fluminense FC",
-36,
+38,
 18,
 9,
-9,
-57,
-42
-],
-[
-"Club Athletico Paranaense",
-36,
-16,
-9,
 11,
-56,
-47
+58,
+45
 ],
 [
 "Esporte Clube Bahia",
-36,
-14,
+38,
+16,
 12,
 10,
-50,
-46
+54,
+48
 ],
 [
-"Clube Atlético Mineiro",
-35,
-14,
-9,
+"Club Athletico Paranaense",
+38,
+16,
+10,
 12,
-44,
-40
-],
-[
-"Red Bull Bragantino",
-36,
-14,
-8,
-14,
-46,
-41
+57,
+51
 ],
 [
 "Santos FC",
-35,
-13,
+38,
+15,
 11,
-11,
-51,
-49
+12,
+58,
+53
+],
+[
+"Red Bull Bragantino",
+38,
+15,
+8,
+15,
+48,
+43
 ],
 [
 "CR Vasco da Gama",
-36,
-13,
+38,
+15,
 8,
 15,
-47,
+52,
 52
 ],
 [
-"Coritiba Foot Ball Club",
-36,
-12,
-9,
-15,
-41,
-52
+"Clube Atlético Mineiro",
+38,
+14,
+10,
+14,
+46,
+45
 ],
 [
 "São Paulo FC",
-35,
-12,
-8,
-15,
-39,
-40
-],
-[
-"Botafogo FR",
-35,
-11,
-9,
-15,
-46,
-57
-],
-[
-"Esporte Clube Vitória",
-35,
-11,
-8,
-16,
-37,
-52
-],
-[
-"Mirassol Futebol Clube",
-36,
+38,
+13,
 10,
-11,
 15,
-39,
-49
+44,
+43
 ],
 [
 "SC Corinthians Paulista",
-35,
-10,
-10,
-15,
-40,
-42
-],
-[
-"SC Internacional",
-35,
-9,
+38,
+12,
 11,
 15,
-39,
+47,
 44
 ],
 [
-"Grêmio FBPA",
-35,
-9,
+"Coritiba Foot Ball Club",
+38,
+12,
 11,
 15,
+44,
+55
+],
+[
+"Esporte Clube Vitória",
 38,
-47
+12,
+8,
+18,
+44,
+60
+],
+[
+"Mirassol Futebol Clube",
+38,
+11,
+11,
+16,
+42,
+50
+],
+[
+"Grêmio FBPA",
+38,
+11,
+11,
+16,
+42,
+50
+],
+[
+"Botafogo FR",
+38,
+11,
+10,
+17,
+48,
+64
+],
+[
+"SC Internacional",
+38,
+10,
+11,
+17,
+44,
+52
 ],
 [
 "Clube do Remo",
-36,
+38,
 7,
 11,
-18,
-41,
-61
+20,
+42,
+67
 ],
 [
 "Associação Chapecoense de Futebol",
-36,
-4,
-9,
+38,
+5,
+10,
 23,
-34,
+37,
 74
 ]
 ]
@@ -326218,11 +326412,11 @@
 ],
 "Esporte Clube Bahia": [
 0,
-5
+4
 ],
 "Clube Atlético Mineiro": [
 0,
-6
+9
 ],
 "Red Bull Bragantino": [
 0,
@@ -326230,19 +326424,19 @@
 ],
 "Santos FC": [
 0,
-8
+6
 ],
 "Botafogo de Futebol e Regatas": [
 0,
-12
+16
 ],
 "Coritiba Foot Ball Club": [
 0,
-10
+12
 ],
 "Clube de Regatas Vasco da Gama": [
 0,
-9
+8
 ],
 "Mirassol Futebol Clube (SP)": [
 0,
@@ -326250,15 +326444,15 @@
 ],
 "Sport Club Corinthians Paulista": [
 0,
-15
+11
 ],
 "Grêmio Foot-Ball Porto Alegrense": [
 0,
-17
+15
 ],
 "Sport Club Internacional": [
 0,
-16
+17
 ],
 "Clube do Remo (PA)": [
 0,
@@ -326267,12 +326461,31 @@
 "Associação Chapecoense de Futebol": [
 0,
 19
+],
+"Club Athletico Paranaense": [
+0,
+5
+],
+"Cruzeiro Esporte Clube": [
+0,
+2
+],
+"Sociedade Esportiva Palmeiras": [
+0,
+1
+],
+"São Paulo Futebol Clube": [
+0,
+10
+],
+"Esporte Clube Vitória": [
+0,
+13
 ]
 },
-"note": "순위 차이(동률 순서·출처 차이 가능): Botafogo de Futebol e Regatas: 라벨 11위, 표 13위; Clube de Regatas Vasco da Gama: 라벨 13위, 표 10위; Mirassol Futebol Clube (SP): 라벨 16위, 표 15위; Sport Club Corinthians Paulista: 라벨 17위, 표 16위; Sport Club Internacional: 라벨 18위, 표 17위 / 표0 팀별 경기 수가 다름",
+"note": "38라운드 최종 순위표(2026-12-02 종료). 미라솔·그레미우는 승·무·패·득실이 모두 같아 경고 수로 미라솔 15위",
 "check": "rsssf_none",
-"league": "BRA|1",
-"ongoing": true
+"league": "BRA|1"
 },
 "브라질 세리에 B 1995": {
 "src": "https://en.wikipedia.org/wiki/1995_Campeonato_Brasileiro_Série_B",
