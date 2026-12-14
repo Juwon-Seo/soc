@@ -219,19 +219,29 @@ def tm_min(e):
     if e.get("addedTime") and e["addedTime"] not in ("", "0") and "+" not in m: m = f"{m}+{e['addedTime']}"
     return m
 
-# 골 시각: 출처가 셋 이상이고 TM이 소수일 때만 다수 출처 값(raw/goals_check.csv). 1:1로 갈리면 TM 유지.
-EV_MIN_FIX = {("923964", "21", ME): "22",     # 2008.9.28 위건 원정: TM 21 / ESPN keyEvent·영어 위키 22
-              ("961091", "45", ME): "45+1",   # 2010.1.31 포츠머스: TM 45 / 영어 위키 45+1 (TM의 45는 추가시간 표기 없음 — 추가시간 표기를 쓰는 규칙)
-              ("3302945", "34", ME): "35"}    # 2020.2.23 오이펜: TM 34 / ESPN keyEvent·네덜란드어 위키 35
+# 골 시각: 출처가 셋 이상이고 TM이 소수일 때만 다수 출처 값(raw/goals_check.csv). 1:1로 갈리거나 TM이 다수면 TM 유지 → 수정 0.
+EV_MIN_FIX = {}
 
 A_CHECK = {      # 개별 판정(judgments.md 4절): key "gameId|분" -> (넣음 여부, 근거)
-    "4005|1": (False, "확실하지 않음 — anderlecht-online '1분 설기현이 헨트 수비 실수를 놓치지 않음', maxifoot·UEFA.com도 도움자 없이 수비 실수 뒤 골로 서술, Transfermarkt만 콤파니 도움"),
-    "27470|26": (True, "2014.8 전 Transfermarkt 단독(유형 빈칸) — ESPN keyEvent 25분 빌헬름손 골에 도움자 없음(ESPN 2004-05 경기 기록은 도움자를 거의 적지 않음), anderlecht-online 기사 도움 언급 없음"),
-    "961006|28": (False, "출처 1곳 — BBC 문자 중계 데이터 줄만 콤파니 도움, BBC 본문·football.co.uk 기사는 벨라미 크로스를 수비가 반쯤 걷어낸 공을 테베스가 넣은 것으로 서술(콤파니 언급 없음), ESPN 2009-10 경기 자료는 다른 경기라 못 씀"),
-    "1029602|22": (False, "다비드 실바 도움 — ESPN 문자 중계 'Assisted by David Silva'·선수 통계 콤파니 도움 0, Sky·Irish Examiner·The National·Guardian은 테베스가 실바와 원투 뒤 득점(콤파니 패스는 그 앞 단계), 실바 자료(sil.js)에 이미 있음"),
-    "2872453|22": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by Vincent Kompany with a through ball'·keyEvent 도움자"),
-    "3112899|19": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by Vincent Kompany following a corner'·keyEvent 도움자"),
-    "3302956|49": (True, "2014.8 이후 Transfermarkt + voetbalkrant 문자 중계 '49분 도쿠 골(콤파니)'·L'Avenir 평점 기사(3-0 도움 콤파니)"),
+    # 2014.8 이전 쟁점
+    "1131408|25": (True, "2014.8 전 Transfermarkt 단독(유형 빈칸) — ESPN 2011-12 경기 기록은 도움자를 적지 않음, 경기 기사(astamfordbridgetoofar)는 스터리지의 가장자리 슈팅이 골키퍼 맞고 들어갔다고만 적고 도움자를 적지 않음(반박 아님), 선례대로 넣음(사용자 확인 항목)"),
+    "2305765|66": (False, "상대 걷어내기 실패 뒤 골 — westlondonsport·CNN: 루이스가 앞으로 길게 찬 공을 콤파니가 토레스와 경합하며 완전히 걷어내지 못했고 바가 발리슛, ESPN 도움자 없음(아센시오·바렐라·코레아 선례: 상대가 걷어낸 공은 도움 아님, 사용자 확인 항목)"),
+    "2366616|94": (True, "2014.8 전 Transfermarkt(유형 패스) + westlondonsport 경기 기사 '루이스가 수비 둘을 끌고 나와 아자르에게 연결'(연장 93분)"),
+    # 2014.8 이후: TM + 두 번째 출처
+    "2529698|19": (False, "2014.8 이후 Transfermarkt 단독(유형 프리킥) — ESPN 경기 기록 카바니 골 도움자 없음, 다른 출처 확인 못 함"),
+    "2605838|11": (True, "2014.8 이후 Transfermarkt + ESPN keyEvent 도움자(오리에 헤더 골의 두 번째 참가자 루이스)"),
+    "2609679|73": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz following a corner'·keyEvent 도움자"),
+    "2609786|15": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a through ball'·keyEvent 도움자"),
+    "3050349|51": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a through ball'·keyEvent 도움자"),
+    "3050370|9": (True, "2014.8 이후 Transfermarkt(유형 빈칸) + ESPN 문자 중계 'Assisted by David Luiz with a through ball'·keyEvent 도움자"),
+    "3219183|33": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a through ball'·keyEvent 도움자"),
+    "3825370|47": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a headed pass'·keyEvent 도움자"),
+    "4061521|23": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by David Luiz with a headed pass'·keyEvent 도움자"),
+    "4672191|22": (False, "2014.8 이후 Transfermarkt 단독 — ESPN 경기 기록(키프로스 리그는 득점자만), 키프로스 축구협회 경기 상세(도움 칸 없음)·영어 위키 경기 상자 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
+    "4676254|85": (False, "2014.8 이후 Transfermarkt 단독 — ESPN·키프로스 축구협회 경기 상세·영어 위키 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
+    "4676257|20": (False, "2014.8 이후 Transfermarkt 단독 — ESPN·키프로스 축구협회 경기 상세·영어 위키 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
+    "4676257|47": (False, "2014.8 이후 Transfermarkt 단독 — ESPN·키프로스 축구협회 경기 상세·영어 위키 모두 도움자 없음 → 다른 출처 확인 못 함(사용자 확인 항목)"),
+    "5013846|116": (True, "2014.8 이후 Transfermarkt(유형 빈칸) + ESPN 문자 중계 'Assisted by David Luiz following a corner'·keyEvent 도움자"),
 }
 SEC = {}
 for r in rd("assists_second_sources.csv"): SEC[(r["date_local"], r["tm_minute"])] = r
@@ -251,6 +261,7 @@ def assist_reason(e, d, gid):
     if d >= GAP: sys.exit("2014.8 이후 판정 없는 도움 " + k)
     s = SEC.get((d, tm_min(e))) or {}
     A_STATUS.append((d, gid, tm_min(e), e["scorer"], "2014.8 이전 TM(유형 " + (t or "빈칸") + "), 두 번째 출처: " + (s.get("second_source_text", "")[:160] or "?"))); return None
+
 
 raw_rows, judg = [], []
 for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
@@ -283,20 +294,8 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
     if (cnt["h"], cnt["a"]) != tuple(map(int, MI[gid]["final"].split(" ")[0].split("-"))) and MI[gid]["addition"] == "none":
         judg.append(("경기 기록 골 수와 최종 스코어 다름", ldate(g), opp(g), cnt, MI[gid]["final"]))
 
-# Transfermarkt에 도움 행이 없는 도움(상대 자책골로 적힌 골): (gameId, 분, 득점자, 근거)
-ADD_A = [("936007", "51", "Craig Bellamy",
-          "2009.2.22 리버풀 원정 — Transfermarkt는 아르벨로아 자책골(벨라미 관여)로 적었으나 Irish Times 'Robinho fed the ball into the box for Vincent Kompany to turn it into the path of Craig Bellamy', "
-          "LFChistory '콤파니가 벨라미 슈팅을 만들었고 아르벨로아 맞고 굴절'(51분 벨라미 골), ESPN 문자 중계·선수 통계 콤파니 도움 — 득점자 슈팅의 굴절이라 도움. 시각 51분(Transfermarkt·LFChistory 51, ESPN 49)")]
-for gid, mn, sc, why in ADD_A:
-    g = G[gid]; side = side_of(gid); cnt = {"h": 0, "a": 0}; hit = None
-    for e in EVS[gid]:
-        if tm_min(e) == mn and hit is None: hit = dict(cnt)
-        cnt[e["side"][0]] += 1
-    if hit is None: sys.exit("수동 도움 골을 경기 기록에서 못 찾음 " + gid)
-    gf, ga = (hit["h"], hit["a"]) if side == "h" else (hit["a"], hit["h"])
-    mi, dm = mins(mn)
-    raw_rows.append(("a", gid, mi, dm, gf, ga, 0, sc))
-    A_STATUS.append((ldate(g), gid, mn, sc, "넣음(수동): " + why))
+# Transfermarkt에 도움 행이 없는 도움: 없음
+ADD_A = []
 
 cnt_ = collections.Counter()
 for r in raw_rows: cnt_[(r[1], r[0])] += 1
@@ -333,7 +332,7 @@ TRACKED = set(subprocess.run(["git", "-C", "/home/user/soc", "ls-files", "src/da
 OTHERS = {}
 for fn in sorted(glob.glob(os.path.join(ROOT, "src", "data", "*.js"))):
     b = os.path.basename(fn)
-    if b in ("hon.js", "clubcolors.js", "finals.js", "penrank.js", "kmp.js") or "src/data/" + b not in TRACKED: continue
+    if b in ("hon.js", "clubcolors.js", "finals.js", "penrank.js", "dlz.js") or "src/data/" + b not in TRACKED: continue
     P, oe, om = load_js(fn)
     OTHERS[b] = (oe, om)
 PAR = {}   # 이번 회차 병렬 판정(읽기만): src/data에 아직 없는 players/*/*.js
@@ -392,10 +391,10 @@ def lv_value(lv, d, o=None):
 
 MAN = {}   # 순위표 밖 상대: (key, 시즌) -> lv
 def man(o, s, lv): MAN[(key(o), s)] = lv
-exec(open(os.path.join(HERE, "man_kompany.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
+exec(open(os.path.join(HERE, "man_davidluiz.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
 
 def seasons_for(cid, d):
-    if cid in ("MLS1", "POUS", "MLSP", "CCL"): return [d[:4]]
+    if cid in ("BRA1", "BRC", "BRCG", "BRCF", "BRCE", "BRNE", "SCBR", "CLI", "RECO"): return [d[:4]]   # 브라질·남미 대회 상대는 달력 연도 시즌
     return [eu(d), d[:4]]
 ELO_SRC = collections.Counter(); ELO_LOG = {}; MISS = []; NEW_TS = {}; TABLE_DIFF = []
 def opp_elo(o, d, cid):
@@ -461,7 +460,7 @@ def cmp_rows(a, b):
     if a[10] != b[10]: d.append("연장")
     return d
 CROSS = []
-VRE = re.compile(r"Kompany|콤파니")
+VRE = re.compile(r"David Luiz|다비드 루이스")
 G_DATES = {m[0] for m in M}
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
     for x in oe:
@@ -515,15 +514,22 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
 for g in GAMES:
     if club_of(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"])
     if club_of(ldate(g)) not in CAL and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
-CLUB_KO = {"andkp": ("안데를레흐트", "2003~2006, 2019~2020"), "hsvkp": ("함부르크", "2006~2008"), "mcikp": ("맨체스터 시티", "2008~2019")}
-def per(k_):
-    inr = lambda d: club_of(d) == k_
+CLUB_KO = {"vitdlz": "비토리아", "bendlz": "벤피카", "chedlz": "첼시", "psgdlz": "PSG", "arsdlz": "아스널", "fladlz": "플라멩구", "fordlz": "포르탈레자", "pafdlz": "파포스"}
+SPELLS = []   # (클럽 키, 시작, 끝) — 첼시는 두 번
+_st = "0000"
+for k_, u in CLUBS:
+    SPELLS.append((k_, _st, u or "9999")); _st = u or "9999"
+def per(sp):
+    k_, a_, b_ = sp
+    inr = lambda d: a_ <= d < b_
     return [sum(1 for m in M if inr(m[0])), sum(1 for r in E if r[0] == "g" and inr(r[9])),
             sum(1 for r in E if r[0] == "a" and inr(r[9])), sum(m[3] for m in M if inr(m[0]))]
-_order = []
-for m in M:
-    if club_of(m[0]) not in _order: _order.append(club_of(m[0]))
-ST = [(CLUB_KO[k_][0], CLUB_KO[k_][1], per(k_)) for k_ in _order]
+def yrs(sp):
+    ds = [m[0] for m in M if sp[1] <= m[0] < sp[2]]
+    a_, b_ = ds[0][:4], ds[-1][:4]
+    if sp[2] == "9999": return a_ + "~"
+    return a_ if a_ == b_ else a_ + "~" + b_
+ST = [(CLUB_KO[sp[0]], yrs(sp), per(sp)) for sp in SPELLS if per(sp)[0]]
 NG, NGo, NA = len(M), sum(r[0] == "g" for r in E), sum(r[0] == "a" for r in E)
 NPK = sum(r[8] for r in E if r[0] == "g")
 MIN_TOT = sum(m[3] for m in M)
@@ -545,9 +551,11 @@ if "--stat" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- 설명(NOTE)
-exec(open(os.path.join(HERE, "note_kompany.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "note_davidluiz.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
-for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "POCC", "ELQ", "GB1", "GB2", "GB3", "CGB", "FAC", "KLUB", "CLQ", "CCB", "BE1", "BESC", "LPO", "UEQ", "UI", "L1", "elq", "dk", "clsf", "andkp", "hsvkp", "mcikp"]:
+for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "clsf", "clf", "ecq", "ecg", "lib", "libk", "libsf", "libf",
+            "ELQ", "ECLQ", "UCOL", "GB1", "FR1", "PO1", "BRA1", "ZYP1", "CGB", "FAC", "FRC", "FRL", "POPO", "POCP", "POSU", "BRC", "BRCG", "BRCF", "BRCE", "BRNE", "SCBR", "RECO", "CLI", "CPO1", "CYSC", "KLUB", "CLQ", "USC", "GBCS", "FRCH",
+            "vitdlz", "bendlz", "chedlz", "psgdlz", "arsdlz", "fladlz", "fordlz", "pafdlz"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
 
 # ---------------------------------------------------------------- 일관성 점검(§16)
@@ -579,7 +587,7 @@ for m in M:
 
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
 if __name__ == "__main__":
-    open(OUT_JS, "w", encoding="utf-8").write(f"const KMP_E={J(E)};\nconst KMP_M={J(M)};\nconst KMP_NOTE={J(NOTE)};\n")
+    open(OUT_JS, "w", encoding="utf-8").write(f"const DLZ_E={J(E)};\nconst DLZ_M={J(M)};\nconst DLZ_NOTE={J(NOTE)};\n")
     keys = ["type", "opp", "elo", "comp", "min", "gf", "ga", "ko", "pk", "date", "et", "dm", "lv", "note", "tie"]
     json.dump({"E": [dict(zip(keys, r)) for r in E], "M": M, "note": NOTE, "judgments": judg, "assist_status": A_STATUS,
                "cross_check": CROSS, "goal_minute_diffs": GOAL_MIN_DIFF, "elo_sources": ELO_SRC,
