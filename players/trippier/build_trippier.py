@@ -167,10 +167,14 @@ A_CHECK = {      # 개별 판정(judgments.md 4절): key "gameId|분" -> (넣음
     "1135728|83": (True, "2014.8 전 Transfermarkt 단독(유형 패스) — 경기 기사(vitalfootball)는 오스틴의 중거리 슛만 적고 도움자를 적지 않음, ESPN 문자 중계 도움자 없음(모순 없음), 선례대로 넣음"),
     "2225810|84": (True, "2014.8 전 Transfermarkt 단독(유형 크로스) — 경기 기사(football365)는 22·38분 골을 트리피어 크로스로 적고 84분 골은 '20야드 슛'만 적음, ESPN 선수 통계 도움 2는 22·38분 몫(모순 없음), 선례대로 넣음"),
 }
+# Transfermarkt가 다른 선수 도움으로 적은 골 중 트리피어 도움으로 고친 것(judgments.md 4절): (gameId, 분) -> 근거
+A_FIX = {("2332881", "21"): "Transfermarkt 키스 트레이시 도움은 오류(트레이시는 교체 명단에만 있고 출전 안 함, royals.org 경기 기록) — Sports Mole 하프타임 기사 'fired home from Kieran Trippier's drilled cross', royals.org가 인용한 Daily Star 'Kieran Trippier's long angled ball in from the right', getreading 기사(오른쪽에서 온 긴 공), ESPN 문자 중계·선수 통계 도움 1"}
 A_STATUS = []
 def assist_reason(e, d, gid):
     t = e["assist_type"]
     k = f"{gid}|{mins(tm_min(e))[0]}"
+    if (gid, tm_min(e)) in A_FIX:
+        A_STATUS.append((d, gid, tm_min(e), e["scorer"], "넣음(도움자 고침): " + A_FIX[(gid, tm_min(e))])); return None
     if k in A_CHECK:
         ok, why = A_CHECK[k]
         A_STATUS.append((d, gid, tm_min(e), e["scorer"], ("넣음: " if ok else "뺌: ") + why))
@@ -197,7 +201,7 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
         before = (cnt["h"], cnt["a"])
         cnt[sd] += 1
         is_g = e["scorer_id"] == ME and not is_og(e)
-        is_a = e["assist_id"] == ME and e["scorer_id"] != ME
+        is_a = (e["assist_id"] == ME or (gid, tm_min(e)) in A_FIX) and e["scorer_id"] != ME
         if e["scorer_id"] == ME and is_og(e): judg.append(("본인 자책골(골 아님)", ldate(g), opp(g), tm_min(e)))
         if e["assist_id"] == ME and e["scorer_id"] == ME: judg.append(("본인 PK 골의 본인 도움(도움 아님)", ldate(g), opp(g), tm_min(e), e["assist_type"]))
         if not (is_g or is_a): continue

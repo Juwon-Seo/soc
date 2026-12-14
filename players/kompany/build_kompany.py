@@ -188,10 +188,10 @@ EV_MIN_FIX = {("923964", "21", ME): "22",     # 2008.9.28 위건 원정: TM 21 /
               ("3302945", "34", ME): "35"}    # 2020.2.23 오이펜: TM 34 / ESPN keyEvent·네덜란드어 위키 35
 
 A_CHECK = {      # 개별 판정(judgments.md 4절): key "gameId|분" -> (넣음 여부, 근거)
-    "4005|1": (True, "2014.8 전 Transfermarkt 단독(유형 패스) — anderlecht-online 기사 '1분 헨트 수비 실수 뒤 설기현 골'은 도움자를 적지 않음(모순 아님), 선례대로 넣음"),
+    "4005|1": (False, "확실하지 않음 — anderlecht-online '1분 설기현이 헨트 수비 실수를 놓치지 않음', maxifoot·UEFA.com도 도움자 없이 수비 실수 뒤 골로 서술, Transfermarkt만 콤파니 도움"),
     "27470|26": (True, "2014.8 전 Transfermarkt 단독(유형 빈칸) — ESPN keyEvent 25분 빌헬름손 골에 도움자 없음(ESPN 2004-05 경기 기록은 도움자를 거의 적지 않음), anderlecht-online 기사 도움 언급 없음"),
-    "961006|28": (True, "2014.8 전 Transfermarkt 단독(유형 빈칸) — BBC 보도 '테베스 굴절 슈팅'은 슈팅이 굴절된 것(도움 패스 굴절 아님), ESPN 2009-10 경기 기록은 다른 경기 자료라 못 씀"),
-    "1029602|22": (False, "출처 간 차이 — Transfermarkt 콤파니 / ESPN 문자 중계 'Assisted by David Silva'·ESPN 선수 통계 콤파니 도움 0, 같은 골이 다비드 실바 자료(sil.js)에 실바 도움으로 이미 있음"),
+    "961006|28": (False, "출처 1곳 — BBC 문자 중계 데이터 줄만 콤파니 도움, BBC 본문·football.co.uk 기사는 벨라미 크로스를 수비가 반쯤 걷어낸 공을 테베스가 넣은 것으로 서술(콤파니 언급 없음), ESPN 2009-10 경기 자료는 다른 경기라 못 씀"),
+    "1029602|22": (False, "다비드 실바 도움 — ESPN 문자 중계 'Assisted by David Silva'·선수 통계 콤파니 도움 0, Sky·Irish Examiner·The National·Guardian은 테베스가 실바와 원투 뒤 득점(콤파니 패스는 그 앞 단계), 실바 자료(sil.js)에 이미 있음"),
     "2872453|22": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by Vincent Kompany with a through ball'·keyEvent 도움자"),
     "3112899|19": (True, "2014.8 이후 Transfermarkt + ESPN 문자 중계 'Assisted by Vincent Kompany following a corner'·keyEvent 도움자"),
     "3302956|49": (True, "2014.8 이후 Transfermarkt + voetbalkrant 문자 중계 '49분 도쿠 골(콤파니)'·L'Avenir 평점 기사(3-0 도움 콤파니)"),
@@ -245,6 +245,21 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
             raw_rows.append(("g", gid, mi, dm, gf, ga, pk, 0))
     if (cnt["h"], cnt["a"]) != tuple(map(int, MI[gid]["final"].split(" ")[0].split("-"))) and MI[gid]["addition"] == "none":
         judg.append(("경기 기록 골 수와 최종 스코어 다름", ldate(g), opp(g), cnt, MI[gid]["final"]))
+
+# Transfermarkt에 도움 행이 없는 도움(상대 자책골로 적힌 골): (gameId, 분, 득점자, 근거)
+ADD_A = [("936007", "51", "Craig Bellamy",
+          "2009.2.22 리버풀 원정 — Transfermarkt는 아르벨로아 자책골(벨라미 관여)로 적었으나 Irish Times 'Robinho fed the ball into the box for Vincent Kompany to turn it into the path of Craig Bellamy', "
+          "LFChistory '콤파니가 벨라미 슈팅을 만들었고 아르벨로아 맞고 굴절'(51분 벨라미 골), ESPN 문자 중계·선수 통계 콤파니 도움 — 득점자 슈팅의 굴절이라 도움. 시각 51분(Transfermarkt·LFChistory 51, ESPN 49)")]
+for gid, mn, sc, why in ADD_A:
+    g = G[gid]; side = side_of(gid); cnt = {"h": 0, "a": 0}; hit = None
+    for e in EVS[gid]:
+        if tm_min(e) == mn and hit is None: hit = dict(cnt)
+        cnt[e["side"][0]] += 1
+    if hit is None: sys.exit("수동 도움 골을 경기 기록에서 못 찾음 " + gid)
+    gf, ga = (hit["h"], hit["a"]) if side == "h" else (hit["a"], hit["h"])
+    mi, dm = mins(mn)
+    raw_rows.append(("a", gid, mi, dm, gf, ga, 0, sc))
+    A_STATUS.append((ldate(g), gid, mn, sc, "넣음(수동): " + why))
 
 cnt_ = collections.Counter()
 for r in raw_rows: cnt_[(r[1], r[0])] += 1
