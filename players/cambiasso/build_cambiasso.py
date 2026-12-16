@@ -298,7 +298,7 @@ TRACKED = set(subprocess.run(["git", "-C", "/home/user/soc", "ls-files", "src/da
 OTHERS = {}
 for fn in sorted(glob.glob(os.path.join(ROOT, "src", "data", "*.js"))):
     b = os.path.basename(fn)
-    if b in ("hon.js", "clubcolors.js", "finals.js", "penrank.js", "mal.js") or "src/data/" + b not in TRACKED: continue
+    if b in ("hon.js", "clubcolors.js", "finals.js", "penrank.js", "cmb.js") or "src/data/" + b not in TRACKED: continue
     P, oe, om = load_js(fn)
     OTHERS[b] = (oe, om)
 PAR = {}   # 이번 회차 병렬 판정(읽기만): src/data에 아직 없는 players/*/*.js
@@ -357,11 +357,17 @@ def lv_value(lv, d, o=None):
 
 MAN = {}   # 순위표 밖 상대: (key, 시즌) -> lv
 def man(o, s, lv): MAN[(key(o), s)] = lv
-exec(open(os.path.join(HERE, "man_malonso.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
+exec(open(os.path.join(HERE, "man_cambiasso.py"), encoding="utf-8").read())   # 직접 라벨(출처는 judgments.md 5절)
 
-def seasons_for(cid, d):
-    if cid in ("MLS1", "POUS", "MLSP", "CCL"): return [d[:4]]
-    return [eu(d), d[:4]]
+ARG_TEAMS = set()   # 아르헨티나 팀(리그 상대) — 메르코수르·리베르타도레스 상대일 때도 그 시기 진행 중이던 단계 키
+def seasons_for(cid, d, o=None):
+    y = d[:4]
+    stage = "Clausura" if d[5:7] <= "07" else "Apertura"   # 클라우수라 2~7월, 아페르투라 8~12월(TM ARG1/ARGC와 같음)
+    if cid == "ARG1": return [f"{y}/Apertura"]
+    if cid == "ARGC": return [f"{y}/Clausura"]
+    if cid in ("CMER", "CLI"):
+        return ([f"{y}/{stage}"] if o is not None and key(o) in ARG_TEAMS else []) + [y]
+    return [eu(d), y]
 ELO_SRC = collections.Counter(); ELO_LOG = {}; MISS = []; NEW_TS = {}; TABLE_DIFF = []
 def opp_elo(o, d, cid):
     cand, vals = same_match(o, d)
@@ -370,7 +376,7 @@ def opp_elo(o, d, cid):
         ELO_LOG[(o, d)] = ("same", e, lv, sorted({b for b, _ in cand})); return e, lv
     if len(vals) > 1: print("  [같은 경기 값 여럿]", o, d, vals)
     k = key(o)
-    for s in seasons_for(cid, d):
+    for s in seasons_for(cid, d, o):
         if (k, s) in MAN:
             lv = MAN[(k, s)]; e = lv_value(lv, d, o); ELO_SRC["직접 라벨(순위표 밖)"] += 1
             ELO_LOG[(o, d)] = ("man", e, lv); NEW_TS[(o, s)] = (e, lv); return e, lv
@@ -382,6 +388,8 @@ def opp_elo(o, d, cid):
             return e, lv
     MISS.append((o, d, cid, eu(d))); return 0, "?"
 
+for g in GAMES:
+    if g["competitionId"] in ("ARG1", "ARGC"): ARG_TEAMS.add(key(opp(g)))
 E = []
 for typ, gid, mi, dm, gf, ga, pk, note in raw_rows:
     g = G[gid]; d = ldate(g); cid, rnd = g["competitionId"], rnd_of(g)
