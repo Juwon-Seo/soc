@@ -1,0 +1,634 @@
+gameId,date_utc,time_defined,comp,round,isFirstLeg,isSecondLeg,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,other_leg,other_leg_id,other_leg_score,isGameReport,stadium,stadium_country,crowd,lineup_marquez
+3689906,1996-10-19T12:00:00+00:00,True,MEXA,Matchday 11,,,11,Atlas Guadalajara,8590,UNAM Pumas,7633,2-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689914,1996-10-26T12:00:00+00:00,True,MEXA,Matchday 12,,,12,Club León FC,4941,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+3689924,1996-11-02T13:00:00+00:00,True,MEXA,Matchday 13,,,13,Atlas Guadalajara,8590,CF América,3631,2-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689935,1996-11-10T13:00:00+00:00,True,MEXA,Matchday 14,,,14,Club Atlético Morelia,5623,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,,True,Estadio Generalísimo José María Morelos y Pavón,110,0,start
+3689940,1996-11-13T13:00:00+00:00,True,MEXA,Matchday 15,,,15,Atlas Guadalajara,8590,Deportivo Guadalajara,6711,2-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689948,1996-11-16T13:00:00+00:00,True,MEXA,Matchday 16,,,16,CD Cruz Azul,3711,Atlas Guadalajara,8590,4-1,none,none,RegularlyTerminated,,,,True,Estadio Ciudad de los Deportes,110,0,start
+3689959,1996-11-24T13:00:00+00:00,True,MEXA,Matchday 17,,,17,Atlas Guadalajara,8590,Puebla FC,5662,2-2,none,none,RegularlyTerminated,,,,True,Estadio 3 de Marzo,110,0,start
+3683539,1996-11-27T13:00:00+00:00,True,POMX,Qualifying Round 1st leg,True,False,1,CF Monterrey,2407,Atlas Guadalajara,8590,1-5,none,none,RegularlyTerminated,,,,True,Estadio Tecnológico,110,0,start
+3683540,1996-11-30T13:00:00+00:00,True,POMX,Qualifying Round 2nd leg,False,True,2,Atlas Guadalajara,8590,CF Monterrey,2407,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3683545,1996-12-04T13:00:00+00:00,True,POMX,Quarter-Finals 1st Leg,True,False,3,Atlas Guadalajara,8590,Santos Laguna,1403,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3683549,1996-12-08T13:00:00+00:00,True,POMX,Quarter-Finals 2nd Leg,False,True,4,Santos Laguna,1403,Atlas Guadalajara,8590,3-1,none,none,RegularlyTerminated,1st,3683545,1-1 (Atlas Guadalajara v Santos Laguna),True,Estadio Corona,110,0,start
+3689647,1997-01-11T13:00:00+00:00,True,MEX1,Matchday 1,,,1,Atlas Guadalajara,8590,Tecos FC,4565,6-4,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689654,1997-01-19T13:00:00+00:00,True,MEX1,Matchday 2,,,2,CF Pachuca,4035,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,,True,Estadio Hidalgo,110,0,start
+3689665,1997-01-25T13:00:00+00:00,True,MEX1,Matchday 3,,,3,Atlas Guadalajara,8590,CF Atlante,6709,2-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689671,1997-02-01T13:00:00+00:00,True,MEX1,Matchday 4,,,4,Celaya FC,33203,Atlas Guadalajara,8590,3-0,none,none,RegularlyTerminated,,,,True,Estadio Miguel Alemán Valdez,110,0,start
+3689682,1997-02-08T13:00:00+00:00,True,MEX1,Matchday 5,,,5,Atlas Guadalajara,8590,CF Monterrey,2407,3-3,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689692,1997-02-16T13:00:00+00:00,True,MEX1,Matchday 6,,,6,Tiburones Rojos de Veracruz,5138,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,,True,Estadio Luis Pirata Fuente,110,0,start
+3689700,1997-02-22T13:00:00+00:00,True,MEX1,Matchday 7,,,7,Atlas Guadalajara,8590,Club Necaxa,1146,0-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689709,1997-03-02T13:00:00+00:00,True,MEX1,Matchday 8,,,8,Santos Laguna,1403,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,,True,Estadio Corona,110,0,start
+3689714,1997-03-08T13:00:00+00:00,True,MEX1,Matchday 9,,,9,Deportivo Toluca,1804,Atlas Guadalajara,8590,4-0,none,none,RegularlyTerminated,,,,True,Estadio Nemesio Díez Riega,110,0,start
+3689738,1997-03-20T13:00:00+00:00,True,MEX1,Matchday 10,,,10,Atlas Guadalajara,8590,Neza FC,33485,1-4,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689743,1997-03-23T13:00:00+00:00,True,MEX1,Matchday 11,,,11,UNAM Pumas,7633,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,,True,Estadio Olímpico Universitario,110,0,start
+3689750,1997-03-29T13:00:00+00:00,True,MEX1,Matchday 12,,,12,Atlas Guadalajara,8590,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689766,1997-04-06T12:00:00+00:00,True,MEX1,Matchday 13,,,13,CF América,3631,Atlas Guadalajara,8590,3-0,none,none,RegularlyTerminated,,,,True,Estadio Azteca,110,0,start
+3689770,1997-04-09T12:00:00+00:00,True,MEX1,Matchday 14,,,14,Atlas Guadalajara,8590,Club Atlético Morelia,5623,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689783,1997-04-23T12:00:00+00:00,True,MEX1,Matchday 15,,,15,Deportivo Guadalajara,6711,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689789,1997-04-26T12:00:00+00:00,True,MEX1,Matchday 16,,,16,Atlas Guadalajara,8590,CD Cruz Azul,3711,2-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689488,1998-01-04T13:00:00+00:00,True,MEX1,Matchday 1,,,1,Puebla FC,5662,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,,True,Estadio Cuauhtémoc,110,0,start
+3689495,1998-01-10T13:00:00+00:00,True,MEX1,Matchday 2,,,2,Atlas Guadalajara,8590,Deportivo Guadalajara,6711,3-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689507,1998-01-18T13:00:00+00:00,True,MEX1,Matchday 3,,,3,Neza FC,33485,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,,True,Estadio Neza 86,110,0,start
+3689513,1998-01-24T13:00:00+00:00,True,MEX1,Matchday 4,,,4,Atlas Guadalajara,8590,UNAM Pumas,7633,4-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689524,1998-01-28T13:00:00+00:00,True,MEX1,Matchday 5,,,5,CF Monterrey,2407,Atlas Guadalajara,8590,0-0,none,none,RegularlyTerminated,,,,True,Estadio Tecnológico,110,0,start
+3689530,1998-01-31T13:00:00+00:00,True,MEX1,Matchday 6,,,6,Atlas Guadalajara,8590,Club Necaxa,1146,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689540,1998-02-08T13:00:00+00:00,True,MEX1,Matchday 7,,,7,Club Atlético Morelia,5623,Atlas Guadalajara,8590,4-3,none,none,RegularlyTerminated,,,,True,Estadio Generalísimo José María Morelos y Pavón,110,0,start
+3689553,1998-02-21T13:00:00+00:00,True,MEX1,Matchday 9,,,9,Deportivo Toluca,1804,Atlas Guadalajara,8590,4-1,none,none,RegularlyTerminated,,,,True,Estadio Nemesio Díez Riega,110,0,start
+3689571,1998-02-27T13:00:00+00:00,True,MEX1,Matchday 10,,,10,Tecos FC,4565,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+3689583,1998-03-07T13:00:00+00:00,True,MEX1,Matchday 11,,,11,Atlas Guadalajara,8590,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689590,1998-03-11T13:00:00+00:00,True,MEX1,Matchday 12,,,12,Santos Laguna,1403,Atlas Guadalajara,8590,2-3,none,none,RegularlyTerminated,,,,True,Estadio Corona,110,0,start
+3689600,1998-03-14T13:00:00+00:00,True,MEX1,Matchday 13,,,13,Atlas Guadalajara,8590,CF Atlante,6709,1-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689608,1998-03-21T13:00:00+00:00,True,MEX1,Matchday 14,,,14,Tigres UANL,7055,Atlas Guadalajara,8590,0-2,none,none,RegularlyTerminated,,,,True,Estadio Universitario,110,0,start
+3689621,1998-03-26T13:00:00+00:00,True,MEX1,Matchday 15,,,15,Atlas Guadalajara,8590,CD Cruz Azul,3711,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3689629,1998-03-29T12:00:00+00:00,True,MEX1,Matchday 16,,,16,Club León FC,4941,Atlas Guadalajara,8590,2-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+3689639,1998-04-04T12:00:00+00:00,True,MEX1,Matchday 17,,,17,Atlas Guadalajara,8590,Tiburones Rojos de Veracruz,5138,2-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3683649,1998-04-15T12:00:00+00:00,True,POME,Quarter-Finals 1st Leg,True,False,3,Tecos FC,4565,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,,True,Estadio 3 de Marzo,110,0,start
+3683654,1998-04-18T12:00:00+00:00,True,POME,Quarter-Finals 2nd Leg,False,True,4,Atlas Guadalajara,8590,Tecos FC,4565,4-2,none,none,RegularlyTerminated,1st,3683649,2-1 (Tecos FC v Atlas Guadalajara),True,Estadio Jalisco,110,0,start
+3683656,1998-04-25T12:00:00+00:00,True,POME,Semi-Finals 1st Leg,True,False,5,Atlas Guadalajara,8590,Club Necaxa,1146,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3683658,1998-05-02T12:00:00+00:00,True,POME,Semi-Finals 2nd Leg,False,True,6,Club Necaxa,1146,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,1st,3683656,1-2 (Atlas Guadalajara v Club Necaxa),True,Estadio Azteca,110,0,start
+3685345,1998-08-01T12:00:00+00:00,True,MEXA,Matchday 1,,,1,CF Monterrey,2407,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,,False,Estadio Tecnológico,110,,
+3685356,1998-08-08T12:00:00+00:00,True,MEXA,Matchday 2,,,2,Atlas Guadalajara,8590,CD Cruz Azul,3711,2-4,none,none,RegularlyTerminated,,,,False,Estadio Jalisco,110,,
+3685366,1998-08-16T12:00:00+00:00,True,MEXA,Matchday 3,,,3,Puebla FC,5662,Atlas Guadalajara,8590,1-3,none,none,RegularlyTerminated,,,,True,Estadio Cuauhtémoc,110,0,start
+3685372,1998-08-22T12:00:00+00:00,True,MEXA,Matchday 4,,,4,Atlas Guadalajara,8590,UNAM Pumas,7633,4-3,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3685481,1998-09-12T12:00:00+00:00,True,MEXA,Matchday 7,,,7,Atlas Guadalajara,8590,Tecos FC,4565,3-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3685522,1998-09-26T12:00:00+00:00,True,MEXA,Matchday 9,,,9,Atlas Guadalajara,8590,Santos Laguna,1403,2-1,none,none,RegularlyTerminated,,,,False,Estadio Jalisco,110,,
+3685630,1998-10-03T12:00:00+00:00,True,MEXA,Matchday 10,,,10,Tigres UANL,7055,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,,True,Estadio Universitario,110,0,start
+3685652,1998-10-10T12:00:00+00:00,True,MEXA,Matchday 11,,,11,Atlas Guadalajara,8590,Club Necaxa,1146,0-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3685680,1998-10-24T12:00:00+00:00,True,MEXA,Matchday 13,,,13,Atlas Guadalajara,8590,Deportivo Guadalajara,6711,2-4,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3685702,1998-11-18T13:00:00+00:00,True,MEXA,Matchday 15,,,15,Atlas Guadalajara,8590,Club Atlético Morelia,5623,0-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3683519,1998-12-03T13:00:00+00:00,True,POMX,Semi-Finals 1st Leg,True,False,3,Atlas Guadalajara,8590,Club Necaxa,1146,0-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3683521,1998-12-06T13:00:00+00:00,True,POMX,Semi-Finals 2nd Leg,False,True,4,Club Necaxa,1146,Atlas Guadalajara,8590,3-2,none,none,RegularlyTerminated,1st,3683519,0-0 (Atlas Guadalajara v Club Necaxa),True,Estadio Ciudad de los Deportes,110,0,start
+3684152,1999-01-23T13:00:00+00:00,True,MEX1,Matchday 2,,,2,CD Cruz Azul,3711,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,,True,Estadio Hidalgo,110,0,start
+3684188,1999-01-28T13:00:00+00:00,True,MEX1,Matchday 3,,,3,Atlas Guadalajara,8590,Puebla FC,5662,3-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3684195,1999-01-31T13:00:00+00:00,True,MEX1,Matchday 4,,,4,UNAM Pumas,7633,Atlas Guadalajara,8590,0-0,none,none,RegularlyTerminated,,,,True,Estadio Olímpico Universitario,110,0,start
+3684202,1999-02-06T13:00:00+00:00,True,MEX1,Matchday 5,,,5,Celaya FC,33203,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,,True,Estadio Miguel Alemán Valdez,110,0,start
+3684319,1999-04-25T12:00:00+00:00,True,MEX1,Matchday 15,,,15,Club Atlético Morelia,5623,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,,True,Estadio Generalísimo José María Morelos y Pavón,110,0,start
+3684328,1999-05-01T12:00:00+00:00,True,MEX1,Matchday 16,,,16,Atlas Guadalajara,8590,CF América,3631,3-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3684341,1999-05-09T12:00:00+00:00,True,MEX1,Matchday 17,,,17,Neza FC,33485,Atlas Guadalajara,8590,5-2,none,none,RegularlyTerminated,,,,True,Estadio Neza 86,110,0,start
+3683630,1999-05-19T12:00:00+00:00,True,POME,Quarter-Finals 1st Leg,True,False,3,Club Atlético Morelia,5623,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,,True,Estadio Generalísimo José María Morelos y Pavón,110,0,start
+3683636,1999-05-22T12:00:00+00:00,True,POME,Quarter-Finals 2nd Leg,False,True,4,Atlas Guadalajara,8590,Club Atlético Morelia,5623,2-2,none,none,RegularlyTerminated,1st,3683630,1-1 (Club Atlético Morelia v Atlas Guadalajara),True,Estadio Jalisco,110,0,start
+3683639,1999-05-26T12:00:00+00:00,True,POME,Semi-Finals 1st Leg,True,False,5,CD Cruz Azul,3711,Atlas Guadalajara,8590,0-4,none,none,RegularlyTerminated,,,,True,Estadio Ciudad de los Deportes,110,0,start
+3683641,1999-05-29T12:00:00+00:00,True,POME,Semi-Finals 2nd Leg,False,True,6,Atlas Guadalajara,8590,CD Cruz Azul,3711,2-0,none,none,RegularlyTerminated,1st,3683639,0-4 (CD Cruz Azul v Atlas Guadalajara),True,Estadio Jalisco,110,0,start
+3683642,1999-06-03T12:00:00+00:00,True,POME,Final 1st Leg,True,False,7,Atlas Guadalajara,8590,Deportivo Toluca,1804,3-3,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+3683643,1999-06-06T12:00:00+00:00,True,POME,Final 2nd Leg,False,True,8,Deportivo Toluca,1804,Atlas Guadalajara,8590,5-4,n.E.,after_shootout,RegularlyTerminated,1st,3683642,3-3 (Atlas Guadalajara v Deportivo Toluca),True,Estadio Nemesio Díez Riega,110,0,start
+1009214,1999-08-14T18:00:00+00:00,True,FR1,Matchday 3,,,3,AS Monaco,162,SC Bastia,595,4-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,13864,start
+1009223,1999-08-20T18:00:00+00:00,True,FR1,Matchday 4,,,4,Montpellier HSC,969,AS Monaco,162,2-3,none,none,RegularlyTerminated,,,,True,Stade de la Mosson,50,21598,start
+1009235,1999-08-29T17:00:00+00:00,True,FR1,Matchday 5,,,5,AS Monaco,162,ESTAC Troyes,1095,3-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,9600,start
+1009244,1999-09-12T16:45:00+00:00,True,FR1,Matchday 6,,,6,Stade Rennais FC,273,AS Monaco,162,2-1,none,none,RegularlyTerminated,,,,True,Roazhon Park,50,14297,start
+938533,1999-09-16T18:45:00+00:00,True,UEFA,First Round 1st leg,True,False,1,AS Monaco,162,St. Johnstone FC,2578,3-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,7881,start
+1009252,1999-09-19T16:00:00+00:00,True,FR1,Matchday 7,,,7,AS Monaco,162,FC Metz,347,2-2,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6486,start
+938556,1999-09-30T16:00:00+00:00,True,UEFA,First Round 2nd leg,False,True,2,St. Johnstone FC,2578,AS Monaco,162,3-3,none,none,RegularlyTerminated,,,,True,McDiarmid Park,190,7706,start
+1009271,1999-10-03T16:45:00+00:00,True,FR1,Matchday 9,,,9,AS Monaco,162,Olympique Lyon,1041,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,13086,start
+1009276,1999-10-13T18:00:00+00:00,True,FR1,Matchday 10,,,10,FC Girondins Bordeaux,40,AS Monaco,162,3-2,none,none,RegularlyTerminated,,,,True,Stade Atlantique Bordeaux Métropole,50,31400,start
+1009287,1999-10-16T18:00:00+00:00,True,FR1,Matchday 11,,,11,AS Monaco,162,RC Strasbourg Alsace,667,3-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6173,bench
+938596,1999-10-21T16:00:00+00:00,True,UEFA,Second Round 1st leg,True,False,3,Widzew Lodz,88,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,,True,Stadion Widzewa,135,5000,start
+1009515,1999-10-29T18:45:00+00:00,True,FR1,Matchday 13,,,13,FC Nantes,995,AS Monaco,162,0-3,none,none,RegularlyTerminated,,,,True,Stade de la Beaujoire,50,28980,start
+1009531,1999-11-07T19:45:00+00:00,True,FR1,Matchday 14,,,14,AS Monaco,162,Olympique Marseille,244,1-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,14529,start
+1009533,1999-11-10T18:00:00+00:00,True,FR1,Matchday 15,,,15,AS Nancy-Lorraine,1159,AS Monaco,162,1-2,none,none,RegularlyTerminated,,,,True,Stade Marcel-Picot,50,10136,start
+1009548,1999-11-20T19:30:00+00:00,True,FR1,Matchday 16,,,16,AS Monaco,162,CS Sedan-Ardennes,1081,2-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5902,start
+938639,1999-11-23T16:00:00+00:00,True,UEFA,3rd round 1st leg,True,False,5,AEK Athens,2441,AS Monaco,162,2-2,none,none,RegularlyTerminated,,,,True,"Olympiako Stadio Athinon ""Spyros Louis""",56,14000,start
+1009551,1999-11-27T19:00:00+00:00,True,FR1,Matchday 17,,,17,Le Havre AC,738,AS Monaco,162,1-4,none,none,RegularlyTerminated,,,,True,Stade Jules-Deschaseaux,50,16272,start
+1009513,1999-12-01T19:30:00+00:00,True,FR1,Matchday 12,,,12,AS Monaco,162,AJ Auxerre,290,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,9387,start
+1009566,1999-12-05T17:45:00+00:00,True,FR1,Matchday 18,,,18,AS Monaco,162,RC Lens,826,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,9352,start
+938662,1999-12-09T18:30:00+00:00,True,UEFA,3rd round 2nd leg,False,True,6,AS Monaco,162,AEK Athens,2441,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5000,start
+1009573,1999-12-12T16:00:00+00:00,True,FR1,Matchday 19,,,19,SC Bastia,595,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade Armand-Cesari,50,7327,start
+1009581,1999-12-18T19:00:00+00:00,True,FR1,Matchday 20,,,20,AS Monaco,162,Montpellier HSC,969,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5810,start
+2690841,2000-01-07T19:45:00+00:00,True,FRL,Second Round,False,False,2,AJ Auxerre,290,AS Monaco,162,4-5,n.E.,after_shootout,RegularlyTerminated,,,,True,Stade de l'Abbé-Deschamps,50,10901,start
+1009593,2000-01-12T19:00:00+00:00,True,FR1,Matchday 21,,,21,ESTAC Troyes,1095,AS Monaco,162,1-4,none,none,RegularlyTerminated,,,,True,Stade de l'Aube,50,14829,start
+2690872,2000-01-29T14:10:00+00:00,True,FRL,Round of 16,False,False,3,AS Monaco,162,RC Strasbourg Alsace,667,2-3,n.V.,after_extra_time,RegularlyTerminated,,,,True,Stade Louis-II,113,4973,start
+1009614,2000-02-01T19:45:00+00:00,True,FR1,Matchday 24,,,24,AS Monaco,162,Paris Saint-Germain,583,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,14915,start
+938677,2000-03-02T20:30:00+00:00,True,UEFA,Last 16 1st Leg,True,False,7,RCD Mallorca,237,AS Monaco,162,4-1,none,none,RegularlyTerminated,,,,True,Mallorca Son Moix,157,17000,start
+1009657,2000-03-12T19:45:00+00:00,True,FR1,Matchday 28,,,28,AJ Auxerre,290,AS Monaco,162,0-2,none,none,RegularlyTerminated,,,,True,Stade de l'Abbé-Deschamps,50,15385,start
+2997466,2000-03-18T23:00:00+00:00,True,FRC,Quarter-Finals,False,False,6,Olympique Lyon,1041,AS Monaco,162,1-3,none,none,RegularlyTerminated,,,,True,Stade de Gerland,50,24788,start
+1009666,2000-03-26T18:45:00+00:00,True,FR1,Matchday 29,,,29,AS Monaco,162,FC Nantes,995,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,9914,start
+2997462,2000-04-11T22:00:00+00:00,True,FRC,Semi-Finals,False,False,7,AS Monaco,162,FC Nantes,995,0-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,14000,start
+1009681,2000-04-15T18:00:00+00:00,True,FR1,Matchday 31,,,31,AS Monaco,162,AS Nancy-Lorraine,1159,2-2,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,11875,start
+1009706,2000-05-13T18:00:00+00:00,True,FR1,Matchday 34,,,34,AS Saint-Étienne,618,AS Monaco,162,3-1,none,none,RegularlyTerminated,,,,True,Stade Geoffroy-Guichard,50,34558,start
+1002778,2000-07-29T18:00:00+00:00,True,FR1,Matchday 1,,,1,LOSC Lille,1082,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,,True,Stade Grimonprez-Jooris,50,19146,start
+1002783,2000-08-04T16:45:00+00:00,True,FR1,Matchday 2,,,2,AS Monaco,162,FC Nantes,995,2-5,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,14925,start
+1002808,2000-08-20T18:00:00+00:00,True,FR1,Matchday 4,,,4,AS Monaco,162,EA Guingamp,855,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,11677,bench
+1002813,2000-08-26T18:00:00+00:00,True,FR1,Matchday 5,,,5,Stade Rennais FC,273,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,,True,Roazhon Park,50,22359,start
+1002827,2000-09-09T13:00:00+00:00,True,FR1,Matchday 7,,,7,CS Sedan-Ardennes,1081,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade Emile Albeau,50,12005,start
+990058,2000-09-12T18:45:00+00:00,True,CL,Group D,False,False,1,Galatasaray,141,AS Monaco,162,3-2,none,none,RegularlyTerminated,,,,True,Ali Sami Yen Stadyum,174,20000,start
+1002841,2000-09-16T18:00:00+00:00,True,FR1,Matchday 8,,,8,AS Monaco,162,FC Toulouse,415,3-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6282,start
+990083,2000-09-19T22:00:00+00:00,True,CL,Group D,False,False,2,AS Monaco,162,Rangers FC,124,0-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,14000,start
+1002848,2000-09-23T18:00:00+00:00,True,FR1,Matchday 9,,,9,FC Metz,347,AS Monaco,162,1-3,none,none,RegularlyTerminated,,,,True,Stade Saint-Symphorien,50,19585,start
+990105,2000-09-27T18:45:00+00:00,True,CL,Group D,False,False,3,AS Monaco,162,SK Sturm Graz,122,5-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,7380,start
+1002876,2000-10-21T18:00:00+00:00,True,FR1,Matchday 12,,,12,AS Monaco,162,AJ Auxerre,290,1-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6155,start
+990133,2000-10-25T18:45:00+00:00,True,CL,Group D,False,False,5,AS Monaco,162,Galatasaray,141,4-2,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,17000,start
+1002909,2000-11-18T14:00:00+00:00,True,FR1,Matchday 16,,,16,AS Monaco,162,Paris Saint-Germain,583,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,12729,start
+1002918,2000-11-25T19:00:00+00:00,True,FR1,Matchday 17,,,17,RC Lens,826,AS Monaco,162,4-3,none,none,RegularlyTerminated,,,,True,Stade Bollaert-Delelis,50,38489,start
+1003015,2001-02-17T19:00:00+00:00,True,FR1,Matchday 27,,,27,AS Monaco,162,SC Bastia,595,2-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,7210,bench
+2690801,2001-02-24T19:45:00+00:00,True,FRL,Quarter-Finals,False,False,4,LB Châteauroux,1175,AS Monaco,162,0-1,none,none,RegularlyTerminated,,,,True,Stade Gaston-Petit,50,14662,start
+1003022,2001-03-03T19:00:00+00:00,True,FR1,Matchday 28,,,28,AJ Auxerre,290,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade de l'Abbé-Deschamps,50,17769,start
+1003040,2001-04-07T15:15:00+00:00,True,FR1,Matchday 30,,,30,Olympique Lyon,1041,AS Monaco,162,2-1,none,none,RegularlyTerminated,,,,True,Stade de Gerland,50,39529,start
+2690805,2001-04-11T18:45:00+00:00,True,FRL,Semi-Finals,False,False,5,AS Monaco,162,Chamois Niortais FC (- 2025),1161,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,8519,start
+1003053,2001-04-14T18:00:00+00:00,True,FR1,Matchday 31,,,31,AS Monaco,162,AS Saint-Étienne,618,5-3,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,12478,start
+2690806,2001-05-05T18:45:00+00:00,True,FRL,Final,False,False,6,AS Monaco,162,Olympique Lyon,1041,1-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,Stade de France,50,78010,start
+1003071,2001-05-12T18:00:00+00:00,True,FR1,Matchday 33,,,33,AS Monaco,162,RC Lens,826,0-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,8790,start
+1002497,2001-08-25T18:00:00+00:00,True,FR1,Matchday 5,,,5,FC Lorient,1158,AS Monaco,162,2-0,none,none,RegularlyTerminated,,,,True,Stade du Moustoir,50,12739,bench
+1002507,2001-09-08T18:00:00+00:00,True,FR1,Matchday 6,,,6,AS Monaco,162,ESTAC Troyes,1095,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,7138,bench
+1002519,2001-09-16T17:00:00+00:00,True,FR1,Matchday 7,,,7,FC Girondins Bordeaux,40,AS Monaco,162,0-0,none,none,RegularlyTerminated,,,,True,Stade Atlantique Bordeaux Métropole,50,25974,start
+1002522,2001-09-22T15:15:00+00:00,True,FR1,Matchday 8,,,8,AS Monaco,162,RC Lens,826,3-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,9130,start
+1002531,2001-09-29T18:00:00+00:00,True,FR1,Matchday 9,,,9,SC Bastia,595,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade Armand-Cesari,50,6766,start
+1002543,2001-10-13T18:00:00+00:00,True,FR1,Matchday 10,,,10,AS Monaco,162,CS Sedan-Ardennes,1081,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6412,start
+1002562,2001-10-27T18:00:00+00:00,True,FR1,Matchday 12,,,12,AS Monaco,162,Olympique Lyon,1041,2-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,11706,start
+2994132,2001-12-14T23:00:00+00:00,True,FRC,Fifth Round,False,False,5,Football Club de Vesoul,16087,AS Monaco,162,2-3,n.V.,after_extra_time,RegularlyTerminated,,,,True,Stade René-Hologne,50,5500,start
+1002622,2001-12-22T19:00:00+00:00,True,FR1,Matchday 19,,,19,AS Monaco,162,Stade Rennais FC,273,3-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5777,start
+1002633,2002-01-05T19:00:00+00:00,True,FR1,Matchday 20,,,20,Paris Saint-Germain,583,AS Monaco,162,1-2,none,none,RegularlyTerminated,,,,True,Parc des Princes,50,42141,start
+2690701,2002-01-09T19:45:00+00:00,True,FRL,Round of 16,False,False,3,AS Monaco,162,Olympique Marseille,244,2-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,11238,start
+1002641,2002-01-12T19:00:00+00:00,True,FR1,Matchday 21,,,21,AS Monaco,162,FC Lorient,1158,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5410,start
+1002618,2002-01-16T19:30:00+00:00,True,FR1,Matchday 18,,,18,Montpellier HSC,969,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,,True,Stade de la Mosson,50,17703,start
+1002653,2002-01-23T19:30:00+00:00,True,FR1,Matchday 22,,,22,ESTAC Troyes,1095,AS Monaco,162,3-0,none,none,RegularlyTerminated,,,,True,Stade de l'Aube,50,12616,start
+2690703,2002-01-26T19:45:00+00:00,True,FRL,Quarter-Finals,False,False,4,FC Girondins Bordeaux,40,AS Monaco,162,2-1,none,none,RegularlyTerminated,,,,True,Stade Chaban-Delmas,50,19989,start
+1002657,2002-01-30T17:00:00+00:00,True,FR1,Matchday 23,,,23,AS Monaco,162,FC Girondins Bordeaux,40,3-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6823,start
+1002669,2002-02-02T19:00:00+00:00,True,FR1,Matchday 24,,,24,RC Lens,826,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade Bollaert-Delelis,50,37454,start
+2994067,2002-02-08T23:00:00+00:00,True,FRC,Round of 16,False,False,7,US Montagnarde,30422,AS Monaco,162,0-1,none,none,RegularlyTerminated,,,,True,Stade du Moustoir,50,11503,start
+1002688,2002-02-16T19:00:00+00:00,True,FR1,Matchday 26,,,26,CS Sedan-Ardennes,1081,AS Monaco,162,0-0,none,none,RegularlyTerminated,,,,True,Stade Louis-Dugauguez,50,16168,start
+1002696,2002-02-23T19:00:00+00:00,True,FR1,Matchday 27,,,27,AS Monaco,162,EA Guingamp,855,3-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5696,start
+1002714,2002-03-06T19:30:00+00:00,True,FR1,Matchday 28,,,28,Olympique Lyon,1041,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade de Gerland,50,32105,start
+2994064,2002-03-09T23:00:00+00:00,True,FRC,Quarter-Finals,False,False,8,Nîmes Olympique,1160,AS Monaco,162,4-2,n.E.,after_shootout,RegularlyTerminated,,,,True,Stade des Costières,50,19503,start
+1002723,2002-03-16T19:00:00+00:00,True,FR1,Matchday 29,,,29,AS Monaco,162,FC Nantes,995,1-2,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,7042,start
+1002736,2002-03-24T19:45:00+00:00,True,FR1,Matchday 30,,,30,Olympique Marseille,244,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,,True,CEPAC Vélodrome,50,48964,start
+1002749,2002-04-13T18:00:00+00:00,True,FR1,Matchday 32,,,32,LOSC Lille,1082,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,,True,Stade Grimonprez-Jooris,50,18596,start
+1002758,2002-04-27T18:00:00+00:00,True,FR1,Matchday 33,,,33,AS Monaco,162,AJ Auxerre,290,1-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,9610,start
+992397,2002-08-03T18:00:00+00:00,True,FR1,Matchday 1,,,1,ESTAC Troyes,1095,AS Monaco,162,0-4,none,none,RegularlyTerminated,,,,True,Stade de l'Aube,50,11856,start
+1001757,2002-08-10T18:00:00+00:00,True,FR1,Matchday 2,,,2,AS Monaco,162,Olympique Marseille,244,0-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,17172,start
+1001762,2002-08-17T18:00:00+00:00,True,FR1,Matchday 3,,,3,SC Bastia,595,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade Armand-Cesari,50,10055,start
+1001973,2002-08-24T18:00:00+00:00,True,FR1,Matchday 4,,,4,AS Monaco,162,FC Sochaux-Montbéliard,750,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,8536,start
+1001992,2002-09-11T18:30:00+00:00,True,FR1,Matchday 6,,,6,AS Monaco,162,FC Nantes,995,2-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6634,start
+1002001,2002-09-14T18:00:00+00:00,True,FR1,Matchday 7,,,7,CS Sedan-Ardennes,1081,AS Monaco,162,2-2,none,none,RegularlyTerminated,,,,True,Stade Louis-Dugauguez,50,15128,start
+1002115,2002-11-02T19:00:00+00:00,True,FR1,Matchday 13,,,13,AS Monaco,162,Le Havre AC,738,1-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6092,start
+1002123,2002-11-08T19:45:00+00:00,True,FR1,Matchday 14,,,14,OGC Nice,417,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade du Ray,50,14763,start
+1002131,2002-11-14T18:00:00+00:00,True,FR1,Matchday 15,,,15,AS Monaco,162,AC Ajaccio,1147,3-2,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5120,start
+1002150,2002-11-24T17:00:00+00:00,True,FR1,Matchday 16,,,16,RC Strasbourg Alsace,667,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,,True,Stade de la Meinau,50,26699,start
+1002151,2002-11-30T16:15:00+00:00,True,FR1,Matchday 17,,,17,AS Monaco,162,Paris Saint-Germain,583,3-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,10685,start
+2690650,2002-12-08T14:00:00+00:00,True,FRL,Second Round,False,False,2,AS Monaco,162,AJ Auxerre,290,1-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,6004,start
+1002178,2002-12-15T19:00:00+00:00,True,FR1,Matchday 19,,,19,AS Monaco,162,EA Guingamp,855,4-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5329,start
+1002186,2002-12-20T19:30:00+00:00,True,FR1,Matchday 20,,,20,Olympique Marseille,244,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,,True,CEPAC Vélodrome,50,51426,start
+1002197,2003-01-11T19:00:00+00:00,True,FR1,Matchday 21,,,21,AS Monaco,162,SC Bastia,595,0-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5632,start
+1002202,2003-01-15T17:00:00+00:00,True,FR1,Matchday 22,,,22,FC Sochaux-Montbéliard,750,AS Monaco,162,0-0,none,none,RegularlyTerminated,,,,True,Stade Auguste-Bonal,50,11653,start
+1002218,2003-01-22T19:30:00+00:00,True,FR1,Matchday 23,,,23,AS Monaco,162,RC Lens,826,1-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5796,start
+1002222,2003-01-29T17:00:00+00:00,True,FR1,Matchday 24,,,24,FC Nantes,995,AS Monaco,162,0-2,none,none,RegularlyTerminated,,,,True,Stade de la Beaujoire,50,31768,start
+1002236,2003-02-01T19:00:00+00:00,True,FR1,Matchday 25,,,25,AS Monaco,162,CS Sedan-Ardennes,1081,3-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,5061,start
+1002241,2003-02-04T19:45:00+00:00,True,FR1,Matchday 26,,,26,AS Monaco,162,Olympique Lyon,1041,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,8203,start
+1002257,2003-02-08T19:00:00+00:00,True,FR1,Matchday 27,,,27,Stade Rennais FC,273,AS Monaco,162,0-0,none,none,RegularlyTerminated,,,,True,Roazhon Park,50,16433,start
+1002270,2003-02-23T19:45:00+00:00,True,FR1,Matchday 28,,,28,AS Monaco,162,AJ Auxerre,290,3-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,10255,start
+1002274,2003-03-01T19:00:00+00:00,True,FR1,Matchday 29,,,29,LOSC Lille,1082,AS Monaco,162,1-3,none,none,RegularlyTerminated,,,,True,Stade Grimonprez-Jooris,50,14872,start
+1002285,2003-03-08T19:00:00+00:00,True,FR1,Matchday 30,,,30,AS Monaco,162,FC Girondins Bordeaux,40,0-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,12206,start
+1002296,2003-03-22T19:00:00+00:00,True,FR1,Matchday 31,,,31,Le Havre AC,738,AS Monaco,162,0-3,none,none,RegularlyTerminated,,,,True,Stade Jules-Deschaseaux,50,16185,start
+1002310,2003-04-06T18:45:00+00:00,True,FR1,Matchday 32,,,32,AS Monaco,162,OGC Nice,417,0-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,16968,start
+1002313,2003-04-12T18:00:00+00:00,True,FR1,Matchday 33,,,33,AC Ajaccio,1147,AS Monaco,162,2-4,none,none,RegularlyTerminated,,,,True,Stade Michel-Moretti,50,4244,start
+2690666,2003-04-16T19:00:00+00:00,True,FRL,Semi-Finals,False,False,5,Olympique Marseille,244,AS Monaco,162,0-1,none,none,RegularlyTerminated,,,,True,CEPAC Vélodrome,50,44201,start
+1002329,2003-04-20T16:00:00+00:00,True,FR1,Matchday 34,,,34,AS Monaco,162,RC Strasbourg Alsace,667,2-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,8539,start
+1002340,2003-05-04T18:45:00+00:00,True,FR1,Matchday 35,,,35,Paris Saint-Germain,583,AS Monaco,162,2-1,none,none,RegularlyTerminated,,,,True,Parc des Princes,50,40450,start
+1002341,2003-05-10T15:15:00+00:00,True,FR1,Matchday 36,,,36,AS Monaco,162,Montpellier HSC,969,3-1,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,8360,start
+2690667,2003-05-17T18:45:00+00:00,True,FRL,Final,False,False,6,FC Sochaux-Montbéliard,750,AS Monaco,162,1-4,none,none,RegularlyTerminated,,,,True,Stade de France,50,75379,start
+1002367,2003-05-24T18:30:00+00:00,True,FR1,Matchday 38,,,38,AS Monaco,162,ESTAC Troyes,1095,6-0,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,7347,start
+707,2003-09-02T22:05:00+00:00,True,ES1,Matchday 2,,,2,FC Barcelona,131,Sevilla FC,368,1-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,80237,start
+1100,2003-09-20T17:30:00+00:00,True,ES1,Matchday 4,,,4,FC Barcelona,131,CA Osasuna,331,1-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,83674,bench
+1303,2003-09-28T19:30:00+00:00,True,ES1,Matchday 5,,,5,Atlético de Madrid,13,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,Vicente Calderón,157,55000,start
+1503,2003-10-05T19:30:00+00:00,True,ES1,Matchday 6,,,6,FC Barcelona,131,Valencia CF,1049,0-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,78019,start
+2423239,2003-10-07T22:00:00+00:00,True,CDR,Second Round,False,False,3,UDA Gramenet,8678,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Municipal de Santa Coloma,157,3500,bench
+2102,2003-10-29T20:00:00+00:00,True,ES1,Matchday 9,,,9,FC Barcelona,131,Real Murcia CF,171,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,55255,bench
+224,2003-11-06T18:00:00+00:00,True,UEFA,Second Round 1st leg,True,False,3,Panionios FC,169,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,Stadio Neas Smyrnis,56,10000,start
+2493,2003-11-09T18:05:00+00:00,True,ES1,Matchday 11,,,11,FC Barcelona,131,Real Betis Balompié,150,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,70487,start
+2684,2003-11-22T20:30:00+00:00,True,ES1,Matchday 12,,,12,Villarreal CF,1050,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,La Cerámica,157,18000,start
+986197,2003-11-27T20:15:00+00:00,True,UEFA,Second Round 2nd leg,False,True,4,FC Barcelona,131,Panionios FC,169,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,25321,start
+3444,2003-12-13T18:30:00+00:00,True,ES1,Matchday 16,,,16,RCD Espanyol Barcelona,714,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,Olímpic Lluís Companys,157,30000,start
+2423220,2003-12-16T23:00:00+00:00,True,CDR,Third Round,False,False,4,Ciudad Murcia (- 2007),4053,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,La Condomina,157,10500,start
+3824,2004-01-04T18:00:00+00:00,True,ES1,Matchday 18,,,18,Racing Santander,630,FC Barcelona,131,3-0,none,none,RegularlyTerminated,,,,True,El Sardinero,157,16512,start
+2423212,2004-01-08T13:00:00+00:00,True,CDR,Last 16 1st Leg,True,False,5,Levante UD,3368,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,Ciutat de València,157,28196,start
+3907,2004-01-11T18:00:00+00:00,True,ES1,Matchday 19,,,19,FC Barcelona,131,Real Zaragoza,142,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,55876,start
+2423202,2004-01-13T23:00:00+00:00,True,CDR,Last 16 2nd Leg,False,True,6,FC Barcelona,131,Levante UD,3368,3-1,none,none,RegularlyTerminated,1st,2423212,1-0 (Levante UD v FC Barcelona),True,Spotify Camp Nou,157,41427,start
+4176,2004-01-17T20:30:00+00:00,True,ES1,Matchday 20,,,20,FC Barcelona,131,Athletic Bilbao,621,1-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,57659,start
+2423193,2004-01-21T23:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,True,False,7,FC Barcelona,131,Real Zaragoza,142,0-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,46506,start
+4371,2004-01-25T18:00:00+00:00,True,ES1,Matchday 21,,,21,Sevilla FC,368,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Ramón Sánchez-Pizjuán,157,40000,start
+2423197,2004-01-28T23:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,False,True,8,Real Zaragoza,142,FC Barcelona,131,1-1,none,none,RegularlyTerminated,1st,2423193,0-1 (FC Barcelona v Real Zaragoza),True,La Romareda,157,28000,start
+4533,2004-02-01T18:00:00+00:00,True,ES1,Matchday 22,,,22,FC Barcelona,131,Albacete Balompié,1532,5-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,49619,start
+4743,2004-02-08T18:00:00+00:00,True,ES1,Matchday 23,,,23,CA Osasuna,331,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,El Sadar,157,19500,start
+4936,2004-02-15T18:00:00+00:00,True,ES1,Matchday 24,,,24,FC Barcelona,131,Atlético de Madrid,13,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,83559,start
+5145,2004-02-21T20:30:00+00:00,True,ES1,Matchday 25,,,25,Valencia CF,1049,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Mestalla,157,48000,start
+5742,2004-03-14T18:00:00+00:00,True,ES1,Matchday 28,,,28,Real Murcia CF,171,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,BeSoccer La Condomina,157,19000,bench
+986255,2004-03-25T20:00:00+00:00,True,UEFA,Last 16 2nd Leg,False,True,8,FC Barcelona,131,Celtic FC,371,0-0,none,none,RegularlyTerminated,1st,986247,1-0 (Celtic FC v FC Barcelona),True,Spotify Camp Nou,157,78000,bench
+6371,2004-04-03T20:00:00+00:00,True,ES1,Matchday 31,,,31,FC Barcelona,131,Villarreal CF,1050,0-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,52103,start
+6188,2004-04-14T19:00:00+00:00,True,ES1,Matchday 30,,,30,Real Betis Balompié,150,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Benito Villamarín,157,40000,bench
+6779,2004-04-18T19:30:00+00:00,True,ES1,Matchday 33,,,33,FC Barcelona,131,Málaga CF,1084,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,48813,bench
+7233,2004-05-08T18:00:00+00:00,True,ES1,Matchday 36,,,36,Celta de Vigo,940,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,Abanca Balaídos,157,25000,start
+7330,2004-05-23T19:00:00+00:00,True,ES1,Matchday 38,,,38,Real Zaragoza,142,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,La Romareda,157,32000,start
+27966,2004-08-29T19:30:00+00:00,True,ES1,Matchday 1,,,1,Racing Santander,630,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,El Sardinero,157,17589,start
+28070,2004-09-11T20:00:00+00:00,True,ES1,Matchday 2,,,2,FC Barcelona,131,Sevilla FC,368,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,50000,start
+27454,2004-09-14T18:45:00+00:00,True,CL,Group F,False,False,1,Celtic FC,371,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,Celtic Park,190,58589,start
+28186,2004-09-19T17:30:00+00:00,True,ES1,Matchday 3,,,3,Atlético de Madrid,13,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Vicente Calderón,157,54851,bench
+28287,2004-09-23T19:00:00+00:00,True,ES1,Matchday 4,,,4,FC Barcelona,131,Real Zaragoza,142,4-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,74600,start
+28300,2004-10-03T17:00:00+00:00,True,ES1,Matchday 6,,,6,FC Barcelona,131,CD Numancia,2296,1-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,79447,start
+28316,2004-10-16T20:00:00+00:00,True,ES1,Matchday 7,,,7,RCD Espanyol Barcelona,714,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Olímpic Lluís Companys,157,34400,start
+27458,2004-10-20T18:45:00+00:00,True,CL,Group F,False,False,3,AC Milan,5,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,Giuseppe Meazza,75,76502,start
+28320,2004-10-24T17:00:00+00:00,True,ES1,Matchday 8,,,8,FC Barcelona,131,CA Osasuna,331,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,67461,start
+2421922,2004-10-26T22:00:00+00:00,True,CDR,Second Round,False,False,3,UDA Gramenet,8678,FC Barcelona,131,1-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,Municipal de Santa Coloma,157,0,start
+28335,2004-10-30T15:00:00+00:00,True,ES1,Matchday 9,,,9,Athletic Bilbao,621,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,San Mamés,157,39000,start
+27460,2004-11-02T19:45:00+00:00,True,CL,Group F,False,False,4,FC Barcelona,131,AC Milan,5,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,89100,start
+27971,2004-11-06T19:00:00+00:00,True,ES1,Matchday 10,,,10,FC Barcelona,131,Deportivo A Coruña,897,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,81284,start
+27979,2004-11-14T20:00:00+00:00,True,ES1,Matchday 11,,,11,Real Betis Balompié,150,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,,,40000,start
+27991,2004-11-20T21:00:00+00:00,True,ES1,Matchday 12,,,12,FC Barcelona,131,Real Madrid,418,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,97905,start
+27462,2004-11-24T19:45:00+00:00,True,CL,Group F,False,False,5,FC Barcelona,131,Celtic FC,371,1-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,74119,start
+28003,2004-11-27T19:00:00+00:00,True,ES1,Matchday 13,,,13,Getafe CF,3709,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,Coliseum,157,14000,start
+28010,2004-12-04T19:00:00+00:00,True,ES1,Matchday 14,,,14,FC Barcelona,131,Málaga CF,1084,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,67226,start
+27465,2004-12-07T19:45:00+00:00,True,CL,Group F,False,False,6,Shakhtar Donetsk,660,FC Barcelona,131,2-0,none,none,RegularlyTerminated,,,,True,RSK Olimpiyskiy,177,25500,bench
+28021,2004-12-11T19:00:00+00:00,True,ES1,Matchday 15,,,15,Albacete Balompié,1532,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,Carlos Belmonte,157,17000,start
+28030,2004-12-18T21:00:00+00:00,True,ES1,Matchday 16,,,16,FC Barcelona,131,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,72000,start
+28049,2005-01-09T20:00:00+00:00,True,ES1,Matchday 18,,,18,Villarreal CF,1050,FC Barcelona,131,3-0,none,none,RegularlyTerminated,,,,True,La Cerámica,157,22000,start
+28059,2005-01-16T18:00:00+00:00,True,ES1,Matchday 19,,,19,FC Barcelona,131,Real Sociedad,681,1-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,68701,start
+28080,2005-01-22T19:00:00+00:00,True,ES1,Matchday 20,,,20,FC Barcelona,131,Racing Santander,630,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,67043,start
+28094,2005-01-29T20:30:00+00:00,True,ES1,Matchday 21,,,21,Sevilla FC,368,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,Ramón Sánchez-Pizjuán,157,45000,start
+28100,2005-02-06T20:00:00+00:00,True,ES1,Matchday 22,,,22,FC Barcelona,131,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,67112,start
+28110,2005-02-12T19:00:00+00:00,True,ES1,Matchday 23,,,23,Real Zaragoza,142,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,La Romareda,157,30000,start
+28120,2005-02-19T19:00:00+00:00,True,ES1,Matchday 24,,,24,FC Barcelona,131,RCD Mallorca,237,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,71039,start
+30832,2005-02-23T19:45:00+00:00,True,CL,Last 16 1st Leg,True,False,7,FC Barcelona,131,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,98198,start
+28131,2005-02-26T19:00:00+00:00,True,ES1,Matchday 25,,,25,CD Numancia,2296,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Los Pajaritos,157,10000,start
+28140,2005-03-01T21:00:00+00:00,True,ES1,Matchday 26,,,26,FC Barcelona,131,RCD Espanyol Barcelona,714,0-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,49285,start
+28154,2005-03-05T17:00:00+00:00,True,ES1,Matchday 27,,,27,CA Osasuna,331,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,El Sadar,157,17521,start
+28161,2005-03-12T19:00:00+00:00,True,ES1,Matchday 28,,,28,FC Barcelona,131,Athletic Bilbao,621,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,81701,start
+28177,2005-03-19T20:30:00+00:00,True,ES1,Matchday 29,,,29,Deportivo A Coruña,897,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Abanca Riazor,157,35000,start
+28204,2005-04-10T17:00:00+00:00,True,ES1,Matchday 31,,,31,Real Madrid,418,FC Barcelona,131,4-2,none,none,RegularlyTerminated,,,,True,Santiago Bernabéu,157,75000,start
+28210,2005-04-17T19:00:00+00:00,True,ES1,Matchday 32,,,32,FC Barcelona,131,Getafe CF,3709,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,68946,start
+28230,2005-05-01T17:00:00+00:00,True,ES1,Matchday 34,,,34,FC Barcelona,131,Albacete Balompié,1532,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,91174,start
+28238,2005-05-08T17:00:00+00:00,True,ES1,Matchday 35,,,35,Valencia CF,1049,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Mestalla,157,50000,start
+28253,2005-05-14T20:00:00+00:00,True,ES1,Matchday 36,,,36,Levante UD,3368,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Ciutat de València,157,25000,start
+28259,2005-05-22T19:00:00+00:00,True,ES1,Matchday 37,,,37,FC Barcelona,131,Villarreal CF,1050,3-3,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,84537,start
+28276,2005-05-28T17:00:00+00:00,True,ES1,Matchday 38,,,38,Real Sociedad,681,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,Anoeta,157,25861,start
+1097469,2005-08-20T20:00:00+00:00,True,SUC,Final 2nd Leg,False,True,2,FC Barcelona,131,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,1st,1097468,0-3 (Real Betis Balompié v FC Barcelona),True,Spotify Camp Nou,157,48000,bench
+35958,2005-08-27T18:00:00+00:00,True,ES1,Matchday 1,,,1,Deportivo Alavés,1108,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,Mendizorroza,157,17000,start
+35961,2005-09-11T17:00:00+00:00,True,ES1,Matchday 2,,,2,FC Barcelona,131,RCD Mallorca,237,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,71948,start
+35579,2005-09-14T18:45:00+00:00,True,CL,Group C,False,False,1,SV Werder Bremen,86,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Weserstadion,40,37000,start
+35969,2005-09-18T19:00:00+00:00,True,ES1,Matchday 3,,,3,Atlético de Madrid,13,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,Vicente Calderón,157,48000,start
+35975,2005-09-21T19:00:00+00:00,True,ES1,Matchday 4,,,4,FC Barcelona,131,Valencia CF,1049,2-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,77458,start
+35982,2005-10-01T18:00:00+00:00,True,ES1,Matchday 6,,,6,FC Barcelona,131,Real Zaragoza,142,2-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,73900,start
+37241,2005-10-15T18:00:00+00:00,True,ES1,Matchday 7,,,7,Deportivo A Coruña,897,FC Barcelona,131,3-3,none,none,RegularlyTerminated,,,,True,Abanca Riazor,157,34000,start
+35613,2005-10-18T18:45:00+00:00,True,CL,Group C,False,False,3,Panathinaikos,265,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,Apostolos Nikolaidis,56,68000,start
+37249,2005-10-22T20:00:00+00:00,True,ES1,Matchday 8,,,8,FC Barcelona,131,CA Osasuna,331,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,63802,start
+49091,2005-10-26T18:30:00+00:00,True,ES1,Matchday 11,,,11,FC Barcelona,131,Málaga CF,1084,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,61634,start
+49114,2005-11-06T21:00:00+00:00,True,ES1,Matchday 10,,,10,Getafe CF,3709,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,Coliseum,157,14000,start
+36002,2005-11-19T20:00:00+00:00,True,ES1,Matchday 12,,,12,Real Madrid,418,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,Santiago Bernabéu,157,80000,start
+35617,2005-11-22T19:45:00+00:00,True,CL,Group C,False,False,5,FC Barcelona,131,SV Werder Bremen,86,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,67200,start
+36004,2005-11-27T21:00:00+00:00,True,ES1,Matchday 13,,,13,FC Barcelona,131,Racing Santander,630,4-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,61634,start
+37265,2005-12-04T19:00:00+00:00,True,ES1,Matchday 14,,,14,Villarreal CF,1050,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,La Cerámica,157,23000,start
+36009,2005-12-17T22:00:00+00:00,True,ES1,Matchday 16,,,16,Cádiz CF,2687,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,JP Financial,157,20000,start
+36015,2005-12-20T21:00:00+00:00,True,ES1,Matchday 17,,,17,FC Barcelona,131,Celta de Vigo,940,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,61294,start
+2423086,2006-01-03T20:00:00+00:00,True,CDR,Last 16 1st Leg,True,False,7,Zamora CF,10907,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,Ruta de la Plata,157,11000,start
+36020,2006-01-15T19:00:00+00:00,True,ES1,Matchday 19,,,19,FC Barcelona,131,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,67911,start
+36025,2006-01-22T18:00:00+00:00,True,ES1,Matchday 20,,,20,FC Barcelona,131,Deportivo Alavés,1108,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,72081,start
+2421923,2006-01-25T23:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,True,False,9,Real Zaragoza,142,FC Barcelona,131,4-2,none,none,RegularlyTerminated,,,,True,La Romareda,157,0,start
+36031,2006-01-29T18:00:00+00:00,True,ES1,Matchday 21,,,21,RCD Mallorca,237,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,Mallorca Son Moix,157,20500,start
+2421924,2006-01-31T23:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,False,True,10,FC Barcelona,131,Real Zaragoza,142,2-1,none,none,RegularlyTerminated,1st,2421923,4-2 (Real Zaragoza v FC Barcelona),True,Spotify Camp Nou,157,56200,start
+36033,2006-02-05T19:00:00+00:00,True,ES1,Matchday 22,,,22,FC Barcelona,131,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,78784,start
+37307,2006-02-12T21:00:00+00:00,True,ES1,Matchday 23,,,23,Valencia CF,1049,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,Mestalla,157,50000,start
+49848,2006-02-22T19:45:00+00:00,True,CL,Last 16 1st Leg,True,False,7,Chelsea FC,631,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,Stamford Bridge,189,39521,start
+37315,2006-02-25T22:00:00+00:00,True,ES1,Matchday 25,,,25,Real Zaragoza,142,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,La Romareda,157,34596,start
+36046,2006-03-05T18:00:00+00:00,True,ES1,Matchday 26,,,26,FC Barcelona,131,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,77113,start
+49856,2006-03-07T19:45:00+00:00,True,CL,Last 16 2nd Leg,False,True,8,FC Barcelona,131,Chelsea FC,631,1-1,none,none,RegularlyTerminated,1st,49848,1-2 (Chelsea FC v FC Barcelona),True,Spotify Camp Nou,157,98436,start
+37326,2006-03-12T18:00:00+00:00,True,ES1,Matchday 27,,,27,CA Osasuna,331,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,El Sadar,157,18537,start
+37330,2006-03-19T18:00:00+00:00,True,ES1,Matchday 28,,,28,Real Sociedad,681,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Anoeta,157,28400,start
+53455,2006-04-18T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,True,False,11,AC Milan,5,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Giuseppe Meazza,75,76883,start
+53457,2006-04-26T18:45:00+00:00,True,CL,Semi-Finals 2nd Leg,False,True,12,FC Barcelona,131,AC Milan,5,0-0,none,none,RegularlyTerminated,1st,53455,0-1 (AC Milan v FC Barcelona),True,Spotify Camp Nou,157,98000,start
+36061,2006-04-30T16:00:00+00:00,True,ES1,Matchday 35,,,35,FC Barcelona,131,Cádiz CF,2687,1-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,72537,start
+36067,2006-05-03T19:00:00+00:00,True,ES1,Matchday 36,,,36,Celta de Vigo,940,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Abanca Balaídos,157,34750,start
+53463,2006-05-17T18:45:00+00:00,True,CL,Final,False,False,13,FC Barcelona,131,Arsenal FC,11,2-1,none,none,RegularlyTerminated,,,,True,Stade de France,50,79500,start
+1097467,2006-08-17T20:00:00+00:00,True,SUC,Final 1st Leg,True,False,1,RCD Espanyol Barcelona,714,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Olímpic Lluís Companys,157,26550,start
+1097466,2006-08-20T20:00:00+00:00,True,SUC,Final 2nd Leg,False,True,2,FC Barcelona,131,RCD Espanyol Barcelona,714,3-0,none,none,RegularlyTerminated,1st,1097467,0-1 (RCD Espanyol Barcelona v FC Barcelona),True,Spotify Camp Nou,157,57512,start
+948832,2006-08-25T18:45:00+00:00,True,USC,Final,False,False,1,FC Barcelona,131,Sevilla FC,368,0-3,none,none,RegularlyTerminated,,,,True,Stade Louis-II,113,18000,start
+58417,2006-08-28T19:00:00+00:00,True,ES1,Matchday 1,,,1,Celta de Vigo,940,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,,True,Abanca Balaídos,157,25000,start
+58426,2006-09-09T18:00:00+00:00,True,ES1,Matchday 2,,,2,FC Barcelona,131,CA Osasuna,331,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,63720,start
+58438,2006-09-17T18:00:00+00:00,True,ES1,Matchday 3,,,3,Racing Santander,630,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,El Sardinero,157,19241,start
+58455,2006-09-24T19:00:00+00:00,True,ES1,Matchday 4,,,4,FC Barcelona,131,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,80000,start
+58465,2006-09-30T20:00:00+00:00,True,ES1,Matchday 5,,,5,Athletic Bilbao,621,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,San Mamés,157,39750,start
+58475,2006-10-15T17:00:00+00:00,True,ES1,Matchday 6,,,6,FC Barcelona,131,Sevilla FC,368,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,91220,start
+66314,2006-10-18T18:45:00+00:00,True,CL,Group A,False,False,3,Chelsea FC,631,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,Stamford Bridge,189,45999,start
+58495,2006-10-28T18:00:00+00:00,True,ES1,Matchday 8,,,8,FC Barcelona,131,Recreativo Huelva,2867,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,72630,start
+66316,2006-10-31T20:45:00+00:00,True,CL,Group A,False,False,4,FC Barcelona,131,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,98000,start
+58499,2006-11-04T22:00:00+00:00,True,ES1,Matchday 9,,,9,Deportivo A Coruña,897,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Abanca Riazor,157,34711,start
+58507,2006-11-12T21:00:00+00:00,True,ES1,Matchday 10,,,10,FC Barcelona,131,Real Zaragoza,142,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,73201,start
+58519,2006-11-19T19:00:00+00:00,True,ES1,Matchday 11,,,11,RCD Mallorca,237,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,Mallorca Son Moix,157,28000,start
+66318,2006-11-22T20:45:00+00:00,True,CL,Group A,False,False,5,Levski Sofia,156,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Vasil Levski,28,42000,start
+66319,2006-12-05T20:45:00+00:00,True,CL,Group A,False,False,6,FC Barcelona,131,SV Werder Bremen,86,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,95000,start
+991942,2006-12-13T23:00:00+00:00,True,KLUB,Semi-Finals,False,False,2,FC Barcelona,131,CF América,3631,4-0,none,none,RegularlyTerminated,,,,True,NISSAN Stadium,77,62316,start
+991944,2006-12-16T23:00:00+00:00,True,KLUB,Final,False,False,5,Sport Club Internacional,6600,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,NISSAN Stadium,77,67128,start
+58579,2007-01-07T18:00:00+00:00,True,ES1,Matchday 17,,,17,Getafe CF,3709,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Coliseum,157,17000,start
+2283284,2007-01-10T20:30:00+00:00,True,CDR,Last 16 1st Leg,True,False,6,Deportivo Alavés,1108,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Mendizorroza,157,6027,start
+58588,2007-01-14T18:00:00+00:00,True,ES1,Matchday 18,,,18,RCD Espanyol Barcelona,714,FC Barcelona,131,3-1,none,none,RegularlyTerminated,,,,True,Olímpic Lluís Companys,157,38000,start
+2283271,2007-01-16T20:00:00+00:00,True,CDR,Last 16 2nd Leg,False,True,7,FC Barcelona,131,Deportivo Alavés,1108,3-2,none,none,RegularlyTerminated,1st,2283284,0-2 (Deportivo Alavés v FC Barcelona),True,Spotify Camp Nou,157,39723,start
+58597,2007-01-21T18:00:00+00:00,True,ES1,Matchday 19,,,19,FC Barcelona,131,Gimnàstic de Tarragona,5648,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,74343,bench
+58557,2007-01-24T20:00:00+00:00,True,ES1,Matchday 15,,,15,Real Betis Balompié,150,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,,,28000,start
+2283269,2007-01-31T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,True,False,8,FC Barcelona,131,Real Zaragoza,142,0-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,31015,start
+58620,2007-02-04T20:00:00+00:00,True,ES1,Matchday 21,,,21,CA Osasuna,331,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,El Sadar,157,18000,start
+58627,2007-02-11T18:00:00+00:00,True,ES1,Matchday 22,,,22,FC Barcelona,131,Racing Santander,630,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75631,start
+58644,2007-02-18T18:00:00+00:00,True,ES1,Matchday 23,,,23,Valencia CF,1049,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,Mestalla,157,50000,start
+66503,2007-02-21T20:45:00+00:00,True,CL,Last 16 1st Leg,True,False,7,FC Barcelona,131,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,95000,start
+2283265,2007-02-28T20:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,False,True,9,Real Zaragoza,142,FC Barcelona,131,1-2,none,none,RegularlyTerminated,1st,2283269,0-1 (FC Barcelona v Real Zaragoza),True,La Romareda,157,0,start
+58663,2007-03-03T21:00:00+00:00,True,ES1,Matchday 25,,,25,Sevilla FC,368,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,Ramón Sánchez-Pizjuán,157,45000,start
+67333,2007-03-06T20:45:00+00:00,True,CL,Last 16 2nd Leg,False,True,8,Liverpool FC,31,FC Barcelona,131,0-1,none,none,RegularlyTerminated,1st,66503,1-2 (FC Barcelona v Liverpool FC),True,Anfield,189,45362,start
+58667,2007-03-10T21:00:00+00:00,True,ES1,Matchday 26,,,26,FC Barcelona,131,Real Madrid,418,3-3,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,97823,start
+58705,2007-04-07T18:00:00+00:00,True,ES1,Matchday 29,,,29,Real Zaragoza,142,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,La Romareda,157,29000,start
+58708,2007-04-15T17:00:00+00:00,True,ES1,Matchday 30,,,30,FC Barcelona,131,RCD Mallorca,237,1-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,70441,start
+2283262,2007-04-18T19:00:00+00:00,True,CDR,Semi-Finals 1st Leg,True,False,10,FC Barcelona,131,Getafe CF,3709,5-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,53599,start
+78790,2007-08-26T17:00:00+00:00,True,ES1,Matchday 1,,,1,Racing Santander,630,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,El Sardinero,157,22251,bench
+78796,2007-09-02T16:00:00+00:00,True,ES1,Matchday 2,,,2,FC Barcelona,131,Athletic Bilbao,621,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,80000,start
+83331,2007-09-19T17:45:00+00:00,True,CL,Group E,False,False,1,FC Barcelona,131,Olympique Lyon,1041,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,80000,start
+78816,2007-09-22T20:00:00+00:00,True,ES1,Matchday 4,,,4,FC Barcelona,131,Sevilla FC,368,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,78000,start
+78825,2007-09-26T20:00:00+00:00,True,ES1,Matchday 5,,,5,FC Barcelona,131,Real Zaragoza,142,4-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,78000,start
+83337,2007-10-02T17:45:00+00:00,True,CL,Group E,False,False,2,VfB Stuttgart,79,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,MHPArena Stuttgart,40,51300,start
+78865,2007-10-28T18:00:00+00:00,True,ES1,Matchday 9,,,9,FC Barcelona,131,UD Almería,3302,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,79253,bench
+78882,2007-11-01T21:00:00+00:00,True,ES1,Matchday 10,,,10,Real Valladolid CF,366,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,José Zorrilla,157,26512,start
+78886,2007-11-04T18:00:00+00:00,True,ES1,Matchday 11,,,11,FC Barcelona,131,Real Betis Balompié,150,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,73704,bench
+86905,2007-11-13T20:00:00+00:00,True,CDR,4th round 1st leg,True,False,4,CD Alcoyano,11259,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,Gestaser El Collao,157,7500,start
+78906,2007-11-24T19:00:00+00:00,True,ES1,Matchday 13,,,13,FC Barcelona,131,Recreativo Huelva,2867,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,66385,bench
+83378,2007-11-27T19:45:00+00:00,True,CL,Group E,False,False,5,Olympique Lyon,1041,FC Barcelona,131,2-2,none,none,RegularlyTerminated,,,,True,Stade de Gerland,50,38113,bench
+78917,2007-12-01T21:00:00+00:00,True,ES1,Matchday 14,,,14,RCD Espanyol Barcelona,714,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Olímpic Lluís Companys,157,37286,start
+78927,2007-12-09T20:00:00+00:00,True,ES1,Matchday 15,,,15,FC Barcelona,131,Deportivo A Coruña,897,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,57759,start
+83401,2007-12-12T19:45:00+00:00,True,CL,Group E,False,False,6,FC Barcelona,131,VfB Stuttgart,79,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,52761,start
+78942,2007-12-15T21:00:00+00:00,True,ES1,Matchday 16,,,16,Valencia CF,1049,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,Mestalla,157,45000,start
+78947,2007-12-23T18:00:00+00:00,True,ES1,Matchday 17,,,17,FC Barcelona,131,Real Madrid,418,0-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,98248,start
+78957,2008-01-05T19:00:00+00:00,True,ES1,Matchday 18,,,18,RCD Mallorca,237,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Mallorca Son Moix,157,19000,start
+88423,2008-01-09T21:00:00+00:00,True,CDR,Last 16 1st Leg,True,False,6,Sevilla FC,368,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Ramón Sánchez-Pizjuán,157,45000,start
+78967,2008-01-12T19:00:00+00:00,True,ES1,Matchday 19,,,19,FC Barcelona,131,Real Murcia CF,171,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,61000,start
+88431,2008-01-15T20:00:00+00:00,True,CDR,Last 16 2nd Leg,False,True,7,FC Barcelona,131,Sevilla FC,368,0-0,none,none,RegularlyTerminated,1st,88423,1-1 (Sevilla FC v FC Barcelona),True,Spotify Camp Nou,157,98787,start
+78976,2008-01-20T20:00:00+00:00,True,ES1,Matchday 20,,,20,FC Barcelona,131,Racing Santander,630,1-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,76000,bench
+88484,2008-01-24T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,True,False,8,Villarreal CF,1050,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,La Cerámica,157,20000,start
+88488,2008-01-31T21:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,False,True,9,FC Barcelona,131,Villarreal CF,1050,1-0,none,none,RegularlyTerminated,1st,88484,0-0 (Villarreal CF v FC Barcelona),True,Spotify Camp Nou,157,64424,start
+78996,2008-02-03T18:00:00+00:00,True,ES1,Matchday 22,,,22,FC Barcelona,131,CA Osasuna,331,1-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,56221,start
+79012,2008-02-09T21:00:00+00:00,True,ES1,Matchday 23,,,23,Sevilla FC,368,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Ramón Sánchez-Pizjuán,157,45000,bench
+79023,2008-02-16T21:00:00+00:00,True,ES1,Matchday 24,,,24,Real Zaragoza,142,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,La Romareda,157,35000,start
+88392,2008-02-20T19:45:00+00:00,True,CL,Last 16 1st Leg,True,False,7,Celtic FC,371,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,,True,Celtic Park,190,60832,start
+90144,2008-04-01T17:45:00+00:00,True,CL,Quarter-Finals 1st Leg,True,False,9,FC Schalke 04,33,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Veltins-Arena,40,53951,bench
+79086,2008-04-06T19:00:00+00:00,True,ES1,Matchday 31,,,31,FC Barcelona,131,Getafe CF,3709,0-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,72000,bench
+90148,2008-04-09T17:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,False,True,10,FC Barcelona,131,FC Schalke 04,33,1-0,none,none,RegularlyTerminated,1st,90144,0-1 (FC Schalke 04 v FC Barcelona),True,Spotify Camp Nou,157,72113,bench
+79106,2008-04-19T18:00:00+00:00,True,ES1,Matchday 33,,,33,FC Barcelona,131,RCD Espanyol Barcelona,714,0-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,76000,bench
+90882,2008-04-23T17:45:00+00:00,True,CL,Semi-Finals 1st Leg,True,False,11,FC Barcelona,131,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,95549,start
+79115,2008-04-26T18:00:00+00:00,True,ES1,Matchday 34,,,34,Deportivo A Coruña,897,FC Barcelona,131,2-0,none,none,RegularlyTerminated,,,,True,Abanca Riazor,157,34600,start
+79132,2008-05-04T17:00:00+00:00,True,ES1,Matchday 35,,,35,FC Barcelona,131,Valencia CF,1049,6-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,54905,start
+79140,2008-05-07T20:00:00+00:00,True,ES1,Matchday 36,,,36,Real Madrid,418,FC Barcelona,131,4-1,none,none,RegularlyTerminated,,,,True,Santiago Bernabéu,157,79500,start
+923560,2008-08-13T19:45:00+00:00,True,CLQ,3rd round 1st leg,True,False,5,FC Barcelona,131,Wisla Kraków,422,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,56786,start
+920343,2008-08-31T17:00:00+00:00,True,ES1,Matchday 1,,,1,CD Numancia,2296,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,Los Pajaritos,157,9700,start
+923733,2008-09-16T18:45:00+00:00,True,CL,Group C,False,False,1,FC Barcelona,131,Sporting CP,336,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,58534,start
+920362,2008-09-21T19:00:00+00:00,True,ES1,Matchday 3,,,3,Sporting Gijón,2448,FC Barcelona,131,1-6,none,none,RegularlyTerminated,,,,True,El Molinón - Enrique Castro 'Quini',157,25885,start
+920372,2008-09-24T18:00:00+00:00,True,ES1,Matchday 4,,,4,FC Barcelona,131,Real Betis Balompié,150,3-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,55727,start
+923861,2008-10-01T18:45:00+00:00,True,CL,Group C,False,False,2,Shakhtar Donetsk,660,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,RSK Olimpiyskiy,177,25500,start
+920391,2008-10-04T20:00:00+00:00,True,ES1,Matchday 6,,,6,FC Barcelona,131,Atlético de Madrid,13,6-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75232,start
+920400,2008-10-19T17:00:00+00:00,True,ES1,Matchday 7,,,7,Athletic Bilbao,621,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,San Mamés,157,40000,start
+923876,2008-10-22T18:45:00+00:00,True,CL,Group C,False,False,3,FC Basel 1893,26,FC Barcelona,131,0-5,none,none,RegularlyTerminated,,,,True,St. Jakob-Park,148,38500,start
+920410,2008-10-25T20:00:00+00:00,True,ES1,Matchday 8,,,8,FC Barcelona,131,UD Almería,3302,5-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,63566,start
+920419,2008-11-01T20:00:00+00:00,True,ES1,Matchday 9,,,9,Málaga CF,1084,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,La Rosaleda,157,30000,start
+923884,2008-11-04T19:45:00+00:00,True,CL,Group C,False,False,4,FC Barcelona,131,FC Basel 1893,26,1-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,49479,start
+920429,2008-11-08T22:00:00+00:00,True,ES1,Matchday 10,,,10,FC Barcelona,131,Real Valladolid CF,366,6-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,58276,start
+920438,2008-11-16T20:00:00+00:00,True,ES1,Matchday 11,,,11,Recreativo Huelva,2867,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Nuevo Colombino,157,20000,start
+923908,2008-11-26T19:45:00+00:00,True,CL,Group C,False,False,5,Sporting CP,336,FC Barcelona,131,2-5,none,none,RegularlyTerminated,,,,True,Estádio José Alvalade,136,31775,start
+920457,2008-11-29T21:00:00+00:00,True,ES1,Matchday 13,,,13,Sevilla FC,368,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,Ramón Sánchez-Pizjuán,157,45000,start
+920467,2008-12-06T21:00:00+00:00,True,ES1,Matchday 14,,,14,FC Barcelona,131,Valencia CF,1049,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,82889,start
+920477,2008-12-13T21:00:00+00:00,True,ES1,Matchday 15,,,15,FC Barcelona,131,Real Madrid,418,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,96509,start
+920501,2009-01-03T19:00:00+00:00,True,ES1,Matchday 17,,,17,FC Barcelona,131,RCD Mallorca,237,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,60399,start
+931767,2009-01-14T21:00:00+00:00,True,CDR,Last 16 2nd Leg,False,True,7,FC Barcelona,131,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,1st,931759,1-3 (Atlético de Madrid v FC Barcelona),True,Spotify Camp Nou,157,46482,start
+934387,2009-01-21T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,True,False,8,RCD Espanyol Barcelona,714,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,Olímpic Lluís Companys,157,21915,start
+920543,2009-02-01T16:00:00+00:00,True,ES1,Matchday 21,,,21,Racing Santander,630,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,El Sardinero,157,22251,start
+935796,2009-02-05T20:30:00+00:00,True,CDR,Semi-Finals 1st Leg,True,False,10,FC Barcelona,131,RCD Mallorca,237,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,52932,start
+920571,2009-02-21T19:00:00+00:00,True,ES1,Matchday 24,,,24,FC Barcelona,131,RCD Espanyol Barcelona,714,1-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,76942,start
+933239,2009-02-24T19:45:00+00:00,True,CL,Last 16 1st Leg,True,False,7,Olympique Lyon,1041,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,Stade de Gerland,50,39258,start
+920581,2009-03-01T18:00:00+00:00,True,ES1,Matchday 25,,,25,Atlético de Madrid,13,FC Barcelona,131,4-3,none,none,RegularlyTerminated,,,,True,Vicente Calderón,157,54851,start
+935798,2009-03-04T21:00:00+00:00,True,CDR,Semi-Finals 2nd Leg,False,True,11,RCD Mallorca,237,FC Barcelona,131,1-1,none,none,RegularlyTerminated,1st,935796,2-0 (FC Barcelona v RCD Mallorca),True,Mallorca Son Moix,157,14000,bench
+920590,2009-03-07T19:00:00+00:00,True,ES1,Matchday 26,,,26,FC Barcelona,131,Athletic Bilbao,621,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75074,start
+933247,2009-03-11T19:45:00+00:00,True,CL,Last 16 2nd Leg,False,True,8,FC Barcelona,131,Olympique Lyon,1041,5-2,none,none,RegularlyTerminated,1st,933239,1-1 (Olympique Lyon v FC Barcelona),True,Spotify Camp Nou,157,86378,start
+920600,2009-03-15T20:00:00+00:00,True,ES1,Matchday 27,,,27,UD Almería,3302,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,UD Almería Stadium,157,9300,start
+920609,2009-03-22T18:00:00+00:00,True,ES1,Matchday 28,,,28,FC Barcelona,131,Málaga CF,1084,6-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75170,start
+920619,2009-04-04T18:00:00+00:00,True,ES1,Matchday 29,,,29,Real Valladolid CF,366,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,José Zorrilla,157,23600,start
+940383,2009-04-08T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,True,False,9,FC Barcelona,131,FC Bayern Munich,27,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,93219,start
+920628,2009-04-11T18:00:00+00:00,True,ES1,Matchday 30,,,30,FC Barcelona,131,Recreativo Huelva,2867,2-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,56831,start
+920638,2009-04-18T18:00:00+00:00,True,ES1,Matchday 31,,,31,Getafe CF,3709,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,Coliseum,157,16000,start
+920647,2009-04-22T20:00:00+00:00,True,ES1,Matchday 32,,,32,FC Barcelona,131,Sevilla FC,368,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,76386,start
+945359,2009-04-28T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,True,False,11,FC Barcelona,131,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,95231,start
+955817,2009-09-19T20:00:00+00:00,True,ES1,Matchday 3,,,3,FC Barcelona,131,Atlético de Madrid,13,5-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75928,bench
+955837,2009-09-22T20:00:00+00:00,True,ES1,Matchday 4,,,4,Racing Santander,630,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,El Sardinero,157,19034,bench
+955875,2009-10-03T18:00:00+00:00,True,ES1,Matchday 6,,,6,FC Barcelona,131,UD Almería,3302,1-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,74177,start
+971651,2009-10-20T18:45:00+00:00,True,CL,Group F,False,False,3,FC Barcelona,131,Rubin Kazan,2698,1-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,55930,start
+955892,2009-10-25T20:00:00+00:00,True,ES1,Matchday 8,,,8,FC Barcelona,131,Real Zaragoza,142,6-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75653,bench
+976416,2009-10-28T21:00:00+00:00,True,CDR,4th round 1st leg,True,False,4,Cultural Leonesa,4542,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Reino de León,157,12500,start
+955905,2009-10-31T19:00:00+00:00,True,ES1,Matchday 9,,,9,CA Osasuna,331,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,El Sadar,157,18891,bench
+976432,2009-11-10T21:00:00+00:00,True,CDR,4th round 2nd leg,False,True,5,FC Barcelona,131,Cultural Leonesa,4542,5-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,26322,start
+957325,2009-12-02T21:00:00+00:00,True,ES1,Matchday 15,,,15,Xerez CD,134,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Chapín,157,17584,start
+971654,2009-12-09T19:45:00+00:00,True,CL,Group F,False,False,6,Dynamo Kyiv,338,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,Valeriy Lobanovsky Stadion,177,16873,bench
+988498,2009-12-16T16:00:00+00:00,True,KLUB,Semi-Finals,False,False,3,CF Atlante,6709,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,Zayed Sports City Stadium,183,45000,start
+986473,2010-01-05T21:00:00+00:00,True,CDR,Last 16 1st Leg,True,False,6,FC Barcelona,131,Sevilla FC,368,1-2,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,48167,start
+957344,2010-01-10T20:00:00+00:00,True,ES1,Matchday 17,,,17,CD Tenerife,648,FC Barcelona,131,0-5,none,none,RegularlyTerminated,,,,True,Heliodoro Rodríguez López,157,22510,start
+957354,2010-01-16T21:00:00+00:00,True,ES1,Matchday 18,,,18,FC Barcelona,131,Sevilla FC,368,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,63274,bench
+957372,2010-01-30T19:00:00+00:00,True,ES1,Matchday 20,,,20,Sporting Gijón,2448,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,El Molinón - Enrique Castro 'Quini',157,24500,start
+957389,2010-02-06T19:00:00+00:00,True,ES1,Matchday 21,,,21,FC Barcelona,131,Getafe CF,3709,2-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,74859,bench
+957410,2010-02-20T19:00:00+00:00,True,ES1,Matchday 23,,,23,FC Barcelona,131,Racing Santander,630,4-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75935,start
+988801,2010-02-23T19:45:00+00:00,True,CL,Last 16 1st Leg,True,False,7,VfB Stuttgart,79,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,MHPArena Stuttgart,40,40000,start
+957454,2010-03-21T20:00:00+00:00,True,ES1,Matchday 27,,,27,Real Zaragoza,142,FC Barcelona,131,2-4,none,none,RegularlyTerminated,,,,True,La Romareda,157,30000,bench
+1003669,2010-04-06T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,False,True,10,FC Barcelona,131,Arsenal FC,11,4-1,none,none,RegularlyTerminated,1st,1003665,2-2 (Arsenal FC v FC Barcelona),True,Spotify Camp Nou,157,93330,start
+957612,2010-04-10T20:00:00+00:00,True,ES1,Matchday 31,,,31,Real Madrid,418,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,Santiago Bernabéu,157,80000,bench
+957627,2010-04-14T20:00:00+00:00,True,ES1,Matchday 32,,,32,FC Barcelona,131,Deportivo A Coruña,897,3-0,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,75897,start
+957653,2010-04-24T16:00:00+00:00,True,ES1,Matchday 34,,,34,FC Barcelona,131,Xerez CD,134,3-1,none,none,RegularlyTerminated,,,,True,Spotify Camp Nou,157,82456,start
+1041450,2010-08-09T01:00:00+00:00,True,MLS1,Matchday 20,,,20,Chicago Fire FC,432,Red Bull New York,623,0-0,none,none,RegularlyTerminated,,,,True,SeatGeek Stadium,184,21868,start
+1043608,2010-08-14T22:00:00+00:00,True,MLS1,Matchday 21,,,21,Red Bull New York,623,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,25000,start
+1043615,2010-08-21T17:00:00+00:00,True,MLS1,Matchday 22,,,22,Toronto FC,11141,Red Bull New York,623,1-4,none,none,RegularlyTerminated,,,,True,BMO Field,80,22108,start
+1043625,2010-08-28T23:30:00+00:00,True,MLS1,Matchday 23,,,23,Red Bull New York,623,San Jose Earthquakes,218,2-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,21859,start
+1050565,2010-09-11T20:00:00+00:00,True,MLS1,Matchday 25,,,25,Red Bull New York,623,Colorado Rapids,1247,3-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,19014,start
+1050587,2010-09-17T01:00:00+00:00,True,MLS1,Matchday 26,,,26,FC Dallas,8816,Red Bull New York,623,2-2,none,none,RegularlyTerminated,,,,True,Toyota Stadium,184,15105,start
+1054974,2010-09-25T03:00:00+00:00,True,MLS1,Matchday 27,,,27,Los Angeles Galaxy,1061,Red Bull New York,623,0-2,none,none,RegularlyTerminated,,,,True,Dignity Health Sports Park,184,27000,start
+1055725,2010-10-09T21:30:00+00:00,True,MLS1,Matchday 29,,,29,Red Bull New York,623,Real Salt Lake City,6643,0-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,20829,start
+1055735,2010-10-16T23:00:00+00:00,True,MLS1,Matchday 29,,,29,Philadelphia Union,25467,Red Bull New York,623,2-1,none,none,RegularlyTerminated,,,,True,Subaru Park,184,18578,start
+1055741,2010-10-22T00:30:00+00:00,True,MLS1,Matchday 30,,,30,Red Bull New York,623,New England Revolution,626,2-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,15866,start
+1060075,2010-10-31T03:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,True,False,1,San Jose Earthquakes,218,Red Bull New York,623,0-1,none,none,RegularlyTerminated,,,,True,Buck Shaw Stadium,184,10525,start
+1060077,2010-11-05T01:00:00+00:00,True,POUS,Quarter-Finals 2nd Leg,False,True,2,Red Bull New York,623,San Jose Earthquakes,218,1-3,none,none,RegularlyTerminated,1st,1060075,0-1 (San Jose Earthquakes v Red Bull New York),True,Sports Illustrated Stadium,184,22839,start
+1078675,2011-03-19T23:35:00+00:00,True,MLS1,Matchday 1,,,1,Red Bull New York,623,Seattle Sounders FC,9636,1-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,20982,start
+1078695,2011-04-02T23:35:00+00:00,True,MLS1,Matchday 3,,,3,Red Bull New York,623,Houston Dynamo FC,9168,1-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,13664,start
+1078701,2011-04-09T23:05:00+00:00,True,MLS1,Matchday 4,,,4,Philadelphia Union,25467,Red Bull New York,623,1-0,none,none,RegularlyTerminated,,,,True,Subaru Park,184,19027,start
+1078715,2011-04-16T23:35:00+00:00,True,MLS1,Matchday 5,,,5,Red Bull New York,623,San Jose Earthquakes,218,3-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,14308,start
+1097455,2011-04-22T00:05:00+00:00,True,MLS1,Matchday 6,,,6,D.C. United,2440,Red Bull New York,623,0-4,none,none,RegularlyTerminated,,,,True,Robert F. Kennedy Memorial Stadium,184,18052,start
+1078730,2011-04-30T23:35:00+00:00,True,MLS1,Matchday 7,,,7,Red Bull New York,623,Sporting Kansas City,4284,1-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,20636,start
+1090203,2011-05-08T03:05:00+00:00,True,MLS1,Matchday 8,,,8,Los Angeles Galaxy,1061,Red Bull New York,623,1-1,none,none,RegularlyTerminated,,,,True,Dignity Health Sports Park,184,27000,start
+1090215,2011-05-15T23:35:00+00:00,True,MLS1,Matchday 9,,,9,Red Bull New York,623,CD Chivas USA (2004 - 2014),6642,2-3,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,16365,start
+1090217,2011-05-22T00:35:00+00:00,True,MLS1,Matchday 10,,,10,Houston Dynamo FC,9168,Red Bull New York,623,2-2,none,none,RegularlyTerminated,,,,True,Robertson Stadium,0,25314,start
+1128021,2011-07-23T23:30:00+00:00,True,MLS1,Matchday 19,,,19,Red Bull New York,623,FC Dallas,8816,2-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,17276,start
+1134122,2011-08-07T01:00:00+00:00,True,MLS1,Matchday 21,,,21,Real Salt Lake City,6643,Red Bull New York,623,3-0,none,none,RegularlyTerminated,,,,True,America First Field,184,19081,start
+1136137,2011-08-13T23:30:00+00:00,True,MLS1,Matchday 22,,,22,Red Bull New York,623,Chicago Fire FC,432,2-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,25177,start
+1136146,2011-08-20T23:30:00+00:00,True,MLS1,Matchday 23,,,23,New England Revolution,626,Red Bull New York,623,2-2,none,none,RegularlyTerminated,,,,True,Gillette Stadium,184,18882,start
+1143374,2011-09-10T23:30:00+00:00,True,MLS1,Matchday 25,,,25,Red Bull New York,623,Vancouver Whitecaps FC,6321,1-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,19684,start
+1150313,2011-09-22T00:00:00+00:00,True,MLS1,Matchday 27,,,27,Red Bull New York,623,Real Salt Lake City,6643,1-3,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,14266,start
+1150328,2011-10-01T23:30:00+00:00,True,MLS1,Matchday 28,,,28,Toronto FC,11141,Red Bull New York,623,1-1,none,none,RegularlyTerminated,,,,True,BMO Field,80,20132,start
+1136163,2011-10-05T00:00:00+00:00,True,MLS1,Matchday 24,,,24,Red Bull New York,623,Los Angeles Galaxy,1061,2-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,25186,start
+1152695,2011-10-15T20:00:00+00:00,True,MLS1,Matchday 29,,,29,Sporting Kansas City,4284,Red Bull New York,623,2-0,none,none,RegularlyTerminated,,,,True,Sporting Park,184,19921,start
+1157783,2011-10-21T00:00:00+00:00,True,MLS1,Matchday 30,,,30,Red Bull New York,623,Philadelphia Union,25467,1-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,25044,start
+1159537,2011-10-27T01:00:00+00:00,True,POUS,Qualifying Round,False,False,1,FC Dallas,8816,Red Bull New York,623,0-2,none,none,RegularlyTerminated,,,,True,Toyota Stadium,184,10017,start
+1160252,2011-10-30T19:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,True,False,2,Red Bull New York,623,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,22663,start
+1188239,2012-03-25T20:00:00+00:00,True,MLS1,Matchday 3,,,3,Red Bull New York,623,Colorado Rapids,1247,4-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,21024,start
+1188243,2012-03-31T20:00:00+00:00,True,MLS1,Matchday 4,,,4,Red Bull New York,623,CF Montréal,4078,5-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,13415,start
+1188253,2012-04-07T19:00:00+00:00,True,MLS1,Matchday 5,,,5,Columbus Crew,813,Red Bull New York,623,1-4,none,none,RegularlyTerminated,,,,True,Historic Crew Stadium,184,11516,start
+1188263,2012-04-14T23:00:00+00:00,True,MLS1,Matchday 6,,,6,Red Bull New York,623,San Jose Earthquakes,218,2-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,17114,start
+2208060,2012-05-13T16:30:00+00:00,True,MLS1,Matchday 10,,,10,Philadelphia Union,25467,Red Bull New York,623,2-3,none,none,RegularlyTerminated,,,,True,Subaru Park,184,18193,start
+2210892,2012-05-23T23:00:00+00:00,True,MLS1,Matchday 12,,,12,Red Bull New York,623,CD Chivas USA (2004 - 2014),6642,1-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,13919,start
+2214195,2012-06-24T23:00:00+00:00,True,MLS1,Matchday 15,,,15,Red Bull New York,623,D.C. United,2440,3-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,25187,start
+2219402,2012-07-15T20:00:00+00:00,True,MLS1,Matchday 19,,,19,Red Bull New York,623,Seattle Sounders FC,9636,2-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,19414,start
+2247824,2012-08-11T00:00:00+00:00,True,MLS1,Matchday 24,,,24,Red Bull New York,623,Houston Dynamo FC,9168,2-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,15730,bench
+2256721,2012-09-15T23:00:00+00:00,True,MLS1,Matchday 29,,,29,Red Bull New York,623,Columbus Crew,813,3-1,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,17134,start
+2256726,2012-09-19T23:00:00+00:00,True,MLS1,Matchday 30,,,30,Red Bull New York,623,Sporting Kansas City,4284,0-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,10286,start
+2256731,2012-09-22T23:30:00+00:00,True,MLS1,Matchday 30,,,30,New England Revolution,626,Red Bull New York,623,1-1,none,none,RegularlyTerminated,,,,True,Gillette Stadium,184,24364,start
+2256806,2012-10-06T19:30:00+00:00,True,MLS1,Matchday 32,,,32,Red Bull New York,623,Chicago Fire FC,432,0-2,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,21157,bench
+2256816,2012-10-20T23:00:00+00:00,True,MLS1,Matchday 33,,,33,Red Bull New York,623,Sporting Kansas City,4284,0-0,none,none,RegularlyTerminated,,,,True,Sports Illustrated Stadium,184,25219,start
+2256825,2012-10-27T17:30:00+00:00,True,MLS1,Matchday 34,,,34,Philadelphia Union,25467,Red Bull New York,623,0-3,none,none,RegularlyTerminated,,,,True,Subaru Park,184,18533,start
+2270911,2012-11-04T00:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,True,False,2,D.C. United,2440,Red Bull New York,623,1-1,none,none,RegularlyTerminated,,,,True,Robert F. Kennedy Memorial Stadium,184,17556,start
+2270909,2012-11-09T00:30:00+00:00,True,POUS,Quarter-Finals 2nd Leg,False,True,3,Red Bull New York,623,D.C. United,2440,0-1,none,none,RegularlyTerminated,1st,2270911,1-1 (D.C. United v Red Bull New York),True,Sports Illustrated Stadium,184,14035,start
+2284061,2013-01-06T02:06:00+00:00,True,MEX1,Matchday 1,,,1,Club León FC,4941,Querétaro FC,4961,2-2,none,none,RegularlyTerminated,,,,True,Nou Camp,110,27000,start
+2284069,2013-01-13T01:00:00+00:00,True,MEX1,Matchday 2,,,2,Club Tijuana,13353,Club León FC,4941,1-0,none,none,RegularlyTerminated,,,,True,Estadio Caliente,110,22000,start
+2284076,2013-01-19T02:36:00+00:00,True,MEX1,Matchday 3,,,3,Club León FC,4941,Deportivo Toluca,1804,1-2,none,none,RegularlyTerminated,,,,True,Nou Camp,110,24985,start
+2288126,2013-01-23T01:45:00+00:00,True,CLI,Qualifying Round 1st leg,True,False,1,Club León FC,4941,Club Deportes Iquique,18076,1-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+2284097,2013-02-03T02:06:00+00:00,True,MEX1,Matchday 5,,,5,Club León FC,4941,CD Cruz Azul,3711,2-2,none,none,RegularlyTerminated,,,,True,Nou Camp,110,27000,bench
+2284102,2013-02-09T01:30:00+00:00,True,MEX1,Matchday 6,,,6,Club Atlético Morelia,5623,Club León FC,4941,1-0,none,none,RegularlyTerminated,,,,True,Estadio Generalísimo José María Morelos y Pavón,110,16000,start
+2284115,2013-02-17T02:06:00+00:00,True,MEX1,Matchday 7,,,7,Club León FC,4941,San Luis FC,11693,2-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,27000,start
+2284142,2013-03-10T01:00:00+00:00,True,MEX1,Matchday 10,,,10,CF Monterrey,2407,Club León FC,4941,2-1,none,none,RegularlyTerminated,,,,True,Estadio Tecnológico,110,33000,start
+2284154,2013-03-17T18:00:00+00:00,True,MEX1,Matchday 11,,,11,UNAM Pumas,7633,Club León FC,4941,0-0,none,none,RegularlyTerminated,,,,True,Estadio Olímpico Universitario,110,24000,start
+2284160,2013-03-31T02:06:00+00:00,True,MEX1,Matchday 12,,,12,Club León FC,4941,CF Pachuca,4035,0-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,23000,start
+2284178,2013-04-14T01:00:00+00:00,True,MEX1,Matchday 14,,,14,Club León FC,4941,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,27000,start
+2284183,2013-04-20T00:30:00+00:00,True,MEX1,Matchday 15,,,15,Jaguares FC,4774,Club León FC,4941,2-2,none,none,RegularlyTerminated,,,,True,Estadio Víctor Manuel Reyna,110,0,start
+2284196,2013-04-28T01:06:00+00:00,True,MEX1,Matchday 16,,,16,Club León FC,4941,CF Atlante,6709,1-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+2284207,2013-05-05T02:00:00+00:00,True,MEX1,Matchday 17,,,17,Atlas Guadalajara,8590,Club León FC,4941,0-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,0,start
+2348076,2013-07-21T01:05:00+00:00,True,MEXA,Matchday 1,,,1,Club León FC,4941,CF Atlante,6709,1-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,25000,start
+2331872,2013-07-28T02:00:00+00:00,True,MEXA,Matchday 2,,,2,Atlas Guadalajara,8590,Club León FC,4941,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,22656,start
+2331875,2013-08-01T02:00:00+00:00,True,MEXA,Matchday 3,,,3,Club León FC,4941,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,24387,start
+2331888,2013-08-04T00:00:00+00:00,True,MEXA,Matchday 4,,,4,CF Pachuca,4035,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,,True,Estadio Hidalgo,110,24000,start
+2331886,2013-08-11T01:06:00+00:00,True,MEXA,Matchday 5,,,5,Club León FC,4941,Club Atlético Morelia,5623,0-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,23000,start
+2331897,2013-08-18T17:00:00+00:00,True,MEXA,Matchday 6,,,6,UNAM Pumas,7633,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,,True,Estadio Olímpico Universitario,110,20000,start
+2331908,2013-08-25T01:06:00+00:00,True,MEXA,Matchday 7,,,7,Club León FC,4941,CF Monterrey,2407,3-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,30000,start
+2331921,2013-08-31T02:30:00+00:00,True,MEXA,Matchday 8,,,8,Santos Laguna,1403,Club León FC,4941,0-2,none,none,RegularlyTerminated,,,,True,Estadio Territorio Santos Modelo Corona,110,21736,start
+2331914,2013-09-08T01:05:00+00:00,True,MEXA,Matchday 9,,,9,Club León FC,4941,Jaguares FC,4774,0-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,22227,start
+2331929,2013-09-14T22:00:00+00:00,True,MEXA,Matchday 10,,,10,Tiburones Rojos de Veracruz,5138,Club León FC,4941,0-1,none,none,RegularlyTerminated,,,,True,Estadio Luis Pirata Fuente,110,10000,start
+2331822,2013-09-22T01:06:00+00:00,True,MEXA,Matchday 11,,,11,Club León FC,4941,Deportivo Guadalajara,6711,2-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,23099,start
+2331814,2013-09-28T22:00:00+00:00,True,MEXA,Matchday 12,,,12,CD Cruz Azul,3711,Club León FC,4941,1-0,none,none,RegularlyTerminated,,,,True,Estadio Ciudad de los Deportes,110,13900,start
+2331839,2013-10-06T01:06:00+00:00,True,MEXA,Matchday 13,,,13,Club León FC,4941,Puebla FC,5662,3-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,21521,start
+2331940,2013-11-03T01:00:00+00:00,True,MEXA,Matchday 16,,,16,Tigres UANL,7055,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,,True,Estadio Universitario,110,41453,start
+2381462,2013-11-24T01:00:00+00:00,True,POMX,Quarter-Finals 1st Leg,True,False,1,Club Atlético Morelia,5623,Club León FC,4941,3-3,none,none,RegularlyTerminated,,,,True,Estadio Generalísimo José María Morelos y Pavón,110,0,bench
+2381466,2013-12-01T02:05:00+00:00,True,POMX,Quarter-Finals 2nd Leg,False,True,2,Club León FC,4941,Club Atlético Morelia,5623,4-0,none,none,RegularlyTerminated,1st,2381462,3-3 (Club Atlético Morelia v Club León FC),True,Nou Camp,110,0,start
+2385017,2013-12-06T03:00:00+00:00,True,POMX,Semi-Finals 1st Leg,True,False,3,Club León FC,4941,Santos Laguna,1403,3-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+2385019,2013-12-09T02:00:00+00:00,True,POMX,Semi-Finals 2nd Leg,False,True,4,Santos Laguna,1403,Club León FC,4941,2-2,none,none,RegularlyTerminated,1st,2385017,3-1 (Club León FC v Santos Laguna),True,Estadio Territorio Santos Modelo Corona,110,0,start
+2385021,2013-12-13T02:00:00+00:00,True,POMX,Final 1st Leg,True,False,5,Club León FC,4941,CF América,3631,2-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+2385022,2013-12-16T00:00:00+00:00,True,POMX,Final 2nd Leg,False,True,6,CF América,3631,Club León FC,4941,1-3,none,none,RegularlyTerminated,1st,2385021,2-0 (Club León FC v CF América),True,Estadio Azteca,110,0,start
+2387337,2014-01-05T23:01:00+00:00,True,MEX1,Matchday 1,,,1,CF Atlante,6709,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,,True,Estadio Olímpico Andrés Quintana Roo,110,11540,start
+2389335,2014-01-12T02:06:00+00:00,True,MEX1,Matchday 2,,,2,Club León FC,4941,Atlas Guadalajara,8590,3-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,22201,start
+2389425,2014-01-18T23:01:00+00:00,True,MEX1,Matchday 3,,,3,CF América,3631,Club León FC,4941,1-0,none,none,RegularlyTerminated,,,,True,Estadio Azteca,110,42000,start
+2389435,2014-01-26T02:05:00+00:00,True,MEX1,Matchday 4,,,4,Club León FC,4941,CF Pachuca,4035,1-3,none,none,RegularlyTerminated,,,,True,Nou Camp,110,20000,start
+2411632,2014-02-13T00:00:00+00:00,True,CLI,Group 7,False,False,3,Club León FC,4941,CR Flamengo,614,2-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,33000,start
+2411634,2014-02-20T00:45:00+00:00,True,CLI,Group 7,False,False,4,Bolívar La Paz,6878,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,,True,Estadio Hernando Siles,23,0,start
+2389593,2014-02-23T02:05:00+00:00,True,MEX1,Matchday 8,,,8,Club León FC,4941,Santos Laguna,1403,4-2,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,bench
+2389602,2014-03-02T03:00:00+00:00,True,MEX1,Matchday 9,,,9,Jaguares FC,4774,Club León FC,4941,0-3,none,none,RegularlyTerminated,,,,True,Estadio Víctor Manuel Reyna,110,0,start
+2411637,2014-03-12T02:30:00+00:00,True,CLI,Group 7,False,False,5,CS Emelec,4561,Club León FC,4941,2-1,none,none,RegularlyTerminated,,,,True,Estadio George Capwell,44,10000,start
+2411635,2014-03-20T01:00:00+00:00,True,CLI,Group 7,False,False,6,Club León FC,4941,CS Emelec,4561,3-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,34000,start
+2410492,2014-03-23T02:05:00+00:00,True,MEX1,Matchday 12,,,12,Club León FC,4941,CD Cruz Azul,3711,0-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+2411641,2014-03-27T03:15:00+00:00,True,CLI,Group 7,False,False,7,Club León FC,4941,Bolívar La Paz,6878,0-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+2411643,2014-04-09T22:45:00+00:00,True,CLI,Group 7,False,False,8,CR Flamengo,614,Club León FC,4941,2-3,none,none,RegularlyTerminated,,,,True,Estádio Jornalista Mário Filho ,26,53230,start
+2410526,2014-04-20T01:05:00+00:00,True,MEX1,Matchday 16,,,16,Club León FC,4941,Tigres UANL,7055,3-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,0,start
+2452933,2014-04-23T00:15:00+00:00,True,CLI,Last 16 2nd Leg,False,True,10,Bolívar La Paz,6878,Club León FC,4941,1-1,none,none,RegularlyTerminated,1st,2452925,2-2 (Club León FC v Bolívar La Paz),True,Estadio Hernando Siles,23,0,start
+2410531,2014-04-26T02:30:00+00:00,True,MEX1,Matchday 17,,,17,Club Tijuana,13353,Club León FC,4941,1-2,none,none,RegularlyTerminated,,,,True,Estadio Caliente,110,24133,start
+2456439,2014-05-01T03:00:00+00:00,True,POME,Quarter-Finals 1st Leg,True,False,1,Club León FC,4941,CD Cruz Azul,3711,1-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,35000,start
+2456442,2014-05-04T00:00:00+00:00,True,POME,Quarter-Finals 2nd Leg,False,True,2,CD Cruz Azul,3711,Club León FC,4941,2-2,none,none,RegularlyTerminated,1st,2456439,1-1 (Club León FC v CD Cruz Azul),True,Estadio Ciudad de los Deportes,110,0,start
+2457262,2014-05-09T01:05:00+00:00,True,POME,Semi-Finals 1st Leg,True,False,3,Club León FC,4941,Deportivo Toluca,1804,1-0,none,none,RegularlyTerminated,,,,True,Nou Camp,110,33800,start
+2457264,2014-05-11T17:00:00+00:00,True,POME,Semi-Finals 2nd Leg,False,True,4,Deportivo Toluca,1804,Club León FC,4941,0-1,none,none,RegularlyTerminated,1st,2457262,1-0 (Club León FC v Deportivo Toluca),True,Estadio Nemesio Díez Riega,110,20184,start
+2457744,2014-05-16T01:05:00+00:00,True,POME,Final 1st Leg,True,False,5,Club León FC,4941,CF Pachuca,4035,2-3,none,none,RegularlyTerminated,,,,True,Nou Camp,110,35000,start
+2458247,2014-05-19T01:00:00+00:00,True,POME,Final 2nd Leg,False,True,6,CF Pachuca,4035,Club León FC,4941,0-2,n.V.,after_extra_time,RegularlyTerminated,1st,2457744,2-3 (Club León FC v CF Pachuca),True,Estadio Hidalgo,110,30000,start
+2467948,2014-07-20T01:06:00+00:00,True,MEXA,Matchday 1,,,1,Club León FC,4941,CF América,3631,1-2,none,none,RegularlyTerminated,,,,True,Nou Camp,110,32800,start
+2477191,2014-07-27T00:00:00+00:00,True,MEXA,Matchday 2,,,2,Tigres UANL,7055,Club León FC,4941,4-2,none,none,RegularlyTerminated,,,,True,Estadio Universitario,110,0,start
+2486241,2014-08-24T18:30:00+00:00,True,CIT,Third Round,False,False,3,Hellas Verona,276,US Cremonese,2239,3-0,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,11209,start
+2478588,2014-08-31T16:00:00+00:00,True,IT1,Matchday 1,,,1,Atalanta BC,800,Hellas Verona,276,0-0,none,none,RegularlyTerminated,,,,True,New Balance Arena - Bergamo,75,14295,start
+2478601,2014-09-15T18:45:00+00:00,True,IT1,Matchday 2,,,2,Hellas Verona,276,Palermo FC,458,2-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,18304,start
+2478616,2014-09-21T18:45:00+00:00,True,IT1,Matchday 3,,,3,Torino FC,416,Hellas Verona,276,0-1,none,none,RegularlyTerminated,,,,True,Olimpico Grande Torino,75,13405,start
+2478621,2014-09-24T18:45:00+00:00,True,IT1,Matchday 4,,,4,Hellas Verona,276,Genoa CFC,252,2-2,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,16780,start
+2478640,2014-10-04T16:00:00+00:00,True,IT1,Matchday 6,,,6,Hellas Verona,276,Cagliari Calcio,1390,1-0,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,17813,start
+2478652,2014-10-19T13:00:00+00:00,True,IT1,Matchday 7,,,7,Hellas Verona,276,AC Milan,5,1-3,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,27155,start
+2478672,2014-10-30T19:45:00+00:00,True,IT1,Matchday 9,,,9,Hellas Verona,276,SS Lazio,398,1-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,17760,start
+2478678,2014-11-03T18:00:00+00:00,True,IT1,Matchday 10,,,10,Cesena FC,1429,Hellas Verona,276,1-1,none,none,RegularlyTerminated,,,,True,Orogel Stadium - Dino Manuzzi,75,15375,start
+2478692,2014-11-09T19:45:00+00:00,True,IT1,Matchday 11,,,11,Inter Milan,46,Hellas Verona,276,2-2,none,none,RegularlyTerminated,,,,True,Giuseppe Meazza,75,27314,start
+2478701,2014-11-23T14:00:00+00:00,True,IT1,Matchday 12,,,12,Hellas Verona,276,ACF Fiorentina,430,1-2,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,21553,start
+2478717,2014-11-29T17:00:00+00:00,True,IT1,Matchday 13,,,13,US Sassuolo,6574,Hellas Verona,276,2-1,none,none,RegularlyTerminated,,,,True,Mapei Stadium - Città del Tricolore,75,12234,start
+2489322,2014-12-02T20:00:00+00:00,True,CIT,Fourth Round,False,False,4,Hellas Verona,276,AC Perugia Calcio,839,1-0,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,0,start
+2478722,2014-12-08T20:00:00+00:00,True,IT1,Matchday 14,,,14,Hellas Verona,276,UC Sampdoria,1038,1-3,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,18390,start
+2478741,2014-12-21T11:30:00+00:00,True,IT1,Matchday 16,,,16,Hellas Verona,276,Chievo Verona,862,0-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,22927,start
+2478761,2015-01-11T14:00:00+00:00,True,IT1,Matchday 18,,,18,Hellas Verona,276,Parma Calcio 1913,130,3-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,15915,start
+2515986,2015-01-15T20:00:00+00:00,True,CIT,Round of 16,False,False,5,Juventus FC,506,Hellas Verona,276,6-1,none,none,RegularlyTerminated,,,,True,Allianz Stadium,75,40000,start
+2478772,2015-01-18T19:45:00+00:00,True,IT1,Matchday 19,,,19,Juventus FC,506,Hellas Verona,276,4-0,none,none,RegularlyTerminated,,,,True,Allianz Stadium,75,36243,start
+2478778,2015-01-25T14:00:00+00:00,True,IT1,Matchday 20,,,20,Hellas Verona,276,Atalanta BC,800,1-0,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,16857,start
+2478791,2015-02-01T14:00:00+00:00,True,IT1,Matchday 21,,,21,Palermo FC,458,Hellas Verona,276,2-1,none,none,RegularlyTerminated,,,,True,"Comunale Renzo Barbera ""La Favorita""",75,14058,start
+2478806,2015-02-07T17:00:00+00:00,True,IT1,Matchday 22,,,22,Hellas Verona,276,Torino FC,416,1-3,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,17038,start
+2478824,2015-02-22T14:00:00+00:00,True,IT1,Matchday 24,,,24,Hellas Verona,276,AS Roma,12,1-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,17953,start
+2478830,2015-03-01T11:45:00+00:00,True,IT1,Matchday 25,,,25,Cagliari Calcio,1390,Hellas Verona,276,1-2,none,none,RegularlyTerminated,,,,True,Sant'Elia,75,14000,start
+2478891,2015-04-20T18:45:00+00:00,True,IT1,Matchday 31,,,31,ACF Fiorentina,430,Hellas Verona,276,0-1,none,none,RegularlyTerminated,,,,True,Artemio Franchi,75,27094,start
+2478907,2015-04-26T13:00:00+00:00,True,IT1,Matchday 32,,,32,Hellas Verona,276,US Sassuolo,6574,3-2,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,18375,start
+2478927,2015-05-03T13:00:00+00:00,True,IT1,Matchday 34,,,34,Hellas Verona,276,Udinese Calcio,410,0-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,17418,start
+2478940,2015-05-17T13:00:00+00:00,True,IT1,Matchday 36,,,36,Hellas Verona,276,FC Empoli,749,2-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,18588,start
+2478951,2015-05-24T13:00:00+00:00,True,IT1,Matchday 37,,,37,Parma Calcio 1913,130,Hellas Verona,276,2-2,none,none,RegularlyTerminated,,,,True,Ennio Tardini,75,11889,start
+2478962,2015-05-30T16:00:00+00:00,True,IT1,Matchday 38,,,38,Hellas Verona,276,Juventus FC,506,2-2,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,23149,start
+2611212,2015-08-15T18:30:00+00:00,True,CIT,Third Round,False,False,3,Hellas Verona,276,Calcio Foggia 1920,704,3-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,6958,start
+2603977,2015-08-22T16:00:00+00:00,True,IT1,Matchday 1,,,1,Hellas Verona,276,AS Roma,12,1-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,22255,start
+2603988,2015-08-30T18:45:00+00:00,True,IT1,Matchday 2,,,2,Genoa CFC,252,Hellas Verona,276,2-0,none,none,RegularlyTerminated,,,,True,Luigi Ferraris,75,19462,start
+2603997,2015-09-13T10:30:00+00:00,True,IT1,Matchday 3,,,3,Hellas Verona,276,Torino FC,416,2-2,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,17868,start
+2604004,2015-09-20T13:00:00+00:00,True,IT1,Matchday 4,,,4,Atalanta BC,800,Hellas Verona,276,1-1,none,none,RegularlyTerminated,,,,True,New Balance Arena - Bergamo,75,14323,start
+2604048,2015-10-18T13:00:00+00:00,True,IT1,Matchday 8,,,8,Hellas Verona,276,Udinese Calcio,410,1-1,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,17523,start
+2604062,2015-10-25T11:30:00+00:00,True,IT1,Matchday 9,,,9,UC Sampdoria,1038,Hellas Verona,276,4-1,none,none,RegularlyTerminated,,,,True,Luigi Ferraris,75,21082,start
+2604067,2015-10-28T19:45:00+00:00,True,IT1,Matchday 10,,,10,Hellas Verona,276,ACF Fiorentina,430,0-2,none,none,RegularlyTerminated,,,,True,Marcantonio Bentegodi,75,18222,start
+2604075,2015-11-01T14:00:00+00:00,True,IT1,Matchday 11,,,11,AC Carpi,4102,Hellas Verona,276,0-0,none,none,RegularlyTerminated,,,,True,Alberto Braglia,75,7093,start
+2604129,2015-12-13T14:00:00+00:00,True,IT1,Matchday 16,,,16,AC Milan,5,Hellas Verona,276,1-1,none,none,RegularlyTerminated,,,,True,Giuseppe Meazza,75,27497,start
+2646742,2016-01-09T00:30:00+00:00,True,MEX1,Matchday 1,,,1,Querétaro FC,4961,Atlas Guadalajara,8590,1-3,none,none,RegularlyTerminated,,,,True,Estadio La Corregidora,110,30573,start
+2650009,2016-01-17T02:30:00+00:00,True,MEX1,Matchday 2,,,2,Atlas Guadalajara,8590,CF América,3631,0-3,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,51032,start
+2653740,2016-02-07T01:00:00+00:00,True,MEX1,Matchday 5,,,5,Puebla FC,5662,Atlas Guadalajara,8590,4-1,none,none,RegularlyTerminated,,,,True,Estadio Cuauhtémoc,110,42554,start
+2653749,2016-02-13T02:30:00+00:00,True,MEX1,Matchday 6,,,6,Deportivo Toluca,1804,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,,True,Estadio Nemesio Díez Riega,110,15700,start
+2653756,2016-02-21T02:30:00+00:00,True,MEX1,Matchday 7,,,7,Atlas Guadalajara,8590,CF Pachuca,4035,1-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,29918,start
+2653766,2016-02-28T03:00:00+00:00,True,MEX1,Matchday 8,,,8,Dorados de Sinaloa,10091,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,,True,Estadio Dorados,110,16333,start
+2653774,2016-03-06T02:30:00+00:00,True,MEX1,Matchday 9,,,9,Atlas Guadalajara,8590,Santos Laguna,1403,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,27827,start
+2653778,2016-03-12T03:30:00+00:00,True,MEX1,Matchday 10,,,10,Tiburones Rojos de Veracruz,5138,Atlas Guadalajara,8590,3-2,none,none,RegularlyTerminated,,,,True,Estadio Luis Pirata Fuente,110,17157,start
+2670288,2016-03-20T02:30:00+00:00,True,MEX1,Matchday 11,,,11,Atlas Guadalajara,8590,CD Cruz Azul,3711,0-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,45845,start
+2670296,2016-04-03T01:00:00+00:00,True,MEX1,Matchday 12,,,12,Tigres UANL,7055,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,,True,Estadio Universitario,110,41230,start
+2675326,2016-04-10T01:30:00+00:00,True,MEX1,Matchday 13,,,13,Atlas Guadalajara,8590,Club Atlético Morelia,5623,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,25225,start
+2675338,2016-04-17T22:00:00+00:00,True,MEX1,Matchday 14,,,14,Deportivo Guadalajara,6711,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,,True,Estadio Akron,110,39979,start
+2675364,2016-05-01T02:00:00+00:00,True,MEX1,Matchday 16,,,16,Jaguares FC,4774,Atlas Guadalajara,8590,0-3,none,none,RegularlyTerminated,,,,True,Estadio Víctor Manuel Reyna,110,8716,start
+2675372,2016-05-08T01:30:00+00:00,True,MEX1,Matchday 17,,,17,Atlas Guadalajara,8590,Club Tijuana,13353,0-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,27061,start
+2698745,2016-07-17T00:00:00+00:00,True,MEXA,Matchday 1,,,1,Atlas Guadalajara,8590,Deportivo Toluca,1804,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,34729,start
+2698755,2016-07-24T00:00:00+00:00,True,MEXA,Matchday 2,,,2,Tigres UANL,7055,Atlas Guadalajara,8590,0-0,none,none,RegularlyTerminated,,,,True,Estadio Universitario,110,41203,start
+2698764,2016-07-31T00:00:00+00:00,True,MEXA,Matchday 3,,,3,Atlas Guadalajara,8590,Tiburones Rojos de Veracruz,5138,1-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,34962,start
+2728202,2016-08-07T00:00:00+00:00,True,MEXA,Matchday 4,,,4,Club Atlético Morelia,5623,Atlas Guadalajara,8590,3-2,none,none,RegularlyTerminated,,,,True,Estadio Generalísimo José María Morelos y Pavón,110,25353,start
+2728210,2016-08-14T00:00:00+00:00,True,MEXA,Matchday 5,,,5,Atlas Guadalajara,8590,Puebla FC,5662,3-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,42686,start
+2728227,2016-08-21T02:05:00+00:00,True,MEXA,Matchday 6,,,6,Deportivo Guadalajara,6711,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,,True,Estadio Akron,110,35294,start
+2728233,2016-08-28T00:00:00+00:00,True,MEXA,Matchday 7,,,7,Atlas Guadalajara,8590,CD Cruz Azul,3711,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,40295,start
+2728237,2016-09-11T00:06:00+00:00,True,MEXA,Matchday 8,,,8,Club León FC,4941,Atlas Guadalajara,8590,4-1,none,none,RegularlyTerminated,,,,True,Nou Camp,110,24742,start
+2728249,2016-09-18T00:00:00+00:00,True,MEXA,Matchday 9,,,9,Atlas Guadalajara,8590,Club Necaxa,1146,0-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,30457,start
+2728261,2016-09-22T02:00:00+00:00,True,MEXA,Matchday 10,,,10,UNAM Pumas,7633,Atlas Guadalajara,8590,2-0,none,none,RegularlyTerminated,,,,True,Estadio Olímpico Universitario,110,15000,start
+2728271,2016-09-25T00:00:00+00:00,True,MEXA,Matchday 11,,,11,Atlas Guadalajara,8590,CF Monterrey,2407,3-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,25031,start
+2728267,2016-10-01T02:00:00+00:00,True,MEXA,Matchday 12,,,12,Club Tijuana,13353,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,,True,Estadio Caliente,110,27033,start
+2728284,2016-10-16T00:00:00+00:00,True,MEXA,Matchday 13,,,13,Atlas Guadalajara,8590,Querétaro FC,4961,2-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,24127,start
+2728292,2016-10-23T23:00:00+00:00,True,MEXA,Matchday 14,,,14,Santos Laguna,1403,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,,True,Estadio Territorio Santos Modelo Corona,110,19472,start
+2728311,2016-11-06T01:00:00+00:00,True,MEXA,Matchday 16,,,16,Atlas Guadalajara,8590,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,40760,start
+2728319,2016-11-19T23:00:00+00:00,True,MEXA,Matchday 17,,,17,Jaguares FC,4774,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,,True,Estadio Víctor Manuel Reyna,110,16564,start
+2813950,2017-01-08T18:00:00+00:00,True,MEX1,Matchday 1,,,1,Deportivo Toluca,1804,Atlas Guadalajara,8590,4-1,none,none,RegularlyTerminated,,,,True,Estadio Nemesio Díez Riega,110,27194,start
+2813955,2017-01-15T01:00:00+00:00,True,MEX1,Matchday 2,,,2,Atlas Guadalajara,8590,Tigres UANL,7055,2-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,43799,start
+2817308,2017-01-21T02:00:00+00:00,True,MEX1,Matchday 3,,,3,Tiburones Rojos de Veracruz,5138,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,,True,Estadio Luis Pirata Fuente,110,20985,start
+2817319,2017-01-29T01:00:00+00:00,True,MEX1,Matchday 4,,,4,Atlas Guadalajara,8590,Club Atlético Morelia,5623,3-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,26633,start
+2826730,2017-02-04T00:30:00+00:00,True,MEX1,Matchday 5,,,5,Puebla FC,5662,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,,True,Estadio Cuauhtémoc,110,17115,start
+2847193,2017-03-05T03:00:00+00:00,True,MEX1,Matchday 9,,,9,Club Necaxa,1146,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,,True,Estadio Victoria,110,19170,start
+2847216,2017-03-19T00:00:00+00:00,True,MEX1,Matchday 11,,,11,CF Monterrey,2407,Atlas Guadalajara,8590,2-0,none,none,RegularlyTerminated,,,,True,Estadio BBVA,110,50368,start
+2894345,2017-07-23T00:05:00+00:00,True,MEXA,Matchday 1,,,1,Club León FC,4941,Atlas Guadalajara,8590,0-3,none,none,RegularlyTerminated,,,,True,Nou Camp,110,20582,start
+2894350,2017-07-29T02:00:00+00:00,True,MEXA,Matchday 2,,,2,Atlas Guadalajara,8590,UNAM Pumas,7633,2-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,43209,start
+2904424,2017-08-06T17:00:00+00:00,True,MEXA,Matchday 3,,,3,Deportivo Toluca,1804,Atlas Guadalajara,8590,3-2,none,none,RegularlyTerminated,,,,True,Estadio Nemesio Díez Riega,110,21527,start
+2904532,2017-10-28T22:01:00+00:00,True,MEXA,Matchday 15,,,15,Querétaro FC,4961,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,,True,Estadio La Corregidora,110,19855,start
+2904463,2017-11-02T03:00:00+00:00,True,MEXA,Matchday 8,,,8,Atlas Guadalajara,8590,Tigres UANL,7055,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,27263,start
+2904545,2017-11-05T03:05:00+00:00,True,MEXA,Matchday 16,,,16,Deportivo Guadalajara,6711,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,,True,Estadio Akron,110,30305,start
+2904588,2017-11-18T03:00:00+00:00,True,MEXA,Matchday 17,,,17,Atlas Guadalajara,8590,CF Pachuca,4035,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,49579,start
+2975284,2017-11-24T03:30:00+00:00,True,POMX,Quarter-Finals 1st Leg,True,False,1,Atlas Guadalajara,8590,CF Monterrey,2407,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,36334,start
+2975287,2017-11-27T00:00:00+00:00,True,POMX,Quarter-Finals 2nd Leg,False,True,2,CF Monterrey,2407,Atlas Guadalajara,8590,4-1,none,none,RegularlyTerminated,1st,2975284,1-2 (Atlas Guadalajara v CF Monterrey),True,Estadio BBVA,110,45253,start
+2985927,2018-01-06T03:00:00+00:00,True,MEX1,Matchday 1,,,1,Atlas Guadalajara,8590,Club León FC,4941,1-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,36329,start
+2986789,2018-01-20T03:00:00+00:00,True,MEX1,Matchday 3,,,3,Atlas Guadalajara,8590,Deportivo Toluca,1804,1-3,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,28266,start
+3007820,2018-02-14T00:00:00+00:00,True,MEX1,Matchday 7,,,7,Atlas Guadalajara,8590,Club Necaxa,1146,1-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,19621,start
+3007847,2018-02-18T00:00:00+00:00,True,MEX1,Matchday 8,,,8,Tigres UANL,7055,Atlas Guadalajara,8590,2-0,none,none,RegularlyTerminated,,,,True,Estadio Universitario,110,41185,start
+3007863,2018-02-24T03:00:00+00:00,True,MEX1,Matchday 9,,,9,Atlas Guadalajara,8590,CF Monterrey,2407,0-1,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,27936,start
+3013425,2018-03-10T03:00:00+00:00,True,MEX1,Matchday 11,,,11,Atlas Guadalajara,8590,Puebla FC,5662,1-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,18087,start
+3016579,2018-03-19T00:00:00+00:00,True,MEX1,Matchday 12,,,12,Tiburones Rojos de Veracruz,5138,Atlas Guadalajara,8590,3-1,none,none,RegularlyTerminated,,,,True,Estadio Luis Pirata Fuente,110,22713,start
+3023870,2018-03-31T03:00:00+00:00,True,MEX1,Matchday 13,,,13,Atlas Guadalajara,8590,Santos Laguna,1403,3-2,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,27978,start
+3028005,2018-04-07T02:00:00+00:00,True,MEX1,Matchday 14,,,14,Club Tijuana,13353,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,,True,Estadio Caliente,110,26933,start
+3028023,2018-04-14T02:00:00+00:00,True,MEX1,Matchday 15,,,15,Atlas Guadalajara,8590,Querétaro FC,4961,1-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,33223,start
+3075904,2018-04-21T02:00:00+00:00,True,MEX1,Matchday 16,,,16,Atlas Guadalajara,8590,Deportivo Guadalajara,6711,1-0,none,none,RegularlyTerminated,,,,True,Estadio Jalisco,110,46565,start
+3075925,2018-04-29T00:06:00+00:00,True,MEX1,Matchday 17,,,17,CF Pachuca,4035,Atlas Guadalajara,8590,0-0,none,none,RegularlyTerminated,,,,True,Estadio Hidalgo,110,26857,start
