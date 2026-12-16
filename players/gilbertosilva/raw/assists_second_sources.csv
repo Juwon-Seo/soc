@@ -1,0 +1,28 @@
+date_local,club,comp,opponent,scorer,tm_minute,score_before_club_opp,tm_goal_type,tm_assist_type,tm_penalty,espn_assist_stat,second_source,other,flag
+2000-07-03,Atlético Mineiro,BRC,São Paulo Futebol Clube,Guilherme Alves,63,1-1,,,0,,,"RSSSF brazcup00: 준결승 2차전 3-3, 득점자 없음; 날짜 RSSSF 01/07 vs TM 07-03",두 번째 출처 미확인
+2001-09-19,Atlético Mineiro,BRA1,Associação Atlética Ponte Preta,Álvaro,58,2-1,,,0,,,"RSSSF braz01: Ponte Preta 4-3 Atlético-MG [...; Alexandre 15', Mineiro 23'og, Álvaro 59'] — 도움자 없음",두 번째 출처 미확인 (TM 58' vs RSSSF 59')
+2001-09-30,Atlético Mineiro,BRA1,Goiás EC,Marques,71,0-1,,,0,,,"RSSSF braz01: Goiás 1-2 Atlético-MG [Bilu 34'; Marques 71', Cicinho 83'] — 도움자 없음",두 번째 출처 미확인
+2002-11-27,Arsenal,CL,AS Roma,Thierry Henry,6,0-1,Right-footed shot,Pass,0,,"Sky Sports(skysports.com/football/news/2250794): ""collected a pass from Gilberto Silva and beautifully stroked the ball beyond Antonioli""; UEFA.com(roma-undone-by-henry-hat-trick): ""Gilberto's deft pass split the Roma defence"" (WebSearch 요약)",,A (TM+Sky+UEFA)
+2003-01-01,Arsenal,GB1,Chelsea FC,Thierry Henry,82,2-0,Solo run,,0,0.0,"Irish Times(irishtimes.com/sport/arsenal-get-away-with-late-lapses-1.344104): ""with seven minutes left, Thierry Henry worked an exchange of passes with Gilberto Silva before hurtling down the left"" (WebSearch 요약). ESPN 경기 통계 도움 0",,"B+ (원투 패스 서술, 도움 명시는 TM만)"
+2003-04-05,Arsenal,GB1,Aston Villa,Freddie Ljungberg,56,0-0,Right-footed shot,Shot on goal,0,1.0,"UEFA.com(insideuefa newsid=63285): ""Peter Enckelman failed to hold Gilberto Silva's shot and Fredrik Ljungberg pounced"" (WebSearch 요약). ESPN 경기 통계 도움 1",,제외 유형 후보: 슈팅 리바운드(TM Shot on goal + UEFA 서술 일치)
+2003-04-16,Arsenal,GB1,Manchester United,Thierry Henry,62,1-1,Right-footed shot,,0,1.0,"UEFA.com: ""Gilberto's pass released Henry""; Irish Times(giggs-sets-up-sprint-finish-1.356018): ""Henry should have been ruled off-side from Gilberto's pass in the 62nd minute"" (WebSearch 요약). ESPN 경기 통계 도움 1",,A
+2004-02-10,Arsenal,GB1,Southampton FC,Thierry Henry,90+2,1-0,Right-footed shot,,0,0.0,"Sky Sports(arsenal-2-southampton-0): ""Pires set up first Gilberto Silva - who miskicked - and then Henry"" (WebSearch 요약) → 도움은 피레스로 읽힘; StatMuse는 질베르투 도움으로 표기(요약). ESPN 경기 통계 도움 0",,상충: TM·StatMuse 질베르투 vs Sky 피레스(질베르투 헛발)
+2004-04-09,Arsenal,GB1,Liverpool FC,Thierry Henry,50,2-2,Solo run,Pass,0,0.0,"Arsenal.com(node/23703): ""Gilberto picked up a hacked clearance and diverted it to Henry, who had dropped deep""; Scroll.in: 센터서클에서 질베르투→앙리 (WebSearch 요약). ESPN 경기 통계 도움 0",,A (기사 2곳 서술)
+2004-04-16,Arsenal,GB1,Leeds United,Thierry Henry,27,1-0,Left-footed shot,Pass,0,1.0,검색 결과(arsenal.com·Irish Examiner 등)에서 질베르투 도움 서술 못 찾음. ESPN 경기 통계 도움 1 (TM 2),,27'·50' 중 1개만 ESPN 일치(어느 골인지 ESPN 통계로는 불명)
+2004-04-16,Arsenal,GB1,Leeds United,Thierry Henry,50,3-0,Right-footed shot,Pass,0,1.0,검색 결과(arsenal.com·Irish Examiner 등)에서 질베르투 도움 서술 못 찾음. ESPN 경기 통계 도움 1 (TM 2),,27'·50' 중 1개만 ESPN 일치(어느 골인지 ESPN 통계로는 불명)
+2004-08-25,Arsenal,GB1,Blackburn Rovers,Cesc Fàbregas,58,1-0,Left-footed shot,,0,1.0,ESPN 경기 통계 도움 1,,A (TM+ESPN 통계)
+2006-04-15,Arsenal,GB1,West Bromwich Albion,Aleksandr Hleb,44,0-0,Right-footed shot,,0,1.0,ESPN 경기 통계 도움 1,,A (TM+ESPN 통계)
+2006-12-23,Arsenal,GB1,Blackburn Rovers,Robin van Persie,85,3-2,Left-footed shot,,0,0.0,ESPN 경기 통계 도움 0 (골 1),,B (TM 단일)
+2007-04-14,Arsenal,GB1,Bolton Wanderers,Cesc Fàbregas,46,1-1,,Pass,0,1.0,ESPN 경기 통계 도움 1,,A (TM+ESPN 통계)
+2007-09-02,Arsenal,GB1,Portsmouth FC,Cesc Fàbregas,35,1-0,,,0,1.0,ESPN 경기 통계 도움 1,,A (TM+ESPN 통계)
+2008-05-11,Arsenal,GB1,Sunderland AFC,Theo Walcott,24,0-0,Right-footed shot,Pass,0,1.0,ESPN 경기 통계 도움 1; ESPN 해설 24' 월콧 골(도움자 언급 없음),,A (TM+ESPN 통계)
+2008-09-13,Panathinaikos,GR1,Panthrakikos,Giannis Goumas,35,1-0,Right-footed shot,Header,0,,ESPN 그리스 리그 요약에 도움 통계 없음; slgr.gr·superleaguegreece.net 리포트는 Cloudflare/503,,B (TM 단일) — TM 도움 유형 Header
+2008-12-14,Panathinaikos,GR1,Panserraikos,Ante Rukavina,84,2-0,Right-footed shot,Pass,0,,ESPN 도움 통계 없음,,B (TM 단일)
+2008-12-21,Panathinaikos,GR1,OFI Crete,Dimitrios Salpingidis,56,1-0,Counter attack goal,Pass,0,,ESPN 도움 통계 없음,,B (TM 단일)
+2009-01-18,Panathinaikos,GR1,Aris Thessaloniki,Georgios Karagounis,47,0-0,Penalty,Penalty: Fouled player,1,,ESPN 도움 통계 없음,,"제외 유형: TM PK 유도(Penalty: Fouled player), 카라구니스 PK 골"
+2009-03-22,Panathinaikos,GR1,Asteras Aktor,Dimitrios Salpingidis,24,0-0,Right-footed shot,Pass,0,,ESPN 도움 통계 없음,,B (TM 단일)
+2009-11-08,Panathinaikos,GR1,Levadiakos,Djibril Cissé,81,1-0,Right-footed shot,Pass,0,,ESPN 도움 통계 없음,,B (TM 단일)
+2010-04-24,Panathinaikos,GRP,Aris Thessaloniki,Sebastián Leto,63,0-0,Left-footed shot,Pass,0,,"컵 결승 검색: UEFA·FOX 기사에 레토 30m 중거리 골, 질베르투 언급 없음 (WebSearch 요약)",,B (TM 단일)
+2011-05-18,Panathinaikos,POGR,Olympiakos Volos,Luis García,27,0-0,,,0,,ESPN 명단·통계 없음,,"B (TM 단일), TM 도움 유형 빈칸"
+2012-09-13,Grêmio,BRA1,Clube Náutico Capibaribe,Marco Antônio,61,0-0,Long distance kick,Pass,0,0.0,ESPN 경기 통계 도움 0,,"B (TM 단일), TM 유형 Pass"
+2007-01-06,Arsenal,FAC,Liverpool FC,Thierry Henry,84,2-1,Right-footed shot,(TM 도움자 없음),0,1.0,"ESPN 경기 통계에 질베르투 도움 1; ESPN 해설 83' 앙리 골 서술(자기 진영부터 단독 돌파, 질베르투 언급 없음)",TM에 없는 도움 후보(ESPN 단일),추가 후보 B

@@ -1,8 +1,16 @@
 gameId,tm_date_utc,tm_date_local,tm_placeholder,club,comp,opponent,espn_local,rsssf,enwiki_box,note
-992766,2002-08-27T19:00:00+00:00,2002-08-27,0,Arsenal,GB1,West Bromwich Albion,2002-08-27,,2002-08-24,
-28619,2005-04-23T14:00:00+00:00,2005-04-23,0,Arsenal,GB1,Tottenham Hotspur,2005-04-23,,2005-04-25,
-55646,2007-01-01T16:00:00+00:00,2007-01-01,0,Arsenal,GB1,Charlton Athletic,2007-01-02,,2007-01-02,
-88660,2008-01-26T15:00:00+00:00,2008-01-26,0,Arsenal,FAC,Newcastle United,2008-01-26,,2008-01-29,
-90150,2008-04-08T17:45:00+00:00,2008-04-08,0,Arsenal,CL,Liverpool FC,2008-04-08,,2008-04-05,
-933319,2008-12-14T14:45:00+00:00,2008-12-14,0,Panathinaikos,GR1,Panserraikos,2008-12-14,,2008-12-13,
-1098177,2011-05-17T22:00:00+00:00,2011-05-18,1,Panathinaikos,POGR,Olympiakos Volos,2011-05-18,,2011-05-15,
+992766,2002-08-27T19:00:00+00:00,2002-08-27,0,Arsenal,GB1,West Bromwich Albion,2002-08-27,,2002-08-24,오탐: 위키 상자 날짜는 다른 경기(같은 상대 이름 매칭). ESPN 일치
+28619,2005-04-23T14:00:00+00:00,2005-04-23,0,Arsenal,GB1,Tottenham Hotspur,2005-04-23,,2005-04-25,"실제 차이: ESPN 2005-04-23 이벤트는 Postponed(연기), 실제 경기 ESPN 180412 2005-04-25 19:00Z, en.wiki 상자 25 April 2005, 저장소 아스널 동료 파일(ach·fab·van·rey·dbk·pvi·pir) 모두 2005-04-25. TM은 원래 일정 04-23으로 적음"
+55646,2007-01-01T16:00:00+00:00,2007-01-01,0,Arsenal,GB1,Charlton Athletic,2007-01-02,,2007-01-02,"실제 차이: TM 2007-01-01 vs ESPN 이벤트 날짜 2007-01-02, en.wiki 상자 2 January 2007(BBC 기사 날짜 2 January 2007), 동료 파일 hen·fab·ros·van 2007-01-02"
+88660,2008-01-26T15:00:00+00:00,2008-01-26,0,Arsenal,FAC,Newcastle United,2008-01-26,,2008-01-29,오탐(위키 상자 다른 경기)
+90150,2008-04-08T17:45:00+00:00,2008-04-08,0,Arsenal,CL,Liverpool FC,2008-04-08,,2008-04-05,오탐(4/5 리그 리버풀전)
+933319,2008-12-14T14:45:00+00:00,2008-12-14,0,Panathinaikos,GR1,Panserraikos,2008-12-14,,2008-12-13,차이: TM·ESPN(2008-12-14 14:45Z) vs en.wiki 상자 13 December 2008 — 현지 기사 미확인
+1098177,2011-05-17T22:00:00+00:00,2011-05-18,1,Panathinaikos,POGR,Olympiakos Volos,2011-05-18,,2011-05-15,오탐(5/15 볼로스 원정 3라운드 다른 경기)
+4542749,,2000-07-03,0,Atlético Mineiro,BRC,São Paulo,,2000-07-01,,RSSSF brazcup00 준결승 2차전 (01/07) vs TM 07-03. 1차전도 RSSSF 29/06 = TM 06-29 일치. 현지 기사 미확인
+2294398,,2013-03-07,0,Atlético Mineiro,CLI,Club The Strongest,,,,저장소 호나우지뉴 파일 rdg.js 날짜 2013-03-08 (+1일). TM 킥오프 현지 저녁(UTC 다음날) — rdg.js가 UTC 날짜를 쓴 것으로 보임
+2312795,,2013-05-02,0,Atlético Mineiro,CLI,São Paulo Futebol Clube,,,,저장소 호나우지뉴 파일 rdg.js 날짜 2013-05-03 (+1일). TM 킥오프 현지 저녁(UTC 다음날) — rdg.js가 UTC 날짜를 쓴 것으로 보임
+2312787,,2013-05-08,0,Atlético Mineiro,CLI,São Paulo Futebol Clube,,,,저장소 호나우지뉴 파일 rdg.js 날짜 2013-05-09 (+1일). TM 킥오프 현지 저녁(UTC 다음날) — rdg.js가 UTC 날짜를 쓴 것으로 보임
+2317483,,2013-05-23,0,Atlético Mineiro,CLI,Club Tijuana,,,,저장소 호나우지뉴 파일 rdg.js 날짜 2013-05-24 (+1일). TM 킥오프 현지 저녁(UTC 다음날) — rdg.js가 UTC 날짜를 쓴 것으로 보임
+2319218,,2013-06-12,0,Atlético Mineiro,BRA1,Santos FC,,,,저장소 호나우지뉴 파일 rdg.js 날짜 2013-06-13 (+1일). TM 킥오프 현지 저녁(UTC 다음날) — rdg.js가 UTC 날짜를 쓴 것으로 보임
+2318650,,2013-07-03,0,Atlético Mineiro,CLI,CA Newell's Old Boys,,,,저장소 호나우지뉴 파일 rdg.js 날짜 2013-07-04 (+1일). TM 킥오프 현지 저녁(UTC 다음날) — rdg.js가 UTC 날짜를 쓴 것으로 보임
+2318652,,2013-07-10,0,Atlético Mineiro,CLI,CA Newell's Old Boys,,,,저장소 호나우지뉴 파일 rdg.js 날짜 2013-07-11 (+1일). TM 킥오프 현지 저녁(UTC 다음날) — rdg.js가 UTC 날짜를 쓴 것으로 보임
