@@ -1,15 +1,15 @@
 gameId,date_local,comp,opponent,tm_addition,tm_role,tm_playedMinutes,espn_id,espn_status,espn_periods,espn_carr_subs,espn_assessment,note
-3009791,2001-09-11,CGB,Reading FC,n.E.,"start, full",120,18994,FT-Pens,1 2 3 5,,yes (periods 3/4 present),
-2815567,2002-10-01,CGB,Chesterfield FC,n.E.,"start, full",120,63837,FT-Pens,1 2 3 5,,yes (periods 3/4 present),
+3009791,2001-09-11,CGB,Reading FC,n.E.,"start, full",120,18994,FT-Pens,1 2 3 5,,yes (periods 3/4 present),"리그컵 2라운드 레딩 원정: ESPN FT-Pens, 기간 3(연장) 있음 → 연장 뒤 승부차기, 120분"
+2815567,2002-10-01,CGB,Chesterfield FC,n.E.,"start, full",120,63837,FT-Pens,1 2 3 5,,yes (periods 3/4 present),리그컵 2라운드 체스터필드: ESPN 기간 3 있음 → 연장 뒤 승부차기
 2816304,2003-10-29,CGB,Tottenham Hotspur,n.V.,"start, full",120,129467,AET,1 2 3 5,,yes (periods 3/4 present),
-2816484,2004-10-27,CGB,Bolton Wanderers,n.V.,bench in 91,29,167426,AET,1 2 3 5,in 91',yes (periods 3/4 present),
-2816520,2004-12-01,CGB,Liverpool FC,n.E.,"start, full",120,169415,FT-Pens,1 2 4 5,,yes (periods 3/4 present),
-68226,2007-05-19,FAC,Chelsea FC,n.V.,start out 112,112,216319,FT,1 2 3 4 5,out 112',yes (periods 3/4 present),
-946240,2007-08-05,GBCS,Chelsea FC,n.E.,"start, full",120,223506,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),
+2816484,2004-10-27,CGB,Bolton Wanderers,n.V.,bench in 91,29,167426,AET,1 2 3 5,in 91',yes (periods 3/4 present),"리그컵 볼턴: 연장 91분 교체 투입, TM 29분"
+2816520,2004-12-01,CGB,Liverpool FC,n.E.,"start, full",120,169415,FT-Pens,1 2 4 5,,yes (periods 3/4 present),리그컵 리버풀: ESPN 기간 4 있음 → 연장 뒤 승부차기
+68226,2007-05-19,FAC,Chelsea FC,n.V.,start out 112,112,216319,FT,1 2 3 4 5,out 112',yes (periods 3/4 present),"FA컵 결승 첼시: 연장, TM 112분 교체 아웃"
+946240,2007-08-05,GBCS,Chelsea FC,n.E.,"start, full",120,223506,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),"커뮤니티 실드: en.wiki 2007 문서 Match rules ""90 minutes. Penalty shoot-out if scores level""(1-1 뒤 바로 승부차기, 캐릭 2번 키커 성공), ESPN 기간 1·2·5(연장 없음), 라인업 교체 표시 없음 → 실제 90분 후보(TM 120)"
 909764,2008-05-21,CL,Chelsea FC,n.E.,"start, full",120,240721,FT-Pens,1 2 3 4,,yes (periods 3/4 present),
-946239,2008-08-10,GBCS,Portsmouth FC,n.E.,bench in 67,53,248084,FT-Pens,1 2 5,in 66',no ET periods in ESPN (shootout only?),
-956401,2009-08-09,GBCS,Chelsea FC,n.E.,start out 75,75,275374,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),
-2387198,2014-01-22,CGB,Sunderland AFC,n.E.,start out 95,95,384255,FT-Pens,1 2 3 4 5,out 95',yes (periods 3/4 present),
-2628866,2015-10-28,CGB,Middlesbrough FC,n.E.,"start, full",120,436010,Shootout,2 4,,yes (periods 3/4 present),
+946239,2008-08-10,GBCS,Portsmouth FC,n.E.,bench in 67,53,248084,FT-Pens,1 2 5,in 66',no ET periods in ESPN (shootout only?),"커뮤니티 실드 0-0 뒤 바로 승부차기(en.wiki ""the Community Shield no longer plays extra time"", BBC 인용). en.wiki 라인업 캐릭 subon 66, TM in 67 → 실제 약 23~24분 후보(TM 53 = 120-67)"
+956401,2009-08-09,GBCS,Chelsea FC,n.E.,start out 75,75,275374,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),"커뮤니티 실드 2-2 뒤 바로 승부차기(en.wiki Match rules ""after 90 minutes""). TM은 캐릭 75분 교체 아웃(TM 75)이나 en.wiki 라인업은 캐릭 교체 표시 없음(75분 교체는 오셰이·플레처·박지성·베르바토프 4명)·캐릭이 승부차기 2번 키커로 성공, ESPN roster 선발·교체 이벤트 없음 → 90분 풀타임 후보. TM 교체 기록 오류 의심"
+2387198,2014-01-22,CGB,Sunderland AFC,n.E.,start out 95,95,384255,FT-Pens,1 2 3 4 5,out 95',yes (periods 3/4 present),"리그컵 준결승 2차전 선덜랜드: 연장·승부차기, TM 95분 교체 아웃(연장 전반)"
+2628866,2015-10-28,CGB,Middlesbrough FC,n.E.,"start, full",120,436010,Shootout,2 4,,yes (periods 3/4 present),"리그컵 미들즈브러: ESPN status Shootout, 기간 2·4 → 연장 있었음"
 2685107,2016-05-21,FAC,Crystal Palace,n.V.,"start, full",120,447968,AET,1 2 3 4,,yes (periods 3/4 present),
 2840957,2017-04-20,EL,RSC Anderlecht,n.V.,"start, full",120,476523,AET,1 2 3 4,,yes (periods 3/4 present),
