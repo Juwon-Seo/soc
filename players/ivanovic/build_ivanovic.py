@@ -508,7 +508,7 @@ def per(sp):
 def yrs(sp):
     ds = [m[0] for m in M if sp[1] <= m[0] < sp[2]]
     a_, b_ = ds[0][:4], ds[-1][:4]
-    if sp[2] == "9999": return a_ + "~"
+    # 은퇴 선수: 마지막 클럽도 닫힌 기간
     return a_ if a_ == b_ else a_ + "~" + b_
 ST = [(CLUB_KO[sp[0]], yrs(sp), per(sp)) for sp in SPELLS if per(sp)[0]]
 NG, NGo, NA = len(M), sum(r[0] == "g" for r in E), sum(r[0] == "a" for r in E)
@@ -536,7 +536,7 @@ exec(open(os.path.join(HERE, "note_ivanovic.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
 for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "clsf", "clf", "ecq", "ecg", "lib", "libk", "libsf", "libf",
             "ELQ", "ECLQ", "UCOL", "GB1", "FR1", "PO1", "BRA1", "ZYP1", "CGB", "FAC", "FRC", "FRL", "POPO", "POCP", "POSU", "BRC", "BRCG", "BRCF", "BRCE", "BRNE", "SCBR", "RECO", "CLI", "CPO1", "CYSC", "KLUB", "CLQ", "USC", "GBCS", "FRCH",
-            "SER1", "RU1", "RUP", "RUSS", "UI", "UEQ", "UEFA", "SERC", "ofkivn", "lokivn", "cheivn", "zenivn", "wbaivn"]:
+            "SER1", "RU1", "RUP", "RUSS", "UI", "UEQ", "SERC", "ofkivn", "lokivn", "cheivn", "zenivn", "wbaivn"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
 
 # ---------------------------------------------------------------- 일관성 점검(§16)

@@ -6,3 +6,6 @@ man("Associação Desportiva Bandeirante (DF)", "2002", "브라질 5부 2002 순
 man("Universidad de Concepción", "2004", "칠레 1부 2004 4위/18팀 (Chilean Primera División, 경기 날짜에 진행 중이던 아페르투라 2004 정규 단계 순위)")
 # 아틀레치쿠 파라나엔시 2004: 세리에 A 2004 최종 2위/24팀(영어 위키백과; 상카에타누 감점은 5위 아래 순위만 바꿈)
 man("Club Athletico Paranaense", "2004", "브라질 세리에 A 2004 2위/24팀")
+# 소나를 넣는 검토용 빌드(--with-sona)에서만 쓰는 상대: 이탈리아 세리에 D 2020-21 지로네 B 최종 순위(이탈리아어 위키백과, 18팀)
+man("Calcio Desenzano", "2020-21", "이탈리아 4부 2020-21 6위/18팀 (Serie D Girone B, 리그 수준 추정)")
+man("Casatese Merate", "2020-21", "이탈리아 4부 2020-21 4위/18팀 (Serie D Girone B, 리그 수준 추정)")
