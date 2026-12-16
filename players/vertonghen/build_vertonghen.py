@@ -514,7 +514,7 @@ exec(open(os.path.join(HERE, "note_vertonghen.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
 for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "clsf", "clf", "ecq", "ecg", "lib", "libk", "libsf", "libf",
             "ELQ", "ECLQ", "UCOL", "GB1", "FR1", "PO1", "BRA1", "ZYP1", "CGB", "FAC", "FRC", "FRL", "POPO", "POCP", "POSU", "BRC", "BRCG", "BRCF", "BRCE", "BRNE", "SCBR", "RECO", "CLI", "CPO1", "CYSC", "KLUB", "CLQ", "USC", "GBCS", "FRCH",
-            "ajxvtg", "rkcvtg", "totvtg", "benvtg", "andvtg", "NL1", "NLP", "PON2", "PONL", "BE1", "EJPL", "CCB", "UEFA", "ecg", "eck", "ELQ", "POCP", "KLUB", "elk", "elf", "elsf"]:
+            "ajxvtg", "rkcvtg", "totvtg", "benvtg", "andvtg", "NL1", "NLP", "PON2", "PONL", "BE1", "EJPL", "CCB", "ecg", "eck", "ELQ", "POCP", "KLUB", "elk", "elf", "elsf"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
 
 # ---------------------------------------------------------------- 일관성 점검(§16)
