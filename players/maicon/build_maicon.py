@@ -175,8 +175,12 @@ def eu(d):
     y = int(d[:4]); m = int(d[5:7]); s_ = y if m >= 8 else y - 1
     if y == 2020 and m == 8: s_ = 2019
     return f"{s_}-{str(s_ + 1)[2:]}"
+JUL10 = {"monmcn"}   # 7월 10일 기준: 2005.7.30 리그1 2005-06 개막전 낭시전을 2005-06으로(TM 05/06)
 def season_of(d):
     if club_of(d) in CAL: return d[:4]
+    if club_of(d) in JUL10:
+        y = int(d[:4]); s_ = y if d[5:] >= "07-10" else y - 1
+        return f"{s_}-{str(s_ + 1)[2:]}"
     if club_of(d) in JUL1:
         y = int(d[:4]); s_ = y if d[5:] >= "07-01" else y - 1
         return f"{s_}-{str(s_ + 1)[2:]}"
