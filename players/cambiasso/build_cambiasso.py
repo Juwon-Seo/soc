@@ -417,18 +417,16 @@ if "--ties" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- 골 대조(ESPN·soccerbase·위키)
-GAE = [r for r in rd("malonso_goal_assist_events.csv") if r["role"] == "goal"]
-ESPN_N = sum(1 for r in GAE if re.match(r"\d+'.*Marcos Alonso /", r["espn_goal"]))
-SB_N = sum(1 for r in GAE if re.search(r"Marcos Alonso\| \((?:pen )?\d", r["soccerbase_goalscorers"]))
+GAE = [r for r in rd("cambiasso_goal_assist_events.csv") if r["role"] == "goal" and r["club"] != "Real Madrid B"]
+ESPN_N = sum(1 for r in GAE if r["espn_match"].startswith("yes"))
+SB_N = 0
 GOAL_MIN_DIFF = []
 for r in GAE:
-    a = mins(r["tm_minute"])[0]
-    m = re.match(r"(\d+)'(?:\+(\d+)')?", r["espn_goal"])
+    a = int(r["minute"]) + int(r["added"] or 0)
+    m = re.match(r"yes (\d+)'(?:\+(\d+)')?", r["espn_match"])
     if m:
         b = int(m.group(1)) + int(m.group(2) or 0)
-        if a != b: GOAL_MIN_DIFF.append((r["date_local"], r["tm_minute"], "ESPN " + str(b)))
-    w = re.search(r"Marcos Alonso\| \(((?:pen )?[\d, ]+)\)", r["soccerbase_goalscorers"])
-    if w and str(a) not in [x.strip().replace("pen ", "") for x in w.group(1).split(",")]: GOAL_MIN_DIFF.append((r["date_local"], r["tm_minute"], "soccerbase " + w.group(1)))
+        if a != b: GOAL_MIN_DIFF.append((r["date_local"], r["minute"], "ESPN " + str(b)))
 
 # ---------------------------------------------------------------- 같은 경기 다른 선수 자료 대조(수정 없음)
 def cmp_rows(a, b):
@@ -442,7 +440,7 @@ def cmp_rows(a, b):
     if a[10] != b[10]: d.append("연장")
     return d
 CROSS = []
-VRE = re.compile(r"Marcos Alonso|M\. Alonso|마르코스 알론소")
+VRE = re.compile(r"Cambiasso|캄비아소")
 G_DATES = {m[0] for m in M}
 for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
     for x in oe:
@@ -495,9 +493,9 @@ for b, (oe, om) in list(OTHERS.items()) + list(PAR.items()):
 # ---------------------------------------------------------------- 클럽·시즌 점검
 for g in GAMES:
     if club_of(ldate(g)) != TM_CLUB[g["clubId"]]: sys.exit("클럽 경계 불일치 " + g["gameId"] + " " + g["clubId"])
-    if club_of(ldate(g)) not in CAL and ldate(g)[5:7] != "07" and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
-CLUB_KO = {"rmamal": ("레알 마드리드", "2010"), "bolmal": ("볼턴", "2010~2013"), "fiomal": ("피오렌티나", "2013~2016"), "sunmal": ("선덜랜드(임대)", "2014"),
-           "chemal": ("첼시", "2016~2022"), "barmal": ("바르셀로나", "2022~2024"), "celmal": ("셀타", "2024~")}
+    if club_of(ldate(g)) not in CAL and ldate(g)[5:7] != "07" and "/" in g["season"] and season_of(ldate(g))[2:4] + "/" + season_of(ldate(g))[5:7] != g["season"]: sys.exit("시즌 불일치 " + g["gameId"] + " " + g["season"] + " " + ldate(g))
+CLUB_KO = {"indcb": ("인데펜디엔테", "1998~2001"), "rivcb": ("리버 플레이트", "2001~2002"), "rmcb": ("레알 마드리드", "2002~2004"),
+           "intcb": ("인테르", "2004~2014"), "leicb": ("레스터", "2014~2015"), "olycb": ("올림피아코스", "2015~2017")}
 def per(k_):
     inr = lambda d: club_of(d) == k_
     return [sum(1 for m in M if inr(m[0])), sum(1 for r in E if r[0] == "g" and inr(r[9])),
@@ -527,9 +525,9 @@ if "--stat" in sys.argv:
     sys.exit(0)
 
 # ---------------------------------------------------------------- 설명(NOTE)
-exec(open(os.path.join(HERE, "note_malonso.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "note_cambiasso.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
-for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "POCC", "ELQ", "GB1", "GB2", "GB3", "CGB", "FAC", "KLUB"]:
+for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "csa", "csak", "lib", "ELQ", "GB1", "CLQ", "CMER", "CLI", "ARG1", "ARGC", "GRP", "KLUB", "WEPO", "EXTRA"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
 
 # ---------------------------------------------------------------- 일관성 점검(§16)
@@ -561,7 +559,7 @@ for m in M:
 
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
 if __name__ == "__main__":
-    open(OUT_JS, "w", encoding="utf-8").write(f"const MAL_E={J(E)};\nconst MAL_M={J(M)};\nconst MAL_NOTE={J(NOTE)};\n")
+    open(OUT_JS, "w", encoding="utf-8").write(f"const CMB_E={J(E)};\nconst CMB_M={J(M)};\nconst CMB_NOTE={J(NOTE)};\n")
     keys = ["type", "opp", "elo", "comp", "min", "gf", "ga", "ko", "pk", "date", "et", "dm", "lv", "note", "tie"]
     json.dump({"E": [dict(zip(keys, r)) for r in E], "M": M, "note": NOTE, "judgments": judg, "assist_status": A_STATUS,
                "cross_check": CROSS, "goal_minute_diffs": GOAL_MIN_DIFF, "elo_sources": ELO_SRC,

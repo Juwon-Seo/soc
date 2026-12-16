@@ -3,7 +3,8 @@
 
   python3 players/ivanovic/build_ivanovic.py [--out <data 폴더>]   # 스크래치 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
   python3 players/ivanovic/build_ivanovic.py --debug | --stat | --ties
-  검토용: --no-ofkadd(RSSSF로 넣은 OFK 3경기·1골 빼기), --no-tmonly-goal(2004.9.22 즈베즈다전 Transfermarkt 단독 골 빼기)
+  검토용: --no-ofkadd(RSSSF로 넣은 OFK 3경기·1골 빼기), --no-tmonly-goal(2004.9.22 즈베즈다전 Transfermarkt 단독 골 빼기),
+          --no-tmonly-assist(2014.8 전 Transfermarkt 단독 도움 22개 빼기)
 
 다비드 루이스 build(같은 수집기 raw 형식)를 고친 것. 대회 코드는 TM 대회 id·경기 순번(gameDay)·경기별 지정, 같은 경기 다른 선수 자료와 대조(다르면 멈춤).
 골은 TM 경기 기록 + ESPN keyEvent·영어 위키 경기 상자·RSSSF(raw/goals_check.csv). 도움은 2014.8 전 TM(선례), 뒤는 TM + ESPN(도움자·문자 중계).
@@ -227,7 +228,9 @@ def assist_reason(e, d, gid):
         return None if ok else why
     if d >= GAP: sys.exit("2014.8 이후 판정 없는 도움 " + k)
     s = SEC.get((d, tm_min(e))) or {}
-    A_STATUS.append((d, gid, tm_min(e), e["scorer"], "2014.8 이전 TM(유형 " + (t or "빈칸") + "), 두 번째 출처: " + (s.get("second_source_text", "")[:160] or "?"))); return None
+    n2 = s.get("independent_second_sources", "?")
+    if "--no-tmonly-assist" in sys.argv and n2 == "0": return "검토용 제외: 2014.8 전 TM 단독"
+    A_STATUS.append((d, gid, tm_min(e), e["scorer"], "2014.8 이전 TM(유형 " + (t or "빈칸") + "), " + ("두 번째 출처 ESPN 도움자·문자 중계" if n2 == "1" else "두 번째 출처 없음(TM 단독)" + (" — " + s["repo_teammate_record"] if s.get("repo_teammate_record") else "")))); return None
 
 
 raw_rows, judg = [], []
