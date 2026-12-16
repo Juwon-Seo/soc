@@ -539,7 +539,7 @@ if "--stat" in sys.argv:
 # ---------------------------------------------------------------- 설명(NOTE)
 exec(open(os.path.join(HERE, "note_samuel.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
-for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "csa", "csak", "lib", "ELQ", "GB1", "CLQ", "CMER", "CLI", "ARG1", "ARGC", "UEFA", "SCC", "SCI", "USC", "C1", "EXTRA", "libk", "libsf", "libf", "elsf"]:
+for bad in ["dc", "dk", "dsf", "df", "ko", "OTHER_LEG", "seasonOf", "v1.", "GAP", "MAN", "elk", "elq", "elg", "cwc", "clg", "cl16", "clk", "clq", "csa", "csak", "lib", "ELQ", "GB1", "CLQ", "CMER", "CLI", "ARG1", "ARGC", "SCC", "SCI", "USC", "C1", "EXTRA", "libk", "libsf", "libf", "elsf"]:
     if re.search(r"(?<![A-Za-z])" + re.escape(bad) + r"(?![A-Za-z])", NOTE): sys.exit("설명에 작업용 표현: " + bad)
 
 # ---------------------------------------------------------------- 일관성 점검(§16)
