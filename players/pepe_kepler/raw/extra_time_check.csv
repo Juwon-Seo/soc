@@ -1,14 +1,14 @@
 gameId,date_local,comp,opponent,tm_addition,tm_role,tm_playedMinutes,espn_id,espn_status,espn_periods,espn_carv_subs,espn_assessment,note
-3570705,2006-03-15,POPO,CS Marítimo,n.V.,"start, full",49,,,,,ESPN no period info,
-3570709,2006-03-22,POPO,Sporting CP,n.E.,"start, full",120,,,,,ESPN no period info,
-1076632,2011-04-20,CDR,FC Barcelona,n.V.,"start, full",120,313675,FT,1 2 3 4,,yes (periods 3/4 present),
-2194740,2012-04-25,CL,FC Bayern Munich,n.E.,"start, full",120,340833,FT-Pens,1 2 3 4 5,,yes (periods 3/4 present),
-2690027,2016-05-28,CL,Atlético de Madrid,n.E.,"start, full",120,447229,FT-Pens,1 2 3 4 5,,yes (periods 3/4 present),
-3136770,2019-01-15,POPO,Leixões SC,n.V.,"start, full",120,,,,,ESPN no period info,
-3150094,2019-01-26,POCP,Sporting CP,n.E.,"start, full",90,,,,,ESPN no period info,
-3135811,2019-03-06,CL,AS Roma,n.V.,"start, full",120,530630,AET,1 2 3 4,,yes (periods 3/4 present),
-3174310,2019-05-25,POPO,Sporting CP,n.E.,"start, full",120,,,,,ESPN no period info,
-3500048,2021-01-12,POPO,CD Nacional,n.V.,"start, full",120,,,,,ESPN no period info,
-3496460,2021-03-09,CL,Juventus FC,n.V.,"start, full",120,590716,AET,1 2 3 4,,yes (periods 3/4 present),
-4056880,2023-05-04,POPO,FC Famalicão,n.V.,"start, full",120,665646,AET,1 2 3 4,,yes (periods 3/4 present),
-4243696,2024-03-12,CL,Arsenal FC,n.E.,"start, full",120,691518,FT-Pens,1 2 3 4 5,,yes (periods 3/4 present),
+3570705,2006-03-15,POPO,CS Marítimo,n.V.,"start, full",49,,,,,ESPN no period info,en.wiki 상자 aet=yes(McCarthy 96분 결승골). 페페는 32분 경고·49분 경고 누적 퇴장(TM) → 출전 49분. TM 킥오프 13:00 UTC(수요일) — 시각 의심
+3570709,2006-03-22,POPO,Sporting CP,n.E.,"start, full",120,,,,,ESPN no period info,"en.wiki 상자 aet=yes, 승부차기 5–4(골 108·115분) → 연장 있음, 120분"
+1076632,2011-04-20,CDR,FC Barcelona,n.V.,"start, full",120,313675,FT,1 2 3 4,,yes (periods 3/4 present),"ESPN 연장 기간 있음, en.wiki 상자 aet=yes(호날두 103분) → 120분"
+2194740,2012-04-25,CL,FC Bayern Munich,n.E.,"start, full",120,340833,FT-Pens,1 2 3 4 5,,yes (periods 3/4 present),ESPN period 3·4 있음 → 120분
+2690027,2016-05-28,CL,Atlético de Madrid,n.E.,"start, full",120,447229,FT-Pens,1 2 3 4 5,,yes (periods 3/4 present),ESPN period 3·4 있음 → 120분
+3136770,2019-01-15,POPO,Leixões SC,n.V.,"start, full",120,,,,,ESPN no period info,ESPN 없음. en.wiki 상자 aet=yes(에르나니 118분) → 120분
+3150094,2019-01-26,POCP,Sporting CP,n.E.,"start, full",90,,,,,ESPN no period info,"타사 da 리가 결승: en.wiki 상자 골 79·90+2, 승부차기 1–3 — 연장 없음(대회 규정) → TM 90분과 일치"
+3135811,2019-03-06,CL,AS Roma,n.V.,"start, full",120,530630,AET,1 2 3 4,,yes (periods 3/4 present),ESPN AET → 120분
+3174310,2019-05-25,POPO,Sporting CP,n.E.,"start, full",120,,,,,ESPN no period info,"ESPN 없음. en.wiki 상자 aet 칸은 비었으나 골 101·120+1분, 승부차기 5–4 → 연장 있음, 120분"
+3500048,2021-01-12,POPO,CD Nacional,n.V.,"start, full",120,,,,,ESPN no period info,ESPN 없음. en.wiki 상자 aet=yes(골 102·115분) → 120분
+3496460,2021-03-09,CL,Juventus FC,n.V.,"start, full",120,590716,AET,1 2 3 4,,yes (periods 3/4 present),ESPN AET → 120분
+4056880,2023-05-04,POPO,FC Famalicão,n.V.,"start, full",120,665646,AET,1 2 3 4,,yes (periods 3/4 present),"ESPN AET, en.wiki aet=yes(골 120+1·120+5) → 120분"
+4243696,2024-03-12,CL,Arsenal FC,n.E.,"start, full",120,691518,FT-Pens,1 2 3 4 5,,yes (periods 3/4 present),ESPN period 3·4 있음(승부차기) → 120분
