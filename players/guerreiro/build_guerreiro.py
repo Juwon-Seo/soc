@@ -179,8 +179,8 @@ EV_MIN_FIX = {}
 GOAL_EXCL = {}
 
 A_CHECK = {      # 개별 판정(judgments.md 4절): key "gameId|분" -> (넣음 여부, 근거)
-    "2229832|88": (False, "TM 단독(유형 빈칸), ESPN 해설 없음·keyEvent 도움자 없음, Eurosport 경기 기록 도움 표기 없음 — 두 번째 출처 못 찾음"),
-    "2223603|57": (False, "TM 단독(유형 빈칸), ESPN 해설 없음·keyEvent 도움자 없음, Eurosport 경기 기록 도움 표기 없음 — 두 번째 출처 못 찾음"),
+    "2229832|88": (False, "TM 단독(유형 빈칸) — 프랑스어 위키백과 시즌 문서(Ouest-France·sportacaen 근거)는 파이르 프리킥을 골키퍼가 박스 밖으로 쳐낸 공을 아구아지가 25m에서 차 넣었다고 적음(게헤이루 관여 없음)"),
+    "2223603|57": (True, "TM + franceinfo 경기 기사('Sur un bon centre de Guerreiro, Poyet ... de la tête (57, 2-0)')"),
     "2482265|32": (False, "TM 유형 프리킥이나 ESPN 해설 31분 '게헤이루 왼발 슈팅이 막힘' 바로 뒤 자노 골, maxifoot '보르도 수비벽에 굴절된 프리킥을 6m에서 잡아' — 슈팅 리바운드"),
     "4243701|38": (True, "TM 'Shot on goal'이나 ESPN keyEvent·해설·UEFA 공식 기록(ASSIST)·FotMob 저장본 모두 게헤이루 도움. 뮐러 헤더 패스 뒤 게헤이루의 빗맞은 슈팅을 케인이 머리로 넣음(골키퍼·수비 맞고 나온 리바운드 아님) — FotMob이 센 'Shot on goal'은 남긴 뮐러 선례"),
     "3956697|63": (True, "TM + ESPN keyEvent·해설 'Assisted by Raphaël Guerreiro' + beIN 'released by Raphael Guerreiro'(검색 요약). UEFA 공식 기록 도움 없음, UEFA 기사는 '도르트문트 걷어낸 공이 아데예미 발 앞에'"),

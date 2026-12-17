@@ -10,6 +10,8 @@ man("Al-Dhafra FC", "2022-23", "UAE 프로리그 2022-23 14위/14팀 (UAE Pro Le
 man("Emirates Club", "2023-24", "UAE 프로리그 2023-24 13위/14팀 (UAE Pro League)")
 man("Al-Jazira Club", "2023-24", "UAE 프로리그 2023-24 8위/14팀 (UAE Pro League)")
 man("Khor Fakkan SSC", "2023-24", "UAE 프로리그 2023-24 12위/14팀 (UAE Pro League)")
+man("Kalba FC", "2023-24", "UAE 프로리그 2023-24 11위/14팀 (UAE Pro League)")
+man("Al-Bataeh CSC", "2023-24", "UAE 프로리그 2023-24 7위/14팀 (UAE Pro League)")
 # AFC 챔스 2023-24 예선 상대
 man("Tractor FC", "2023-24", "이란 1부 2023-24 4위/16팀 (Persian Gulf Pro League)")   # en.wiki 2023–24 Persian Gulf Pro League 최종 4위 54점(시즌 2023.8.9 개막 뒤 경기)
 man("Bashundhara Kings", "2023-24", "방글라데시 프리미어리그 2022-23 1위/11팀 (2023-24 시즌 개막 전 경기라 직전 시즌 순위, 리그 모형 밖 추정: 필리핀 1부 1위 1115·인도 슈퍼리그 2위 1166보다 조금 낮게)", 1100)   # en.wiki 2022–23 Bangladesh Premier League 우승(11팀, 2023.7.22 종료)
