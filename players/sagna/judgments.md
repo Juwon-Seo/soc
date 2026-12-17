@@ -53,6 +53,10 @@
 - 2014.8 전 TM(선례대로 넣음, 반박 없음): 오세르 2006-07 4개(세당·투르즈·발랑시엔은 ESPN 선수 통계 도움 1, 마카비 하이파는 UEFA API ASSIST), 아스널 2007-09-19 세비야~2014-03-08 에버턴 19개(ESPN 통계·keyEvent·해설 또는 UEFA 대조, 2014-03-08 에버턴 83분 지루 — ozi.js 85분 지루 골은 외질 도움 다른 골).
 - 2014.8 이후 7개(TM + 두 번째 출처): 2015-08-29 왓퍼드 스털링·2015-12-21 아스널 야야 투레·2016-01-02 왓퍼드 아구에로·2016-09-24 스완지 아구에로·2019-06-26 포틀랜드 오콩쿼·2019-08-28 밴쿠버 우루티(ESPN keyEvent 도움자), 2019-08-07 캐벌리 피아티(canadasoccer.com/match/1684 해설 "Bayiha to Sagna who crosses to Piatti").
 - **넣지 않음 — ESPN 단독 도움 2**: 2006-10-14 렌(ESPN 선수 통계 도움 1, TM은 같은 90+3분 마티스 골 도움을 이사 바로 기록 — 충돌), 2006-12-09 트루아(ESPN 통계 1, 후보 53분 옐렌 골 TM 도움 없음). 단일 출처 → 규칙대로 제외(사용자 확인 6).
+  - 다시 확인(다른 기사 출처, 2026-12-17) — 두 건 모두 두 번째 출처 없음 → 그대로 뺌:
+    - 2006-10-14 렌(원정 1-3, 90+3분 마티스): 렌 팬 사이트 Stade Rennais Online 경기 기사 "Auxerre parvenait toutefois à réduire le score... sur corner dans les derniers instants"(https://www.stade-rennais-online.com/Didot-et-Rennes-sont-de-retour.html) — 코너킥에서 나온 골, 차거나 연결한 선수 이름 없음. 같은 사이트 경기표(https://www.stade-rennais-online.com/0482-Le-reveil-rennais.html: Mathis 90+3, 사냐는 76분 경고만), ROUGE Mémoire(https://rougememoire.com/game/rennes-auxerre-3-1-2006-10-14: 골만, 도움 없음), Maxifoot 9라운드 결과 기사(https://m.maxifoot.fr/football/article-3446.htm "Mathis parviendra à sauver l'honneur", 과정 없음), Maxifoot 사냐 인터뷰(https://m.maxifoot.fr/football/article-3467.htm, 골 과정 없음). 사냐 도움을 적은 곳 없음, TM은 이사 바(코너 상황과 어긋나지 않음) → 뺌.
+    - 2006-12-09 트루아(원정 3-3, 53분 옐렌): Maxifoot 17라운드 결과 기사 "Auxerre se relance ensuite par Jelen, auteur d'un exploit individuel (2-1, 53')"(https://m.maxifoot.fr/football/article-3656.htm), Maxifoot 'Auxerre et l'effet Jelen' "c'est lui qui a sonné la révolte une première fois sur une action personnelle"(https://m.maxifoot.fr/football/article-3667.htm) — 두 기사 모두 단독 돌파 골로 적음(도움 반대 근거). 84분 옐렌 골 도움은 아칼레, 90분 아칼레 골 도움은 옐렌(같은 기사). → 뺌.
+    - L'Équipe·LFP(ligue1.com match 7503·7583은 404)·프랑스어 위키 시즌 문서에는 도움 정보 없음.
 - 다른 선수 파일 대조: 사냐 도움 → 타인 골(agu 2, ead 2, fab 1, gir 3, nas 1, ste 1, van 7, wal 1, yyt 1) 분·스코어·Elo 모두 같음. 타인 도움 → 사냐 골(fab 2008-03-23 파브레가스, ozi 2013-09-22 외질) 같음. '스코어 다름' 3건은 ±2분 안의 다른 골(2009-10-31 파브레가스 43분, 2007-11-24 로시츠키 85분, 2016-01-02 야야 투레 82분).
 
 ## 5. 상대 Elo
@@ -76,7 +80,7 @@
 3. 2009-10-25 웨스트햄 판페르시 골(GK·수비 충돌 뒤) — 넣음.
 4. 2011-08-24 우디네세 월콧 골(하프라인 2대1) — 넣음.
 5. 2009-10-31 토트넘 60분 판페르시 골(TM 단독, 기사 엇갈림) — 넣음.
-6. ESPN 단독 도움 2(2006-10-14 렌, 2006-12-09 트루아) — 뺌. 넣으면 +2.
+6. ESPN 단독 도움 2(2006-10-14 렌, 2006-12-09 트루아) — 뺌. 넣으면 +2. 다른 기사 재확인(4절): 렌은 코너킥 골·사냐 언급 없음, 트루아는 기사 2개가 옐렌 단독 돌파로 적음 → 그대로 뺌.
 7. 2016-02-28 리그컵 결승 91분 — TM 그대로(90으로 하면 −1분).
 
 ## 8. 정본에 반영할 것

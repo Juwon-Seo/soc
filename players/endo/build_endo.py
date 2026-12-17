@@ -8,7 +8,7 @@
 (여러 값이면 멈춤), 없으면 TM 대회 id·경기 순번(gameDay)·J.League 공식 기록의 대회 단계(raw/tm_vs_jleague.csv jl_comp)·경기별 지정.
 골은 TM 경기 기록 + J.League 공식 득점 기록·ESPN keyEvent·영어 위키 경기 상자(raw/goals_check.csv). 2015-09-12 마쓰모토전 90분 골은
 J.League 공식·게키사카 기록대로 후지타 골이라 뺌(GOAL_EXCL).
-도움은 2014.8 전 TM(선례), 뒤는 TM + 두 번째 출처(ESPN keyEvent 도움자·경기 기사).
+도움은 2014.8 전 TM(선례), 뒤는 TM + 두 번째 출처(ESPN keyEvent 도움자·J.League 공식 문자 속보·경기 기사).
 쇼난·우라와는 달력 연도 시즌, 신트트라위던·슈투트가르트·리버풀은 8월 1일 기준.
 """
 import csv, json, os, re, sys, unicodedata, collections, glob, subprocess, io, contextlib, functools
@@ -230,14 +230,14 @@ GOAL_EXCL = {("2616150", "90"): "J.League 공식 기록·게키사카 경기 기
 
 A_CHECK = {      # 개별 판정(judgments.md 4절): key "날짜|분" -> (넣음 여부, 근거)
     "2015-03-14|91": (True, "2014.8 이후 Transfermarkt + 가나가와 신문(카나로코) 경기 기사(1-1 후반 추가시간 엔도가 오른쪽에서 올린 크로스를 먼 쪽 아리손이 헤더) — 기사 본문은 검색 색인 요약으로 확인(페이지 직접 열기 실패)"),
-    "2015-06-07|4": (False, "2014.8 이후 Transfermarkt 단독 — ESPN keyEvent는 득점자 다카야마만(도움 없음), 경기 기사로 확인하지 못함"),
-    "2016-10-22|7": (False, "2014.8 이후 Transfermarkt 단독 — 사커킹·J리그 요약은 고로키 7분 선제골만 적고 엔도 관여 서술 없음"),
+    "2015-06-07|4": (True, "2014.8 이후 Transfermarkt + J.League 공식 문자 속보(오른쪽에서 엔도가 크로스, 오쓰키는 못 건드리고 먼 쪽 다카야마가 무릎으로 넣음)"),
+    "2016-10-22|7": (True, "2014.8 이후 Transfermarkt + J.League 공식 문자 속보(엔도가 수비 뒤로 띄운 패스를 고로키가 받아 넣음)·사커킹 경기 기사(엔도의 롱패스에 빠져나간 고로키가 왼발 슈팅)"),
     "2017-03-04|22": (True, "2014.8 이후 Transfermarkt + 사커킹 경기 기사(엔도의 세로 패스를 고로키가 흘리고 뒤의 무토가 슈팅 — 엔도 패스가 마지막 패스)"),
     "2017-09-23|85": (False, "득점자 본인 슈팅 리바운드 — 스포르티바 경기 기사: 엔도 크로스 → 무토 헤더가 GK에 막힘 → 무토가 리바운드를 밀어 넣음(네빌·오카자키 선례대로 크로스가 골로 바로 이어지지 않아 도움 아님)"),
-    "2017-10-01|60": (False, "2014.8 이후 Transfermarkt 단독 — J리그 요약·게키사카 기록에 골 과정 서술 없음"),
-    "2017-10-29|61": (False, "2014.8 이후 Transfermarkt 단독 — goal.com·게키사카는 오른쪽 깊은 곳 크로스를 나가사와가 오른발로 넣었다고만 적고 크로스한 선수 이름 없음"),
+    "2017-10-01|60": (True, "2014.8 이후 Transfermarkt + J.League 공식 문자 속보(엔도가 페널티 지역 오른쪽에서 크로스, 고로키 헤더)"),
+    "2017-10-29|61": (True, "2014.8 이후 Transfermarkt + J.League 공식 문자 속보(아오키의 긴 패스를 골라인 가까이에서 잡은 엔도가 바로 크로스, 나가사와 오른발 발리)"),
     "2018-03-04|43": (True, "2014.8 이후 Transfermarkt + J.League 공식 뉴스·사커킹 경기 기사(클리어볼을 주운 엔도의 띄운 크로스를 아오키가 헤더)"),
-    "2018-03-07|17": (False, "2014.8 이후 Transfermarkt 단독(유형 헤더) — J.League 공식 기록은 고로키 17분 골만, 도움 서술을 찾지 못함"),
+    "2018-03-07|17": (True, "2014.8 이후 Transfermarkt(유형 헤더) + J.League 공식 문자 속보(오른쪽 크로스를 엔도가 머리로 떨어뜨리고 고로키가 왼발 슈팅)"),
     "2019-04-13|57": (True, "2014.8 이후 Transfermarkt + Voetbalkrant 경기 기사('Sylla van dichtbij een kopbal van Endo in doel verlengde')·foot-direct 경기 기록(도움 엔도). ESPN은 도움 0"),
     "2019-05-15|91": (True, "2014.8 이후 Transfermarkt + Voetbalkrant 경기 기록('90+2\' Doelpunt van Alexis De Sart (Wataru Endo)'). ESPN은 도움 0"),
     "2020-05-24|86": (True, "2014.8 이후 Transfermarkt + ESPN keyEvent·해설 'Assisted by Wataru Endo'"),

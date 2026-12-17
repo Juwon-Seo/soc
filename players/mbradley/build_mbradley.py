@@ -208,7 +208,7 @@ A_CHECK = {      # 개별 판정(judgments.md 4절): key "현지 날짜|분" -> 
     "2022-08-06|77": (True, "2014.8 이후 TM + ESPN keyEvent 도움자·해설 'Assisted by Michael Bradley'"),
     "2022-08-17|75": (True, "2014.8 이후 TM + ESPN keyEvent 도움자·해설 'Assisted by Michael Bradley'"),
     "2023-03-04|52": (True, "2014.8 이후 TM + ESPN keyEvent 도움자·해설 'Assisted by Michael Bradley'"),
-    "2014-09-21|54": (False, "2014.8 이후 두 번째 출처 없음: ESPN은 브래들리 슛이 막힌 뒤 질베르투 골(도움 없음), MLS 리포트는 브래들리 플릭이 캘드웰을 거쳐 질베르투에게 갔다고만 적음"),
+    "2014-09-21|54": (True, "2014.8 이후 TM + 토론토 FC 공식 기사('Michael Bradley setting up Gilberto for TFC's third goal')·theScore 경기 요약('Bradley redirected a low cross through traffic to the back post for an unmarked Gilberto')·MLS 리포트(러비츠 코너킥을 브래들리가 플릭, 캘드웰이 흘려 질베르투 탭인). ESPN은 '브래들리 슛 막힘' 뒤 골로 적지만 Globe and Mail은 공이 수비수 누구에게도 걸리지 않고 질베르투에게 갔다고 적어 리바운드 아님"),
 }
 SEC = {}
 for r in rd("assists_second_sources.csv"): SEC[(r["date_local"], r["tm_minute"])] = r
@@ -273,8 +273,13 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
     if (cnt["h"], cnt["a"]) != tuple(map(int, MI[gid]["final"].split(" ")[0].split("-"))) and MI[gid]["addition"] == "none":
         judg.append(("경기 기록 골 수와 최종 스코어 다름", ldate(g), opp(g), cnt, MI[gid]["final"]))
 
-# Transfermarkt에 도움 행이 없는 도움: 없음(ESPN 단독 도움 2개 2009-02-21 하노버 마린 골·2013-02-24 아탈란타 토로시디스 골은 judgments.md 4절 — 넣지 않음)
-ADD_A = []
+# Transfermarkt에 브래들리 도움 행이 없는 도움(judgments.md 4절): (TM 경기 id, 분, 표시 분, 골 전 득점, 골 전 실점, 득점자)
+# 2013-02-24 아탈란타 원정 71분 토로시디스 헤더 골(2-2 → 2-3): TM은 도움 페로타(Cross)로 적지만 ESPN keyEvent·해설('Assisted by Michael Bradley'),
+#   calciopro.com 평점 기사('serve a Torosidis la palla del definitivo 3-2'), calcioblog.it 하이라이트 기사('sull'assist pregevole di Bradley') — ESPN 외 두 곳 확인 → 넣음.
+# 2009-02-21 하노버 43분 마린 골은 넣지 않음(TM 'Solo run'·도움 없음, SPOX 'nach einem schönen Solo', DFB 데이터센터 도움 없음 — ESPN 단일).
+ADD_A = [("2251510", 71, 0, 2, 2, "Vasilios Torosidis")]
+for gid, mi, dm, gf, ga, scorer in ADD_A:
+    raw_rows.append(("a", gid, mi, dm, gf, ga, 0, scorer))
 
 cnt_ = collections.Counter()
 for r in raw_rows: cnt_[(r[1], r[0])] += 1
