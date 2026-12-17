@@ -1,0 +1,26 @@
+gameId,date_local,comp,opponent,tm_addition,tm_role,tm_playedMinutes,espn_id,espn_status,espn_periods,espn_carv_subs,espn_assessment,note
+2266543,2012-09-26,MXCA,Neza FC,n.E.,"start, full",90,360866,Shootout,1 2 5,,no ET periods in ESPN (shootout only?),"코파MX 아페르투라 2012 조별 네사 원정 1-1 뒤 승부차기(코파MX 조별 무승부는 바로 승부차기, ESPN 기간 1·2·5 = 연장 없음). TM 90 = 실제 90"
+2301316,2013-03-13,MXCC,Puebla FC,n.E.,bench in 76,14,363486,Shootout,1 2 5,in 76',no ET periods in ESPN (shootout only?),코파MX 클라우수라 2013 푸에블라전 승부차기(ESPN 기간 1·2·5 연장 없음). 76분 교체 투입 14분
+2426579,2014-04-27,POCP,SL Benfica,n.E.,"start, full",120,,,,,ESPN no period info,타사 다 리가 준결승 벤피카전 0-0 뒤 승부차기 3-4. en.wiki 상자(시즌·대회 문서 둘 다) aet 표시 없음 → 연장 없이 바로 승부차기로 보임(타사 다 리가 규정). TM 120분은 과다 가능성 — 실제 90분 후보
+2670208,2016-05-22,POPO,SC Braga,n.E.,"start, full",90,,,,,ESPN no period info,"타사 드 포르투갈 결승 브라가전 2-2(앙드레 실바 90+1 동점) 연장 뒤 승부차기 2-4. en.wiki 상자 aet=yes. TM 출전 90(교체 기록 없음, 풀타임) → 실제 120분 후보(TM 90 잘림)"
+2987143,2018-01-24,POCP,Sporting CP,n.E.,"start, full",90,,,,,ESPN no period info,"타사 다 리가 준결승 스포르팅전 0-0 승부차기 3-4(브라가 원정 중립). en.wiki 포르투 시즌 문서 aet=yes, 타사 다 리가 문서 aet 없음 — 출처 충돌. 타사 다 리가 규정상 연장 없음으로 보임. TM 90"
+2988792,2018-04-18,POPO,Sporting CP,n.E.,"start, full",120,,,,,ESPN no period info,타사 드 포르투갈 준결승 2차전 스포르팅 원정 0-1(합산 1-1) 연장 뒤 승부차기 4-5. en.wiki 두 문서 aet=yes. TM 120
+3136770,2019-01-15,POPO,Leixões SC,n.V.,"start, full",120,,,,,ESPN no period info,타사 드 포르투갈 8강 레이숑이스 원정 2-1 연장승(에르나니 118분). Herrera 11분 골. en.wiki aet=yes. TM 120
+3150094,2019-01-26,POCP,Sporting CP,n.E.,"start, full",90,,,,,ESPN no period info,타사 다 리가 결승 스포르팅전 1-1(도스트 90+2 PK) 뒤 승부차기 1-3. en.wiki 상자 aet 없음 → 연장 없음. TM 90
+3135811,2019-03-06,CL,AS Roma,n.V.,"start, full",120,530630,AET,1 2 3 4,,yes (periods 3/4 present),챔스 16강 2차전 로마전 3-1 연장승(ESPN AET). TM 120
+3174310,2019-05-25,POPO,Sporting CP,n.E.,"start, full",120,,,,,ESPN no period info,타사 드 포르투갈 결승 스포르팅전 2-2(도스트 101·펠리페 120+1) 연장 뒤 승부차기 4-5. 상자 aet 칸은 비었지만 연장 골 기록 있음. TM 120
+3304319,2020-01-12,SUC,Real Madrid,n.E.,start out 56,56,559662,FT-Pens,1 2 3 4 5,out 56',yes (periods 3/4 present),수페르코파 결승 레알 마드리드전 0-0 연장 뒤 승부차기(ESPN 기간 3·4 있음). Herrera 56분 교체 아웃 — 연장 무관
+3307690,2020-01-23,CDR,Cultural Leonesa,n.V.,start out 46,46,565518,AET,1 2 3 4,out 45',yes (periods 3/4 present),코파 델 레이 쿨투랄 레오네사 원정 연장패(ESPN AET). Herrera 46분 교체 아웃 — 연장 무관
+4085405,2023-07-21,USMX,Orlando City SC,n.E.,bench in 61,29,667138,FT-Pens,1 2 5,in 61',no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4085420,2023-07-25,USMX,Santos Laguna,n.E.,"start, full",90,667154,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4143915,2023-08-02,USMX,CF Pachuca,n.E.,"start, full",90,684733,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4085385,2023-08-23,MLSP,Real Salt Lake City,n.V.,start out 96,96,670652,AET,1 2 3 4,out 96',yes (periods 3/4 present),US 오픈컵 준결승 RSL전 연장(ESPN AET). Herrera 96분(연장 전반 6분) 교체 아웃. TM 96
+4218773,2023-11-06,POUS,Real Salt Lake City,n.E.,"start, full",90,689611,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4218780,2023-11-11,POUS,Real Salt Lake City,n.E.,"start, full",90,689612,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4337612,2024-05-07,MLSP,Detroit City FC,n.E.,start out 46,46,702126,FT-Pens,1 2 3 4 5,out 45',yes (periods 3/4 present),US 오픈컵 디트로이트 시티전 승부차기(ESPN 기간 3·4·5 있음 = 연장 있음). Herrera 46분 아웃 — 무관
+4425906,2024-08-09,USMX,Deportivo Toluca,n.E.,start out 90+2,90,718419,FT-Pens,1 2 5,out 90'+2',no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4479037,2024-10-28,POUS,Seattle Sounders FC,n.E.,start out 81,81,722594,FT-Pens,1 2 5,out 81',no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4481941,2024-11-03,POUS,Seattle Sounders FC,n.E.,"start, full",66,722595,FT-Pens,1 2 5,,no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4699930,2025-08-20,USMX,Orlando City SC,n.E.,bench in 76,14,755881,FT-Pens,1 2 5,in 76',no ET periods in ESPN (shootout only?),리그스컵/MLS 플레이오프 1라운드(3전2선승): 무승부 뒤 연장 없이 바로 승부차기(ESPN 기간 1·2·5). TM 분 = 정규시간 기준
+4865792,2026-04-29,MLSP,Louisville City FC,n.V.,bench in 69,51,401869710,AET,1 2 3 4,in 69',yes (periods 3/4 present),"US 오픈컵 루이빌 시티전 연장(ESPN AET). Herrera 69분 투입, 101분 도움. TM 51 = 69→120"
+4873907,2026-05-19,MLSP,St. Louis CITY SC,n.E.,bench in 87,33,401871127,FT-Pens,1 2 3 4 5,in 87',yes (periods 3/4 present),US 오픈컵 세인트루이스전 연장 뒤 승부차기(ESPN 기간 3·4·5). Herrera 87분 투입 → TM 33 = 87→120
