@@ -193,14 +193,15 @@ PK_FIX = {}
 GOAL_EXCL = {}
 
 # TM 도움 개별 판정: key "현지 날짜|분" -> (넣음 여부, 근거). ESPN keyEvent 도움자가 마튀디인 도움은 자동으로 넣음.
-NO2 = "보완 조사(ESPN·UEFA·위키 경기 상자·maxifoot·구단·지역지 검색)로 두 번째 출처를 찾지 못함 — 2014.8 전 TM 단독 도움 선례대로 넣음"
+NO2 = "보완 조사(ESPN·UEFA·위키 경기 상자·maxifoot·L'Est-Éclair·구단·지역지 검색, 2차 보완에서 프랑스어·영어 경기 기사 재검색)로도 두 번째 출처를 찾지 못함"
 A_CHECK = {
-    "2005-10-02|71": (True, "TM(파스)만. " + NO2 + ". 득점 분도 출처마다 다름(TM 71, ESPN 79, 다른 경기 기록 72~73)"),
-    "2007-03-10|92": (True, "TM만. " + NO2),
-    "2007-09-15|21": (True, "TM만. " + NO2 + "(ESPN 22분 일란 골 도움자 없음)"),
-    "2008-10-02|76": (True, "TM만. " + NO2 + "(UEFA 2008 자료는 도움 미기록, ESPN 해설 도움자 없음)"),
+    "2005-10-02|71": (False, "출처 부족으로 뺌: TM(유형 Pass)만. " + NO2 + ". 득점 분도 출처마다 다름(TM 71, ESPN 79, 다른 경기 기록 72~73), ESPN 도움자 없음"),
+    "2007-03-10|92": (False, "출처 부족으로 뺌: TM만. " + NO2 + "(1-3 패배 경기, 경기 기사 못 찾음)"),
+    "2007-09-15|21": (True, "TM + maxifoot 경기 기사(2007-09-15, m.maxifoot.fr/football/article-4369.htm) 일란 두 번째 골 'profitant cette fois du travail de Matuidi et de son centre devant le but (2-0, 22e)' — 마튀디 크로스(ESPN 22분 일란 골 도움자 없음)"),
+    "2008-10-02|76": (True, "TM + UEFA.com 경기 기사 'St-Etienne and PSG lead French charge'(2008-10-02) 'Gomis put the result beyond doubt … with his second in the 76th minute after latching on to a Blaise Metuidi pass'(이름 오기) — 마튀디 패스(UEFA 2008 경기 기록은 도움 미기록, jpost 75분)"),
+    "2012-03-04|27": (True, "TM + ESPN 도움자 + maxifoot 경기 기사(article-14917) 'L'Argentin héritait du ballon aux 30 mètres, avant d'effectuer un joli une-deux avec Matuidi … de fusiller Ochoa dans la surface (27e, 1-0)', 'Matuidi est à l'origine de l'ouverture du score par Pastore' — 2대1 패스"),
     "2014-01-08|15": (True, "TM + maxifoot 경기 기사 'L'international tricolore sert en retrait Thiago Motta qui se jette et marque du bout du pied', 평점란 'Passeur décisif en prime pour Thiago Motta au quart d'heure'(maxifoot.fr/football/article-20686.htm)"),
-    "2014-03-16|14": (False, "굴절된 슈팅에서 나온 골: AP 'Matuidi had a goal attempt blocked by Jeremy Clement, but Ibrahimovic pounced on the loose ball', Sports Mole 'Matuidi's initial effort deflected into the path of Ibrahimovic', UEFA.com 'a deflected low drive'. maxifoot 경기 기사만 마튀디 크로스('centre depuis le côté gauche de la surface')로 적음 — 묘사 셋이 막힌/굴절된 슈팅이라 TM 도움을 뺌"),
+    "2014-03-16|14": (False, "막히거나 굴절된 슈팅에서 나온 골: AP 'Matuidi had a goal attempt blocked by Jeremy Clement, but Ibrahimovic pounced on the loose ball', Sports Mole 'Matuidi's initial effort deflected into the path of Ibrahimovic', UEFA.com 'a deflected low drive', FourFourTwo 경기 기사(fourfourtwo.com/news/ligue-1-psg-2-saint-etienne-0) 'Matuidi, who appeared to be offside, saw a shot blocked after being played in by Ibrahimovic' 뒤 이브라히모비치가 흘러나온 공을 넣음. maxifoot 경기 기사(article-21251)만 'Bayal remet malencontreusement le ballon dans la course de Matuidi … qui centre depuis le côté gauche de la surface pour la reprise croisée d'Ibra'로 크로스라 적음(AFP는 오프사이드 항의만). 묘사 넷이 막힌/굴절된 슈팅이라 TM 도움을 뺌"),
     # 2014.8 뒤 ESPN keyEvent 도움자가 없는 것
     "2015-04-08|81": (True, "TM + maxifoot·CulturePSG 경기 기사 'Lancé en profondeur par Matuidi suite à un contre, il évite Ruffier d'un grand pont avant de marquer de près (3-1, 81e)'"),
     "2016-05-21|82": (True, "TM + Europe 1 경기 기사(마튀디가 혼자 치고 올라가 이브라히모비치 두 번째 골 연결, 82분; maxifoot 81분)"),
