@@ -12,21 +12,24 @@ NOTE_LINES = [
     "친선경기·유소년·아약스 2군(욍 아약스, 에이르스터 디비시)·네덜란드 대표팀 경기 제외. 현역(바르셀로나)",
     "클럽별 경기·골·도움: " + ", ".join(f"{n} {y} {c3(v)}" for n, y, v in ST) + f". 출전 분 합계 {MIN_TOT:,}분",
     "출처: Transfermarkt 선수 경기 성적(경기 목록·출전 분)과 경기 기록(골 시각·골 순서·도움). ESPN 경기 기록(출전 명단·교체·득점자·도움자, 문자 중계), UEFA 공식 경기 기록(유럽 대회 명단·득점자·도움), "
-    "Sporting Life 문자 중계(에레디비시·국왕컵 득점자·도움자), afc-ajax.info 경기 기록, 경기 기사(NOS·nhnieuws·vi.nl·eredivisie.com·ajaxdaily·Goal.com·Sports Mole·Sky Sports·FC 바르셀로나 공식 보고서), "
+    "Sporting Life 문자 중계(에레디비시·국왕컵 득점자·도움자), afc-ajax.info 경기 기록, Foot Mercato 문자 중계, 경기 기사(NOS·nhnieuws·vi.nl·ELF Voetbal·Omroep West·eredivisie.com·ajaxdaily·Goal.com·Sports Mole·Sky Sports·FC 바르셀로나 공식 보고서), "
     "영어 위키백과 선수 통산 기록과 클럽 시즌 문서 경기 상자, 같은 경기 다른 선수 자료와 대조. "
     "모든 경기에 Transfermarkt 말고 경기 단위 출처(ESPN 명단·UEFA·afc-ajax.info)가 하나 이상 있고, 시즌·대회별 경기 수·골은 영어 위키백과 통산 기록과 같음(욍 아약스 행만 범위 밖)",
     f"골 판정: {NGo}골 모두 Transfermarkt 말고 두 곳 이상(ESPN·UEFA·영어 위키백과 경기 상자·같은 경기 다른 선수 자료)에서 득점자와 시각 확인(1분 안). 골 시각은 Transfermarkt 기준. "
     "2021.2.3 국왕컵 그라나다전 108분 골은 연장 골. 본인 자책골 없음",
     f"도움: Transfermarkt 도움 {TM_A}개 가운데 {NA}개. {_ESPN}개는 ESPN 경기 기록(문자 중계 도움자)이 같은 도움자로 확인(그중 4개는 UEFA 경기 기록도 같음). "
-    f"ESPN에 도움 정보가 없는 아약스 시절 도움과 국왕컵 레가네스전 {_ART}개는 Sporting Life 문자 중계 도움자·afc-ajax.info·경기 기사로 확인. 장면이나 도움자를 적은 기사·기록이 더 있는 7개: "
+    f"ESPN에 도움 정보가 없는 아약스 시절 도움과 국왕컵 레가네스전 {_ART}개는 Sporting Life 문자 중계 도움자·afc-ajax.info·경기 기사로 확인: "
     "2017.9.9 PEC 즈볼러전 88분 훈텔라르(Sporting Life·afc-ajax.info), 2017.10.25 KNVB 베이커르 더 데이크전 26분 시엄 더용(nhnieuws 기사 '프렝키 더용의 섬세한 패스'·afc-ajax.info), "
-    "2017.11.18 NAC전 75분 판더베이크(Sporting Life, ajaxdaily 경기 분석 '더용이 박스를 가로질러 판더베이크에게 패스'), 2017.11.26 로다전 75분 판더베이크(nhnieuws·eredivisie.com '더용의 크로스'·Sporting Life·afc-ajax.info), "
-    "2017.12.10 PSV전 64분 쇠네(Goal.com 기사 '쇠네가 더용의 패스를 받아 수비수를 제치고 슛'·Sporting Life), 2019.4.6 빌럼 II전 14분 판더베이크(NOS 기사 '도움을 준 프렝키 더용과 타디치의 연계'·afc-ajax.info·Sporting Life 헤더 패스 도움; Sky Sports 요약은 타디치의 헤더를 마지막 패스로 읽힘), "
+    "2017.11.18 NAC전 75분 판더베이크(Sporting Life, ajaxdaily 경기 분석 '더용이 박스를 가로질러 판더베이크에게 패스'), "
+    "2017.11.26 로다전 60분·85분 클라위버르트(Sporting Life, Goal.com 프랑스어 기사 '후반 두 골 모두 더용의 패스', Foot Mercato 문자 중계 도움자 더용, NOS '교체 투입된 더용의 도움들'; 60분 골은 eredivisie.com·Sky Sports가 25m 단독 골로 적어 패스한 선수 언급 없음), "
+    "같은 경기 75분 판더베이크(nhnieuws·eredivisie.com '더용의 크로스'·Sporting Life·afc-ajax.info), "
+    "2017.12.10 PSV전 64분 쇠네(Goal.com 기사 '쇠네가 더용의 패스를 받아 수비수를 제치고 슛'·Sporting Life), "
+    "2017.12.24 빌럼 II전 63분 클라위버르트(Sporting Life, ELF Voetbal 기사 '더용이 1-1 도움'; eredivisie.com은 '페널티 박스 가장자리에서 단독 골'), "
+    "2019.4.6 빌럼 II전 14분 판더베이크(NOS '도움을 준 프렝키 더용과 타디치의 연계', vi.nl·nhnieuws '타디치에게 공을 돌려받은 더용이 헤더로 판더베이크에게', afc-ajax.info·Sporting Life; Sky Sports 정리 기사만 타디치의 헤더를 마지막 패스로 적음), "
     "2020.1.30 국왕컵 레가네스전 59분 메시(Sports Mole 기사 '더용의 수비를 가르는 패스 뒤 메시의 슈팅이 굴절돼 들어감'·Goal.com '더용의 공간 패스'; ESPN·Sporting Life 도움자 없음). "
-    "나머지 5개는 Sporting Life 문자 중계와 Transfermarkt만 도움자로 적고 기사는 패스한 선수를 적지 않음(제외 사유인 리바운드·굴절·PK 유도가 아니라 넣음): "
-    "2017.11.26 로다전 60분 클라위버르트(eredivisie.com '단독 골', 25m 슛), 85분 클라위버르트(nhnieuws '침투 패스를 잡아 안으로 들어와 슛', NOS '교체 투입된 더용의 도움들'), "
-    "2017.12.24 빌럼 II전 63분 클라위버르트(eredivisie.com '페널티 박스 가장자리에서 단독 골'), 2018.12.2 ADO전 43분 더리흐트, 2019.2.24 ADO 원정 74분 지예흐(vi.nl·nhnieuws '중거리 슛', afc-ajax.info 도움 없음). "
     "뺀 것: PK를 얻어 낸 것 3개(2017.11.18 NAC전 66분 쇠네 PK, 2019.5.15 더 흐라프스합전 68분 타디치 PK, 2021.2.16 챔스 PSG전 27분 메시 PK). "
+    "출처 부족으로 뺀 것 2개: 2018.12.2 ADO전 43분 더리흐트(Sporting Life 문자 중계만 도움자 더용, 기사는 득점자만·afc-ajax.info 도움 없음), "
+    "2019.2.24 ADO 원정 74분 지예흐(Sporting Life 문자 중계만 도움자 더용, vi.nl·Omroep West·nhnieuws는 지예흐의 중거리 슛, afc-ajax.info 도움 없음). "
     "2021.1.13 수페르코파 레알 소시에다드전 51분 오야르사발 PK는 더용의 핸드볼로 얻은 상대 PK라 도움이 아님",
     "출전 분: Transfermarkt 그대로(교체·퇴장 기록으로 계산한 값과 같고 ESPN·UEFA 교체 시각과 1분 안). 연장 경기는 연장 포함 분(2018.12.19 KNVB 베이커르 로다전 120분, 2021.1.13 수페르코파 레알 소시에다드전 120분, "
     "2021.1.17 수페르코파 결승 아틀레틱전 120분, 2021.2.3 국왕컵 그라나다전 120분, 2021.3.3 국왕컵 세비야전 120분, 2022.1.20 국왕컵 아틀레틱전 61분 투입 59분, 2024.1.24 국왕컵 아틀레틱전 120분, "
