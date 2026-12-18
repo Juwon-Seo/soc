@@ -47,12 +47,12 @@
 - 2022-10-12 플젠 10분 마네: TM 유형 빈칸이지만 ESPN·UEFA 모두 도움 → 자동으로 넣음.
 - 2014.8 전(TM 선례):
   - 2012-12-19 포칼 1860 뮌헨 30분 데디치: sportal.de 문자 중계 "Nach einem langen Ball legt Goretzka, der Bülow überspringt, per Kopf ab auf DEDIC" → 넣음.
-  - 2012-12-19 같은 경기 78분 말트리츠: freenet.de 경기 데이터 득점 줄(검색 결과 요약 "3:0 Marcel Maltritz … L. Goretzka 78. Kopfball", 본문 402로 막힘)은 고레츠카 도움. sportal.de 문자 중계 79분은 "eine exakte Kopie des zweiten Treffers"(두 번째 골은 Rzatkowski 코너 → Sinkiewicz 머리 → Maltritz), 이번엔 다브로프스키가 먼 쪽으로 머리로 이어 줌 — 코너 키커 이름 없음. 서술이 엇갈리지만 반박이 결정적이지 않아 TM·freenet대로 넣음(사용자 확인). 빼면 63도움.
+  - 2012-12-19 같은 경기 78분 말트리츠(보완 조사 뒤 확정): freenet.de 경기 데이터 득점 줄(검색 결과 요약 "3:0 Marcel Maltritz … L. Goretzka 78. Kopfball")에 더해 miasanrot.de 관전 문자 중계(https://miasanrot.de/bochum-tsv1860-wie-ihr-habt-gewonnen/ , 2012-12-23 게재 게스트 글) 20:32 항목 "Goretzka verlängert den Ball zu dem unfassbaren Magic Maltritz der am zweiten Pfosten wieder per Kopf einnickt"(르자트코프스키 코너킥 → 고레츠카 머리로 연장 → 먼 쪽 골대 말트리츠). 같은 글 20:30 항목 2:0은 르자트코프스키 코너 → 진키에비치 → 말트리츠 플라잉 헤더로 TM(진키에비치 도움)과 일치. sportal.de 문자 중계만 3:0 연결자를 다브로프스키로 적음 → TM·freenet·miasanrot 세 곳 대 한 곳, 넣음(64 유지). SPOX 경기 기사(http://www.spox.com/de/sport/fussball/dfbpokal/saison-2012-2013/achtelfinale/bochum-1860/vfl--tsv-1860--spielbericht-bochum-wirft-die-loewen-aus-dem-pokal-und-steht-im-viertelfinale.html)는 "Maltritz traf dann aber noch zweimal aus kurzer Distanz per Kopf"만, rtvslo.si(https://www.rtvslo.si/sport/nogomet/dedic-zadel-bochum-z-visoko-zmago-v-cetrtfinale/298443)는 '코너 뒤 헤더'만 — 연결자 없음. TNT Sports·Eurosport 경기 페이지는 득점자·분(77·79)만. 30분 데디치 도움은 SPOX(고레츠카 헤더 연결)·rtvslo.si("Leon Goretzka je podal do Dedića")도 확인.
   - 2012-10-30 포칼 하벨제 30분 이아시빌리: SPOX 2라운드 정리 기사 '25미터 강슛', DFB 데이터센터 도움자 없음(분 46 표기는 오류) — 반박 아님, TM대로.
   - 2012-12-08 드레스덴 25분 다브로프스키: kopane.de 경기 기사 "In der 25. Spielminute legte Dabrowski zum 0:2 nach"(장면 없음), ESPN 문자 중계 세트피스 뒤 슈팅(도움자 없음) — 반박 아님, TM대로.
   - 나머지 5개(2012-11-18 산트하우젠·12-16 파더보른·2013-04-14 코트부스·04-19 장크트파울리, 2014-04-20 슈투트가르트 살러이)는 ESPN 문자 중계 'Assisted by Leon Goretzka'도 있음. 2014.8 전 합계 9개.
 - 2014.8 이후 도움 55개 가운데 50개는 TM + ESPN keyEvent 도움자 고레츠카(그중 UEFA API 도움도 같은 것 9개, TM 유형 빈칸 플젠 포함), 5개는 위 쟁점(드로흐터젠·브레멘·바이에른전·도르트문트·우니온).
-- 넣지 않은 다른 출처 단독: 2020-11-25 챔스 잘츠부르크 52분 코망 골(ESPN keyEvent·문자 중계와 goal.com 라인업 화면만 고레츠카 도움 — 둘 다 같은 데이터 공급 계열일 가능성. TM은 'Deflected shot on goal' 도움자 없음, UEFA API 도움 없음. fcbayern.com·goal.com 문자 중계: 고레츠카가 공을 빼앗아 코망에게 패스 → 코망 25미터 슈팅이 뵈버 맞고 크게 굴절. com.js 같은 골 행도 도움 표기 없음). 넣으면 65도움.
+- 넣지 않은 다른 출처 단독: 2020-11-25 챔스 잘츠부르크 52분 코망 골(보완 조사 뒤 확정, 뺌 유지): ESPN keyEvent·문자 중계만 고레츠카 도움. TM 'Deflected shot on goal' 도움자 없음, UEFA API(raw/uefa_events.csv, 경기 2029423)는 코망 골·도움 행 없음. 장면: 고레츠카가 공을 빼앗아 코망에게 → 코망이 왼쪽에서 안으로 들어와 박스 가장자리 슈팅이 뵈버 맞고 크게 굴절. DFB 데이터센터(https://datencenter.dfb.de/en/data-center/champions-league/18385/group-a/2320118) 52분 'Maximilian Wöber' 자책골, bundesliga.com 문자 중계(https://www.bundesliga.com/en/bundesliga/news/bayern-munich-red-bull-salzburg-champions-league-live-line-ups-stats-lewandowski-13656) "a strike that takes a heavy deflection … it has now gone down as a Maximilian Wöber own goal", 90min.de(https://www.90min.de/posts/3-1-gegen-salzburg-fc-bayern-schon-sicher-gruppenerster) "sein Schuss von Wöber unhaltbar abgefälscht … Eigentor", 득점 목록 '2:0 Wöber (52., Eigentor)'. fcbayern.com 경기 보고(검색 결과 요약, 본문 403)도 52분 Wöber (OG). → 굴절·상대 자책골이라 도움 규칙상 제외. 넣으면 65도움. 참고: com.js 같은 경기 52분 코망 골 행은 독일 쪽 기록(자책골)과 다르나 UEFA·TM은 코망 골 — 다른 선수 자료라 고치지 않고 보고만.
 
 ## 대회·합산
 - 대회 코드: 같은 경기 다른 선수 자료 441경기 코드, 나머지 69경기는 리그(L1·L2·GB1 → 리그), DFL-슈퍼컵 → 국내컵 결승, 컵·유럽 대회 12경기 경기별(build CUP_CODE: DFB-포칼 1·2라운드·16강 dc, 2012-13 8강 슈투트가르트 dk, 2017-18 준결승 프랑크푸르트 dsf, 챔스 조별 FCSB·2026-27 리그 단계 바이킹 clg, 유로파 조별 아스테라스·크라스노다르 elg, 리그컵 2026-27 4라운드 본머스 dc). UEFA 슈퍼컵 2020(세비야)은 lew.js 등 같은 경기 코드(결승 비중).
@@ -82,7 +82,7 @@
 
 ## 사용자 확인 필요
 1. 빗맞은 슈팅이 동료에게 간 2개(2018-02-10 디산토, 2019-04-24 뮐러) 넣음. 둘 다 빼면 62도움.
-2. 2012-12-19 1860 뮌헨 78분 말트리츠 골 도움(freenet·TM 대 sportal 문자 중계 엇갈림) 넣음. 빼면 63도움.
+2. (보완 뒤 해소) 2012-12-19 1860 뮌헨 78분 말트리츠 골 도움: TM·freenet·miasanrot 관전 문자 중계 세 곳이 고레츠카 연결, sportal만 다브로프스키 → 넣음 확정. 빼면 63도움.
 3. 2024-02-03 케인 골(골키퍼가 놓친 크로스) 뺌. 넣으면 65도움.
-4. 2020-11-25 잘츠부르크 코망 골(ESPN 계열만 도움, 굴절 슈팅) 안 넣음. 넣으면 65도움.
+4. (보완 뒤 해소) 2020-11-25 잘츠부르크 52분 골: 크게 굴절, DFB 데이터센터·bundesliga.com·90min.de는 뵈버 자책골 → 뺌 확정. 넣으면 65도움.
 5. 하벨제 라벨 팀 수 18(탈퇴 2팀 포함) / 코트부스 2019-20 기존 라벨 18팀 대 표 17팀.

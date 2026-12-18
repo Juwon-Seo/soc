@@ -190,8 +190,8 @@ A_CHECK = {      # 개별 판정(judgments.md 도움 절): key "현지 날짜|�
     # 2014.8 전(TM 선례) 가운데 쟁점
     "2012-10-30|30": (True, "2014.8 전 TM(유형 빈칸). SPOX 포칼 2라운드 정리 기사는 이아시빌리의 25미터 중거리 슛 동점골로만 적고 DFB 데이터센터는 도움자를 적지 않음(반박 아님) — TM대로(사용자 확인)"),
     "2012-12-08|25": (True, "2014.8 전 TM(유형 Header). 경기 기사(kopane.de)·ESPN 문자 중계는 다브로프스키 득점만 적음(세트피스 뒤 슈팅, 도움자 언급 없음) — 반박 자료 없어 TM대로(사용자 확인)"),
-    "2012-12-19|30": (True, "2014.8 전 TM(유형 빈칸) + sportal.de 문자 중계 30분 '긴 패스를 고레츠카가 뷜로를 넘어 머리로 데디치에게 떨어뜨려 줌'"),
-    "2012-12-19|78": (True, "2014.8 전 TM(유형 빈칸) + freenet.de 경기 데이터 득점 줄 '3:0 Maltritz, L. Goretzka 78. Kopfball'(검색 결과 요약). sportal.de 문자 중계는 '두 번째 골과 똑같이 코너킥이 다브로프스키에게 맞고 먼 쪽 골대로 이어져 말트리츠' — 키커 이름 없이 서술이 엇갈림(사용자 확인)"),
+    "2012-12-19|30": (True, "2014.8 전 TM(유형 빈칸) + sportal.de 문자 중계 30분 '긴 패스를 고레츠카가 뷜로를 넘어 머리로 데디치에게 떨어뜨려 줌', SPOX 경기 기사(고레츠카 헤더 연결)·rtvslo.si 기사('Leon Goretzka je podal do Dedića')도 같음"),
+    "2012-12-19|78": (True, "2014.8 전 TM(유형 빈칸) + freenet.de 경기 데이터 득점 줄 '3:0 Maltritz, L. Goretzka 78. Kopfball'(검색 결과 요약) + miasanrot.de 관전 문자 중계(2012-12-23 게재, 20:32 항목 'Goretzka verlängert den Ball zu dem unfassbaren Magic Maltritz der am zweiten Pfosten wieder per Kopf einnickt' — 르자트코프스키 코너킥을 고레츠카가 머리로 이어 줌, 20:30 항목 2:0은 르자트코프스키 코너 → 진키에비치 → 말트리츠로 TM과 같음). sportal.de 문자 중계만 다브로프스키가 이어 줬다고 적음(한 곳) → 넣음. SPOX 경기 기사·rtvslo.si는 '짧은 거리 헤더'·'코너 뒤 헤더'로 연결자 없음"),
     # 2014.8 뒤 — 쟁점
     "2015-11-08|71": (True, "TM(Cross) + 도르트문트 구단 경기 보고 득점 줄 'Huntelaar (71., Goretzka)' + ran.de·SPOX 문자 중계 '고레츠카 오른쪽 크로스를 소크라티스가 완전히 놓쳐(unterschätzt) 공이 훈텔라르에게 흘러가 로빙' — 상대 수비가 공을 건드리지 못한 크로스라 굴절 아님"),
     "2017-04-28|18": (False, "TM은 Pass로 적지만 경기 기사(Weser-Kurier '레노가 고레츠카 슈팅을 두 번 막았고 그 대가로 쇠프가 3미터에서 밀어 넣음', The Germanz 같은 서술)는 골키퍼 리바운드 골. ESPN 도움자 없음"),
@@ -267,7 +267,7 @@ for gid in sorted(EVS, key=lambda k: (ldate(G[k]) if k in G else "", k)):
     if (cnt["h"], cnt["a"]) != tuple(map(int, fin.split("-"))) and MI[gid]["addition"] == "none":
         judg.append(("경기 기록 골 수와 최종 스코어 다름", ldate(g), opp(g), cnt, MI[gid]["final"]))
 
-ADD_A = []   # TM에 고레츠카 도움 행이 없는 도움: 없음(ESPN만 적은 2020.11.25 잘츠부르크 52분 코망 골은 넣지 않음 — judgments.md)
+ADD_A = []   # TM에 고레츠카 도움 행이 없는 도움: 없음(ESPN만 적은 2020.11.25 잘츠부르크 52분 코망 골은 넣지 않음 — 슈팅이 뵈버 맞고 크게 굴절, DFB 데이터센터·bundesliga.com 문자 중계·90min.de는 뵈버 자책골로 적음, UEFA는 코망 골·도움 없음 — judgments.md)
 cnt_ = collections.Counter()
 for r in raw_rows: cnt_[(r[1], r[0])] += 1
 for gid, g in G.items():
