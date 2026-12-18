@@ -1,8 +1,8 @@
 # 모하메드 쿠두스 판정 기록
 
 - 프리셋 `kudus`, 접두어 `KDS`(kds.js), TM 543499, ESPN 266599, RW(보조 AM·LW), 가나(GH), 현역(토트넘). 2026-12-18까지(마지막 경기 2026-12-14 헐 시티 원정 90분).
-- 결과: 265경기 64골(PK 4) 33도움, 출전 17,469분. 기록 행 97(골 64·도움 33), 두 경기 합산 6행 3경기. 행 목록은 build_kudus.py 출력(kudus.json).
-- 클럽별(경기·골·도움·분): 노르셸란 57·14·3·4,013 / 아약스 87·27·12·4,300 / 웨스트햄 80·19·10·6,232 / 토트넘 41·4·8·2,924.
+- 결과: 265경기 64골(PK 4) 32도움, 출전 17,469분. 기록 행 96(골 64·도움 32), 두 경기 합산 6행 3경기. 행 목록은 build_kudus.py 출력(kudus.json).
+- 클럽별(경기·골·도움·분): 노르셸란 57·14·3·4,013 / 아약스 87·27·11·4,300 / 웨스트햄 80·19·10·6,232 / 토트넘 41·4·8·2,924.
 - 클럽 키: norkd(~2020-07-10) · ajxkd(~2023-08-27) · whukd(~2025-07-10) · totkd.
 
 ## 범위
@@ -10,6 +10,7 @@
 - 범위 밖: 노르셸란 2군(DKRE/DKRQ 6경기), 욍 아약스(에이르스터 디비시 5경기 — 2군 팀), 가나 대표·U20·U17, 친선.
 - en.wiki Career statistics(2026-12-06 경기까지) 시즌·대회별 경기·골 전부 일치(차이는 그 뒤 2026-12-14 헐 시티전 1경기).
 - 경기 단위 두 번째 출처: 261경기 ESPN 명단(유럽 대회 32경기는 UEFA API 명단도). **덴마크 컵 4경기(2018-09-26 HB 쾨게 90분·2018-12-05 벤시셀 90분·2019-10-09 벤시셀 90분·2019-10-31 코펜하겐 54분 투입 36분)는 TM만** — ESPN 경기 없음, SuperStats는 수페르리가만, TNT Sports 문자 중계·fck.dk 하이라이트는 명단 없음. 2019-10-31은 웹 검색 요약에 '54분 아부 대신 쿠두스 투입'(TM 교체와 같음)이 보였으나 원문을 확인하지 못함. 위키 시즌 표 컵 경기 수(2018-19 2·2019-20 2)와 일치하고 골·도움이 없어 출전 행만 넣음(SOC 영향 없음).
+  - **보완 조사(덴마크 컵 4경기)**: DR·TV2·Tipsbladet·Bold·DBU·fcn.dk 검색에서 경기 보고·명단 못 찾음. 경기 자체(날짜·스코어·득점자)만 확인: fck.dk 경기 예고(https://www.fck.dk/en/node/45237 — 'FCN beat Vendsyssel FF 2-0 in the third round', 2019-10-31 17:30 파르켄), fck.dk 하이라이트(node/45381 'FCK 4-1 FCN'), TNT Sports 문자 중계(tntsports.co.uk …/live-fc-copenhagen-fc-nordsjaelland_mtc1124285 — 득점자만, 명단 탭 내용 없음). 쿠두스 출전·교체(54분 아부 대신)는 접속 금지 기록 사이트의 검색 요약에만 보여 근거로 쓰지 않음. 결론: 넣은 채 둠 — TM 경기 목록이 경기·출전 분의 기본 출처이고(선발·교체 시각까지 있음), 영어 위키백과 시즌 컵 경기 수(2018-19 2·2019-20 2)와 같으며 골·도움이 없어 SOC 영향 없음(출전 분 306분만). 설명에 조사 경위를 적음.
 
 ## 날짜·출전 분
 - 날짜: TM 현지 날짜(CET 자정 자리표시 0). 다른 선수 자료 같은 경기 180경기와 날짜 차이 0 — 아래 흐로닝언 1경기 제외.
@@ -25,23 +26,23 @@
 - 2024-03-30 뉴캐슬 45+10분 골(분 55, 전반 추가시간) — 48분 도움보다 앞(점검 정렬을 45+x 우선으로 고침).
 - 본인 자책골 0.
 
-## 도움 (TM 37 → 33)
+## 도움 (TM 37 → 32)
 모두 2014.8 이후 → TM + 두 번째 출처.
 
-넣은 33:
+넣은 32:
 - 29개: TM + ESPN keyEvent 도움자 쿠두스(2개는 UEFA API ASSIST도: 2022-09-07·2022-11-01 레인저스). 그중 2개는 TM 도움 유형 빈칸(2024-08-28 리그컵 본머스 88 보언, 2025-05-11 맨유 26 수첵) — ESPN 해설 'Assisted by Mohammed Kudus'. 2023-05-16 흐로닝언 68 브로베이는 ESPN 재개 경기 해설.
-- 4개 개별 판정(build A_CHECK):
+- 3개 개별 판정(build A_CHECK, 덴마크 리그):
 
 | 날짜 | 분 | 득점자 | 근거 |
 |---|---|---|---|
 | 2018-09-15 란데르스(홈) | 23 | 아몬 | **SuperStats**(덴마크 수페르리가 통계 사이트) 경기 기록 superstats.dk/kampe/5455 'Jonathan Amon Assist: Mohammed Kudus 1-0 23'' + 선수 시즌 기록(15.09.18 FCN-RFC 도움 1). ESPN 덴마크 리그는 도움 정보 없음. Sporting Life 경기 페이지(56173)는 득점자만 |
 | 2019-04-19 OB 원정 | 87 | 스코우 올센 | SuperStats kampe/5606 '87' 0-2 Andreas Skov Olsen Assist: Mohammed Kudus' + 선수 시즌 기록(19.04.19 OB-FCN 도움 1) |
 | 2019-12-13 올보르 원정 | 3 | 마티아스 라스무센 | SuperStats kampe/5779 '3' 0-1 Mathias Rasmussen Assist: Mohammed Kudus' + 선수 시즌 기록(13.12.19 AaB-FCN 도움 1) |
-| 2023-05-21 위트레흐트(홈) | 68 | 브로베이 | 아약스 공식 경기 보고(english.ajax.nl/articles/ajax-finish-last-home-match-of-the-season-with-a-win) 'A cross pass done by Hato was passed back by Kudus to Brobbey, who shot the ball into an empty goal: 2-1' + ajax.supporters.nl 경기 보고(verslag/997) 'Tadić stuurde Hato weg, die gaf voor op Kudus en de Ghanees kopte de bal voor het doel waar Brobbey de 2-1 binnenschoot'(TM 유형 Header). **쟁점**: 같은 기사에 브로베이 인터뷰 '쿠두스는 골문으로 헤더하려 했다'(의도한 슈팅이 브로베이에게 감). 키퍼·골대 리바운드가 아니라 같은 팀 선수가 이어받아 넣은 골이라 디 마리아 재검토(2026.11.26 사용자 결정: 같은 팀 선수가 방향만 바꾼 골은 도움) 기준으로 넣음. ESPN 해설·Sports Mole 도움자 없음, NOS '브로베이가 밀어 넣어 2-1'(패스한 선수 언급 없음), GhanaWeb 기사 제목 검색 요약에 '쿠두스 도움'(본문은 접속 차단) |
 
 - SuperStats 근거: 수집 때 Soccerway 검색 요약으로만 보였던 덴마크 3개를 SuperStats 경기 기록(Kampforløb 득점자·도움자)과 선수 시즌 기록 두 페이지로 확인. SuperStats 2018-19 도움 합계 2(란데르스·OB)·2019-20 1(올보르) = TM 노르셸란 리그 도움 3과 같음.
 
-뺀 4(제외 유형):
+뺀 5(제외 유형):
+- **2023-05-21 위트레흐트(홈) 68 브로베이(보완 조사로 넣음 → 뺌)**: 키퍼 선방 뒤 리바운드 골. ESPN 문자 중계(Opta, raw/_bulk espn/sum_637483.json·espn.com gameId 637483) 67:46 'Attempt saved. Mohammed Kudus (Ajax) header from the right side of the six yard box is saved in the centre of the goal. Assisted by Jorrel Hato with a cross' → 67:48 'Goal! Ajax 2, FC Utrecht 1. Brian Brobbey (Ajax) left footed shot from very close range to the bottom left corner.' + NOS 경기 기사(https://nos.nl/artikel/2475921-ajax-doet-tegen-utrecht-wat-het-moet-doen-maar-weet-nog-niet-waar-het-aan-toe-is) 'Na kansen voor Bergwijn en Mohamed Kudus (twee reddingen Vasilis Barkas) maakte Brobbey met een intikker de 2-1' + 브로베이 경기 뒤 인터뷰 '쿠두스는 골문으로 헤더하려 했다'(ajax.supporters.nl verslag/997, 지금은 404) + Sports Mole 문자 중계(검색 요약: 쿠두스 6야드 박스 헤더가 골문 가운데에서 막힘; 페이지는 410). 반대쪽: 아약스 공식 경기 보고(https://english.ajax.nl/articles/ajax-finish-last-home-match-of-the-season-with-a-win) 'A cross pass done by Hato was passed back by Kudus to Brobbey, who shot the ball into an empty goal: 2-1', ajax.supporters.nl '쿠두스가 골문 앞으로 헤더', GhanaWeb 'with an assist from his compatriot Mohammed Kudus'(검색 요약, 본문 차단), TM 유형 Header. 독립 출처 두 곳(ESPN/Opta·NOS)이 '슈팅 → 키퍼 선방 → 밀어 넣음'으로 적고 득점자 본인 말도 슈팅이라 '슈팅 리바운드' 제외 유형으로 판정. 구단 보고는 장면을 줄여 적은 것으로 봄. 넣으면 33도움(아약스 12).
 - 2023-11-04 브렌트퍼드 26 보언: TM 'Shot on goal'. Sports Mole 경기 기사(sportsmole.co.uk …/brentford-beat-west-ham-united-in-five-goal-thriller_528261.html) '쿠두스가 벤라마의 크로스를 골대로 돌려놓은 뒤 보언이 가까운 거리에서 밀어 넣음(converted from close range after Kudus had directed a cross from Said Benrahma against the post)' — 골대 리바운드 골, ESPN 도움 없음.
 - 2024-02-01 본머스 61 워드프라우스 PK: 'Penalty: Fouled player'(PK 유도).
 - 상대 자책골 유도 2: 2023-11-25 번리 86 오셰이, 2025-09-20 브라이턴 82 판헤케(ESPN Own Goal, 도움 없음).
@@ -54,7 +55,7 @@
 - 합산 6행 3경기: 2023-02-23 우니온 베를린 원정 2차전 [2,0,0,0,0,1](1차전 0-0, TM 차전 정보), 2023-08-24 루도고레츠 원정 1차전 [1,0,0,0,0,1] 3골(MANUAL_TIE: 2차전 2023-08-31 암스테르담 0-1, ESPN 685895·ajax.nl — 쿠두스는 그 전 이적), 2024-03-14 프라이부르크 홈 2차전 [2,1,0,1,0,1] 2골(1차전 0-1). 원정 다득점: 2021-22부터 없음.
 
 ## 상대 Elo
-- 같은 경기 다른 선수 24행, 기존 팀×시즌 50행, 직접 라벨 23행(16팀×시즌, man_kudus.py). 통합표 차이(TABLE_DIFF) 0.
+- 같은 경기 다른 선수 25행, 기존 팀×시즌 48행, 직접 라벨 23행(보완 조사 뒤 재빌드: 위트레흐트 도움 행 빠짐, 새로 들어온 다른 선수 자료로 1행이 '같은 경기'로 옮김 — 값 차이 0)(16팀×시즌, man_kudus.py). 통합표 차이(TABLE_DIFF) 0.
 - 직접 라벨(모두 elo/league_points_other.json 표의 최종 순위):
   - 덴마크 1부 2018-19 `N위/14팀 (Superliga, 챔피언십 라운드 뒤 최종 순위)`: 란데르스 11·미트윌란 2·에스비에르 3·OB 5·코펜하겐 1.
   - 덴마크 1부 2019-20: 란데르스 12·실케보르 10·호브로 13·쇠뉘르위스케 8·륑뷔 9·올보르 5·호르센스 11·에스비에르 14.
@@ -78,6 +79,6 @@
 - 동료 자료의 쿠두스 도움 행(arb 1·dta 6) 모두 같은 분·스코어. 쿠두스 도움 → 동료 골 행(dta 1·jmd 1·rch 3) 같음. 같은 경기 Elo·lv·대회·합산 차이 0.
 
 ## 사용자 확인 필요
-1. 2023-05-21 위트레흐트 68분 브로베이 도움: 쿠두스의 헤더가 슈팅 의도였다는 브로베이 인터뷰가 있음(아약스 공식 보고는 '돌려줌'). 넣은 쪽 기본값, 빼면 32도움.
+1. 2023-05-21 위트레흐트 68분 브로베이: 보완 조사로 뺌(ESPN/Opta 문자 중계·NOS가 키퍼 선방 뒤 리바운드). 아약스 공식 보고는 '돌려줌'이라 넣는 쪽 근거도 있음 — 넣으면 33도움.
 2. 흐로닝언 중단 경기 날짜 2023-05-16(재개일) — dta.js는 05-14. 값 영향 없음, 통일 여부.
-3. 덴마크 컵 4경기 TM만 경기 단위 출처(골·도움 없음, 출전 행만).
+3. 덴마크 컵 4경기 TM만 경기 단위 출처(보완 조사로도 명단 출처 못 찾음, 넣은 채 둠 — 골·도움 없음, 306분).
