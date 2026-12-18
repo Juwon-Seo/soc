@@ -2167,5 +2167,4 @@ kuwmik:["#FFFFFF", "#E30613"],
 "zenar":["#0091D2", "#FFFFFF", "#7AC7EC"],
 "arsar":["#EF0107", "#FFFFFF"],
 "kubar":["#FFD700", "#008000"],
-"kaiar":["#FFD100", "#000000"]
-};
+"kaiar":["#FFD100", "#000000"],"norkd":["#FF0000", "#FFD700", "#00205B"],"ajxkd":["#FFFFFF", "#D2122E"],"whukd":["#7A263A", "#1BB1E7"],"totkd":["#FFFFFF", "#132257"],"boclg":["#005BA4", "#FFFFFF"],"s04lg":["#004D9D", "#FFFFFF"],"fcblg":["#DC052D", "#FFFFFF", "#0066B2"],"avllg":["#670E36", "#95BFE5"],"trobmt":["#0055A4", "#FFFFFF"],"stebmt":["#139A5A", "#FFFFFF"],"psgbmt":["#003665", "#D32A31", "#FFFFFF"],"juvbmt":["#000000", "#FFFFFF"],"miabmt":["#F7B5CD", "#231F20"],"sunjhd":["#EB172B", "#FFFFFF", "#000000"],"covjhd":["#59CBE8", "#FFFFFF"],"livjhd":["#C8102E", "#FFFFFF"],"etfjhd":["#00843D", "#E4002B", "#FFFFFF"],"ajxjhd":["#FFFFFF", "#D2122E"],"brejhd":["#E30613", "#FFFFFF", "#000000"],"chejhd":["#034694", "#FFFFFF", "#DBA111"],"leeml":["#FFFFFF", "#1D428A", "#FFCD00"],"swiml":["#D71920", "#FFFFFF"],"newml":["#000000", "#FFFFFF"],"avlml":["#670E36", "#95BFE5"],"mciml":["#6CADDE", "#FFFFFF", "#001B40"],"livml":["#C8102E", "#FFFFFF"],"briml":["#0057B8", "#FFFFFF"]};
