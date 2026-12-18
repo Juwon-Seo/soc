@@ -93,3 +93,5 @@ TM 업적 페이지(raw/honours.csv): LG "20/21 아틀레티코"·"12/13 모나�
 - Saudi Gazette·LaLiga 문자 중계 근거는 WebSearch 요약(이 세션에서 해당 사이트 직접 열람 불가: sportsmole·saudigazette·atleticodemadrid.com DNS 차단).
 - 2014-08 전 TM 단독 도움 8개 다른 출처 대조는 발랑시엔전 1개만.
 - 중국 슈퍼리그 순위값(모형 추정), 사우디 2부 1300·스페인 4부 1150 추정, 사우디 2026-27 순위는 진행 중 시즌 현재 순위.
+
+- (2026-12-18 보완) 2022-12-29 엘체전 날짜: 정본 crr.js를 12-30에서 12-29로 고침(Fox Sports·Football España·AP 목요일 경기). 다시 빌드할 때 같은 수정 필요.
