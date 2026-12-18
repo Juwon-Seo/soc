@@ -41,9 +41,14 @@ for _k in EVS: EVS[_k].sort(key=lambda e: (int(e["minute"] or 0), sum(map(int, e
 # 저장소 amo.js·jfx.js는 12-29, crr.js·grz.js는 12-30(고치지 않고 보고).
 DATE_FIX = {"3886463": "2022-12-29"}
 # 출전 분: TM 그대로. 연장 12경기 모두 ESPN 연장 기간·교체와 맞음(raw/extra_time_check.csv).
-# 예외 2013-04-07 헤타페 홈: TM 71분 교체 아웃, ESPN 62분·구단 기사 'Koke (Óliver, 61')'·Público 'Koke (Oliver, min. 62)' — 세 출처가 61~62분으로 같아 62분.
-# 그 밖의 차이(2009-09-19 바르셀로나 TM 67분 투입/ESPN 71, 2010-05-08 히혼 TM 65/ESPN 82 등)는 확인 자료 없어 TM(선례).
-MIN_FIX = {"2243181": 62}
+# 예외(TM과 다른 쪽을 독립 출처 둘 이상이 가리키는 교체 시각):
+#  2013-04-07 헤타페 원정: TM 71분 교체 아웃 → 62분. ESPN out 62', Público 'Koke (Oliver, min. 62)'(publico.es/deportes/empate-bostezos-coliseum.html),
+#    colombia.com 'Koke (Oliver, min. 62)', 구단 경기 기사 'Koke (Óliver, 61')', Sports Mole 문자 중계 63분 'Koke is replaced by Oliver Torres'.
+#  2009-09-19 바르셀로나 원정: TM 67분 투입 → 71분. ESPN 71', Infoatleti(infoatleti.es/partido/20090919) 71', fichajes.com 'saltó al campo en el minuto 71'.
+#  2012-04-29 베티스 원정: TM 60분 투입 → 58분. ESPN 58', Infoatleti(infoatleti.es/partido/20120429) 58' (Eurosport 59').
+#  2012-11-25 세비야 홈: TM 76분 교체 아웃 → 78분. ESPN 78', Forza Atleti 'Koke (Raúl García, 78')', Infoatleti 라울 가르시아 78분 투입(Sin complejos 77').
+# TM 그대로: 2010-05-08 히혼 TM 65분 투입 — Infoatleti(infoatleti.es/partido/20100508)도 65분, ESPN만 82분.
+MIN_FIX = {"2243181": 62, "955817": 19, "1125578": 32, "2243011": 78}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 OPP_RENAME = {}
 def opp(g):
@@ -198,14 +203,19 @@ def tm_min(e):
 
 # 골 시각은 TM 그대로(다른 출처와 차이: 2011.5.15 툰 53분 — TM·ESPN·fcb-archiv 53, 영어 위키 경기 상자 45; 2016.9.17 헐 TM 90+3 / ESPN 90+2;
 # 2015.10.31 헤르타 PK TM 55 / ESPN 54; 2023.5.28 울버햄프턴 11·14분 두 골 — ESPN만 순서를 바꿔 적음). 고친 것 없음.
-EV_MIN_FIX = {}
+# 고친 것: 2018-10-03 브뤼헤 홈 코케 골 TM 90+3 → 90+4(UEFA 공식 경기 기록 90+4, 영어 위키백과 경기 상자 90+4, 그리즈만 자료의 같은 골 도움 행 90+4. ESPN·TM만 90+3).
+EV_MIN_FIX = {("3097979", "90+3", ME): "90+4"}
 PK_FIX = {}
 GOAL_EXCL = {}
 
 A_CHECK = {      # 개별 판정(judgments.md 4절): key "현지 날짜|분" -> (넣음 여부, 근거). ESPN keyEvent 도움자가 코케인 2014.8 이후 도움은 자동으로 넣음.
     # 2014.8 전(TM 선례) 가운데 쟁점
-    "2012-04-29|94": (True, "2014.8 전 TM(코너). ESPN은 도움자 없음, 경기 기사(구단·colombia.com·Eurosport)는 코너킥에서 팔카오 헤더로 적되 키커 이름은 없음 — 반박 자료 없어 TM 선례"),
-    "2013-03-17|47": (False, "출처 충돌: ESPN 문자 중계 'Assisted by Miranda following a set piece', 구단 경기 기사 '코케 측면 프리킥 → 미란다 터치 → 코스타 먼 쪽 포스트'. Público·Sports Mole은 코케 프리킥을 코스타가 넣었다고만 적음 — 마지막 터치가 미란다라는 구체적 묘사 두 곳이 있어 TM 도움을 뺌"),
+    "2012-04-29|94": (False, "출처 부족: TM(코너)만 코케 도움. ESPN 도움자 없음, Infoatleti 도움자 없음, 경기 기사(구단·colombia.com·Eurosport·diariodeleon·Sports Mole·siempreatletico·Nueva Era Deportiva)는 코너킥에서 팔카오 헤더라고만 적고 키커 이름이 없음 — 두 번째 출처가 없어 뺌"),
+    "2012-03-08|24": (True, "2014.8 전 TM + UEFA 경기 보고서 'pulled Koke's flighted pass from the air … finished under goalkeeper Cenk Gönen'(uefa.com 'Atlético advantage reduced by old boy Simão')"),
+    "2013-05-17|99": (True, "2014.8 전 TM + Reuters(Al Jazeera) 'Koke's second attempt at a cross from the right was flicked in at the near post by Miranda', Fox Sports 'Miranda headed in Jorge Koke Resurreccion's cross'"),
+    "2014-01-23|41": (True, "2014.8 전 TM + Sports Mole 경기 기사 'Koke swung in a cross for Diego Godin to attack', El Universo 'rematar de cabeza un preciso centro de Koke'"),
+    "2014-01-29|86": (True, "2014.8 전 TM + Libertad Digital 문자 중계 86분 'La pone Koke en largo hacia Diego Costa', 구단 경기 기사(코케 패스로 코스타 일대일)"),
+    "2013-03-17|47": (False, "출처 충돌: ESPN 문자 중계 'Assisted by Miranda following a set piece', 구단 경기 기사 'una falta ejecutada por Koke, prolonga Miranda de cabeza al segundo palo'. Público·Reuters(Al Jazeera)·Fox Sports·Sports Mole·Forza Atleti는 코케 프리킥을 코스타가 넣었다고만 적고 미란다를 언급하지 않음(부정하지도 않음) — 마지막 터치(머리 연결)가 미란다라는 구체적 묘사 두 곳이 있어 TM 도움을 뺌"),
     # 2014.8 뒤 — 쟁점
     "2015-04-07|10": (False, "슈팅 리바운드(TM 'Shot on goal'). Sports Mole 경기 기사: 코케의 슈팅을 룰리가 막아 낸 공을 그리즈만이 가까이서 넣음, ESPN 도움자 없음"),
 }
