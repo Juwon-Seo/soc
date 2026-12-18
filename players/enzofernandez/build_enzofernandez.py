@@ -186,7 +186,7 @@ PK_FIX = {}
 GOAL_EXCL = {}
 
 A_CHECK = {      # 개별 판정(judgments.md): key "현지 날짜|분" -> (넣음 여부, 근거). TM 도움 + ESPN 도움자 엔소 일치는 자동으로 넣음.
-    "2024-08-22|76": (False, "TM 단독(Pass). ESPN 골 이벤트·문자 중계 도움자 없음, UEFA 경기 기록에도 도움 정보 없음 — 두 번째 출처 없음"),
+    "2024-08-22|76": (True, "Sky Sports 경기 기사(교체로 들어온 엔소 페르난데스의 스루패스를 마두에케가 오른쪽에서 넣음) + 다른 보도 'teed up by fellow sub Enzo Fernandez'"),
 }
 SEC = {}
 for r in rd("assists_second_sources.csv"): SEC[(r["date_local"], r["tm_minute"])] = r

@@ -13,7 +13,8 @@ A_PRE_2 = sum(1 for a in A_PRE if "ESPN 도움자" in a[4] or "UEFA 도움자" i
 A_POST = [a for a in _IN if a[0] >= GAP]
 A_POST_E = sum(1 for a in A_POST if "ESPN 도움자" in a[4])
 A_POST_EU = sum(1 for a in A_POST if "ESPN 도움자" in a[4] and "UEFA 도움자" in a[4])
-A_POST_U = sum(1 for a in A_POST if "ESPN 도움자" not in a[4])
+A_POST_K = sum(1 for a in A_POST if "ESPN 도움자" not in a[4] and "경기 기사" in a[4])
+A_POST_U = sum(1 for a in A_POST if "ESPN 도움자" not in a[4]) - A_POST_K
 if len(A_PRE) + len(A_POST) != NA: sys.exit("도움 분류 합 다름")
 _NXG = len(EXTRA)
 NOTE_LINES = [
@@ -37,10 +38,10 @@ NOTE_LINES = [
     "2018.3.8 유로파리그 밀란 원정 15분 굴절 슈팅 골은 Transfermarkt·ESPN·UEFA 모두 미키타리안 골. 2013.5.11 타브리야전 PK는 본인이 얻어 넣은 골(본인 도움 아님). 본인 자책골 없음",
     f"도움: Transfermarkt 도움 {TM_A}개 가운데 {NA}개. 2014년 8월 전 {len(A_PRE)}개는 Transfermarkt 경기 기록 기준(선례)이고 그중 {A_PRE_2}개는 ESPN·UEFA 경기 기록 도움자와 같음"
     "(두 번째 출처가 없는 것은 대부분 우크라이나 리그·컵 경기). "
-    f"2014년 8월 뒤 {len(A_POST)}개는 Transfermarkt와 다른 출처 도움자가 같은 것(ESPN 경기 기록 {A_POST_E}개 — 그중 {A_POST_EU}개는 UEFA 경기 기록도 같음, UEFA 경기 기록만 {A_POST_U}개). "
+    f"2014년 8월 뒤 {len(A_POST)}개는 Transfermarkt와 다른 출처 도움자가 같은 것(ESPN 경기 기록 {A_POST_E}개 — 그중 {A_POST_EU}개는 UEFA 경기 기록도 같음, UEFA 경기 기록만 {A_POST_U}개, 경기 기사로 확인 {A_POST_K}개 — 아래). "
     "뺀 것: PK 유도 8개, 슈팅 리바운드 6개(2016.4.30 볼프스부르크전 7분 가가와 골은 ESPN도 도움으로 적었지만 리바운드라 뺌), 상대 자책골 유도 2개(2018.2.15 외스테르순드 원정 24분, 2024.2.10 로마 원정 56분; "
-    "2011.12.2 아르세날 키이우전 69분 자책골은 슈팅 리바운드로 셈), 2014년 8월 뒤 Transfermarkt에만 있는 5개(2015.2.28 샬케전 78분 오바메양, 2015.10.31 브레멘 원정 9분 로이스, "
-    "2015.12.13 프랑크푸르트전 61분 후멜스, 2016.4.10 샬케 원정 56분 긴터, 2024.8.30 아탈란타전 56분 튀랑 — ESPN 도움 없음). "
+    "2011.12.2 아르세날 키이우전 69분 자책골은 슈팅 리바운드로 셈), 2014년 8월 뒤 Transfermarkt에만 도움으로 적힌 것 가운데 2015.12.13 프랑크푸르트전 61분 후멜스 골(미키타리안 슈팅이 막힌 리바운드, Sports Mole·beIN 경기 기사)과 2016.4.10 샬케 원정 56분 긴터 골(미키타리안 세트피스가 수비 맞고 크게 굴절, FourFourTwo). "
+    "ESPN·UEFA에 도움이 없지만 경기 기사로 확인해 넣은 3개: 2015.2.28 샬케전 78분 오바메양 골(도르트문트 구단 경기 보고·FourFourTwo, 미키타리안이 찔러 준 패스), 2015.10.31 브레멘 원정 9분 로이스 골(AP 경기 기사가 미키타리안 패스로 적음, 낮은 크로스를 골키퍼 비트펠트가 걷어내지 못한 공), 2024.8.30 아탈란타전 56분 튀랑 골(Goal.com 이탈리아·Calciomercato·Football Italia, 미키타리안 헤더 패스). "
     "UEFA 경기 기록에만 미키타리안 도움으로 적힌 2개(2023.10.24 잘츠부르크전 19분 산체스 골 — Transfermarkt·ESPN은 프라테시 도움, 2025.1.29 모나코전 67분 라우타로 골 — Transfermarkt·ESPN 도움 없음)는 넣지 않음",
     "출전 분: Transfermarkt 그대로(ESPN·UEFA 경기 기록 교체 시각과 대조, 교체 계산과 차이 없음). Transfermarkt에 없는 퓨니크 경기는 90분 추정. "
     "연장·승부차기 17경기는 연장 포함 분(ESPN 경기 기록 기간·UEFA 경기 단계·RSSSF로 연장 확인. 2008.4.10 아르메니아컵 8강 2차전 간자사르 원정은 RSSSF에 연장 표기가 없지만 0-0·0-0 뒤 승부차기라 Transfermarkt 120분, "

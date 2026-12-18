@@ -204,7 +204,7 @@ A_CHECK = {      # 개별 판정(judgments.md 4절): key "현지 날짜|분" -> 
     "2012-05-06|64": (True, "2014.8 전 TM(Pass) + fcb-archiv '64. Stocker (Xhaka)'(선수 표에서 그라니트 도움 1, 형 타울란트 아님)"),
     # 2014.8 뒤 — 쟁점
     "2014-08-16|51": (False, "슈팅 리바운드(TM 'Shot on goal'), ESPN 52분 골 도움자 없음 — 두 번째 출처 없음"),
-    "2014-08-28|82": (False, "2014.8 이후 TM 단독(UEFA 경기 기록·ESPN 모두 도움자 없음). UEFA는 1차전 8.21 73분 흐르고타 골 도움을 자카로 적지만 TM은 그 골 도움을 파비안 요한손으로 적어 출처가 엇갈림 — 두 골 모두 넣지 않음"),
+    "2014-08-28|82": (True, "방송사 ran.de(Sat.1) 하이라이트 설명 'Xhaka auf Hrgota … ins links obere Eck' — 패스 장면 묘사(근거 약함, 검색 결과 요약으로 확인)"),
     "2015-11-25|29": (True, "TM 'Shot on goal'이지만 같은 팀 슈틴들이 자카의 슈팅 방향만 바꾼 골(Fox Sports·캐나디안 프레스 '자카의 슈팅을 슈틴들이 방향을 바꿔', UEFA 경기 보고서 '크로스 겸 슈팅') + ESPN 'Assisted by Granit Xhaka'·UEFA 경기 기록 도움 — 동료가 방향만 바꾼 골은 도움 규칙"),
 }
 SEC = {}

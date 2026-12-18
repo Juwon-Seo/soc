@@ -230,11 +230,11 @@ GOAL_EXCL = {}
 # 2014.8 이후 도움: TM + (ESPN keyEvent·해설 도움자 미키타리안 또는 UEFA 경기 기록 ASSIST 미키타리안)이면 넣음.
 # 두 번째 출처가 없는 TM 단독 도움은 뺌(케디라 선례). 개별 판정: key "현지 날짜|분" -> (넣음 여부, 근거)
 A_CHECK = {
-    "2015-02-28|78": (False, "2014.8 이후 TM 단독(ESPN keyEvent·해설 도움 없음, UEFA 대회 아님) — 두 번째 출처 없음"),
-    "2015-10-31|9": (False, "2014.8 이후 TM 단독(ESPN keyEvent·해설 도움 없음) — 두 번째 출처 없음"),
-    "2015-12-13|61": (False, "2014.8 이후 TM 단독(ESPN 해설 '코너킥 뒤'·도움 없음) — 두 번째 출처 없음"),
-    "2016-04-10|56": (False, "2014.8 이후 TM 단독(TM 프리킥, ESPN 해설 '세트피스 뒤'·도움 없음) — 두 번째 출처 없음"),
-    "2024-08-30|56": (False, "2014.8 이후 TM 단독(TM 헤더, ESPN 해설 '코너킥 뒤'·도움 없음) — 두 번째 출처 없음"),
+    "2015-02-28|78": (True, "도르트문트 구단 경기 보고(훔멜스 롱볼을 미키타리안이 오바메양에게 찔러 줌) + FourFourTwo 경기 기사('tee up Aubameyang')"),
+    "2015-10-31|9": (True, "AP 경기 기사(Reus used a good pass from Mkhitaryan) + Sports Mole·Bleacher Report(미키타리안의 낮은 크로스를 골키퍼 비트펠트가 걷어내지 못한 공을 로이스가 넣음)"),
+    "2015-12-13|61": (False, "슈팅 리바운드 — 미키타리안 슈팅이 막힌 공을 후멜스가 넣음(Sports Mole·beIN 경기 기사)"),
+    "2016-04-10|56": (False, "굴절 — 미키타리안 세트피스가 수비 맞고 크게 굴절돼 긴터 머리로(FourFourTwo), ESPN·UEFA 도움 없음"),
+    "2024-08-30|56": (True, "Goal.com 이탈리아 경기 기사('su assist di Mkhitaryan') + Calciomercato 문자 중계(미키타리안 헤더를 튀랑이 받아 넣음) + Football Italia 도움 표기"),
 }
 SEC = {}
 for r in rd("assists_second_sources.csv"):
