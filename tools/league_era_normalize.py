@@ -39,7 +39,9 @@ PAT = re.compile(r'^(' + NAMES + r') (\d{4})-(\d{2})(?: (\d+)위(?:/(\d+)팀)?)?
 C = {k: {int(y): v for y, v in d.items()} for k, d in json.load(open(os.path.join(ROOT, 'elo', 'uefa_country_coef.json'))).items() if not k.startswith('_')}
 def c3(cn, y):
     v = [C[cn][t] for t in range(y - 2, y + 3) if t in C[cn]]
-    if not v: v = [C[cn][max(C[cn])]] if y > max(C[cn]) else [C[cn][min(C[cn])]]
+    if not v:   # 창 안에 계수가 없으면(자료 시작 전·끝 뒤, 잉글랜드 1985-90 출전 금지) 창 밖 가장 가까운 앞·뒤 시즌의 평균
+        ys = sorted(C[cn]); lo = [t for t in ys if t < y - 2]; hi = [t for t in ys if t > y + 2]
+        v = ([C[cn][lo[-1]]] if lo else []) + ([C[cn][hi[0]]] if hi else [])
     return st.mean(v)   # 앞뒤 5시즌(공식 랭킹과 같은 5시즌 폭)
 data = {}
 for f in sorted(glob.glob(os.path.join(ROOT, 'src', 'data', '*.js'))):
