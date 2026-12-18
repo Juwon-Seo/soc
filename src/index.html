@@ -173,7 +173,8 @@ table.hon td:nth-child(3){color:var(--muted);word-break:keep-all;overflow-wrap:a
 @media (max-width:640px){table.hon td:first-child{width:6.6em}}
 .pkst{color:var(--warn);font-weight:700;margin-left:1px}
 .pkb{display:inline-block;min-width:1.35em;padding:0 4px;border-radius:99px;border:1px solid var(--soc-fg);color:var(--soc-fg);font-family:var(--mono);font-size:.68rem;font-weight:700;line-height:1.35;text-align:center;margin-left:3px}#yearTbl tr.yrow{cursor:pointer}#yearTbl tr.yrow:hover td{background:var(--fill-soft,rgba(127,127,127,.08))}#yearTbl tr.yrow[aria-current] td{box-shadow:inset 0 -2px 0 var(--pitch)}
-.yrtop{margin:10px 0 2px;padding:10px 12px;border:1px solid var(--line);border-radius:10px}.yrtop-h{font-weight:700;font-size:.9rem;margin-bottom:6px}.yrtop-h .sub{font-weight:400;margin-left:6px;white-space:nowrap}.yrtop ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}.yrtop li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}.yrtop li .pkb{margin-left:0}.yrtop li b.val{font-family:var(--mono);margin-left:auto}.yrtop li{display:grid;grid-template-columns:auto 1fr auto;column-gap:8px;align-items:baseline}.yrtop li .yt-m{min-width:0}.yrtop li .yt-k{font-weight:700;white-space:nowrap}.yrtop li .yt-m .fchip{white-space:nowrap}.yrtop li .yt-d{grid-column:2/4}.yrtop li b.val{margin-left:0}
+.yrtop{margin:10px 0 2px;padding:10px 12px;border:1px solid var(--line);border-radius:10px}.yrtop-h{font-weight:700;font-size:.9rem;margin-bottom:6px}.yrtop-h .sub{font-weight:400;margin-left:6px;white-space:nowrap}.yrtop ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}.yrtop li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}.yrtop li .pkb{margin-left:0}.yrtop li b.val{font-family:var(--mono);margin-left:auto}.yrtop li{display:grid;grid-template-columns:auto 1fr auto;column-gap:8px;align-items:baseline}.yrtop li .yt-m{min-width:0}.yrtop li .yt-k{font-weight:700;white-space:nowrap}.yrtop li .yt-m .fchip{white-space:nowrap}
+.penb{display:inline-block;margin-left:5px;padding:0 5px;border-radius:4px;font-size:11px;line-height:16px;font-weight:700;vertical-align:1px;color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 55%,transparent);background:color-mix(in srgb,var(--warn) 12%,transparent);white-space:nowrap}.yrtop li .yt-d{grid-column:2/4}.yrtop li b.val{margin-left:0}
 .pkb.t3{background:var(--fill);border-color:var(--fill);color:var(--on-fill)}
 #cmpBox{overscroll-behavior-y:auto}#cmpBox #compareTbl thead th{z-index:3;top:0}#cmpBox #compareTbl thead th.rkcol,#cmpBox #compareTbl thead th:nth-child(2){z-index:4}
 #compareTbl .ns{display:none}#compareTbl.scrolled .nf,#compareTbl.scrolled .nflag{display:none}#compareTbl.scrolled .ns{display:inline}
@@ -461,7 +462,7 @@ table.hon td:first-child{word-break:keep-all}
 <div class="wrap">
   <header>
     <button type="button" class="reload" id="reloadBtn" title="페이지를 새로 불러옵니다" aria-label="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg><span>새로고침</span></button>
-    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.409</span></h1>
+    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.410</span></h1>
     <p>국가대표 SOC 계산기와 같은 방식으로 클럽 경력의 누적 기여도를 셉니다. 골·도움마다 그 순간 팀의 기대 승점이 얼마나 올랐는지(S), 상대 팀의 수준을 추정 Elo로 환산한 상대 보정(O), 리그·컵·대륙 대회의 비중(C)을 곱해 값어치를 매기고 클럽 경력 전체를 더합니다.</p>
     <div class="formula">SOC = Σ 기본값 × S × O × C<br>기본값 = 골 1.0 (PK 골 <span id="fPk">0.8</span>) · 도움 <span id="fAst">0.6</span><br>S = [ 골 넣은 뒤 기대 승점 − 골 넣기 전 기대 승점 ] ÷ 평균적인 골 1개의 기대 승점 증가량 · 리그는 무승부 1점, 단판 토너먼트는 1.5점<br>두 경기 합산 토너먼트의 S = [ 골 뒤 진출 기대값 − 골 전 진출 기대값 ] ÷ 평균적인 골 1개의 기대 승점 증가량(단판과 같은 기준, 최대 2.83) · 진출 기대값 = 3 × 진출 확률 (원정 다득점·연장·승부차기 반영)<br>O = e^(계수 × (상대 추정 Elo − 기준 Elo)) · 추정 Elo = 리그 수준 + 그 시즌 최종 순위 (리그 표가 없는 상대는 당시 수준 추정)<br>C = (대회 중요도 ÷ 25)^강도 · 국내컵 &lt; 리그 = 유로파 &lt; 챔스 리그·조별 &lt; 챔스 토너먼트 · 준결승·결승은 가산</div>
   </header>
@@ -571,6 +572,7 @@ table.hon td:first-child{word-break:keep-all}
         <label class="chk" style="padding:0"><input type="checkbox" id="sortVal"> 기여도순 정렬</label>
       </div>
       <p class="hint" id="finLeg" style="margin:6px 0 0" title="도움은 도운 골 기준 · 두 경기 합산은 합산 스코어 기준(원정 다득점으로 이긴 합산 동점골은 결승골) · 승부차기는 무승부로 봄 · 최종 스코어 자료가 있는 선수만 표시">스코어: <span class="fchip fw">결승</span> 결승골 · <span class="fchip fe">동점</span> 무승부 경기의 최종 동점골(패배를 막은 골) (도움은 도운 골, 두 경기는 합산 기준)</p>
+      <p class="hint" id="penLeg" style="margin:4px 0 0" hidden><span class="penb" style="margin-left:0">감점</span> 감점 시즌 상대: 승점 감점·우승 박탈·행정 처분으로 공식 최종 순위가 경기장 성적과 다른 시즌입니다. 순위는 공식 최종 순위(달라진 팀은 *), Elo는 감점 전 순위로 계산했습니다. 라벨을 누르면 두 순위가 보입니다.</p>
       <div class="tablebox capped" id="recBox" style="margin-top:8px;max-height:720px">
         <table class="rec">
           <thead><tr><th>#</th><th>구분</th><th class="num">S</th><th class="num">O</th><th class="num">C</th><th class="num">SOC</th><th>상대</th><th class="num">Elo</th><th>대회</th><th class="num">시간</th><th>스코어</th><th></th></tr></thead>
@@ -1946,10 +1948,10 @@ const CLN={arss:"아스널",hsv:"함부르크",lev:"레버쿠젠",tot:"토트넘
 /* 상대 순위 라벨: 첫 ' (' 앞(리그·시즌·순위)만 보이고, 괄호 안 설명(추정·조 이름·순위 기준 등)은 마우스를 올리거나 누르면 뜸 */
 function lvHtml(lv){lv=String(lv);const i=lv.indexOf(" (");if(i<0)return esc(lv);let d=lv.slice(i+1).trim();if(d.startsWith("(")&&d.endsWith(")"))d=d.slice(1,-1);
   let h=lv.slice(0,i);const pm=d.startsWith("감점 전 순위")&&/^(.*?) (\d+)위(\/\d+팀)?$/.exec(h);
-  if(pm){const off=typeof PEN_RANK!=="undefined"&&PEN_RANK[pm[1]]&&PEN_RANK[pm[1]][pm[2]];const rest=d.replace(/^감점 전 순위[;,]?\s*/,"");
+  let pb="";if(pm){pb='<span class="penb">감점</span>';const off=typeof PEN_RANK!=="undefined"&&PEN_RANK[pm[1]]&&PEN_RANK[pm[1]][pm[2]];const rest=d.replace(/^감점 전 순위[;,]?\s*/,"");
     if(off&&off!==+pm[2]){h=pm[1]+" "+off+"위"+(pm[3]||"")+"*";d="* 공식 최종 순위(승점 감점 등 반영) "+off+"위 · 감점 전 순위 "+pm[2]+"위(Elo 계산에 씀)"+(rest?" · "+rest:"")}
     else d="감점 시즌 · 감점 전 순위 "+pm[2]+"위로 계산"+(off?"(공식 순위도 같음)":"")+(rest?" · "+rest:"")}
-  return `<span class="clubtip" tabindex="0" role="button" data-tip="${esc(d)}" aria-label="${esc(lv)}">${esc(h)}</span>`}
+  return `<span class="clubtip" tabindex="0" role="button" data-tip="${esc(d)}" aria-label="${esc(lv)}">${esc(h)}${pb}</span>`}
 /* 결승골·최종 동점골(v1.239, v1.275 기준 변경): 최종 스코어(FINALS, 두 경기 합산은 합산 스코어)로 판정. 'w' = 결승골(이긴 경기에서 상대 최종 득점 + 1번째 우리 골,
    합산 동점을 원정 다득점으로 이긴 경우의 마지막 합산 동점골 포함), 'e' = 무승부(승부차기 포함)로 끝난 경기의 최종 동점골(패배를 막은 골: 결승골처럼 골 번호로 정해 상대 최종 득점과 같아진 번째 우리 골, 앞서가는 골이었다가 동점으로 끝나도 포함, v1.275). 도움은 도운 골 기준. 최종 스코어 자료가 없으면 표시 안 함 */
 function finMap(id){const c=finMap.c||(finMap.c={});if(id in c)return c[id];const s=typeof FINALS!=="undefined"&&FINALS[id];const m=c[id]={};
@@ -1985,7 +1987,7 @@ function render(){(window.requestAnimationFrame||setTimeout)(()=>fitRec());
     <td>${esc(e.opp||"—")}${(()=>{const nt=e.type==="assist"&&e.note?(e.note==="?"?"득점자 미확인(보수적)":esc(e.note)+" 골"):"";const l2=esc(e.date||"")+(nt?(e.date?", ":"")+nt:"");return (l2?'<div class="sub sd">'+l2+"</div>":"")+(e.lv?'<div class="sub">'+lvHtml(e.lv)+"</div>":"")})()}</td><td class="num">${e.elo}</td><td>${COMP[e.comp]||e.comp}${e.tie?'<div class="sub" title="두 경기 합산">'+tieTxt(e)+'</div>':e.ko?'<div class="sub">KO</div>':""}</td>
     <td class="num">${minTxt(e,c)}</td><td class="mono"${finTip(pl,e)}>${(k=>k?`<span class="fchip ${k==="w"?"fw":"fe"}">${e.gf}:${e.ga} → ${e.gf+1}:${e.ga}</span>`:`${e.gf}:${e.ga} → ${e.gf+1}:${e.ga}`)(finKind(pl,e))}</td>
     <td><button class="del" data-i="${i}" aria-label="${n+1}번 기록 삭제">×</button></td></tr>`).join("");
-  $("empty").hidden=shown.length>0;
+  $("empty").hidden=shown.length>0;{const pl2=$("penLeg");if(pl2)pl2.hidden=!tb.querySelector(".penb")}
   {const fs=$("finSum"),has=typeof FINALS!=="undefined"&&pl.preset&&FINALS[pl.preset];
    if(!has){fs.hidden=true}else{const c=finAgg(pl,shown.map(x=>x.e));
     const W=c.W,D=c.D,tf=st.typeF==="goal"?"골만":st.typeF==="assist"?"도움만":"";

@@ -140,9 +140,14 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 .pkb b{color:var(--ink);font-family:"Barlow Condensed",sans-serif;font-size:22px;margin-right:4px}
 .pkb .avg b{color:var(--brand)}
 .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px}
-.chip{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:6px;align-items:center;text-align:left;padding:6px 10px;font-size:14px;background:var(--bg)}
-.chip .rk{color:var(--mute);font-size:13px;text-align:right}
-.chip .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip{display:grid;grid-template-columns:minmax(2em,auto) minmax(0,1fr) auto;gap:6px;align-items:center;text-align:left;padding:6px 10px;font-size:14px;background:var(--bg)}
+.chip .rk{color:var(--mute);font-size:13px;text-align:right;white-space:nowrap}
+.chip .nm{display:flex;align-items:center;min-width:0}
+.chip .nm .nt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.chip .nm .penb{flex:none}
+.penb{display:inline-block;margin-left:5px;padding:0 5px;border-radius:4px;font-size:11px;line-height:16px;font-weight:600;vertical-align:1px;color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 55%,transparent);background:color-mix(in srgb,var(--acc) 12%,transparent);white-space:nowrap;font-family:inherit}
+.penn{flex-basis:100%;margin:6px 0 0;font-size:13px;color:var(--mute);line-height:1.5}
+.penn .penb{margin:0 4px 0 0}
 .chip .ev{font-family:"Barlow Condensed",sans-serif;font-size:18px}
 .chip .ev small{font-size:13px;color:var(--mute);margin-left:3px}
 .chip[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--bg));font-weight:700}
@@ -238,7 +243,7 @@ tr.on td{background:color-mix(in srgb,var(--acc) 12%,transparent)}
       <th data-k="t">팀</th><th data-k="y">시즌</th><th data-k="l">리그</th><th data-k="rk" class="r">순위</th><th data-k="e" class="r">Elo</th><th data-k="o" class="r">상대 보정 O</th><th data-k="u" class="r">사용 기록</th><th>라벨 설명</th>
     </tr></thead><tbody></tbody></table></div>
     <button class="more" id="more" type="button" hidden>100개 더 보기</button>
-    <p class="note">리그 전체 평균 Elo는 그 리그·시즌 모든 팀(상대로 나오지 않은 팀 포함)의 평균으로, 계산기와 같은 식(기준 평균 + 흩어짐 × 순위 곡선 평균, 승점 표가 있는 시즌도 평균은 같음)으로 구했습니다. 순위 자료가 없는 하부 리그 일부는 계산하지 않습니다. Elo는 리그·시즌 수준(UEFA 계수·Opta 수준 등으로 맞춘 기준 평균)에 그 시즌 성적(승점·득실 표가 있으면 승점, 없으면 순위 곡선)을 더한 추정값입니다. 상대 보정 O = e<sup>0.0015×(Elo−1500)</sup>, 0.3~3.0 사이로 자름. 같은 팀-시즌은 모든 선수 기록에서 같은 값을 씁니다. 순위가 0인 행은 라벨에 순위가 없는 경우입니다.</p>
+    <p class="note">리그 전체 평균 Elo는 그 리그·시즌 모든 팀(상대로 나오지 않은 팀 포함)의 평균으로, 계산기와 같은 식(기준 평균 + 흩어짐 × 순위 곡선 평균, 승점 표가 있는 시즌도 평균은 같음)으로 구했습니다. 순위 자료가 없는 하부 리그 일부는 계산하지 않습니다. Elo는 리그·시즌 수준(UEFA 계수·Opta 수준 등으로 맞춘 기준 평균)에 그 시즌 성적(승점·득실 표가 있으면 승점, 없으면 순위 곡선)을 더한 추정값입니다. 상대 보정 O = e<sup>0.0015×(Elo−1500)</sup>, 0.3~3.0 사이로 자름. 같은 팀-시즌은 모든 선수 기록에서 같은 값을 씁니다. 순위가 0인 행은 라벨에 순위가 없는 경우입니다. <span class="penb">감점</span> 표시는 승점 감점·우승 박탈·행정 처분으로 공식 최종 순위가 경기장 성적과 다른 시즌입니다. 순위는 공식 최종 순위로 보이고, 순위가 달라진 팀은 *를 붙입니다. Elo는 감점 전 순위(경기장 성적)로 계산합니다.</p>
     <section class="cmp" aria-labelledby="cmpt"><div class="card">
       <h2 id="cmpt">리그 시즌별 평균 Elo 비교</h2>
       <div class="sub">리그를 최대 5개까지 골라 시즌별 리그 전체 평균 Elo를 한 그래프에 겹쳐 봅니다. 춘추제(달력 연도) 시즌은 그 해, 추춘제 시즌은 두 해 사이에 놓입니다.</div>
@@ -278,7 +283,7 @@ async function load(){
 }
 function init(d){
   D=d;L=d.leagues;P=d.players;BASE=d.bases||{};
-  R=d.rows.map(r=>({t:r[0],s:r[1],e:r[2],l:r[3],rk:r[4],nt:r[5],u:r[6],ps:r[7],al:r[8],n:r[9],pz:r[10],w:wOf(r[1]),ty:tyOf(r[1]),y:yr(r[1]),k:fold(r[0]+' '+r[8].join(' '))}));
+  R=d.rows.map(r=>({t:r[0],s:r[1],e:r[2],l:r[3],rk:r[4],nt:r[5],u:r[6],ps:r[7],al:r[8],n:r[9],pz:r[10],pb:penOf(r[9]),w:wOf(r[1]),ty:tyOf(r[1]),y:yr(r[1]),k:fold(r[0]+' '+r[8].join(' '))}));
   {const cOf=r=>L[r.l].replace(/ [1-9]부.*$/,''),SUCC=new Set(['소련','유고슬라비아','세르비아·몬테네그로','체코슬로바키아','동독','서독']),cs=new Map();
    R.forEach(r=>{const c=cOf(r);if(!SUCC.has(c))(cs.get(r.t)||cs.set(r.t,new Set()).get(r.t)).add(c)});
    R.forEach(r=>{const z=cs.get(r.t);if(z&&z.size>1){r.t+=' ('+cOf(r)+')';r.k=fold(r.t+' '+r.al.join(' '))}})}  // 이름이 같은 다른 나라 팀(예 Arsenal FC 잉글랜드·아르헨티나)은 나라 이름을 붙여 따로 둔다. 소련·유고슬라비아 등 옛 나라는 뒤를 이은 나라와 같은 팀으로 봄
@@ -304,14 +309,18 @@ function init(d){
 }
 // 같은 해(단계가 나뉜 리그의 아페르투라·클라우수라 등)는 점 하나로 묶음: 값은 평균, 표시는 시즌을 ·로 이음
 function mergeY(a){const g=new Map();for(const o of a){const k=o.y;if(!g.has(k))g.set(k,[]);g.get(k).push(o)}return [...g.values()].map(v=>{if(v.length===1)return v[0];const o=Object.assign({},v[0]);o.lab=v.map(x=>x.s).join('·');const mean=(f)=>{const z=v.map(f).filter(x=>x!=null);return z.length?Math.round(z.reduce((p,q)=>p+q,0)/z.length):null};if('m' in o){o.m=mean(x=>x.m);o.am=mean(x=>x.am);o.lo=Math.min(...v.map(x=>x.lo));o.hi=Math.max(...v.map(x=>x.hi));o.c=v.reduce((p,x)=>p+x.c,0);o.n=Math.max(...v.map(x=>x.n||0));o.top=v.map(x=>x.top).reduce((p,q)=>q.e>p.e?q:p)}if('v' in o){const fu=v.filter(x=>x.full);o.full=fu.length>0;o.v=mean(x=>(o.full&&!x.full)?null:x.v);o.n=Math.max(...v.map(x=>x.n||0))}return o}).sort((x,y)=>x.y-y.y)}
+// 감점 시즌: pb = null | {off:공식 순위, on:감점 전 순위(Elo 계산), diff:두 순위가 다른지}
+function penOf(n){n=n||'';let m=/^\* 공식 최종 순위[^0-9]*(\d+)위 · 감점 전 순위 (\d+)위/.exec(n);if(m)return {off:+m[1],on:+m[2],diff:true};m=/^감점 시즌 · 감점 전 순위 (\d+)위/.exec(n);return m?{off:+m[1],on:+m[1],diff:false}:null}
+function penTxt(b){return b.diff?`감점 시즌 · 공식 최종 순위 ${b.off}위(승점 감점·행정 처분 반영) · Elo는 감점 전 순위 ${b.on}위로 계산`:`감점 시즌 · 이 팀은 감점 전 순위도 ${b.on}위로 같음`}
+function penB(r){return r.pb?`<span class="penb" title="${esc(penTxt(r.pb))}">감점</span>`:''}
 function lgMean(k){const b=BASE[k];if(b)return {v:b[0],sd:b[1],n:b[2],full:true};const a=byLS.get(k)||[];return a.length?{v:Math.round(a.reduce((s,r)=>s+r.e,0)/a.length),full:false}:null}
 function showPick(){
   const k=pickKey(),a=k?byLS.get(k):null,box=$('#pick');
   if(!a||!a.length){box.hidden=true;showOv();return}
   showOv();box.hidden=false;const m=lgMean(k),fa=Math.round(a.reduce((s,r)=>s+r.e,0)/a.length);
   $('#pkt').textContent=`${L[st.lg]} ${k.slice(k.indexOf('|')+1)} 팀 선택`;
-  $('#pkb').innerHTML=(m&&m.full?`<span class="avg"><b>${m.v}</b>리그 전체 평균 Elo (${m.n}팀 기준, O ${Ov(m.v).toFixed(2)})</span>`:`<span>리그 전체 평균은 순위 자료가 없어 계산하지 않음</span>`)+`<span><b>${fa}</b>상대로 나온 ${a.length}팀 평균</span>`;
-  const chip=r=>`<button type="button" class="chip" role="listitem" data-t="${esc(r.t)}" aria-pressed="${r.t===st.team&&k===st.ls}"><span class="rk num"${r.pz?' title="'+esc(r.n)+'"':''}>${r.rk?r.rk+'위'+(r.pz?'*':''):''}</span><span class="nm">${esc(r.t)}</span><span class="ev">${r.e}${m?`<small>${r.e>=m.v?'+':'−'}${Math.abs(r.e-m.v)}</small>`:''}</span></button>`;
+  $('#pkb').innerHTML=(m&&m.full?`<span class="avg"><b>${m.v}</b>리그 전체 평균 Elo (${m.n}팀 기준, O ${Ov(m.v).toFixed(2)})</span>`:`<span>리그 전체 평균은 순위 자료가 없어 계산하지 않음</span>`)+`<span><b>${fa}</b>상대로 나온 ${a.length}팀 평균</span>`+(()=>{const pz=a.filter(r=>r.pb&&r.pb.diff);if(!a.some(r=>r.pb))return '';return `<p class="penn"><span class="penb">감점</span> 감점 시즌: 승점 감점·행정 처분으로 공식 최종 순위가 경기장 성적과 다릅니다. 순위는 공식 순위(*), Elo는 감점 전 순위로 계산했습니다.${pz.length&&pz.length<=4?' '+pz.map(r=>`${esc(r.t)} 공식 ${r.pb.off}위 → 감점 전 ${r.pb.on}위`).join(' · '):pz.length?` 순위가 달라진 팀 ${pz.length}곳은 순위 옆에 *가 붙어 있고, 팀을 누르면 그래프 툴팁과 아래 표에 두 순위가 보입니다.`:''}</p>`})();
+  const chip=r=>`<button type="button" class="chip" role="listitem" data-t="${esc(r.t)}" aria-pressed="${r.t===st.team&&k===st.ls}"><span class="rk num"${r.pz?' title="'+esc(r.n)+'"':''}>${r.rk?r.rk+'위'+(r.pz?'*':''):''}</span><span class="nm"><span class="nt">${esc(r.t)}</span>${penB(r)}</span><span class="ev">${r.e}${m?`<small>${r.e>=m.v?'+':'−'}${Math.abs(r.e-m.v)}</small>`:''}</span></button>`;
   let h='',put=!(m&&m.full);
   for(const r of a){if(!put&&r.e<m.v){h+=`<div class="base" role="listitem">리그 전체 평균 ${m.v}</div>`;put=true}h+=chip(r)}
   if(!put)h+=`<div class="base" role="listitem">리그 전체 평균 ${m.v}</div>`;
@@ -429,7 +438,7 @@ function apply(){syncClr();rangeHint();
     <td data-l="팀"><button class="lk" data-t="${esc(r.t)}">${esc(r.t)}</button></td>
     <td data-l="시즌" class="num">${esc(r.s)}</td>
     <td data-l="리그"><button class="lk" data-ls="${r.l}|${esc(r.s)}" data-t2="${esc(r.t)}">${esc(L[r.l])}</button></td>
-    <td data-l="순위" class="r num"${r.pz?' title="'+esc(r.n)+'"':''}>${r.rk?r.rk+(r.nt?'/'+r.nt:'')+(r.pz?'*':''):'–'}</td>
+    <td data-l="순위" class="r num"${r.pz?' title="'+esc(r.n)+'"':''}>${r.rk?r.rk+(r.nt?'/'+r.nt:'')+(r.pz?'*':''):'–'}${penB(r)}</td>
     <td data-l="Elo" class="r e">${r.e}</td>
     <td data-l="상대 보정 O" class="r num">${r.o.toFixed(2)}</td>
     <td data-l="사용 기록" class="r num">${r.u}</td>
@@ -582,7 +591,7 @@ function nearPt(e,lim){let best=null,bd=lim;fig.querySelectorAll('circle').forEa
 let tipI=-1;
 function showTip(i){const a=byTeam.get(st.team)||[],r=a[i];if(!r){tip.hidden=true;tipI=-1;return}tipI=i;
   const bb=BASE[r.l+'|'+r.s];
-  tip.innerHTML=`<span class="tl">${esc(r.s)} · ${esc(L[r.l])}${r.rk?' '+r.rk+'위'+(r.nt?'/'+r.nt:''):''}</span>Elo <b>${r.e}</b> · O ${r.o.toFixed(2)}`+(bb?`<br>리그 전체 평균 ${bb[0]} (${r.e>=bb[0]?'+':'−'}${Math.abs(r.e-bb[0])})`:'');
+  tip.innerHTML=`<span class="tl">${esc(r.s)} · ${esc(L[r.l])}${r.rk?' '+r.rk+'위'+(r.nt?'/'+r.nt:'')+(r.pz?'*':''):''}</span>Elo <b>${r.e}</b> · O ${r.o.toFixed(2)}`+(bb?`<br>리그 전체 평균 ${bb[0]} (${r.e>=bb[0]?'+':'−'}${Math.abs(r.e-bb[0])})`:'')+(r.pb?`<br><span class="penb">감점</span> ${r.pb.diff?`공식 ${r.pb.off}위 · Elo는 감점 전 ${r.pb.on}위로 계산`:'감점 시즌(이 팀 순위는 같음)'}`:'');
   tip.hidden=false;const c=fig.querySelector(`circle[data-i="${i}"]`);if(!c)return;
   const b=fig.getBoundingClientRect(),cb=c.getBoundingClientRect(),cx=cb.left+cb.width/2-b.left,cy=cb.top+cb.height/2-b.top;
   const w=tip.offsetWidth,h=tip.offsetHeight;let x=Math.max(4,Math.min(b.width-w-4,cx-w/2)),y=cy-h-12;if(y<0)y=cy+14;
