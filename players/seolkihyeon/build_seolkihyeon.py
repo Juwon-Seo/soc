@@ -8,7 +8,8 @@
 (같은 날 다른 경기 행은 상대 이름으로 거름, 여러 값이면 멈춤), 없으면 경기별 지정(CUP_CODE).
 범위: TM performance-game 1군 클럽 공식 경기 419경기 전부(앤트워프·안더레흐트·울버햄프턴·레딩·풀럼·알힐랄(임대)·포항·울산·인천). TM에 없는 경기 없음.
 골은 TM 경기 기록 + statarea·anderlecht-online·UEFA·soccerbase·ESPN·K리그 공식 기록·위키백과 경기 상자·기사(raw/goals_check.csv, judgments.md 3절).
-도움은 TM(2014.8 전 선례; 은퇴 2014.9라 전부 해당) − 규칙상 제외 + K리그 공식 기록 단독(정상 유형, 이동국 선례) + 기사로 확인한 ESPN 단독.
+도움은 TM(2014.8 전 선례; 은퇴 2014.9라 전부 해당) − 규칙상 제외 − 경기 기사 장면이 도움 아닌 것 + K리그 공식 기록과 인천 구단 경기 기사가 함께 확인한 것 + 기사로 확인한 ESPN 단독.
+쇼턴전 2000.11.5 골(38분)은 앤트워프 서포터 사이트 경기 기록(antwerpsupporter.be matchfiche matchid=243: '38' Ki-Hyeon Seol', 다 실바 패스, 78분 교체)·매일신문 2000.12.18(12.16 신트트라위던전 골이 FA컵 포함 시즌 4호골 — 그 전 컵 경기는 쇼턴전과 1-3 패배 신트트라위던전뿐)로 확인.
 """
 import csv, json, os, re, sys, unicodedata, collections, glob, subprocess, io, contextlib, functools
 
@@ -59,7 +60,8 @@ DATE_FIX = {}
 # 출전 분: TM 그대로, 다만
 #  2009.5.14 킹스컵 3·4위전 알하즘(4883020): TM 60분 투입 30분 — RSSSF sau09 'Hilal 0-0 Hazm [aet, 5-4 pen]'(연장) → 60분
 #  2014.4.9 부산(2451960): TM 교체 기록 없이 90분 — K리그 공식 기록 '후반 30분 교체 아웃' → 75분
-#  2013.3.3 경남(2297479): TM 81분 투입 9분 — K리그 공식 기록 '후반 24분 교체 투입' → 21분 (K리그 공식 기록 우선, 사용자 확인)
+#  2013.3.3 경남(2297479): TM 81분 투입 9분 — K리그 공식 기록 '후반 24분 교체 투입'(인천 구단 경기 기록 페이지 match_view meet_year=2013 game_id=5도 '교체출장 후반24') → 21분.
+#   인천 구단 경기 기사(feeds_view idx=3140) 명단 '디오고(후26 설기현)'(이 기사는 이석현 교체도 공식 후반36을 후38로 적어 2분 늦게 적는 편). TM 81분은 같은 경기 문상윤 투입(공식 후반36 = 81분)과 같은 시각이라 TM 착오로 봄
 MIN_FIX = {"4883020": 60, "2451960": 75, "2297479": 21}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 def opp(g):
@@ -242,15 +244,21 @@ A_ADD = {
     # 기사로 확인한 ESPN 단독 도움(ESPN 경기별 도움 수 + 경기 기사 장면)
     ("45005", "Carl Cort"): "2005.9.24 스토크 원정 42분 코트: ESPN 도움 2개(개수) + 런던 울브스 팬 사이트 경기 기사 모음(lwarchive.londonwolves.com 2005년 9월)의 신문 경기 기사 'Ki-Hyeon Seol's cross flashed across the box for Cort to stab home'",
     ("45066", "Ionel Ganea"): "2005.10.22 프레스턴 홈 59분 가네아: ESPN 도움 1개 + 같은 팬 사이트 기사 모음(2005년 10월) 'a cross from Seol … Vio … looped it over Carlo Nash', 'Seol went on a run and then passed a terrific ball on to the edge of the six yard box'",
-    # K리그 공식 기록(데이터 포털 경기 기록부) 단독 도움 — 2014.8 전 공식 기록 정상 유형 단독 도움 인정(이동국 선례), 설명 칸 기호(∼ 패스, ∩ 크로스)
-    ("1136931", "Jin-ho Lee"): "2011.9.17 상주 홈 29분 이진호: K리그 공식 기록 '설기현 PAR내 EL ∩ 이진호 GA 정면 R-ST-G (득점:이진호, 도움:설기현)'",
-    ("1188633", "Jong-hwan Choi"): "2012.4.11 광주 홈 17분 최종환: K리그 공식 기록 '설기현 MFR ∼ 최종환 GAR R-ST-G'",
-    ("1188755", "Joon-jae Nam"): "2012.7.22 포항 원정 11분 남준재: K리그 공식 기록 '설기현 PAR EL ∼ 남준재 GAL 내 R-ST-G'",
-    ("1188810", "Joon-jae Nam"): "2012.8.23 전북 원정 78분 남준재: K리그 공식 기록 '설기현 PAR ∩ 남준재 GAL 내 H-ST-G'",
-    ("2297645", "Seok-hyun Lee"): "2013.5.25 부산 원정 53분 이석현: K리그 공식 기록 '설기현 PAL 내 ∼ 이석현 PK우측지점 R-ST-G'",
-    ("2376372", "Kyo-won Han"): "2013.11.17 서울 원정 69분 한교원: K리그 공식 기록 '설기현 PAR ∩ 한교원 GA 정면 R-ST-G'",
-    ("2376382", "Joon-jae Nam"): "2013.12.1 수원 홈 20분 남준재: K리그 공식 기록 '설기현 PAR ∩ 남준재 GA 정면 L-ST-G'",
-    ("2376382", "Hyo-kyun Lee"): "2013.12.1 수원 홈 90+5분 이효균: K리그 공식 기록 '후반 48분 설기현 PAR ∩ 이효균 PA정면내 R-ST-G'",
+    # K리그 공식 기록(데이터 포털 경기 기록부, 설명 칸 기호 ∼ 패스, ∩ 크로스) + 인천 유나이티드 공식 홈페이지 구단뉴스 경기 기사(incheonutd.com/fanzone/feeds_view.php?idx=N&tgbn=feeds_news)의 장면 묘사 — 출처 두 곳
+    ("1188633", "Jong-hwan Choi"): "2012.4.11 광주 홈 17분 최종환: K리그 공식 기록 '설기현 MFR ∼ 최종환 GAR R-ST-G' + 인천 구단 경기 기사(idx=2809) '설기현이 빠르게 오른쪽 측면을 돌파한 뒤 페널티지역으로 내주자 … 최종환이 받아서 득점'",
+    ("1188755", "Joon-jae Nam"): "2012.7.22 포항 원정 11분 남준재: K리그 공식 기록 '설기현 PAR EL ∼ 남준재 GAL 내 R-ST-G' + 인천 구단 경기 기사(idx=2929) '설기현이 오른쪽 측면에서 낮게 크로스했고, 문전으로 쇄도한 남준재가 오른발 슈팅으로 마무리'",
+    ("1188810", "Joon-jae Nam"): "2012.8.23 전북 원정 78분 남준재: K리그 공식 기록 '설기현 PAR ∩ 남준재 GAL 내 H-ST-G' + 인천 구단 경기 기사(idx=2972) '후반 33분 설기현의 오른쪽 돌파에 의한 크로스를 남준재가 헤딩으로'",
+    ("2297645", "Seok-hyun Lee"): "2013.5.25 부산 원정 53분 이석현: K리그 공식 기록 '설기현 PAL 내 ∼ 이석현 PK우측지점 R-ST-G' + 인천 구단 경기 기사(idx=3227) '설기현이 상대 수비수 볼을 빼앗아 … 페널티지역으로 패스했다. 볼을 받은 이석현이 … 골망'",
+    ("2376372", "Kyo-won Han"): "2013.11.17 서울 원정 69분 한교원: K리그 공식 기록 '설기현 PAR ∩ 한교원 GA 정면 R-ST-G' + 인천 구단 경기 기사(idx=3363) '후반 24분 설기현의 크로스를 한교원이 논스톱 발리 슈팅으로'",
+    ("2376382", "Joon-jae Nam"): "2013.12.1 수원 홈 20분 남준재: K리그 공식 기록 '설기현 PAR ∩ 남준재 GA 정면 L-ST-G' + 인천 구단 경기 기사(idx=3370) '설기현이 오른쪽 측면에서 낮고 빠르게 크로스를 올렸고 … 남준재 … 방향을 바꾸는 슈팅으로 선제골'",
+    ("2376382", "Hyo-kyun Lee"): "2013.12.1 수원 홈 90+5분 이효균: K리그 공식 기록 '후반 48분 설기현 PAR ∩ 이효균 PA정면내 R-ST-G' + 인천 구단 경기 기사(idx=3370) '경기 종료 직전 설기현의 낮은 크로스를 이효균이 침착하게 성공'",
+}
+# 넣지 않음(출처 부족): 2011.9.17 울산-상주 29분 이진호 골(1136931) — K리그 공식 기록 '(득점:이진호, 도움:설기현)'만. Transfermarkt 도움 없음, 경기 기사 못 찾음.
+#  울산 구단 프레스킷(2012.3.30 '[2012 K리그] 5R 상주전', uhdfc.com presskits no_seq=13028)은 '설기현, 강진욱, 고창현이 한 골씩 넣으며 3:1'로 득점자를 잘못 적어(셋은 공식 기록의 도움 선수) 장면 근거가 못 됨.
+
+# Transfermarkt 도움이지만 경기 기사 장면이 도움이 아닌 것: (gameId, TM 득점자 이름) -> 근거
+A_EXCL = {
+    ("947038", "David Healy"): "상대 수비 헤딩 걷어냄 뒤 골(2007.9.26 리그컵 볼턴전 78분 힐리 — RTÉ·Irish Examiner 경기 기사(2007.9.26, 같은 통신 문장) 'Seol's cross from the left was headed out by Abdoulaye Meite but straight to Healy', ESPN 도움 0개)",
 }
 _A_ADD_HIT = set()
 for _k in EVS:
@@ -259,11 +267,14 @@ for _k in EVS:
             if e["assist_id"]: sys.exit("A_ADD 대상에 다른 도움자 " + _k + e["scorer"])
             e["assist_id"] = ME; e["assist_type"] = "added"; _A_ADD_HIT.add((_k, e["scorer"]))
 if _A_ADD_HIT != set(A_ADD): sys.exit("A_ADD 못 찾음 " + str(set(A_ADD) - _A_ADD_HIT))
+_A_EXCL_HIT = {(k, e["scorer"]) for k in EVS for e in EVS[k] if (k, e["scorer"]) in A_EXCL and e["assist_id"] == ME}
+if _A_EXCL_HIT != set(A_EXCL): sys.exit("A_EXCL 못 찾음 " + str(set(A_EXCL) - _A_EXCL_HIT))
 
 A_CHECK = {}
 A_STATUS = []
 def assist_reason(e, d, gid):
     t = e["assist_type"]
+    if (gid, e["scorer"]) in A_EXCL: return A_EXCL[(gid, e["scorer"])]
     if t == "added":
         A_STATUS.append((d, gid, tm_min(e), e["scorer"], "넣음(더함): " + A_ADD[(gid, e["scorer"])])); return None
     if t == "Shot on goal": return "슈팅 리바운드('Shot on goal')"
