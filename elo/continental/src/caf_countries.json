@@ -1,0 +1,16 @@
+{
+ "_comment": "manual club countries. lib: RSSSF code 'Lib' (Liberia or Libya) per club; clubs: group-stage names not found in tie lines; tie_fix: 'file|club' -> code where the RSSSF nation column is wrong (afcup2011 uses 'Nig' for Nigerian clubs)",
+ "lib": {
+  "Mighty Barolle": "LBR",
+  "Al-Ittihad (Tripoli)": "LBY"
+ },
+ "clubs": {
+  "Contonsport de Garoua": "CMR",
+  "Haras al-Hedood (Alexandria)": "EGY"
+ },
+ "tie_fix": {
+  "afcup2011.txt|Enyimba (Aba)": "NGA",
+  "afcup2011.txt|Sunshine Stars (Akure)": "NGA",
+  "afcup2011.txt|Club Africain (Tunis)": "TUN"
+ }
+}

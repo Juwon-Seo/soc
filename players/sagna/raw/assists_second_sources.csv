@@ -1,0 +1,40 @@
+gameId,date_local,club,comp,opponent,tm_minute,score_before_club_opp,scorer,tm_assist_type,espn_player_assist_stat,espn_keyevent_assister,espn_commentary_assisted_by,second_source_note,flags,kind,uefa_api_assist
+57716,2006-09-23,Auxerre,FR1,CS Sedan-Ardennes,75,1-2,Luigi Pieroni,,1.0,0,,,TM 도움 유형 빈칸,TM assist,
+57743,2006-10-14,Auxerre,FR1,Stade Rennais FC,,,,(TM 도움 없음),1.0,,,ESPN 선수 통계 도움 1. 오세르 골은 90+3 마티스 1골뿐 → 그 골 후보. TM은 그 골 도움을 Issa Ba로 기록(충돌). 단일 출처,ESPN 단독 도움 후보,ESPN-only candidate,
+66393,2006-10-19,Auxerre,UEFA,Maccabi Haifa,28,0-1,Daniel Niculae,,,,,UEFA API match 84991 이벤트 ASSIST 29' primaryActor Bacary Sagna (골 28' 니쿨라에) → 2개 출처,TM 도움 유형 빈칸,TM assist,1
+57786,2006-11-19,Auxerre,FR1,FC Toulouse,48,0-0,Luigi Pieroni,,1.0,0,,,TM 도움 유형 빈칸,TM assist,
+57824,2006-12-09,Auxerre,FR1,ESTAC Troyes,,,,(TM 도움 없음),1.0,,,ESPN 선수 통계 도움 1. 오세르 골 53 옐렌(TM 도움 없음)·84 옐렌(TM 도움 아칼레)·90+1 아칼레(TM 도움 옐렌). 후보 = 53분 옐렌 골. 단일 출처,ESPN 단독 도움 후보,ESPN-only candidate,
+58035,2007-05-26,Auxerre,FR1,Valenciennes FC,18,0-0,Daniel Niculae,,1.0,0,,,TM 도움 유형 빈칸,TM assist,
+81162,2007-08-15,Arsenal,CLQ,AC Sparta Praha,90+2,1-0,Aleksandr Hleb,Pass,,0,,"UEFA API 이벤트에 Sagna ASSIST 없음. 웹 검색 요약: Reuters(finance.cz 전재) ""Sagna ... playing the ball across to Hleb"", Irish Times·uefa.com·arsenal.com 경기 기사 같은 설명 → 기사 2곳 이상(요약 기준, 원문 미열람)",,TM assist,0
+84522,2007-09-19,Arsenal,CL,Sevilla FC,59,1-0,Robin van Persie,Cross,1.0,0,,ESPN 선수 통계 도움 1,,TM assist,1
+81591,2007-11-03,Arsenal,GB1,Manchester United,48,0-1,Cesc Fàbregas,,1.0,0,0,ESPN 선수 통계 도움 1(해설·keyEvent 참가자 없음),TM 도움 유형 빈칸,TM assist,
+81611,2007-11-24,Arsenal,GB1,Wigan Athletic,83,0-0,William Gallas,Cross,1.0,0,,,,TM assist,
+81621,2007-12-01,Arsenal,GB1,Aston Villa,36,1-1,Emmanuel Adebayor,Cross,1.0,0,,,,TM assist,
+83400,2007-12-12,Arsenal,CL,FCSB,8,0-0,Abou Diaby,Cross,1.0,0,1,,,TM assist,1
+81725,2008-02-02,Arsenal,GB1,Manchester City,9,0-0,Emmanuel Adebayor,Pass,1.0,0,,,,TM assist,
+943641,2009-05-10,Arsenal,GB1,Chelsea FC,70,0-3,Nicklas Bendtner,Cross,1.0,0,,,,TM assist,
+954562,2009-10-25,Arsenal,GB1,West Ham United,16,0-0,Robin van Persie,Cross,0.0,0,,"ESPN 통계 0. 웹 검색 요약: whufc.com ""Bacary Sagna crossed from the right"", BBC ""Green came for a Bacary Sagna cross but ended up colliding with team-mate James Tomkins, allowing Van Persie an easy finish"", Bleacher Report ""pin-point cross"" → 크로스 도움(골키퍼·수비 충돌 뒤 마무리 — 굴절/리바운드 여부 판정 필요)",,TM assist,
+960954,2009-10-31,Arsenal,GB1,Tottenham Hotspur,42,0-0,Robin van Persie,Cross,,,0,"ESPN 명단 자료 없음(2009-10 ESPN 요약 해설이 다른 경기 내용으로 오염). 42분 골: 웹 검색 요약 다수 ""van Persie ... stab home Sagna's low cross from the right""",,TM assist,
+960954,2009-10-31,Arsenal,GB1,Tottenham Hotspur,60,2-0,Robin van Persie,Pass,,,,"ESPN 명단 자료 없음(2009-10 ESPN 요약 해설이 다른 경기 내용으로 오염). 42분 골: 웹 검색 요약 다수 ""van Persie ... stab home Sagna's low cross from the right""",,TM assist,
+961175,2010-04-03,Arsenal,GB1,Wolverhampton Wanderers,90+4,0-0,Nicklas Bendtner,Cross,1.0,0,1,,,TM assist,
+961216,2010-05-03,Arsenal,GB1,Blackburn Rovers,13,0-0,Robin van Persie,Header,1.0,0,1,,,TM assist,
+1028928,2010-08-21,Arsenal,GB1,Blackpool FC,49,3-0,Abou Diaby,Pass,1.0,0,1,,,TM assist,
+1029383,2010-09-25,Arsenal,GB1,West Bromwich Albion,75,0-3,Samir Nasri,,1.0,0,1,,TM 도움 유형 빈칸,TM assist,
+1029603,2011-02-05,Arsenal,GB1,Newcastle United,26,3-0,Robin van Persie,Cross,1.0,0,1,,,TM assist,
+1135756,2011-08-24,Arsenal,CLQ,Udinese Calcio,69,1-1,Theo Walcott,Pass,,0,,"uefa.com 기사(검색 요약): ""Walcott played a nice one-two on the halfway line with Bacary Sagna"" 뒤 단독 돌파 — 하프라인 2대1(직접 도움인지 판정 필요). UEFA API 이벤트 Sagna ASSIST 여부는 uefa_events.csv 참조",,TM assist,1
+1131596,2012-02-26,Arsenal,GB1,Tottenham Hotspur,51,2-2,Tomas Rosicky,Pass,,0,,"검색 요약(Sky Sports 등): ""Rosicky ... played a one-two with Sagna before poking in the latter's deflected cross"" → 굴절 크로스(굴절 쟁점)",,TM assist,
+1131608,2012-03-03,Arsenal,GB1,Liverpool FC,31,0-1,Robin van Persie,Cross,,0,,"Sky Sports(검색 요약) ""Bacary Sagna's right-wing cross perfectly picked out Van Persie"" → 2번째 출처",,TM assist,
+2368433,2013-10-22,Arsenal,CL,Borussia Dortmund,41,0-1,Olivier Giroud,Cross,0.0,0,0,"ESPN 0. uefa.com 기사(검색 요약): ""Subotić and Weidenfeller got into an uncharacteristic tangle trying to clear Bacary Sagna's cross ... Giroud gratefully pounced to fire in the loose ball""; Sportsmole ""full-back's cross was turned in"" → 수비 실수 뒤 흐른 공(리바운드성) 쟁점",,TM assist,1
+2368464,2013-11-26,Arsenal,CL,Olympique Marseille,1,0-0,Jack Wilshere,Pass,1.0,1,1,,,TM assist,1
+2332028,2013-12-14,Arsenal,GB1,Manchester City,90+4,2-5,Per Mertesacker,Cross,1.0,1,1,,,TM assist,
+2332188,2014-01-28,Arsenal,GB1,Southampton FC,48,0-1,Olivier Giroud,Pass,1.0,1,1,,,TM assist,
+2437462,2014-03-08,Arsenal,FAC,Everton FC,83,2-1,Olivier Giroud,Pass,1.0,0,0,"ESPN 선수 통계 도움 1, ozi.js 85분 골은 외질 도움(다른 골). 83분 지루 골 도움 = Sagna(TM)",,TM assist,
+2577940,2015-08-29,Manchester City,GB1,Watford FC,47,0-0,Raheem Sterling,Cross,1.0,1,1,,,TM assist,
+2578064,2015-12-21,Manchester City,GB1,Arsenal FC,82,0-2,Yaya Touré,,1.0,1,1,,TM 도움 유형 빈칸,TM assist,
+2578239,2016-01-02,Manchester City,GB1,Watford FC,84,1-1,Sergio Agüero,Cross,1.0,1,1,,,TM assist,
+2698114,2016-09-24,Manchester City,GB1,Swansea City,9,0-0,Sergio Agüero,Pass,1.0,1,1,,,TM assist,
+2808905,2017-01-06,Manchester City,FAC,West Ham United,41,1-0,Håvard Nordtveit,Cross,0.0,0,0,"상대 자책골(Nordtveit) 유도 — ESPN ""Own Goal by Håvard Nordtveit"". 제외 관례",상대 자책골 유도(제외 관례),TM assist,
+3154895,2019-05-29,Montreal Impact,MLS1,Real Salt Lake City,68,1-0,Saphir Taïder,Penalty: Fouled player,0.0,0,0,TM 유형 PK 유도(Penalty: Fouled player) — ESPN 도움 0. 제외 관례,제외 유형 후보: Penalty: Fouled player,TM assist,
+3154923,2019-06-26,Montreal Impact,MLS1,Portland Timbers,28,0-0,Orji Okwonkwo,Pass,1.0,1,1,,,TM assist,
+3238493,2019-08-07,Montreal Impact,CAN,Cavalry FC,49,1-0,Ignacio Piatti,,,0,,"canadasoccer.com/match/1684 해설 ""49' Piatti to Urruti to Bayiha to Sagna who crosses to Piatti at the back post"" → 2번째 출처",TM 도움 유형 빈칸,TM assist,
+3156040,2019-08-28,Montreal Impact,MLS1,Vancouver Whitecaps FC,37,1-1,Maximiliano Urruti,Header,1.0,1,1,"ESPN keyEvent·해설 ""Assisted by Bacary Sagna"" (37' 우루티)",,TM assist,

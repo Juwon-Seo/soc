@@ -1,0 +1,858 @@
+gameId,date_utc,date_local_tm_report,season_tm,seasonId,competitionId,competition_name,round,club_id,club,venue,opponent,opponent_id,score_club_opp,score_home_away,gameState,result_flag_report,isStarting,playedMinutes,goals,assists,penGoals,penMissed,ownGoals,yellow,red,teamGoalsOnPitch,oppGoalsOnPitch,gameDuration,report_saved,fotmobMatchId,level
+2283403,2000-09-02T22:00:00+00:00,,00/01,2000,ES2,LaLiga2,1,150,Real Betis,A,SD Compostela,2855,0-0,0-0,regularly_terminated,,True,60,0,0,0,0,0,,,0,0,90,0,,senior
+2283665,2000-09-30T22:00:00+00:00,,00/01,2000,ES2,LaLiga2,5,150,Real Betis,H,Atlético de Madrid,13,1-1,1-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,1,90,0,,senior
+2283667,2000-10-13T22:00:00+00:00,2000-10-14,00/01,2000,ES2,LaLiga2,7. Matchday,150,Real Betis,H,Universidad de Las Palmas,13243,2-0,2-0,regularly_terminated,,False,45,1,0,0,0,0,,,1,0,90,1,,senior
+2282981,2000-10-20T22:00:00+00:00,,00/01,2000,ES2,LaLiga2,8,150,Real Betis,A,CD Tenerife,648,1-0,0-1,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,,senior
+2283668,2000-10-28T22:00:00+00:00,,00/01,2000,ES2,LaLiga2,9,150,Real Betis,H,CF Extremadura,811,1-0,1-0,regularly_terminated,,False,4,0,0,0,0,0,,,0,0,90,0,,senior
+2283669,2000-10-31T23:00:00+00:00,,00/01,2000,ES2,LaLiga2,10,150,Real Betis,A,SD Eibar,1533,0-0,0-0,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,,senior
+2283463,2000-11-18T23:00:00+00:00,,00/01,2000,ES2,LaLiga2,13,150,Real Betis,H,Sevilla FC,368,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2283674,2000-12-09T23:00:00+00:00,,00/01,2000,ES2,LaLiga2,16,150,Real Betis,A,Albacete Balompié,1532,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2422869,2000-12-12T23:00:00+00:00,2000-12-13,00/01,2000,CDR,Copa del Rey,Second Round,150,Real Betis,A,Real Jaén CF,666,1-2,2-1,extra_time,AET,True,85,0,0,0,0,0,,,1,1,120,1,,senior
+2283675,2000-12-16T23:00:00+00:00,,00/01,2000,ES2,LaLiga2,17,150,Real Betis,H,Sporting Gijón,2448,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2283676,2000-12-19T23:00:00+00:00,2000-12-20,00/01,2000,ES2,LaLiga2,18. Matchday,150,Real Betis,A,Getafe CF,3709,2-0,0-2,regularly_terminated,,True,62,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': None}",,1,0,90,1,,senior
+2283680,2001-01-26T23:00:00+00:00,2001-01-27,00/01,2000,ES2,LaLiga2,22. Matchday,150,Real Betis,H,SD Compostela,2855,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,0,90,1,,senior
+2283683,2001-02-17T23:00:00+00:00,,00/01,2000,ES2,LaLiga2,25,150,Real Betis,H,CD Badajoz (- 2012),118144,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2283686,2001-03-10T23:00:00+00:00,,00/01,2000,ES2,LaLiga2,28,150,Real Betis,A,Universidad de Las Palmas,13243,1-1,1-1,regularly_terminated,,True,68,0,0,0,0,0,,,0,1,90,0,,senior
+2283002,2001-03-17T23:00:00+00:00,,00/01,2000,ES2,LaLiga2,29,150,Real Betis,H,CD Tenerife,648,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2283483,2001-04-21T22:00:00+00:00,,00/01,2000,ES2,LaLiga2,34,150,Real Betis,A,Sevilla FC,368,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2283700,2001-05-18T22:00:00+00:00,,00/01,2000,ES2,LaLiga2,38,150,Real Betis,A,Sporting Gijón,2448,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': None}",,2,1,90,0,,senior
+1081897,2001-08-26T18:30:00+00:00,,01/02,2001,ES1,LaLiga,1,150,Real Betis,A,Málaga CF,1084,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+1081909,2001-09-09T18:30:00+00:00,2001-09-09,01/02,2001,ES1,LaLiga,2. Matchday,150,Real Betis,H,RCD Espanyol Barcelona,714,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,,senior
+1081920,2001-09-15T19:30:00+00:00,2001-09-15,01/02,2001,ES1,LaLiga,3. Matchday,150,Real Betis,H,Real Madrid,418,3-1,3-1,regularly_terminated,,True,61,1,0,0,0,0,,,3,1,90,1,,senior
+1081938,2001-09-23T17:00:00+00:00,,01/02,2001,ES1,LaLiga,4,150,Real Betis,A,Real Valladolid CF,366,2-0,0-2,regularly_terminated,,True,53,0,0,0,0,0,,,1,0,90,0,,senior
+1082060,2001-09-30T17:00:00+00:00,,01/02,2001,ES1,LaLiga,5,150,Real Betis,H,UD Las Palmas,472,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 44, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,0,,senior
+1082078,2001-10-07T16:00:00+00:00,2001-10-07,01/02,2001,ES1,LaLiga,7. Matchday,150,Real Betis,H,Deportivo Alavés,1108,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+1082094,2001-10-14T18:00:00+00:00,,01/02,2001,ES1,LaLiga,8,150,Real Betis,A,Celta de Vigo,940,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+1082098,2001-10-20T19:30:00+00:00,2001-10-20,01/02,2001,ES1,LaLiga,9. Matchday,150,Real Betis,H,Villarreal CF,1050,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+1082108,2001-10-27T19:30:00+00:00,,01/02,2001,ES1,LaLiga,10,150,Real Betis,A,FC Barcelona,131,0-3,3-0,regularly_terminated,,True,73,0,0,0,0,0,,,0,3,90,0,,senior
+1083509,2001-11-04T16:00:00+00:00,,01/02,2001,ES1,LaLiga,11,150,Real Betis,H,Real Zaragoza,142,0-1,0-1,regularly_terminated,,False,80,0,0,0,0,0,,,0,1,90,0,,senior
+1083521,2001-11-10T20:30:00+00:00,,01/02,2001,ES1,LaLiga,12,150,Real Betis,A,Sevilla FC,368,0-0,0-0,regularly_terminated,,True,83,0,0,0,0,0,,,0,0,90,0,,senior
+1083550,2001-11-18T19:00:00+00:00,2001-11-18,01/02,2001,ES1,LaLiga,13. Matchday,150,Real Betis,H,Rayo Vallecano,367,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,,senior
+1083557,2001-11-25T16:00:00+00:00,,01/02,2001,ES1,LaLiga,14,150,Real Betis,A,CA Osasuna,331,2-1,1-2,regularly_terminated,,True,61,0,0,0,0,0,,,2,0,90,0,,senior
+1083567,2001-12-01T16:00:00+00:00,2001-12-01,01/02,2001,ES1,LaLiga,15. Matchday,150,Real Betis,H,CD Tenerife,648,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+1089637,2001-12-09T16:00:00+00:00,,01/02,2001,ES1,LaLiga,16,150,Real Betis,A,Real Sociedad,681,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1089648,2001-12-15T16:00:00+00:00,,01/02,2001,ES1,LaLiga,17,150,Real Betis,H,RCD Mallorca,237,1-0,1-0,regularly_terminated,,True,78,0,0,0,0,0,,,1,0,90,0,,senior
+1089668,2002-01-06T16:00:00+00:00,,01/02,2001,ES1,LaLiga,19,150,Real Betis,H,Valencia CF,1049,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+1089673,2002-01-13T16:00:00+00:00,2002-01-13,01/02,2001,ES1,LaLiga,20. Matchday,150,Real Betis,H,Málaga CF,1084,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+1089694,2002-01-20T16:00:00+00:00,,01/02,2001,ES1,LaLiga,21,150,Real Betis,A,RCD Espanyol Barcelona,714,1-1,1-1,regularly_terminated,,True,81,0,0,0,0,0,,,0,1,90,0,,senior
+1089711,2002-01-27T19:00:00+00:00,,01/02,2001,ES1,LaLiga,22,150,Real Betis,A,Real Madrid,418,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1089718,2002-02-03T16:00:00+00:00,,01/02,2001,ES1,LaLiga,23,150,Real Betis,H,Real Valladolid CF,366,2-0,2-0,regularly_terminated,,True,65,0,0,0,0,0,,,1,0,90,0,,senior
+1089731,2002-02-06T21:30:00+00:00,,01/02,2001,ES1,LaLiga,24,150,Real Betis,A,UD Las Palmas,472,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 63, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,0,,senior
+1089741,2002-02-10T19:00:00+00:00,,01/02,2001,ES1,LaLiga,25,150,Real Betis,H,Athletic Bilbao,621,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1089745,2002-02-17T16:00:00+00:00,2002-02-17,01/02,2001,ES1,LaLiga,26. Matchday,150,Real Betis,A,Deportivo Alavés,1108,1-0,0-1,regularly_terminated,,True,88,0,1,0,0,0,,,1,0,90,1,,senior
+1089761,2002-02-24T19:00:00+00:00,,01/02,2001,ES1,LaLiga,27,150,Real Betis,H,Celta de Vigo,940,4-1,4-1,regularly_terminated,,True,71,0,0,0,0,0,,,3,1,90,0,,senior
+1089764,2002-03-02T20:30:00+00:00,,01/02,2001,ES1,LaLiga,28,150,Real Betis,A,Villarreal CF,1050,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1089773,2002-03-09T19:30:00+00:00,2002-03-09,01/02,2001,ES1,LaLiga,29. Matchday,150,Real Betis,H,FC Barcelona,131,2-1,2-1,regularly_terminated,,True,64,0,1,0,0,0,,,1,1,90,1,,senior
+1089787,2002-03-17T16:00:00+00:00,,01/02,2001,ES1,LaLiga,30,150,Real Betis,A,Real Zaragoza,142,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1089804,2002-03-23T20:30:00+00:00,,01/02,2001,ES1,LaLiga,31,150,Real Betis,H,Sevilla FC,368,0-0,0-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,0,90,0,,senior
+1089822,2002-03-31T18:00:00+00:00,,01/02,2001,ES1,LaLiga,32,150,Real Betis,A,Rayo Vallecano,367,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1089832,2002-04-07T18:00:00+00:00,,01/02,2001,ES1,LaLiga,33,150,Real Betis,H,CA Osasuna,331,0-0,0-0,regularly_terminated,,True,60,0,0,0,0,0,,,0,0,90,0,,senior
+1089841,2002-04-14T17:00:00+00:00,2002-04-14,01/02,2001,ES1,LaLiga,34. Matchday,150,Real Betis,A,CD Tenerife,648,1-2,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,,senior
+1089850,2002-04-21T16:00:00+00:00,2002-04-21,01/02,2001,ES1,LaLiga,35. Matchday,150,Real Betis,H,Real Sociedad,681,3-0,3-0,regularly_terminated,,True,90,0,1,0,0,0,,,3,0,90,1,,senior
+1089896,2002-05-05T18:00:00+00:00,,01/02,2001,ES1,LaLiga,37,150,Real Betis,H,Deportivo de La Coruña,897,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+987776,2002-09-01T19:00:00+00:00,2002-09-01,02/03,2002,ES1,LaLiga,1. Matchday,150,Real Betis,A,Deportivo de La Coruña,897,4-2,2-4,regularly_terminated,,True,88,1,1,0,0,0,,,4,2,90,1,,senior
+983085,2002-09-19T16:45:00+00:00,2002-09-19,02/03,2002,UEFA,UEFA-Cup (- 2009),First Round 1st leg,150,Real Betis,A,FC Zimbru Chisinau,2714,2-0,0-2,regularly_terminated,,True,64,0,0,0,0,0,,,2,0,90,1,,senior
+998924,2002-09-22T18:30:00+00:00,2002-09-22,02/03,2002,ES1,LaLiga,3. Matchday,150,Real Betis,A,Real Sociedad,681,3-3,3-3,regularly_terminated,,True,55,0,1,0,0,0,,,2,1,90,1,,senior
+998926,2002-09-28T19:30:00+00:00,2002-09-28,02/03,2002,ES1,LaLiga,4. Matchday,150,Real Betis,H,FC Barcelona,131,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,,senior
+998944,2002-10-06T18:30:00+00:00,2002-10-06,02/03,2002,ES1,LaLiga,5. Matchday,150,Real Betis,A,Sevilla FC,368,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+998914,2002-10-08T18:30:00+00:00,,02/03,2002,ES1,LaLiga,2,150,Real Betis,H,Real Madrid,418,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+998948,2002-10-20T15:00:00+00:00,,02/03,2002,ES1,LaLiga,6,150,Real Betis,H,RCD Mallorca,237,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+998955,2002-10-26T16:00:00+00:00,,02/03,2002,ES1,LaLiga,7,150,Real Betis,A,Recreativo Huelva,2867,1-1,1-1,regularly_terminated,,False,39,0,0,0,0,0,,,0,1,90,0,,senior
+983211,2002-10-29T16:30:00+00:00,2002-10-29,02/03,2002,UEFA,UEFA-Cup (- 2009),Second Round 1st leg,150,Real Betis,A,FK Viktoria Zizkov,892,1-0,0-1,regularly_terminated,,True,45,0,0,0,0,0,,,1,0,90,1,,senior
+998972,2002-11-03T17:00:00+00:00,,02/03,2002,ES1,LaLiga,8,150,Real Betis,H,Málaga CF,1084,3-0,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,3,0,90,0,,senior
+2423297,2002-11-05T23:00:00+00:00,2002-11-06,02/03,2002,CDR,Copa del Rey,Third Round,150,Real Betis,A,Palamós CF,10744,6-3,3-6,extra_time,AET,True,120,2,0,0,0,0,,,6,3,120,1,,senior
+998979,2002-11-09T20:30:00+00:00,,02/03,2002,ES1,LaLiga,9,150,Real Betis,A,Valencia CF,1049,1-1,1-1,regularly_terminated,,True,88,0,0,0,0,0,,,1,1,90,0,,senior
+983233,2002-11-14T20:30:00+00:00,2002-11-14,02/03,2002,UEFA,UEFA-Cup (- 2009),Second Round 2nd leg,150,Real Betis,H,FK Viktoria Zizkov,892,3-0,3-0,regularly_terminated,,True,58,1,0,1,0,0,,,2,0,90,1,,senior
+1000095,2002-11-17T19:30:00+00:00,2002-11-17,02/03,2002,ES1,LaLiga,10. Matchday,150,Real Betis,H,Celta de Vigo,940,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+1000105,2002-11-24T19:30:00+00:00,,02/03,2002,ES1,LaLiga,11,150,Real Betis,A,Atlético de Madrid,13,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+983257,2002-11-26T20:30:00+00:00,2002-11-26,02/03,2002,UEFA,UEFA-Cup (- 2009),3rd round 1st leg,150,Real Betis,H,AJ Auxerre,290,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+1000109,2002-12-01T16:00:00+00:00,,02/03,2002,ES1,LaLiga,12,150,Real Betis,H,Athletic Bilbao,621,1-0,1-0,regularly_terminated,,True,52,0,0,0,0,0,,,0,0,90,0,,senior
+1000123,2002-12-08T16:00:00+00:00,,02/03,2002,ES1,LaLiga,13,150,Real Betis,A,RCD Espanyol Barcelona,714,4-2,2-4,regularly_terminated,,True,56,0,0,0,0,0,,"{""redCard"": {""minute"": 56, ""minuteOvertime"": 0, ""actionId"": 307}}",2,0,90,0,,senior
+983272,2002-12-12T18:30:00+00:00,2002-12-12,02/03,2002,UEFA,UEFA-Cup (- 2009),3rd round 2nd leg,150,Real Betis,A,AJ Auxerre,290,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+1000144,2002-12-22T16:00:00+00:00,,02/03,2002,ES1,LaLiga,15,150,Real Betis,H,CA Osasuna,331,2-1,2-1,regularly_terminated,,True,79,0,0,0,0,0,,,1,0,90,0,,senior
+1000146,2003-01-04T17:00:00+00:00,,02/03,2002,ES1,LaLiga,16,150,Real Betis,A,Real Valladolid CF,366,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2423275,2003-01-07T23:00:00+00:00,2003-01-08,02/03,2002,CDR,Copa del Rey,Last 16 1st Leg,150,Real Betis,H,Recreativo Huelva,2867,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+1000163,2003-01-12T16:00:00+00:00,2003-01-12,02/03,2002,ES1,LaLiga,17. Matchday,150,Real Betis,H,Deportivo Alavés,1108,2-2,2-2,regularly_terminated,,True,90,1,1,0,0,0,,,2,2,90,1,,senior
+1000173,2003-01-19T16:00:00+00:00,2003-01-19,02/03,2002,ES1,LaLiga,18. Matchday,150,Real Betis,A,Racing Santander,630,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+1000181,2003-01-26T16:00:00+00:00,2003-01-26,02/03,2002,ES1,LaLiga,19. Matchday,150,Real Betis,H,Villarreal CF,1050,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+1000190,2003-02-02T16:00:00+00:00,,02/03,2002,ES1,LaLiga,20,150,Real Betis,H,Deportivo de La Coruña,897,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1000205,2003-02-08T20:30:00+00:00,,02/03,2002,ES1,LaLiga,21,150,Real Betis,A,Real Madrid,418,1-4,4-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+1004570,2003-02-16T19:30:00+00:00,2003-02-16,02/03,2002,ES1,LaLiga,22. Matchday,150,Real Betis,H,Real Sociedad,681,3-2,3-2,regularly_terminated,,True,90,0,1,0,0,0,,,3,2,90,1,,senior
+1004553,2003-02-22T20:30:00+00:00,,02/03,2002,ES1,LaLiga,23,150,Real Betis,A,FC Barcelona,131,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,,senior
+1004384,2003-03-02T19:30:00+00:00,,02/03,2002,ES1,LaLiga,24,150,Real Betis,H,Sevilla FC,368,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1004390,2003-03-09T16:00:00+00:00,,02/03,2002,ES1,LaLiga,25,150,Real Betis,A,RCD Mallorca,237,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1004402,2003-03-16T16:00:00+00:00,,02/03,2002,ES1,LaLiga,26,150,Real Betis,H,Recreativo Huelva,2867,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1004412,2003-03-23T16:00:00+00:00,,02/03,2002,ES1,LaLiga,27,150,Real Betis,A,Málaga CF,1084,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1004417,2003-04-05T18:30:00+00:00,2003-04-05,02/03,2002,ES1,LaLiga,28. Matchday,150,Real Betis,H,Valencia CF,1049,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,,senior
+1004431,2003-04-13T16:00:00+00:00,,02/03,2002,ES1,LaLiga,29,150,Real Betis,A,Celta de Vigo,940,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+1004444,2003-04-20T17:00:00+00:00,2003-04-20,02/03,2002,ES1,LaLiga,30. Matchday,150,Real Betis,H,Atlético de Madrid,13,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,2,90,1,,senior
+1004446,2003-04-26T18:30:00+00:00,2003-04-26,02/03,2002,ES1,LaLiga,31. Matchday,150,Real Betis,A,Athletic Bilbao,621,1-3,3-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,3,90,1,,senior
+1004460,2003-05-04T16:00:00+00:00,2003-05-04,02/03,2002,ES1,LaLiga,32. Matchday,150,Real Betis,H,RCD Espanyol Barcelona,714,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+1004473,2003-05-11T17:00:00+00:00,,02/03,2002,ES1,LaLiga,33,150,Real Betis,A,Rayo Vallecano,367,1-1,1-1,regularly_terminated,,True,79,0,0,0,0,0,,,1,1,90,0,,senior
+1004484,2003-05-18T18:00:00+00:00,,02/03,2002,ES1,LaLiga,34,150,Real Betis,A,CA Osasuna,331,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1004511,2003-05-25T17:30:00+00:00,2003-05-25,02/03,2002,ES1,LaLiga,35. Matchday,150,Real Betis,H,Real Valladolid CF,366,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,2,90,1,,senior
+1004526,2003-06-01T17:00:00+00:00,2003-06-01,02/03,2002,ES1,LaLiga,36. Matchday,150,Real Betis,A,Deportivo Alavés,1108,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+1004540,2003-06-15T19:00:00+00:00,2003-06-15,02/03,2002,ES1,LaLiga,37. Matchday,150,Real Betis,H,Racing Santander,630,4-2,4-2,regularly_terminated,,True,85,1,1,0,0,0,,,4,2,90,1,,senior
+1004547,2003-06-22T17:00:00+00:00,2003-06-22,02/03,2002,ES1,LaLiga,38. Matchday,150,Real Betis,A,Villarreal CF,1050,4-1,1-4,regularly_terminated,,True,90,2,0,0,0,0,,,4,1,90,1,,senior
+501,2003-08-30T17:30:00+00:00,2003-08-30,03/04,2003,ES1,LaLiga,1. Matchday,150,Real Betis,A,Real Madrid,418,1-2,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,,senior
+702,2003-09-03T19:00:00+00:00,2003-09-03,03/04,2003,ES1,LaLiga,2. Matchday,150,Real Betis,H,RCD Espanyol Barcelona,714,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 53, 'minuteOvertime': 0, 'actionId': 300}","{""yellowRedCard"": {""minute"": 90, ""minuteOvertime"": 3, ""actionId"": 300}}",2,2,90,1,,senior
+1106,2003-09-21T17:00:00+00:00,,03/04,2003,ES1,LaLiga,4,150,Real Betis,H,Racing Santander,630,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1302,2003-09-28T15:00:00+00:00,,03/04,2003,ES1,LaLiga,5,150,Real Betis,A,Real Zaragoza,142,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1498,2003-10-04T19:30:00+00:00,,03/04,2003,ES1,LaLiga,6,150,Real Betis,H,Athletic Bilbao,621,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1701,2003-10-19T19:30:00+00:00,,03/04,2003,ES1,LaLiga,7,150,Real Betis,A,Sevilla FC,368,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+1904,2003-10-26T16:00:00+00:00,2003-10-26,03/04,2003,ES1,LaLiga,8. Matchday,150,Real Betis,H,Albacete Balompié,1532,3-2,3-2,regularly_terminated,,True,90,0,1,0,0,0,,,3,2,90,1,,senior
+2098,2003-10-29T20:00:00+00:00,,03/04,2003,ES1,LaLiga,9,150,Real Betis,A,CA Osasuna,331,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2294,2003-11-02T16:00:00+00:00,,03/04,2003,ES1,LaLiga,10,150,Real Betis,H,Atlético de Madrid,13,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2686,2003-11-22T18:30:00+00:00,,03/04,2003,ES1,LaLiga,12,150,Real Betis,H,Deportivo de La Coruña,897,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2894,2003-11-30T16:00:00+00:00,,03/04,2003,ES1,LaLiga,13,150,Real Betis,A,RCD Mallorca,237,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+3089,2003-12-03T19:00:00+00:00,2003-12-03,03/04,2003,ES1,LaLiga,14. Matchday,150,Real Betis,H,Real Murcia CF,171,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 70, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+3244,2003-12-06T18:30:00+00:00,2003-12-06,03/04,2003,ES1,LaLiga,15. Matchday,150,Real Betis,A,Real Sociedad,681,4-0,0-4,regularly_terminated,,True,90,2,0,0,0,0,,,4,0,90,1,,senior
+3469,2003-12-14T16:00:00+00:00,,03/04,2003,ES1,LaLiga,16,150,Real Betis,H,Valencia CF,1049,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+3670,2003-12-21T16:00:00+00:00,2003-12-21,03/04,2003,ES1,LaLiga,17. Matchday,150,Real Betis,H,Villarreal CF,1050,1-3,1-3,regularly_terminated,,True,90,0,1,0,0,0,,,1,3,90,1,,senior
+3822,2004-01-04T16:00:00+00:00,,03/04,2003,ES1,LaLiga,18,150,Real Betis,A,Real Valladolid CF,366,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2423210,2004-01-06T23:00:00+00:00,2004-01-07,03/04,2003,CDR,Copa del Rey,Last 16 1st Leg,150,Real Betis,A,Real Zaragoza,142,1-3,3-1,regularly_terminated,,True,65,1,0,0,0,0,,,1,1,90,1,,senior
+3914,2004-01-11T16:00:00+00:00,2004-01-11,03/04,2003,ES1,LaLiga,19. Matchday,150,Real Betis,H,Málaga CF,1084,3-0,3-0,regularly_terminated,,True,90,2,0,0,0,0,,,3,0,90,1,,senior
+2423201,2004-01-13T23:00:00+00:00,2004-01-14,03/04,2003,CDR,Copa del Rey,Last 16 2nd Leg,150,Real Betis,H,Real Zaragoza,142,1-1,1-1,regularly_terminated,,True,83,0,0,0,0,0,,,1,0,90,1,,senior
+4178,2004-01-18T20:00:00+00:00,2004-01-18,03/04,2003,ES1,LaLiga,20. Matchday,150,Real Betis,H,Real Madrid,418,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,1,90,1,,senior
+4369,2004-01-25T16:00:00+00:00,,03/04,2003,ES1,LaLiga,21,150,Real Betis,A,RCD Espanyol Barcelona,714,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+4524,2004-01-31T20:30:00+00:00,,03/04,2003,ES1,LaLiga,22,150,Real Betis,H,Celta de Vigo,940,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+4741,2004-02-08T16:00:00+00:00,2004-02-08,03/04,2003,ES1,LaLiga,23. Matchday,150,Real Betis,A,Racing Santander,630,2-1,1-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,,senior
+4933,2004-02-15T16:00:00+00:00,,03/04,2003,ES1,LaLiga,24,150,Real Betis,H,Real Zaragoza,142,2-1,2-1,regularly_terminated,,True,67,0,0,0,0,0,,,2,1,90,0,,senior
+5143,2004-02-22T20:00:00+00:00,,03/04,2003,ES1,LaLiga,25,150,Real Betis,A,Athletic Bilbao,621,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 304}",,1,1,90,0,,senior
+5338,2004-02-28T20:30:00+00:00,,03/04,2003,ES1,LaLiga,26,150,Real Betis,H,Sevilla FC,368,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+5518,2004-03-07T16:00:00+00:00,,03/04,2003,ES1,LaLiga,27,150,Real Betis,A,Albacete Balompié,1532,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+5746,2004-03-14T16:00:00+00:00,,03/04,2003,ES1,LaLiga,28,150,Real Betis,H,CA Osasuna,331,1-1,1-1,regularly_terminated,,True,54,0,0,0,0,0,,,1,1,90,0,,senior
+5934,2004-03-20T20:30:00+00:00,2004-03-20,03/04,2003,ES1,LaLiga,29. Matchday,150,Real Betis,A,Atlético de Madrid,13,1-2,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,2,90,1,,senior
+6367,2004-04-04T15:30:00+00:00,,03/04,2003,ES1,LaLiga,31,150,Real Betis,A,Deportivo de La Coruña,897,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+6577,2004-04-11T15:30:00+00:00,,03/04,2003,ES1,LaLiga,32,150,Real Betis,H,RCD Mallorca,237,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 76, 'minuteOvertime': 0, 'actionId': 300}",,0,2,90,0,,senior
+6188,2004-04-14T19:00:00+00:00,,03/04,2003,ES1,LaLiga,30,150,Real Betis,H,FC Barcelona,131,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+6774,2004-04-18T14:30:00+00:00,,03/04,2003,ES1,LaLiga,33,150,Real Betis,A,Real Murcia CF,171,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+6980,2004-04-25T15:30:00+00:00,2004-04-25,03/04,2003,ES1,LaLiga,34. Matchday,150,Real Betis,H,Real Sociedad,681,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,,senior
+7191,2004-05-02T17:30:00+00:00,,03/04,2003,ES1,LaLiga,35,150,Real Betis,A,Valencia CF,1049,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+7235,2004-05-09T15:30:00+00:00,,03/04,2003,ES1,LaLiga,36,150,Real Betis,A,Villarreal CF,1050,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+7294,2004-05-15T18:00:00+00:00,,03/04,2003,ES1,LaLiga,37,150,Real Betis,H,Real Valladolid CF,366,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+7328,2004-05-23T17:00:00+00:00,2004-05-23,03/04,2003,ES1,LaLiga,38. Matchday,150,Real Betis,A,Málaga CF,1084,3-2,2-3,regularly_terminated,,True,90,0,1,0,0,0,,,3,2,90,1,,senior
+27959,2004-08-28T18:00:00+00:00,,04/05,2004,ES1,LaLiga,1,150,Real Betis,A,CD Numancia,2296,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+28074,2004-09-12T17:30:00+00:00,,04/05,2004,ES1,LaLiga,2,150,Real Betis,H,RCD Espanyol Barcelona,714,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+28178,2004-09-18T16:00:00+00:00,2004-09-18,04/05,2004,ES1,LaLiga,3. Matchday,150,Real Betis,A,CA Osasuna,331,2-3,3-2,regularly_terminated,,True,85,0,2,0,0,0,,,2,3,90,1,,senior
+28281,2004-09-22T19:00:00+00:00,,04/05,2004,ES1,LaLiga,4,150,Real Betis,H,Athletic Bilbao,621,2-1,2-1,regularly_terminated,,True,81,0,0,0,0,0,,,2,1,90,0,,senior
+28290,2004-09-25T20:00:00+00:00,,04/05,2004,ES1,LaLiga,5,150,Real Betis,A,Deportivo de La Coruña,897,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+28301,2004-10-02T18:00:00+00:00,,04/05,2004,ES1,LaLiga,6,150,Real Betis,H,Valencia CF,1049,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+28311,2004-10-16T18:00:00+00:00,,04/05,2004,ES1,LaLiga,7,150,Real Betis,H,Real Madrid,418,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+28324,2004-10-24T15:00:00+00:00,2004-10-24,04/05,2004,ES1,LaLiga,8. Matchday,150,Real Betis,A,Getafe CF,3709,2-0,0-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,,senior
+28330,2004-10-31T20:00:00+00:00,,04/05,2004,ES1,LaLiga,9,150,Real Betis,H,Málaga CF,1084,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+27972,2004-11-06T21:00:00+00:00,,04/05,2004,ES1,LaLiga,10,150,Real Betis,A,Albacete Balompié,1532,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+27979,2004-11-14T20:00:00+00:00,2004-11-14,04/05,2004,ES1,LaLiga,11. Matchday,150,Real Betis,H,FC Barcelona,131,2-1,2-1,regularly_terminated,,True,86,0,1,0,0,0,,,2,1,90,1,,senior
+27994,2004-11-21T16:00:00+00:00,,04/05,2004,ES1,LaLiga,12,150,Real Betis,A,Levante UD,3368,2-1,1-2,regularly_terminated,,True,89,0,0,0,0,0,,,2,1,90,0,,senior
+28000,2004-11-28T16:00:00+00:00,,04/05,2004,ES1,LaLiga,13,150,Real Betis,H,Villarreal CF,1050,2-1,2-1,regularly_terminated,,True,74,0,0,0,0,0,,,2,1,90,0,,senior
+28017,2004-12-04T21:00:00+00:00,,04/05,2004,ES1,LaLiga,14,150,Real Betis,A,Real Sociedad,681,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+28020,2004-12-12T16:00:00+00:00,,04/05,2004,ES1,LaLiga,15,150,Real Betis,H,Racing Santander,630,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+28035,2004-12-19T18:45:00+00:00,,04/05,2004,ES1,LaLiga,16,150,Real Betis,A,Sevilla FC,368,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+28041,2004-12-21T21:00:00+00:00,2004-12-21,04/05,2004,ES1,LaLiga,17. Matchday,150,Real Betis,H,Atlético de Madrid,13,1-0,1-0,regularly_terminated,,True,84,1,0,0,0,0,,,1,0,90,1,,senior
+28051,2005-01-09T16:00:00+00:00,,04/05,2004,ES1,LaLiga,18,150,Real Betis,A,Real Zaragoza,142,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+28060,2005-01-16T16:00:00+00:00,2005-01-16,04/05,2004,ES1,LaLiga,19. Matchday,150,Real Betis,H,RCD Mallorca,237,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,,senior
+28081,2005-01-23T16:00:00+00:00,,04/05,2004,ES1,LaLiga,20,150,Real Betis,H,CD Numancia,2296,4-0,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,4,0,90,0,,senior
+28097,2005-01-30T16:00:00+00:00,,04/05,2004,ES1,LaLiga,21,150,Real Betis,A,RCD Espanyol Barcelona,714,2-2,2-2,regularly_terminated,,False,21,0,0,0,0,0,"{'minute': 81, 'minuteOvertime': None, 'actionId': 300}",,1,1,90,0,,senior
+2423122,2005-02-03T20:00:00+00:00,2005-02-03,04/05,2004,CDR,Copa del Rey,Quarter-Finals 2nd Leg,150,Real Betis,H,UDA Gramenet,8678,4-3,4-3,regularly_terminated,,True,90,0,0,0,0,0,,,4,3,90,1,,senior
+28101,2005-02-06T16:00:00+00:00,,04/05,2004,ES1,LaLiga,22,150,Real Betis,H,CA Osasuna,331,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,,senior
+28115,2005-02-13T20:00:00+00:00,2005-02-13,04/05,2004,ES1,LaLiga,23. Matchday,150,Real Betis,A,Athletic Bilbao,621,4-4,4-4,regularly_terminated,,True,90,1,1,0,0,0,,,4,4,90,1,,senior
+28121,2005-02-20T16:00:00+00:00,,04/05,2004,ES1,LaLiga,24,150,Real Betis,H,Deportivo de La Coruña,897,2-0,2-0,regularly_terminated,,True,79,0,0,0,0,0,,,2,0,90,0,,senior
+28128,2005-02-27T20:00:00+00:00,,04/05,2004,ES1,LaLiga,25,150,Real Betis,A,Valencia CF,1049,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+28145,2005-03-02T20:00:00+00:00,,04/05,2004,ES1,LaLiga,26,150,Real Betis,A,Real Madrid,418,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+28151,2005-03-06T16:00:00+00:00,,04/05,2004,ES1,LaLiga,27,150,Real Betis,H,Getafe CF,3709,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+28159,2005-03-12T21:00:00+00:00,,04/05,2004,ES1,LaLiga,28,150,Real Betis,A,Málaga CF,1084,2-1,1-2,regularly_terminated,,True,88,0,0,0,0,0,,,2,1,90,0,,senior
+28170,2005-03-19T17:00:00+00:00,,04/05,2004,ES1,LaLiga,29,150,Real Betis,H,Albacete Balompié,1532,2-1,2-1,regularly_terminated,,True,61,0,0,0,0,0,,,2,0,90,0,,senior
+28191,2005-04-03T15:00:00+00:00,2005-04-03,04/05,2004,ES1,LaLiga,30. Matchday,150,Real Betis,A,FC Barcelona,131,3-3,3-3,regularly_terminated,,True,90,2,0,0,0,0,"{'minute': 90, 'minuteOvertime': 5, 'actionId': 302}",,3,3,90,1,,senior
+28199,2005-04-10T15:00:00+00:00,,04/05,2004,ES1,LaLiga,31,150,Real Betis,H,Levante UD,3368,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+28208,2005-04-17T15:00:00+00:00,,04/05,2004,ES1,LaLiga,32,150,Real Betis,A,Villarreal CF,1050,0-0,0-0,regularly_terminated,,True,87,0,0,0,0,0,,,0,0,90,0,,senior
+2423113,2005-04-21T19:00:00+00:00,2005-04-21,04/05,2004,CDR,Copa del Rey,Semi-Finals 1st Leg,150,Real Betis,H,Athletic Bilbao,621,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+28220,2005-04-24T15:00:00+00:00,2005-04-24,04/05,2004,ES1,LaLiga,33. Matchday,150,Real Betis,H,Real Sociedad,681,2-3,2-3,regularly_terminated,,True,90,1,0,0,0,0,,,2,3,90,1,,senior
+28236,2005-05-01T15:00:00+00:00,,04/05,2004,ES1,LaLiga,34,150,Real Betis,A,Racing Santander,630,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+28240,2005-05-07T20:00:00+00:00,,04/05,2004,ES1,LaLiga,35,150,Real Betis,H,Sevilla FC,368,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2423114,2005-05-11T22:00:00+00:00,2005-05-12,04/05,2004,CDR,Copa del Rey,Semi-Finals 2nd Leg,150,Real Betis,A,Athletic Bilbao,621,5-4,4-5,penalty_shootout,pens,True,120,0,0,0,0,0,,,0,0,120,1,,senior
+28249,2005-05-15T17:00:00+00:00,,04/05,2004,ES1,LaLiga,36,150,Real Betis,A,Atlético de Madrid,13,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+28260,2005-05-21T18:00:00+00:00,,04/05,2004,ES1,LaLiga,37,150,Real Betis,H,Real Zaragoza,142,3-2,3-2,regularly_terminated,,True,79,0,0,0,0,0,"{'minute': 50, 'minuteOvertime': None, 'actionId': 300}",,2,1,90,0,,senior
+28273,2005-05-29T19:00:00+00:00,,04/05,2004,ES1,LaLiga,38,150,Real Betis,A,RCD Mallorca,237,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+1081148,2005-06-11T19:00:00+00:00,2005-06-11,04/05,2004,CDR,Copa del Rey,Final,150,Real Betis,H,CA Osasuna,331,2-1,2-1,extra_time,AET,True,120,0,0,0,0,0,,,2,1,120,1,,senior
+43274,2005-08-09T20:00:00+00:00,2005-08-09,05/06,2005,CLQ,UEFA Champions League Qualifying,3rd round 1st leg,150,Real Betis,H,AS Monaco,162,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+1097468,2005-08-13T20:00:00+00:00,2005-08-13,05/06,2005,SUC,Supercopa,Final 1st Leg,150,Real Betis,H,FC Barcelona,131,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+43290,2005-08-23T18:45:00+00:00,2005-08-23,05/06,2005,CLQ,UEFA Champions League Qualifying,3rd round 2nd leg,150,Real Betis,A,AS Monaco,162,2-2,2-2,regularly_terminated,,True,57,0,0,0,0,0,"{'minute': 37, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+35959,2005-08-27T20:00:00+00:00,,05/06,2005,ES1,LaLiga,1,150,Real Betis,A,Valencia CF,1049,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,0,,senior
+35962,2005-09-10T20:00:00+00:00,,05/06,2005,ES1,LaLiga,2,150,Real Betis,H,CA Osasuna,331,1-0,1-0,regularly_terminated,,True,71,0,0,0,0,0,,,1,0,90,0,,senior
+35588,2005-09-13T18:45:00+00:00,2005-09-13,05/06,2005,CL,UEFA Champions League,Group G,150,Real Betis,H,Liverpool FC,31,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+35970,2005-09-18T16:00:00+00:00,,05/06,2005,ES1,LaLiga,3,150,Real Betis,H,Real Zaragoza,142,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+35977,2005-09-21T19:00:00+00:00,,05/06,2005,ES1,LaLiga,4,150,Real Betis,A,Deportivo de La Coruña,897,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,0,,senior
+35981,2005-09-24T20:00:00+00:00,,05/06,2005,ES1,LaLiga,5,150,Real Betis,H,FC Barcelona,131,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+35652,2005-09-28T18:45:00+00:00,2005-09-28,05/06,2005,CL,UEFA Champions League,Group G,150,Real Betis,A,RSC Anderlecht,58,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+37235,2005-10-02T15:00:00+00:00,,05/06,2005,ES1,LaLiga,6,150,Real Betis,A,Real Sociedad,681,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+35653,2005-10-19T18:45:00+00:00,2005-10-19,05/06,2005,CL,UEFA Champions League,Group G,150,Real Betis,A,Chelsea FC,631,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 69, 'minuteOvertime': 0, 'actionId': 300}",,0,4,90,1,,senior
+35869,2005-10-23T15:00:00+00:00,,05/06,2005,ES1,LaLiga,8,150,Real Betis,A,Málaga CF,1084,0-5,5-0,regularly_terminated,,True,78,0,0,0,0,0,,,0,5,90,0,,senior
+49090,2005-10-26T18:00:00+00:00,,05/06,2005,ES1,LaLiga,11,150,Real Betis,H,Villarreal CF,1050,2-3,2-3,regularly_terminated,,True,66,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}","{""yellowRedCard"": {""minute"": 66, ""minuteOvertime"": 0, ""actionId"": 300}}",2,3,90,0,,senior
+35656,2005-11-01T19:45:00+00:00,2005-11-01,05/06,2005,CL,UEFA Champions League,Group G,150,Real Betis,H,Chelsea FC,631,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,1,,senior
+49111,2005-11-06T17:00:00+00:00,,05/06,2005,ES1,LaLiga,10,150,Real Betis,A,Racing Santander,630,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+37260,2005-11-19T22:00:00+00:00,,05/06,2005,ES1,LaLiga,12,150,Real Betis,A,Sevilla FC,368,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,0,,senior
+35657,2005-11-23T19:45:00+00:00,2005-11-23,05/06,2005,CL,UEFA Champions League,Group G,150,Real Betis,A,Liverpool FC,31,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+35886,2005-11-27T17:00:00+00:00,,05/06,2005,ES1,LaLiga,13,150,Real Betis,H,Cádiz CF,2687,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+35892,2005-12-03T18:00:00+00:00,,05/06,2005,ES1,LaLiga,14,150,Real Betis,A,Celta de Vigo,940,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+35660,2005-12-06T19:45:00+00:00,2005-12-06,05/06,2005,CL,UEFA Champions League,Group G,150,Real Betis,H,RSC Anderlecht,58,0-1,0-1,regularly_terminated,,False,45,0,0,0,0,0,,,0,0,90,1,,senior
+37267,2005-12-11T17:00:00+00:00,,05/06,2005,ES1,LaLiga,15,150,Real Betis,H,RCD Espanyol Barcelona,714,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+35899,2005-12-17T20:00:00+00:00,,05/06,2005,ES1,LaLiga,16,150,Real Betis,A,Athletic Bilbao,621,0-2,2-0,regularly_terminated,,True,47,0,0,0,0,0,,,0,2,90,0,,senior
+36016,2005-12-21T20:00:00+00:00,2005-12-21,05/06,2005,ES1,LaLiga,17. Matchday,150,Real Betis,H,Deportivo Alavés,1108,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,3,0,90,1,,senior
+36018,2006-01-08T17:00:00+00:00,,05/06,2005,ES1,LaLiga,18,150,Real Betis,A,RCD Mallorca,237,1-1,1-1,regularly_terminated,,True,60,0,0,0,0,0,,,1,1,90,0,,senior
+2423099,2006-01-11T18:00:00+00:00,2006-01-11,05/06,2005,CDR,Copa del Rey,Last 16 2nd Leg,150,Real Betis,H,Celta de Vigo,940,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+36021,2006-01-14T20:00:00+00:00,,05/06,2005,ES1,LaLiga,19,150,Real Betis,H,Atlético de Madrid,13,1-0,1-0,regularly_terminated,,True,89,0,0,0,0,0,,,1,0,90,0,,senior
+2423101,2006-01-17T23:00:00+00:00,2006-01-18,05/06,2005,CDR,Copa del Rey,Quarter-Finals 1st Leg,150,Real Betis,H,Real Madrid,418,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 84, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,1,,senior
+36026,2006-01-22T16:00:00+00:00,,05/06,2005,ES1,LaLiga,20,150,Real Betis,H,Valencia CF,1049,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2423104,2006-01-24T23:00:00+00:00,2006-01-25,05/06,2005,CDR,Copa del Rey,Quarter-Finals 2nd Leg,150,Real Betis,A,Real Madrid,418,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+36032,2006-01-29T16:00:00+00:00,,05/06,2005,ES1,LaLiga,21,150,Real Betis,A,CA Osasuna,331,2-0,0-2,regularly_terminated,,True,88,0,0,0,0,0,,,2,0,90,0,,senior
+37301,2006-02-05T17:00:00+00:00,,05/06,2005,ES1,LaLiga,22,150,Real Betis,A,Real Zaragoza,142,3-4,4-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,4,90,0,,senior
+35914,2006-02-12T17:00:00+00:00,,05/06,2005,ES1,LaLiga,23,150,Real Betis,H,Deportivo de La Coruña,897,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+49870,2006-02-15T19:45:00+00:00,2006-02-15,05/06,2005,UEFA,UEFA-Cup (- 2009),intermediate stage 1st leg,150,Real Betis,H,AZ Alkmaar,1090,2-0,2-0,regularly_terminated,,True,87,0,1,0,0,0,,,2,0,90,1,,senior
+36039,2006-02-18T22:00:00+00:00,2006-02-18,05/06,2005,ES1,LaLiga,24. Matchday,150,Real Betis,A,FC Barcelona,131,1-5,5-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,5,90,1,,senior
+49886,2006-02-23T19:45:00+00:00,2006-02-23,05/06,2005,UEFA,UEFA-Cup (- 2009),intermediate stage 2nd leg,150,Real Betis,A,AZ Alkmaar,1090,1-2,2-1,extra_time,AET,True,120,0,0,0,0,0,,,1,2,120,1,,senior
+35918,2006-02-26T17:00:00+00:00,,05/06,2005,ES1,LaLiga,25,150,Real Betis,H,Real Sociedad,681,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+36049,2006-03-05T18:00:00+00:00,,05/06,2005,ES1,LaLiga,26,150,Real Betis,A,Getafe CF,3709,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+52450,2006-03-09T17:00:00+00:00,2006-03-09,05/06,2005,UEFA,UEFA-Cup (- 2009),Last 16 1st Leg,150,Real Betis,A,Steaua Bucharest,301,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+37322,2006-03-12T18:00:00+00:00,,05/06,2005,ES1,LaLiga,27,150,Real Betis,H,Málaga CF,1084,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+52458,2006-03-16T20:30:00+00:00,2006-03-16,05/06,2005,UEFA,UEFA-Cup (- 2009),Last 16 2nd Leg,150,Real Betis,H,Steaua Bucharest,301,0-3,0-3,regularly_terminated,,True,60,0,0,0,0,0,,"{""redCard"": {""minute"": 60, ""minuteOvertime"": 0, ""actionId"": 300}}",0,1,90,1,,senior
+35925,2006-03-19T18:00:00+00:00,,05/06,2005,ES1,LaLiga,28,150,Real Betis,A,Real Madrid,418,0-0,0-0,regularly_terminated,,True,83,0,0,0,0,0,,,0,0,90,0,,senior
+37334,2006-03-22T18:00:00+00:00,,05/06,2005,ES1,LaLiga,29,150,Real Betis,H,Racing Santander,630,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+37341,2006-03-26T16:00:00+00:00,,05/06,2005,ES1,LaLiga,30,150,Real Betis,A,Villarreal CF,1050,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+37342,2006-04-02T16:00:00+00:00,,05/06,2005,ES1,LaLiga,31,150,Real Betis,H,Sevilla FC,368,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+35938,2006-04-09T16:00:00+00:00,2006-04-09,05/06,2005,ES1,LaLiga,32. Matchday,150,Real Betis,A,Cádiz CF,2687,1-1,1-1,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,1,90,1,,senior
+35948,2006-04-23T16:00:00+00:00,,05/06,2005,ES1,LaLiga,34,150,Real Betis,A,RCD Espanyol Barcelona,714,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+36062,2006-04-30T16:00:00+00:00,,05/06,2005,ES1,LaLiga,35,150,Real Betis,H,Athletic Bilbao,621,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+35953,2006-05-03T18:00:00+00:00,,05/06,2005,ES1,LaLiga,36,150,Real Betis,A,Deportivo Alavés,1108,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+36072,2006-05-07T16:00:00+00:00,,05/06,2005,ES1,LaLiga,37,150,Real Betis,H,RCD Mallorca,237,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+36076,2006-05-13T18:00:00+00:00,,05/06,2005,ES1,LaLiga,38,150,Real Betis,A,Atlético de Madrid,13,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+58436,2006-09-17T18:00:00+00:00,,06/07,2006,ES1,LaLiga,3,1049,Valencia,H,Getafe CF,3709,2-0,2-0,regularly_terminated,,True,76,0,0,0,0,0,,,2,0,90,0,,senior
+58455,2006-09-24T19:00:00+00:00,,06/07,2006,ES1,LaLiga,4,1049,Valencia,A,FC Barcelona,131,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 89, 'minuteOvertime': 0, 'actionId': 302}",,1,1,90,0,,senior
+58463,2006-10-01T19:00:00+00:00,,06/07,2006,ES1,LaLiga,5,1049,Valencia,H,Gimnàstic de Tarragona,5648,4-0,4-0,regularly_terminated,,True,62,0,0,0,0,0,,,2,0,90,0,,senior
+58468,2006-10-15T15:00:00+00:00,,06/07,2006,ES1,LaLiga,6,1049,Valencia,A,Celta de Vigo,940,2-3,3-2,regularly_terminated,,False,33,0,0,0,0,0,,,1,0,90,0,,senior
+66344,2006-10-18T18:45:00+00:00,2006-10-18,06/07,2006,CL,UEFA Champions League,Group D,1049,Valencia,H,Shakhtar Donetsk,660,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,,senior
+58482,2006-10-22T15:00:00+00:00,,06/07,2006,ES1,LaLiga,7,1049,Valencia,H,CA Osasuna,331,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2283306,2006-10-25T17:00:00+00:00,2006-10-25,06/07,2006,CDR,Copa del Rey,4th round 1st leg,1049,Valencia,A,Racing Club Portuense,11671,2-1,1-2,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,1,,senior
+58493,2006-10-28T18:00:00+00:00,,06/07,2006,ES1,LaLiga,8,1049,Valencia,A,Racing Santander,630,0-1,1-0,regularly_terminated,,True,71,0,0,0,0,0,,,0,1,90,0,,senior
+66345,2006-10-31T20:45:00+00:00,2006-10-31,06/07,2006,CL,UEFA Champions League,Group D,1049,Valencia,A,Shakhtar Donetsk,660,2-2,2-2,regularly_terminated,,False,13,0,0,0,0,0,,,0,0,90,1,,senior
+58498,2006-11-05T21:00:00+00:00,,06/07,2006,ES1,LaLiga,9,1049,Valencia,A,RCD Espanyol Barcelona,714,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+58515,2006-11-11T22:00:00+00:00,,06/07,2006,ES1,LaLiga,10,1049,Valencia,H,Athletic Bilbao,621,1-1,1-1,regularly_terminated,,True,68,0,0,0,0,0,,,1,0,90,0,,senior
+58522,2006-11-18T22:00:00+00:00,,06/07,2006,ES1,LaLiga,11,1049,Valencia,A,Sevilla FC,368,0-3,3-0,regularly_terminated,,True,62,0,0,0,0,0,,,0,2,90,0,,senior
+66347,2006-11-22T20:45:00+00:00,2006-11-22,06/07,2006,CL,UEFA Champions League,Group D,1049,Valencia,H,Olympiacos Piraeus,683,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+58535,2006-11-26T18:00:00+00:00,,06/07,2006,ES1,LaLiga,12,1049,Valencia,H,Real Madrid,418,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,1,90,0,,senior
+58542,2006-12-03T18:00:00+00:00,,06/07,2006,ES1,LaLiga,13,1049,Valencia,A,Recreativo Huelva,2867,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+66349,2006-12-05T20:45:00+00:00,2006-12-05,06/07,2006,CL,UEFA Champions League,Group D,1049,Valencia,A,AS Roma,12,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,1,,senior
+58555,2006-12-10T18:00:00+00:00,,06/07,2006,ES1,LaLiga,14,1049,Valencia,H,Deportivo de La Coruña,897,4-0,4-0,regularly_terminated,,False,34,0,0,0,0,0,,,2,0,90,0,,senior
+58565,2006-12-17T18:00:00+00:00,,06/07,2006,ES1,LaLiga,15,1049,Valencia,A,Real Zaragoza,142,1-0,0-1,regularly_terminated,,False,11,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,0,,senior
+58575,2006-12-20T18:00:00+00:00,,06/07,2006,ES1,LaLiga,16,1049,Valencia,H,RCD Mallorca,237,3-1,3-1,regularly_terminated,,False,22,0,0,0,0,0,,,1,1,90,0,,senior
+58584,2007-01-07T18:00:00+00:00,,06/07,2006,ES1,LaLiga,17,1049,Valencia,A,Villarreal CF,1050,1-0,0-1,regularly_terminated,,False,21,0,0,0,0,0,,,1,0,90,0,,senior
+2283285,2007-01-10T20:30:00+00:00,2007-01-10,06/07,2006,CDR,Copa del Rey,Last 16 1st Leg,1049,Valencia,A,Getafe CF,3709,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+58595,2007-01-14T18:00:00+00:00,,06/07,2006,ES1,LaLiga,18,1049,Valencia,H,Levante UD,3368,3-0,3-0,regularly_terminated,,False,31,0,0,0,0,0,,,1,0,90,0,,senior
+2283277,2007-01-17T20:30:00+00:00,2007-01-17,06/07,2006,CDR,Copa del Rey,Last 16 2nd Leg,1049,Valencia,H,Getafe CF,3709,2-4,2-4,regularly_terminated,,True,90,0,0,0,0,0,,,2,4,90,1,,senior
+58603,2007-01-21T18:00:00+00:00,,06/07,2006,ES1,LaLiga,19,1049,Valencia,A,Real Sociedad,681,1-0,0-1,regularly_terminated,,False,3,0,0,0,0,0,,,0,0,90,0,,senior
+58608,2007-01-28T18:00:00+00:00,,06/07,2006,ES1,LaLiga,20,1049,Valencia,A,Real Betis Balompié,150,1-2,2-1,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+58625,2007-02-03T21:00:00+00:00,,06/07,2006,ES1,LaLiga,21,1049,Valencia,H,Atlético de Madrid,13,3-1,3-1,regularly_terminated,,False,24,0,0,0,0,0,,,1,0,90,0,,senior
+58630,2007-02-11T16:00:00+00:00,,06/07,2006,ES1,LaLiga,22,1049,Valencia,A,Getafe CF,3709,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+58644,2007-02-18T18:00:00+00:00,,06/07,2006,ES1,LaLiga,23,1049,Valencia,H,FC Barcelona,131,2-1,2-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,1,90,0,,senior
+66504,2007-02-21T20:45:00+00:00,2007-02-21,06/07,2006,CL,UEFA Champions League,Last 16 1st Leg,1049,Valencia,A,Inter Milan,46,2-2,2-2,regularly_terminated,,False,7,0,0,0,0,0,,,1,0,90,1,,senior
+58651,2007-02-25T18:00:00+00:00,2007-02-25,06/07,2006,ES1,LaLiga,24. Matchday,1049,Valencia,A,Gimnàstic de Tarragona,5648,1-1,1-1,regularly_terminated,,True,80,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,1,0,90,1,,senior
+58664,2007-03-03T19:00:00+00:00,,06/07,2006,ES1,LaLiga,25,1049,Valencia,H,Celta de Vigo,940,1-0,1-0,regularly_terminated,,False,31,0,0,0,0,0,,,1,0,90,0,,senior
+67334,2007-03-06T20:45:00+00:00,2007-03-06,06/07,2006,CL,UEFA Champions League,Last 16 2nd Leg,1049,Valencia,H,Inter Milan,46,0-0,0-0,regularly_terminated,,False,13,0,0,0,0,0,,,0,0,90,1,,senior
+58673,2007-03-11T20:00:00+00:00,,06/07,2006,ES1,LaLiga,26,1049,Valencia,A,CA Osasuna,331,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+58683,2007-03-17T17:00:00+00:00,,06/07,2006,ES1,LaLiga,27,1049,Valencia,H,Racing Santander,630,0-2,0-2,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,0,,senior
+58695,2007-03-31T18:00:00+00:00,,06/07,2006,ES1,LaLiga,28,1049,Valencia,H,RCD Espanyol Barcelona,714,3-2,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,3,2,90,0,,senior
+67388,2007-04-04T18:45:00+00:00,2007-04-04,06/07,2006,CL,UEFA Champions League,Quarter-Finals 1st Leg,1049,Valencia,A,Chelsea FC,631,1-1,1-1,regularly_terminated,,True,87,0,0,0,0,0,,,1,1,90,1,,senior
+58696,2007-04-07T20:00:00+00:00,,06/07,2006,ES1,LaLiga,29,1049,Valencia,A,Athletic Bilbao,621,0-1,1-0,regularly_terminated,,False,34,0,0,0,0,0,,,0,0,90,0,,senior
+67392,2007-04-10T18:45:00+00:00,2007-04-10,06/07,2006,CL,UEFA Champions League,Quarter-Finals 2nd Leg,1049,Valencia,H,Chelsea FC,631,1-2,1-2,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,,senior
+58715,2007-04-15T19:00:00+00:00,,06/07,2006,ES1,LaLiga,30,1049,Valencia,H,Sevilla FC,368,2-0,2-0,regularly_terminated,,True,82,0,0,0,0,0,,,2,0,90,0,,senior
+58720,2007-04-21T20:00:00+00:00,2007-04-21,06/07,2006,ES1,LaLiga,31. Matchday,1049,Valencia,A,Real Madrid,418,1-2,2-1,regularly_terminated,,True,68,0,1,0,0,0,,,1,1,90,1,,senior
+58735,2007-04-28T20:00:00+00:00,2007-04-28,06/07,2006,ES1,LaLiga,32. Matchday,1049,Valencia,H,Recreativo Huelva,2867,2-0,2-0,regularly_terminated,,True,90,2,0,0,0,0,,,2,0,90,1,,senior
+58738,2007-05-05T20:00:00+00:00,,06/07,2006,ES1,LaLiga,33,1049,Valencia,A,Deportivo de La Coruña,897,2-1,1-2,regularly_terminated,,True,76,0,0,0,0,0,,,2,1,90,0,,senior
+58755,2007-05-13T19:00:00+00:00,,06/07,2006,ES1,LaLiga,34,1049,Valencia,H,Real Zaragoza,142,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+58761,2007-05-19T18:00:00+00:00,2007-05-19,06/07,2006,ES1,LaLiga,35. Matchday,1049,Valencia,A,RCD Mallorca,237,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+58775,2007-05-26T16:00:00+00:00,,06/07,2006,ES1,LaLiga,36,1049,Valencia,H,Villarreal CF,1050,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+58781,2007-06-09T19:00:00+00:00,2007-06-09,06/07,2006,ES1,LaLiga,37. Matchday,1049,Valencia,A,Levante UD,3368,2-4,4-2,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,2,4,90,1,,senior
+81155,2007-08-14T20:00:00+00:00,2007-08-14,07/08,2007,CLQ,UEFA Champions League Qualifying,3rd round 1st leg,1049,Valencia,H,IF Elfsborg,1101,3-0,3-0,regularly_terminated,,True,81,0,0,0,0,0,,,3,0,90,1,,senior
+78793,2007-08-26T19:00:00+00:00,,07/08,2007,ES1,LaLiga,1,1049,Valencia,H,Villarreal CF,1050,0-3,0-3,regularly_terminated,,True,66,0,0,0,0,0,,"{""redCard"": {""minute"": 66, ""minuteOvertime"": 0, ""actionId"": 310}}",0,2,90,0,,senior
+81171,2007-08-29T18:45:00+00:00,2007-08-29,07/08,2007,CLQ,UEFA Champions League Qualifying,3rd round 2nd leg,1049,Valencia,A,IF Elfsborg,1101,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+78813,2007-09-15T18:00:00+00:00,,07/08,2007,ES1,LaLiga,3,1049,Valencia,H,Real Valladolid CF,366,2-1,2-1,regularly_terminated,,True,64,0,0,0,0,0,,,1,1,90,0,,senior
+83323,2007-09-18T17:45:00+00:00,2007-09-18,07/08,2007,CL,UEFA Champions League,Group B,1049,Valencia,A,FC Schalke 04,33,1-0,0-1,regularly_terminated,,False,15,0,0,0,0,0,,,0,0,90,1,,senior
+78817,2007-09-23T15:00:00+00:00,2007-09-23,07/08,2007,ES1,LaLiga,4. Matchday,1049,Valencia,A,Real Betis Balompié,150,2-1,1-2,regularly_terminated,,True,86,1,0,0,0,0,,,2,1,90,1,,senior
+78833,2007-09-26T18:00:00+00:00,,07/08,2007,ES1,LaLiga,5,1049,Valencia,H,Getafe CF,3709,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+78840,2007-09-30T19:00:00+00:00,,07/08,2007,ES1,LaLiga,6,1049,Valencia,A,Recreativo Huelva,2867,1-0,0-1,regularly_terminated,,False,28,0,0,0,0,0,,,0,0,90,0,,senior
+83344,2007-10-03T17:45:00+00:00,2007-10-03,07/08,2007,CL,UEFA Champions League,Group B,1049,Valencia,H,Chelsea FC,631,1-2,1-2,regularly_terminated,,True,88,0,0,0,0,0,,,1,2,90,1,,senior
+78852,2007-10-06T20:00:00+00:00,,07/08,2007,ES1,LaLiga,7,1049,Valencia,H,RCD Espanyol Barcelona,714,1-2,1-2,regularly_terminated,,False,43,0,0,0,0,0,,,0,1,90,0,,senior
+78857,2007-10-20T18:00:00+00:00,2007-10-20,07/08,2007,ES1,LaLiga,8. Matchday,1049,Valencia,A,Deportivo de La Coruña,897,4-2,2-4,regularly_terminated,,True,76,1,1,1,0,0,,,4,1,90,1,,senior
+83363,2007-10-24T17:45:00+00:00,2007-10-24,07/08,2007,CL,UEFA Champions League,Group B,1049,Valencia,A,Rosenborg BK,195,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+78872,2007-10-28T20:00:00+00:00,,07/08,2007,ES1,LaLiga,9,1049,Valencia,A,Sevilla FC,368,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 53, 'minuteOvertime': 0, 'actionId': 301}",,0,3,90,0,,senior
+78881,2007-10-31T20:00:00+00:00,2007-10-31,07/08,2007,ES1,LaLiga,10. Matchday,1049,Valencia,H,Real Madrid,418,1-5,1-5,regularly_terminated,,True,90,0,1,0,0,0,,,1,5,90,1,,senior
+78888,2007-11-03T19:00:00+00:00,,07/08,2007,ES1,LaLiga,11,1049,Valencia,A,RCD Mallorca,237,2-0,0-2,regularly_terminated,,True,83,0,0,0,0,0,,,2,0,90,0,,senior
+83366,2007-11-06T19:45:00+00:00,2007-11-06,07/08,2007,CL,UEFA Champions League,Group B,1049,Valencia,H,Rosenborg BK,195,0-2,0-2,regularly_terminated,,True,62,0,0,0,0,0,,,0,2,90,1,,senior
+78910,2007-11-25T18:00:00+00:00,,07/08,2007,ES1,LaLiga,13,1049,Valencia,A,Racing Santander,630,0-1,1-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,1,90,0,,senior
+83387,2007-11-28T19:45:00+00:00,2007-11-28,07/08,2007,CL,UEFA Champions League,Group B,1049,Valencia,H,FC Schalke 04,33,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+78922,2007-12-02T20:00:00+00:00,,07/08,2007,ES1,LaLiga,14,1049,Valencia,H,Athletic Bilbao,621,0-3,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+78929,2007-12-08T19:00:00+00:00,,07/08,2007,ES1,LaLiga,15,1049,Valencia,A,CA Osasuna,331,0-0,0-0,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+78942,2007-12-15T21:00:00+00:00,,07/08,2007,ES1,LaLiga,16,1049,Valencia,H,FC Barcelona,131,0-3,0-3,regularly_terminated,,True,65,0,0,0,0,0,,,0,3,90,0,,senior
+86916,2007-12-19T20:30:00+00:00,2007-12-19,07/08,2007,CDR,Copa del Rey,4th round 1st leg,1049,Valencia,A,Real Unión Club,12405,2-1,1-2,regularly_terminated,,True,59,0,0,0,0,0,,,0,1,90,1,,senior
+78953,2007-12-22T19:00:00+00:00,,07/08,2007,ES1,LaLiga,17,1049,Valencia,A,Real Zaragoza,142,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+87623,2008-01-02T21:00:00+00:00,2008-01-02,07/08,2007,CDR,Copa del Rey,4th round 2nd leg,1049,Valencia,H,Real Unión Club,12405,3-0,3-0,regularly_terminated,,True,90,2,0,0,0,0,,,3,0,90,1,,senior
+78963,2008-01-06T16:00:00+00:00,,07/08,2007,ES1,LaLiga,18,1049,Valencia,H,Levante UD,3368,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+88427,2008-01-09T19:00:00+00:00,2008-01-09,07/08,2007,CDR,Copa del Rey,Last 16 1st Leg,1049,Valencia,A,Real Betis Balompié,150,2-1,1-2,regularly_terminated,,True,84,2,0,0,0,0,,,2,1,90,1,,senior
+78965,2008-01-13T20:00:00+00:00,,07/08,2007,ES1,LaLiga,19,1049,Valencia,A,Atlético de Madrid,13,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+88435,2008-01-16T21:00:00+00:00,2008-01-16,07/08,2007,CDR,Copa del Rey,Last 16 2nd Leg,1049,Valencia,H,Real Betis Balompié,150,2-1,2-1,regularly_terminated,,True,67,0,0,0,0,0,,,2,0,90,1,,senior
+78982,2008-01-19T21:00:00+00:00,,07/08,2007,ES1,LaLiga,20,1049,Valencia,A,Villarreal CF,1050,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+88485,2008-01-23T21:00:00+00:00,2008-01-23,07/08,2007,CDR,Copa del Rey,Quarter-Finals 1st Leg,1049,Valencia,H,Atlético de Madrid,13,1-0,1-0,regularly_terminated,,False,20,0,0,0,0,0,,,0,0,90,1,,senior
+78993,2008-01-27T16:00:00+00:00,,07/08,2007,ES1,LaLiga,21,1049,Valencia,H,UD Almería,3302,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+88489,2008-01-30T19:45:00+00:00,2008-01-30,07/08,2007,CDR,Copa del Rey,Quarter-Finals 2nd Leg,1049,Valencia,A,Atlético de Madrid,13,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,,senior
+79001,2008-02-03T16:00:00+00:00,,07/08,2007,ES1,LaLiga,22,1049,Valencia,A,Real Valladolid CF,366,2-0,0-2,regularly_terminated,,True,68,0,0,0,0,0,,,1,0,90,0,,senior
+79013,2008-02-10T20:00:00+00:00,,07/08,2007,ES1,LaLiga,23,1049,Valencia,H,Real Betis Balompié,150,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 301}",,3,1,90,0,,senior
+79018,2008-02-17T18:00:00+00:00,,07/08,2007,ES1,LaLiga,24,1049,Valencia,A,Getafe CF,3709,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+79033,2008-02-23T19:00:00+00:00,,07/08,2007,ES1,LaLiga,25,1049,Valencia,H,Recreativo Huelva,2867,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+88984,2008-02-27T21:00:00+00:00,2008-02-27,07/08,2007,CDR,Copa del Rey,Semi-Finals 1st Leg,1049,Valencia,A,FC Barcelona,131,1-1,1-1,regularly_terminated,,True,61,0,0,0,0,0,,,0,0,90,1,,senior
+79038,2008-03-01T21:00:00+00:00,,07/08,2007,ES1,LaLiga,26,1049,Valencia,A,RCD Espanyol Barcelona,714,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+79052,2008-03-09T18:00:00+00:00,,07/08,2007,ES1,LaLiga,27,1049,Valencia,H,Deportivo de La Coruña,897,2-2,2-2,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+79061,2008-03-15T21:00:00+00:00,,07/08,2007,ES1,LaLiga,28,1049,Valencia,H,Sevilla FC,368,1-2,1-2,regularly_terminated,,False,45,0,0,0,0,0,"{'minute': 77, 'minuteOvertime': 0, 'actionId': 301}",,1,0,90,0,,senior
+88986,2008-03-20T19:45:00+00:00,2008-03-20,07/08,2007,CDR,Copa del Rey,Semi-Finals 2nd Leg,1049,Valencia,H,FC Barcelona,131,3-2,3-2,regularly_terminated,,True,66,0,0,0,0,0,,,2,0,90,1,,senior
+79081,2008-03-30T15:00:00+00:00,,07/08,2007,ES1,LaLiga,30,1049,Valencia,H,RCD Mallorca,237,0-3,0-3,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,,senior
+79089,2008-04-06T15:00:00+00:00,,07/08,2007,ES1,LaLiga,31,1049,Valencia,A,Real Murcia CF,171,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+79102,2008-04-12T18:00:00+00:00,,07/08,2007,ES1,LaLiga,32,1049,Valencia,H,Racing Santander,630,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+79105,2008-04-20T19:00:00+00:00,,07/08,2007,ES1,LaLiga,33,1049,Valencia,A,Athletic Bilbao,621,1-5,5-1,regularly_terminated,,False,45,0,0,0,0,0,,,1,4,90,0,,senior
+79122,2008-04-27T15:00:00+00:00,2008-04-27,07/08,2007,ES1,LaLiga,34. Matchday,1049,Valencia,H,CA Osasuna,331,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,,senior
+79132,2008-05-04T17:00:00+00:00,,07/08,2007,ES1,LaLiga,35,1049,Valencia,A,FC Barcelona,131,0-6,6-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,6,90,0,,senior
+79143,2008-05-07T18:00:00+00:00,,07/08,2007,ES1,LaLiga,36,1049,Valencia,H,Real Zaragoza,142,1-0,1-0,regularly_terminated,,True,78,0,0,0,0,0,,,1,0,90,0,,senior
+79163,2008-05-18T16:00:00+00:00,,07/08,2007,ES1,LaLiga,38,1049,Valencia,H,Atlético de Madrid,13,3-1,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,,senior
+923058,2008-08-17T20:00:00+00:00,2008-08-17,08/09,2008,SUC,Supercopa,Final 1st Leg,1049,Valencia,H,Real Madrid,418,3-2,3-2,regularly_terminated,,True,64,0,0,0,0,0,,,2,1,90,1,,senior
+923059,2008-08-24T20:00:00+00:00,2008-08-24,08/09,2008,SUC,Supercopa,Final 2nd Leg,1049,Valencia,A,Real Madrid,418,2-4,4-2,regularly_terminated,,True,68,0,0,0,0,0,,,1,1,90,1,,senior
+920347,2008-09-14T19:00:00+00:00,2008-09-14,08/09,2008,ES1,LaLiga,2. Matchday,1049,Valencia,A,UD Almería,3302,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,2,90,1,,senior
+920366,2008-09-21T15:00:00+00:00,,08/09,2008,ES1,LaLiga,3,1049,Valencia,H,CA Osasuna,331,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+920367,2008-09-25T18:00:00+00:00,,08/09,2008,ES1,LaLiga,4,1049,Valencia,A,Málaga CF,1084,2-0,0-2,regularly_terminated,,False,45,0,0,0,0,0,,,2,0,90,0,,senior
+920386,2008-09-28T17:00:00+00:00,2008-09-28,08/09,2008,ES1,LaLiga,5. Matchday,1049,Valencia,H,Deportivo de La Coruña,897,4-2,4-2,regularly_terminated,,True,90,1,1,0,0,0,,,4,2,90,1,,senior
+920387,2008-10-05T17:00:00+00:00,,08/09,2008,ES1,LaLiga,6,1049,Valencia,A,Real Valladolid CF,366,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+920406,2008-10-19T15:00:00+00:00,,08/09,2008,ES1,LaLiga,7,1049,Valencia,H,CD Numancia,2296,4-0,4-0,regularly_terminated,,True,80,0,0,0,0,0,,,2,0,90,0,,senior
+920407,2008-10-26T17:00:00+00:00,,08/09,2008,ES1,LaLiga,8,1049,Valencia,A,Recreativo Huelva,2867,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+920426,2008-11-01T22:00:00+00:00,2008-11-01,08/09,2008,ES1,LaLiga,9. Matchday,1049,Valencia,H,Racing Santander,630,2-4,2-4,regularly_terminated,,True,90,1,1,0,0,0,,,2,4,90,1,,senior
+920427,2008-11-09T21:00:00+00:00,2008-11-09,08/09,2008,ES1,LaLiga,10. Matchday,1049,Valencia,A,Getafe CF,3709,3-0,0-3,regularly_terminated,,True,79,1,0,0,0,0,,,2,0,90,1,,senior
+920446,2008-11-15T21:00:00+00:00,,08/09,2008,ES1,LaLiga,11,1049,Valencia,H,Sporting Gijón,2448,2-3,2-3,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,0,,senior
+920447,2008-11-22T21:00:00+00:00,,08/09,2008,ES1,LaLiga,12,1049,Valencia,A,Sevilla FC,368,0-0,0-0,regularly_terminated,,True,89,0,0,0,0,0,,,0,0,90,0,,senior
+927312,2008-11-27T19:45:00+00:00,2008-11-27,08/09,2008,UEFA,UEFA-Cup (- 2009),Group G,1049,Valencia,A,Rosenborg BK,195,4-0,0-4,regularly_terminated,,False,45,1,0,0,0,0,,,3,0,90,1,,senior
+920466,2008-11-30T18:00:00+00:00,,08/09,2008,ES1,LaLiga,13,1049,Valencia,H,Real Betis Balompié,150,3-2,3-2,regularly_terminated,,True,71,0,0,0,0,0,,,2,2,90,0,,senior
+920467,2008-12-06T21:00:00+00:00,,08/09,2008,ES1,LaLiga,14,1049,Valencia,A,FC Barcelona,131,0-4,4-0,regularly_terminated,,True,78,0,0,0,0,0,,,0,3,90,0,,senior
+920486,2008-12-13T19:00:00+00:00,,08/09,2008,ES1,LaLiga,15,1049,Valencia,H,RCD Espanyol Barcelona,714,2-1,2-1,regularly_terminated,,True,60,0,0,0,0,0,,,1,1,90,0,,senior
+927345,2008-12-17T19:45:00+00:00,2008-12-17,08/09,2008,UEFA,UEFA-Cup (- 2009),Group G,1049,Valencia,A,AS Saint-Étienne,618,2-2,2-2,regularly_terminated,,True,62,0,1,0,0,0,,,1,2,90,1,,senior
+920487,2008-12-20T19:00:00+00:00,,08/09,2008,ES1,LaLiga,16,1049,Valencia,A,Real Madrid,418,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+920499,2009-01-03T21:00:00+00:00,2009-01-03,08/09,2008,ES1,LaLiga,17. Matchday,1049,Valencia,H,Atlético de Madrid,13,3-1,3-1,regularly_terminated,,True,90,0,1,0,0,0,,,3,1,90,1,,senior
+920507,2009-01-10T21:00:00+00:00,2009-01-10,08/09,2008,ES1,LaLiga,18. Matchday,1049,Valencia,H,Villarreal CF,1050,3-3,3-3,regularly_terminated,,True,90,0,1,0,0,0,,,3,3,90,1,,senior
+931764,2009-01-14T19:00:00+00:00,2009-01-14,08/09,2008,CDR,Copa del Rey,Last 16 2nd Leg,1049,Valencia,H,Racing Santander,630,3-1,3-1,extra_time,AET,False,54,1,0,0,0,0,,,2,0,120,1,,senior
+920526,2009-01-18T18:00:00+00:00,,08/09,2008,ES1,LaLiga,19,1049,Valencia,A,Athletic Bilbao,621,2-3,3-2,regularly_terminated,,True,76,0,0,0,0,0,,,2,2,90,0,,senior
+934388,2009-01-21T20:00:00+00:00,2009-01-21,08/09,2008,CDR,Copa del Rey,Quarter-Finals 1st Leg,1049,Valencia,H,Sevilla FC,368,3-2,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,3,2,90,1,,senior
+934392,2009-01-29T19:00:00+00:00,2009-01-29,08/09,2008,CDR,Copa del Rey,Quarter-Finals 2nd Leg,1049,Valencia,A,Sevilla FC,368,1-2,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,,senior
+920537,2009-02-01T18:00:00+00:00,2009-02-01,08/09,2008,ES1,LaLiga,21. Matchday,1049,Valencia,H,UD Almería,3302,3-2,3-2,regularly_terminated,,True,69,1,0,0,0,0,,,3,2,90,1,,senior
+920557,2009-02-14T21:00:00+00:00,,08/09,2008,ES1,LaLiga,23,1049,Valencia,H,Málaga CF,1084,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+933657,2009-02-18T17:00:00+00:00,2009-02-18,08/09,2008,UEFA,UEFA-Cup (- 2009),3rd round 1st leg,1049,Valencia,A,Dynamo Kyiv,338,1-1,1-1,regularly_terminated,,False,13,0,0,0,0,0,,,0,0,90,1,,senior
+920576,2009-02-22T20:00:00+00:00,,08/09,2008,ES1,LaLiga,24,1049,Valencia,A,Deportivo de La Coruña,897,1-1,1-1,regularly_terminated,,True,63,0,0,0,0,0,"{'minute': 37, 'minuteOvertime': 0, 'actionId': 302}",,1,0,90,0,,senior
+933673,2009-02-26T20:30:00+00:00,2009-02-26,08/09,2008,UEFA,UEFA-Cup (- 2009),3rd round 2nd leg,1049,Valencia,H,Dynamo Kyiv,338,2-2,2-2,regularly_terminated,,False,31,0,0,0,0,0,,,0,1,90,1,,senior
+920577,2009-03-01T18:00:00+00:00,,08/09,2008,ES1,LaLiga,25,1049,Valencia,H,Real Valladolid CF,366,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+920596,2009-03-08T16:00:00+00:00,,08/09,2008,ES1,LaLiga,26,1049,Valencia,A,CD Numancia,2296,1-2,2-1,regularly_terminated,,True,65,0,0,0,0,0,,,1,2,90,0,,senior
+920636,2009-04-12T15:00:00+00:00,,08/09,2008,ES1,LaLiga,30,1049,Valencia,A,Sporting Gijón,2448,3-2,2-3,regularly_terminated,,False,19,0,0,0,0,0,,,1,1,90,0,,senior
+920637,2009-04-19T17:00:00+00:00,,08/09,2008,ES1,LaLiga,31,1049,Valencia,H,Sevilla FC,368,3-1,3-1,regularly_terminated,,True,55,0,0,0,0,0,,,1,1,90,0,,senior
+920656,2009-04-22T18:00:00+00:00,,08/09,2008,ES1,LaLiga,32,1049,Valencia,A,Real Betis Balompié,150,2-1,1-2,regularly_terminated,,False,35,0,0,0,0,0,,,2,1,90,0,,senior
+920676,2009-05-03T17:00:00+00:00,,08/09,2008,ES1,LaLiga,34,1049,Valencia,A,RCD Espanyol Barcelona,714,0-3,3-0,regularly_terminated,,True,71,0,0,0,0,0,,,0,1,90,0,,senior
+920677,2009-05-09T20:00:00+00:00,,08/09,2008,ES1,LaLiga,35,1049,Valencia,H,Real Madrid,418,3-0,3-0,regularly_terminated,,True,62,0,0,0,0,0,,,2,0,90,0,,senior
+920696,2009-05-17T19:00:00+00:00,,08/09,2008,ES1,LaLiga,36,1049,Valencia,A,Atlético de Madrid,13,0-1,1-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,,senior
+920697,2009-05-23T19:00:00+00:00,,08/09,2008,ES1,LaLiga,37,1049,Valencia,A,Villarreal CF,1050,1-3,3-1,regularly_terminated,,True,62,0,0,0,0,0,,,1,2,90,0,,senior
+920716,2009-05-30T19:00:00+00:00,2009-05-30,08/09,2008,ES1,LaLiga,38. Matchday,1049,Valencia,H,Athletic Bilbao,621,2-0,2-0,regularly_terminated,,True,68,0,1,0,0,0,,,1,0,90,1,,senior
+965993,2009-08-20T19:00:00+00:00,2009-08-20,09/10,2009,ELQ,UEFA Europa League Qualifying,4th round 1st leg,1049,Valencia,A,Stabæk Fotball,1274,3-0,0-3,regularly_terminated,,False,19,1,0,0,0,0,,,1,0,90,1,,senior
+965996,2009-08-27T19:30:00+00:00,2009-08-27,09/10,2009,ELQ,UEFA Europa League Qualifying,4th round 2nd leg,1049,Valencia,H,Stabæk Fotball,1274,4-1,4-1,regularly_terminated,,True,90,0,1,0,0,0,,,4,1,90,1,,senior
+955805,2009-09-13T17:00:00+00:00,,09/10,2009,ES1,LaLiga,2,1049,Valencia,A,Real Valladolid CF,366,4-2,2-4,regularly_terminated,,False,28,0,0,0,0,0,,,0,1,90,0,,senior
+971681,2009-09-17T17:00:00+00:00,2009-09-17,09/10,2009,EL,UEFA Europa League,Group B,1049,Valencia,A,LOSC Lille,1082,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+955815,2009-09-20T19:00:00+00:00,,09/10,2009,ES1,LaLiga,3,1049,Valencia,H,Sporting Gijón,2448,2-2,2-2,regularly_terminated,,False,32,0,0,0,0,0,,,1,1,90,0,,senior
+955835,2009-09-23T20:00:00+00:00,2009-09-23,09/10,2009,ES1,LaLiga,4. Matchday,1049,Valencia,A,Getafe CF,3709,1-3,3-1,regularly_terminated,,True,63,0,1,0,0,0,,,1,2,90,1,,senior
+955863,2009-09-26T20:00:00+00:00,,09/10,2009,ES1,LaLiga,5,1049,Valencia,H,Atlético de Madrid,13,2-2,2-2,regularly_terminated,,False,8,0,0,0,0,0,,,0,1,90,0,,senior
+971682,2009-10-01T19:05:00+00:00,2009-10-01,09/10,2009,EL,UEFA Europa League,Group B,1049,Valencia,H,Genoa CFC,252,3-2,3-2,regularly_terminated,,False,11,0,0,0,0,0,,,1,0,90,1,,senior
+955874,2009-10-04T17:00:00+00:00,,09/10,2009,ES1,LaLiga,6,1049,Valencia,A,Racing Santander,630,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+976419,2009-10-28T19:00:00+00:00,2009-10-28,09/10,2009,CDR,Copa del Rey,4th round 1st leg,1049,Valencia,A,CD Alcoyano,11259,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,,senior
+955897,2009-11-01T18:00:00+00:00,,09/10,2009,ES1,LaLiga,9,1049,Valencia,A,Málaga CF,1084,1-0,0-1,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,0,,senior
+971684,2009-11-05T18:00:00+00:00,2009-11-05,09/10,2009,EL,UEFA Europa League,Group B,1049,Valencia,A,SK Slavia Prague,62,2-2,2-2,regularly_terminated,,True,90,1,0,1,0,0,,,2,2,90,1,,senior
+955908,2009-11-08T18:00:00+00:00,,09/10,2009,ES1,LaLiga,10,1049,Valencia,H,Real Zaragoza,142,3-1,3-1,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+976435,2009-11-10T18:00:00+00:00,2009-11-10,09/10,2009,CDR,Copa del Rey,4th round 2nd leg,1049,Valencia,H,CD Alcoyano,11259,2-2,2-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,2,90,1,,senior
+957253,2009-11-22T20:00:00+00:00,,09/10,2009,ES1,LaLiga,11,1049,Valencia,A,CA Osasuna,331,3-1,1-3,regularly_terminated,,True,77,0,0,0,0,0,,,3,1,90,0,,senior
+957263,2009-11-28T19:00:00+00:00,,09/10,2009,ES1,LaLiga,12,1049,Valencia,H,RCD Mallorca,237,1-1,1-1,regularly_terminated,,False,62,0,0,0,0,0,,,1,1,90,0,,senior
+971685,2009-12-02T20:05:00+00:00,2009-12-02,09/10,2009,EL,UEFA Europa League,Group B,1049,Valencia,H,LOSC Lille,1082,3-1,3-1,regularly_terminated,,True,76,2,0,0,0,0,,,3,0,90,1,,senior
+957308,2009-12-06T20:00:00+00:00,,09/10,2009,ES1,LaLiga,13,1049,Valencia,A,Athletic Bilbao,621,2-1,1-2,regularly_terminated,,True,79,0,0,0,0,0,"{'minute': 32, 'minuteOvertime': 0, 'actionId': 301}",,1,1,90,0,,senior
+957318,2009-12-12T21:00:00+00:00,2009-12-12,09/10,2009,ES1,LaLiga,14. Matchday,1049,Valencia,H,Real Madrid,418,2-3,2-3,regularly_terminated,,False,15,1,0,0,0,0,,,1,1,90,1,,senior
+971686,2009-12-17T18:00:00+00:00,2009-12-17,09/10,2009,EL,UEFA Europa League,Group B,1049,Valencia,A,Genoa CFC,252,2-1,1-2,regularly_terminated,,True,90,0,1,0,0,0,,,1,1,90,1,,senior
+957327,2009-12-20T20:00:00+00:00,,09/10,2009,ES1,LaLiga,15,1049,Valencia,A,Deportivo de La Coruña,897,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+957337,2010-01-02T17:00:00+00:00,2010-01-02,09/10,2009,ES1,LaLiga,16. Matchday,1049,Valencia,H,RCD Espanyol Barcelona,714,1-0,1-0,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,,senior
+986478,2010-01-06T19:00:00+00:00,2010-01-06,09/10,2009,CDR,Copa del Rey,Last 16 1st Leg,1049,Valencia,H,Deportivo de La Coruña,897,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,1,,senior
+957346,2010-01-10T16:00:00+00:00,,09/10,2009,ES1,LaLiga,17,1049,Valencia,A,Xerez CD,134,3-1,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,1,90,0,,senior
+986486,2010-01-13T19:00:00+00:00,2010-01-13,09/10,2009,CDR,Copa del Rey,Last 16 2nd Leg,1049,Valencia,A,Deportivo de La Coruña,897,2-2,2-2,regularly_terminated,,False,33,0,0,0,0,0,,,0,1,90,1,,senior
+957356,2010-01-17T20:00:00+00:00,,09/10,2009,ES1,LaLiga,18,1049,Valencia,H,Villarreal CF,1050,4-1,4-1,regularly_terminated,,True,79,0,0,0,0,0,,,3,1,90,0,,senior
+957397,2010-02-13T17:00:00+00:00,,09/10,2009,ES1,LaLiga,22,1049,Valencia,A,Sporting Gijón,2448,1-1,1-1,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,0,,senior
+988808,2010-02-18T18:00:00+00:00,2010-02-18,09/10,2009,EL,UEFA Europa League,Second Round 1st leg,1049,Valencia,A,Club Brugge KV,2282,0-1,1-0,regularly_terminated,,True,64,0,0,0,0,0,,,0,1,90,1,,senior
+957408,2010-02-22T20:00:00+00:00,,09/10,2009,ES1,LaLiga,23,1049,Valencia,H,Getafe CF,3709,2-1,2-1,regularly_terminated,,True,58,0,0,0,0,0,,,2,0,90,0,,senior
+988813,2010-02-25T20:05:00+00:00,2010-02-25,09/10,2009,EL,UEFA Europa League,Second Round 2nd leg,1049,Valencia,H,Club Brugge KV,2282,3-0,3-0,extra_time,AET,False,63,0,1,0,0,0,,,2,0,120,1,,senior
+957418,2010-02-28T20:00:00+00:00,,09/10,2009,ES1,LaLiga,24,1049,Valencia,A,Atlético de Madrid,13,1-4,4-1,regularly_terminated,,True,56,0,0,0,0,0,,,1,1,90,0,,senior
+957436,2010-03-08T20:00:00+00:00,,09/10,2009,ES1,LaLiga,25,1049,Valencia,H,Racing Santander,630,0-0,0-0,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+1000559,2010-03-11T20:05:00+00:00,2010-03-11,09/10,2009,EL,UEFA Europa League,Last 16 1st Leg,1049,Valencia,H,SV Werder Bremen,86,1-1,1-1,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,1,,senior
+1000567,2010-03-18T18:00:00+00:00,2010-03-18,09/10,2009,EL,UEFA Europa League,Last 16 2nd Leg,1049,Valencia,A,SV Werder Bremen,86,4-4,4-4,regularly_terminated,,True,55,0,0,0,0,0,"{'minute': 55, 'minuteOvertime': 0, 'actionId': 304}",,3,1,90,1,,senior
+957455,2010-03-21T18:00:00+00:00,,09/10,2009,ES1,LaLiga,27,1049,Valencia,H,UD Almería,3302,2-0,2-0,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,,senior
+957459,2010-03-24T21:00:00+00:00,,09/10,2009,ES1,LaLiga,28,1049,Valencia,H,Málaga CF,1084,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+957499,2010-03-27T21:00:00+00:00,,09/10,2009,ES1,LaLiga,29,1049,Valencia,A,Real Zaragoza,142,0-3,3-0,regularly_terminated,,True,82,0,0,0,0,0,"{'minute': 66, 'minuteOvertime': 0, 'actionId': 311}",,0,3,90,0,,senior
+1003673,2010-04-01T19:05:00+00:00,2010-04-01,09/10,2009,EL,UEFA Europa League,Quarter-Finals 1st Leg,1049,Valencia,H,Atlético de Madrid,13,2-2,2-2,regularly_terminated,,False,20,0,0,0,0,0,,,1,1,90,1,,senior
+957599,2010-04-04T15:00:00+00:00,2010-04-04,09/10,2009,ES1,LaLiga,30. Matchday,1049,Valencia,H,CA Osasuna,331,3-0,3-0,regularly_terminated,,True,69,1,0,0,0,0,,,1,0,90,1,,senior
+1003677,2010-04-08T19:05:00+00:00,2010-04-08,09/10,2009,EL,UEFA Europa League,Quarter-Finals 2nd Leg,1049,Valencia,A,Atlético de Madrid,13,0-0,0-0,regularly_terminated,,True,70,0,0,0,0,0,"{'minute': 34, 'minuteOvertime': 0, 'actionId': 300}",,0,0,90,1,,senior
+957629,2010-04-15T20:00:00+00:00,2010-04-15,09/10,2009,ES1,LaLiga,32. Matchday,1049,Valencia,H,Athletic Bilbao,621,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,,senior
+957646,2010-04-18T19:00:00+00:00,,09/10,2009,ES1,LaLiga,33,1049,Valencia,A,Real Madrid,418,0-2,2-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,1,90,0,,senior
+957655,2010-04-24T20:00:00+00:00,,09/10,2009,ES1,LaLiga,34,1049,Valencia,H,Deportivo de La Coruña,897,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+957665,2010-05-01T18:00:00+00:00,2010-05-01,09/10,2009,ES1,LaLiga,35. Matchday,1049,Valencia,A,RCD Espanyol Barcelona,714,2-0,0-2,regularly_terminated,,True,83,0,1,0,0,0,,,2,0,90,1,,senior
+957684,2010-05-08T19:00:00+00:00,,09/10,2009,ES1,LaLiga,37,1049,Valencia,A,Villarreal CF,1050,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1036049,2010-08-28T18:00:00+00:00,2010-08-28,10/11,2010,ES1,LaLiga,1. Matchday,1049,Valencia,A,Málaga CF,1084,3-1,1-3,regularly_terminated,,True,90,2,0,0,0,0,,,3,1,90,1,875459,senior
+1036080,2010-09-11T16:00:00+00:00,,10/11,2010,ES1,LaLiga,2,1049,Valencia,H,Racing Santander,630,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 86, 'minuteOvertime': 0, 'actionId': 311}",,1,0,90,0,,senior
+1050072,2010-09-14T18:45:00+00:00,2010-09-14,10/11,2010,CL,UEFA Champions League,Group C,1049,Valencia,A,Bursaspor,20,4-0,0-4,regularly_terminated,,True,90,0,0,0,0,0,,,4,0,90,1,,senior
+1036084,2010-09-19T15:00:00+00:00,,10/11,2010,ES1,LaLiga,3,1049,Valencia,A,Hércules CF,7971,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 78, 'minuteOvertime': 0, 'actionId': 301}",,2,1,90,0,,senior
+1036096,2010-09-22T20:00:00+00:00,,10/11,2010,ES1,LaLiga,4,1049,Valencia,H,Atlético de Madrid,13,1-1,1-1,regularly_terminated,,True,70,0,0,0,0,0,,,0,1,90,0,,senior
+1055147,2010-10-27T18:00:00+00:00,2010-10-27,10/11,2010,CDR,Copa del Rey,4th round 1st leg,1049,Valencia,A,UD Logroñés,24420,3-0,0-3,regularly_terminated,,True,90,0,1,0,0,0,,,3,0,90,1,928576,senior
+1036152,2010-10-30T16:00:00+00:00,,10/11,2010,ES1,LaLiga,9,1049,Valencia,H,Real Zaragoza,142,1-1,1-1,regularly_terminated,,False,30,0,0,0,0,0,,,0,0,90,0,,senior
+1050122,2010-11-02T19:45:00+00:00,2010-11-02,10/11,2010,CL,UEFA Champions League,Group C,1049,Valencia,H,Rangers FC,124,3-0,3-0,regularly_terminated,,True,85,0,0,0,0,0,,,2,0,90,1,,senior
+1036163,2010-11-08T20:30:00+00:00,,10/11,2010,ES1,LaLiga,10,1049,Valencia,A,Sevilla FC,368,0-2,2-0,regularly_terminated,,True,81,0,0,0,0,0,,,0,2,90,0,,senior
+1036172,2010-11-14T20:00:00+00:00,,10/11,2010,ES1,LaLiga,11,1049,Valencia,H,Getafe CF,3709,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,0,,senior
+1036184,2010-11-20T17:00:00+00:00,2010-11-20,10/11,2010,ES1,LaLiga,12. Matchday,1049,Valencia,A,Villarreal CF,1050,1-1,1-1,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 80, 'minuteOvertime': 0, 'actionId': 302}",,1,1,90,1,875689,senior
+1050146,2010-11-24T19:45:00+00:00,2010-11-24,10/11,2010,CL,UEFA Champions League,Group C,1049,Valencia,H,Bursaspor,20,6-1,6-1,regularly_terminated,,True,90,1,1,0,0,0,,,6,1,90,1,917996,senior
+1036194,2010-11-28T20:00:00+00:00,,10/11,2010,ES1,LaLiga,13,1049,Valencia,H,UD Almería,3302,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+1036205,2010-12-04T21:00:00+00:00,,10/11,2010,ES1,LaLiga,14,1049,Valencia,A,Real Madrid,418,0-2,2-0,regularly_terminated,,True,80,0,0,0,0,0,"{'minute': 74, 'minuteOvertime': 0, 'actionId': 309}",,0,1,90,0,,senior
+1036213,2010-12-13T20:00:00+00:00,2010-12-13,10/11,2010,ES1,LaLiga,15. Matchday,1049,Valencia,H,CA Osasuna,331,3-3,3-3,regularly_terminated,,True,67,0,1,0,0,0,,,3,2,90,1,875731,senior
+1036226,2010-12-18T21:00:00+00:00,,10/11,2010,ES1,LaLiga,16,1049,Valencia,A,Real Sociedad,681,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+1064187,2010-12-21T21:00:00+00:00,2010-12-21,10/11,2010,CDR,Copa del Rey,Last 16 1st Leg,1049,Valencia,H,Villarreal CF,1050,0-0,0-0,regularly_terminated,,False,32,0,0,0,0,0,,,0,0,90,1,,senior
+1036236,2011-01-02T21:00:00+00:00,2011-01-02,10/11,2010,ES1,LaLiga,17. Matchday,1049,Valencia,H,RCD Espanyol Barcelona,714,2-1,2-1,regularly_terminated,,True,58,0,1,0,0,0,,,1,1,90,1,875762,senior
+1064203,2011-01-06T17:00:00+00:00,2011-01-06,10/11,2010,CDR,Copa del Rey,Last 16 2nd Leg,1049,Valencia,A,Villarreal CF,1050,2-4,4-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 309}","{""redCard"": {""minute"": 90, ""minuteOvertime"": 5, ""actionId"": 310}}",2,4,90,1,,senior
+1036270,2011-01-22T21:00:00+00:00,,10/11,2010,ES1,LaLiga,20,1049,Valencia,H,Málaga CF,1084,4-3,4-3,regularly_terminated,,False,20,0,0,0,0,0,,,1,1,90,0,,senior
+1036280,2011-01-31T20:00:00+00:00,,10/11,2010,ES1,LaLiga,21,1049,Valencia,A,Racing Santander,630,1-1,1-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,1,90,0,,senior
+1036284,2011-02-06T20:00:00+00:00,,10/11,2010,ES1,LaLiga,22,1049,Valencia,H,Hércules CF,7971,2-0,2-0,regularly_terminated,,False,5,0,0,0,0,0,,,0,0,90,0,,senior
+1036296,2011-02-12T17:00:00+00:00,2011-02-12,10/11,2010,ES1,LaLiga,23. Matchday,1049,Valencia,A,Atlético de Madrid,13,2-1,1-2,regularly_terminated,,True,90,2,0,0,0,0,,,2,1,90,1,875900,senior
+1069433,2011-02-15T19:45:00+00:00,2011-02-15,10/11,2010,CL,UEFA Champions League,Last 16 1st Leg,1049,Valencia,H,FC Schalke 04,33,1-1,1-1,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,1,,senior
+1036311,2011-02-19T17:00:00+00:00,,10/11,2010,ES1,LaLiga,24,1049,Valencia,H,Sporting Gijón,2448,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1036313,2011-02-27T20:00:00+00:00,2011-02-27,10/11,2010,ES1,LaLiga,25. Matchday,1049,Valencia,A,Athletic Bilbao,621,2-1,1-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,875693,senior
+1036322,2011-03-02T21:00:00+00:00,,10/11,2010,ES1,LaLiga,26,1049,Valencia,H,FC Barcelona,131,0-1,0-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,0,,senior
+1036332,2011-03-05T17:00:00+00:00,,10/11,2010,ES1,LaLiga,27,1049,Valencia,A,RCD Mallorca,237,2-1,1-2,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+1083670,2011-03-09T19:45:00+00:00,2011-03-09,10/11,2010,CL,UEFA Champions League,Last 16 2nd Leg,1049,Valencia,A,FC Schalke 04,33,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,1,,senior
+1036342,2011-03-12T21:00:00+00:00,,10/11,2010,ES1,LaLiga,28,1049,Valencia,A,Real Zaragoza,142,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,0,,senior
+1036353,2011-03-20T20:00:00+00:00,,10/11,2010,ES1,LaLiga,29,1049,Valencia,H,Sevilla FC,368,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 4, 'actionId': 306}",,0,1,90,0,,senior
+1036384,2011-04-16T18:00:00+00:00,2011-04-16,10/11,2010,ES1,LaLiga,32. Matchday,1049,Valencia,A,UD Almería,3302,3-0,0-3,regularly_terminated,,False,14,0,1,0,0,0,,,1,0,90,1,875968,senior
+1036395,2011-04-23T16:00:00+00:00,,10/11,2010,ES1,LaLiga,33,1049,Valencia,H,Real Madrid,418,3-6,3-6,regularly_terminated,,False,31,0,0,0,0,0,,,3,1,90,0,,senior
+1036403,2011-05-01T19:00:00+00:00,,10/11,2010,ES1,LaLiga,34,1049,Valencia,A,CA Osasuna,331,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 3, 'actionId': 302}",,0,1,90,0,,senior
+1036416,2011-05-07T16:00:00+00:00,,10/11,2010,ES1,LaLiga,35,1049,Valencia,H,Real Sociedad,681,3-0,3-0,regularly_terminated,,True,62,0,0,0,0,0,,,3,0,90,0,,senior
+1036426,2011-05-11T19:00:00+00:00,,10/11,2010,ES1,LaLiga,36,1049,Valencia,A,RCD Espanyol Barcelona,714,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+1036437,2011-05-15T19:00:00+00:00,,10/11,2010,ES1,LaLiga,37,1049,Valencia,H,Levante UD,3368,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1036449,2011-05-21T20:00:00+00:00,2011-05-21,10/11,2010,ES1,LaLiga,38. Matchday,1049,Valencia,A,Deportivo de La Coruña,897,2-0,0-2,regularly_terminated,,True,90,0,2,0,0,0,,,2,0,90,1,875455,senior
+1125236,2011-08-28T20:00:00+00:00,,11/12,2011,ES1,LaLiga,2,1084,Malaga,A,Sevilla FC,368,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+1125246,2011-09-12T19:00:00+00:00,2011-09-12,11/12,2011,ES1,LaLiga,3. Matchday,1084,Malaga,H,Granada CF,16795,4-0,4-0,regularly_terminated,,True,77,2,0,0,0,0,,,4,0,90,1,1051673,senior
+1125257,2011-09-17T16:00:00+00:00,,11/12,2011,ES1,LaLiga,4,1084,Malaga,A,RCD Mallorca,237,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+1125267,2011-09-21T18:00:00+00:00,,11/12,2011,ES1,LaLiga,5,1084,Malaga,H,Athletic Bilbao,621,1-0,1-0,regularly_terminated,,True,87,0,0,0,0,0,,,1,0,90,0,,senior
+1125278,2011-09-25T20:00:00+00:00,,11/12,2011,ES1,LaLiga,6,1084,Malaga,A,Real Zaragoza,142,0-0,0-0,regularly_terminated,,True,77,0,0,0,0,0,,,0,0,90,0,,senior
+1125288,2011-10-01T20:00:00+00:00,,11/12,2011,ES1,LaLiga,7,1084,Malaga,H,Getafe CF,3709,3-2,3-2,regularly_terminated,,True,67,0,0,0,0,0,,,1,1,90,0,,senior
+1125292,2011-10-16T16:00:00+00:00,,11/12,2011,ES1,LaLiga,8,1084,Malaga,A,Levante UD,3368,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+1125309,2011-10-22T18:00:00+00:00,,11/12,2011,ES1,LaLiga,9,1084,Malaga,H,Real Madrid,418,0-4,0-4,regularly_terminated,,True,78,0,0,0,0,0,,,0,4,90,0,,senior
+1125320,2011-10-26T18:00:00+00:00,,11/12,2011,ES1,LaLiga,10,1084,Malaga,A,Rayo Vallecano,367,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 81, 'minuteOvertime': 0, 'actionId': 301}",,0,2,90,0,,senior
+1125330,2011-10-30T21:00:00+00:00,,11/12,2011,ES1,LaLiga,11,1084,Malaga,H,RCD Espanyol Barcelona,714,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,0,,senior
+1125341,2011-11-05T19:00:00+00:00,,11/12,2011,ES1,LaLiga,12,1084,Malaga,A,Real Betis Balompié,150,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+1125380,2011-12-11T17:00:00+00:00,,11/12,2011,ES1,LaLiga,16,1084,Malaga,H,CA Osasuna,331,1-1,1-1,regularly_terminated,,False,45,0,0,0,0,0,"{'minute': 88, 'minuteOvertime': 0, 'actionId': 301}",,1,0,90,0,,senior
+1158637,2011-12-13T20:00:00+00:00,2011-12-13,11/12,2011,CDR,Copa del Rey,4th round 1st leg,1084,Malaga,A,Getafe CF,3709,1-0,0-1,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,1,,senior
+1125389,2011-12-18T20:30:00+00:00,,11/12,2011,ES1,LaLiga,17,1084,Malaga,A,Valencia CF,1049,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+1158656,2011-12-21T20:00:00+00:00,2011-12-21,11/12,2011,CDR,Copa del Rey,4th round 2nd leg,1084,Malaga,H,Getafe CF,3709,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,1,,senior
+1125457,2012-02-19T15:00:00+00:00,,11/12,2011,ES1,LaLiga,24,1084,Malaga,A,Athletic Bilbao,621,0-3,3-0,regularly_terminated,,False,26,0,0,0,0,0,,,0,0,90,0,,senior
+1125468,2012-02-25T19:00:00+00:00,2012-02-25,11/12,2011,ES1,LaLiga,25. Matchday,1084,Malaga,H,Real Zaragoza,142,5-1,5-1,regularly_terminated,,False,34,0,1,0,0,0,,,4,0,90,1,1051887,senior
+1125478,2012-03-03T17:00:00+00:00,,11/12,2011,ES1,LaLiga,26,1084,Malaga,A,Getafe CF,3709,3-1,1-3,regularly_terminated,,False,45,0,0,0,0,0,,,3,0,90,0,,senior
+1125482,2012-03-10T17:00:00+00:00,2012-03-10,11/12,2011,ES1,LaLiga,27. Matchday,1084,Malaga,H,Levante UD,3368,1-0,1-0,regularly_terminated,,True,78,0,1,0,0,0,,,1,0,90,1,1051900,senior
+1125499,2012-03-18T20:30:00+00:00,,11/12,2011,ES1,LaLiga,28,1084,Malaga,A,Real Madrid,418,1-1,1-1,regularly_terminated,,True,72,0,0,0,0,0,,,0,1,90,0,,senior
+1125510,2012-03-22T21:00:00+00:00,,11/12,2011,ES1,LaLiga,29,1084,Malaga,H,Rayo Vallecano,367,4-2,4-2,regularly_terminated,,True,76,0,0,0,0,0,,,3,1,90,0,,senior
+1125570,2012-04-23T19:00:00+00:00,2012-04-23,11/12,2011,ES1,LaLiga,35. Matchday,1084,Malaga,A,CA Osasuna,331,1-1,1-1,regularly_terminated,,True,69,0,1,0,0,0,,,1,1,90,1,1051982,senior
+1125579,2012-04-29T16:00:00+00:00,,11/12,2011,ES1,LaLiga,36,1084,Malaga,H,Valencia CF,1049,1-0,1-0,regularly_terminated,,True,84,0,0,0,0,0,,,1,0,90,0,,senior
+1125589,2012-05-05T19:00:00+00:00,,11/12,2011,ES1,LaLiga,37,1084,Malaga,A,Atlético de Madrid,13,1-2,2-1,regularly_terminated,,True,69,0,0,0,0,0,,,1,1,90,0,,senior
+1125598,2012-05-13T18:00:00+00:00,,11/12,2011,ES1,LaLiga,38,1084,Malaga,H,Sporting Gijón,2448,1-0,1-0,regularly_terminated,,True,86,0,0,0,0,0,,,1,0,90,0,,senior
+2244383,2012-08-18T17:00:00+00:00,,12/13,2012,ES1,LaLiga,1,1084,Malaga,A,Celta de Vigo,940,1-0,0-1,regularly_terminated,,True,77,0,0,0,0,0,,,0,0,90,0,,senior
+2254403,2012-08-22T18:45:00+00:00,2012-08-22,12/13,2012,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,1084,Malaga,H,Panathinaikos,265,2-0,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+2242832,2012-08-25T21:00:00+00:00,,12/13,2012,ES1,LaLiga,2,1084,Malaga,H,RCD Mallorca,237,1-1,1-1,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+2254404,2012-08-28T18:45:00+00:00,2012-08-28,12/13,2012,CLQ,UEFA Champions League Qualifying,Qualifying Round 2nd leg,1084,Malaga,A,Panathinaikos,265,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2242900,2012-09-01T16:00:00+00:00,,12/13,2012,ES1,LaLiga,3,1084,Malaga,A,Real Zaragoza,142,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2242875,2012-09-15T14:00:00+00:00,2012-09-15,12/13,2012,ES1,LaLiga,4. Matchday,1084,Malaga,H,Levante UD,3368,3-1,3-1,regularly_terminated,,True,74,1,0,0,0,0,,,2,1,90,1,1260011,senior
+2262151,2012-09-18T18:45:00+00:00,2012-09-18,12/13,2012,CL,UEFA Champions League,Group C,1084,Malaga,H,Zenit St. Petersburg,964,3-0,3-0,regularly_terminated,,True,84,0,1,0,0,0,,,3,0,90,1,1322470,senior
+2242912,2012-09-23T17:50:00+00:00,,12/13,2012,ES1,LaLiga,5,1084,Malaga,A,Athletic Bilbao,621,0-0,0-0,regularly_terminated,,True,67,0,0,0,0,0,,,0,0,90,0,,senior
+2242840,2012-09-29T16:00:00+00:00,2012-09-29,12/13,2012,ES1,LaLiga,6. Matchday,1084,Malaga,H,Real Betis Balompié,150,4-0,4-0,regularly_terminated,,True,77,1,0,1,0,0,,,4,0,90,1,1260050,senior
+2262176,2012-10-03T18:45:00+00:00,2012-10-03,12/13,2012,CL,UEFA Champions League,Group C,1084,Malaga,A,RSC Anderlecht,58,3-0,0-3,regularly_terminated,,True,74,1,0,1,0,0,,,3,0,90,1,1322478,senior
+2242844,2012-10-07T19:30:00+00:00,,12/13,2012,ES1,LaLiga,7,1084,Malaga,A,Atlético de Madrid,13,1-2,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2242877,2012-10-20T14:00:00+00:00,2012-10-20,12/13,2012,ES1,LaLiga,8. Matchday,1084,Malaga,H,Real Valladolid CF,366,2-1,2-1,regularly_terminated,,True,90,1,0,0,1,0,,,2,1,90,1,1260089,senior
+2262191,2012-10-24T18:45:00+00:00,2012-10-24,12/13,2012,CL,UEFA Champions League,Group C,1084,Malaga,H,AC Milan,5,1-0,1-0,regularly_terminated,,True,85,1,0,0,1,0,,,1,0,90,1,1322490,senior
+2242856,2012-10-27T14:00:00+00:00,,12/13,2012,ES1,LaLiga,9,1084,Malaga,A,RCD Espanyol Barcelona,714,0-0,0-0,regularly_terminated,,False,30,0,0,0,0,0,,,0,0,90,0,,senior
+2242895,2012-11-03T15:00:00+00:00,2012-11-03,12/13,2012,ES1,LaLiga,10. Matchday,1084,Malaga,H,Rayo Vallecano,367,1-2,1-2,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,1260130,senior
+2262200,2012-11-06T19:45:00+00:00,2012-11-06,12/13,2012,CL,UEFA Champions League,Group C,1084,Malaga,A,AC Milan,5,1-1,1-1,regularly_terminated,,True,82,0,0,0,0,0,,,1,1,90,1,,senior
+2242923,2012-11-10T21:00:00+00:00,,12/13,2012,ES1,LaLiga,11,1084,Malaga,H,Real Sociedad,681,1-2,1-2,regularly_terminated,,True,72,0,0,0,0,0,,,1,2,90,0,,senior
+2242981,2012-11-17T15:00:00+00:00,,12/13,2012,ES1,LaLiga,12,1084,Malaga,A,CA Osasuna,331,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2242999,2012-11-24T19:00:00+00:00,,12/13,2012,ES1,LaLiga,13,1084,Malaga,H,Valencia CF,1049,4-0,4-0,regularly_terminated,,True,78,0,0,0,0,0,"{'minute': 58, 'minuteOvertime': 0, 'actionId': 306}",,2,0,90,0,,senior
+2243031,2012-12-01T15:00:00+00:00,,12/13,2012,ES1,LaLiga,14,1084,Malaga,A,Getafe CF,3709,0-1,1-0,regularly_terminated,,True,80,0,0,0,0,0,,,0,1,90,0,,senior
+2243000,2012-12-08T17:00:00+00:00,2012-12-08,12/13,2012,ES1,LaLiga,15. Matchday,1084,Malaga,H,Granada CF,16795,4-0,4-0,regularly_terminated,,True,90,1,0,0,0,0,,,4,0,90,1,1260224,senior
+2243055,2012-12-15T21:00:00+00:00,2012-12-15,12/13,2012,ES1,LaLiga,16. Matchday,1084,Malaga,A,Sevilla FC,368,2-0,0-2,regularly_terminated,,True,71,0,2,0,0,0,,,2,0,90,1,1260311,senior
+2243046,2012-12-22T19:00:00+00:00,2012-12-22,12/13,2012,ES1,LaLiga,17. Matchday,1084,Malaga,H,Real Madrid,418,3-2,3-2,regularly_terminated,,True,83,0,3,0,0,0,"{'minute': 82, 'minuteOvertime': 0, 'actionId': 304}",,3,2,90,1,1260304,senior
+2243048,2013-01-05T19:00:00+00:00,,12/13,2012,ES1,LaLiga,18,1084,Malaga,A,Deportivo de La Coruña,897,0-1,1-0,regularly_terminated,,True,72,0,0,0,0,0,,,0,1,90,0,,senior
+2243064,2013-01-13T20:00:00+00:00,,12/13,2012,ES1,LaLiga,19,1084,Malaga,H,FC Barcelona,131,1-3,1-3,regularly_terminated,,True,83,0,0,0,0,0,,,0,3,90,0,,senior
+2243089,2013-01-19T21:00:00+00:00,,12/13,2012,ES1,LaLiga,20,1084,Malaga,H,Celta de Vigo,940,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2286546,2013-01-24T21:00:00+00:00,2013-01-24,12/13,2012,CDR,Copa del Rey,Quarter-Finals 2nd Leg,1084,Malaga,H,FC Barcelona,131,2-4,2-4,regularly_terminated,,True,80,1,1,0,0,0,,,2,4,90,1,1378172,senior
+2243098,2013-02-03T11:00:00+00:00,,12/13,2012,ES1,LaLiga,22,1084,Malaga,H,Real Zaragoza,142,1-1,1-1,regularly_terminated,,True,59,0,0,0,0,0,,,1,1,90,0,,senior
+2243109,2013-02-09T19:00:00+00:00,,12/13,2012,ES1,LaLiga,23,1084,Malaga,A,Levante UD,3368,2-1,1-2,regularly_terminated,,True,66,0,0,0,0,0,,,2,1,90,0,,senior
+2243118,2013-02-16T17:00:00+00:00,,12/13,2012,ES1,LaLiga,24,1084,Malaga,H,Athletic Bilbao,621,1-0,1-0,regularly_terminated,,False,9,0,0,0,0,0,,,0,0,90,0,,senior
+2284454,2013-02-19T19:45:00+00:00,2013-02-19,12/13,2012,CL,UEFA Champions League,Last 16 1st Leg,1084,Malaga,A,FC Porto,720,0-1,1-0,regularly_terminated,,True,63,0,0,0,0,0,,,0,1,90,1,,senior
+2243126,2013-02-24T20:00:00+00:00,,12/13,2012,ES1,LaLiga,25,1084,Malaga,A,Real Betis Balompié,150,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,0,,senior
+2243149,2013-03-03T18:00:00+00:00,,12/13,2012,ES1,LaLiga,26,1084,Malaga,H,Atlético de Madrid,13,0-0,0-0,regularly_terminated,,True,66,0,0,0,0,0,,,0,0,90,0,,senior
+2284456,2013-03-13T19:45:00+00:00,2013-03-13,12/13,2012,CL,UEFA Champions League,Last 16 2nd Leg,1084,Malaga,H,FC Porto,720,2-0,2-0,regularly_terminated,,True,88,0,0,0,0,0,,,2,0,90,1,,senior
+2243164,2013-03-17T11:00:00+00:00,,12/13,2012,ES1,LaLiga,28,1084,Malaga,H,RCD Espanyol Barcelona,714,0-2,0-2,regularly_terminated,,False,30,0,0,0,0,0,,,0,1,90,0,,senior
+2243175,2013-03-30T15:00:00+00:00,,12/13,2012,ES1,LaLiga,29,1084,Malaga,A,Rayo Vallecano,367,3-1,1-3,regularly_terminated,,True,71,0,0,0,0,0,,,2,1,90,0,,senior
+2301897,2013-04-03T18:45:00+00:00,2013-04-03,12/13,2012,CL,UEFA Champions League,Quarter-Finals 1st Leg,1084,Malaga,H,Borussia Dortmund,16,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,1,,senior
+2301901,2013-04-09T18:45:00+00:00,2013-04-09,12/13,2012,CL,UEFA Champions League,Quarter-Finals 2nd Leg,1084,Malaga,A,Borussia Dortmund,16,2-3,3-2,regularly_terminated,,True,87,1,0,0,0,0,,,2,1,90,1,1427474,senior
+2243196,2013-04-13T20:00:00+00:00,,12/13,2012,ES1,LaLiga,31,1084,Malaga,H,CA Osasuna,331,1-0,1-0,regularly_terminated,,True,88,0,0,0,0,0,,,0,0,90,0,,senior
+2242941,2013-04-20T20:00:00+00:00,,12/13,2012,ES1,LaLiga,32,1084,Malaga,A,Valencia CF,1049,1-5,5-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,5,90,0,,senior
+2242929,2013-04-28T15:00:00+00:00,,12/13,2012,ES1,LaLiga,33,1084,Malaga,H,Getafe CF,3709,2-1,2-1,regularly_terminated,,False,5,0,0,0,0,0,,,0,0,90,0,,senior
+2242937,2013-05-04T16:00:00+00:00,,12/13,2012,ES1,LaLiga,34,1084,Malaga,A,Granada CF,16795,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2243001,2013-05-12T19:00:00+00:00,,12/13,2012,ES1,LaLiga,35,1084,Malaga,H,Sevilla FC,368,0-0,0-0,regularly_terminated,,True,82,0,0,0,0,0,,,0,0,90,0,,senior
+2242966,2013-05-26T18:00:00+00:00,2013-05-26,12/13,2012,ES1,LaLiga,37. Matchday,1084,Malaga,H,Deportivo de La Coruña,897,3-1,3-1,regularly_terminated,,True,86,0,2,0,0,0,,,3,1,90,1,1260282,senior
+2243026,2013-06-01T17:00:00+00:00,,12/13,2012,ES1,LaLiga,38,1084,Malaga,A,FC Barcelona,131,1-4,4-1,regularly_terminated,,True,71,0,0,0,0,0,,,1,4,90,0,,senior
+2360965,2013-08-29T19:00:00+00:00,2013-08-29,13/14,2013,ELQ,UEFA Europa League Qualifying,Qualifying Round 2nd leg,430,Fiorentina,H,Grasshopper Club Zurich,504,0-1,0-1,regularly_terminated,,True,62,0,0,0,0,0,,,0,1,90,1,,senior
+2359225,2013-09-15T10:30:00+00:00,,13/14,2013,IT1,Serie A,3,430,Fiorentina,H,Cagliari Calcio,1390,1-1,1-1,regularly_terminated,,False,42,0,0,0,0,0,,,0,0,90,0,,senior
+2367215,2013-09-19T17:00:00+00:00,2013-09-19,13/14,2013,EL,UEFA Europa League,Group E,430,Fiorentina,H,FC Paços de Ferreira,2995,3-0,3-0,regularly_terminated,,True,66,0,0,0,0,0,,,1,0,90,1,,senior
+2359235,2013-09-22T13:00:00+00:00,,13/14,2013,IT1,Serie A,4,430,Fiorentina,A,Atalanta BC,800,2-0,0-2,regularly_terminated,,False,36,0,0,0,0,0,,,1,0,90,0,,senior
+2359247,2013-09-26T18:45:00+00:00,2013-09-26,13/14,2013,IT1,Serie A,5. Matchday,430,Fiorentina,A,Inter Milan,46,1-2,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,2,90,1,1536562,senior
+2359258,2013-09-30T18:45:00+00:00,,13/14,2013,IT1,Serie A,6,430,Fiorentina,H,Parma FC,130,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+2367237,2013-10-03T19:05:00+00:00,2013-10-03,13/14,2013,EL,UEFA Europa League,Group E,430,Fiorentina,A,Dnipro Dnipropetrovsk (- 2020),339,2-1,1-2,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,1,,senior
+2359277,2013-10-20T13:00:00+00:00,2013-10-20,13/14,2013,IT1,Serie A,8. Matchday,430,Fiorentina,H,Juventus FC,506,4-2,4-2,regularly_terminated,,False,34,1,0,0,0,0,,,4,0,90,1,1536592,senior
+2367261,2013-10-24T19:05:00+00:00,2013-10-24,13/14,2013,EL,UEFA Europa League,Group E,430,Fiorentina,H,Pandurii Targu Jiu (- 2022),8715,3-0,3-0,regularly_terminated,,True,90,1,0,0,0,0,,,3,0,90,1,1574185,senior
+2359287,2013-10-26T22:00:00+00:00,,13/14,2013,IT1,Serie A,9,430,Fiorentina,A,Chievo Verona,862,2-1,1-2,regularly_terminated,,True,58,0,0,0,0,0,,,1,1,90,0,,senior
+2359297,2013-10-30T19:45:00+00:00,,13/14,2013,IT1,Serie A,10,430,Fiorentina,H,SSC Napoli,6195,1-2,1-2,regularly_terminated,,True,76,0,0,0,0,0,,,1,2,90,0,,senior
+2359309,2013-11-02T19:45:00+00:00,2013-11-02,13/14,2013,IT1,Serie A,11. Matchday,430,Fiorentina,A,AC Milan,5,2-0,0-2,regularly_terminated,,False,22,0,1,0,0,0,,,1,0,90,1,1536624,senior
+2367298,2013-11-07T18:00:00+00:00,2013-11-07,13/14,2013,EL,UEFA Europa League,Group E,430,Fiorentina,A,Pandurii Targu Jiu (- 2022),8715,2-1,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+2359319,2013-11-10T19:45:00+00:00,,13/14,2013,IT1,Serie A,12,430,Fiorentina,H,UC Sampdoria,1038,2-1,2-1,regularly_terminated,,True,69,0,0,0,0,0,,,2,0,90,0,,senior
+2359334,2013-11-24T14:00:00+00:00,,13/14,2013,IT1,Serie A,13,430,Fiorentina,A,Udinese Calcio,410,0-1,1-0,regularly_terminated,,True,58,0,0,0,0,0,,,0,1,90,0,,senior
+2359339,2013-12-02T18:00:00+00:00,2013-12-02,13/14,2013,IT1,Serie A,14. Matchday,430,Fiorentina,H,Hellas Verona,276,4-3,4-3,regularly_terminated,,True,74,0,1,0,0,0,,,4,3,90,1,1536654,senior
+2359351,2013-12-08T11:30:00+00:00,,13/14,2013,IT1,Serie A,15,430,Fiorentina,A,AS Roma,12,1-2,2-1,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,0,,senior
+2367341,2013-12-12T18:00:00+00:00,2013-12-12,13/14,2013,EL,UEFA Europa League,Group E,430,Fiorentina,H,Dnipro Dnipropetrovsk (- 2020),339,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,1574224,senior
+2359357,2013-12-15T14:00:00+00:00,,13/14,2013,IT1,Serie A,16,430,Fiorentina,H,Bologna FC 1909,1025,3-0,3-0,regularly_terminated,,False,29,0,0,0,0,0,,,1,0,90,0,,senior
+2359377,2014-01-05T17:00:00+00:00,,13/14,2013,IT1,Serie A,18,430,Fiorentina,H,AS Livorno,1210,1-0,1-0,regularly_terminated,,False,28,0,0,0,0,0,,,1,0,90,0,,senior
+2383886,2014-01-08T20:00:00+00:00,2014-01-08,13/14,2013,CIT,Italy Cup,Round of 16,430,Fiorentina,H,Chievo Verona,862,2-0,2-0,regularly_terminated,,True,90,1,0,0,0,0,,,2,0,90,1,1621441,senior
+2359394,2014-01-12T11:30:00+00:00,,13/14,2013,IT1,Serie A,19,430,Fiorentina,A,Torino FC,416,0-0,0-0,regularly_terminated,,True,85,0,0,0,0,0,,,0,0,90,0,,senior
+2398371,2014-01-23T20:00:00+00:00,2014-01-23,13/14,2013,CIT,Italy Cup,Quarter-Finals,430,Fiorentina,H,AC Siena,1387,2-1,2-1,regularly_terminated,,True,90,0,0,0,0,0,,,2,1,90,1,,senior
+2359409,2014-01-26T19:45:00+00:00,2014-01-26,13/14,2013,IT1,Serie A,21. Matchday,430,Fiorentina,H,Genoa CFC,252,3-3,3-3,regularly_terminated,,True,90,0,1,0,0,0,,,3,3,90,1,1536724,senior
+2359415,2014-02-01T17:00:00+00:00,,13/14,2013,IT1,Serie A,22,430,Fiorentina,A,Cagliari Calcio,1390,0-1,1-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,,senior
+2423327,2014-02-04T20:00:00+00:00,2014-02-04,13/14,2013,CIT,Italy Cup,Semi-Finals 1st Leg,430,Fiorentina,A,Udinese Calcio,410,1-2,2-1,regularly_terminated,,True,69,0,0,0,0,0,,,1,1,90,1,,senior
+2423330,2014-02-11T20:00:00+00:00,2014-02-11,13/14,2013,CIT,Italy Cup,Semi-Finals 2nd Leg,430,Fiorentina,H,Udinese Calcio,410,2-0,2-0,regularly_terminated,,True,89,0,1,0,0,0,,,2,0,90,1,1649559,senior
+2359437,2014-02-15T19:45:00+00:00,,13/14,2013,IT1,Serie A,24,430,Fiorentina,H,Inter Milan,46,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+2359448,2014-02-24T18:00:00+00:00,,13/14,2013,IT1,Serie A,25,430,Fiorentina,A,Parma FC,130,2-2,2-2,regularly_terminated,,True,59,0,0,0,0,0,,,1,2,90,0,,senior
+2359460,2014-03-02T19:45:00+00:00,,13/14,2013,IT1,Serie A,26,430,Fiorentina,H,SS Lazio,398,0-1,0-1,regularly_terminated,,True,57,0,0,0,0,0,,,0,1,90,0,,senior
+2359487,2014-03-23T17:30:00+00:00,2014-03-23,13/14,2013,IT1,Serie A,29. Matchday,430,Fiorentina,A,SSC Napoli,6195,1-0,0-1,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,1536802,senior
+2359499,2014-03-26T19:45:00+00:00,,13/14,2013,IT1,Serie A,30,430,Fiorentina,H,AC Milan,5,0-2,0-2,regularly_terminated,,True,79,0,0,0,0,0,,,0,2,90,0,,senior
+2359541,2014-04-19T19:00:00+00:00,,13/14,2013,IT1,Serie A,34,430,Fiorentina,H,AS Roma,12,0-1,0-1,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,,senior
+2359547,2014-04-26T16:00:00+00:00,2014-04-26,13/14,2013,IT1,Serie A,35. Matchday,430,Fiorentina,A,Bologna FC 1909,1025,3-0,0-3,regularly_terminated,,True,67,0,1,0,0,0,,,2,0,90,1,1536862,senior
+2425887,2014-05-03T19:45:00+00:00,2014-05-03,13/14,2013,CIT,Italy Cup,Final,430,Fiorentina,H,SSC Napoli,6195,1-3,1-3,regularly_terminated,,True,72,0,0,0,0,0,,,1,2,90,1,,senior
+2359563,2014-05-06T17:00:00+00:00,2014-05-06,13/14,2013,IT1,Serie A,36. Matchday,430,Fiorentina,H,US Sassuolo,6574,3-4,3-4,regularly_terminated,,False,35,0,1,0,0,0,,,3,1,90,1,1536878,senior
+2359584,2014-05-18T18:45:00+00:00,,13/14,2013,IT1,Serie A,38,430,Fiorentina,H,Torino FC,416,2-2,2-2,regularly_terminated,,False,28,0,0,0,0,0,,,1,2,90,0,,senior
+2478594,2014-08-30T18:45:00+00:00,,14/15,2014,IT1,Serie A,1,430,Fiorentina,A,AS Roma,12,0-2,2-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,1,90,0,,senior
+2478620,2014-09-24T18:45:00+00:00,,14/15,2014,IT1,Serie A,4,430,Fiorentina,H,US Sassuolo,6574,0-0,0-0,regularly_terminated,,True,69,0,0,0,0,0,,,0,0,90,0,,senior
+2478670,2014-10-29T19:45:00+00:00,,14/15,2014,IT1,Serie A,9,430,Fiorentina,H,Udinese Calcio,410,3-0,3-0,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,0,,senior
+2478701,2014-11-23T14:00:00+00:00,,14/15,2014,IT1,Serie A,12,430,Fiorentina,A,Hellas Verona,276,2-1,1-2,regularly_terminated,,True,76,0,0,0,0,0,,,2,1,90,0,,senior
+2478708,2014-11-30T14:00:00+00:00,2014-11-30,14/15,2014,IT1,Serie A,13. Matchday,430,Fiorentina,A,Cagliari Calcio,1390,4-0,0-4,regularly_terminated,,True,90,0,1,0,0,0,,,4,0,90,1,1786093,senior
+2478720,2014-12-05T19:45:00+00:00,,14/15,2014,IT1,Serie A,14,430,Fiorentina,H,Juventus FC,506,0-0,0-0,regularly_terminated,,True,78,0,0,0,0,0,,,0,0,90,0,,senior
+2478728,2014-12-14T17:00:00+00:00,,14/15,2014,IT1,Serie A,15,430,Fiorentina,A,AC Cesena,1429,4-1,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,4,1,90,0,,senior
+2478740,2014-12-21T14:00:00+00:00,,14/15,2014,IT1,Serie A,16,430,Fiorentina,H,FC Empoli,749,1-1,1-1,regularly_terminated,,True,67,0,0,0,0,0,,,1,1,90,0,,senior
+2478756,2015-01-06T14:00:00+00:00,,14/15,2014,IT1,Serie A,17,430,Fiorentina,A,Parma FC,130,0-1,1-0,regularly_terminated,,True,82,0,0,0,0,0,,,0,1,90,0,,senior
+2478760,2015-01-11T14:00:00+00:00,2015-01-11,14/15,2014,IT1,Serie A,18. Matchday,430,Fiorentina,H,US Palermo,458,4-3,4-3,regularly_terminated,,True,90,1,0,0,0,0,"{'minute': 76, 'minuteOvertime': None, 'actionId': 300}",,4,3,90,1,1786145,senior
+2478769,2015-01-18T14:00:00+00:00,2015-01-18,14/15,2014,IT1,Serie A,19. Matchday,430,Fiorentina,A,Chievo Verona,862,2-1,1-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,1786154,senior
+2478784,2015-01-25T19:45:00+00:00,,14/15,2014,IT1,Serie A,20,430,Fiorentina,H,AS Roma,12,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2478790,2015-01-31T17:00:00+00:00,,14/15,2014,IT1,Serie A,21,430,Fiorentina,A,Genoa CFC,252,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2529661,2015-02-03T19:45:00+00:00,2015-02-03,14/15,2014,CIT,Italy Cup,Quarter-Finals,430,Fiorentina,A,AS Roma,12,2-0,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,0,90,1,,senior
+2478798,2015-02-08T11:30:00+00:00,,14/15,2014,IT1,Serie A,22,430,Fiorentina,H,Atalanta BC,800,3-2,3-2,regularly_terminated,,True,65,0,0,0,0,0,,,1,1,90,0,,senior
+2517542,2015-02-19T20:05:00+00:00,2015-02-19,14/15,2014,EL,UEFA Europa League,intermediate stage 1st leg,430,Fiorentina,A,Tottenham Hotspur,148,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+2478826,2015-02-22T19:45:00+00:00,,14/15,2014,IT1,Serie A,24,430,Fiorentina,H,Torino FC,416,1-1,1-1,regularly_terminated,,False,34,0,0,0,0,0,,,1,1,90,0,,senior
+2531141,2015-02-26T18:00:00+00:00,2015-02-26,14/15,2014,EL,UEFA Europa League,intermediate stage 2nd leg,430,Fiorentina,H,Tottenham Hotspur,148,2-0,2-0,regularly_terminated,,True,84,0,0,0,0,0,,,2,0,90,1,,senior
+2478829,2015-03-01T17:15:00+00:00,,14/15,2014,IT1,Serie A,25,430,Fiorentina,A,Inter Milan,46,1-0,0-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+2532969,2015-03-05T19:45:00+00:00,2015-03-05,14/15,2014,CIT,Italy Cup,Semi-Finals 1st Leg,430,Fiorentina,A,Juventus FC,506,2-1,1-2,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 73, 'minuteOvertime': 0, 'actionId': 301}",,2,1,90,1,1911243,senior
+2478840,2015-03-09T18:00:00+00:00,,14/15,2014,IT1,Serie A,26,430,Fiorentina,A,SS Lazio,398,0-4,4-0,regularly_terminated,,False,13,0,0,0,0,0,,,0,1,90,0,,senior
+2538962,2015-03-12T20:05:00+00:00,2015-03-12,14/15,2014,EL,UEFA Europa League,Last 16 1st Leg,430,Fiorentina,H,AS Roma,12,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,1,,senior
+2478853,2015-03-16T18:00:00+00:00,2015-03-16,14/15,2014,IT1,Serie A,27. Matchday,430,Fiorentina,H,AC Milan,5,2-1,2-1,regularly_terminated,,False,45,1,1,0,0,0,,,2,1,90,1,1786276,senior
+2538970,2015-03-19T18:00:00+00:00,2015-03-19,14/15,2014,EL,UEFA Europa League,Last 16 2nd Leg,430,Fiorentina,A,AS Roma,12,3-0,0-3,regularly_terminated,,True,90,0,0,0,0,0,,,3,0,90,1,,senior
+2478860,2015-03-22T19:45:00+00:00,,14/15,2014,IT1,Serie A,28,430,Fiorentina,A,Udinese Calcio,410,2-2,2-2,regularly_terminated,,True,85,0,0,0,0,0,,,2,2,90,0,,senior
+2532971,2015-04-07T18:45:00+00:00,2015-04-07,14/15,2014,CIT,Italy Cup,Semi-Finals 2nd Leg,430,Fiorentina,H,Juventus FC,506,0-3,0-3,regularly_terminated,,True,66,0,0,0,0,0,,,0,3,90,1,,senior
+2478881,2015-04-12T13:00:00+00:00,,14/15,2014,IT1,Serie A,30,430,Fiorentina,A,SSC Napoli,6195,0-3,3-0,regularly_terminated,,False,32,0,0,0,0,0,,,0,2,90,0,,senior
+2547355,2015-04-16T19:05:00+00:00,2015-04-16,14/15,2014,EL,UEFA Europa League,Quarter-Finals 1st Leg,430,Fiorentina,A,Dynamo Kyiv,338,1-1,1-1,regularly_terminated,,True,68,0,0,0,0,0,,,0,1,90,1,,senior
+2547387,2015-04-23T19:05:00+00:00,2015-04-23,14/15,2014,EL,UEFA Europa League,Quarter-Finals 2nd Leg,430,Fiorentina,H,Dynamo Kyiv,338,2-0,2-0,regularly_terminated,,True,90,0,1,0,0,0,,,2,0,90,1,1942919,senior
+2478898,2015-04-26T16:00:00+00:00,,14/15,2014,IT1,Serie A,32,430,Fiorentina,H,Cagliari Calcio,1390,1-3,1-3,regularly_terminated,,False,32,0,0,0,0,0,,,1,2,90,0,,senior
+2478910,2015-04-29T18:45:00+00:00,2015-04-29,14/15,2014,IT1,Serie A,33. Matchday,430,Fiorentina,A,Juventus FC,506,2-3,3-2,regularly_terminated,,True,90,0,1,0,0,0,,,2,3,90,1,1786333,senior
+2560696,2015-05-07T19:05:00+00:00,2015-05-07,14/15,2014,EL,UEFA Europa League,Semi-Finals 1st Leg,430,Fiorentina,A,Sevilla FC,368,0-3,3-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,3,90,1,,senior
+2560698,2015-05-14T19:05:00+00:00,2015-05-14,14/15,2014,EL,UEFA Europa League,Semi-Finals 2nd Leg,430,Fiorentina,H,Sevilla FC,368,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,1,,senior
+2478950,2015-05-24T13:00:00+00:00,,14/15,2014,IT1,Serie A,37,430,Fiorentina,A,US Palermo,458,3-2,2-3,regularly_terminated,,False,60,0,0,0,0,0,,,2,1,90,0,,senior
+2594498,2015-09-12T20:00:00+00:00,2015-09-12,15/16,2015,ES1,LaLiga,3. Matchday,150,Real Betis,H,Real Sociedad,681,1-0,1-0,regularly_terminated,,True,66,0,1,0,0,0,,,1,0,90,1,2030109,senior
+2594509,2015-09-19T16:15:00+00:00,,15/16,2015,ES1,LaLiga,4,150,Real Betis,A,Valencia CF,1049,0-0,0-0,regularly_terminated,,True,68,0,0,0,0,0,,,0,0,90,0,,senior
+2594519,2015-09-24T20:05:00+00:00,,15/16,2015,ES1,LaLiga,5,150,Real Betis,H,Deportivo de La Coruña,897,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 27, 'minuteOvertime': 0, 'actionId': 301}",,1,2,90,0,,senior
+2594530,2015-09-27T10:00:00+00:00,2015-09-27,15/16,2015,ES1,LaLiga,6. Matchday,150,Real Betis,A,Sporting Gijón,2448,2-1,1-2,regularly_terminated,,True,78,1,0,0,0,0,,,2,1,90,1,2030141,senior
+2594540,2015-10-04T10:00:00+00:00,,15/16,2015,ES1,LaLiga,7,150,Real Betis,A,Rayo Vallecano,367,2-0,0-2,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,0,,senior
+2594550,2015-10-17T20:05:00+00:00,,15/16,2015,ES1,LaLiga,8,150,Real Betis,H,RCD Espanyol Barcelona,714,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2594559,2015-10-24T16:15:00+00:00,,15/16,2015,ES1,LaLiga,9,150,Real Betis,A,Granada CF,16795,1-1,1-1,regularly_terminated,,True,81,0,0,0,0,0,,,1,1,90,0,,senior
+2594569,2015-11-01T19:30:00+00:00,,15/16,2015,ES1,LaLiga,10,150,Real Betis,H,Athletic Bilbao,621,1-3,1-3,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2594578,2015-11-07T21:05:00+00:00,,15/16,2015,ES1,LaLiga,11,150,Real Betis,A,Málaga CF,1084,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2594588,2015-11-22T19:30:00+00:00,,15/16,2015,ES1,LaLiga,12,150,Real Betis,H,Atlético de Madrid,13,0-1,0-1,regularly_terminated,,True,79,0,0,0,0,0,,,0,1,90,0,,senior
+2594597,2015-11-27T19:30:00+00:00,2015-11-27,15/16,2015,ES1,LaLiga,13. Matchday,150,Real Betis,A,Levante UD,3368,1-0,0-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,0,90,1,2030209,senior
+2594607,2015-12-05T21:05:00+00:00,,15/16,2015,ES1,LaLiga,14,150,Real Betis,H,Celta de Vigo,940,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2594616,2015-12-12T21:05:00+00:00,,15/16,2015,ES1,LaLiga,15,150,Real Betis,A,UD Las Palmas,472,0-1,1-0,regularly_terminated,,True,78,0,0,0,0,0,,,0,0,90,0,,senior
+2594626,2015-12-19T19:30:00+00:00,,15/16,2015,ES1,LaLiga,16,150,Real Betis,H,Sevilla FC,368,0-0,0-0,regularly_terminated,,True,70,0,0,0,0,0,"{'minute': 69, 'minuteOvertime': 0, 'actionId': 301}",,0,0,90,0,,senior
+2647656,2016-01-06T17:15:00+00:00,2016-01-06,15/16,2015,CDR,Copa del Rey,Last 16 1st Leg,150,Real Betis,H,Sevilla FC,368,0-2,0-2,regularly_terminated,,False,55,0,0,0,0,0,,,0,1,90,1,,senior
+2594654,2016-01-09T17:15:00+00:00,,15/16,2015,ES1,LaLiga,19,150,Real Betis,A,Getafe CF,3709,0-1,1-0,regularly_terminated,,False,15,0,0,0,0,0,,,0,0,90,0,,senior
+2647665,2016-01-12T19:30:00+00:00,2016-01-12,15/16,2015,CDR,Copa del Rey,Last 16 2nd Leg,150,Real Betis,A,Sevilla FC,368,0-4,4-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,4,90,1,,senior
+2594678,2016-01-24T19:30:00+00:00,,15/16,2015,ES1,LaLiga,21,150,Real Betis,H,Real Madrid,418,1-1,1-1,regularly_terminated,,False,32,0,0,0,0,0,,,0,1,90,0,,senior
+2594688,2016-01-30T21:05:00+00:00,,15/16,2015,ES1,LaLiga,22,150,Real Betis,A,Real Sociedad,681,1-2,2-1,regularly_terminated,,False,45,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 1, 'actionId': 302}",,1,0,90,0,,senior
+2594720,2016-02-20T19:30:00+00:00,,15/16,2015,ES1,LaLiga,25,150,Real Betis,H,Sporting Gijón,2448,1-1,1-1,regularly_terminated,,False,37,0,0,0,0,0,,,1,1,90,0,,senior
+2594730,2016-02-27T19:30:00+00:00,,15/16,2015,ES1,LaLiga,26,150,Real Betis,H,Rayo Vallecano,367,2-2,2-2,regularly_terminated,,True,63,0,0,0,0,0,,,2,2,90,0,,senior
+2594740,2016-03-03T19:30:00+00:00,,15/16,2015,ES1,LaLiga,27,150,Real Betis,A,RCD Espanyol Barcelona,714,3-0,0-3,regularly_terminated,,False,11,0,0,0,0,0,,,0,0,90,0,,senior
+2594749,2016-03-06T11:00:00+00:00,2016-03-06,15/16,2015,ES1,LaLiga,28. Matchday,150,Real Betis,H,Granada CF,16795,2-0,2-0,regularly_terminated,,False,38,0,1,0,0,0,,,2,0,90,1,2030436,senior
+2594759,2016-03-13T17:15:00+00:00,,15/16,2015,ES1,LaLiga,29,150,Real Betis,A,Athletic Bilbao,621,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,3,90,0,,senior
+2594768,2016-03-19T21:05:00+00:00,,15/16,2015,ES1,LaLiga,30,150,Real Betis,H,Málaga CF,1084,0-1,0-1,regularly_terminated,,False,19,0,0,0,0,0,,,0,1,90,0,,senior
+2594787,2016-04-09T20:05:00+00:00,,15/16,2015,ES1,LaLiga,32,150,Real Betis,H,Levante UD,3368,1-0,1-0,regularly_terminated,,True,79,0,0,0,0,0,,,0,0,90,0,,senior
+2594797,2016-04-16T20:05:00+00:00,,15/16,2015,ES1,LaLiga,33,150,Real Betis,A,Celta de Vigo,940,1-1,1-1,regularly_terminated,,True,75,0,0,0,0,0,,,1,0,90,0,,senior
+2594806,2016-04-19T19:00:00+00:00,,15/16,2015,ES1,LaLiga,34,150,Real Betis,H,UD Las Palmas,472,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2594816,2016-04-24T14:00:00+00:00,,15/16,2015,ES1,LaLiga,35,150,Real Betis,A,Sevilla FC,368,0-2,2-0,regularly_terminated,,True,70,0,0,0,0,0,,,0,1,90,0,,senior
+2594825,2016-04-30T18:30:00+00:00,,15/16,2015,ES1,LaLiga,36,150,Real Betis,H,FC Barcelona,131,0-2,0-2,regularly_terminated,,True,55,0,0,0,0,0,,,0,1,90,0,,senior
+2594835,2016-05-08T15:00:00+00:00,2016-05-08,15/16,2015,ES1,LaLiga,37. Matchday,150,Real Betis,A,SD Eibar,1533,1-1,1-1,regularly_terminated,,True,74,0,1,0,0,0,,,1,1,90,1,2030522,senior
+2594844,2016-05-15T17:30:00+00:00,2016-05-15,15/16,2015,ES1,LaLiga,38. Matchday,150,Real Betis,H,Getafe CF,3709,2-1,2-1,regularly_terminated,,True,90,0,1,0,0,0,,,2,1,90,1,2030531,senior
+2718724,2016-08-26T18:45:00+00:00,,16/17,2016,ES1,LaLiga,2,150,Real Betis,H,Deportivo de La Coruña,897,0-0,0-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,0,90,0,,senior
+2718733,2016-09-11T14:00:00+00:00,2016-09-11,16/17,2016,ES1,LaLiga,3. Matchday,150,Real Betis,A,Valencia CF,1049,3-2,2-3,regularly_terminated,,True,68,1,0,0,0,0,,,2,0,90,1,2300536,senior
+2718743,2016-09-16T18:45:00+00:00,,16/17,2016,ES1,LaLiga,4,150,Real Betis,H,Granada CF,16795,2-2,2-2,regularly_terminated,,True,75,0,0,0,0,0,,,2,2,90,0,,senior
+2718752,2016-09-20T20:00:00+00:00,,16/17,2016,ES1,LaLiga,5,150,Real Betis,A,Sevilla FC,368,0-1,1-0,regularly_terminated,,True,82,0,0,0,0,0,,,0,1,90,0,,senior
+2718762,2016-09-23T18:45:00+00:00,2016-09-23,16/17,2016,ES1,LaLiga,6. Matchday,150,Real Betis,H,Málaga CF,1084,1-0,1-0,regularly_terminated,,True,90,1,0,0,0,0,,,1,0,90,1,2300567,senior
+2718771,2016-09-30T18:45:00+00:00,,16/17,2016,ES1,LaLiga,7,150,Real Betis,A,Real Sociedad,681,0-1,1-0,regularly_terminated,,True,70,0,0,0,0,0,"{'minute': 59, 'minuteOvertime': 0, 'actionId': 301}",,0,1,90,0,,senior
+2718781,2016-10-15T18:45:00+00:00,2016-10-15,16/17,2016,ES1,LaLiga,8. Matchday,150,Real Betis,H,Real Madrid,418,1-6,1-6,regularly_terminated,,True,90,0,1,0,0,0,,,1,6,90,1,2300586,senior
+2718790,2016-10-21T18:45:00+00:00,2016-10-21,16/17,2016,ES1,LaLiga,9. Matchday,150,Real Betis,A,CA Osasuna,331,2-1,1-2,regularly_terminated,,True,83,1,0,0,0,0,,,1,1,90,1,2300598,senior
+2718800,2016-10-30T17:30:00+00:00,,16/17,2016,ES1,LaLiga,10,150,Real Betis,H,RCD Espanyol Barcelona,714,0-1,0-1,regularly_terminated,,True,64,0,0,0,0,0,,,0,1,90,0,,senior
+2718809,2016-11-06T17:30:00+00:00,,16/17,2016,ES1,LaLiga,11,150,Real Betis,A,Villarreal CF,1050,0-2,2-0,regularly_terminated,,True,56,0,0,0,0,0,,,0,2,90,0,,senior
+2718819,2016-11-18T19:45:00+00:00,2016-11-18,16/17,2016,ES1,LaLiga,12. Matchday,150,Real Betis,H,UD Las Palmas,472,2-0,2-0,regularly_terminated,,True,77,0,2,0,0,0,,,2,0,90,1,2300630,senior
+2718828,2016-11-25T19:45:00+00:00,,16/17,2016,ES1,LaLiga,13,150,Real Betis,A,SD Eibar,1533,1-3,3-1,regularly_terminated,,True,28,0,0,0,0,0,,,0,2,90,0,,senior
+2767508,2016-11-29T21:00:00+00:00,2016-11-29,16/17,2016,CDR,Copa del Rey,intermediate stage 1st leg,150,Real Betis,H,Deportivo de La Coruña,897,1-0,1-0,regularly_terminated,,False,26,0,0,0,0,0,,,0,0,90,1,,senior
+2718838,2016-12-04T11:00:00+00:00,2016-12-04,16/17,2016,ES1,LaLiga,14. Matchday,150,Real Betis,H,Celta de Vigo,940,3-3,3-3,regularly_terminated,,False,28,0,1,0,0,0,,,1,1,90,1,2300651,senior
+2718848,2016-12-11T19:45:00+00:00,,16/17,2016,ES1,LaLiga,15,150,Real Betis,H,Athletic Bilbao,621,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2718859,2016-12-16T19:45:00+00:00,,16/17,2016,ES1,LaLiga,16,150,Real Betis,A,Deportivo Alavés,1108,0-1,1-0,regularly_terminated,,True,41,0,0,0,0,0,,,0,0,90,0,,senior
+2718880,2017-01-14T17:30:00+00:00,,16/17,2016,ES1,LaLiga,18,150,Real Betis,A,Atlético de Madrid,13,0-1,1-0,regularly_terminated,,False,24,0,0,0,0,0,,,0,0,90,0,,senior
+2718961,2017-03-03T19:45:00+00:00,,16/17,2016,ES1,LaLiga,26,150,Real Betis,H,Real Sociedad,681,2-3,2-3,regularly_terminated,,False,23,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': 0, 'actionId': 301}",,0,1,90,0,,senior
+2718980,2017-03-18T19:45:00+00:00,,16/17,2016,ES1,LaLiga,28,150,Real Betis,H,CA Osasuna,331,2-0,2-0,regularly_terminated,,False,24,0,0,0,0,0,,,0,0,90,0,,senior
+2718990,2017-03-31T18:45:00+00:00,,16/17,2016,ES1,LaLiga,29,150,Real Betis,A,RCD Espanyol Barcelona,714,1-2,2-1,regularly_terminated,,False,19,0,0,0,0,0,,,1,2,90,0,,senior
+2718999,2017-04-04T19:30:00+00:00,,16/17,2016,ES1,LaLiga,30,150,Real Betis,H,Villarreal CF,1050,0-1,0-1,regularly_terminated,,False,36,0,0,0,0,0,,,0,0,90,0,,senior
+2719009,2017-04-09T18:45:00+00:00,,16/17,2016,ES1,LaLiga,31,150,Real Betis,A,UD Las Palmas,472,1-4,4-1,regularly_terminated,,False,36,0,0,0,0,0,,,1,2,90,0,,senior
+2719018,2017-04-16T16:30:00+00:00,,16/17,2016,ES1,LaLiga,32,150,Real Betis,H,SD Eibar,1533,2-0,2-0,regularly_terminated,,True,73,0,0,0,0,0,,,1,0,90,0,,senior
+2719028,2017-04-23T14:15:00+00:00,,16/17,2016,ES1,LaLiga,33,150,Real Betis,A,Celta de Vigo,940,1-0,0-1,regularly_terminated,,True,82,0,0,0,0,0,,,1,0,90,0,,senior
+2719038,2017-04-27T19:30:00+00:00,,16/17,2016,ES1,LaLiga,34,150,Real Betis,A,Athletic Bilbao,621,1-2,2-1,regularly_terminated,,False,32,0,0,0,0,0,,,1,1,90,0,,senior
+2732966,2017-04-30T14:15:00+00:00,,16/17,2016,ES1,LaLiga,35,150,Real Betis,H,Deportivo Alavés,1108,1-4,1-4,regularly_terminated,,True,90,0,0,0,0,0,,,1,4,90,0,,senior
+2719059,2017-05-08T18:45:00+00:00,,16/17,2016,ES1,LaLiga,36,150,Real Betis,A,CD Leganés,1244,0-4,4-0,regularly_terminated,,False,29,0,0,0,0,0,,,0,2,90,0,,senior
+2719070,2017-05-14T18:00:00+00:00,,16/17,2016,ES1,LaLiga,37,150,Real Betis,H,Atlético de Madrid,13,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+2719080,2017-05-20T15:00:00+00:00,,16/17,2016,ES1,LaLiga,38,150,Real Betis,A,Sporting Gijón,2448,2-2,2-2,regularly_terminated,,True,88,0,0,0,0,0,,,2,2,90,0,,senior
+2899566,2017-08-20T18:15:00+00:00,,17/18,2017,ES1,LaLiga,1,150,Real Betis,A,FC Barcelona,131,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+2899938,2017-08-25T20:00:00+00:00,,17/18,2017,ES1,LaLiga,2,150,Real Betis,H,Celta de Vigo,940,2-1,2-1,regularly_terminated,,True,84,0,0,0,0,0,,,2,1,90,0,,senior
+2899577,2017-09-10T18:45:00+00:00,2017-09-10,17/18,2017,ES1,LaLiga,3. Matchday,150,Real Betis,A,Villarreal CF,1050,1-3,3-1,regularly_terminated,,True,90,0,1,0,0,0,,,1,3,90,1,2580562,senior
+2899587,2017-09-16T16:30:00+00:00,2017-09-16,17/18,2017,ES1,LaLiga,4. Matchday,150,Real Betis,H,Deportivo de La Coruña,897,2-1,2-1,regularly_terminated,,True,82,2,0,0,0,0,,,2,1,90,1,2580572,senior
+2899591,2017-09-20T20:00:00+00:00,,17/18,2017,ES1,LaLiga,5,150,Real Betis,A,Real Madrid,418,1-0,0-1,regularly_terminated,,False,10,0,0,0,0,0,,,1,0,90,0,,senior
+2899603,2017-09-25T19:00:00+00:00,,17/18,2017,ES1,LaLiga,6,150,Real Betis,H,Levante UD,3368,4-0,4-0,regularly_terminated,,True,69,0,0,0,0,0,,,3,0,90,0,,senior
+2899615,2017-10-01T10:00:00+00:00,2017-10-01,17/18,2017,ES1,LaLiga,7. Matchday,150,Real Betis,A,Real Sociedad,681,4-4,4-4,regularly_terminated,,True,68,1,0,0,0,0,,,3,3,90,1,2580600,senior
+2899626,2017-10-15T18:45:00+00:00,,17/18,2017,ES1,LaLiga,8,150,Real Betis,H,Valencia CF,1049,3-6,3-6,regularly_terminated,,True,90,0,0,0,0,0,,,3,6,90,0,,senior
+2899632,2017-10-21T14:15:00+00:00,,17/18,2017,ES1,LaLiga,9,150,Real Betis,H,Deportivo Alavés,1108,2-0,2-0,regularly_terminated,,True,78,0,0,0,0,0,,,2,0,90,0,,senior
+2899641,2017-10-30T20:00:00+00:00,,17/18,2017,ES1,LaLiga,10,150,Real Betis,A,RCD Espanyol Barcelona,714,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 82, 'minuteOvertime': 0, 'actionId': 0}",,0,1,90,0,,senior
+2899645,2017-11-03T20:00:00+00:00,,17/18,2017,ES1,LaLiga,11,150,Real Betis,H,Getafe CF,3709,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+2899662,2017-11-20T20:00:00+00:00,,17/18,2017,ES1,LaLiga,12,150,Real Betis,A,SD Eibar,1533,0-5,5-0,regularly_terminated,,True,62,0,0,0,0,0,,,0,3,90,0,,senior
+2899675,2017-11-25T17:30:00+00:00,,17/18,2017,ES1,LaLiga,13,150,Real Betis,H,Girona FC,12321,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+2929837,2017-11-30T20:30:00+00:00,2017-11-30,17/18,2017,CDR,Copa del Rey,intermediate stage 2nd leg,150,Real Betis,H,Cádiz CF,2687,3-5,3-5,regularly_terminated,,False,13,0,0,0,0,0,,,0,1,90,1,,senior
+2899679,2017-12-03T19:45:00+00:00,,17/18,2017,ES1,LaLiga,14,150,Real Betis,A,UD Las Palmas,472,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 32, 'minuteOvertime': 0, 'actionId': 309}",,0,1,90,0,,senior
+2899686,2017-12-10T15:15:00+00:00,,17/18,2017,ES1,LaLiga,15,150,Real Betis,H,Atlético de Madrid,13,0-1,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+2899705,2017-12-18T20:00:00+00:00,2017-12-18,17/18,2017,ES1,LaLiga,16. Matchday,150,Real Betis,A,Málaga CF,1084,2-0,0-2,regularly_terminated,,True,85,0,1,0,0,0,"{'minute': 84, 'minuteOvertime': 0, 'actionId': 301}",,2,0,90,1,2580690,senior
+2899720,2017-12-22T18:30:00+00:00,,17/18,2017,ES1,LaLiga,17,150,Real Betis,H,Athletic Bilbao,621,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 78, 'minuteOvertime': 0, 'actionId': 309}",,0,2,90,0,,senior
+2899721,2018-01-06T19:45:00+00:00,2018-01-06,17/18,2017,ES1,LaLiga,18. Matchday,150,Real Betis,A,Sevilla FC,368,5-3,3-5,regularly_terminated,,True,60,0,2,0,0,0,,,2,2,90,1,2580715,senior
+2899739,2018-01-15T20:00:00+00:00,2018-01-15,17/18,2017,ES1,LaLiga,19. Matchday,150,Real Betis,H,CD Leganés,1244,3-2,3-2,regularly_terminated,,True,90,1,0,0,0,0,,,3,2,90,1,2580725,senior
+2899738,2018-01-21T19:45:00+00:00,,17/18,2017,ES1,LaLiga,20,150,Real Betis,H,FC Barcelona,131,0-5,0-5,regularly_terminated,,True,90,0,0,0,0,0,,,0,5,90,0,,senior
+2899750,2018-01-29T20:00:00+00:00,2018-01-29,17/18,2017,ES1,LaLiga,21. Matchday,150,Real Betis,A,Celta de Vigo,940,2-3,3-2,regularly_terminated,,True,90,0,1,0,0,0,"{'minute': 45, 'minuteOvertime': 0, 'actionId': 302}",,2,3,90,1,2580744,senior
+2899778,2018-02-12T20:00:00+00:00,,17/18,2017,ES1,LaLiga,23,150,Real Betis,A,Deportivo de La Coruña,897,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+2899768,2018-02-18T19:45:00+00:00,2018-02-18,17/18,2017,ES1,LaLiga,24. Matchday,150,Real Betis,H,Real Madrid,418,3-5,3-5,regularly_terminated,,True,90,0,1,0,0,0,,,3,5,90,1,2580771,senior
+2899771,2018-02-26T20:00:00+00:00,,17/18,2017,ES1,LaLiga,25,150,Real Betis,A,Levante UD,3368,2-0,0-2,regularly_terminated,,True,77,0,0,0,0,0,,,2,0,90,0,,senior
+2899801,2018-03-01T18:30:00+00:00,,17/18,2017,ES1,LaLiga,26,150,Real Betis,H,Real Sociedad,681,0-0,0-0,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,0,,senior
+2899798,2018-03-04T19:45:00+00:00,,17/18,2017,ES1,LaLiga,27,150,Real Betis,A,Valencia CF,1049,0-2,2-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': 0, 'actionId': 302}",,0,2,90,0,,senior
+2899847,2018-04-02T19:00:00+00:00,,17/18,2017,ES1,LaLiga,30,150,Real Betis,A,Getafe CF,3709,1-0,0-1,regularly_terminated,,False,12,0,0,0,0,0,,,1,0,90,0,,senior
+2899849,2018-04-07T16:30:00+00:00,,17/18,2017,ES1,LaLiga,31,150,Real Betis,H,SD Eibar,1533,2-0,2-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,,senior
+2899856,2018-04-13T19:00:00+00:00,2018-04-13,17/18,2017,ES1,LaLiga,32. Matchday,150,Real Betis,A,Girona FC,12321,1-0,0-1,regularly_terminated,,True,83,0,1,0,0,0,,,1,0,90,1,2580852,senior
+2899848,2018-04-19T19:30:00+00:00,,17/18,2017,ES1,LaLiga,33,150,Real Betis,H,UD Las Palmas,472,1-0,1-0,regularly_terminated,,True,71,0,0,0,0,0,,,0,0,90,0,,senior
+2899858,2018-04-22T18:45:00+00:00,,17/18,2017,ES1,LaLiga,34,150,Real Betis,A,Atlético de Madrid,13,0-0,0-0,regularly_terminated,,False,25,0,0,0,0,0,,,0,0,90,0,,senior
+2899886,2018-04-30T19:00:00+00:00,,17/18,2017,ES1,LaLiga,35,150,Real Betis,H,Málaga CF,1084,2-1,2-1,regularly_terminated,,True,68,0,0,0,0,0,"{'minute': 62, 'minuteOvertime': 0, 'actionId': 301}",,1,1,90,0,,senior
+2899896,2018-05-05T14:15:00+00:00,,17/18,2017,ES1,LaLiga,36,150,Real Betis,A,Athletic Bilbao,621,0-2,2-0,regularly_terminated,,True,74,0,0,0,0,0,,,0,0,90,0,,senior
+2899918,2018-05-12T16:30:00+00:00,2018-05-12,17/18,2017,ES1,LaLiga,37. Matchday,150,Real Betis,H,Sevilla FC,368,2-2,2-2,regularly_terminated,,True,73,0,1,0,0,0,,,1,1,90,1,2580905,senior
+2899927,2018-05-19T14:15:00+00:00,,17/18,2017,ES1,LaLiga,38,150,Real Betis,A,CD Leganés,1244,2-3,3-2,regularly_terminated,,False,13,0,0,0,0,0,,,0,1,90,0,,senior
+3079325,2018-09-02T18:45:00+00:00,2018-09-02,18/19,2018,ES1,LaLiga,3. Matchday,150,Real Betis,H,Sevilla FC,368,1-0,1-0,regularly_terminated,,False,15,1,0,0,0,0,"{'minute': 81, 'minuteOvertime': 0, 'actionId': 303}",,1,0,90,1,2844481,senior
+3079377,2018-09-15T16:30:00+00:00,,18/19,2018,ES1,LaLiga,4,150,Real Betis,A,Valencia CF,1049,0-0,0-0,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,,senior
+3098670,2018-09-20T19:00:00+00:00,2018-09-20,18/19,2018,EL,UEFA Europa League,Group F,150,Real Betis,A,Olympiacos Piraeus,683,0-0,0-0,regularly_terminated,,True,80,0,0,0,0,0,,,0,0,90,1,,senior
+3079386,2018-09-23T18:00:00+00:00,,18/19,2018,ES1,LaLiga,5,150,Real Betis,H,Athletic Bilbao,621,2-2,2-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,2,90,0,,senior
+3079394,2018-09-27T20:00:00+00:00,,18/19,2018,ES1,LaLiga,6,150,Real Betis,A,Girona FC,12321,1-0,0-1,regularly_terminated,,False,25,0,0,0,0,0,,,0,0,90,0,,senior
+3079400,2018-09-30T18:45:00+00:00,,18/19,2018,ES1,LaLiga,7,150,Real Betis,H,CD Leganés,1244,1-0,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+3098695,2018-10-04T16:55:00+00:00,2018-10-04,18/19,2018,EL,UEFA Europa League,Group F,150,Real Betis,H,F91 Dudelange,853,3-0,3-0,regularly_terminated,,False,18,0,1,0,0,0,,,2,0,90,1,2877339,senior
+3079412,2018-10-07T14:15:00+00:00,,18/19,2018,ES1,LaLiga,8,150,Real Betis,A,Atlético de Madrid,13,0-1,1-0,regularly_terminated,,True,66,0,0,0,0,0,,,0,0,90,0,,senior
+3118587,2018-11-01T19:45:00+00:00,2018-11-01,18/19,2018,CDR,Copa del Rey,intermediate stage 1st leg,150,Real Betis,A,Racing Santander,630,1-0,0-1,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,1,,senior
+3079441,2018-11-04T19:45:00+00:00,,18/19,2018,ES1,LaLiga,11,150,Real Betis,H,Celta de Vigo,940,3-3,3-3,regularly_terminated,,False,10,0,0,0,0,0,"{'minute': 65, 'minuteOvertime': 0, 'actionId': 302}",,1,1,90,0,,senior
+3098743,2018-11-08T20:00:00+00:00,2018-11-08,18/19,2018,EL,UEFA Europa League,Group F,150,Real Betis,H,AC Milan,5,1-1,1-1,regularly_terminated,,True,67,0,0,0,0,0,,,1,1,90,1,,senior
+3079452,2018-11-11T15:15:00+00:00,2018-11-11,18/19,2018,ES1,LaLiga,12. Matchday,150,Real Betis,A,FC Barcelona,131,4-3,3-4,regularly_terminated,,True,62,1,0,0,0,0,,,2,0,90,1,2844692,senior
+3079468,2018-11-25T19:45:00+00:00,,18/19,2018,ES1,LaLiga,13,150,Real Betis,A,Villarreal CF,1050,1-2,2-1,regularly_terminated,,True,69,0,0,0,0,0,,,0,2,90,0,,senior
+3079473,2018-12-02T11:00:00+00:00,,18/19,2018,ES1,LaLiga,14,150,Real Betis,H,Real Sociedad,681,1-0,1-0,regularly_terminated,,True,67,0,0,0,0,0,,,1,0,90,0,,senior
+3118603,2018-12-06T19:45:00+00:00,2018-12-06,18/19,2018,CDR,Copa del Rey,intermediate stage 2nd leg,150,Real Betis,H,Racing Santander,630,4-0,4-0,regularly_terminated,,False,15,0,0,0,0,0,,,1,0,90,1,,senior
+3079486,2018-12-09T19:45:00+00:00,,18/19,2018,ES1,LaLiga,15,150,Real Betis,H,Rayo Vallecano,367,2-0,2-0,regularly_terminated,,False,19,0,0,0,0,0,,,1,0,90,0,,senior
+3098801,2018-12-13T20:00:00+00:00,2018-12-13,18/19,2018,EL,UEFA Europa League,Group F,150,Real Betis,A,F91 Dudelange,853,0-0,0-0,regularly_terminated,,True,75,0,0,0,0,0,,,0,0,90,1,,senior
+3079502,2018-12-16T15:15:00+00:00,,18/19,2018,ES1,LaLiga,16,150,Real Betis,A,RCD Espanyol Barcelona,714,3-1,1-3,regularly_terminated,,True,89,0,0,0,0,0,"{'minute': 18, 'minuteOvertime': 0, 'actionId': 309}",,2,1,90,0,,senior
+3079508,2018-12-22T12:00:00+00:00,,18/19,2018,ES1,LaLiga,17,150,Real Betis,H,SD Eibar,1533,1-1,1-1,regularly_terminated,,True,83,0,0,0,0,0,,,1,1,90,0,,senior
+3079522,2019-01-05T19:45:00+00:00,,18/19,2018,ES1,LaLiga,18,150,Real Betis,A,SD Huesca,5358,1-2,2-1,regularly_terminated,,False,9,0,0,0,0,0,,,0,0,90,0,,senior
+3142950,2019-01-10T19:30:00+00:00,2019-01-10,18/19,2018,CDR,Copa del Rey,Last 16 1st Leg,150,Real Betis,H,Real Sociedad,681,0-0,0-0,regularly_terminated,,True,84,0,0,0,0,0,,,0,0,90,1,,senior
+3079528,2019-01-13T19:45:00+00:00,,18/19,2018,ES1,LaLiga,19,150,Real Betis,H,Real Madrid,418,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+3142973,2019-01-17T18:30:00+00:00,2019-01-17,18/19,2018,CDR,Copa del Rey,Last 16 2nd Leg,150,Real Betis,A,Real Sociedad,681,2-2,2-2,regularly_terminated,,True,78,0,0,0,0,0,,,2,2,90,1,,senior
+3148384,2019-01-30T18:30:00+00:00,2019-01-30,18/19,2018,CDR,Copa del Rey,Quarter-Finals 2nd Leg,150,Real Betis,H,RCD Espanyol Barcelona,714,3-1,3-1,extra_time,AET,False,64,0,1,0,0,0,,,3,0,120,1,2972063,senior
+3080788,2019-02-03T15:15:00+00:00,,18/19,2018,ES1,LaLiga,22,150,Real Betis,H,Atlético de Madrid,13,1-0,1-0,regularly_terminated,,True,84,0,0,0,0,0,,,1,0,90,0,,senior
+3153157,2019-02-07T20:00:00+00:00,2019-02-07,18/19,2018,CDR,Copa del Rey,Semi-Finals 1st Leg,150,Real Betis,H,Valencia CF,1049,2-2,2-2,regularly_terminated,,True,90,1,0,0,0,0,,,2,2,90,1,2982550,senior
+3135844,2019-02-14T17:55:00+00:00,2019-02-14,18/19,2018,EL,UEFA Europa League,intermediate stage 1st leg,150,Real Betis,A,Stade Rennais FC,273,3-3,3-3,regularly_terminated,,True,84,0,1,0,0,0,,,2,3,90,1,2947637,senior
+3080805,2019-02-17T19:45:00+00:00,,18/19,2018,ES1,LaLiga,24,150,Real Betis,H,Deportivo Alavés,1108,1-1,1-1,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,,senior
+3135870,2019-02-21T20:00:00+00:00,2019-02-21,18/19,2018,EL,UEFA Europa League,intermediate stage 2nd leg,150,Real Betis,H,Stade Rennais FC,273,1-3,1-3,regularly_terminated,,True,89,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': 0, 'actionId': 300}",,1,2,90,1,,senior
+3080821,2019-02-24T17:30:00+00:00,2019-02-24,18/19,2018,ES1,LaLiga,25. Matchday,150,Real Betis,A,Real Valladolid CF,366,2-0,0-2,regularly_terminated,,False,45,1,0,0,0,0,,,1,0,90,1,2844824,senior
+3153159,2019-02-28T20:00:00+00:00,2019-02-28,18/19,2018,CDR,Copa del Rey,Semi-Finals 2nd Leg,150,Real Betis,A,Valencia CF,1049,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 1, 'actionId': 306}",,0,1,90,1,,senior
+3080822,2019-03-03T15:15:00+00:00,2019-03-03,18/19,2018,ES1,LaLiga,26. Matchday,150,Real Betis,H,Getafe CF,3709,1-2,1-2,regularly_terminated,,False,45,1,0,0,0,0,"{'minute': 86, 'minuteOvertime': 0, 'actionId': 302}",,1,0,90,1,2844833,senior
+3080839,2019-03-10T11:00:00+00:00,,18/19,2018,ES1,LaLiga,27,150,Real Betis,A,Celta de Vigo,940,1-0,0-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,0,90,0,,senior
+3080846,2019-03-17T19:45:00+00:00,,18/19,2018,ES1,LaLiga,28,150,Real Betis,H,FC Barcelona,131,1-4,1-4,regularly_terminated,,True,67,0,0,0,0,0,,,0,3,90,0,,senior
+3080858,2019-03-31T12:00:00+00:00,,18/19,2018,ES1,LaLiga,29,150,Real Betis,A,Rayo Vallecano,367,1-1,1-1,regularly_terminated,,True,59,0,0,0,0,0,,,0,1,90,0,,senior
+3080869,2019-04-04T19:30:00+00:00,,18/19,2018,ES1,LaLiga,30,150,Real Betis,A,Real Sociedad,681,1-2,2-1,regularly_terminated,,False,23,0,0,0,0,0,,,0,1,90,0,,senior
+3080873,2019-04-07T18:45:00+00:00,,18/19,2018,ES1,LaLiga,31,150,Real Betis,H,Villarreal CF,1050,2-1,2-1,regularly_terminated,,False,23,0,0,0,0,0,,,0,0,90,0,,senior
+3080888,2019-04-13T18:45:00+00:00,,18/19,2018,ES1,LaLiga,32,150,Real Betis,A,Sevilla FC,368,2-3,3-2,regularly_terminated,,False,22,0,0,0,0,0,,,1,0,90,0,,senior
+3080894,2019-04-21T18:45:00+00:00,,18/19,2018,ES1,LaLiga,33,150,Real Betis,H,Valencia CF,1049,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+3081086,2019-04-24T19:30:00+00:00,,18/19,2018,ES1,LaLiga,34,150,Real Betis,A,Levante UD,3368,0-4,4-0,regularly_terminated,,False,45,0,0,0,0,0,,,0,2,90,0,,senior
+3081093,2019-04-29T19:00:00+00:00,,18/19,2018,ES1,LaLiga,35,150,Real Betis,H,RCD Espanyol Barcelona,714,1-1,1-1,regularly_terminated,,True,90,0,0,0,0,0,,,1,1,90,0,,senior
+3081109,2019-05-05T12:00:00+00:00,,18/19,2018,ES1,LaLiga,36,150,Real Betis,A,SD Eibar,1533,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+3081114,2019-05-12T16:30:00+00:00,2019-05-12,18/19,2018,ES1,LaLiga,37. Matchday,150,Real Betis,H,SD Huesca,5358,2-1,2-1,regularly_terminated,,True,90,2,0,0,0,0,"{'minute': 90, 'minuteOvertime': 9, 'actionId': 303}",,2,1,90,1,2844941,senior
+3208625,2019-08-18T19:00:00+00:00,,19/20,2019,ES1,LaLiga,1,150,Real Betis,H,Real Valladolid CF,366,1-2,1-2,regularly_terminated,,True,10,0,0,0,0,0,,,0,0,90,0,,senior
+3208640,2019-08-25T19:00:00+00:00,,19/20,2019,ES1,LaLiga,2,150,Real Betis,A,FC Barcelona,131,2-5,5-2,regularly_terminated,,False,28,0,0,0,0,0,,,1,1,90,0,,senior
+3208651,2019-08-31T19:00:00+00:00,,19/20,2019,ES1,LaLiga,3,150,Real Betis,H,CD Leganés,1244,2-1,2-1,regularly_terminated,,True,72,0,0,0,0,0,,,2,1,90,0,,senior
+3208661,2019-09-15T19:00:00+00:00,2019-09-15,19/20,2019,ES1,LaLiga,4. Matchday,150,Real Betis,H,Getafe CF,3709,1-1,1-1,regularly_terminated,,True,88,1,0,1,0,0,,,1,1,90,1,3093296,senior
+3208675,2019-09-20T19:00:00+00:00,,19/20,2019,ES1,LaLiga,5,150,Real Betis,A,CA Osasuna,331,0-0,0-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,,senior
+3208680,2019-09-24T18:00:00+00:00,2019-09-24,19/20,2019,ES1,LaLiga,6. Matchday,150,Real Betis,H,Levante UD,3368,3-1,3-1,regularly_terminated,,True,78,0,2,0,0,0,,,3,1,90,1,3093315,senior
+3208701,2019-09-27T19:00:00+00:00,,19/20,2019,ES1,LaLiga,7,150,Real Betis,A,Villarreal CF,1050,1-5,5-1,regularly_terminated,,True,80,0,0,0,0,0,"{'minute': 53, 'minuteOvertime': 0, 'actionId': 301}",,1,3,90,0,,senior
+3208704,2019-10-04T19:00:00+00:00,,19/20,2019,ES1,LaLiga,8,150,Real Betis,H,SD Eibar,1533,1-1,1-1,regularly_terminated,,True,84,0,0,0,0,0,,,1,1,90,0,,senior
+3208721,2019-10-20T12:00:00+00:00,,19/20,2019,ES1,LaLiga,9,150,Real Betis,A,Real Sociedad,681,1-3,3-1,regularly_terminated,,True,90,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': 0, 'actionId': 301}",,1,3,90,0,,senior
+3208726,2019-10-27T13:00:00+00:00,,19/20,2019,ES1,LaLiga,10,150,Real Betis,A,Granada CF,16795,0-1,1-0,regularly_terminated,,False,18,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': 0, 'actionId': 302}",,0,0,90,0,,senior
+3208745,2019-10-30T20:00:00+00:00,,19/20,2019,ES1,LaLiga,11,150,Real Betis,H,Celta de Vigo,940,2-1,2-1,regularly_terminated,,True,62,0,0,0,0,0,,,1,0,90,0,,senior
+3208766,2019-11-10T20:00:00+00:00,,19/20,2019,ES1,LaLiga,13,150,Real Betis,H,Sevilla FC,368,1-2,1-2,regularly_terminated,,False,27,0,0,0,0,0,,,0,0,90,0,,senior
+3208772,2019-11-23T15:00:00+00:00,2019-11-23,19/20,2019,ES1,LaLiga,14. Matchday,150,Real Betis,H,Valencia CF,1049,2-1,2-1,regularly_terminated,,True,90,1,0,0,0,0,,,2,1,90,1,3093394,senior
+3208788,2019-11-30T17:30:00+00:00,2019-11-30,19/20,2019,ES1,LaLiga,15. Matchday,150,Real Betis,A,RCD Mallorca,237,2-1,1-2,regularly_terminated,,True,80,1,0,1,0,0,,,2,1,90,1,3093410,senior
+3208793,2019-12-08T13:00:00+00:00,2019-12-08,19/20,2019,ES1,LaLiga,16. Matchday,150,Real Betis,H,Athletic Bilbao,621,3-2,3-2,regularly_terminated,,True,90,3,0,0,0,0,,,3,2,90,1,3093415,senior
+3208806,2019-12-15T15:00:00+00:00,,19/20,2019,ES1,LaLiga,17,150,Real Betis,A,RCD Espanyol Barcelona,714,2-2,2-2,regularly_terminated,,True,83,0,0,0,0,0,,,2,2,90,0,,senior
+3208813,2019-12-22T15:00:00+00:00,,19/20,2019,ES1,LaLiga,18,150,Real Betis,H,Atlético de Madrid,13,1-2,1-2,regularly_terminated,,True,90,0,0,0,0,0,,,1,2,90,0,,senior
+3208822,2020-01-05T15:00:00+00:00,,19/20,2019,ES1,LaLiga,19,150,Real Betis,A,Deportivo Alavés,1108,1-1,1-1,regularly_terminated,,True,73,0,0,0,0,0,,,1,1,90,0,,senior
+3294621,2020-01-11T15:00:00+00:00,2020-01-11,19/20,2019,CDR,Copa del Rey,Second Round,150,Real Betis,A,Club Portugalete,18691,3-0,0-3,regularly_terminated,,False,14,1,0,0,0,0,,,1,0,90,1,3239217,senior
+3208834,2020-01-19T13:00:00+00:00,2020-01-19,19/20,2019,ES1,LaLiga,20. Matchday,150,Real Betis,H,Real Sociedad,681,3-0,3-0,regularly_terminated,,True,82,1,0,0,0,0,,,2,0,90,1,3093456,senior
+3307687,2020-01-23T20:00:00+00:00,2020-01-23,19/20,2019,CDR,Copa del Rey,Third Round,150,Real Betis,A,Rayo Vallecano,367,4-6,6-4,penalty_shootout,pens,False,52,1,0,0,0,0,,,2,1,120,1,3256453,senior
+3208846,2020-01-26T15:00:00+00:00,,19/20,2019,ES1,LaLiga,21,150,Real Betis,A,Getafe CF,3709,0-1,1-0,regularly_terminated,,True,90,0,0,0,0,0,,,0,1,90,0,,senior
+3209794,2020-02-02T13:00:00+00:00,,19/20,2019,ES1,LaLiga,22,150,Real Betis,A,SD Eibar,1533,1-1,1-1,regularly_terminated,,True,70,0,0,0,0,0,,,1,1,90,0,,senior
+3209804,2020-02-09T20:00:00+00:00,,19/20,2019,ES1,LaLiga,23,150,Real Betis,H,FC Barcelona,131,2-3,2-3,regularly_terminated,,False,20,0,0,0,0,0,,,0,1,90,0,,senior
+3209962,2020-02-16T13:00:00+00:00,,19/20,2019,ES1,LaLiga,24,150,Real Betis,A,CD Leganés,1244,0-0,0-0,regularly_terminated,,True,73,0,0,0,0,0,,,0,0,90,0,,senior
+3209971,2020-02-21T20:00:00+00:00,2020-02-21,19/20,2019,ES1,LaLiga,25. Matchday,150,Real Betis,H,RCD Mallorca,237,3-3,3-3,regularly_terminated,,True,78,1,0,0,0,0,,,3,3,90,1,3093507,senior
+3209987,2020-02-29T15:00:00+00:00,,19/20,2019,ES1,LaLiga,26,150,Real Betis,A,Valencia CF,1049,1-2,2-1,regularly_terminated,,True,72,0,0,0,0,0,,,0,1,90,0,,senior
+3210000,2020-03-08T20:00:00+00:00,,19/20,2019,ES1,LaLiga,27,150,Real Betis,H,Real Madrid,418,2-1,2-1,regularly_terminated,,True,66,0,0,0,0,0,,,1,1,90,0,,senior
+3210024,2020-06-11T20:00:00+00:00,,19/20,2019,ES1,LaLiga,28,150,Real Betis,A,Sevilla FC,368,0-2,2-0,regularly_terminated,,False,21,0,0,0,0,0,,,0,0,90,0,,senior
+3210037,2020-06-15T20:00:00+00:00,,19/20,2019,ES1,LaLiga,29,150,Real Betis,H,Granada CF,16795,2-2,2-2,regularly_terminated,,True,61,0,0,0,0,0,,,0,1,90,0,,senior
+3210095,2020-07-01T20:00:00+00:00,,19/20,2019,ES1,LaLiga,33,150,Real Betis,H,Villarreal CF,1050,0-2,0-2,regularly_terminated,,False,12,0,0,0,0,0,,,0,0,90,0,,senior
+3210105,2020-07-04T15:00:00+00:00,,19/20,2019,ES1,LaLiga,34,150,Real Betis,A,Celta de Vigo,940,1-1,1-1,regularly_terminated,,False,33,0,0,0,0,0,,,1,0,90,0,,senior
+3210115,2020-07-08T18:30:00+00:00,2020-07-08,19/20,2019,ES1,LaLiga,35. Matchday,150,Real Betis,H,CA Osasuna,331,3-0,3-0,regularly_terminated,,True,64,0,1,0,0,0,,,2,0,90,1,3093606,senior
+3210124,2020-07-11T20:00:00+00:00,,19/20,2019,ES1,LaLiga,36,150,Real Betis,A,Atlético de Madrid,13,0-1,1-0,regularly_terminated,,False,20,0,0,0,0,0,,,0,1,90,0,,senior
+3210135,2020-07-16T19:00:00+00:00,,19/20,2019,ES1,LaLiga,37,150,Real Betis,H,Deportivo Alavés,1108,1-2,1-2,regularly_terminated,,True,72,0,0,0,0,0,"{'minute': 36, 'minuteOvertime': 0, 'actionId': 301}",,0,1,90,0,,senior
+3208638,2020-07-19T16:30:00+00:00,,19/20,2019,ES1,LaLiga,38,150,Real Betis,A,Real Valladolid CF,366,0-2,2-0,regularly_terminated,,True,71,0,0,0,0,0,,,0,2,90,0,,senior
+3431904,2020-09-13T12:00:00+00:00,,20/21,2020,ES1,LaLiga,1,150,Real Betis,A,Deportivo Alavés,1108,1-0,0-1,regularly_terminated,,True,66,0,0,0,0,0,,,0,0,90,0,,senior
+3431915,2020-09-20T16:30:00+00:00,,20/21,2020,ES1,LaLiga,2,150,Real Betis,H,Real Valladolid CF,366,2-0,2-0,regularly_terminated,,True,69,0,0,0,0,0,,,2,0,90,0,,senior
+3431927,2020-09-26T19:00:00+00:00,,20/21,2020,ES1,LaLiga,3,150,Real Betis,H,Real Madrid,418,2-3,2-3,regularly_terminated,,True,62,0,0,0,0,0,,,2,2,90,0,,senior
+3441595,2020-10-03T19:00:00+00:00,2020-10-03,20/21,2020,ES1,LaLiga,5. Matchday,150,Real Betis,A,Valencia CF,1049,2-0,0-2,regularly_terminated,,True,80,0,1,0,0,0,,,2,0,90,1,3424085,senior
+3450967,2020-10-18T19:00:00+00:00,,20/21,2020,ES1,LaLiga,6,150,Real Betis,H,Real Sociedad,681,0-3,0-3,regularly_terminated,,True,58,0,0,0,0,0,,,0,1,90,0,,senior
+3450970,2020-10-24T19:00:00+00:00,,20/21,2020,ES1,LaLiga,7,150,Real Betis,A,Atlético de Madrid,13,0-2,2-0,regularly_terminated,,False,25,0,0,0,0,0,,,0,1,90,0,,senior
+3450986,2020-11-01T13:00:00+00:00,,20/21,2020,ES1,LaLiga,8,150,Real Betis,H,Elche CF,1531,3-1,3-1,regularly_terminated,,True,65,0,0,0,0,0,,,3,1,90,0,,senior
+3450991,2020-11-07T15:15:00+00:00,,20/21,2020,ES1,LaLiga,9,150,Real Betis,A,FC Barcelona,131,2-5,5-2,regularly_terminated,,True,63,0,0,0,0,0,,,1,3,90,0,,senior
+3451001,2020-11-23T20:00:00+00:00,,20/21,2020,ES1,LaLiga,10,150,Real Betis,A,Athletic Bilbao,621,0-4,4-0,regularly_terminated,,True,71,0,0,0,0,0,,,0,4,90,0,,senior
+3451015,2020-11-30T20:00:00+00:00,,20/21,2020,ES1,LaLiga,11,150,Real Betis,H,SD Eibar,1533,0-2,0-2,regularly_terminated,,True,90,0,0,0,0,0,,,0,2,90,0,,senior
+3451027,2020-12-06T15:15:00+00:00,2020-12-06,20/21,2020,ES1,LaLiga,12. Matchday,150,Real Betis,A,CA Osasuna,331,2-0,0-2,regularly_terminated,,False,8,0,1,0,0,0,,,1,0,90,1,3424155,senior
+3451035,2020-12-13T15:15:00+00:00,,20/21,2020,ES1,LaLiga,13,150,Real Betis,H,Villarreal CF,1050,1-1,1-1,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,0,,senior
+3487498,2020-12-17T18:30:00+00:00,2020-12-17,20/21,2020,CDR,Copa del Rey,First Round,150,Real Betis,A,UCAM Murcia CF,34148,2-0,0-2,regularly_terminated,,True,73,0,0,0,0,0,,,1,0,90,1,,senior
+3451054,2020-12-23T21:00:00+00:00,,20/21,2020,ES1,LaLiga,15,150,Real Betis,H,Cádiz CF,2687,1-0,1-0,regularly_terminated,,True,75,0,0,0,0,0,,,1,0,90,0,,senior
+3451108,2021-01-23T17:30:00+00:00,2021-01-23,20/21,2020,ES1,LaLiga,20. Matchday,150,Real Betis,A,Real Sociedad,681,2-2,2-2,regularly_terminated,,False,13,1,1,0,0,0,,,2,0,90,1,3424235,senior
+3508598,2021-01-26T20:00:00+00:00,2021-01-26,20/21,2020,CDR,Copa del Rey,Round of 16,150,Real Betis,H,Real Sociedad,681,3-1,3-1,extra_time,AET,False,53,0,1,0,0,0,,,3,0,120,1,3521829,senior
+3451115,2021-02-01T20:00:00+00:00,,20/21,2020,ES1,LaLiga,21,150,Real Betis,H,CA Osasuna,331,1-0,1-0,regularly_terminated,,True,58,0,0,0,0,0,,,0,0,90,0,,senior
+3512437,2021-02-04T20:00:00+00:00,2021-02-04,20/21,2020,CDR,Copa del Rey,Quarter-Finals,150,Real Betis,H,Athletic Bilbao,621,2-5,2-5,penalty_shootout,pens,False,29,0,0,0,0,0,,,0,0,120,1,,senior
+3451162,2021-02-19T20:00:00+00:00,,20/21,2020,ES1,LaLiga,24,150,Real Betis,H,Getafe CF,3709,1-0,1-0,regularly_terminated,,False,27,0,0,0,0,0,,,1,0,90,0,,senior
+3451176,2021-02-28T15:15:00+00:00,,20/21,2020,ES1,LaLiga,25,150,Real Betis,A,Cádiz CF,2687,1-0,0-1,regularly_terminated,,False,30,0,0,0,0,0,,,1,0,90,0,,senior
+3451198,2021-03-08T20:00:00+00:00,2021-03-08,20/21,2020,ES1,LaLiga,26. Matchday,150,Real Betis,H,Deportivo Alavés,1108,3-2,3-2,regularly_terminated,,False,45,1,0,0,0,0,,,3,0,90,1,3424290,senior
+3451213,2021-03-14T20:00:00+00:00,,20/21,2020,ES1,LaLiga,27,150,Real Betis,A,Sevilla FC,368,0-1,1-0,regularly_terminated,,False,26,0,0,0,0,0,"{'minute': 85, 'minuteOvertime': None, 'actionId': 302}",,0,0,90,0,,senior
+3451378,2021-03-19T20:00:00+00:00,,20/21,2020,ES1,LaLiga,28,150,Real Betis,H,Levante UD,3368,2-0,2-0,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+3451386,2021-04-04T14:15:00+00:00,,20/21,2020,ES1,LaLiga,29,150,Real Betis,A,Elche CF,1531,1-1,1-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+3451398,2021-04-11T19:00:00+00:00,,20/21,2020,ES1,LaLiga,30,150,Real Betis,H,Atlético de Madrid,13,1-1,1-1,regularly_terminated,,True,63,0,0,0,0,0,,,1,1,90,0,,senior
+3451431,2021-04-18T16:30:00+00:00,2021-04-18,20/21,2020,ES1,LaLiga,33. Matchday,150,Real Betis,H,Valencia CF,1049,2-2,2-2,regularly_terminated,,True,64,0,2,0,0,0,,,2,2,90,1,3424362,senior
+3451418,2021-04-24T19:00:00+00:00,,20/21,2020,ES1,LaLiga,32,150,Real Betis,A,Real Madrid,418,0-0,0-0,regularly_terminated,,True,59,0,0,0,0,0,,,0,0,90,0,,senior
+3451439,2021-05-02T12:00:00+00:00,,20/21,2020,ES1,LaLiga,34,150,Real Betis,A,Real Valladolid CF,366,1-1,1-1,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+3451448,2021-05-10T19:00:00+00:00,,20/21,2020,ES1,LaLiga,35,150,Real Betis,H,Granada CF,16795,2-1,2-1,regularly_terminated,,True,72,0,0,0,0,0,"{'minute': 64, 'minuteOvertime': None, 'actionId': 300}",,1,1,90,0,,senior
+3451469,2021-05-16T16:30:00+00:00,,20/21,2020,ES1,LaLiga,37,150,Real Betis,H,SD Huesca,5358,1-0,1-0,regularly_terminated,,True,59,0,0,0,0,0,,,1,0,90,0,,senior
+3605041,2021-08-14T17:30:00+00:00,,21/22,2021,ES1,LaLiga,1,150,Real Betis,A,RCD Mallorca,237,1-1,1-1,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+3605051,2021-08-20T19:00:00+00:00,,21/22,2021,ES1,LaLiga,2,150,Real Betis,H,Cádiz CF,2687,1-1,1-1,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,,senior
+3605060,2021-08-28T20:00:00+00:00,,21/22,2021,ES1,LaLiga,3,150,Real Betis,H,Real Madrid,418,0-1,0-1,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+3605197,2021-09-13T20:00:00+00:00,,21/22,2021,ES1,LaLiga,4,150,Real Betis,A,Granada CF,16795,2-1,1-2,regularly_terminated,,False,17,0,0,0,0,0,,,1,0,90,0,,senior
+3651577,2021-09-16T16:45:00+00:00,2021-09-16,21/22,2021,EL,UEFA Europa League,Group G,150,Real Betis,H,Celtic FC,371,4-3,4-3,regularly_terminated,,True,54,0,0,0,0,0,,,4,2,90,1,,senior
+3605220,2021-09-23T17:30:00+00:00,,21/22,2021,ES1,LaLiga,6,150,Real Betis,A,CA Osasuna,331,3-1,1-3,regularly_terminated,,False,3,0,0,0,0,0,,,1,0,90,0,,senior
+3651694,2021-09-30T19:00:00+00:00,2021-09-30,21/22,2021,EL,UEFA Europa League,Group G,150,Real Betis,A,Ferencvárosi TC,279,3-1,1-3,regularly_terminated,,True,57,0,0,0,0,0,,,1,1,90,1,,senior
+3605304,2021-10-18T17:00:00+00:00,2021-10-18,21/22,2021,ES1,LaLiga,9. Matchday,150,Real Betis,A,Deportivo Alavés,1108,1-0,0-1,regularly_terminated,,False,26,0,1,0,0,0,,,1,0,90,1,3629174,senior
+3651946,2021-10-21T16:45:00+00:00,2021-10-21,21/22,2021,EL,UEFA Europa League,Group G,150,Real Betis,H,Bayer 04 Leverkusen,15,1-1,1-1,regularly_terminated,,True,45,0,0,0,0,0,,,0,0,90,1,,senior
+3607522,2021-10-27T18:00:00+00:00,,21/22,2021,ES1,LaLiga,11,150,Real Betis,H,Valencia CF,1049,4-1,4-1,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,0,,senior
+3660449,2021-11-04T20:00:00+00:00,2021-11-04,21/22,2021,EL,UEFA Europa League,Group G,150,Real Betis,A,Bayer 04 Leverkusen,15,0-4,4-0,regularly_terminated,,True,79,0,0,0,0,0,,,0,2,90,1,,senior
+3607543,2021-11-07T20:00:00+00:00,,21/22,2021,ES1,LaLiga,13,150,Real Betis,H,Sevilla FC,368,0-2,0-2,regularly_terminated,,False,1,0,0,0,0,0,,,0,0,90,0,,senior
+3683208,2021-11-25T17:45:00+00:00,2021-11-25,21/22,2021,EL,UEFA Europa League,Group G,150,Real Betis,H,Ferencvárosi TC,279,2-0,2-0,regularly_terminated,,True,72,0,0,0,0,0,,,2,0,90,1,,senior
+3700894,2021-12-01T20:00:00+00:00,2021-12-01,21/22,2021,CDR,Copa del Rey,First Round,150,Real Betis,A,CF Independiente Alicante,69359,4-0,0-4,regularly_terminated,,True,83,1,2,0,0,0,,,4,0,90,1,3770962,senior
+3683263,2021-12-09T20:00:00+00:00,2021-12-09,21/22,2021,EL,UEFA Europa League,Group G,150,Real Betis,A,Celtic FC,371,2-3,3-2,regularly_terminated,,True,90,0,0,0,0,0,,,2,3,90,1,,senior
+3707327,2021-12-16T18:00:00+00:00,2021-12-16,21/22,2021,CDR,Copa del Rey,Second Round,150,Real Betis,A,CF Talavera de la Reina,47421,4-2,2-4,extra_time,AET,True,68,1,0,1,0,0,,,2,1,120,1,3776749,senior
+3607599,2021-12-19T15:15:00+00:00,,21/22,2021,ES1,LaLiga,18,150,Real Betis,A,Athletic Bilbao,621,2-3,3-2,regularly_terminated,,False,7,0,0,0,0,0,,,0,1,90,0,,senior
+3735938,2022-02-03T19:00:00+00:00,2022-02-03,21/22,2021,CDR,Copa del Rey,Quarter-Finals,150,Real Betis,A,Real Sociedad,681,4-0,0-4,regularly_terminated,,False,2,0,0,0,0,0,,,0,0,90,1,,senior
+3714016,2022-02-17T17:45:00+00:00,2022-02-17,21/22,2021,EL,UEFA Europa League,intermediate stage 1st leg,150,Real Betis,A,Zenit St. Petersburg,964,3-2,2-3,regularly_terminated,,True,58,0,1,0,0,0,,,3,2,90,1,3780886,senior
+3610361,2022-02-20T17:30:00+00:00,,21/22,2021,ES1,LaLiga,25,150,Real Betis,H,RCD Mallorca,237,2-1,2-1,regularly_terminated,,False,6,0,0,0,0,0,,,0,0,90,0,,senior
+3714024,2022-02-24T20:00:00+00:00,2022-02-24,21/22,2021,EL,UEFA Europa League,intermediate stage 2nd leg,150,Real Betis,H,Zenit St. Petersburg,964,0-0,0-0,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,1,,senior
+3610377,2022-02-27T15:15:00+00:00,,21/22,2021,ES1,LaLiga,26,150,Real Betis,A,Sevilla FC,368,1-2,2-1,regularly_terminated,,False,45,0,0,0,0,0,,,1,0,90,0,,senior
+3748332,2022-03-03T20:00:00+00:00,2022-03-03,21/22,2021,CDR,Copa del Rey,Semi-Finals 2nd Leg,150,Real Betis,H,Rayo Vallecano,367,1-1,1-1,regularly_terminated,,False,8,0,0,0,0,0,,,1,0,90,1,,senior
+3610402,2022-03-06T20:00:00+00:00,,21/22,2021,ES1,LaLiga,27,150,Real Betis,H,Atlético de Madrid,13,1-3,1-3,regularly_terminated,,True,66,0,0,0,0,0,,,1,2,90,0,,senior
+3757964,2022-03-09T17:45:00+00:00,2022-03-09,21/22,2021,EL,UEFA Europa League,Last 16 1st Leg,150,Real Betis,H,Eintracht Frankfurt,24,1-2,1-2,regularly_terminated,,False,29,0,0,0,0,0,,,0,0,90,1,,senior
+3757972,2022-03-17T20:00:00+00:00,2022-03-17,21/22,2021,EL,UEFA Europa League,Last 16 2nd Leg,150,Real Betis,A,Eintracht Frankfurt,24,1-1,1-1,extra_time,AET,True,66,0,0,0,0,0,,,0,0,120,1,,senior
+3610560,2022-03-20T15:15:00+00:00,,21/22,2021,ES1,LaLiga,29,150,Real Betis,A,Celta de Vigo,940,0-0,0-0,regularly_terminated,,False,14,0,0,0,0,0,,,0,0,90,0,,senior
+3610571,2022-04-03T14:15:00+00:00,,21/22,2021,ES1,LaLiga,30,150,Real Betis,H,CA Osasuna,331,4-1,4-1,regularly_terminated,,True,80,0,0,0,0,0,,,2,1,90,0,,senior
+3611440,2022-04-09T12:00:00+00:00,,21/22,2021,ES1,LaLiga,31,150,Real Betis,A,Cádiz CF,2687,2-1,1-2,regularly_terminated,,False,22,0,0,0,0,0,,,2,0,90,0,,senior
+3611455,2022-04-15T19:00:00+00:00,,21/22,2021,ES1,LaLiga,32,150,Real Betis,A,Real Sociedad,681,0-0,0-0,regularly_terminated,,False,22,0,0,0,0,0,,,0,0,90,0,,senior
+3611460,2022-04-19T19:00:00+00:00,,21/22,2021,ES1,LaLiga,33,150,Real Betis,H,Elche CF,1531,0-1,0-1,regularly_terminated,,False,33,0,0,0,0,0,,,0,1,90,0,,senior
+3801696,2022-04-23T20:00:00+00:00,2022-04-23,21/22,2021,CDR,Copa del Rey,Final,150,Real Betis,H,Valencia CF,1049,6-5,6-5,penalty_shootout,pens,False,34,0,0,0,0,0,,,0,0,120,1,,senior
+3611472,2022-05-02T19:00:00+00:00,,21/22,2021,ES1,LaLiga,34,150,Real Betis,A,Getafe CF,3709,0-0,0-0,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+3611496,2022-05-10T17:00:00+00:00,,21/22,2021,ES1,LaLiga,36,150,Real Betis,A,Valencia CF,1049,3-0,0-3,regularly_terminated,,False,18,0,0,0,0,0,,,2,0,90,0,,senior
+3611501,2022-05-15T17:30:00+00:00,,21/22,2021,ES1,LaLiga,37,150,Real Betis,H,Granada CF,16795,2-0,2-0,regularly_terminated,,False,18,0,0,0,0,0,,,1,0,90,0,,senior
+3611513,2022-05-20T19:00:00+00:00,,21/22,2021,ES1,LaLiga,38,150,Real Betis,A,Real Madrid,418,0-0,0-0,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,0,,senior
+3885855,2022-09-03T14:15:00+00:00,,22/23,2022,ES1,LaLiga,4,150,Real Betis,A,Real Madrid,418,1-2,2-1,regularly_terminated,,False,19,0,0,0,0,0,,,0,0,90,0,,senior
+3912569,2022-09-08T16:45:00+00:00,2022-09-08,22/23,2022,EL,UEFA Europa League,Group C,150,Real Betis,A,HJK Helsinki,1008,2-0,0-2,regularly_terminated,,True,60,0,0,0,0,0,,,1,0,90,1,,senior
+3912566,2022-09-15T19:00:00+00:00,2022-09-15,22/23,2022,EL,UEFA Europa League,Group C,150,Real Betis,H,Ludogorets Razgrad,31614,3-2,3-2,regularly_terminated,,True,72,1,0,0,0,0,,,3,1,90,1,4010535,senior
+3886290,2022-10-02T14:15:00+00:00,,22/23,2022,ES1,LaLiga,7,150,Real Betis,A,Celta de Vigo,940,0-1,1-0,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+3912560,2022-10-06T19:00:00+00:00,2022-10-06,22/23,2022,EL,UEFA Europa League,Group C,150,Real Betis,A,AS Roma,12,2-1,1-2,regularly_terminated,,True,60,0,0,0,0,0,,,1,1,90,1,,senior
+3912565,2022-10-13T16:45:00+00:00,2022-10-13,22/23,2022,EL,UEFA Europa League,Group C,150,Real Betis,H,AS Roma,12,1-1,1-1,regularly_terminated,,True,69,0,0,0,0,0,"{'minute': 31, 'minuteOvertime': 0, 'actionId': 302}",,1,1,90,1,,senior
+3886328,2022-10-16T19:00:00+00:00,2022-10-16,22/23,2022,ES1,LaLiga,9. Matchday,150,Real Betis,H,UD Almería,3302,3-1,3-1,regularly_terminated,,False,27,0,1,0,0,0,,,2,0,90,1,3918027,senior
+3886335,2022-10-19T17:00:00+00:00,,22/23,2022,ES1,LaLiga,10,150,Real Betis,A,Cádiz CF,2687,0-0,0-0,regularly_terminated,,True,68,0,0,0,0,0,,,0,0,90,0,,senior
+3886364,2022-10-23T14:15:00+00:00,,22/23,2022,ES1,LaLiga,11,150,Real Betis,H,Atlético de Madrid,13,1-2,1-2,regularly_terminated,,False,25,0,0,0,0,0,,,1,1,90,0,,senior
+3912563,2022-10-27T16:45:00+00:00,2022-10-27,22/23,2022,EL,UEFA Europa League,Group C,150,Real Betis,A,Ludogorets Razgrad,31614,1-0,0-1,regularly_terminated,,True,28,0,0,0,0,0,,,0,0,90,1,,senior
+3886468,2022-12-29T18:15:00+00:00,,22/23,2022,ES1,LaLiga,15,150,Real Betis,H,Athletic Bilbao,621,0-0,0-0,regularly_terminated,,False,5,0,0,0,0,0,"{'minute': 86, 'minuteOvertime': 0, 'actionId': 316}",,0,0,90,0,,senior
+3989532,2023-01-05T15:00:00+00:00,2023-01-05,22/23,2022,CDR,Copa del Rey,Third Round,150,Real Betis,A,CD Ibiza Islas Pitiusas,67751,4-1,1-4,regularly_terminated,,True,60,0,0,0,0,0,,,2,1,90,1,,senior
+3886505,2023-01-21T15:15:00+00:00,,22/23,2022,ES1,LaLiga,18,150,Real Betis,A,RCD Espanyol Barcelona,714,0-1,1-0,regularly_terminated,,False,16,0,0,0,0,0,,,0,0,90,0,,senior
+3886523,2023-02-04T20:00:00+00:00,,22/23,2022,ES1,LaLiga,20,150,Real Betis,H,Celta de Vigo,940,3-4,3-4,regularly_terminated,,False,28,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 6, 'actionId': 302}",,1,1,90,0,,senior
+3886550,2023-02-18T15:15:00+00:00,,22/23,2022,ES1,LaLiga,22,150,Real Betis,H,Real Valladolid CF,366,2-1,2-1,regularly_terminated,,False,9,0,0,0,0,0,,,0,0,90,0,,senior
+3886565,2023-02-24T20:00:00+00:00,,22/23,2022,ES1,LaLiga,23,150,Real Betis,A,Elche CF,1531,3-2,2-3,regularly_terminated,,False,45,0,0,0,0,0,,,3,0,90,0,,senior
+3886571,2023-03-05T20:00:00+00:00,,22/23,2022,ES1,LaLiga,24,150,Real Betis,H,Real Madrid,418,0-0,0-0,regularly_terminated,,False,3,0,0,0,0,0,,,0,0,90,0,,senior
+4031388,2023-03-09T20:00:00+00:00,2023-03-09,22/23,2022,EL,UEFA Europa League,Last 16 1st Leg,150,Real Betis,A,Manchester United,985,1-4,4-1,regularly_terminated,,True,59,0,0,0,0,0,,,1,3,90,1,,senior
+4031396,2023-03-16T17:45:00+00:00,2023-03-16,22/23,2022,EL,UEFA Europa League,Last 16 2nd Leg,150,Real Betis,H,Manchester United,985,0-1,0-1,regularly_terminated,,True,59,0,0,0,0,0,,,0,1,90,1,,senior
+3886592,2023-03-19T13:00:00+00:00,,22/23,2022,ES1,LaLiga,26,150,Real Betis,H,RCD Mallorca,237,1-0,1-0,regularly_terminated,,False,7,0,0,0,0,0,,,0,0,90,0,,senior
+3886601,2023-04-02T19:00:00+00:00,,22/23,2022,ES1,LaLiga,27,150,Real Betis,A,Atlético de Madrid,13,0-1,1-0,regularly_terminated,,False,28,0,0,0,0,0,,,0,1,90,0,,senior
+3886611,2023-04-09T14:15:00+00:00,,22/23,2022,ES1,LaLiga,28,150,Real Betis,H,Cádiz CF,2687,0-2,0-2,regularly_terminated,,False,25,0,0,0,0,0,,,0,0,90,0,,senior
+3886621,2023-04-15T16:30:00+00:00,,22/23,2022,ES1,LaLiga,29,150,Real Betis,H,RCD Espanyol Barcelona,714,3-1,3-1,regularly_terminated,,False,9,0,0,0,0,0,,,0,0,90,0,,senior
+3886634,2023-04-22T12:00:00+00:00,,22/23,2022,ES1,LaLiga,30,150,Real Betis,A,CA Osasuna,331,2-3,3-2,regularly_terminated,,False,25,0,0,0,0,0,,,1,0,90,0,,senior
+3886650,2023-04-29T19:00:00+00:00,,22/23,2022,ES1,LaLiga,32,150,Real Betis,A,FC Barcelona,131,0-4,4-0,regularly_terminated,,False,17,0,0,0,0,0,,,0,0,90,0,,senior
+3886670,2023-05-15T19:00:00+00:00,2023-05-15,22/23,2022,ES1,LaLiga,34. Matchday,150,Real Betis,H,Rayo Vallecano,367,3-1,3-1,regularly_terminated,,False,1,0,1,0,0,0,,,1,0,90,1,3918269,senior
+3886686,2023-05-21T19:00:00+00:00,,22/23,2022,ES1,LaLiga,35,150,Real Betis,A,Sevilla FC,368,0-0,0-0,regularly_terminated,,False,10,0,0,0,0,0,,,0,0,90,0,,senior
+3886690,2023-05-24T20:00:00+00:00,,22/23,2022,ES1,LaLiga,36,150,Real Betis,H,Getafe CF,3709,0-1,0-1,regularly_terminated,,False,18,0,0,0,0,0,,,0,0,90,0,,senior
+3886707,2023-05-28T12:00:00+00:00,,22/23,2022,ES1,LaLiga,37,150,Real Betis,A,Girona FC,12321,2-1,1-2,regularly_terminated,,False,8,0,0,0,0,0,,,0,0,90,0,,senior
+3844549,2023-06-04T19:00:00+00:00,,22/23,2022,ES1,LaLiga,38,150,Real Betis,H,Valencia CF,1049,1-1,1-1,regularly_terminated,,True,60,0,0,0,0,0,,,1,0,90,0,,senior

@@ -1,0 +1,25 @@
+date_local,club,comp,opponent,scorer,tm_minute,score_before_club_opp,tm_goal_type,tm_assist_type,tm_penalty,second_source,flag
+2007-12-02,Ajax,NL1,NAC Breda,Klaas-Jan Huntelaar,90,0-3,,,0,afc-ajax.info: 90' Huntelaar 도움 표기 없음(이 페이지는 이 경기 도움을 하나도 적지 않음) — TM 도움 유형 빈칸,TM 도움 유형 빈칸
+2008-10-18,Ajax,NL1,FC Groningen,Oleguer,36,0-0,Header,Cross,0,"afc-ajax.info: 37' Oleguer 헤더, assist Jan Vertonghen, from corner (indirect) (TM 36분)",
+2009-04-19,Ajax,NL1,PSV Eindhoven,Luis Suárez,44,0-3,Right-footed shot,Pass,0,"afc-ajax.info: 44' Suárez, assist Jan Vertonghen (베르통언 36분 Anita 대신 투입)",
+2009-10-25,Ajax,NL1,AZ Alkmaar,Urby Emanuelson,57,0-1,Long distance kick,Free kick,0,"afc-ajax.info: 57' Emanuelson, assist Jan Vertonghen",
+2009-12-11,Ajax,NL1,NEC Nijmegen,Luis Suárez,45+2,0-0,Right-footed shot,Pass,0,"afc-ajax.info: 45+2' Suárez, assist Jan Vertonghen",
+2009-12-23,Ajax,NLP,WHC Wezep,Luis Suárez,27,3-0,Solo run,Pass,0,"afc-ajax.info: 27' Suárez ""after solo"" 도움 표기 없음 — TM만 베르통언 도움(TM 골 유형도 Solo run)",
+2010-02-28,Ajax,NL1,FC Utrecht,Luis Suárez,43,0-0,Deflected shot on goal,Shot on goal,0,"afc-ajax.info: 43' Suárez, assist Jan Vertonghen, ""from free kick (indirect)"" — TM 유형은 Shot on goal(골 유형 Deflected shot on goal)",TM 'Shot on goal' — 제외 유형(단 afc-ajax.info는 간접 프리킥 도움으로 적음); 골이 굴절 슛(TM)
+2010-03-14,Ajax,NL1,PSV Eindhoven,Balázs Dzsudzsák,82,3-0,Penalty,Handball (opponent),1,none,상대 골 passive(핸드볼 PK 허용 등) — 도움 아님
+2010-04-11,Ajax,NL1,VVV-Venlo,Marko Pantelić,80,6-0,Right-footed shot,Pass,0,"afc-ajax.info: 80' Pantelić, assist Jan Vertonghen",
+2011-09-21,Ajax,NLP,VV Noordwijk,Lesly de Sa,61,2-0,Right-footed shot,Pass,0,afc-ajax.info: 62' Lesly de Sa 도움 표기 없음(TM 61분 베르통언 도움),
+2011-10-15,Ajax,NL1,AZ Alkmaar,Theo Janssen,82,1-2,Long distance kick,Pass,0,"afc-ajax.info: 82' Theo Janssen, assist Jan Vertonghen",
+2012-04-15,Ajax,NL1,De Graafschap Doetinchem,Derk Boerrigter,44,2-0,Left-footed shot,Pass,0,"afc-ajax.info: 44' Boerrigter, assist Jan Vertonghen",
+2012-10-20,Tottenham,GB1,Chelsea FC,William Gallas,47,0-1,Header,Cross,0,ESPN keyEvent 참가자 2번째 베르통언,
+2013-03-30,Tottenham,GB1,Swansea City,Gareth Bale,21,1-0,Left-footed shot,Pass,0,ESPN keyEvent 참가자 2번째 베르통언 + 해설 Assisted by,
+2013-04-07,Tottenham,GB1,Everton FC,Emmanuel Adebayor,1,0-0,Right-footed shot,Cross,0,ESPN keyEvent 참가자 2번째 베르통언 + 해설 Assisted by,
+2013-04-11,Tottenham,EL,FC Basel 1893,Clint Dempsey,23,0-0,Left-footed shot,Pass,0,"thfcdb.com 도움 표기 없음, 웹 검색 기사에서 베르통언 패스 확인 못 함 — TM 단일",
+2017-09-13,Tottenham,CL,Borussia Dortmund,Harry Kane,15,1-1,Left-footed shot,Pass,0,ESPN keyEvent 참가자 2번째 베르통언 + 해설 Assisted by,
+2019-02-13,Tottenham,CL,Borussia Dortmund,Heung-min Son,47,0-0,Right-footed shot,Cross,0,ESPN keyEvent 참가자 2번째 베르통언 + 해설 Assisted by,
+2019-12-07,Tottenham,GB1,Burnley FC,Heung-min Son,32,2-0,Solo run,Pass,0,ESPN keyEvent 참가자 2번째 베르통언 + 해설 Assisted by,
+2021-09-25,Benfica,PO1,Vitória Guimarães SC,Roman Yaremchuk,30,0-0,Right-footed shot,Pass,0,ESPN keyEvent 참가자 2번째 베르통언 + 해설 Assisted by,
+2022-04-17,Benfica,PO1,Sporting CP,Darwin Núñez,14,0-0,Right-footed shot,Pass,0,ESPN keyEvent 참가자 2번째 베르통언 + 해설 Assisted by,
+2023-07-28,Anderlecht,BE1,Union Saint-Gilloise,Cameron Puertas,90+8,0-1,Penalty,Handball (opponent),1,none,상대 골 passive(핸드볼 PK 허용 등) — 도움 아님
+2023-11-26,Anderlecht,BE1,RWDM Brussels,Luis Vázquez,90+1,1-1,Header,Cross,0,"Sporza 경기 제목 ""aangever Jan Vertonghen en Luis Vazquez bevrijden Anderlecht""·anderlecht-online ""Vertonghen 크로스→Vázquez 헤더""(검색 요약), RSCA 공식 보고 92분 표기",
+2024-03-09,Anderlecht,BE1,RWDM Brussels,Kasper Dolberg,31,2-0,Penalty,Penalty: Fouled player,1,TM 유형 Penalty: Fouled player(PK 유도) — Dolberg PK 31분. 제외 유형,PK 유도 도움 — 제외 유형

@@ -1,0 +1,9 @@
+date_local,comp,opponent,scorer,tm_minute,tm_assist_type,second_source,result,note
+1992-03-01,IT1,Ascoli Calcio,Padovano,61,pass,none found,unconfirmed,
+1994-02-19,FR1,LOSC Lille,Wohlfarth,1,pass,StatMuse 88448 (scorer/minute only),scorer+minute agree; assist not in source,
+1994-10-11,FR1,SC Bastia,Wohlfarth,80,pass,StatMuse 88826 (scorer/minute only),scorer agree; assist not in source,
+1995-01-21,FR1,FC Girondins Bordeaux,Ziadi,80,(none given),StatMuse 88831,scorer+minute agree; assist not in source,TM gives no assist type
+1995-05-31,FR1,Stade Rennais FC,Świerczewski,36,(none given),StatMuse 89018,scorer+minute agree; assist not in source,TM gives no assist type
+1999-04-15,FR1,AS Nancy-Lorraine,Maurice,80,header (from Blanc free kick),StatMuse 90474,scorer+minute agree; assist not in source,
+1999-11-21,IT1,US Lecce,Jugović,38,pass,inter.it match_center 2640,not mentioned,"text: '38' Jugovic lasciato solo al centro dell'area fulmina Chimenti con un rasoterra sul palo sinistro: 3 - 0' (no assister named); Blanc started"
+2002-01-19,GB1,Blackburn Rovers,van Nistelrooy (PK),45,Penalty: Fouled player,TM only,PK won by Blanc,assist type = penalty won (rule: excluded type)

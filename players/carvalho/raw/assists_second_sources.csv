@@ -1,0 +1,15 @@
+date_local,club,comp,opponent,scorer,tm_minute,tm_assist_type,second_source,source_url,flag
+2006-02-05,Chelsea,GB1,Liverpool,William Gallas,35,Header,"검색 결과 요약(dawn.com 기사 등): ""Carvalho nodded down Frank Lampard's corner and Gallas seized on the loose ball""; ESPN keyEvent 도움 없음",https://www.dawn.com/news/amp/177551,헤더 떨어뜨림(코너에서). 제외 유형 아님
+2006-12-05,Chelsea,CL,Levski Sofia,Shaun Wright-Phillips,83,Pass,"ESPN 해설 ""Assisted by Ricardo Carvalho""",ESPN summary 66320 매핑 sum,A
+2007-03-17,Chelsea,GB1,Sheffield United,Andriy Shevchenko,4,Cross,"Irish Times ""Chelsea keep in touch""/thechels.info: 카르발류가 공을 빼앗아 롱패스(crossfield/20야드 패스)로 셰브첸코에 연결. ESPN 도움 없음",https://www.irishtimes.com/sport/soccer/chelsea-keep-in-touch-1.1299698 ; https://thechels.info/wiki/Chelsea_3-0_Sheffield_United_(2006-07_FA_Premier_League),TM 유형 Cross vs 기사 패스. 도움 자체는 2출처 근거
+2008-03-05,Chelsea,CL,Olympiacos,Salomon Kalou,48,Pass,Sky Sports(검색 요약): 램파드 코너 → 드로그바·카르발류가 공에 닿지 못한 뒤 칼루가 밀어 넣음 — 카르발류 패스 도움과 모순. ESPN 도움 없음,https://www.skysports.com/football/chelsea-vs-olympiakos-fc/98254,쟁점: 두 번째 출처가 도움을 부정(접촉 없음). uefa.com 보고서 미확인
+2008-10-29,Chelsea,GB1,Hull City,Florent Malouda,75,(유형 공란),"ESPN 해설 ""Assisted by Ricardo Carvalho with a cross""",ESPN,A (TM 유형 공란)
+2009-10-31,Chelsea,GB1,Bolton Wanderers,Branislav Ivanović,83,Cross,"검색 요약(thechels.info·Sky): 카르발류 크로스가 이바노비치 압박 속 Zat Knight 맞고 들어감 — 처음엔 나이트 자책골, 뒤에 Dubious Goals Committee가 이바노비치 골로 정정. ESPN summary id 678082는 다른 경기(파더보른-킬) 내용 — ESPN 사용 불가",https://www.thechels.info/wiki/Bolton_Wanderers_0-4_Chelsea_(2009-10_FA_Premier_League),쟁점: 굴절/상대 자책골 유도 성격(공식 기록은 이바노비치 골)
+2012-01-28,Real Madrid,ES1,Real Zaragoza,Kaká,31,Pass,"ESPN keyEvent 2번째 참가자·해설 ""Assisted by Ricardo Carvalho""",ESPN,A
+2013-01-06,Real Madrid,ES1,Real Sociedad,Sami Khedira,35,Shot on goal,"ESPN keyEvent·해설 ""Assisted by Ricardo Carvalho""",ESPN,TM 유형 Shot on goal(슈팅 리바운드) — 제외 유형 표시
+2013-12-20,Monaco,FR1,Valenciennes,James Rodríguez,84,Header,ESPN keyEvent·해설 도움,ESPN,A
+2014-10-18,Monaco,FR1,Evian TG,Yannick Carrasco,71,Pass,ESPN keyEvent·해설 도움,ESPN,A
+2015-01-04,Monaco,FRC,Nîmes,Bernardo Silva,33,Pass,ESPN keyEvent 도움자 없음. gazetaesportiva 기사: 실바가 오른쪽에서 공을 받아 낮은 슛(패스한 선수 언급 없음),https://www.gazetaesportiva.com/?p=861392,B (TM 단일)
+2017-11-04,Shanghai SIPG,CSL,Jiangsu Suning,Lü Wenjun,8,Pass,"ESPN keyEvent ""Ricardo Carvalho (Shanghai SIPG) Assists Shot at 8'""",ESPN summary 474567,A
+2013-10-27,Monaco,FR1,Lyon,Mounir Obbadi,28,(TM 도움 없음),"ESPN keyEvent·해설 ""Assisted by Ricardo Carvalho following a set piece situation"". TM 이 골의 도움자 없음",ESPN,추가 후보(ESPN 단일). 세트피스
+2014-03-29,Monaco,FR1,Evian TG,(상대) Cédric Mongongu PK,84,Handball (opponent),TM에서 카르발류는 상대 PK 골의 passive(핸드볼 반칙) — 도움 아님,TM,도움 아님(상대 골)

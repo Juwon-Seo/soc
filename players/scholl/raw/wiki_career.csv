@@ -1,0 +1,46 @@
+"# en.wikipedia (https://en.wikipedia.org/wiki/Mehmet_Scholl) career statistics (wikitable 1), rowspan-expanded, footnote markers stripped. Columns: league apps,goals | National Cup (DFB-Pokal) apps,goals | League Cup (DFB-Ligapokal) apps,goals | Europe apps,goals | total apps,goals (no assists). en infobox also lists ""1989-1991 Karlsruher SC (A) 28 (7)"" (amateur team, league only). Fetch 2026-11-18."
+source,club,season,division,lg_apps,lg_goals,cup_apps,cup_goals,lcup_apps,lcup_goals,eur_apps,eur_goals,tot_apps,tot_goals
+en.wikipedia,Karlsruher SC,1989–90,Bundesliga,3,1,0,0,–,–,–,–,3,1
+en.wikipedia,Karlsruher SC,1990–91,Bundesliga,27,6,1,0,–,–,–,–,28,6
+en.wikipedia,Karlsruher SC,1991–92,Bundesliga,28,4,2,1,–,–,–,–,30,5
+en.wikipedia,Karlsruher SC,Total,,58,11,3,1,0,0,0,0,61,12
+en.wikipedia,Bayern Munich,1992–93,Bundesliga,31,7,2,0,–,–,–,–,33,7
+en.wikipedia,Bayern Munich,1993–94,Bundesliga,27,11,2,1,–,–,4,1,33,13
+en.wikipedia,Bayern Munich,1994–95,Bundesliga,31,9,1,0,1,0,10,3,43,12
+en.wikipedia,Bayern Munich,1995–96,Bundesliga,30,10,2,0,–,–,11,5,43,15
+en.wikipedia,Bayern Munich,1996–97,Bundesliga,23,5,3,1,–,–,2,0,28,6
+en.wikipedia,Bayern Munich,1997–98,Bundesliga,32,9,6,2,2,0,8,0,48,11
+en.wikipedia,Bayern Munich,1998–99,Bundesliga,13,4,2,0,0,0,3,0,18,4
+en.wikipedia,Bayern Munich,1999–2000,Bundesliga,25,6,3,1,2,0,12,3,42,10
+en.wikipedia,Bayern Munich,2000–01,Bundesliga,29,9,1,1,2,1,16,5,48,16
+en.wikipedia,Bayern Munich,2001–02,Bundesliga,18,6,3,1,0,0,2,0,23,7
+en.wikipedia,Bayern Munich,2002–03,Bundesliga,18,4,4,0,1,0,4,0,27,4
+en.wikipedia,Bayern Munich,2003–04,Bundesliga,5,0,2,1,1,0,1,0,9,1
+en.wikipedia,Bayern Munich,2004–05,Bundesliga,20,3,2,1,0,0,5,1,27,5
+en.wikipedia,Bayern Munich,2005–06,Bundesliga,18,3,3,2,0,0,6,0,27,5
+en.wikipedia,Bayern Munich,2006–07,Bundesliga,14,1,1,0,1,0,4,0,20,1
+en.wikipedia,Bayern Munich,Total,,334,87,37,11,10,1,88,18,469,117
+en.wikipedia,Career total,,,392,98,40,12,10,1,88,18,530,129
+"# de.wikipedia (https://de.wikipedia.org/wiki/Mehmet_Scholl) Karrierestatistik (wikitable 0), rowspan-expanded. Columns: Verein, Liga, Saison, Liga Spiele/Tore, DFB-Pokal Spiele/Tore, Europapokal Spiele/Tore, andere Spiele/Tore, gesamt Spiele/Tore (no assists). Raw quirk: 1992/93 gesamt 38 while 31+2 = 33. Fetch 2026-11-18."
+source,club,division,season,lg_apps,lg_goals,cup_apps,cup_goals,eur_apps,eur_goals,oth_apps,oth_goals,tot_apps,tot_goals
+de.wikipedia,Karlsruher SC,Bundesliga,1989/90,3,1,–,–,–,–,–,–,3,1
+de.wikipedia,Karlsruher SC,Bundesliga,1990/91,27,6,1,0,–,–,–,–,28,6
+de.wikipedia,Karlsruher SC,Bundesliga,1991/92,28,4,2,1,–,–,–,–,30,5
+de.wikipedia,gesamt,,,58,11,3,1,–,–,–,–,61,12
+de.wikipedia,FC Bayern München,Bundesliga,1992/93,31,7,2,0,–,–,–,–,38,7
+de.wikipedia,FC Bayern München,Bundesliga,1993/94,27,11,2,1,4,1,–,–,33,13
+de.wikipedia,FC Bayern München,Bundesliga,1994/95,31,9,1,0,10,3,1,0,43,12
+de.wikipedia,FC Bayern München,Bundesliga,1995/96,30,10,2,0,11,5,–,–,43,15
+de.wikipedia,FC Bayern München,Bundesliga,1996/97,23,5,3,1,2,0,–,–,28,6
+de.wikipedia,FC Bayern München,Bundesliga,1997/98,32,9,6,2,8,0,2,0,48,11
+de.wikipedia,FC Bayern München,Bundesliga,1998/99,13,4,2,0,3,0,–,–,18,4
+de.wikipedia,FC Bayern München,Bundesliga,1999/00,25,6,3,1,12,3,2,0,42,10
+de.wikipedia,FC Bayern München,Bundesliga,2000/01,29,9,1,1,16,5,2,1,48,16
+de.wikipedia,FC Bayern München,Bundesliga,2001/02,18,6,3,1,2,0,–,–,23,7
+de.wikipedia,FC Bayern München,Bundesliga,2002/03,18,4,4,0,4,0,1,0,27,4
+de.wikipedia,FC Bayern München,Bundesliga,2003/04,5,0,2,1,1,0,1,0,9,1
+de.wikipedia,FC Bayern München,Bundesliga,2004/05,20,3,2,1,5,1,–,–,27,5
+de.wikipedia,FC Bayern München,Bundesliga,2005/06,18,3,3,2,6,0,–,–,27,5
+de.wikipedia,FC Bayern München,Bundesliga,2006/07,14,1,1,0,4,0,1,0,20,1
+de.wikipedia,gesamt,,,334,87,37,11,88,18,10,1,469,117
+de.wikipedia,Karriere insgesamt,,,392,98,40,12,88,18,10,1,530,129

@@ -1,0 +1,67 @@
+gameId,date_local,competitionId,opponent,score_after_home_away,tm_minute,scorer_tm,tm_assist_by_bamba,tm_assist_type,tm_goal_desc,fm_minute,scorer_fm,fm_assistStr,fm_assist_by_bamba,fm_events_available,fm_playerMatches_assists_game,tm_api_assists_game,sources_with_bamba_assist,note
+2645511,2016-01-03,FRC,US Raon-l'Étape,0-1,21,Neal Maupay,1,Pass,Right-footed shot,21,Neal Maupay,,0,1,,1,TM,FotMob event has no assist
+2654473,2016-03-18,FR2,FC Metz,1-0,60,Mehdi Tahrat,1,,,60,Medhi-Tahrat Jean,,0,1,,1,TM,TM gives no assist type; FotMob event has no assist
+2654514,2016-04-22,FR2,US Créteil-Lusitanos,1-0,18,Ismaël Keïta,1,,,18,Ismael Keita,,0,1,,1,TM,TM gives no assist type; FotMob event has no assist
+2735577,2017-03-18,FR1,EA Guingamp,2-0,68,Thomas Mangani,1,Pass,Left-footed shot,69,Thomas Mangani,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+2846237,2017-04-25,FRC,EA Guingamp,1-0,38,Thomas Mangani,0,,Left-footed shot,38,Thomas Mangani,assist by Jonathan Bamba,1,1,1,0,FMevents,TM: no assist
+2735658,2017-05-20,FR1,Montpellier HSC,2-0,88,Flavien Tait,1,,,88,Flavien Tait,,0,1,1,1,TM,TM gives no assist type; FotMob event has no assist
+2900826,2017-08-12,FR1,SM Caen,0-1,67,Romain Hamouma,1,Pass,Right-footed shot,67,Romain Hamouma,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+2942701,2017-12-03,FR1,FC Nantes,1-0,38,Vincent Pajot,1,,,38,Vincent Pajot,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,TM gives no assist type
+2942740,2018-01-14,FR1,FC Toulouse,1-0,45,Robert Beric,1,Penalty: Fouled player,Penalty,45,Robert Beric,,0,1,0,2,TM,TM type: penalty won; FotMob event has no assist
+2942740,2018-01-14,FR1,FC Toulouse,2-0,86,Assane Dioussé,1,Pass,Left-footed shot,86,Assane Dioussé,assist by Jonathan Bamba,1,1,0,2,TM+FMevents,
+2990189,2018-01-24,FRC,ESTAC Troyes,1-1,48,Habib Maïga,1,,,48,Habib Maiga,assist by Jonathan Bamba,1,1,,1,TM+FMevents,TM gives no assist type
+2942790,2018-02-09,FR1,Olympique Marseille,2-2,75,Robert Beric,1,Cross,Chest,75,Robert Beric,assist by Jonathan Bamba,1,1,2,2,TM+FMevents,
+2942790,2018-02-09,FR1,Olympique Marseille,1-1,9,Kévin Monnet-Paquet,1,,Right-footed shot,9,Kevin Monnet-Paquet,assist by Romain Hamouma,0,1,2,2,TM,TM gives no assist type; FotMob credits assist by Romain Hamouma
+2942841,2018-03-18,FR1,EA Guingamp,2-0,79,Rémy Cabella,1,Pass,Solo run,79,Rémy Cabella,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+2942853,2018-04-01,FR1,FC Nantes,0-2,54,Rémy Cabella,1,Pass,Right-footed shot,54,Rémy Cabella,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+2942861,2018-04-06,FR1,Paris Saint-Germain,,,,0,,,,,,0,1,1,0,FMplayerMatches only,FotMob playerMatches assists=1 but no Bamba assist in FotMob events or TM
+2942920,2018-05-19,FR1,LOSC Lille,4-0,62,Romain Hamouma,1,,,61,Romain Hamouma,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,TM gives no assist type
+3047545,2018-10-06,FR1,AS Saint-Étienne,3-1,85,Nicolas Pépé,1,Pass,Left-footed shot,85,Nicolas Pepe,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3047697,2018-12-16,FR1,Nîmes Olympique,0-3,66,Nicolas Pépé,1,,,66,Nicolas Pépé,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,TM gives no assist type
+3150629,2019-02-06,FRC,Stade Rennais FC,0-1,65,Nicolas Pépé,1,Corner,Header,65,Nicolas Pépé,assist by Jonathan Bamba,1,1,,1,TM+FMevents,
+3047882,2019-05-18,FR1,Angers SCO,1-0,2,Jonathan Ikoné,1,Pass,Right-footed shot,2,Jonathan Ikoné,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3199427,2019-09-28,FR1,OGC Nice,1-1,24,Luiz Araújo,1,,,24,Luiz Araujo,,0,1,1,1,TM,TM gives no assist type; FotMob event has no assist
+3252176,2019-10-02,CL,Chelsea FC,1-1,33,Victor Osimhen,1,Corner,Header,33,Victor Osimhen,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3252241,2019-12-10,CL,Chelsea FC,2-1,78,Loïc Rémy,1,Pass,Left-footed shot,78,Loic Rémy,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3290282,2020-01-05,FRC,US Raon-l'Étape,0-1,14,Luiz Araújo,1,,,14,Luiz Araújo,,0,1,,1,TM,TM gives no assist type; FotMob event has no assist
+3304318,2020-01-21,FRL,Olympique Lyon,2-2,90+3,Loïc Rémy,1,Penalty: Fouled player,Penalty,90,Loic Rémy,,0,1,0,1,TM,TM type: penalty won; FotMob event has no assist
+3307463,2020-01-29,FRC,SAS Épinal,0-1,8,Loïc Rémy,0,,,8,Loic Rémy,assist by Jonathan Bamba,1,1,,0,FMevents,TM: no assist
+3199595,2020-02-07,FR1,Angers SCO,0-1,14,Victor Osimhen,1,Pass,Right-footed shot,14,Victor Osimhen,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3199611,2020-02-16,FR1,Olympique Marseille,1-0,51,Victor Osimhen,1,Pass,Right-footed shot,51,Victor Osimhen,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3199642,2020-03-08,FR1,Olympique Lyon,1-0,33,Loïc Rémy,1,Pass,Left-footed shot,33,Loic Rémy,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394592,2020-09-20,FR1,Olympique Marseille,0-1,47,Luiz Araújo,1,Pass,Left-footed shot,47,Luiz Araujo,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394619,2020-10-04,FR1,RC Strasbourg Alsace,0-3,68,Burak Yılmaz,1,Pass,Left-footed shot,68,Burak Yilmaz,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394630,2020-10-18,FR1,RC Lens,3-0,69,Jonathan Ikoné,1,Pass,Left-footed shot,69,Jonathan Ikoné,assist by Jonathan Bamba,1,1,2,2,TM+FMevents,
+3394630,2020-10-18,FR1,RC Lens,4-0,79,Yusuf Yazıcı,1,Pass,Left-footed shot,79,Yusuf Yazici,assist by Jonathan Bamba,1,1,2,2,TM+FMevents,
+3394667,2020-11-22,FR1,FC Lorient,1-0,29,Yusuf Yazıcı,1,Pass,Left-footed shot,29,Yusuf Yazici,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394697,2020-12-13,FR1,FC Girondins Bordeaux,2-1,45,José Fonte,1,Corner,Header,45,José Fonte,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394735,2021-01-06,FR1,Angers SCO,1-2,42,Burak Yılmaz,1,Pass,Right-footed shot,42,Burak Yilmaz,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394792,2021-02-03,FR1,FC Girondins Bordeaux,0-1,54,Yusuf Yazıcı,1,Pass,Right-footed shot,54,Yusuf Yazici,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394904,2021-03-21,FR1,Nîmes Olympique,1-1,20,Xeka,1,Corner,Header,20,Xeka,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3394979,2021-05-07,FR1,RC Lens,0-1,4,Burak Yılmaz,1,Penalty: Fouled player,Penalty,4,Burak Yilmaz,,0,1,0,1,TM,TM type: penalty won; FotMob event has no assist
+3651098,2021-11-02,CL,Sevilla FC,1-1,43,Jonathan David,1,Penalty: Fouled player,Penalty,43,Jonathan David,,0,1,0,1,TM,TM type: penalty won; FotMob event has no assist
+3589224,2021-11-27,FR1,FC Nantes,1-0,9,Burak Yılmaz,1,Pass,Right-footed shot,9,Burak Yilmaz,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3589263,2021-12-01,FR1,Stade Rennais FC,0-2,45,Renato Sanches,0,,Right-footed shot,45,Renato Sanches,assist by Jonathan Bamba,1,1,1,0,FMevents,TM: no assist
+3717187,2022-01-04,FRC,RC Lens,0-2,33,Amadou Onana,1,Pass,Right-footed shot,33,Amadou Onana,,0,1,1,1,TM,FotMob event has no assist
+3589574,2022-05-06,FR1,AS Monaco,1-1,69,Angel Gomes,1,Pass,Right-footed shot,69,Angel Gomes,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3839730,2022-08-07,FR1,AJ Auxerre,4-0,64,Akim Zedadka,1,Cross,Right-footed shot,64,Akim Zedadka,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3840011,2022-09-04,FR1,Montpellier HSC,1-3,90+5,Jonathan David,1,Pass,Left-footed shot,90+5,Jonathan David,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3840043,2022-10-02,FR1,FC Lorient,1-1,78,Jonathan David,1,Pass,Right-footed shot,78,Jonathan David,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3840213,2023-03-04,FR1,RC Lens,1-1,69,Jonathan David,1,Header,Left-footed shot,69,Jonathan David,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3840226,2023-03-10,FR1,Olympique Lyon,1-0,46,Jonathan David,1,Cross,Right-footed shot,46,Jonathan David,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3840288,2023-04-29,FR1,AC Ajaccio,3-0,37,Rémy Cabella,1,Pass,Left-footed shot,37,Rémy Cabella,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+3840454,2023-06-03,FR1,ESTAC Troyes,0-1,52,Bafodé Diakité,1,Pass,Left-footed shot,52,Bafodé Diakité,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4112965,2023-10-02,ES1,UD Las Palmas,0-1,67,Anastasios Douvikas,1,Pass,Counter attack goal,67,Anastasios Douvikas,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4112991,2024-03-17,ES1,Sevilla FC,1-2,78,Jørgen Strand Larsen,1,Cross,Right-footed shot,78,Jørgen Strand Larsen,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4407722,2025-01-10,ES1,Rayo Vallecano,1-1,26,Borja Iglesias,1,Cross,Left-footed shot,26,Borja Iglesias,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4527517,2025-01-16,CDR,Real Madrid,2-2,90+1,Marcos Alonso,1,Penalty: Fouled player,Penalty,90+1,Marcos Alonso,,0,1,0,1,TM,TM type: penalty won; FotMob event has no assist
+4513983,2025-02-22,MLS1,Columbus Crew,0-1,13,Brian Gutiérrez,1,Pass,Right-footed shot,13,Brian Gutierrez,assist by Jonathan Bamba,1,1,2,2,TM+FMevents,
+4513983,2025-02-22,MLS1,Columbus Crew,1-2,22,Brian Gutiérrez,1,Pass,Left-footed shot,22,Brian Gutierrez,assist by Jonathan Bamba,1,1,2,2,TM+FMevents,
+4514025,2025-03-15,MLS1,Toronto FC,1-1,29,Andrew Gutman,1,Pass,Left-footed shot,30,Andrew Gutman,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4514452,2025-04-19,MLS1,FC Cincinnati,1-1,31,Hugo Cuypers,1,Pass,Left-footed shot,32,Hugo Cuypers,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4606030,2025-05-07,MLSP,Detroit City FC,3-0,50,Omari Glasgow,1,Pass,Left-footed shot,49,Omari Glasgow,,0,1,1,1,TM,FotMob event has no assist
+4607924,2025-05-20,MLSP,New England Revolution,0-1,38,Eric Klein,1,Cross,Own-goal,38,Eric Klein,,0,1,0,1,TM,goal is an own goal (TM); FotMob event has no assist
+4755006,2025-10-26,POUS,Philadelphia Union,2-2,90+3,Jack Elliott,1,Pass,Right-footed shot,90+3,Jack Elliott,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4802978,2026-04-04,MLS1,Nashville SC,1-0,1,Philip Zinckernagel,1,Pass,Left-footed shot,1,Philip Zinckernagel,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+4802992,2026-04-11,MLS1,Atlanta United FC,1-0,13,Maren Haile-Selassie,1,Pass,Right-footed shot,13,Maren Haile-Selassie,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,
+5053424,2026-10-28,MLS1,Orlando City SC,2-2,69,Maren Haile-Selassie,1,Pass,Left-footed shot,69,Maren Haile-Selassie,assist by Jonathan Bamba,1,1,1,1,TM+FMevents,

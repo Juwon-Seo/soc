@@ -1,0 +1,16 @@
+date_local,club,comp,opponent,role,tm_minute,tm_scorer,tm_assist_type,tm_goal_type,espn_keyevent_2nd_participant,espn_commentary_assisted_by,web_source_text,web_source_urls,independent_second_sources,exclusion_flags
+2012-07-08,Corinthians,BRA1,Sport Club do Recife,assist,75,Liedson,Pass,Right-footed shot,0,0,웹 검색: 리에송 75분(weltfussball 문자중계·Lance 기사) — 도움 선수 언급 없음,https://www.lance.com.br/corinthians/corinthians-empata-com-sport-recife-decide-sub-pacaembu.html,0,
+2013-11-27,Paris SG,CL,Olympiacos Piraeus,assist,90,Edinson Cavani,Pass,Right-footed shot,1,1,,,1,
+2017-08-25,Paris SG,FR1,AS Saint-Étienne,assist,51,Thiago Motta,,Right-footed shot,1,1,,,1,TM 도움 유형 빈칸
+2017-11-22,Paris SG,CL,Celtic FC,assist,35,Kylian Mbappé,Pass,Right-footed shot,1,1,,,1,
+2017-12-09,Paris SG,FR1,LOSC Lille,assist,90+3,Kylian Mbappé,Header,Counter attack goal,1,1,,,1,
+2018-10-07,Paris SG,FR1,Olympique Lyon,assist,66,Kylian Mbappé,Pass,Right-footed shot,1,1,,,1,
+2019-04-30,Paris SG,FR1,Montpellier HSC,assist,62,Ángel Di María,,Left-footed shot,1,0,,,1,TM 도움 유형 빈칸
+2020-02-29,Paris SG,FR1,Dijon FCO,assist,3,Pablo Sarabia,Shot on goal,Left-footed shot,1,1,,,1,"TM type Shot on goal; TM Shot on goal이지만 ESPN 문자중계는 ""Assisted by Marquinhos""(유형 언급 없음)"
+2021-03-21,Paris SG,FR1,Olympique Lyon,assist,32,Danilo Pereira,Header,Right-footed shot,1,1,,,1,
+2021-11-03,Paris SG,CL,RB Leipzig,assist,39,Georginio Wijnaldum,Header,Header,1,1,,,1,
+2023-05-13,Paris SG,FR1,AC Ajaccio,assist,73,Mohamed Youssouf,Shot on goal,Own-goal,0,0,,,0,TM type Shot on goal; 상대 자책골
+2023-11-07,Paris SG,CL,AC Milan,assist,9,Milan Škriniar,,Header,1,1,,,1,TM 도움 유형 빈칸
+2024-02-17,Paris SG,FR1,FC Nantes,assist,60,Lucas Hernández,Pass,Left-footed shot,1,1,,,1,
+2024-12-18,Paris SG,FR1,AS Monaco,passive on OPPONENT goal (not assist),53,Eliesse Ben Seghir,Handball (opponent),Penalty,0,0,,,0,TM type Handball (opponent); PK 골
+2024-02-14,Paris SG,CL,Real Sociedad,assist candidate NOT in TM,"58 (Mbappé goal, TM assist blank)",Kylian Mbappé,,Right-footed shot,0,0,"ESPN 명단 통계 goalAssists=1(문자중계는 ""following a corner"", 도움 선수 없음); Fox Sports 박스스코어 ""58' K. Mbappe scored a goal, assisted by Marquinhos.""; maxifoot ""Sur un corner tiré par Dembélé, Marquinhos dévie le ballon vers le second poteau. Mbappé ... (1-0, 58e)""",https://foxsports.com/soccer/champions-league-paris-sg-vs-real-sociedad-feb-14-2024-game-boxscore-132614 ; https://www.maxifoot.fr/football/article-56871.htm ; ESPN event 691515,2,"TM에 없음; 코너킥을 머리로 돌려 준 것(maxifoot ""dévie"") — 굴절 여부 판정 필요"

@@ -1,0 +1,9 @@
+{"preset":"muniain","name":"이케르 무니아인","prefix":"IMU",
+ "clubs":[
+  {"key":"athim","name":"아틀레틱 빌바오","short":"아틀레틱","years":"2009~2024","until":"2024-07-01"},
+  {"key":"sloim","name":"산 로렌소","short":"산로렌소","years":"2024~2025","until":null}],
+ "season":{"calendar":["sloim"],"jul10":[],"jul1":[]},
+ "season_manual":"athim: 바이에른형 묶음(7월 10일 기준 + 2020.7.1~8.31 = 2019-20) — index.html seasonOf의 `...||club===\"bouso\"){if(d>=\"2020-07-01\"&&d<\"2020-09-01\")return \"2019-20\";const s=d.slice(5)>=\"07-10\"?y:y-1;...` 묶음에 `||club===\"athim\"` 를 손으로 추가(add_players.py 목록 밖)",
+ "pos":"LW","flag":"ES","retired":true,
+ "hon":{"t":{"DC":["23/24 아틀레틱 빌바오"],"SC":["20/21 아틀레틱 빌바오","15/16 아틀레틱 빌바오"]},"o":[],"a":{}},
+ "colors":{"athim":["#EE2523","#FFFFFF","#000000"],"sloim":["#003399","#E2001A"]}}

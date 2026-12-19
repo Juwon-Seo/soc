@@ -1,0 +1,5 @@
+# 순위표 밖 상대 직접 라벨(build_mascherano.py가 exec로 읽음; 출처는 judgments.md 5절)
+# 2004.12.5 로사리오 센트랄전(도움): 아페르투라 2004 최종 6위/20팀 — RSSSF arg05 'Apertura Final Table'(raw/tables/rsssf_arg05.html.gz)
+man("CA Rosario Central", "2004", "아르헨티나 1부 아페르투라 2004 6위/20팀")
+# 2005.2.23 리베르타도레스 조별 올메도 원정(골): 에콰도르 1부 2005 순위표를 못 구함(RSSSF ecu05 404) → 순위 없음(그 단계 기준점)
+man("CD Olmedo", "2005", "에콰도르 1부 2005 순위 없음 (Serie A de Ecuador, 순위표 못 구함; 리그 수준 추정)")

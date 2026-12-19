@@ -1,0 +1,17 @@
+file,tm_gameId,cambiasso_tm_date,other_date,opponent,comp,other_comp,tm_addition,cambiasso_tm_min,other_player_min,kind
+adr.js,3840498,2000-09-10,2000-09-12,CA Vélez Sarsfield,ARG1,csa,none,90,58,date differs by +2 -> different match (other file row is a different competition fixture vs same opponent: csa vs TM ARG1); not a date conflict
+rey.js,998914,2002-10-08,2002-10-06,Real Betis Balompié,ES1,lg,none,90,90,date differs by -2 -> different match (other file row is a different competition fixture vs same opponent: lg vs TM ES1); not a date conflict
+rno.js,2423229,2003-12-18,2003-12-18,CD Leganés,CDR,dc,n.V.,120,53,TM extra time but other player <=90 (info)
+mlt.js,53423,2006-04-04,2006-04-02,Villarreal CF,CL,lg,none,90,90,date differs by -2 -> different match (other file row is a different competition fixture vs same opponent: lg vs TM CL); not a date conflict
+adr.js,934552,2006-08-26,2006-08-26,AS Roma,SCI,df,n.V.,120,61,TM extra time but other player <=90 (info)
+crs.js,934552,2006-08-26,2006-08-26,AS Roma,SCI,df,n.V.,120,59,TM extra time but other player <=90 (info)
+blt.js,923350,2008-08-24,2008-08-24,AS Roma,SCI,df,n.E.,120,54,TM extra time but other player <=90 (info)
+fig.js,923350,2008-08-24,2008-08-24,AS Roma,SCI,df,n.E.,120,66,TM extra time but other player <=90 (info)
+adr.js,926472,2009-01-13,2009-01-13,Genoa CFC,CIT,dc,n.V.,47,76,TM extra time but other player <=90 (info)
+ibr.js,926472,2009-01-13,2009-01-13,Genoa CFC,CIT,dc,n.V.,47,44,TM extra time but other player <=90 (info)
+lcs.js,1074589,2011-01-26,2011-01-26,SSC Napoli,CIT,dk,n.E.,120,37,TM extra time but other player <=90 (info)
+trp.js,2517338,2015-01-03,2015-01-01,Newcastle United,FAC,lg,none,26,90,date differs by -2 -> different match (other file row is a different competition fixture vs same opponent: lg vs TM FAC); not a date conflict
+jza.js / kwa.js / ead.js / csn.js,2293174,2013-03-14,2013-03-14,Tottenham Hotspur,EL,elk,n.V.,90,"120 (Zanetti, Kovačić(kwa), (ead), (csn))","TM caps Cambiasso at 90 in an extra-time game; ESPN 362179 lists him starting XI, not subbed (commentary at 90' and lineup) -> actual 120"
+crs.js / jza.js / adr.js / ibr.js,926472,2009-01-13,2009-01-13,Genoa CFC,CIT,dc,n.V.,47 (TM sub in 73 for Luis Jiménez),"Córdoba 120, Zanetti 120, Adriano 76, Ibrahimović 44",ESPN roster marks Cambiasso starter=True (no sub-in) vs TM bench + sub in 73; goal 100' both. Unresolved
+frl.js / mlt.js,3844270,2000-12-16,2000-12-16,Racing Club,ARG1,lg,none,81,"Forlán 81, Milito(Racing) 35","consistent: match suspended ~80 min (Página/12 00-12-17), TM 81"
+frl.js,4163027,1999-12-18,1999-12-18,Club Atlético Belgrano,ARG1,lg,none,81,Forlán 22,TM game record ends at 81 (placeholder action 81) - possibly suspended/short; not confirmed by another source

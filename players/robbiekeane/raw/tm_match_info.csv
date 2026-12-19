@@ -1,0 +1,745 @@
+gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,other_leg,other_leg_id,other_leg_score,isGameReport,lineup_keane
+3768683,1997-08-09T12:00:00+00:00,False,EFD2,,1,Norwich City,1123,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+4294456,1997-08-12T12:00:00+00:00,False,CGB,First Round 1st leg,1,Queens Park Rangers,1039,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),4294432,1-2,True,1
+3768758,1997-08-16T12:00:00+00:00,False,EFD2,,2,Wolverhampton Wanderers,543,Sheffield United,350,0-0,none,none,RegularlyTerminated,,,,True,1
+3769589,1997-08-24T12:00:00+00:00,False,EFD2,,3,West Bromwich Albion,984,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+4294432,1997-08-27T12:00:00+00:00,False,CGB,First Round 2nd leg,2,Wolverhampton Wanderers,543,Queens Park Rangers,1039,1-2,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),4294456,0-2,True,1
+3769594,1997-08-30T12:00:00+00:00,False,EFD2,,4,Wolverhampton Wanderers,543,Bury FC,2413,4-2,none,none,RegularlyTerminated,,,,True,1
+3769612,1997-09-03T12:00:00+00:00,False,EFD2,,5,Wolverhampton Wanderers,543,Port Vale FC,1211,1-1,none,none,RegularlyTerminated,,,,True,1
+3772256,1997-09-07T12:00:00+00:00,False,EFD2,,6,Oxford United,988,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,,True,1
+3772270,1997-09-13T12:00:00+00:00,False,EFD2,,7,Wolverhampton Wanderers,543,Charlton Athletic,358,3-1,none,none,RegularlyTerminated,,,,True,1
+3773707,1997-09-16T12:00:00+00:00,False,CGB,Second Round 1st leg,3,Fulham FC,931,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),3773708,1-0,True,1
+3773811,1997-09-20T12:00:00+00:00,False,EFD2,,8,Sunderland AFC,289,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3773708,1997-09-24T18:45:00+00:00,True,CGB,Second Round 2nd leg,4,Wolverhampton Wanderers,543,Fulham FC,931,1-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),3773707,0-1,True,1
+3773830,1997-09-27T12:00:00+00:00,False,EFD2,,9,Wolverhampton Wanderers,543,Huddersfield Town,1110,1-1,none,none,RegularlyTerminated,,,,True,1
+3773847,1997-10-04T12:00:00+00:00,False,EFD2,,10,Bradford City,1027,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3774639,1997-10-12T12:00:00+00:00,False,EFD2,,11,Birmingham City,337,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3243761,1997-10-13T22:00:00+00:00,True,CGB,Third Round,5,Reading FC,1032,Wolverhampton Wanderers,543,4-2,none,none,RegularlyTerminated,,,,True,1
+3774652,1997-10-18T12:00:00+00:00,False,EFD2,,12,Wolverhampton Wanderers,543,Swindon Town,352,3-1,none,none,RegularlyTerminated,,,,True,1
+3776073,1997-11-01T13:00:00+00:00,False,EFD2,,15,Wolverhampton Wanderers,543,Middlesbrough FC,641,1-0,none,none,RegularlyTerminated,,,,True,1
+3776091,1997-11-04T13:00:00+00:00,False,EFD2,,16,Crewe Alexandra,1042,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3776098,1997-11-08T13:00:00+00:00,False,EFD2,,17,Stoke City,512,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,,True,1
+3777097,1997-11-15T13:00:00+00:00,False,EFD2,,18,Wolverhampton Wanderers,543,Ipswich Town,677,1-1,none,none,RegularlyTerminated,,,,True,1
+3777120,1997-11-29T13:00:00+00:00,False,EFD2,,20,Wolverhampton Wanderers,543,Queens Park Rangers,1039,3-2,none,none,RegularlyTerminated,,,,True,1
+3777137,1997-12-06T13:00:00+00:00,False,EFD2,,21,Manchester City,281,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3777116,1997-12-09T13:00:00+00:00,False,EFD2,,19,Portsmouth FC,1020,Wolverhampton Wanderers,543,3-2,none,none,RegularlyTerminated,,,,True,1
+3777153,1997-12-14T13:00:00+00:00,False,EFD2,,22,Wolverhampton Wanderers,543,Nottingham Forest,703,2-1,none,none,RegularlyTerminated,,,,True,1
+3777154,1997-12-20T13:00:00+00:00,False,EFD2,,23,Reading FC,1032,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3794820,1997-12-26T13:00:00+00:00,False,EFD2,,24,Wolverhampton Wanderers,543,Oxford United,988,1-0,none,none,RegularlyTerminated,,,,True,1
+3794830,1997-12-28T13:00:00+00:00,False,EFD2,,25,Port Vale FC,1211,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3794856,1998-01-10T13:00:00+00:00,False,EFD2,,26,Wolverhampton Wanderers,543,Norwich City,1123,5-0,none,none,RegularlyTerminated,,,,True,1
+3879337,1998-01-17T13:00:00+00:00,False,EFD2,,27,Sheffield United,350,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3879347,1998-01-27T13:00:00+00:00,False,EFD2,,28,Bury FC,2413,Wolverhampton Wanderers,543,1-3,none,none,RegularlyTerminated,,,,True,1
+3879362,1998-01-31T13:00:00+00:00,False,EFD2,,29,Wolverhampton Wanderers,543,West Bromwich Albion,984,0-1,none,none,RegularlyTerminated,,,,True,1
+3879372,1998-02-07T13:00:00+00:00,False,EFD2,,30,Wolverhampton Wanderers,543,Sunderland AFC,289,0-1,none,none,RegularlyTerminated,,,,True,1
+3288437,1998-02-25T13:00:00+00:00,False,FAC,Round of 16 Replay,10,Wolverhampton Wanderers,543,Wimbledon FC (- 2004),114309,2-1,none,none,RegularlyTerminated,,,,True,1
+3882149,1998-02-28T13:00:00+00:00,False,EFD2,,35,Wolverhampton Wanderers,543,Birmingham City,337,1-3,none,none,RegularlyTerminated,,,,True,1
+3882171,1998-03-04T13:00:00+00:00,False,EFD2,,36,Wolverhampton Wanderers,543,Stoke City,512,1-1,none,none,RegularlyTerminated,,,,True,1
+3288424,1998-03-07T15:00:00+00:00,True,FAC,Quarter-Finals,11,Leeds United,399,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3885398,1998-03-14T13:00:00+00:00,False,EFD2,,38,Wolverhampton Wanderers,543,Crewe Alexandra,1042,1-0,none,none,RegularlyTerminated,,,,True,1
+3885406,1998-03-21T13:00:00+00:00,False,EFD2,,39,Ipswich Town,677,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,,True,1
+3885427,1998-03-29T12:00:00+00:00,False,EFD2,,40,Wolverhampton Wanderers,543,Portsmouth FC,1020,2-0,none,none,RegularlyTerminated,,,,True,1
+3885429,1998-04-01T12:00:00+00:00,False,EFD2,,41,Queens Park Rangers,1039,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3288419,1998-04-05T12:00:00+00:00,False,FAC,Semi-Finals,13,Wolverhampton Wanderers,543,Arsenal FC,11,0-1,none,none,RegularlyTerminated,,,,True,1
+3885448,1998-04-11T12:00:00+00:00,False,EFD2,,42,Wolverhampton Wanderers,543,Manchester City,281,2-2,none,none,RegularlyTerminated,,,,True,1
+3885471,1998-04-18T12:00:00+00:00,False,EFD2,,44,Wolverhampton Wanderers,543,Reading FC,1032,3-1,none,none,RegularlyTerminated,,,,True,1
+3885483,1998-04-25T12:00:00+00:00,False,EFD2,,45,Wolverhampton Wanderers,543,Stockport County,1098,3-4,none,none,RegularlyTerminated,,,,True,1
+3885389,1998-04-29T12:00:00+00:00,False,EFD2,,37,Middlesbrough FC,641,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3736421,1998-08-08T12:00:00+00:00,False,EFD2,,1,Wolverhampton Wanderers,543,Tranmere Rovers,1074,2-0,none,none,RegularlyTerminated,,,,True,1
+4294318,1998-08-11T12:00:00+00:00,False,CGB,First Round 1st leg,1,Barnet FC,2804,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),4294308,5-0,True,1
+3736457,1998-08-15T12:00:00+00:00,False,EFD2,,2,Oxford United,988,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+4294308,1998-08-19T12:00:00+00:00,False,CGB,First Round 2nd leg,2,Wolverhampton Wanderers,543,Barnet FC,2804,5-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),4294318,2-1,True,1
+3739544,1998-08-22T12:00:00+00:00,False,EFD2,,3,Wolverhampton Wanderers,543,Swindon Town,352,1-0,none,none,RegularlyTerminated,,,,True,1
+3739561,1998-08-28T12:00:00+00:00,False,EFD2,,4,Watford FC,1010,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3739589,1998-08-31T12:00:00+00:00,False,EFD2,,5,Wolverhampton Wanderers,543,Stockport County,1098,2-2,none,none,RegularlyTerminated,,,,True,1
+3740306,1998-09-08T12:00:00+00:00,False,EFD2,,7,Port Vale FC,1211,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+3740323,1998-09-12T12:00:00+00:00,False,EFD2,,8,Wolverhampton Wanderers,543,Sunderland AFC,289,1-1,none,none,RegularlyTerminated,,,,True,1
+4294261,1998-09-15T12:00:00+00:00,False,CGB,Second Round 1st leg,3,AFC Bournemouth,989,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),4294240,1-2,True,1
+3740697,1998-09-19T12:00:00+00:00,False,EFD2,,9,Huddersfield Town,1110,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+4294240,1998-09-22T12:00:00+00:00,False,CGB,Second Round 2nd leg,4,Wolverhampton Wanderers,543,AFC Bournemouth,989,1-2,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),4294261,1-1,True,1
+3740712,1998-09-26T12:00:00+00:00,False,EFD2,,10,Wolverhampton Wanderers,543,Bury FC,2413,1-0,none,none,RegularlyTerminated,,,,True,1
+3740723,1998-09-29T12:00:00+00:00,False,EFD2,,11,Wolverhampton Wanderers,543,Queens Park Rangers,1039,1-2,none,none,RegularlyTerminated,,,,True,1
+3740742,1998-10-03T12:00:00+00:00,False,EFD2,,12,Crewe Alexandra,1042,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3744404,1998-11-14T13:00:00+00:00,False,EFD2,,19,Norwich City,1123,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3755923,1998-11-22T13:00:00+00:00,False,EFD2,,20,Wolverhampton Wanderers,543,Birmingham City,337,3-1,none,none,RegularlyTerminated,,,,True,1
+3755934,1998-11-29T13:00:00+00:00,False,EFD2,,21,West Bromwich Albion,984,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3756940,1998-12-05T13:00:00+00:00,False,EFD2,,22,Wolverhampton Wanderers,543,Bolton Wanderers,355,1-1,none,none,RegularlyTerminated,,,,True,1
+3756953,1998-12-12T13:00:00+00:00,False,EFD2,,23,Wolverhampton Wanderers,543,Norwich City,1123,2-2,none,none,RegularlyTerminated,,,,True,1
+3756971,1998-12-19T13:00:00+00:00,False,EFD2,,24,Bradford City,1027,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+3757564,1998-12-26T13:00:00+00:00,False,EFD2,,25,Swindon Town,352,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3815997,1999-01-02T15:00:00+00:00,True,FAC,Third Round,5,Bolton Wanderers,355,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3758501,1999-01-08T13:00:00+00:00,False,EFD2,,27,Tranmere Rovers,1074,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3758513,1999-01-16T13:00:00+00:00,False,EFD2,,28,Wolverhampton Wanderers,543,Watford FC,1010,0-0,none,none,RegularlyTerminated,,,,True,1
+3816012,1999-01-24T13:00:00+00:00,False,FAC,Fourth Round,7,Wolverhampton Wanderers,543,Arsenal FC,11,1-2,none,none,RegularlyTerminated,,,,True,1
+3758529,1999-01-30T13:00:00+00:00,False,EFD2,,29,Stockport County,1098,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3759240,1999-02-06T13:00:00+00:00,False,EFD2,,30,Wolverhampton Wanderers,543,Oxford United,988,1-1,none,none,RegularlyTerminated,,,,True,1
+3759709,1999-02-13T13:00:00+00:00,False,EFD2,,31,Wolverhampton Wanderers,543,Port Vale FC,1211,3-1,none,none,RegularlyTerminated,,,,True,1
+3759732,1999-02-20T13:00:00+00:00,False,EFD2,,32,Sunderland AFC,289,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+3759742,1999-02-27T13:00:00+00:00,False,EFD2,,33,Wolverhampton Wanderers,543,Huddersfield Town,1110,2-2,none,none,RegularlyTerminated,,,,True,1
+3760741,1999-03-06T13:00:00+00:00,False,EFD2,,35,Queens Park Rangers,1039,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3761207,1999-03-13T13:00:00+00:00,False,EFD2,,37,Wolverhampton Wanderers,543,Bristol City,698,3-0,none,none,RegularlyTerminated,,,,True,1
+3760734,1999-03-16T13:00:00+00:00,False,EFD2,,34,Bury FC,2413,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3761230,1999-03-20T13:00:00+00:00,False,EFD2,,38,Barnsley FC,349,Wolverhampton Wanderers,543,2-3,none,none,RegularlyTerminated,,,,True,1
+3766667,1999-04-25T12:00:00+00:00,False,EFD2,,44,Wolverhampton Wanderers,543,West Bromwich Albion,984,1-1,none,none,RegularlyTerminated,,,,True,1
+3766668,1999-04-30T12:00:00+00:00,False,EFD2,,45,Bolton Wanderers,355,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3761242,1999-05-04T12:00:00+00:00,False,EFD2,,39,Grimsby Town,1034,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3766682,1999-05-09T12:00:00+00:00,False,EFD2,,46,Wolverhampton Wanderers,543,Bradford City,1027,2-3,none,none,RegularlyTerminated,,,,True,1
+3662751,1999-08-08T12:00:00+00:00,True,EFD2,,1,Manchester City,281,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3052307,1999-08-09T22:00:00+00:00,True,CGB,First Round 1st leg,1,Wycombe Wanderers,2805,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),3052354,2-4,True,1
+3662777,1999-08-14T14:00:00+00:00,True,EFD2,,2,Wolverhampton Wanderers,543,Portsmouth FC,1020,1-1,none,none,RegularlyTerminated,,,,True,1
+1055092,1999-08-20T22:00:00+00:00,True,GB1,,4,Coventry City,990,Derby County,22,2-0,none,none,RegularlyTerminated,,,,True,1
+3052354,1999-08-23T22:00:00+00:00,True,CGB,First Round 2nd leg,2,Wolverhampton Wanderers,543,Wycombe Wanderers,2805,2-4,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),3052307,0-1,True,0
+1055104,1999-08-24T22:00:00+00:00,True,GB1,,5,Coventry City,990,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+1055184,1999-08-28T22:00:00+00:00,True,GB1,,6,Sunderland AFC,289,Coventry City,990,1-1,none,none,RegularlyTerminated,,,,True,1
+1055188,1999-09-10T22:00:00+00:00,True,GB1,,7,Coventry City,990,Leeds United,399,3-4,none,none,RegularlyTerminated,,,,True,1
+1055203,1999-09-18T22:00:00+00:00,True,GB1,,8,Tottenham Hotspur,148,Coventry City,990,3-2,none,none,RegularlyTerminated,,,,True,1
+1113803,1999-09-24T22:00:00+00:00,True,GB1,,9,Coventry City,990,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+1113814,1999-10-01T22:00:00+00:00,True,GB1,,10,Everton FC,29,Coventry City,990,1-1,none,none,RegularlyTerminated,,,,True,1
+1113823,1999-10-15T22:00:00+00:00,True,GB1,,11,Coventry City,990,Newcastle United,762,4-1,none,none,RegularlyTerminated,,,,True,1
+1113835,1999-10-22T22:00:00+00:00,True,GB1,,12,Sheffield Wednesday,1035,Coventry City,990,0-0,none,none,RegularlyTerminated,,,,True,1
+1113850,1999-10-30T22:00:00+00:00,True,GB1,,13,Coventry City,990,Watford FC,1010,4-0,none,none,RegularlyTerminated,,,,True,1
+1113856,1999-11-05T23:00:00+00:00,True,GB1,,14,Bradford City,1027,Coventry City,990,1-1,none,none,RegularlyTerminated,,,,True,1
+1113871,1999-11-21T23:00:00+00:00,True,GB1,,15,Coventry City,990,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,,True,1
+1113872,1999-11-26T23:00:00+00:00,True,GB1,,16,Coventry City,990,Leicester City,1003,0-1,none,none,RegularlyTerminated,,,,True,1
+1113886,1999-12-03T23:00:00+00:00,True,GB1,,17,Southampton FC,180,Coventry City,990,0-0,none,none,RegularlyTerminated,,,,True,1
+4121238,1999-12-11T13:00:00+00:00,False,FAC,Third Round,5,Norwich City,1123,Coventry City,990,1-3,none,none,RegularlyTerminated,,,,True,1
+1113893,1999-12-17T23:00:00+00:00,True,GB1,,18,Liverpool FC,31,Coventry City,990,2-0,none,none,RegularlyTerminated,,,,True,1
+1113902,1999-12-25T23:00:00+00:00,True,GB1,,19,Coventry City,990,Arsenal FC,11,3-2,none,none,RegularlyTerminated,,,,True,1
+1113930,2000-01-03T23:00:00+00:00,True,GB1,,21,Coventry City,990,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,,True,1
+3051775,2000-01-07T23:00:00+00:00,True,FAC,Fourth Round,7,Coventry City,990,Burnley FC,1132,3-0,none,none,RegularlyTerminated,,,,True,1
+1113934,2000-01-14T23:00:00+00:00,True,GB1,,22,Coventry City,990,Wimbledon FC (- 2004),114309,2-0,none,none,RegularlyTerminated,,,,True,1
+1113944,2000-01-21T23:00:00+00:00,True,GB1,,23,Derby County,22,Coventry City,990,0-0,none,none,RegularlyTerminated,,,,True,1
+3051764,2000-01-28T23:00:00+00:00,True,FAC,Round of 16,9,Coventry City,990,Charlton Athletic,358,2-3,none,none,RegularlyTerminated,,,,True,1
+1113957,2000-02-04T23:00:00+00:00,True,GB1,,24,Manchester United,985,Coventry City,990,3-2,none,none,RegularlyTerminated,,,,True,1
+1113963,2000-02-11T23:00:00+00:00,True,GB1,,25,Coventry City,990,Sunderland AFC,289,3-2,none,none,RegularlyTerminated,,,,True,1
+1113921,2000-02-18T23:00:00+00:00,True,GB1,,20,Middlesbrough FC,641,Coventry City,990,2-0,none,none,RegularlyTerminated,,,,True,1
+1113975,2000-02-25T23:00:00+00:00,True,GB1,,26,Coventry City,990,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+1113992,2000-03-10T23:00:00+00:00,True,GB1,,28,Aston Villa,405,Coventry City,990,1-0,none,none,RegularlyTerminated,,,,True,1
+1114026,2000-04-01T14:00:00+00:00,True,GB1,,31,Coventry City,990,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+1114040,2000-04-12T18:45:00+00:00,True,GB1,,32,Chelsea FC,631,Coventry City,990,2-1,none,none,RegularlyTerminated,,,,True,1
+1114042,2000-04-15T14:00:00+00:00,True,GB1,,33,Coventry City,990,Middlesbrough FC,641,2-1,none,none,RegularlyTerminated,,,,True,1
+1114059,2000-04-22T14:00:00+00:00,True,GB1,,34,West Ham United,379,Coventry City,990,5-0,none,none,RegularlyTerminated,,,,True,1
+1114076,2000-04-29T14:00:00+00:00,True,GB1,,36,Newcastle United,762,Coventry City,990,2-0,none,none,RegularlyTerminated,,,,True,1
+1114088,2000-05-06T14:00:00+00:00,True,GB1,,37,Coventry City,990,Sheffield Wednesday,1035,4-1,none,none,RegularlyTerminated,,,,True,1
+1114100,2000-05-14T15:00:00+00:00,True,GB1,,38,Watford FC,1010,Coventry City,990,1-0,none,none,RegularlyTerminated,,,,True,1
+1160567,2000-08-09T18:45:00+00:00,True,CLQ,3rd round 1st leg,5,Helsingborgs IF,699,Inter Milan,46,1-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1160581,0-0,True,1
+1160581,2000-08-23T19:00:00+00:00,True,CLQ,3rd round 2nd leg,6,Inter Milan,46,Helsingborgs IF,699,0-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1160567,1-0,True,1
+2426517,2000-09-08T19:00:00+00:00,True,SCI,Final,1,SS Lazio,398,Inter Milan,46,4-3,none,none,RegularlyTerminated,,,,True,1
+2264675,2000-09-14T19:00:00+00:00,True,UEFA,First Round 1st leg,1,Ruch Chorzow,318,Inter Milan,46,0-3,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2264676,4-1,True,1
+2428016,2000-09-18T19:00:00+00:00,True,CIT,Last 16 1st Leg,6,Inter Milan,46,US Lecce,1005,1-1,none,none,RegularlyTerminated,2nd,2428024,1-3,True,1
+2428024,2000-09-24T15:30:00+00:00,True,CIT,Last 16 2nd Leg,7,US Lecce,1005,Inter Milan,46,1-3,none,none,RegularlyTerminated,1st,2428016,1-1,True,1
+2264676,2000-09-28T19:00:00+00:00,True,UEFA,First Round 2nd leg,2,Inter Milan,46,Ruch Chorzow,318,4-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2264675,0-3,True,1
+1153402,2000-10-01T13:00:00+00:00,True,IT1,,1,Reggina 1914,1386,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,,True,1
+1153408,2000-10-14T18:30:00+00:00,True,IT1,,2,Inter Milan,46,SSC Napoli,6195,3-1,none,none,RegularlyTerminated,,,,True,1
+2217282,2000-10-21T13:00:00+00:00,True,IT1,,3,Udinese Calcio,410,Inter Milan,46,3-0,none,none,RegularlyTerminated,,,,True,1
+2264719,2000-10-26T18:45:00+00:00,True,UEFA,Second Round 1st leg,3,Inter Milan,46,Vitesse Arnhem,499,0-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2264720,1-1,True,1
+2217288,2000-11-01T19:30:00+00:00,True,IT1,,4,Inter Milan,46,AS Roma,12,2-0,none,none,RegularlyTerminated,,,,True,1
+2264720,2000-11-09T19:45:00+00:00,True,UEFA,Second Round 2nd leg,4,Vitesse Arnhem,499,Inter Milan,46,1-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2264719,0-0,True,0
+2217306,2000-11-12T14:00:00+00:00,True,IT1,,6,Inter Milan,46,US Lecce,1005,0-1,none,none,RegularlyTerminated,,,,True,1
+2428026,2000-11-29T19:45:00+00:00,True,CIT,Quarter-Finals 1st Leg,8,Parma Calcio 1913,130,Inter Milan,46,6-1,none,none,RegularlyTerminated,2nd,2428032,0-0,True,0
+2217346,2000-12-10T19:30:00+00:00,True,IT1,,10,ACF Fiorentina,430,Inter Milan,46,2-0,none,none,RegularlyTerminated,,,,True,1
+2428032,2000-12-14T20:00:00+00:00,True,CIT,Quarter-Finals 2nd Leg,9,Inter Milan,46,Parma Calcio 1913,130,0-0,none,none,RegularlyTerminated,1st,2428026,6-1,True,1
+1042218,2000-12-23T15:00:00+00:00,True,GB1,,19,Leeds United,399,Aston Villa,405,1-2,none,none,RegularlyTerminated,,,,True,1
+1042230,2000-12-26T15:00:00+00:00,True,GB1,,20,Newcastle United,762,Leeds United,399,2-1,none,none,RegularlyTerminated,,,,True,1
+1042245,2001-01-01T15:00:00+00:00,True,GB1,,22,Leeds United,399,Middlesbrough FC,641,1-1,none,none,RegularlyTerminated,,,,True,1
+3000554,2001-01-05T23:00:00+00:00,True,FAC,Third Round,5,Leeds United,399,Barnsley FC,349,1-0,none,none,RegularlyTerminated,,,,True,1
+1042255,2001-01-13T15:00:00+00:00,True,GB1,,23,Manchester City,281,Leeds United,399,0-4,none,none,RegularlyTerminated,,,,True,1
+1042264,2001-01-20T15:00:00+00:00,True,GB1,,24,Leeds United,399,Newcastle United,762,1-3,none,none,RegularlyTerminated,,,,True,1
+1041991,2001-01-24T19:45:00+00:00,True,GB1,,2,Aston Villa,405,Leeds United,399,1-2,none,none,RegularlyTerminated,,,,True,1
+3000481,2001-01-26T23:00:00+00:00,True,FAC,Fourth Round,7,Leeds United,399,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+1042273,2001-01-31T19:45:00+00:00,True,GB1,,25,Leeds United,399,Coventry City,990,1-0,none,none,RegularlyTerminated,,,,True,1
+1042284,2001-02-03T15:00:00+00:00,True,GB1,,26,Ipswich Town,677,Leeds United,399,1-2,none,none,RegularlyTerminated,,,,True,1
+1042237,2001-02-07T20:00:00+00:00,True,GB1,,21,Everton FC,29,Leeds United,399,2-2,none,none,RegularlyTerminated,,,,True,1
+1043199,2001-02-10T15:00:00+00:00,True,GB1,,27,Leeds United,399,Derby County,22,0-0,none,none,RegularlyTerminated,,,,True,1
+1043212,2001-02-24T15:00:00+00:00,True,GB1,,28,Tottenham Hotspur,148,Leeds United,399,1-2,none,none,RegularlyTerminated,,,,True,1
+1043215,2001-03-03T15:00:00+00:00,True,GB1,,29,Leeds United,399,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+1043235,2001-03-31T14:00:00+00:00,True,GB1,,31,Sunderland AFC,289,Leeds United,399,0-2,none,none,RegularlyTerminated,,,,True,1
+1043245,2001-04-07T14:00:00+00:00,True,GB1,,32,Leeds United,399,Southampton FC,180,2-0,none,none,RegularlyTerminated,,,,True,1
+1043253,2001-04-13T10:30:00+00:00,True,GB1,,33,Liverpool FC,31,Leeds United,399,1-2,none,none,RegularlyTerminated,,,,True,1
+1043274,2001-04-21T14:00:00+00:00,True,GB1,,35,West Ham United,379,Leeds United,399,0-2,none,none,RegularlyTerminated,,,,True,1
+1043283,2001-04-28T11:00:00+00:00,True,GB1,,36,Leeds United,399,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,,True,1
+1043293,2001-05-05T14:00:00+00:00,True,GB1,,37,Arsenal FC,11,Leeds United,399,2-1,none,none,RegularlyTerminated,,,,True,1
+988854,2001-08-18T14:00:00+00:00,True,GB1,,1,Leeds United,399,Southampton FC,180,2-0,none,none,RegularlyTerminated,,,,True,1
+1000772,2001-08-25T14:00:00+00:00,True,GB1,,3,West Ham United,379,Leeds United,399,0-0,none,none,RegularlyTerminated,,,,True,1
+1000777,2001-09-08T14:00:00+00:00,True,GB1,,4,Leeds United,399,Bolton Wanderers,355,0-0,none,none,RegularlyTerminated,,,,True,1
+1000794,2001-09-16T13:00:00+00:00,True,GB1,,5,Charlton Athletic,358,Leeds United,399,0-2,none,none,RegularlyTerminated,,,,True,1
+1173248,2001-09-20T20:45:00+00:00,True,UEFA,First Round 1st leg,1,CS Marítimo,1301,Leeds United,399,1-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1173249,3-0,True,1
+1000814,2001-09-23T13:00:00+00:00,True,GB1,,7,Leeds United,399,Derby County,22,3-0,none,none,RegularlyTerminated,,,,True,1
+1173249,2001-09-27T19:00:00+00:00,True,UEFA,First Round 2nd leg,2,Leeds United,399,CS Marítimo,1301,3-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1173248,1-0,True,1
+1000826,2001-09-30T15:00:00+00:00,True,GB1,,8,Ipswich Town,677,Leeds United,399,1-2,none,none,RegularlyTerminated,,,,True,1
+3009762,2001-10-08T22:00:00+00:00,True,CGB,Third Round,3,Leicester City,1003,Leeds United,399,0-6,none,none,RegularlyTerminated,,,,True,1
+1001393,2001-10-13T11:00:00+00:00,True,GB1,,9,Liverpool FC,31,Leeds United,399,1-1,none,none,RegularlyTerminated,,,,True,1
+1173353,2001-10-18T19:00:00+00:00,True,UEFA,Second Round 1st leg,3,Leeds United,399,ESTAC Troyes,1095,4-2,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1173354,3-2,True,1
+1001411,2001-10-21T15:00:00+00:00,True,GB1,,10,Leeds United,399,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,,True,1
+1001413,2001-10-27T11:00:00+00:00,True,GB1,,11,Manchester United,985,Leeds United,399,1-1,none,none,RegularlyTerminated,,,,True,1
+1173354,2001-11-01T19:45:00+00:00,True,UEFA,Second Round 2nd leg,4,ESTAC Troyes,1095,Leeds United,399,3-2,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1173353,4-2,True,1
+1001430,2001-11-04T12:00:00+00:00,True,GB1,,12,Leeds United,399,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+1001440,2001-11-18T15:00:00+00:00,True,GB1,,13,Sunderland AFC,289,Leeds United,399,2-0,none,none,RegularlyTerminated,,,,True,1
+1159934,2001-11-22T19:15:00+00:00,True,UEFA,3rd round 1st leg,5,Grasshopper Club Zurich,504,Leeds United,399,1-2,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1159935,2-2,True,1
+1001450,2001-11-25T15:00:00+00:00,True,GB1,,14,Leeds United,399,Aston Villa,405,1-1,none,none,RegularlyTerminated,,,,True,1
+3009747,2001-11-27T23:00:00+00:00,True,CGB,Round of 16,4,Leeds United,399,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,,True,1
+1159935,2001-12-06T20:00:00+00:00,True,UEFA,3rd round 2nd leg,6,Leeds United,399,Grasshopper Club Zurich,504,2-2,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1159934,1-2,True,1
+1000806,2001-12-19T19:45:00+00:00,True,GB1,,6,Leeds United,399,Everton FC,29,3-2,none,none,RegularlyTerminated,,,,True,1
+1021675,2002-01-30T20:00:00+00:00,True,GB1,,24,Chelsea FC,631,Leeds United,399,2-0,none,none,RegularlyTerminated,,,,True,1
+1021684,2002-02-03T12:00:00+00:00,True,GB1,,25,Leeds United,399,Liverpool FC,31,0-4,none,none,RegularlyTerminated,,,,True,1
+1021703,2002-02-24T15:00:00+00:00,True,GB1,,27,Leeds United,399,Charlton Athletic,358,0-0,none,none,RegularlyTerminated,,,,True,1
+1023287,2002-03-06T19:45:00+00:00,True,GB1,,29,Leeds United,399,Ipswich Town,677,2-0,none,none,RegularlyTerminated,,,,True,1
+1023298,2002-03-17T14:00:00+00:00,True,GB1,,30,Leeds United,399,Blackburn Rovers,164,3-1,none,none,RegularlyTerminated,,,,True,1
+1023312,2002-03-30T12:00:00+00:00,True,GB1,,32,Leeds United,399,Manchester United,985,3-4,none,none,RegularlyTerminated,,,,True,1
+1023328,2002-04-01T14:00:00+00:00,True,GB1,,33,Tottenham Hotspur,148,Leeds United,399,2-1,none,none,RegularlyTerminated,,,,True,1
+1023339,2002-04-07T15:00:00+00:00,True,GB1,,34,Leeds United,399,Sunderland AFC,289,2-0,none,none,RegularlyTerminated,,,,True,1
+1023349,2002-04-13T14:00:00+00:00,True,GB1,,35,Aston Villa,405,Leeds United,399,0-1,none,none,RegularlyTerminated,,,,True,1
+1023360,2002-04-20T14:00:00+00:00,True,GB1,,36,Leeds United,399,Fulham FC,931,0-1,none,none,RegularlyTerminated,,,,True,1
+1023367,2002-04-27T14:00:00+00:00,True,GB1,,37,Derby County,22,Leeds United,399,0-1,none,none,RegularlyTerminated,,,,True,1
+1023381,2002-05-11T14:00:00+00:00,True,GB1,,38,Leeds United,399,Middlesbrough FC,641,1-0,none,none,RegularlyTerminated,,,,True,1
+19718,2002-08-17T14:00:00+00:00,True,GB1,,1,Leeds United,399,Manchester City,281,3-0,none,none,RegularlyTerminated,,,,True,1
+992740,2002-08-24T16:30:00+00:00,True,GB1,,2,West Bromwich Albion,984,Leeds United,399,1-3,none,none,RegularlyTerminated,,,,True,1
+992767,2002-08-28T18:45:00+00:00,True,GB1,,3,Leeds United,399,Sunderland AFC,289,0-1,none,none,RegularlyTerminated,,,,True,1
+997877,2002-09-15T15:05:00+00:00,True,GB1,,6,Tottenham Hotspur,148,West Ham United,379,3-2,none,none,RegularlyTerminated,,,,True,1
+997884,2002-09-21T14:00:00+00:00,True,GB1,,7,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+997896,2002-09-28T14:00:00+00:00,True,GB1,,8,Tottenham Hotspur,148,Middlesbrough FC,641,0-3,none,none,RegularlyTerminated,,,,True,1
+2815575,2002-09-30T22:00:00+00:00,True,CGB,Second Round,3,Tottenham Hotspur,148,Cardiff City,603,1-0,none,none,RegularlyTerminated,,,,True,1
+997906,2002-10-06T14:00:00+00:00,True,GB1,,9,Blackburn Rovers,164,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+997916,2002-10-20T15:05:00+00:00,True,GB1,,10,Tottenham Hotspur,148,Bolton Wanderers,355,3-1,none,none,RegularlyTerminated,,,,True,1
+997922,2002-10-26T14:00:00+00:00,True,GB1,,11,Liverpool FC,31,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+997933,2002-11-03T14:00:00+00:00,True,GB1,,12,Tottenham Hotspur,148,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,,True,1
+2815663,2002-11-05T23:00:00+00:00,True,CGB,Third Round,4,Burnley FC,1132,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+997948,2002-11-10T16:05:00+00:00,True,GB1,,13,Sunderland AFC,289,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+997953,2002-11-16T15:00:00+00:00,True,GB1,,14,Arsenal FC,11,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+998026,2002-11-24T14:00:00+00:00,True,GB1,,15,Tottenham Hotspur,148,Leeds United,399,2-0,none,none,RegularlyTerminated,,,,True,1
+998032,2002-11-30T15:00:00+00:00,True,GB1,,16,Birmingham City,337,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+998046,2002-12-08T16:05:00+00:00,True,GB1,,17,Tottenham Hotspur,148,West Bromwich Albion,984,3-1,none,none,RegularlyTerminated,,,,True,1
+998054,2002-12-15T14:00:00+00:00,True,GB1,,18,Tottenham Hotspur,148,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,,True,1
+998067,2002-12-23T20:00:00+00:00,True,GB1,,19,Manchester City,281,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,,True,1
+998069,2002-12-26T12:00:00+00:00,True,GB1,,20,Tottenham Hotspur,148,Charlton Athletic,358,2-2,none,none,RegularlyTerminated,,,,True,1
+998086,2002-12-29T14:00:00+00:00,True,GB1,,21,Newcastle United,762,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+998089,2003-01-01T15:00:00+00:00,True,GB1,,22,Southampton FC,180,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+2838837,2003-01-03T23:00:00+00:00,True,FAC,Third Round,5,Southampton FC,180,Tottenham Hotspur,148,4-0,none,none,RegularlyTerminated,,,,True,1
+998106,2003-01-12T14:00:00+00:00,True,GB1,,23,Tottenham Hotspur,148,Everton FC,29,4-3,none,none,RegularlyTerminated,,,,True,1
+998121,2003-01-18T15:00:00+00:00,True,GB1,,24,Aston Villa,405,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+998133,2003-01-29T19:45:00+00:00,True,GB1,,25,Tottenham Hotspur,148,Newcastle United,762,0-1,none,none,RegularlyTerminated,,,,True,1
+998148,2003-02-08T15:00:00+00:00,True,GB1,,27,Tottenham Hotspur,148,Sunderland AFC,289,4-1,none,none,RegularlyTerminated,,,,True,1
+998195,2003-03-24T20:00:00+00:00,True,GB1,,31,Bolton Wanderers,355,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+998198,2003-04-05T14:00:00+00:00,True,GB1,,32,Tottenham Hotspur,148,Birmingham City,337,2-1,none,none,RegularlyTerminated,,,,True,1
+998211,2003-04-12T14:00:00+00:00,True,GB1,,33,Leeds United,399,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,,True,1
+998216,2003-04-18T14:00:00+00:00,True,GB1,,34,Tottenham Hotspur,148,Manchester City,281,0-2,none,none,RegularlyTerminated,,,,True,1
+998230,2003-04-21T14:00:00+00:00,True,GB1,,35,West Bromwich Albion,984,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,,True,1
+998245,2003-04-27T15:05:00+00:00,True,GB1,,36,Tottenham Hotspur,148,Manchester United,985,0-2,none,none,RegularlyTerminated,,,,True,1
+998248,2003-05-03T14:00:00+00:00,True,GB1,,37,Middlesbrough FC,641,Tottenham Hotspur,148,5-1,none,none,RegularlyTerminated,,,,True,1
+998267,2003-05-11T14:00:00+00:00,True,GB1,,38,Tottenham Hotspur,148,Blackburn Rovers,164,0-4,none,none,RegularlyTerminated,,,,True,1
+449,2003-08-16T11:00:00+00:00,True,GB1,,1,Birmingham City,337,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+1440,2003-09-20T14:00:00+00:00,True,GB1,,6,Tottenham Hotspur,148,Southampton FC,180,1-3,none,none,RegularlyTerminated,,,,True,1
+2815840,2003-09-24T18:45:00+00:00,True,CGB,Second Round,2,Coventry City,990,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,,True,1
+1668,2003-09-28T15:05:00+00:00,True,GB1,,7,Manchester City,281,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+1836,2003-10-04T14:00:00+00:00,True,GB1,,8,Tottenham Hotspur,148,Everton FC,29,3-0,none,none,RegularlyTerminated,,,,True,1
+2074,2003-10-19T13:00:00+00:00,True,GB1,,9,Leicester City,1003,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+2275,2003-10-26T16:05:00+00:00,True,GB1,,10,Tottenham Hotspur,148,Middlesbrough FC,641,0-0,none,none,RegularlyTerminated,,,,True,1
+2816304,2003-10-29T19:45:00+00:00,True,CGB,Third Round,3,Tottenham Hotspur,148,West Ham United,379,1-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2452,2003-11-01T15:00:00+00:00,True,GB1,,11,Tottenham Hotspur,148,Bolton Wanderers,355,0-1,none,none,RegularlyTerminated,,,,True,1
+2655,2003-11-08T15:00:00+00:00,True,GB1,,12,Arsenal FC,11,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+2873,2003-11-23T16:05:00+00:00,True,GB1,,13,Tottenham Hotspur,148,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,,True,1
+3049,2003-11-29T15:00:00+00:00,True,GB1,,14,Blackburn Rovers,164,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+2816338,2003-12-03T19:45:00+00:00,True,CGB,Round of 16,4,Tottenham Hotspur,148,Manchester City,281,3-1,none,none,RegularlyTerminated,,,,True,1
+3249,2003-12-06T15:00:00+00:00,True,GB1,,15,Tottenham Hotspur,148,Wolverhampton Wanderers,543,5-2,none,none,RegularlyTerminated,,,,True,1
+3452,2003-12-13T15:00:00+00:00,True,GB1,,16,Newcastle United,762,Tottenham Hotspur,148,4-0,none,none,RegularlyTerminated,,,,True,1
+2816363,2003-12-17T19:45:00+00:00,True,CGB,Quarter-Finals,5,Tottenham Hotspur,148,Middlesbrough FC,641,5-6,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3673,2003-12-21T16:05:00+00:00,True,GB1,,17,Tottenham Hotspur,148,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+3815,2003-12-26T15:00:00+00:00,True,GB1,,18,Portsmouth FC,1020,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+3996,2003-12-28T15:00:00+00:00,True,GB1,,19,Tottenham Hotspur,148,Charlton Athletic,358,0-1,none,none,RegularlyTerminated,,,,True,1
+2817580,2004-01-02T23:00:00+00:00,True,FAC,Third Round,5,Tottenham Hotspur,148,Crystal Palace,873,3-0,none,none,RegularlyTerminated,,,,True,1
+4163,2004-01-07T19:45:00+00:00,True,GB1,,20,Tottenham Hotspur,148,Birmingham City,337,4-1,none,none,RegularlyTerminated,,,,True,1
+4348,2004-01-10T15:00:00+00:00,True,GB1,,21,Leeds United,399,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+4507,2004-01-17T15:00:00+00:00,True,GB1,,22,Tottenham Hotspur,148,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+2286254,2004-01-25T12:00:00+00:00,True,FAC,Fourth Round,7,Manchester City,281,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+4712,2004-01-31T15:00:00+00:00,True,GB1,,23,Fulham FC,931,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+2286255,2004-02-04T19:45:00+00:00,True,FAC,4th round deciders,8,Tottenham Hotspur,148,Manchester City,281,3-4,none,none,RegularlyTerminated,,,,True,1
+4914,2004-02-07T15:00:00+00:00,True,GB1,,24,Tottenham Hotspur,148,Portsmouth FC,1020,4-3,none,none,RegularlyTerminated,,,,True,1
+5127,2004-02-11T20:00:00+00:00,True,GB1,,25,Charlton Athletic,358,Tottenham Hotspur,148,2-4,none,none,RegularlyTerminated,,,,True,1
+5324,2004-02-22T16:05:00+00:00,True,GB1,,26,Tottenham Hotspur,148,Leicester City,1003,4-4,none,none,RegularlyTerminated,,,,True,1
+5545,2004-03-09T20:00:00+00:00,True,GB1,,27,Middlesbrough FC,641,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+5751,2004-03-14T15:00:00+00:00,True,GB1,,28,Tottenham Hotspur,148,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,,True,1
+5943,2004-03-20T15:00:00+00:00,True,GB1,,29,Manchester United,985,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+6144,2004-03-27T15:00:00+00:00,True,GB1,,30,Southampton FC,180,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+6351,2004-04-03T14:00:00+00:00,True,GB1,,31,Tottenham Hotspur,148,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,,True,1
+6558,2004-04-09T19:00:00+00:00,True,GB1,,32,Everton FC,29,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+6763,2004-04-12T14:00:00+00:00,True,GB1,,33,Tottenham Hotspur,148,Manchester City,281,1-1,none,none,RegularlyTerminated,,,,True,1
+6970,2004-04-17T14:00:00+00:00,True,GB1,,34,Bolton Wanderers,355,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+7185,2004-04-25T15:05:00+00:00,True,GB1,,35,Tottenham Hotspur,148,Arsenal FC,11,2-2,none,none,RegularlyTerminated,,,,True,1
+7232,2004-05-02T14:00:00+00:00,True,GB1,,36,Aston Villa,405,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+7276,2004-05-08T14:00:00+00:00,True,GB1,,37,Tottenham Hotspur,148,Blackburn Rovers,164,1-0,none,none,RegularlyTerminated,,,,True,1
+7325,2004-05-15T14:00:00+00:00,True,GB1,,38,Wolverhampton Wanderers,543,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+28563,2004-08-25T18:45:00+00:00,True,GB1,,3,West Bromwich Albion,984,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+28659,2004-08-28T14:00:00+00:00,True,GB1,,4,Tottenham Hotspur,148,Birmingham City,337,1-0,none,none,RegularlyTerminated,,,,True,1
+28676,2004-09-12T15:05:00+00:00,True,GB1,,5,Tottenham Hotspur,148,Norwich City,1123,0-0,none,none,RegularlyTerminated,,,,True,1
+28686,2004-09-19T15:05:00+00:00,True,GB1,,6,Chelsea FC,631,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+2816466,2004-09-22T18:45:00+00:00,True,CGB,Second Round,2,Oldham Athletic,1078,Tottenham Hotspur,148,0-6,none,none,RegularlyTerminated,,,,True,1
+28689,2004-09-25T14:00:00+00:00,True,GB1,,7,Tottenham Hotspur,148,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+28702,2004-10-02T14:00:00+00:00,True,GB1,,8,Everton FC,29,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+28708,2004-10-18T19:00:00+00:00,True,GB1,,9,Portsmouth FC,1020,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+28349,2004-10-23T14:00:00+00:00,True,GB1,,10,Tottenham Hotspur,148,Bolton Wanderers,355,1-2,none,none,RegularlyTerminated,,,,True,1
+2816484,2004-10-27T19:00:00+00:00,True,CGB,Third Round,3,Bolton Wanderers,355,Tottenham Hotspur,148,3-4,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+28366,2004-10-29T22:00:00+00:00,True,GB1,,11,Fulham FC,931,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+28369,2004-11-06T15:00:00+00:00,True,GB1,,12,Tottenham Hotspur,148,Charlton Athletic,358,2-3,none,none,RegularlyTerminated,,,,True,1
+2816506,2004-11-09T19:45:00+00:00,True,CGB,Fourth Round,4,Burnley FC,1132,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,,True,1
+28378,2004-11-13T12:00:00+00:00,True,GB1,,13,Tottenham Hotspur,148,Arsenal FC,11,4-5,none,none,RegularlyTerminated,,,,True,1
+28393,2004-11-22T20:00:00+00:00,True,GB1,,14,Aston Villa,405,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+28398,2004-11-28T15:00:00+00:00,True,GB1,,15,Tottenham Hotspur,148,Middlesbrough FC,641,2-0,none,none,RegularlyTerminated,,,,True,1
+2816520,2004-12-01T19:45:00+00:00,True,CGB,Quarter-Finals,5,Tottenham Hotspur,148,Liverpool FC,31,4-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+28411,2004-12-04T17:15:00+00:00,True,GB1,,16,Blackburn Rovers,164,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+28421,2004-12-11T14:00:00+00:00,True,GB1,,17,Manchester City,281,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+28429,2004-12-18T15:00:00+00:00,True,GB1,,18,Tottenham Hotspur,148,Southampton FC,180,5-1,none,none,RegularlyTerminated,,,,True,1
+28439,2004-12-26T15:00:00+00:00,True,GB1,,19,Norwich City,1123,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+28459,2004-12-28T15:00:00+00:00,True,GB1,,20,Tottenham Hotspur,148,Crystal Palace,873,1-1,none,none,RegularlyTerminated,,,,True,1
+28469,2005-01-01T15:00:00+00:00,True,GB1,,21,Tottenham Hotspur,148,Everton FC,29,5-2,none,none,RegularlyTerminated,,,,True,1
+28487,2005-01-04T20:00:00+00:00,True,GB1,,22,Manchester United,985,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+2266112,2005-01-08T15:00:00+00:00,True,FAC,Third Round,5,Tottenham Hotspur,148,Brighton & Hove Albion,1237,2-1,none,none,RegularlyTerminated,,,,True,1
+28489,2005-01-15T15:00:00+00:00,True,GB1,,23,Tottenham Hotspur,148,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,,True,1
+28505,2005-01-22T15:00:00+00:00,True,GB1,,24,Crystal Palace,873,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+2266131,2005-01-29T15:00:00+00:00,True,FAC,Fourth Round,7,West Bromwich Albion,984,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+28511,2005-02-01T20:00:00+00:00,True,GB1,,25,Bolton Wanderers,355,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+28519,2005-02-05T15:00:00+00:00,True,GB1,,26,Tottenham Hotspur,148,Portsmouth FC,1020,3-1,none,none,RegularlyTerminated,,,,True,1
+2266143,2005-02-12T17:30:00+00:00,True,FAC,4th round deciders,8,Tottenham Hotspur,148,West Bromwich Albion,984,3-1,none,none,RegularlyTerminated,,,,True,1
+2266151,2005-02-20T15:00:00+00:00,True,FAC,Fifth Round,9,Tottenham Hotspur,148,Nottingham Forest,703,1-1,none,none,RegularlyTerminated,,,,True,1
+28539,2005-02-26T15:00:00+00:00,True,GB1,,28,Tottenham Hotspur,148,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+2266156,2005-03-02T19:45:00+00:00,True,FAC,5th round deciders,10,Nottingham Forest,703,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,,True,1
+28550,2005-03-05T15:00:00+00:00,True,GB1,,29,Southampton FC,180,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+2266160,2005-03-13T16:00:00+00:00,True,FAC,Sixth Round,11,Newcastle United,762,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+28535,2005-03-16T20:00:00+00:00,True,GB1,,27,Charlton Athletic,358,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+28569,2005-03-19T15:00:00+00:00,True,GB1,,30,Tottenham Hotspur,148,Manchester City,281,2-1,none,none,RegularlyTerminated,,,,True,1
+28590,2005-04-10T15:05:00+00:00,True,GB1,,32,Tottenham Hotspur,148,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,,True,1
+28600,2005-04-16T14:00:00+00:00,True,GB1,,33,Liverpool FC,31,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,,True,1
+28612,2005-04-20T18:45:00+00:00,True,GB1,,34,Tottenham Hotspur,148,West Bromwich Albion,984,1-1,none,none,RegularlyTerminated,,,,True,1
+28619,2005-04-23T14:00:00+00:00,True,GB1,,35,Arsenal FC,11,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+28628,2005-05-01T12:00:00+00:00,True,GB1,,36,Tottenham Hotspur,148,Aston Villa,405,5-1,none,none,RegularlyTerminated,,,,True,1
+28645,2005-05-07T14:00:00+00:00,True,GB1,,37,Middlesbrough FC,641,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+28648,2005-05-15T14:00:00+00:00,True,GB1,,38,Tottenham Hotspur,148,Blackburn Rovers,164,0-0,none,none,RegularlyTerminated,,,,True,1
+35806,2005-08-20T14:00:00+00:00,True,GB1,,2,Tottenham Hotspur,148,Middlesbrough FC,641,2-0,none,none,RegularlyTerminated,,,,True,1
+35819,2005-08-24T19:00:00+00:00,True,GB1,,3,Blackburn Rovers,164,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+35835,2005-09-10T14:00:00+00:00,True,GB1,,5,Tottenham Hotspur,148,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+35845,2005-09-17T16:15:00+00:00,True,GB1,,6,Aston Villa,405,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+2524602,2005-09-20T18:45:00+00:00,True,CGB,Second Round,2,Grimsby Town,1034,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+35865,2005-09-26T19:00:00+00:00,True,GB1,,7,Tottenham Hotspur,148,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+37810,2005-10-01T14:00:00+00:00,True,GB1,,8,Charlton Athletic,358,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,,True,1
+37822,2005-10-15T14:00:00+00:00,True,GB1,,9,Tottenham Hotspur,148,Everton FC,29,2-0,none,none,RegularlyTerminated,,,,True,1
+37832,2005-10-22T14:00:00+00:00,True,GB1,,10,Manchester United,985,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+37842,2005-10-29T12:00:00+00:00,True,GB1,,11,Tottenham Hotspur,148,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,,True,1
+37856,2005-11-07T21:00:00+00:00,True,GB1,,12,Bolton Wanderers,355,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+37864,2005-11-20T14:00:00+00:00,True,GB1,,13,Tottenham Hotspur,148,West Ham United,379,1-1,none,none,RegularlyTerminated,,,,True,1
+37875,2005-11-26T16:00:00+00:00,True,GB1,,14,Wigan Athletic,1071,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+37884,2005-12-03T16:00:00+00:00,True,GB1,,15,Tottenham Hotspur,148,Sunderland AFC,289,3-2,none,none,RegularlyTerminated,,,,True,1
+37894,2005-12-12T21:00:00+00:00,True,GB1,,16,Tottenham Hotspur,148,Portsmouth FC,1020,3-1,none,none,RegularlyTerminated,,,,True,1
+37902,2005-12-18T14:30:00+00:00,True,GB1,,17,Middlesbrough FC,641,Tottenham Hotspur,148,3-3,none,none,RegularlyTerminated,,,,True,1
+37915,2005-12-26T14:00:00+00:00,True,GB1,,18,Tottenham Hotspur,148,Birmingham City,337,2-0,none,none,RegularlyTerminated,,,,True,1
+37925,2005-12-28T20:45:00+00:00,True,GB1,,19,West Bromwich Albion,984,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+37935,2005-12-31T14:00:00+00:00,True,GB1,,20,Tottenham Hotspur,148,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,,True,1
+37944,2006-01-04T21:00:00+00:00,True,GB1,,21,Manchester City,281,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+945507,2006-01-08T18:30:00+00:00,True,FAC,Third Round,5,Leicester City,1003,Tottenham Hotspur,148,3-2,none,none,RegularlyTerminated,,,,True,1
+37951,2006-01-14T16:00:00+00:00,True,GB1,,22,Liverpool FC,31,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+37964,2006-01-21T16:00:00+00:00,True,GB1,,23,Tottenham Hotspur,148,Aston Villa,405,0-0,none,none,RegularlyTerminated,,,,True,1
+37975,2006-01-31T21:00:00+00:00,True,GB1,,24,Fulham FC,931,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+37983,2006-02-05T14:30:00+00:00,True,GB1,,25,Tottenham Hotspur,148,Charlton Athletic,358,3-1,none,none,RegularlyTerminated,,,,True,1
+37993,2006-02-12T14:30:00+00:00,True,GB1,,26,Sunderland AFC,289,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+38004,2006-02-19T14:15:00+00:00,True,GB1,,27,Tottenham Hotspur,148,Wigan Athletic,1071,2-2,none,none,RegularlyTerminated,,,,True,1
+38012,2006-03-05T17:00:00+00:00,True,GB1,,28,Tottenham Hotspur,148,Blackburn Rovers,164,3-2,none,none,RegularlyTerminated,,,,True,1
+38021,2006-03-11T13:45:00+00:00,True,GB1,,29,Chelsea FC,631,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+38027,2006-03-18T18:15:00+00:00,True,GB1,,30,Birmingham City,337,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+38044,2006-03-27T19:00:00+00:00,True,GB1,,31,Tottenham Hotspur,148,West Bromwich Albion,984,2-1,none,none,RegularlyTerminated,,,,True,1
+38053,2006-04-01T14:00:00+00:00,True,GB1,,32,Newcastle United,762,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+38064,2006-04-08T11:45:00+00:00,True,GB1,,33,Tottenham Hotspur,148,Manchester City,281,2-1,none,none,RegularlyTerminated,,,,True,1
+38070,2006-04-15T14:00:00+00:00,True,GB1,,34,Everton FC,29,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+38083,2006-04-17T14:00:00+00:00,True,GB1,,35,Tottenham Hotspur,148,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+38086,2006-04-22T14:00:00+00:00,True,GB1,,36,Arsenal FC,11,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+38103,2006-04-29T14:00:00+00:00,True,GB1,,37,Tottenham Hotspur,148,Bolton Wanderers,355,1-0,none,none,RegularlyTerminated,,,,True,1
+38115,2006-05-07T14:00:00+00:00,True,GB1,,38,West Ham United,379,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+55444,2006-08-19T16:15:00+00:00,True,GB1,,1,Bolton Wanderers,355,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+55448,2006-08-22T19:00:00+00:00,True,GB1,,2,Tottenham Hotspur,148,Sheffield United,350,2-0,none,none,RegularlyTerminated,,,,True,1
+55456,2006-08-26T14:00:00+00:00,True,GB1,,3,Tottenham Hotspur,148,Everton FC,29,0-2,none,none,RegularlyTerminated,,,,True,1
+55467,2006-09-09T16:15:00+00:00,True,GB1,,4,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+66034,2006-09-14T18:00:00+00:00,True,UEFA,First Round 1st leg,1,SK Slavia Prague,62,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),66074,1-0,True,1
+55481,2006-09-17T14:00:00+00:00,True,GB1,,5,Tottenham Hotspur,148,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+55486,2006-09-23T11:45:00+00:00,True,GB1,,6,Liverpool FC,31,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+66074,2006-09-28T19:00:00+00:00,True,UEFA,First Round 2nd leg,2,Tottenham Hotspur,148,SK Slavia Prague,62,1-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),66034,0-1,True,1
+55504,2006-10-01T15:00:00+00:00,True,GB1,,7,Tottenham Hotspur,148,Portsmouth FC,1020,2-1,none,none,RegularlyTerminated,,,,True,1
+66386,2006-10-19T17:00:00+00:00,True,UEFA,Group B,3,Beşiktaş JK,114,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+55522,2006-10-22T14:00:00+00:00,True,GB1,,9,Tottenham Hotspur,148,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+1161358,2006-10-25T18:45:00+00:00,True,CGB,Third Round,3,Milton Keynes Dons,991,Tottenham Hotspur,148,0-5,none,none,RegularlyTerminated,,,,True,1
+55533,2006-10-28T14:00:00+00:00,True,GB1,,10,Watford FC,1010,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+66419,2006-11-02T20:00:00+00:00,True,UEFA,Group B,4,Tottenham Hotspur,148,Club Brugge KV,2282,3-1,none,none,RegularlyTerminated,,,,True,1
+55545,2006-11-05T16:00:00+00:00,True,GB1,,11,Tottenham Hotspur,148,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,,True,1
+55554,2006-11-12T13:30:00+00:00,True,GB1,,12,Reading FC,1032,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+66431,2006-11-23T19:30:00+00:00,True,UEFA,Group B,5,Bayer 04 Leverkusen,15,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+55571,2006-11-26T15:00:00+00:00,True,GB1,,14,Tottenham Hotspur,148,Wigan Athletic,1071,3-1,none,none,RegularlyTerminated,,,,True,1
+55582,2006-12-02T16:00:00+00:00,True,GB1,,15,Arsenal FC,11,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+55593,2006-12-05T20:45:00+00:00,True,GB1,,16,Tottenham Hotspur,148,Middlesbrough FC,641,2-1,none,none,RegularlyTerminated,,,,True,1
+66771,2007-01-07T16:00:00+00:00,True,FAC,Third Round,5,Cardiff City,603,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+55663,2007-01-13T16:00:00+00:00,True,GB1,,23,Tottenham Hotspur,148,Newcastle United,762,2-3,none,none,RegularlyTerminated,,,,True,1
+66813,2007-01-17T20:00:00+00:00,True,FAC,Third Round Replay,6,Tottenham Hotspur,148,Cardiff City,603,4-0,none,none,RegularlyTerminated,,,,True,1
+55668,2007-01-20T16:00:00+00:00,True,GB1,,24,Fulham FC,931,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+1160999,2007-01-24T20:00:00+00:00,True,CGB,Semi-Finals 1st Leg,6,Tottenham Hotspur,148,Arsenal FC,11,2-2,none,none,RegularlyTerminated,2nd,1161000,3-1,True,1
+66824,2007-01-27T15:00:00+00:00,True,FAC,Fourth Round,7,Tottenham Hotspur,148,Southend United,2793,3-1,none,none,RegularlyTerminated,,,,True,1
+1161000,2007-01-31T19:45:00+00:00,True,CGB,Semi-Finals 2nd Leg,7,Arsenal FC,11,Tottenham Hotspur,148,3-1,n.V.,after_extra_time,RegularlyTerminated,1st,1160999,2-2,True,1
+55693,2007-02-03T16:00:00+00:00,True,GB1,,26,Tottenham Hotspur,148,Manchester United,985,0-4,none,none,RegularlyTerminated,,,,True,1
+55704,2007-02-10T15:00:00+00:00,True,GB1,,27,Sheffield United,350,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+66841,2007-02-18T16:00:00+00:00,True,FAC,Fifth Round,9,Fulham FC,931,Tottenham Hotspur,148,0-4,none,none,RegularlyTerminated,,,,True,1
+55682,2007-02-21T20:00:00+00:00,True,GB1,,25,Everton FC,29,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+55713,2007-02-25T15:00:00+00:00,True,GB1,,28,Tottenham Hotspur,148,Bolton Wanderers,355,4-1,none,none,RegularlyTerminated,,,,True,1
+66658,2007-03-08T21:35:00+00:00,True,UEFA,Last 16 1st Leg,10,SC Braga,1075,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,2nd,67380,3-2,True,1
+67380,2007-03-14T20:15:00+00:00,True,UEFA,Last 16 2nd Leg,11,Tottenham Hotspur,148,SC Braga,1075,3-2,none,none,RegularlyTerminated,1st,66658,2-3,True,1
+67531,2007-03-19T20:05:00+00:00,True,FAC,6th round deciders,12,Tottenham Hotspur,148,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,,True,1
+55743,2007-04-01T15:00:00+00:00,True,GB1,,31,Tottenham Hotspur,148,Reading FC,1032,1-0,none,none,RegularlyTerminated,,,,True,1
+67669,2007-04-05T18:45:00+00:00,True,UEFA,Quarter-Finals 1st Leg,12,Sevilla FC,368,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,2nd,67673,2-2,True,1
+67673,2007-04-12T18:45:00+00:00,True,UEFA,Quarter-Finals 2nd Leg,13,Tottenham Hotspur,148,Sevilla FC,368,2-2,none,none,RegularlyTerminated,1st,67669,2-1,True,1
+55775,2007-04-15T12:30:00+00:00,True,GB1,,34,Wigan Athletic,1071,Tottenham Hotspur,148,3-3,none,none,RegularlyTerminated,,,,True,1
+55783,2007-04-21T11:45:00+00:00,True,GB1,,35,Tottenham Hotspur,148,Arsenal FC,11,2-2,none,none,RegularlyTerminated,,,,True,1
+55791,2007-04-28T14:00:00+00:00,True,GB1,,36,Middlesbrough FC,641,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,,True,1
+55798,2007-05-07T19:00:00+00:00,True,GB1,,37,Charlton Athletic,358,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+55763,2007-05-10T19:00:00+00:00,True,GB1,,33,Tottenham Hotspur,148,Blackburn Rovers,164,1-1,none,none,RegularlyTerminated,,,,True,1
+55814,2007-05-13T15:00:00+00:00,True,GB1,,38,Tottenham Hotspur,148,Manchester City,281,2-1,none,none,RegularlyTerminated,,,,True,1
+74703,2007-08-11T11:45:00+00:00,True,GB1,,1,Sunderland AFC,289,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+74713,2007-08-14T18:00:00+00:00,True,GB1,,2,Tottenham Hotspur,148,Everton FC,29,1-3,none,none,RegularlyTerminated,,,,True,1
+81506,2007-08-18T14:00:00+00:00,True,GB1,,3,Tottenham Hotspur,148,Derby County,22,4-0,none,none,RegularlyTerminated,,,,True,1
+81520,2007-08-26T15:00:00+00:00,True,GB1,,4,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+81523,2007-09-01T14:00:00+00:00,True,GB1,,5,Fulham FC,931,Tottenham Hotspur,148,3-3,none,none,RegularlyTerminated,,,,True,1
+81533,2007-09-15T12:30:00+00:00,True,GB1,,6,Tottenham Hotspur,148,Arsenal FC,11,1-3,none,none,RegularlyTerminated,,,,True,1
+84497,2007-09-20T18:00:00+00:00,True,UEFA,First Round 1st leg,1,Tottenham Hotspur,148,Anorthosis Famagusta,3899,6-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),84504,1-1,True,1
+81549,2007-09-23T14:00:00+00:00,True,GB1,,7,Bolton Wanderers,355,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+947040,2007-09-26T19:00:00+00:00,True,CGB,Third Round,3,Tottenham Hotspur,148,Middlesbrough FC,641,2-0,none,none,RegularlyTerminated,,,,True,1
+81556,2007-10-01T19:00:00+00:00,True,GB1,,8,Tottenham Hotspur,148,Aston Villa,405,4-4,none,none,RegularlyTerminated,,,,True,1
+84504,2007-10-04T13:45:00+00:00,True,UEFA,First Round 2nd leg,2,Anorthosis Famagusta,3899,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),84497,6-1,True,1
+81566,2007-10-07T13:00:00+00:00,True,GB1,,9,Liverpool FC,31,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,,True,1
+81578,2007-10-22T19:00:00+00:00,True,GB1,,10,Newcastle United,762,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+85469,2007-10-25T19:00:00+00:00,True,UEFA,Group G,3,Tottenham Hotspur,148,Getafe CF,3709,1-2,none,none,RegularlyTerminated,,,,True,1
+81590,2007-10-28T16:00:00+00:00,True,GB1,,11,Tottenham Hotspur,148,Blackburn Rovers,164,1-2,none,none,RegularlyTerminated,,,,True,1
+947048,2007-10-31T20:00:00+00:00,True,CGB,Round of 16,4,Tottenham Hotspur,148,Blackpool FC,1181,2-0,none,none,RegularlyTerminated,,,,True,1
+81596,2007-11-03T15:00:00+00:00,True,GB1,,12,Middlesbrough FC,641,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+85485,2007-11-08T16:00:00+00:00,True,UEFA,Group G,4,Hapoel Tel Aviv,1017,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+81610,2007-11-11T15:00:00+00:00,True,GB1,,13,Tottenham Hotspur,148,Wigan Athletic,1071,4-0,none,none,RegularlyTerminated,,,,True,1
+81619,2007-11-25T13:30:00+00:00,True,GB1,,14,West Ham United,379,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+87755,2007-11-29T19:45:00+00:00,True,UEFA,Group G,5,Tottenham Hotspur,148,Aalborg BK,1053,3-2,none,none,RegularlyTerminated,,,,True,1
+81629,2007-12-02T16:00:00+00:00,True,GB1,,15,Tottenham Hotspur,148,Birmingham City,337,2-3,none,none,RegularlyTerminated,,,,True,1
+88161,2007-12-06T19:45:00+00:00,True,UEFA,Group G,6,RSC Anderlecht,58,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+81651,2007-12-22T12:45:00+00:00,True,GB1,,18,Arsenal FC,11,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+81668,2007-12-26T13:00:00+00:00,True,GB1,,19,Tottenham Hotspur,148,Fulham FC,931,5-1,none,none,RegularlyTerminated,,,,True,1
+81678,2007-12-29T15:00:00+00:00,True,GB1,,20,Tottenham Hotspur,148,Reading FC,1032,6-4,none,none,RegularlyTerminated,,,,True,1
+81682,2008-01-01T17:20:00+00:00,True,GB1,,21,Aston Villa,405,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+88452,2008-01-05T15:00:00+00:00,True,FAC,Third Round,5,Tottenham Hotspur,148,Reading FC,1032,2-2,none,none,RegularlyTerminated,,,,True,1
+947054,2008-01-09T19:45:00+00:00,True,CGB,Semi-Finals 1st Leg,6,Arsenal FC,11,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,2nd,947055,5-1,True,1
+81694,2008-01-12T15:00:00+00:00,True,GB1,,22,Chelsea FC,631,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+88476,2008-01-15T20:00:00+00:00,True,FAC,Third Round Replay,6,Reading FC,1032,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+81709,2008-01-19T15:00:00+00:00,True,GB1,,23,Tottenham Hotspur,148,Sunderland AFC,289,2-0,none,none,RegularlyTerminated,,,,True,1
+947055,2008-01-22T20:00:00+00:00,True,CGB,Semi-Finals 2nd Leg,7,Tottenham Hotspur,148,Arsenal FC,11,5-1,none,none,RegularlyTerminated,1st,947054,1-1,True,1
+88672,2008-01-27T14:00:00+00:00,True,FAC,Fourth Round,7,Manchester United,985,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+81719,2008-01-30T20:00:00+00:00,True,GB1,,24,Everton FC,29,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+81729,2008-02-02T15:00:00+00:00,True,GB1,,25,Tottenham Hotspur,148,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+81735,2008-02-09T15:00:00+00:00,True,GB1,,26,Derby County,22,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,,True,1
+89325,2008-02-14T20:00:00+00:00,True,UEFA,3rd round 1st leg,8,SK Slavia Prague,62,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),88953,1-1,True,1
+88953,2008-02-21T19:45:00+00:00,True,UEFA,3rd round 2nd leg,9,Tottenham Hotspur,148,SK Slavia Prague,62,1-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),89325,1-2,True,1
+947057,2008-02-24T15:00:00+00:00,True,CGB,Final,8,Chelsea FC,631,Tottenham Hotspur,148,1-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+81752,2008-03-01T15:00:00+00:00,True,GB1,,28,Birmingham City,337,Tottenham Hotspur,148,4-1,none,none,RegularlyTerminated,,,,True,1
+89578,2008-03-06T20:05:00+00:00,True,UEFA,Last 16 1st Leg,10,Tottenham Hotspur,148,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,2nd,89586,6-5,True,1
+81779,2008-03-09T15:00:00+00:00,True,GB1,,30,Tottenham Hotspur,148,West Ham United,379,4-0,none,none,RegularlyTerminated,,,,True,1
+89586,2008-03-12T19:45:00+00:00,True,UEFA,Last 16 2nd Leg,11,PSV Eindhoven,383,Tottenham Hotspur,148,6-5,n.E.,after_shootout,RegularlyTerminated,1st,89578,0-1,True,1
+81766,2008-03-16T16:00:00+00:00,True,GB1,,29,Manchester City,281,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+81749,2008-03-19T20:00:00+00:00,True,GB1,,27,Tottenham Hotspur,148,Chelsea FC,631,4-4,none,none,RegularlyTerminated,,,,True,1
+81790,2008-03-22T12:45:00+00:00,True,GB1,,31,Tottenham Hotspur,148,Portsmouth FC,1020,2-0,none,none,RegularlyTerminated,,,,True,1
+81800,2008-03-30T13:00:00+00:00,True,GB1,,32,Tottenham Hotspur,148,Newcastle United,762,1-4,none,none,RegularlyTerminated,,,,True,1
+81803,2008-04-05T13:00:00+00:00,True,GB1,,33,Blackburn Rovers,164,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+81820,2008-04-12T13:00:00+00:00,True,GB1,,34,Tottenham Hotspur,148,Middlesbrough FC,641,1-1,none,none,RegularlyTerminated,,,,True,1
+81830,2008-04-19T13:00:00+00:00,True,GB1,,35,Wigan Athletic,1071,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+81838,2008-04-26T13:00:00+00:00,True,GB1,,36,Tottenham Hotspur,148,Bolton Wanderers,355,1-1,none,none,RegularlyTerminated,,,,True,1
+81856,2008-05-03T13:00:00+00:00,True,GB1,,37,Reading FC,1032,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+81858,2008-05-11T13:00:00+00:00,True,GB1,,38,Tottenham Hotspur,148,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+923015,2008-08-13T18:00:00+00:00,True,CLQ,3rd round 1st leg,5,Standard Liège,3057,Liverpool FC,31,0-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),923622,1-0,True,1
+921443,2008-08-16T16:30:00+00:00,True,GB1,,1,Sunderland AFC,289,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+921450,2008-08-23T14:00:00+00:00,True,GB1,,2,Liverpool FC,31,Middlesbrough FC,641,2-1,none,none,RegularlyTerminated,,,,True,1
+923622,2008-08-27T19:05:00+00:00,True,CLQ,3rd round 2nd leg,6,Liverpool FC,31,Standard Liège,3057,1-0,n.V.,after_extra_time,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),923015,0-0,True,1
+923125,2008-08-31T15:00:00+00:00,True,GB1,,3,Aston Villa,405,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+923130,2008-09-13T11:45:00+00:00,True,GB1,,4,Liverpool FC,31,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+923736,2008-09-16T18:45:00+00:00,True,CL,Group D,1,Olympique Marseille,244,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+923947,2008-09-20T14:00:00+00:00,True,GB1,,5,Liverpool FC,31,Stoke City,512,0-0,none,none,RegularlyTerminated,,,,True,1
+929553,2008-09-23T19:00:00+00:00,True,CGB,Third Round,3,Liverpool FC,31,Crewe Alexandra,1042,2-1,none,none,RegularlyTerminated,,,,True,1
+923957,2008-09-27T11:45:00+00:00,True,GB1,,6,Everton FC,29,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+923862,2008-10-01T18:45:00+00:00,True,CL,Group D,2,Liverpool FC,31,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,,True,1
+923967,2008-10-05T14:00:00+00:00,True,GB1,,7,Manchester City,281,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+926247,2008-10-18T14:00:00+00:00,True,GB1,,8,Liverpool FC,31,Wigan Athletic,1071,3-2,none,none,RegularlyTerminated,,,,True,1
+923879,2008-10-22T18:45:00+00:00,True,CL,Group D,3,Atlético de Madrid,13,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+926259,2008-10-26T13:30:00+00:00,True,GB1,,9,Chelsea FC,631,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+926270,2008-10-29T20:00:00+00:00,True,GB1,,10,Liverpool FC,31,Portsmouth FC,1020,1-0,none,none,RegularlyTerminated,,,,True,1
+926288,2008-11-01T17:30:00+00:00,True,GB1,,11,Tottenham Hotspur,148,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+923886,2008-11-04T19:45:00+00:00,True,CL,Group D,4,Liverpool FC,31,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,,True,1
+928539,2008-11-08T17:30:00+00:00,True,GB1,,12,Liverpool FC,31,West Bromwich Albion,984,3-0,none,none,RegularlyTerminated,,,,True,1
+928549,2008-11-15T12:45:00+00:00,True,GB1,,13,Bolton Wanderers,355,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+928559,2008-11-22T15:00:00+00:00,True,GB1,,14,Liverpool FC,31,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+930688,2008-12-01T20:00:00+00:00,True,GB1,,15,Liverpool FC,31,West Ham United,379,0-0,none,none,RegularlyTerminated,,,,True,1
+923918,2008-12-09T19:45:00+00:00,True,CL,Group D,6,PSV Eindhoven,383,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+930715,2008-12-21T16:00:00+00:00,True,GB1,,18,Arsenal FC,11,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+930721,2008-12-26T15:00:00+00:00,True,GB1,,19,Liverpool FC,31,Bolton Wanderers,355,3-0,none,none,RegularlyTerminated,,,,True,1
+933459,2009-01-03T17:25:00+00:00,True,FAC,Third Round,5,Preston North End,466,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+933621,2009-01-19T20:00:00+00:00,True,GB1,,22,Liverpool FC,31,Everton FC,29,1-1,none,none,RegularlyTerminated,,,,True,1
+934250,2009-01-28T19:45:00+00:00,True,GB1,,23,Wigan Athletic,1071,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+934269,2009-02-08T13:30:00+00:00,True,GB1,,25,Tottenham Hotspur,148,Arsenal FC,11,0-0,none,none,RegularlyTerminated,,,,True,1
+936009,2009-02-23T20:00:00+00:00,True,GB1,,26,Hull City,3008,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+936028,2009-03-04T20:00:00+00:00,True,GB1,,28,Tottenham Hotspur,148,Middlesbrough FC,641,4-0,none,none,RegularlyTerminated,,,,True,1
+936018,2009-03-07T15:00:00+00:00,True,GB1,,27,Sunderland AFC,289,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+936037,2009-03-15T16:00:00+00:00,True,GB1,,29,Aston Villa,405,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+936046,2009-03-21T15:30:00+00:00,True,GB1,,30,Tottenham Hotspur,148,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,,True,1
+940292,2009-04-04T11:45:00+00:00,True,GB1,,31,Blackburn Rovers,164,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+940348,2009-04-11T14:00:00+00:00,True,GB1,,32,Tottenham Hotspur,148,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+940360,2009-04-19T12:30:00+00:00,True,GB1,,33,Tottenham Hotspur,148,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,,True,1
+940370,2009-04-25T16:30:00+00:00,True,GB1,,34,Manchester United,985,Tottenham Hotspur,148,5-2,none,none,RegularlyTerminated,,,,True,1
+943628,2009-05-02T14:00:00+00:00,True,GB1,,35,Tottenham Hotspur,148,West Bromwich Albion,984,1-0,none,none,RegularlyTerminated,,,,True,1
+943635,2009-05-09T14:00:00+00:00,True,GB1,,36,Everton FC,29,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+943649,2009-05-16T14:00:00+00:00,True,GB1,,37,Tottenham Hotspur,148,Manchester City,281,2-1,none,none,RegularlyTerminated,,,,True,1
+943658,2009-05-24T15:00:00+00:00,True,GB1,,38,Liverpool FC,31,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+954260,2009-08-16T15:00:00+00:00,True,GB1,,1,Tottenham Hotspur,148,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+954265,2009-08-19T19:00:00+00:00,True,GB1,,2,Hull City,3008,Tottenham Hotspur,148,1-5,none,none,RegularlyTerminated,,,,True,1
+954276,2009-08-23T12:30:00+00:00,True,GB1,,3,West Ham United,379,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+954287,2009-08-29T14:00:00+00:00,True,GB1,,4,Tottenham Hotspur,148,Birmingham City,337,2-1,none,none,RegularlyTerminated,,,,True,1
+954297,2009-09-12T16:30:00+00:00,True,GB1,,5,Tottenham Hotspur,148,Manchester United,985,1-3,none,none,RegularlyTerminated,,,,True,1
+954518,2009-09-20T15:00:00+00:00,True,GB1,,6,Chelsea FC,631,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+971278,2009-09-23T18:45:00+00:00,True,CGB,Third Round,3,Preston North End,466,Tottenham Hotspur,148,1-5,none,none,RegularlyTerminated,,,,True,1
+954532,2009-09-26T14:00:00+00:00,True,GB1,,7,Tottenham Hotspur,148,Burnley FC,1132,5-0,none,none,RegularlyTerminated,,,,True,1
+954536,2009-10-03T14:00:00+00:00,True,GB1,,8,Bolton Wanderers,355,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,,True,1
+954550,2009-10-17T14:00:00+00:00,True,GB1,,9,Portsmouth FC,1020,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+954561,2009-10-24T14:00:00+00:00,True,GB1,,10,Tottenham Hotspur,148,Stoke City,512,0-1,none,none,RegularlyTerminated,,,,True,1
+974563,2009-10-27T20:00:00+00:00,True,CGB,Round of 16,4,Tottenham Hotspur,148,Everton FC,29,2-0,none,none,RegularlyTerminated,,,,True,1
+960954,2009-10-31T12:45:00+00:00,True,GB1,,11,Arsenal FC,11,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+960967,2009-11-07T15:00:00+00:00,True,GB1,,12,Tottenham Hotspur,148,Sunderland AFC,289,2-0,none,none,RegularlyTerminated,,,,True,1
+960991,2009-11-28T17:30:00+00:00,True,GB1,,14,Aston Villa,405,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+981629,2009-12-01T20:00:00+00:00,True,CGB,Quarter-Finals,5,Manchester United,985,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+961014,2009-12-12T15:00:00+00:00,True,GB1,,16,Tottenham Hotspur,148,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+961027,2009-12-19T15:00:00+00:00,True,GB1,,18,Blackburn Rovers,164,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+961038,2009-12-26T13:00:00+00:00,True,GB1,,19,Fulham FC,931,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,,True,1
+988768,2010-01-02T15:00:00+00:00,True,FAC,Third Round,5,Tottenham Hotspur,148,Peterborough United,1072,4-0,none,none,RegularlyTerminated,,,,True,1
+961073,2010-01-16T15:00:00+00:00,True,GB1,,22,Tottenham Hotspur,148,Hull City,3008,0-0,none,none,RegularlyTerminated,,,,True,1
+961060,2010-01-20T20:00:00+00:00,True,GB1,,21,Liverpool FC,31,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+993207,2010-01-23T17:15:00+00:00,True,FAC,Fourth Round,7,Tottenham Hotspur,148,Leeds United,399,2-2,none,none,RegularlyTerminated,,,,True,1
+961078,2010-01-26T20:00:00+00:00,True,GB1,,23,Tottenham Hotspur,148,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+961086,2010-01-30T15:00:00+00:00,True,GB1,,24,Birmingham City,337,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+975434,2010-02-02T19:30:00+00:00,True,SC1,,18,Kilmarnock FC,2553,Celtic FC,371,1-0,none,none,RegularlyTerminated,,,,True,1
+997710,2010-02-07T12:15:00+00:00,True,SFA,Round of 16,9,Dunfermline Athletic FC,1270,Celtic FC,371,2-4,none,none,RegularlyTerminated,,,,True,1
+985026,2010-02-10T19:45:00+00:00,True,SC1,,24,Celtic FC,371,Heart of Midlothian FC,43,2-0,none,none,RegularlyTerminated,,,,True,1
+985032,2010-02-13T15:00:00+00:00,True,SC1,,25,Aberdeen FC,370,Celtic FC,371,4-4,none,none,RegularlyTerminated,,,,True,1
+985038,2010-02-20T15:00:00+00:00,True,SC1,,26,Celtic FC,371,Dundee United FC,1519,1-0,none,none,RegularlyTerminated,,,,True,1
+985048,2010-02-28T12:30:00+00:00,True,SC1,,27,Rangers FC,124,Celtic FC,371,1-0,none,none,RegularlyTerminated,,,,True,1
+985050,2010-03-07T13:15:00+00:00,True,SC1,,28,Falkirk FC,1191,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+999551,2010-03-13T12:15:00+00:00,True,SFA,Quarter-Finals,11,Kilmarnock FC,2553,Celtic FC,371,0-3,none,none,RegularlyTerminated,,,,True,1
+985080,2010-03-20T15:00:00+00:00,True,SC1,,29,Celtic FC,371,St. Johnstone FC,2578,3-0,none,none,RegularlyTerminated,,,,True,1
+985090,2010-03-24T19:45:00+00:00,True,SC1,,30,St. Mirren FC,465,Celtic FC,371,4-0,none,none,RegularlyTerminated,,,,True,1
+985092,2010-03-27T15:00:00+00:00,True,SC1,,31,Celtic FC,371,Kilmarnock FC,2553,3-1,none,none,RegularlyTerminated,,,,True,1
+985097,2010-04-04T12:15:00+00:00,True,SC1,,32,Hibernian FC,903,Celtic FC,371,0-1,none,none,RegularlyTerminated,,,,True,1
+1005327,2010-04-10T11:15:00+00:00,True,SFA,Semi-Finals,13,Celtic FC,371,Ross County FC,2759,0-2,none,none,RegularlyTerminated,,,,True,1
+985105,2010-04-13T18:45:00+00:00,True,SC1,,33,Celtic FC,371,Motherwell FC,987,2-1,none,none,RegularlyTerminated,,,,True,1
+1008041,2010-04-17T11:15:00+00:00,True,SC1,,34,Celtic FC,371,Hibernian FC,903,3-2,none,none,RegularlyTerminated,,,,True,1
+1008051,2010-04-25T11:15:00+00:00,True,SC1,,35,Dundee United FC,1519,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+1010571,2010-05-01T14:00:00+00:00,True,SC1,,36,Celtic FC,371,Motherwell FC,987,4-0,none,none,RegularlyTerminated,,,,True,1
+1010575,2010-05-04T18:45:00+00:00,True,SC1,,37,Celtic FC,371,Rangers FC,124,2-1,none,none,RegularlyTerminated,,,,True,1
+1010584,2010-05-09T12:30:00+00:00,True,SC1,,38,Heart of Midlothian FC,43,Celtic FC,371,1-2,none,none,RegularlyTerminated,,,,True,1
+1028917,2010-08-14T11:45:00+00:00,True,GB1,,1,Tottenham Hotspur,148,Manchester City,281,0-0,none,none,RegularlyTerminated,,,,True,1
+1042722,2010-08-17T18:45:00+00:00,True,CLQ,Qualifying Round 1st leg,7,BSC Young Boys,452,Tottenham Hotspur,148,3-2,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1042732,4-0,True,1
+1042732,2010-08-25T18:45:00+00:00,True,CLQ,Qualifying Round 2nd leg,8,Tottenham Hotspur,148,BSC Young Boys,452,4-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1042722,3-2,True,1
+1029370,2010-09-11T14:00:00+00:00,True,GB1,,4,West Bromwich Albion,984,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+1050069,2010-09-14T18:45:00+00:00,True,CL,Group A,1,SV Werder Bremen,86,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,,True,1
+1029380,2010-09-18T14:00:00+00:00,True,GB1,,5,Tottenham Hotspur,148,Wolverhampton Wanderers,543,3-1,none,none,RegularlyTerminated,,,,True,1
+1050883,2010-09-21T18:45:00+00:00,True,CGB,Third Round,3,Tottenham Hotspur,148,Arsenal FC,11,1-4,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+1029391,2010-09-25T14:00:00+00:00,True,GB1,,6,West Ham United,379,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+1050093,2010-09-29T18:45:00+00:00,True,CL,Group A,2,Tottenham Hotspur,148,FC Twente Enschede,317,4-1,none,none,RegularlyTerminated,,,,True,1
+1050109,2010-10-20T18:45:00+00:00,True,CL,Group A,3,Inter Milan,46,Tottenham Hotspur,148,4-3,none,none,RegularlyTerminated,,,,True,1
+1029430,2010-10-30T16:30:00+00:00,True,GB1,,10,Manchester United,985,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+1050150,2010-12-07T19:45:00+00:00,True,CL,Group A,6,FC Twente Enschede,317,Tottenham Hotspur,148,3-3,none,none,RegularlyTerminated,,,,True,1
+1029515,2010-12-12T16:00:00+00:00,True,GB1,,17,Tottenham Hotspur,148,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,,True,1
+1029567,2011-01-05T20:00:00+00:00,True,GB1,,22,Everton FC,29,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+1029593,2011-02-02T20:00:00+00:00,True,GB1,,25,Blackpool FC,1181,West Ham United,379,1-3,none,none,RegularlyTerminated,,,,True,1
+1029606,2011-02-06T13:30:00+00:00,True,GB1,,26,West Ham United,379,Birmingham City,337,0-1,none,none,RegularlyTerminated,,,,True,1
+1082895,2011-03-13T14:00:00+00:00,True,FAC,Sixth Round,11,Stoke City,512,West Ham United,379,2-1,none,none,RegularlyTerminated,,,,True,1
+2194186,2011-03-15T14:00:00+00:00,True,GBR,,18,West Ham United U21,9267,Newcastle United U21,9253,4-2,none,none,RegularlyTerminated,,,,True,1
+1029657,2011-04-02T11:45:00+00:00,True,GB1,,31,West Ham United,379,Manchester United,985,2-4,none,none,RegularlyTerminated,,,,True,1
+1029662,2011-04-09T14:00:00+00:00,True,GB1,,32,Bolton Wanderers,355,West Ham United,379,3-0,none,none,RegularlyTerminated,,,,True,1
+1029677,2011-04-16T14:00:00+00:00,True,GB1,,33,West Ham United,379,Aston Villa,405,1-2,none,none,RegularlyTerminated,,,,True,1
+1029683,2011-04-23T16:30:00+00:00,True,GB1,,34,Chelsea FC,631,West Ham United,379,3-0,none,none,RegularlyTerminated,,,,True,1
+1029695,2011-05-01T15:10:00+00:00,True,GB1,,35,Manchester City,281,West Ham United,379,2-1,none,none,RegularlyTerminated,,,,True,1
+1029707,2011-05-07T14:00:00+00:00,True,GB1,,36,West Ham United,379,Blackburn Rovers,164,1-1,none,none,RegularlyTerminated,,,,True,1
+1029718,2011-05-15T15:00:00+00:00,True,GB1,,37,Wigan Athletic,1071,West Ham United,379,3-2,none,none,RegularlyTerminated,,,,True,1
+1136152,2011-08-21T02:30:00+00:00,True,MLS1,,23,Los Angeles Galaxy,1061,San Jose Earthquakes,218,2-0,none,none,RegularlyTerminated,,,,True,1
+1135859,2011-08-26T02:00:00+00:00,True,CCL,Group A,4,Los Angeles Galaxy,1061,LD Alajuelense,6478,2-0,none,none,RegularlyTerminated,,,,True,1
+1143370,2011-09-10T03:00:00+00:00,True,MLS1,,25,Los Angeles Galaxy,1061,Colorado Rapids,1247,1-0,none,none,RegularlyTerminated,,,,True,1
+1141130,2011-09-14T00:00:00+00:00,True,CCL,Group A,5,Club Atlético Morelia,5623,Los Angeles Galaxy,1061,2-1,none,none,RegularlyTerminated,,,,True,1
+1143389,2011-09-18T02:30:00+00:00,True,MLS1,,26,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,3-0,none,none,RegularlyTerminated,,,,True,1
+1142345,2011-09-22T02:00:00+00:00,True,CCL,Group A,6,LD Alajuelense,6478,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+1150331,2011-10-02T02:30:00+00:00,True,MLS1,,28,Los Angeles Galaxy,1061,Real Salt Lake City,6643,2-1,none,none,RegularlyTerminated,,,,True,1
+1160252,2011-10-30T19:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,2,Red Bull New York,623,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,2nd,1160257,2-1,True,1
+1160257,2011-11-04T03:00:00+00:00,True,POUS,Quarter-Finals 2nd Leg,3,Los Angeles Galaxy,1061,Red Bull New York,623,2-1,none,none,RegularlyTerminated,1st,1160252,0-1,True,1
+1164892,2011-11-07T02:00:00+00:00,True,POUS,Semi-Finals,4,Los Angeles Galaxy,1061,Real Salt Lake City,6643,3-1,none,none,RegularlyTerminated,,,,True,1
+1165067,2011-11-21T02:00:00+00:00,True,POUS,Final,5,Los Angeles Galaxy,1061,Houston Dynamo FC,9168,1-0,none,none,RegularlyTerminated,,,,True,1
+1131546,2012-01-14T15:00:00+00:00,True,GB1,,21,Aston Villa,405,Everton FC,29,1-1,none,none,RegularlyTerminated,,,,True,1
+1131565,2012-01-21T15:00:00+00:00,True,GB1,,22,Wolverhampton Wanderers,543,Aston Villa,405,2-3,none,none,RegularlyTerminated,,,,True,1
+1180734,2012-01-29T16:00:00+00:00,True,FAC,Fourth Round,7,Arsenal FC,11,Aston Villa,405,3-2,none,none,RegularlyTerminated,,,,True,1
+1131572,2012-02-01T19:45:00+00:00,True,GB1,,23,Aston Villa,405,Queens Park Rangers,1039,2-2,none,none,RegularlyTerminated,,,,True,1
+1131580,2012-02-05T13:30:00+00:00,True,GB1,,24,Newcastle United,762,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,,True,1
+1131586,2012-02-12T16:00:00+00:00,True,GB1,,25,Aston Villa,405,Manchester City,281,0-1,none,none,RegularlyTerminated,,,,True,1
+1131605,2012-02-25T15:00:00+00:00,True,GB1,,26,Wigan Athletic,1071,Aston Villa,405,0-0,none,none,RegularlyTerminated,,,,True,1
+1165185,2012-03-08T01:00:00+00:00,True,CCL,Quarter-Finals 1st Leg,9,Toronto FC,11141,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,2nd,1165189,1-2,True,1
+1177920,2012-03-11T03:30:00+00:00,True,MLS1,,1,Los Angeles Galaxy,1061,Real Salt Lake City,6643,1-3,none,none,RegularlyTerminated,,,,True,1
+1165189,2012-03-15T02:00:00+00:00,True,CCL,Quarter-Finals 2nd Leg,10,Los Angeles Galaxy,1061,Toronto FC,11141,1-2,none,none,RegularlyTerminated,1st,1165185,2-2,True,1
+1177928,2012-03-18T23:00:00+00:00,True,MLS1,,2,Los Angeles Galaxy,1061,D.C. United,2440,3-1,none,none,RegularlyTerminated,,,,True,1
+1188247,2012-04-01T03:00:00+00:00,True,MLS1,,4,Los Angeles Galaxy,1061,New England Revolution,626,1-3,none,none,RegularlyTerminated,,,,True,1
+1188254,2012-04-07T20:00:00+00:00,True,MLS1,,5,Sporting Kansas City,4284,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+1188266,2012-04-15T02:30:00+00:00,True,MLS1,,6,Los Angeles Galaxy,1061,Portland Timbers,4291,3-1,none,none,RegularlyTerminated,,,,True,1
+2193218,2012-04-22T01:00:00+00:00,True,MLS1,,7,Colorado Rapids,1247,Los Angeles Galaxy,1061,1-2,none,none,RegularlyTerminated,,,,True,1
+2193233,2012-04-29T02:30:00+00:00,True,MLS1,,8,Los Angeles Galaxy,1061,FC Dallas,8816,1-1,none,none,RegularlyTerminated,,,,True,1
+2208042,2012-05-06T00:00:00+00:00,True,MLS1,,9,Los Angeles Galaxy,1061,Red Bull New York,623,0-1,none,none,RegularlyTerminated,,,,True,1
+2208054,2012-05-12T20:00:00+00:00,True,MLS1,,10,CF Montréal,4078,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2214193,2012-06-24T02:30:00+00:00,True,MLS1,,15,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,3-0,none,none,RegularlyTerminated,,,,True,1
+2219377,2012-07-01T02:00:00+00:00,True,MLS1,,16,San Jose Earthquakes,218,Los Angeles Galaxy,1061,4-3,none,none,RegularlyTerminated,,,,True,1
+2219384,2012-07-05T02:30:00+00:00,True,MLS1,,17,Los Angeles Galaxy,1061,Philadelphia Union,25467,1-2,none,none,RegularlyTerminated,,,,True,1
+2219390,2012-07-08T19:00:00+00:00,True,MLS1,,18,Chicago Fire FC,432,Los Angeles Galaxy,1061,0-2,none,none,RegularlyTerminated,,,,True,1
+2219401,2012-07-15T03:00:00+00:00,True,MLS1,,19,Portland Timbers,4291,Los Angeles Galaxy,1061,3-5,none,none,RegularlyTerminated,,,,True,1
+2219409,2012-07-19T02:00:00+00:00,True,MLS1,,20,Vancouver Whitecaps FC,6321,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2221823,2012-07-22T02:00:00+00:00,True,MLS1,,21,Los Angeles Galaxy,1061,CD Chivas USA (2004 - 2014),6642,3-1,none,none,RegularlyTerminated,,,,True,1
+2221828,2012-07-29T00:00:00+00:00,True,MLS1,,22,FC Dallas,8816,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,,True,1
+2221841,2012-08-06T01:00:00+00:00,True,MLS1,,23,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,4-0,none,none,RegularlyTerminated,,,,True,1
+2247832,2012-08-13T03:00:00+00:00,True,MLS1,,24,CD Chivas USA (2004 - 2014),6642,Los Angeles Galaxy,1061,0-4,none,none,RegularlyTerminated,,,,True,1
+2247838,2012-08-15T23:00:00+00:00,True,MLS1,,25,Columbus Crew,813,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2220592,2012-08-24T03:00:00+00:00,True,CCL,Group 5,2,Los Angeles Galaxy,1061,AD Isidro Metapán,11167,5-2,none,none,RegularlyTerminated,,,,True,1
+2247870,2012-08-26T23:00:00+00:00,True,MLS1,,26,Los Angeles Galaxy,1061,FC Dallas,8816,2-0,none,none,RegularlyTerminated,,,,True,1
+2256708,2012-09-02T02:00:00+00:00,True,MLS1,,27,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,2-0,none,none,RegularlyTerminated,,,,True,1
+2256718,2012-09-15T03:00:00+00:00,True,MLS1,,29,Los Angeles Galaxy,1061,Colorado Rapids,1247,2-0,none,none,RegularlyTerminated,,,,True,1
+2256735,2012-09-23T02:30:00+00:00,True,MLS1,,30,Los Angeles Galaxy,1061,Toronto FC,11141,4-2,none,none,RegularlyTerminated,,,,True,1
+2256755,2012-09-30T23:00:00+00:00,True,MLS1,,31,Colorado Rapids,1247,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2256810,2012-10-07T01:00:00+00:00,True,MLS1,,32,Los Angeles Galaxy,1061,Real Salt Lake City,6643,1-2,none,none,RegularlyTerminated,,,,True,1
+2256821,2012-10-21T23:00:00+00:00,True,MLS1,,33,San Jose Earthquakes,218,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2256833,2012-10-29T01:00:00+00:00,True,MLS1,,34,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,1-0,none,none,RegularlyTerminated,,,,True,1
+2270534,2012-11-02T02:30:00+00:00,True,POUS,Qualifying Round,1,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,2-1,none,none,RegularlyTerminated,,,,True,1
+2270996,2012-11-05T02:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,2,Los Angeles Galaxy,1061,San Jose Earthquakes,218,0-1,none,none,RegularlyTerminated,2nd,2270997,1-3,True,1
+2270997,2012-11-08T04:00:00+00:00,True,POUS,Quarter-Finals 2nd Leg,3,San Jose Earthquakes,218,Los Angeles Galaxy,1061,1-3,none,none,RegularlyTerminated,1st,2270996,0-1,True,1
+2273170,2012-11-12T02:00:00+00:00,True,POUS,Semi-Finals 1st Leg,4,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,3-0,none,none,RegularlyTerminated,2nd,2273172,2-1,True,1
+2273172,2012-11-19T02:00:00+00:00,True,POUS,Semi-Finals 2nd Leg,5,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,2-1,none,none,RegularlyTerminated,1st,2273170,3-0,True,1
+2281018,2012-12-01T21:30:00+00:00,True,POUS,Final,6,Los Angeles Galaxy,1061,Houston Dynamo FC,9168,3-1,none,none,RegularlyTerminated,,,,True,1
+2285618,2013-03-03T22:00:00+00:00,True,MLS1,,1,Los Angeles Galaxy,1061,Chicago Fire FC,432,4-0,none,none,RegularlyTerminated,,,,True,1
+2270538,2013-03-08T01:00:00+00:00,True,CCL,Quarter-Finals 1st Leg,7,CS Herediano,2677,Los Angeles Galaxy,1061,0-0,none,none,RegularlyTerminated,2nd,2270542,4-1,True,1
+2270542,2013-03-14T02:00:00+00:00,True,CCL,Quarter-Finals 2nd Leg,8,Los Angeles Galaxy,1061,CS Herediano,2677,4-1,none,none,RegularlyTerminated,1st,2270538,0-0,True,1
+2286424,2013-03-17T21:00:00+00:00,True,MLS1,,3,Los Angeles Galaxy,1061,CD Chivas USA (2004 - 2014),6642,1-1,none,none,RegularlyTerminated,,,,True,1
+2301633,2013-04-04T02:00:00+00:00,True,CCL,Semi-Finals 1st Leg,9,Los Angeles Galaxy,1061,CF Monterrey,2407,1-2,none,none,RegularlyTerminated,2nd,2301635,1-0,True,1
+2301635,2013-04-11T02:00:00+00:00,True,CCL,Semi-Finals 2nd Leg,10,CF Monterrey,2407,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,1st,2301633,1-2,True,1
+2310091,2013-04-21T02:30:00+00:00,True,MLS1,,8,Los Angeles Galaxy,1061,Sporting Kansas City,4284,2-0,none,none,RegularlyTerminated,,,,True,1
+2315423,2013-05-15T23:30:00+00:00,True,MLS1,,13,Philadelphia Union,25467,Los Angeles Galaxy,1061,1-4,none,none,RegularlyTerminated,,,,True,1
+2315430,2013-05-19T17:00:00+00:00,True,MLS1,,13,Red Bull New York,623,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2315441,2013-05-27T03:00:00+00:00,True,MLS1,,14,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,4-0,none,none,RegularlyTerminated,,,,True,1
+2320218,2013-06-20T02:30:00+00:00,True,MLS1,,18,Los Angeles Galaxy,1061,Portland Timbers,4291,0-0,none,none,RegularlyTerminated,,,,True,1
+2320226,2013-06-24T03:00:00+00:00,True,MLS1,,18,CD Chivas USA (2004 - 2014),6642,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,,True,1
+2320924,2013-06-30T02:30:00+00:00,True,MLS1,,19,San Jose Earthquakes,218,Los Angeles Galaxy,1061,3-2,none,none,RegularlyTerminated,,,,True,1
+2323341,2013-07-05T02:30:00+00:00,True,MLS1,,20,Los Angeles Galaxy,1061,Columbus Crew,813,2-1,none,none,RegularlyTerminated,,,,True,1
+2323349,2013-07-08T02:30:00+00:00,True,MLS1,,21,Los Angeles Galaxy,1061,FC Dallas,8816,2-0,none,none,RegularlyTerminated,,,,True,1
+2328009,2013-07-14T03:00:00+00:00,True,MLS1,,22,Portland Timbers,4291,Los Angeles Galaxy,1061,2-1,none,none,RegularlyTerminated,,,,True,1
+2349634,2013-08-12T00:00:00+00:00,True,MLS1,,26,FC Dallas,8816,Los Angeles Galaxy,1061,3-3,none,none,RegularlyTerminated,,,,True,1
+2361133,2013-08-18T02:30:00+00:00,True,MLS1,,27,Los Angeles Galaxy,1061,Real Salt Lake City,6643,4-2,none,none,RegularlyTerminated,,,,True,1
+2326315,2013-08-21T02:00:00+00:00,True,CCL,Group 8,2,Los Angeles Galaxy,1061,CS Cartaginés,18577,2-0,none,none,RegularlyTerminated,,,,True,1
+2361161,2013-08-25T01:00:00+00:00,True,MLS1,,28,Vancouver Whitecaps FC,6321,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,,True,1
+2366332,2013-09-01T02:30:00+00:00,True,MLS1,,29,Los Angeles Galaxy,1061,San Jose Earthquakes,218,3-0,none,none,RegularlyTerminated,,,,True,1
+2367615,2013-09-14T20:00:00+00:00,True,MLS1,,31,D.C. United,2440,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2368298,2013-09-22T02:30:00+00:00,True,MLS1,,32,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,1-1,none,none,RegularlyTerminated,,,,True,1
+2368305,2013-09-29T19:30:00+00:00,True,MLS1,,33,Portland Timbers,4291,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2368316,2013-10-06T21:00:00+00:00,True,MLS1,,34,Los Angeles Galaxy,1061,CD Chivas USA (2004 - 2014),6642,5-0,none,none,RegularlyTerminated,,,,True,1
+2292870,2013-10-17T02:30:00+00:00,True,MLS1,,6,Los Angeles Galaxy,1061,CF Montréal,4078,1-0,none,none,RegularlyTerminated,,,,True,1
+2368333,2013-10-21T01:00:00+00:00,True,MLS1,,36,Los Angeles Galaxy,1061,San Jose Earthquakes,218,0-0,none,none,RegularlyTerminated,,,,True,1
+2368343,2013-10-28T01:00:00+00:00,True,MLS1,,37,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2375521,2013-11-04T02:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,2,Los Angeles Galaxy,1061,Real Salt Lake City,6643,1-0,none,none,RegularlyTerminated,2nd,2378385,2-0,True,1
+2378385,2013-11-08T02:00:00+00:00,True,POUS,Quarter-Finals 2nd Leg,3,Real Salt Lake City,6643,Los Angeles Galaxy,1061,2-0,n.V.,after_extra_time,RegularlyTerminated,1st,2375521,1-0,True,1
+2389069,2014-03-09T03:30:00+00:00,True,MLS1,,1,Los Angeles Galaxy,1061,Real Salt Lake City,6643,0-1,none,none,RegularlyTerminated,,,,True,1
+2378940,2014-03-13T02:00:00+00:00,True,CCL,Quarter-Finals 1st Leg,7,Los Angeles Galaxy,1061,Club Tijuana,13353,1-0,none,none,RegularlyTerminated,2nd,2378944,4-2,True,1
+2378944,2014-03-19T02:00:00+00:00,True,CCL,Quarter-Finals 2nd Leg,8,Club Tijuana,13353,Los Angeles Galaxy,1061,4-2,none,none,RegularlyTerminated,1st,2378940,1-0,True,1
+2446323,2014-03-22T20:00:00+00:00,True,MLS1,,3,Real Salt Lake City,6643,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2451222,2014-04-06T19:00:00+00:00,True,MLS1,,5,CD Chivas USA (2004 - 2014),6642,Los Angeles Galaxy,1061,0-3,none,none,RegularlyTerminated,,,,True,1
+2452025,2014-04-13T02:30:00+00:00,True,MLS1,,6,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,1-0,none,none,RegularlyTerminated,,,,True,1
+2452032,2014-04-19T23:00:00+00:00,True,MLS1,,7,Vancouver Whitecaps FC,6321,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2455543,2014-05-04T01:00:00+00:00,True,MLS1,,9,Colorado Rapids,1247,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2456715,2014-05-11T18:30:00+00:00,True,MLS1,,10,Portland Timbers,4291,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2457361,2014-05-18T00:30:00+00:00,True,MLS1,,11,Houston Dynamo FC,9168,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2457542,2014-05-22T02:30:00+00:00,True,MLS1,,12,Los Angeles Galaxy,1061,FC Dallas,8816,2-1,none,none,RegularlyTerminated,,,,True,1
+2457550,2014-05-26T01:00:00+00:00,True,MLS1,,12,Los Angeles Galaxy,1061,Philadelphia Union,25467,4-1,none,none,RegularlyTerminated,,,,True,1
+2457560,2014-06-01T21:00:00+00:00,True,MLS1,,13,Chicago Fire FC,432,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2484854,2014-06-24T22:00:00+00:00,True,MLSP,Fifth Round,5,North Carolina FC,11228,Los Angeles Galaxy,1061,1-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2480254,2014-06-29T02:30:00+00:00,True,MLS1,,15,San Jose Earthquakes,218,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,,True,1
+2480264,2014-07-05T03:00:00+00:00,True,MLS1,,16,Los Angeles Galaxy,1061,Portland Timbers,4291,2-2,none,none,RegularlyTerminated,,,,True,1
+2480276,2014-07-13T02:30:00+00:00,True,MLS1,,17,Los Angeles Galaxy,1061,Real Salt Lake City,6643,1-0,none,none,RegularlyTerminated,,,,True,1
+2480281,2014-07-17T02:30:00+00:00,True,MLS1,,18,Los Angeles Galaxy,1061,New England Revolution,626,5-1,none,none,RegularlyTerminated,,,,True,1
+2480283,2014-07-19T22:01:00+00:00,True,MLS1,,18,Sporting Kansas City,4284,Los Angeles Galaxy,1061,2-1,none,none,RegularlyTerminated,,,,True,1
+2480298,2014-07-29T02:00:00+00:00,True,MLS1,,19,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,0-3,none,none,RegularlyTerminated,,,,True,1
+2480304,2014-08-02T18:30:00+00:00,True,MLS1,,20,Los Angeles Galaxy,1061,Portland Timbers,4291,3-1,none,none,RegularlyTerminated,,,,True,1
+2480312,2014-08-09T02:30:00+00:00,True,MLS1,,21,Los Angeles Galaxy,1061,San Jose Earthquakes,218,2-2,none,none,RegularlyTerminated,,,,True,1
+2485882,2014-08-16T23:30:00+00:00,True,MLS1,,22,Columbus Crew,813,Los Angeles Galaxy,1061,4-1,none,none,RegularlyTerminated,,,,True,1
+2486915,2014-08-21T01:00:00+00:00,True,MLS1,,23,Colorado Rapids,1247,Los Angeles Galaxy,1061,3-4,none,none,RegularlyTerminated,,,,True,1
+2486923,2014-08-24T02:30:00+00:00,True,MLS1,,23,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,2-0,none,none,RegularlyTerminated,,,,True,1
+2490374,2014-09-01T00:00:00+00:00,True,MLS1,,24,CD Chivas USA (2004 - 2014),6642,Los Angeles Galaxy,1061,0-3,none,none,RegularlyTerminated,,,,True,1
+2496137,2014-09-10T23:30:00+00:00,True,MLS1,,26,CF Montréal,4078,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2496148,2014-09-14T19:00:00+00:00,True,MLS1,,26,San Jose Earthquakes,218,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2498736,2014-09-21T02:30:00+00:00,True,MLS1,,27,Los Angeles Galaxy,1061,FC Dallas,8816,2-1,none,none,RegularlyTerminated,,,,True,1
+2500533,2014-09-29T00:30:00+00:00,True,MLS1,,28,Los Angeles Galaxy,1061,Red Bull New York,623,4-0,none,none,RegularlyTerminated,,,,True,1
+2502404,2014-10-05T02:30:00+00:00,True,MLS1,,29,Los Angeles Galaxy,1061,Toronto FC,11141,3-0,none,none,RegularlyTerminated,,,,True,1
+2503869,2014-10-20T00:30:00+00:00,True,MLS1,,31,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,2-2,none,none,RegularlyTerminated,,,,True,1
+2510774,2014-11-02T00:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,2,Real Salt Lake City,6643,Los Angeles Galaxy,1061,0-0,none,none,RegularlyTerminated,2nd,2510779,5-0,True,1
+2510779,2014-11-10T00:30:00+00:00,True,POUS,Quarter-Finals 2nd Leg,3,Los Angeles Galaxy,1061,Real Salt Lake City,6643,5-0,none,none,RegularlyTerminated,1st,2510774,0-0,True,1
+2511577,2014-11-23T22:00:00+00:00,True,POUS,Semi-Finals 1st Leg,4,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,1-0,none,none,RegularlyTerminated,2nd,2511579,2-1,True,1
+2511579,2014-12-01T02:20:00+00:00,True,POUS,Semi-Finals 2nd Leg,5,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,2-1,none,none,RegularlyTerminated,1st,2511577,1-0,True,1
+2515869,2014-12-07T20:00:00+00:00,True,POUS,Final,6,Los Angeles Galaxy,1061,New England Revolution,626,2-1,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2538604,2015-03-07T03:00:00+00:00,True,MLS1,,1,Los Angeles Galaxy,1061,Chicago Fire FC,432,2-0,none,none,RegularlyTerminated,,,,True,1
+2546760,2015-03-15T23:00:00+00:00,True,MLS1,,2,Portland Timbers,4291,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2546762,2015-03-22T02:30:00+00:00,True,MLS1,,3,Los Angeles Galaxy,1061,Houston Dynamo FC,9168,1-1,none,none,RegularlyTerminated,,,,True,1
+2549297,2015-04-05T02:00:00+00:00,True,MLS1,,5,Vancouver Whitecaps FC,6321,Los Angeles Galaxy,1061,2-0,none,none,RegularlyTerminated,,,,True,1
+2553175,2015-05-23T02:30:00+00:00,True,MLS1,,12,Los Angeles Galaxy,1061,Houston Dynamo FC,9168,1-0,none,none,RegularlyTerminated,,,,True,1
+2553194,2015-05-28T02:30:00+00:00,True,MLS1,,13,Los Angeles Galaxy,1061,Real Salt Lake City,6643,1-0,none,none,RegularlyTerminated,,,,True,1
+2553306,2015-06-07T02:30:00+00:00,True,MLS1,,14,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,0-1,none,none,RegularlyTerminated,,,,True,1
+2573362,2015-06-18T02:30:00+00:00,True,MLSP,Fourth Round,5,Los Angeles Galaxy,1061,PSA Elite,36462,6-1,none,none,RegularlyTerminated,,,,True,1
+2553320,2015-06-21T02:30:00+00:00,True,MLS1,,16,Los Angeles Galaxy,1061,Philadelphia Union,25467,5-1,none,none,RegularlyTerminated,,,,True,1
+2553330,2015-06-25T03:00:00+00:00,True,MLS1,,17,Los Angeles Galaxy,1061,Portland Timbers,4291,5-0,none,none,RegularlyTerminated,,,,True,1
+2553337,2015-06-28T02:30:00+00:00,True,MLS1,,17,San Jose Earthquakes,218,Los Angeles Galaxy,1061,3-1,none,none,RegularlyTerminated,,,,True,1
+2553347,2015-07-05T02:30:00+00:00,True,MLS1,,18,Los Angeles Galaxy,1061,Toronto FC,11141,4-0,none,none,RegularlyTerminated,,,,True,1
+2586623,2015-07-15T02:00:00+00:00,True,MLSP,Quarter-Finals,7,Real Salt Lake City,6643,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2553359,2015-07-18T03:00:00+00:00,True,MLS1,,20,Los Angeles Galaxy,1061,San Jose Earthquakes,218,5-2,none,none,RegularlyTerminated,,,,True,1
+2558169,2015-07-26T01:00:00+00:00,True,MLS1,,21,Houston Dynamo FC,9168,Los Angeles Galaxy,1061,3-0,none,none,RegularlyTerminated,,,,True,1
+2558180,2015-08-02T01:00:00+00:00,True,MLS1,,22,Colorado Rapids,1247,Los Angeles Galaxy,1061,1-3,none,none,RegularlyTerminated,,,,True,1
+2558248,2015-08-09T20:00:00+00:00,True,MLS1,,23,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,3-1,none,none,RegularlyTerminated,,,,True,1
+2558254,2015-08-16T01:00:00+00:00,True,MLS1,,24,FC Dallas,8816,Los Angeles Galaxy,1061,1-2,none,none,RegularlyTerminated,,,,True,1
+2609508,2015-08-19T02:00:00+00:00,True,CCL,Group D,2,Los Angeles Galaxy,1061,Comunicaciones FC,9709,5-0,none,none,RegularlyTerminated,,,,True,1
+2558269,2015-08-23T19:00:00+00:00,True,MLS1,,25,Los Angeles Galaxy,1061,New York City FC,40058,5-1,none,none,RegularlyTerminated,,,,True,1
+2558272,2015-08-29T03:00:00+00:00,True,MLS1,,26,San Jose Earthquakes,218,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2558294,2015-09-13T02:30:00+00:00,True,MLS1,,28,Los Angeles Galaxy,1061,CF Montréal,4078,0-0,none,none,RegularlyTerminated,,,,True,1
+2558308,2015-09-20T01:30:00+00:00,True,MLS1,,29,Real Salt Lake City,6643,Los Angeles Galaxy,1061,3-0,none,none,RegularlyTerminated,,,,True,1
+2558320,2015-09-28T01:30:00+00:00,True,MLS1,,30,Los Angeles Galaxy,1061,FC Dallas,8816,3-2,none,none,RegularlyTerminated,,,,True,1
+2558332,2015-10-05T01:30:00+00:00,True,MLS1,,31,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2558347,2015-10-18T23:00:00+00:00,True,MLS1,,33,Los Angeles Galaxy,1061,Portland Timbers,4291,2-5,none,none,RegularlyTerminated,,,,True,1
+2558355,2015-10-25T23:00:00+00:00,True,MLS1,,34,Sporting Kansas City,4284,Los Angeles Galaxy,1061,2-1,none,none,RegularlyTerminated,,,,True,1
+2639185,2015-10-29T02:00:00+00:00,True,POUS,Qualifying Round,1,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,3-2,none,none,RegularlyTerminated,,,,True,1
+2635773,2016-02-25T03:00:00+00:00,True,CCL,Quarter-Finals 1st Leg,7,Los Angeles Galaxy,1061,Santos Laguna,1403,0-0,none,none,RegularlyTerminated,2nd,2635777,4-0,True,1
+2635777,2016-03-02T03:00:00+00:00,True,CCL,Quarter-Finals 2nd Leg,8,Santos Laguna,1403,Los Angeles Galaxy,1061,4-0,none,none,RegularlyTerminated,1st,2635773,0-0,True,1
+2655732,2016-03-07T03:00:00+00:00,True,MLS1,,1,Los Angeles Galaxy,1061,D.C. United,2440,4-1,none,none,RegularlyTerminated,,,,True,1
+2655738,2016-03-13T00:00:00+00:00,True,MLS1,,2,Colorado Rapids,1247,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2662594,2016-03-20T02:30:00+00:00,True,MLS1,,3,Los Angeles Galaxy,1061,San Jose Earthquakes,218,3-1,none,none,RegularlyTerminated,,,,True,1
+2666928,2016-05-08T19:30:00+00:00,True,MLS1,,9,Los Angeles Galaxy,1061,New England Revolution,626,4-2,none,none,RegularlyTerminated,,,,True,1
+2666930,2016-05-11T23:00:00+00:00,True,MLS1,,10,Philadelphia Union,25467,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2666955,2016-05-22T23:00:00+00:00,True,MLS1,,11,Los Angeles Galaxy,1061,San Jose Earthquakes,218,1-1,none,none,RegularlyTerminated,,,,True,1
+2667004,2016-07-05T02:30:00+00:00,True,MLS1,,17,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,2-0,none,none,RegularlyTerminated,,,,True,1
+2667008,2016-07-09T19:00:00+00:00,True,MLS1,,18,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,,True,1
+2667024,2016-07-16T03:00:00+00:00,True,MLS1,,20,Los Angeles Galaxy,1061,Houston Dynamo FC,9168,1-0,none,none,RegularlyTerminated,,,,True,1
+2667036,2016-07-23T19:30:00+00:00,True,MLS1,,21,Portland Timbers,4291,Los Angeles Galaxy,1061,1-2,none,none,RegularlyTerminated,,,,True,1
+2667047,2016-07-31T20:00:00+00:00,True,MLS1,,22,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,,True,1
+2667064,2016-08-08T01:30:00+00:00,True,MLS1,,23,Los Angeles Galaxy,1061,Red Bull New York,623,2-2,none,none,RegularlyTerminated,,,,True,1
+2667076,2016-08-20T19:30:00+00:00,True,MLS1,,25,New York City FC,40058,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2667118,2016-09-11T23:00:00+00:00,True,MLS1,,29,Los Angeles Galaxy,1061,Orlando City SC,45604,4-2,none,none,RegularlyTerminated,,,,True,1
+2667127,2016-09-18T18:00:00+00:00,True,MLS1,,30,Sporting Kansas City,4284,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,,True,1
+2667137,2016-09-25T20:00:00+00:00,True,MLS1,,31,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,2-4,none,none,RegularlyTerminated,,,,True,1
+2667148,2016-10-02T01:00:00+00:00,True,MLS1,,32,FC Dallas,8816,Los Angeles Galaxy,1061,1-0,none,none,RegularlyTerminated,,,,True,1
+2769057,2016-10-27T02:30:00+00:00,True,POUS,qualification round deciders,1,Los Angeles Galaxy,1061,Real Salt Lake City,6643,3-1,none,none,RegularlyTerminated,,,,True,1
+2770794,2016-10-30T21:00:00+00:00,True,POUS,Quarter-Finals 1st Leg,2,Los Angeles Galaxy,1061,Colorado Rapids,1247,1-0,none,none,RegularlyTerminated,2nd,2770798,4-1,True,1
+2770798,2016-11-06T19:00:00+00:00,True,POUS,Quarter-Finals 2nd Leg,3,Colorado Rapids,1247,Los Angeles Galaxy,1061,4-1,n.E.,after_shootout,RegularlyTerminated,1st,2770794,1-0,True,1
+2928463,2017-12-07T14:30:00+00:00,True,IND1,,4,Chennaiyin FC,45299,ATK,45278,3-2,none,none,RegularlyTerminated,,,,True,1
+2976207,2017-12-17T14:30:00+00:00,True,IND1,,6,Mumbai City FC,45274,ATK,45278,0-1,none,none,RegularlyTerminated,,,,True,1
+2976212,2017-12-23T14:30:00+00:00,True,IND1,,7,ATK,45278,Odisha FC,45080,1-0,none,none,RegularlyTerminated,,,,True,1
+2985494,2018-01-03T17:10:00+00:00,True,IND1,,8,ATK,45278,FC Goa,45321,1-1,none,none,RegularlyTerminated,,,,True,1
+2985498,2018-01-07T14:30:00+00:00,True,IND1,,9,Bengaluru FC,41030,ATK,45278,1-0,none,none,RegularlyTerminated,,,,True,1
+2993961,2018-02-03T14:30:00+00:00,True,IND1,,13,ATK,45278,Bengaluru FC,41030,0-2,none,none,RegularlyTerminated,,,,True,1
+2993980,2018-02-24T14:30:00+00:00,True,IND1,,17,Odisha FC,45080,ATK,45278,4-3,none,none,RegularlyTerminated,,,,True,1
+2993983,2018-02-28T14:30:00+00:00,True,IND1,,17,FC Goa,45321,ATK,45278,5-1,none,none,RegularlyTerminated,,,,True,1
+2993988,2018-03-04T14:30:00+00:00,True,IND1,,18,ATK,45278,NorthEast United FC,45276,1-0,none,none,RegularlyTerminated,,,,True,1
+3113582,2018-03-16T14:30:00+00:00,True,INSC,Qualifying Round,1,ATK,45278,Chennai City FC,57495,4-1,none,none,RegularlyTerminated,,,,True,1
+3113587,2018-04-03T14:30:00+00:00,True,INSC,Round of 16,2,FC Goa,45321,ATK,45278,3-1,none,none,RegularlyTerminated,,,,True,1

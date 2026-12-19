@@ -1,0 +1,32 @@
+{
+ "preset": "milinkovic",
+ "name": "세르게이 밀린코비치사비치",
+ "prefix": "SMK",
+ "clubs": [
+  {"key": "vojsmk", "name": "보이보디나 노비사드", "short": "보이보디나", "years": "2013~2014", "until": "2014-07-01"},
+  {"key": "gnksmk", "name": "헹크", "short": "헹크", "years": "2014~2015", "until": "2015-07-01"},
+  {"key": "lazsmk", "name": "라치오", "short": "라치오", "years": "2015~2023", "until": "2023-07-12"},
+  {"key": "hilsmk", "name": "알힐랄", "short": "알힐랄", "years": "2023~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["hilsmk"], "jul1": []},
+ "pos": "CM",
+ "flag": "RS",
+ "retired": false,
+ "colors": {
+  "vojsmk": ["#E30613", "#FFFFFF"],
+  "gnksmk": ["#007AFF", "#FFFFFF"],
+  "lazsmk": ["#86D9F8", "#FFFFFF"],
+  "hilsmk": ["#0000DF", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["23/24 알힐랄"],
+   "DC": ["25/26 알힐랄(킹스컵)", "23/24 알힐랄(킹스컵)", "18/19 라치오", "13/14 보이보디나"],
+   "SC": ["24/25 알힐랄", "23/24 알힐랄", "19/20 라치오", "17/18 라치오"]
+  },
+  "o": [],
+  "a": {
+   "XI": ["21/22 세리에A · AIC(선수협회)", "17/18 세리에A · AIC(선수협회)"]
+  }
+ }
+}
