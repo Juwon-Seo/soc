@@ -28,6 +28,8 @@
   .sa th:first-child, .sa td:first-child { text-align: left; }
   .sa th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); }
   .sa tr.son td { font-weight: var(--cds-font-weight-medium); background: var(--color-panel); }
+  .sa td.mv-up { color: #d32f2f; color: light-dark(#d32f2f, #ff6b6b); font-weight: var(--cds-font-weight-medium); }
+  .sa td.mv-dn { color: #1e63d6; color: light-dark(#1e63d6, #6ea8ff); font-weight: var(--cds-font-weight-medium); }
   .sa .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-xl); }
   .sa .two > * { min-width: 0; }
   .sa details summary { cursor: pointer; color: var(--color-fg-muted); }
@@ -638,7 +640,9 @@ dash.draw('carbars', (el) => {
 });
 dash.draw('prlowtbl', (tb) => fillRows(tb, 'peak_ratio_low', [['player'], ['best3', (v) => SA.num(v, 2)], ['best10', (v) => SA.num(v, 2)], ['ratio', (v) => SA.num(v, 0) + '%'], ['rank', (v) => v + '위'], ['car_rank', (v) => v + '위']], 'id', (d) => d.id === 'son'));
 dash.draw('prhightbl', (tb) => fillRows(tb, 'peak_ratio_high', [['player'], ['best3', (v) => SA.num(v, 2)], ['best10', (v) => SA.num(v, 2)], ['ratio', (v) => SA.num(v, 0) + '%'], ['rank', (v) => v + '위'], ['car_rank', (v) => v + '위']], 'id', (d) => d.id === 'son'));
-dash.draw('movertbl', (tb) => fillRows(tb, 'car_movers', [['player'], ['soc', (v) => SA.num(v, 1)], ['rank', (v) => v + '위'], ['car', (v) => SA.num(v, 1)], ['car_rank', (v) => v + '위'], ['move', (v) => (v > 0 ? '▲' + v : '▼' + (-v))], ['best3', (v) => SA.num(v, 1)]], 'id'));
+dash.draw('movertbl', (tb) => { fillRows(tb, 'car_movers', [['player'], ['soc', (v) => SA.num(v, 1)], ['rank', (v) => v + '위'], ['car', (v) => SA.num(v, 1)], ['car_rank', (v) => v + '위'], ['move', (v) => (v > 0 ? '▲' + v : v < 0 ? '▼' + (-v) : '–')], ['best3', (v) => SA.num(v, 1)]], 'id');
+  const mv = SA.ok('car_movers'); if (mv && mv.data) [...tb.rows].forEach((tr, i) => { const v = mv.data[i] && mv.data[i].move; const td = tr.cells[5]; if (td) td.className = v > 0 ? 'mv-up' : v < 0 ? 'mv-dn' : ''; });
+});
 
 function fillRows(tb, id, cols, key, isSon) {
   tb.replaceChildren(); const r = SA.ok(id); if (!r || !r.data) return;
