@@ -27,6 +27,12 @@
   .sa th, .sa td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
   .sa th:first-child, .sa td:first-child { text-align: left; }
   .sa th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); }
+  .sa .clubpick { display:flex; gap:var(--cds-gap-sm); align-items:center; flex-wrap:wrap; }
+  .sa .clubpick input { font:inherit; padding:4px 8px; border:1px solid var(--color-border); border-radius:6px; background:var(--color-bg); color:var(--color-fg); min-width:12em; }
+  .sa .tbl-scroll { max-height: 34em; overflow-y: auto; }
+  .sa .tbl-scroll thead th { position: sticky; top: 0; background: var(--color-bg); }
+  .sa tr.pick { cursor: pointer; }
+  .sa tr.pick:hover td { background: var(--color-panel); }
   .sa tr.son td { font-weight: var(--cds-font-weight-medium); background: var(--color-panel); }
   .sa td.mv-up { color: #d32f2f; color: light-dark(#d32f2f, #ff6b6b); font-weight: var(--cds-font-weight-medium); }
   .sa td.mv-dn { color: #1e63d6; color: light-dark(#1e63d6, #6ea8ff); font-weight: var(--cds-font-weight-medium); }
@@ -77,8 +83,8 @@
       <li><a href="#drivers"><span class="toc-n">3</span><span>무엇이 SOC와 함께 움직이나</span></a><ol class="toc-sub"><li><a href="#positions">포지션별 평균 SOC</a></li><li><a href="#honours">우승·수상과의 관계</a></li></ol></li>
       <li><a href="#car"><span class="toc-n">4</span><span>SOC-CAR(커리어 점수)</span></a></li>
       <li><a href="#peak-ratio"><span class="toc-n">5</span><span>고점과 꾸준함</span></a></li>
-      <li><a href="#son"><span class="toc-n">6</span><span>손흥민의 위치</span></a><ol class="toc-sub"><li><a href="#son-seasons">손흥민 시즌별 SOC</a></li><li><a href="#lw">왼쪽 윙어 61명</a></li></ol></li>
-      <li><a href="#peers"><span class="toc-n">7</span><span>프리미어리그 동시대 공격수와 비교</span></a></li>
+      <li><a href="#son"><span class="toc-n">6</span><span>손흥민의 위치</span></a><ol class="toc-sub"><li><a href="#son-seasons">손흥민 시즌별 SOC</a></li><li><a href="#lw">왼쪽 윙어 61명</a></li><li><a href="#peers">프리미어리그 동시대 공격수와 비교</a></li></ol></li>
+      <li><a href="#clubs"><span class="toc-n">7</span><span>클럽별 누적 SOC 순위</span></a><ol class="toc-sub"><li><a href="#club-most">수록 선수가 많은 클럽</a></li></ol></li>
       <li><a href="#season-scale"><span class="toc-n">8</span><span>한 시즌 SOC는 얼마면 잘한 걸까</span></a><ol class="toc-sub"><li><a href="#scale-table">시즌 SOC 해석표</a></li><li><a href="#scale-pos">포지션별로 보면</a></li><li><a href="#scale-ratio">포지션 기준 비율</a></li><li><a href="#pos-adjust">포지션 보정(공격수 환산)</a></li><li><a href="#scale-curve">상위 몇 %가 시즌 SOC 몇인가</a></li><li><a href="#scale-seasons">시즌마다 기준이 얼마나 달라지나</a></li><li><a href="#scale-leagues">리그별 시즌 SOC</a></li><li><a href="#scale-heat">리그 × 포지션 중앙값</a></li><li><a href="#scale-top">상위 선수</a></li><li><a href="#scale-calib">추정치는 얼마나 맞나</a></li></ol></li>
       <li><a href="#streaks"><span class="toc-n">9</span><span>꾸준함: 시즌 SOC 연속 기록</span></a></li>
     </ol>
@@ -206,6 +212,36 @@
       <table data-source="players" data-row-key="id" aria-label="동시대 비교">
         <thead><tr><th data-field="player">선수</th><th data-field="soc">SOC</th><th data-field="rank">순위</th><th data-field="goals">골</th><th data-field="assists">도움</th><th data-field="soc_per90">90분당</th><th data-field="best3">최고 3시즌</th><th data-field="multiplier">배율</th><th data-field="ucl_share">챔스 비중</th></tr></thead>
         <tbody data-draw="peertbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="clubs">
+    <h2><span class="ht"><span class="nw">클럽별 누적 SOC 순위:</span> <span class="hs">한 클럽에서 쌓은 SOC만 더하면</span></span></h2>
+    <p class="muted">선수가 그 클럽 소속일 때 기록한 골·도움의 SOC만 더한 값입니다(임대 시절 포함, 여러 번 뛰었으면 모두 합침). 수록 선수 505명 안에서의 순위라, 그 클럽의 역대 순위가 아니라 계산기에 있는 선수끼리의 순위입니다. 목록에는 수록 선수가 5명 이상인 클럽만 있고, 다른 클럽은 이름을 입력하면 볼 수 있습니다. 같은 클럽의 다른 표기(레알·레알 마드리드 등)는 하나로 묶었습니다.</p>
+    <div class="clubpick">
+      <label class="muted" for="clubsel">클럽</label>
+      <select class="dash-select" id="clubsel" aria-label="클럽 선택"></select>
+      <label class="muted" for="clubq">이름으로 찾기</label>
+      <input id="clubq" type="search" list="clublist" placeholder="클럽 이름" aria-label="클럽 이름으로 찾기">
+      <datalist id="clublist"></datalist>
+    </div>
+    <p data-read lang="ko" data-draw="clubhead"></p>
+    <div class="tbl-wrap tbl-scroll">
+      <table data-source="clubsoc" data-row-key="player" aria-label="클럽별 누적 SOC 순위">
+        <thead><tr><th data-field="rank">순위</th><th data-field="player">선수</th><th data-field="soc">누적 SOC</th><th data-field="games">경기</th><th data-field="goals">골(PK)</th><th data-field="assists">도움</th><th data-field="minutes">출전 분</th><th data-field="first">기간</th></tr></thead>
+        <tbody data-draw="clubtbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="club-most">
+    <h3><span class="ht">수록 선수가 많은 클럽 20곳</span></h3>
+    <p class="muted">줄을 누르면 위 표가 그 클럽으로 바뀝니다.</p>
+    <div class="tbl-wrap">
+      <table data-source="clubsoc" data-row-key="club" aria-label="수록 선수가 많은 클럽">
+        <thead><tr><th data-field="club">클럽</th><th data-field="n_club">수록 선수</th><th data-field="player">1위</th><th data-field="soc">1위 누적 SOC</th><th data-field="second">2위</th></tr></thead>
+        <tbody data-draw="clubmost"></tbody>
       </table>
     </div>
   </section>
@@ -432,6 +468,7 @@ window.SA = {
   pear: (x, y) => { const mx = d3.mean(x), my = d3.mean(y); let a = 0, b = 0, c = 0; for (let i = 0; i < x.length; i++) { a += (x[i]-mx)*(y[i]-my); b += (x[i]-mx)**2; c += (y[i]-my)**2; } return a / Math.sqrt(b*c); }
 };
 dash.loader('players', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
+dash.loader('clubsoc', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
 dash.loader('son_seasons', { description: '파일의 rows를 그대로 행으로, meta를 출처 설명으로', fn: ({answer}) => ({ data: answer.rows, columns: Object.keys(answer.rows[0]), meta: answer.meta }) });
 
 dash.calc('dist_stats', { inputs: ['players'], title: 'SOC 분포 통계', description: '505명 SOC의 평균·중앙값·사분위·표준편차·최고값',
@@ -912,6 +949,42 @@ dash.draw('calibplot', (el) => {
 });
 document.querySelectorAll('#lgsel').forEach((s) => { s.value = dash.params().lg || ''; s.addEventListener('change', () => { dash.setParams({ lg: s.value || null }); dash.draw('toptbl'); }); });
 document.querySelectorAll('#snsel').forEach((s) => { s.value = dash.params().sn || ''; s.addEventListener('change', () => { dash.setParams({ sn: s.value || null }); dash.draw('toptbl'); }); });
+
+// ── 클럽별 누적 SOC 순위 ──
+const clubOf = () => dash.params().club || '레알 마드리드';
+function clubSet(c) { dash.setParams({ club: c === '레알 마드리드' ? null : c }); ['clubhead', 'clubtbl'].forEach((k) => dash.draw(k)); const s = document.getElementById('clubsel'); if (s) s.value = [...s.options].some((o) => o.value === c) ? c : ''; }
+function clubInit() {
+  const r = SA.ok('clubsoc'); if (!r || !r.data) return;
+  const n = d3.rollups(r.data, (v) => v[0].n_club, (d) => d.club).sort((a, b) => b[1] - a[1] || d3.ascending(a[0], b[0]));
+  const s = document.getElementById('clubsel'), dl = document.getElementById('clublist'), q = document.getElementById('clubq');
+  if (s && !s.options.length) { const o0 = document.createElement('option'); o0.value = ''; o0.textContent = '(목록 밖 클럽)'; o0.hidden = true; s.append(o0);
+    n.filter(([, k]) => k >= 5).forEach(([c, k]) => { const o = document.createElement('option'); o.value = c; o.textContent = `${c} (${k}명)`; s.append(o); });
+    s.addEventListener('change', () => { if (s.value) clubSet(s.value); }); }
+  if (dl && !dl.options.length) n.forEach(([c, k]) => { const o = document.createElement('option'); o.value = c; o.label = `${k}명`; dl.append(o); });
+  if (q && !q.dataset.on) { q.dataset.on = 1; const go = () => { const v = q.value.trim(); if (n.some(([c]) => c === v)) clubSet(v); }; q.addEventListener('change', go); q.addEventListener('input', go); }
+  if (s) s.value = n.some(([c, k]) => c === clubOf() && k >= 5) ? clubOf() : '';
+}
+dash.draw('clubhead', (el) => {
+  clubInit(); const r = SA.ok('clubsoc'); if (!r) return; const c = clubOf(), rs = r.data.filter((d) => d.club === c);
+  if (!rs.length) { el.textContent = `'${c}' 클럽 자료가 없습니다.`; return; }
+  const top = rs.slice().sort((a, b) => b.soc - a.soc)[0], tot = d3.sum(rs, (d) => +d.soc), son = rs.find((d) => d.id === 'son');
+  el.textContent = `${c}: 수록 선수 ${rs.length}명, 이 클럽에서 쌓은 SOC 합계 ${SA.num(tot, 0)}. 1위는 ${top.player}(${SA.num(top.soc, 1)}, ${top.games}경기 ${top.goals}골 ${top.assists}도움)입니다.` + (son ? ` 손흥민은 ${son.rank}위(${SA.num(son.soc, 1)})입니다.` : '');
+});
+const seasonTxt = (a, b) => (a === b ? a : `${a} ~ ${b}`);
+dash.draw('clubtbl', (tb) => {
+  clubInit(); const r = SA.ok('clubsoc'); tb.replaceChildren(); if (!r) return; const c = clubOf();
+  r.data.filter((d) => d.club === c).sort((a, b) => b.soc - a.soc).forEach((d, i) => { const tr = document.createElement('tr'); tr.dataset.key = d.player; if (d.id === 'son') tr.className = 'son';
+    [i + 1, d.player, SA.num(d.soc, 1), d.games, d.pk_goals ? `${d.goals} (${d.pk_goals})` : d.goals, d.assists, d3.format(',')(d.minutes), seasonTxt(d.first, d.last)]
+      .forEach((t, j) => { const td = document.createElement('td'); td.textContent = t; if (j === 2) td.style.fontWeight = '600'; tr.append(td); }); tb.append(tr); });
+});
+dash.draw('clubmost', (tb) => {
+  const r = SA.ok('clubsoc'); tb.replaceChildren(); if (!r) return;
+  d3.groups(r.data, (d) => d.club).map(([c, v]) => ({ c, v: v.slice().sort((a, b) => b.soc - a.soc) })).sort((a, b) => b.v.length - a.v.length || b.v[0].soc - a.v[0].soc).slice(0, 20).forEach(({ c, v }) => {
+    const tr = document.createElement('tr'); tr.dataset.key = c; tr.className = 'pick'; tr.tabIndex = 0;
+    [c, v.length + '명', v[0].player, SA.num(v[0].soc, 1), v[1] ? `${v[1].player} (${SA.num(v[1].soc, 1)})` : '—'].forEach((t) => { const td = document.createElement('td'); td.textContent = t; tr.append(td); });
+    const go = () => { clubSet(c); document.getElementById('clubs')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+    tr.addEventListener('click', go); tr.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); }); tb.append(tr); });
+});
 
 // ── 꾸준함: 시즌 SOC 연속 기록 ──
 const STK = [15, 20, 30, 40], STKN = 15;

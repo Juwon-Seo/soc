@@ -12,7 +12,7 @@ const { chromium } = require('playwright'); const fs = require('fs'); const path
   const all = await p.evaluate(() => st.players.map(pl => {
     const s = pStats(pl, st.coef); const c = st.coef;
     const recs = s.L.map(({ e, r }) => { const k = pClub(pl, e.date); return { t: e.type, pk: !!e.pk, comp: e.comp, v: r.v, S: r.S, O: r.O, C: r.C, elo: +e.elo || 0, date: e.date, season: seasonOf(e.date, k), club: CLN[k] || k }; });
-    const ms = s.M.map(m => { const k = pClub(pl, m.date); return { date: m.date, season: seasonOf(m.date, k), min: +m.min || 0 }; });
+    const ms = s.M.map(m => { const k = pClub(pl, m.date); return { date: m.date, season: seasonOf(m.date, k), min: +m.min || 0, club: CLN[k] || k }; });
     return { n: pl.name, id: pl.preset, pos: POS_OF[pl.preset] || '', ret: RETIRED.has(pl.preset), soc: s.soc, g: s.g, a: s.a, m: s.n, min: s.min,
       pk3: s.pk3 ? s.pk3.v : 0, pk5: s.pk5 ? s.pk5.v : 0, pk10: s.pk10 ? s.pk10.v : 0, car: s.car.v, car3: s.car.a3, car5: s.car.a5, car10: s.car.a10, hon: (typeof HON_DATA !== 'undefined' && HON_DATA[pl.preset]) || null, recs, ms };
   }));
