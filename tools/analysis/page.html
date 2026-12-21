@@ -231,7 +231,7 @@
 
   <section id="clubs">
     <h2><span class="ht"><span class="nw">클럽별 누적 SOC 순위:</span> <span class="hs">한 클럽에서 쌓은 SOC만 더하면</span></span></h2>
-    <p class="muted">선수가 그 클럽 소속일 때 기록한 골·도움의 SOC만 더한 값입니다(임대 시절 포함, 여러 번 뛰었으면 모두 합침). 수록 선수 505명 안에서의 순위라, 그 클럽의 역대 순위가 아니라 계산기에 있는 선수끼리의 순위입니다. 클럽 버튼을 누르면 수록 선수가 5명 이상인 클럽이 잉글랜드·스페인·이탈리아·독일·프랑스·그 외(주로 뛴 리그의 나라 기준)로 묶여 수록 선수가 많은 순으로 나오고, 맨 위 검색창에서는 모든 클럽을 찾을 수 있습니다. 선수 이름을 찾으면 그 선수가 뛴 클럽들과 각 클럽에서의 순위가 나옵니다. 같은 클럽의 다른 표기(레알·레알 마드리드 등)는 하나로 묶었습니다.</p>
+    <p class="muted">선수가 그 클럽 소속일 때 기록한 골·도움의 SOC만 더한 값입니다(임대 시절 포함, 여러 번 뛰었으면 모두 합침). 수록 선수 505명 안에서의 순위라, 그 클럽의 역대 순위가 아니라 계산기에 있는 선수끼리의 순위입니다. 클럽 버튼을 누르면 수록 선수가 5명 이상인 클럽이 스페인·잉글랜드·이탈리아·독일·프랑스·그 외(주로 뛴 리그의 나라 기준)로 묶여 수록 선수가 많은 순으로 나오고, 맨 위 검색창에서는 모든 클럽을 찾을 수 있습니다. 선수 이름을 찾으면 그 선수가 뛴 클럽들과 각 클럽에서의 순위가 나옵니다. 같은 클럽의 다른 표기(레알·레알 마드리드 등)는 하나로 묶었습니다.</p>
     <div class="clubpick">
       <span class="muted">클럽</span>
       <div class="cdd">
@@ -972,7 +972,7 @@ document.querySelectorAll('#snsel').forEach((s) => { s.value = dash.params().sn 
 // ── 클럽별 누적 SOC 순위 ──
 const clubOf = () => dash.params().club || '레알 마드리드';
 const plOf = () => dash.params().cpl || '';
-const CGRP = ['잉글랜드', '스페인', '이탈리아', '독일', '프랑스', '그 외'];
+const CGRP = ['스페인', '잉글랜드', '이탈리아', '독일', '프랑스', '그 외'];
 let CLUBS = null;
 function clubDraw() { ['clubhead', 'clubtbl'].forEach((k) => dash.draw(k)); }
 function clubSet(c) { dash.setParams({ club: c === '레알 마드리드' ? null : c, cpl: null }); const q = document.getElementById('plq'); if (q) q.value = ''; clubDraw(); }
