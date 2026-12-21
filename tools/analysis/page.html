@@ -40,7 +40,8 @@
   .sa .cdd-o span:last-child { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
   .sa .cdd-o:hover, .sa .cdd-o:focus, .sa .cdd-o.on { background: var(--color-panel); outline: none; }
   .sa .cdd-none { color: var(--color-fg-muted); padding: 6px; }
-  .sa .cdd-sugg { width: min(16em, calc(100vw - 32px)); padding: 4px; }
+  .sa .cdd-sugg { width: min(19em, calc(100vw - 32px)); padding: 4px; }
+  .sa .cdd-o .rk { white-space: nowrap; }
   .sa .cdd-sugg .cdd-list { margin-top: 0; max-height: 15em; }
   .sa td .plink { cursor: pointer; text-decoration: underline; text-decoration-color: var(--color-border); text-underline-offset: 3px; }
   .sa td .plink:hover { text-decoration-color: currentColor; }
@@ -237,19 +238,19 @@
 
   <section id="clubs">
     <h2><span class="ht"><span class="nw">클럽별 누적 SOC 순위:</span> <span class="hs">한 클럽에서 쌓은 SOC만 더하면</span></span></h2>
-    <p class="muted">선수가 그 클럽 소속일 때 기록한 골·도움의 SOC만 더한 값입니다(임대 시절 포함, 여러 번 뛰었으면 모두 합침). 수록 선수 505명 안에서의 순위라, 그 클럽의 역대 순위가 아니라 계산기에 있는 선수끼리의 순위입니다. 클럽 버튼을 누르면 수록 선수가 5명 이상인 클럽이 스페인·잉글랜드·이탈리아·독일·프랑스·그 외(주로 뛴 리그의 나라 기준)로 묶여 수록 선수가 많은 순으로 나오고, 맨 위 검색창에서는 모든 클럽을 찾을 수 있습니다. 선수 이름을 찾거나 표의 선수 이름을 누르면 그 선수가 뛴 클럽들과 각 클럽에서의 순위가 나옵니다. 같은 클럽의 다른 표기(레알·레알 마드리드 등)는 하나로 묶었습니다.</p>
+    <p class="muted">선수가 그 클럽 소속일 때 기록한 골·도움의 SOC만 더한 값입니다(임대 시절 포함, 여러 번 뛰었으면 모두 합침). 수록 선수 505명 안에서의 순위라, 그 클럽의 역대 순위가 아니라 계산기에 있는 선수끼리의 순위입니다. 클럽 버튼을 누르면 수록 선수가 5명 이상인 클럽이 스페인·잉글랜드·이탈리아·독일·프랑스·그 외(주로 뛴 리그의 나라 기준)로 묶여 수록 선수가 많은 순으로 나오고, 맨 위 검색창에서는 모든 클럽을 찾을 수 있습니다(초성 검색 가능, 괄호는 클럽의 나라). 선수 이름(초성 가능, 괄호는 국적)을 찾거나 표의 선수 이름을 누르면 그 선수가 뛴 클럽들과 각 클럽에서의 순위가 나옵니다. 같은 클럽의 다른 표기(레알·레알 마드리드 등)는 하나로 묶었습니다.</p>
     <div class="clubpick">
       <span class="muted">클럽</span>
       <div class="cdd">
         <button type="button" class="cdd-btn" id="clubbtn" aria-haspopup="listbox" aria-expanded="false" aria-controls="clubpop">레알 마드리드 ▾</button>
         <div class="cdd-pop" id="clubpop" hidden>
-          <input id="clubq" type="search" placeholder="클럽 이름 검색 (모든 클럽)" aria-label="클럽 이름 검색" autocomplete="off">
+          <input id="clubq" type="search" placeholder="클럽 이름·초성 검색 (모든 클럽)" aria-label="클럽 이름 검색" autocomplete="off">
           <div class="cdd-list" id="clubbox" role="listbox" aria-label="클럽 목록"></div>
         </div>
       </div>
       <label class="muted" for="plq">선수 찾기</label>
       <div class="cdd">
-        <input id="plq" type="search" placeholder="선수 이름" aria-label="선수 이름으로 찾기" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="plbox">
+        <input id="plq" type="search" placeholder="선수 이름·초성" aria-label="선수 이름으로 찾기" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="plbox">
         <div class="cdd-pop cdd-sugg" id="plpop" hidden><div class="cdd-list" id="plbox" role="listbox" aria-label="선수 후보"></div></div>
       </div>
     </div>
@@ -983,6 +984,16 @@ const clubOf = () => dash.params().club || '레알 마드리드';
 const plOf = () => dash.params().cpl || '';
 const CGRP = ['스페인', '잉글랜드', '이탈리아', '독일', '프랑스', '그 외'];
 let CLUBS = null;
+const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+const choOf = (t) => [...t].map((ch) => { const c = ch.charCodeAt(0) - 0xac00; return c >= 0 && c < 11172 ? CHO[Math.floor(c / 588)] : ch; }).join('');
+// 검색 점수: 0 앞부분 일치, 0.5 낱말 앞부분 일치, 1 중간 일치, -1 없음. 초성만 입력하면 초성으로 비교(빈칸 무시)
+function qScore(name, q) {
+  const v = q.trim().toLowerCase(); if (!v) return -1; const n = name.toLowerCase();
+  if (/^[ㄱ-ㅎ\s]+$/.test(v)) { const c = choOf(n).replace(/\s/g, ''), w = v.replace(/\s/g, ''); const i = c.indexOf(w); if (i < 0) return -1; if (i === 0) return 0; return choOf(n).split(/\s+/).some((x) => x.startsWith(w)) ? 0.5 : 1; }
+  const i = n.indexOf(v); if (i >= 0) return i === 0 ? 0 : n.split(/\s+/).some((x) => x.startsWith(v)) ? 0.5 : 1;
+  const ns = n.replace(/\s/g, ''), vs = v.replace(/\s/g, ''), j = ns.indexOf(vs); return j < 0 ? -1 : j === 0 ? 0 : 1;
+}
+const natSpan = (t) => { const s = document.createElement('span'); s.className = 'rk'; s.textContent = t ? ` (${t})` : ''; return s; };
 function clubDraw() { ['clubhead', 'clubtbl'].forEach((k) => dash.draw(k)); }
 function clubSet(c) { dash.setParams({ club: c === '레알 마드리드' ? null : c, cpl: null, call: null }); const q = document.getElementById('plq'); if (q) q.value = ''; clubDraw(); }
 function plSet(p) { dash.setParams({ cpl: p || null }); const q = document.getElementById('plq'); if (q && p) q.value = p; clubDraw(); }
@@ -995,17 +1006,17 @@ function clubPop(open) {
 function clubList(qv) {
   const box = document.getElementById('clubbox'); if (!box || !CLUBS) return; box.replaceChildren(); const cur = plOf() ? '' : clubOf();
   const opt = (c) => { const d = document.createElement('div'); d.className = 'cdd-o' + (c.c === cur ? ' on' : ''); d.setAttribute('role', 'option'); d.tabIndex = 0; d.dataset.c = c.c;
-    const a = document.createElement('span'); a.textContent = c.c; const b = document.createElement('span'); b.textContent = c.n + '명'; d.append(a, b);
+    const a = document.createElement('span'); a.append(c.c, natSpan(c.nat)); const b = document.createElement('span'); b.textContent = c.n + '명'; d.append(a, b);
     const go = () => { clubPop(false); clubSet(c.c); document.getElementById('clubbtn')?.focus(); };
     d.addEventListener('click', go); d.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } }); return d; };
   const v = qv.trim().toLowerCase();
-  if (v) { const m = CLUBS.filter((c) => c.c.toLowerCase().includes(v)).slice(0, 80); if (!m.length) { const d = document.createElement('div'); d.className = 'cdd-none'; d.textContent = '맞는 클럽이 없습니다.'; box.append(d); } m.forEach((c) => box.append(opt(c))); return; }
+  if (v) { const m = CLUBS.map((c) => [c, qScore(c.c, v)]).filter(([, k]) => k >= 0).sort((a, b) => a[1] - b[1]).map(([c]) => c).slice(0, 80); if (!m.length) { const d = document.createElement('div'); d.className = 'cdd-none'; d.textContent = '맞는 클럽이 없습니다.'; box.append(d); } m.forEach((c) => box.append(opt(c))); return; }
   CLUBS.length && CGRP.forEach((g) => { const m = CLUBS.filter((c) => c.n >= 5 && c.g === g); if (!m.length) return;
     const h = document.createElement('div'); h.className = 'cdd-g'; h.textContent = `${g} (${m.length})`; box.append(h); m.forEach((c) => box.append(opt(c))); });
 }
 function clubInit() {
   const r = SA.ok('clubsoc'); if (!r || !r.data) return;
-  if (!CLUBS) CLUBS = d3.rollups(r.data, (v) => ({ n: v[0].n_club, g: v[0].country || '그 외' }), (d) => d.club).map(([c, o]) => ({ c, ...o })).sort((a, b) => b.n - a.n || d3.ascending(a.c, b.c));
+  if (!CLUBS) CLUBS = d3.rollups(r.data, (v) => ({ n: v[0].n_club, g: v[0].country || '그 외', nat: v[0].club_nat || '' }), (d) => d.club).map(([c, o]) => ({ c, ...o })).sort((a, b) => b.n - a.n || d3.ascending(a.c, b.c));
   const btn = document.getElementById('clubbtn'), q = document.getElementById('clubq'), pq = document.getElementById('plq');
   if (btn && !btn.dataset.on) { btn.dataset.on = 1;
     btn.addEventListener('click', () => clubPop(document.getElementById('clubpop').hidden));
@@ -1014,14 +1025,14 @@ function clubInit() {
     document.getElementById('clubbox').addEventListener('keydown', (e) => { if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; e.preventDefault(); const o = [...document.querySelectorAll('#clubbox .cdd-o')], i = o.indexOf(document.activeElement); const n = o[i + (e.key === 'ArrowDown' ? 1 : -1)]; if (n) n.focus(); else if (e.key === 'ArrowUp') q.focus(); });
     document.addEventListener('pointerdown', (e) => { const pop = document.getElementById('clubpop'); if (pop && !pop.hidden && !e.target.closest('.cdd')) clubPop(false); });
     document.addEventListener('keydown', (e) => { const pop = document.getElementById('clubpop'); if (e.key === 'Escape' && pop && !pop.hidden) { clubPop(false); btn.focus(); } }); }
-  if (pq && !pq.dataset.on) { pq.dataset.on = 1; const names = [...new Set(r.data.map((d) => d.player))].sort(d3.ascending), set = new Set(names);
+  if (pq && !pq.dataset.on) { pq.dataset.on = 1; const names = [...new Set(r.data.map((d) => d.player))].sort(d3.ascending), set = new Set(names), natP = new Map(r.data.map((d) => [d.player, d.nat || '']));
     const pop = document.getElementById('plpop'), box = document.getElementById('plbox');
     const hide = () => { pop.hidden = true; pq.setAttribute('aria-expanded', 'false'); };
     const pick = (n) => { hide(); pq.value = n; if (n !== plOf()) plSet(n); };
     const show = () => { const v = pq.value.trim().toLowerCase(); box.replaceChildren(); if (!v || set.has(pq.value.trim())) { hide(); return; }
-      const m = names.filter((n) => n.toLowerCase().startsWith(v)).concat(names.filter((n) => !n.toLowerCase().startsWith(v) && n.toLowerCase().includes(v))).slice(0, 8);
+      const m = names.map((n) => [n, qScore(n, v)]).filter(([, k]) => k >= 0).sort((a, b) => a[1] - b[1]).map(([n]) => n).slice(0, 8);
       if (!m.length) { const d = document.createElement('div'); d.className = 'cdd-none'; d.textContent = '맞는 선수가 없습니다.'; box.append(d); }
-      m.forEach((n) => { const d = document.createElement('div'); d.className = 'cdd-o'; d.setAttribute('role', 'option'); d.tabIndex = 0; d.textContent = n;
+      m.forEach((n) => { const d = document.createElement('div'); d.className = 'cdd-o'; d.setAttribute('role', 'option'); d.tabIndex = 0; d.append(n, natSpan(natP.get(n)));
         d.addEventListener('click', () => pick(n)); d.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); pick(n); } }); box.append(d); });
       pop.hidden = false; pq.setAttribute('aria-expanded', 'true'); pop.style.left = '0px'; const rc = pop.getBoundingClientRect(), vw = document.documentElement.clientWidth; if (rc.right > vw - 8) pop.style.left = Math.round(vw - 8 - rc.right) + 'px'; };
     pq.addEventListener('input', () => { const v = pq.value.trim(); if (!v) { hide(); if (plOf()) plSet(null); return; } if (set.has(v)) { hide(); if (v !== plOf()) plSet(v); return; } show(); });

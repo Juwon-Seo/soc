@@ -37,6 +37,45 @@ def country(lg):
     return '그 외'
 
 
+LG_NAT = {'2. 분데스리가': '독일', '분데스리가': '독일', 'J1 백년구상 리그': '일본', 'J1리그': '일본', 'J2리그': '일본', 'K리그1': '한국',
+          'MLS': '미국', 'NASL(미국 2부)': '미국', 'USL 서부': '미국', '라리가': '스페인', '세군다': '스페인', '리가MX': '멕시코', '리그1': '프랑스',
+          '리그2': '프랑스', '세리에A': '이탈리아', '세리에B': '이탈리아', '쉬페르리그': '튀르키예', '세르비아·몬테네그로': '세르비아',
+          '에레디비시': '네덜란드', '에이르스터 디비시(네덜란드 2부)': '네덜란드', '엑스트라클라사': '폴란드', '오스트리아 분데스리가': '오스트리아',
+          '이집트 프리미어리그': '이집트', '챔피언십': '잉글랜드', '프리미어리그': '잉글랜드', '호주 A리그': '호주', '홍콩 프리미어리그': '홍콩',
+          '사우디 프로리그': '사우디', '중국 슈퍼리그': '중국', '인도 슈퍼리그': '인도', 'UAE 프로리그': 'UAE', 'UAE 2부': 'UAE', '아르헨티나 리가 컵': '아르헨티나'}
+# 리그 나라와 다른 클럽(다른 나라 리그에서 뛰는 클럽)
+CLUB_NAT = {'토론토': '캐나다', '토론토 FC': '캐나다', '밴쿠버': '캐나다', '밴쿠버 화이트캡스': '캐나다', '몬트리올': '캐나다', 'CF 몬트리올': '캐나다',
+            '몬트리올 임팩트': '캐나다', '스완지': '웨일스', '카디프': '웨일스', '카디프 시티': '웨일스', '모나코': '모나코', '바두츠': '리히텐슈타인',
+            # 골·도움 리그 기록이 없어 리그로 나라를 못 정하는 클럽
+            'ASEC': '코트디부아르', 'LASK': '오스트리아', '가마': '브라질', '과라': '브라질', '나시오날': '우루과이', '노샘프턴': '잉글랜드',
+            '뉴올리언스': '미국', '데펜사': '아르헨티나', '레코': '이탈리아', '로센보리': '노르웨이', '루메차네': '이탈리아', '메데인': '콜롬비아',
+            '멜버른 나이츠': '호주', '바니야스': 'UAE', '바레세': '이탈리아', '베이징': '중국', '볼로스': '그리스', '불로뉴': '프랑스',
+            '브뤼네': '노르웨이', '빌라 노바': '브라질', '상카에타누': '브라질', '샹블리': '프랑스', '섐록 로버스': '아일랜드', '서바일': '아제르바이잔',
+            '소렌토': '이탈리아', '아메리카 MG': '브라질', '아우다스': '네덜란드', '안양 LG': '한국', '알비다': '스페인', '알코르': '카타르',
+            '앙카라귀쥐': '튀르키예', '에스비에르': '덴마크', '엘 나시오날': '에콰도르', '엘체': '스페인', '이로도토스': '그리스', '이투아누': '브라질',
+            '젤레즈니차르': '보스니아', '주롱': '싱가포르', '첸나이인': '인도', '카베세': '이탈리아', '켐니처': '독일', '콜로라도': '미국',
+            '쿠웨이트': '쿠웨이트', '크리시우마': '브라질', '키아소': '스위스', '텔스타': '네덜란드', '트레 펜네': '산마리노', '포르탈레자': '브라질',
+            '할름스타드': '스웨덴', '헤켄': '스웨덴'}
+
+
+def lg_nat(lg):
+    if lg in LG_NAT:
+        return LG_NAT[lg]
+    for k, v in LG_NAT.items():
+        if lg.startswith(k + ' '):
+            return v
+    return lg.split(' ')[0]
+
+
+def player_nat():
+    import re
+    h = open(__file__.rsplit('/tools/', 1)[0] + '/src/index.html', encoding='utf-8').read()
+    of = dict(re.findall(r'(\w+):"([A-Z]+)"', re.search(r'FLAG_OF=\{(.*?)\}', h, re.S).group(1)))
+    nm = json.loads('{' + re.search(r'FLAG_NAME=\{(.*?)\}', h, re.S).group(1) + '}')
+    nm.setdefault('AM', '아르메니아')
+    return {k: nm.get(v, '') for k, v in of.items()}
+
+
 MIN_N = 5  # 목록(선택 상자)에 올리는 최소 수록 선수 수
 
 
@@ -68,12 +107,19 @@ for p in D:
     for r in p['recs']:
         if r.get('lg'):
             lgc[club(p['n'], r['club'])][country(r['lg'])] += 1
+nat_l = collections.defaultdict(collections.Counter)
+for p in D:
+    for r in p['recs']:
+        if r.get('lg'):
+            nat_l[club(p['n'], r['club'])][lg_nat(r['lg'])] += 1
+cnat = {c: CLUB_NAT.get(c) or (nat_l[c].most_common(1)[0][0] if nat_l[c] else '') for c in n_by}
+pnat = player_nat()
 ctry = {c: (lgc[c].most_common(1)[0][0] if lgc[c] else '그 외') for c in n_by}
 skey = lambda s: (int(str(s)[:4]), 1 if '-' in str(s) else 0)
 rows = []
 for (c, pl), a in acc.items():
     ss = sorted(a['seasons'], key=skey)
-    rows.append({'club': c, 'country': ctry[c], 'player': pl, 'id': a['id'], 'soc': round(a['soc'], 2), 'goals': a['goals'], 'pk_goals': a['pk'],
+    rows.append({'club': c, 'country': ctry[c], 'club_nat': cnat[c], 'player': pl, 'nat': pnat.get(a['id'], ''), 'id': a['id'], 'soc': round(a['soc'], 2), 'goals': a['goals'], 'pk_goals': a['pk'],
                  'assists': a['assists'], 'games': a['games'], 'minutes': a['minutes'],
                  'first': ss[0] if ss else '', 'last': ss[-1] if ss else '', 'n_club': n_by[c], 'listed': n_by[c] >= MIN_N})
 rows.sort(key=lambda r: (r['club'], -r['soc']))
