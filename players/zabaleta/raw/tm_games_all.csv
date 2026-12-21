@@ -1,0 +1,1079 @@
+gameId,dateUTC,date,season,seasonId,competitionId,gameDay,isNational,clubId,club,opponentId,opponent,venue,score_club,score_opp,gameState,gameDuration,coachId,participation,isStarting,playedMinutes,goals,goalsOfficial,assists,assistsOfficial,penGoals,penMissed,penAttempts,ownGoals,yellowNet,teamGoalsOnPitch,oppGoalsOnPitch,api_game_json
+3374832,2001-09-15T22:30:00+00:00,2001-09-15,2001,2000,17WC,1,1,25501,Argentina U17,25502,Burkina Faso U17,away,2,2,regularly_terminated,90,5520,played,True,68,0,,0,,0,0,0,0,0,1,1,0
+3374840,2001-09-17T23:30:00+00:00,2001-09-17,2001,2000,17WC,2,1,25501,Argentina U17,82184,Oman U17,away,3,0,regularly_terminated,90,5520,played,True,71,0,,0,,0,0,0,0,0,3,0,0
+3374848,2001-09-20T23:30:00+00:00,2001-09-20,2001,2000,17WC,3,1,25501,Argentina U17,12395,Spain U17,away,4,2,regularly_terminated,90,5520,played,True,90,1,,0,,0,0,0,0,1,4,2,0
+3374853,2001-09-24T20:30:00+00:00,2001-09-24,2001,2000,17WC,4,1,25501,Argentina U17,31520,Mali U17,away,2,1,extra_time,120,5520,played,True,120,0,,0,,0,0,0,0,0,2,1,0
+3374855,2001-09-27T20:30:00+00:00,2001-09-27,2001,2000,17WC,5,1,25501,Argentina U17,10831,France U17,away,1,2,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+3374857,2001-09-30T19:30:00+00:00,2001-09-30,2001,2000,17WC,6,1,25501,Argentina U17,25502,Burkina Faso U17,away,0,2,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+3813443,2002-08-22T12:00:00+00:00,2002-08-22,02/03,2002,FS,42,1,11940,Argentina U20,28208,South Korea U19,away,0,1,regularly_terminated,90,,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+3891642,2002-08-25T12:00:00+00:00,2002-08-25,02/03,2002,FS,42,1,11940,Argentina U20,28208,South Korea U19,away,2,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+3298498,2002-09-19T12:00:00+00:00,2002-09-19,2002,2001,CS,3,0,1775,CA San Lorenzo de Almagro,14596,Monagas SC,away,3,0,regularly_terminated,90,9293,in squad,False,,,,,,,,,,,,,0
+3792978,2002-09-22T17:30:00+00:00,2002-09-22,02/03,2002,ARG1,9,0,1775,CA San Lorenzo de Almagro,7468,Club Olimpo,home,2,2,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3298499,2002-09-26T12:00:00+00:00,2002-09-26,2002,2001,CS,4,0,1775,CA San Lorenzo de Almagro,14596,Monagas SC,home,5,1,regularly_terminated,90,9293,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+3771967,2003-02-16T00:30:00+00:00,2003-02-16,02/03,2002,ARGC,1,0,1775,CA San Lorenzo de Almagro,1418,CA Rosario Central,home,2,2,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3777835,2003-02-23T19:30:00+00:00,2003-02-23,02/03,2002,ARGC,2,0,1775,CA San Lorenzo de Almagro,10534,CA Nueva Chicago,away,2,2,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3777840,2003-03-01T00:10:00+00:00,2003-03-01,02/03,2002,ARGC,3,0,1775,CA San Lorenzo de Almagro,7097,CA Unión (Santa Fe),home,0,2,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3793067,2003-03-09T00:10:00+00:00,2003-03-09,02/03,2002,ARGC,4,0,1775,CA San Lorenzo de Almagro,830,CA Banfield,away,1,1,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3792273,2003-03-16T19:00:00+00:00,2003-03-16,02/03,2002,ARGC,5,0,1775,CA San Lorenzo de Almagro,189,CA Boca Juniors,home,1,2,regularly_terminated,90,9293,played,True,73,0,,0,,0,0,0,0,0,0,2,1
+3807319,2003-03-22T00:00:00+00:00,2003-03-22,02/03,2002,ARGC,6,0,1775,CA San Lorenzo de Almagro,288,Club Estudiantes de La Plata,away,1,4,regularly_terminated,90,9293,played,True,57,0,,0,,0,0,0,0,0,1,3,1
+3810905,2003-03-30T00:00:00+00:00,2003-03-30,02/03,2002,ARGC,7,0,1775,CA San Lorenzo de Almagro,333,CA Lanús,away,3,2,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3810911,2003-04-04T21:00:00+00:00,2003-04-04,02/03,2002,ARGC,8,0,1775,CA San Lorenzo de Almagro,1106,Club de Gimnasia y Esgrima La Plata,home,1,1,regularly_terminated,90,9293,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+3811040,2003-04-11T23:00:00+00:00,2003-04-11,02/03,2002,ARGC,9,0,1775,CA San Lorenzo de Almagro,7468,Club Olimpo,away,1,0,regularly_terminated,90,9293,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3811091,2003-04-20T20:00:00+00:00,2003-04-20,02/03,2002,ARGC,10,0,1775,CA San Lorenzo de Almagro,1444,Racing Club,home,3,1,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3811119,2003-05-02T23:00:00+00:00,2003-05-02,02/03,2002,ARGC,11,0,1775,CA San Lorenzo de Almagro,1286,CA Newell's Old Boys,away,1,2,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3811641,2003-05-10T20:00:00+00:00,2003-05-10,02/03,2002,ARGC,12,0,1775,CA San Lorenzo de Almagro,1029,CA Vélez Sarsfield,home,0,2,regularly_terminated,90,9293,not in squad,False,,,,,,,,,,,,,0
+3811652,2003-05-24T17:30:00+00:00,2003-05-24,02/03,2002,ARGC,13,0,1775,CA San Lorenzo de Almagro,1070,CA Colón,away,1,0,regularly_terminated,90,9293,played,True,81,0,,0,,0,0,0,0,0,1,0,1
+3811660,2003-05-31T18:00:00+00:00,2003-05-31,02/03,2002,ARGC,14,0,1775,CA San Lorenzo de Almagro,2154,CA Chacarita Juniors,home,1,0,regularly_terminated,90,9293,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3811677,2003-06-08T18:00:00+00:00,2003-06-08,02/03,2002,ARGC,15,0,1775,CA San Lorenzo de Almagro,209,CA River Plate,away,0,4,regularly_terminated,90,9293,played,True,53,0,,0,,0,0,0,0,0,0,1,1
+4413767,2003-06-13T12:00:00+00:00,2003-06-13,02/03,2002,FS,13,1,11940,Argentina U20,22907,England U20,away,8,0,regularly_terminated,90,5520,not in squad,False,,,,,,,,,,,,,0
+3811682,2003-06-15T13:00:00+00:00,2003-06-15,02/03,2002,ARGC,16,0,1775,CA San Lorenzo de Almagro,2063,CA Huracán,home,4,0,regularly_terminated,90,9293,played,False,17,0,,0,,0,0,0,0,0,1,0,1
+4404155,2003-06-15T19:00:00+00:00,2003-06-15,02/03,2002,FS,12,1,11940,Argentina U20,16373,Portugal U20,away,0,3,regularly_terminated,90,5520,not in squad,False,,,,,,,,,,,,,0
+4413768,2003-06-17T12:00:00+00:00,2003-06-17,02/03,2002,FS,14,1,11940,Argentina U20,22586,Türkiye U20,away,2,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+3811763,2003-06-20T23:00:00+00:00,2003-06-20,02/03,2002,ARGC,17,0,1775,CA San Lorenzo de Almagro,4673,Arsenal FC,away,2,1,regularly_terminated,90,9293,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+4151666,2003-06-28T23:00:00+00:00,2003-06-28,02/03,2002,ARGC,18,0,1775,CA San Lorenzo de Almagro,3938,CA Talleres,home,2,2,regularly_terminated,90,9293,played,False,33,0,,0,,0,0,0,0,0,0,1,1
+3811830,2003-07-05T23:00:00+00:00,2003-07-05,02/03,2002,ARGC,19,0,1775,CA San Lorenzo de Almagro,1234,CA Independiente,away,1,0,regularly_terminated,90,9293,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3296961,2003-07-11T22:00:00+00:00,2003-07-11,2003,2002,RECO,1,0,1775,CA San Lorenzo de Almagro,629,Club Olimpia,away,0,2,regularly_terminated,90,9293,in squad,False,,,,,,,,,,,,,0
+3769285,2003-08-01T23:00:00+00:00,2003-08-01,03/04,2003,ARG1,1,0,1775,CA San Lorenzo de Almagro,2154,CA Chacarita Juniors,home,1,2,regularly_terminated,90,3264,not in squad,False,,,,,,,,,,,,,0
+3769475,2003-08-09T23:00:00+00:00,2003-08-09,03/04,2003,ARG1,2,0,1775,CA San Lorenzo de Almagro,1444,Racing Club,away,0,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3298866,2003-08-14T12:00:00+00:00,2003-08-14,2003,2002,CS,3,0,1775,CA San Lorenzo de Almagro,21800,Deportivo Italchacao,away,2,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+3773699,2003-08-18T17:30:00+00:00,2003-08-18,03/04,2003,ARG1,3,0,1775,CA San Lorenzo de Almagro,333,CA Lanús,home,1,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3298867,2003-08-20T12:00:00+00:00,2003-08-20,2003,2002,CS,4,0,1775,CA San Lorenzo de Almagro,21800,Deportivo Italchacao,home,6,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+3774904,2003-08-23T23:00:00+00:00,2003-08-23,03/04,2003,ARG1,4,0,1775,CA San Lorenzo de Almagro,3938,CA Talleres,away,3,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+3774910,2003-08-29T23:00:00+00:00,2003-08-29,03/04,2003,ARG1,5,0,1775,CA San Lorenzo de Almagro,10233,AMSD Atlético de Rafaela,home,1,1,regularly_terminated,90,3264,played,True,76,0,,0,,0,0,0,0,0,1,1,1
+3298990,2003-09-16T12:00:00+00:00,2003-09-16,2003,2002,CS,6,0,1775,CA San Lorenzo de Almagro,5570,Club The Strongest,away,0,2,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+3774921,2003-09-27T16:00:00+00:00,2003-09-27,03/04,2003,ARG1,6,0,1775,CA San Lorenzo de Almagro,10534,CA Nueva Chicago,away,2,1,regularly_terminated,90,3264,played,True,72,1,,0,,0,0,0,0,0,2,1,1
+3774945,2003-09-30T23:00:00+00:00,2003-09-30,03/04,2003,ARG1,7,0,1775,CA San Lorenzo de Almagro,288,Club Estudiantes de La Plata,home,1,0,regularly_terminated,90,3264,not in squad,False,,,,,,,,,,,,,0
+3774950,2003-10-04T23:45:00+00:00,2003-10-04,03/04,2003,ARG1,8,0,1775,CA San Lorenzo de Almagro,1286,CA Newell's Old Boys,away,1,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3298991,2003-10-07T12:00:00+00:00,2003-10-07,2003,2002,CS,7,0,1775,CA San Lorenzo de Almagro,5570,Club The Strongest,home,2,1,regularly_terminated,90,3264,not in squad,False,,,,,,,,,,,,,0
+3774962,2003-10-11T23:00:00+00:00,2003-10-11,03/04,2003,ARG1,9,0,1775,CA San Lorenzo de Almagro,1234,CA Independiente,home,2,1,regularly_terminated,90,3264,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+3774977,2003-10-19T20:30:00+00:00,2003-10-19,03/04,2003,ARG1,10,0,1775,CA San Lorenzo de Almagro,209,CA River Plate,away,2,1,regularly_terminated,90,3264,played,False,20,0,,0,,0,0,0,0,0,0,1,1
+3775544,2003-10-26T18:30:00+00:00,2003-10-26,03/04,2003,ARG1,11,0,1775,CA San Lorenzo de Almagro,1826,Quilmes AC,home,0,1,regularly_terminated,90,3264,played,False,26,0,,0,,0,0,0,0,1,0,0,1
+3775548,2003-10-29T18:00:00+00:00,2003-10-29,03/04,2003,ARG1,12,0,1775,CA San Lorenzo de Almagro,4673,Arsenal FC,away,2,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3775573,2003-11-01T19:00:00+00:00,2003-11-01,03/04,2003,ARG1,13,0,1775,CA San Lorenzo de Almagro,7468,Club Olimpo,home,2,0,regularly_terminated,90,3264,played,False,18,0,,0,,0,0,0,0,0,2,0,1
+3775595,2003-11-09T21:30:00+00:00,2003-11-09,03/04,2003,ARG1,14,0,1775,CA San Lorenzo de Almagro,1070,CA Colón,away,1,1,regularly_terminated,90,3264,absent,False,,,,,,,,,,,,,0
+3775924,2003-11-20T19:00:00+00:00,2003-11-20,03/04,2003,ARG1,19,0,1775,CA San Lorenzo de Almagro,189,CA Boca Juniors,away,0,1,regularly_terminated,90,3264,absent,False,,,,,,,,,,,,,0
+3775603,2003-11-23T19:00:00+00:00,2003-11-23,03/04,2003,ARG1,15,0,1775,CA San Lorenzo de Almagro,830,CA Banfield,home,1,0,regularly_terminated,90,3264,absent,False,,,,,,,,,,,,,0
+3775895,2003-11-26T21:00:00+00:00,2003-11-26,03/04,2003,ARG1,16,0,1775,CA San Lorenzo de Almagro,1106,Club de Gimnasia y Esgrima La Plata,home,0,1,regularly_terminated,90,3264,absent,False,,,,,,,,,,,,,0
+2394636,2003-11-28T13:45:00+00:00,2003-11-28,2003,2002,20WC,1,1,11940,Argentina U20,20911,Spain U20,away,2,1,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+3775912,2003-11-30T21:00:00+00:00,2003-11-30,03/04,2003,ARG1,17,0,1775,CA San Lorenzo de Almagro,1418,CA Rosario Central,away,2,0,regularly_terminated,90,3264,absent,False,,,,,,,,,,,,,0
+2394639,2003-11-30T23:00:00+00:00,2003-11-30,2003,2002,20WC,2,1,11940,Argentina U20,22990,Uzbekistan U20,away,2,1,regularly_terminated,90,5520,in squad,False,,,,,,,,,,,,,0
+2394640,2003-12-03T23:00:00+00:00,2003-12-03,2003,2002,20WC,3,1,11940,Argentina U20,32441,Mali U20,away,3,1,regularly_terminated,90,5520,in squad,False,,,,,,,,,,,,,0
+3775916,2003-12-06T22:45:00+00:00,2003-12-06,03/04,2003,ARG1,18,0,1775,CA San Lorenzo de Almagro,1029,CA Vélez Sarsfield,home,4,1,regularly_terminated,90,3264,absent,False,,,,,,,,,,,,,0
+2394668,2003-12-07T23:00:00+00:00,2003-12-07,2003,2002,20WC,4,1,11940,Argentina U20,16121,Egypt U20,away,2,1,extra_time,120,5520,played,True,120,0,,0,,0,0,0,0,0,2,1,0
+2394675,2003-12-11T23:00:00+00:00,2003-12-11,2003,2002,20WC,5,1,11940,Argentina U20,11946,United States U20,away,2,1,extra_time,90,5520,played,True,59,0,,0,,0,0,0,0,0,0,1,0
+2394678,2003-12-14T23:00:00+00:00,2003-12-14,2003,2002,20WC,6,1,11940,Argentina U20,7658,Brazil U20,away,0,1,regularly_terminated,90,5520,played,True,74,0,,0,,0,0,0,0,0,0,1,0
+2394680,2003-12-19T19:00:00+00:00,2003-12-19,2003,2002,20WC,7,1,11940,Argentina U20,28266,Colombia U20,away,1,2,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+3765059,2004-02-15T00:00:00+00:00,2004-02-15,03/04,2003,ARGC,1,0,1775,CA San Lorenzo de Almagro,2154,CA Chacarita Juniors,away,2,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3768748,2004-02-22T19:10:00+00:00,2004-02-22,03/04,2003,ARGC,2,0,1775,CA San Lorenzo de Almagro,1444,Racing Club,home,0,4,regularly_terminated,90,3264,in squad,False,,,,,,,,,,,,,0
+3768767,2004-02-28T19:30:00+00:00,2004-02-28,03/04,2003,ARGC,3,0,1775,CA San Lorenzo de Almagro,333,CA Lanús,away,4,0,regularly_terminated,90,3264,played,False,4,0,,0,,0,0,0,0,0,1,0,1
+3768777,2004-03-06T21:30:00+00:00,2004-03-06,03/04,2003,ARGC,4,0,1775,CA San Lorenzo de Almagro,3938,CA Talleres,home,0,0,regularly_terminated,90,3264,in squad,False,,,,,,,,,,,,,0
+3768789,2004-03-14T00:10:00+00:00,2004-03-14,03/04,2003,ARGC,5,0,1775,CA San Lorenzo de Almagro,10233,AMSD Atlético de Rafaela,away,0,0,regularly_terminated,90,3264,played,False,24,0,,0,,0,0,0,0,0,0,0,1
+3769452,2004-03-20T00:00:00+00:00,2004-03-20,03/04,2003,ARGC,6,0,1775,CA San Lorenzo de Almagro,10534,CA Nueva Chicago,home,2,2,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+3768815,2004-03-27T00:10:00+00:00,2004-03-27,03/04,2003,ARGC,7,0,1775,CA San Lorenzo de Almagro,288,Club Estudiantes de La Plata,away,1,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3768827,2004-04-04T17:30:00+00:00,2004-04-04,03/04,2003,ARGC,8,0,1775,CA San Lorenzo de Almagro,1286,CA Newell's Old Boys,home,0,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3768835,2004-04-10T20:35:00+00:00,2004-04-10,03/04,2003,ARGC,9,0,1775,CA San Lorenzo de Almagro,1234,CA Independiente,away,1,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+3768889,2004-04-18T18:10:00+00:00,2004-04-18,03/04,2003,ARGC,10,0,1775,CA San Lorenzo de Almagro,209,CA River Plate,home,1,2,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+3769444,2004-04-24T16:00:00+00:00,2004-04-24,03/04,2003,ARGC,11,0,1775,CA San Lorenzo de Almagro,1826,Quilmes AC,away,1,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3769191,2004-05-02T19:30:00+00:00,2004-05-02,03/04,2003,ARGC,12,0,1775,CA San Lorenzo de Almagro,4673,Arsenal FC,home,0,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+3769207,2004-05-07T23:00:00+00:00,2004-05-07,03/04,2003,ARGC,13,0,1775,CA San Lorenzo de Almagro,7468,Club Olimpo,away,0,2,regularly_terminated,90,3264,not in squad,False,,,,,,,,,,,,,0
+3769228,2004-05-15T23:00:00+00:00,2004-05-15,03/04,2003,ARGC,14,0,1775,CA San Lorenzo de Almagro,1070,CA Colón,home,2,0,regularly_terminated,90,3264,played,True,85,0,,0,,0,0,0,0,1,2,0,1
+3769237,2004-05-22T23:00:00+00:00,2004-05-22,03/04,2003,ARGC,15,0,1775,CA San Lorenzo de Almagro,830,CA Banfield,away,1,0,regularly_terminated,90,3264,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+3769254,2004-05-29T21:40:00+00:00,2004-05-29,03/04,2003,ARGC,16,0,1775,CA San Lorenzo de Almagro,1106,Club de Gimnasia y Esgrima La Plata,away,2,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3769261,2004-06-13T17:30:00+00:00,2004-06-13,03/04,2003,ARGC,17,0,1775,CA San Lorenzo de Almagro,1418,CA Rosario Central,home,0,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+3769270,2004-06-20T13:00:00+00:00,2004-06-20,03/04,2003,ARGC,18,0,1775,CA San Lorenzo de Almagro,1029,CA Vélez Sarsfield,away,0,2,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+3769284,2004-06-27T18:00:00+00:00,2004-06-27,03/04,2003,ARGC,19,0,1775,CA San Lorenzo de Almagro,189,CA Boca Juniors,home,1,0,regularly_terminated,90,3264,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+4263022,2004-06-29T12:00:00+00:00,2004-06-29,04/05,2004,FS,2,1,11940,Argentina U20,22982,Paraguay U20,home,8,0,regularly_terminated,90,5520,played,True,78,0,,2,,0,0,0,0,0,6,0,0
+4263004,2004-07-03T12:00:00+00:00,2004-07-03,04/05,2004,FS,2,1,11940,Argentina U20,22989,Uruguay U20,away,4,1,regularly_terminated,90,5520,not in squad,False,,,,,,,,,,,,,0
+3764297,2004-08-14T22:15:00+00:00,2004-08-14,04/05,2004,ARG1,1,0,1775,CA San Lorenzo de Almagro,7468,Club Olimpo,home,1,1,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3299052,2004-08-18T23:15:00+00:00,2004-08-18,2004,2003,CS,3,0,1775,CA San Lorenzo de Almagro,1826,Quilmes AC,away,2,0,regularly_terminated,90,3264,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+3766613,2004-08-22T20:10:00+00:00,2004-08-22,04/05,2004,ARG1,2,0,1775,CA San Lorenzo de Almagro,189,CA Boca Juniors,away,0,3,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+3766713,2004-08-25T19:10:00+00:00,2004-08-25,04/05,2004,ARG1,3,0,1775,CA San Lorenzo de Almagro,1106,Club de Gimnasia y Esgrima La Plata,home,3,0,regularly_terminated,90,3264,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+3766723,2004-08-29T01:10:00+00:00,2004-08-29,04/05,2004,ARG1,4,0,1775,CA San Lorenzo de Almagro,1234,CA Independiente,away,2,2,regularly_terminated,90,62926,played,True,90,2,,0,,0,0,0,0,1,2,2,1
+3299053,2004-09-01T23:15:00+00:00,2004-09-01,2004,2003,CS,4,0,1775,CA San Lorenzo de Almagro,1826,Quilmes AC,home,0,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+3767003,2004-09-11T23:00:00+00:00,2004-09-11,04/05,2004,ARG1,5,0,1775,CA San Lorenzo de Almagro,1029,CA Vélez Sarsfield,home,1,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3299090,2004-09-16T23:30:00+00:00,2004-09-16,2004,2003,CS,5,0,1775,CA San Lorenzo de Almagro,189,CA Boca Juniors,home,1,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3767017,2004-09-19T17:30:00+00:00,2004-09-19,04/05,2004,ARG1,6,0,1775,CA San Lorenzo de Almagro,1418,CA Rosario Central,away,0,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3767766,2004-09-22T22:00:00+00:00,2004-09-22,04/05,2004,ARG1,7,0,1775,CA San Lorenzo de Almagro,14400,CA Huracán (Tres Arroyos),home,4,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+3768667,2004-09-25T23:10:00+00:00,2004-09-25,04/05,2004,ARG1,8,0,1775,CA San Lorenzo de Almagro,1070,CA Colón,away,0,3,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+3299091,2004-09-29T23:15:00+00:00,2004-09-29,2004,2003,CS,6,0,1775,CA San Lorenzo de Almagro,189,CA Boca Juniors,away,1,4,penalty_shootout,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+3768696,2004-10-02T20:20:00+00:00,2004-10-02,04/05,2004,ARG1,9,0,1775,CA San Lorenzo de Almagro,830,CA Banfield,home,3,1,regularly_terminated,90,38969,not in squad,False,,,,,,,,,,,,,0
+3768717,2004-10-16T20:20:00+00:00,2004-10-16,04/05,2004,ARG1,10,0,1775,CA San Lorenzo de Almagro,1030,AA Argentinos Juniors,away,0,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3768724,2004-10-19T22:10:00+00:00,2004-10-19,04/05,2004,ARG1,11,0,1775,CA San Lorenzo de Almagro,1829,Instituto ACC,home,2,0,regularly_terminated,90,38969,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+3768741,2004-10-24T18:10:00+00:00,2004-10-24,04/05,2004,ARG1,12,0,1775,CA San Lorenzo de Almagro,209,CA River Plate,away,2,1,regularly_terminated,90,38969,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+3766735,2004-10-31T20:50:00+00:00,2004-10-31,04/05,2004,ARG1,13,0,1775,CA San Lorenzo de Almagro,288,Club Estudiantes de La Plata,home,0,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+3765439,2004-11-07T21:30:00+00:00,2004-11-07,04/05,2004,ARG1,14,0,1775,CA San Lorenzo de Almagro,4673,Arsenal FC,away,1,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3766635,2004-11-13T01:30:00+00:00,2004-11-13,04/05,2004,ARG1,15,0,1775,CA San Lorenzo de Almagro,1286,CA Newell's Old Boys,home,1,2,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+3765629,2004-11-20T21:30:00+00:00,2004-11-20,04/05,2004,ARG1,16,0,1775,CA San Lorenzo de Almagro,1826,Quilmes AC,away,1,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3766857,2004-11-28T00:00:00+00:00,2004-11-28,04/05,2004,ARG1,17,0,1775,CA San Lorenzo de Almagro,14977,Club Almagro,home,1,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3766866,2004-12-05T00:00:00+00:00,2004-12-05,04/05,2004,ARG1,18,0,1775,CA San Lorenzo de Almagro,333,CA Lanús,away,3,2,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+3766877,2004-12-12T14:00:00+00:00,2004-12-12,04/05,2004,ARG1,19,0,1775,CA San Lorenzo de Almagro,1444,Racing Club,home,4,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+4644675,2005-01-13T23:50:00+00:00,2005-01-13,2005,2004,2SAM,1,1,11940,Argentina U20,22991,Venezuela U20,away,3,0,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+4644677,2005-01-15T23:50:00+00:00,2005-01-15,2005,2004,2SAM,2,1,11940,Argentina U20,29702,Bolivia U20,away,4,0,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,4,0,0
+4644680,2005-01-18T02:10:00+00:00,2005-01-18,2005,2004,2SAM,3,1,11940,Argentina U20,29174,Peru U20,away,6,0,regularly_terminated,90,5520,played,True,61,0,,1,,0,0,0,0,0,5,0,0
+4644684,2005-01-22T02:30:00+00:00,2005-01-22,2005,2004,2SAM,5,1,11940,Argentina U20,28266,Colombia U20,away,1,1,regularly_terminated,90,5520,played,True,90,0,,1,,0,0,0,0,1,1,1,0
+4644695,2005-01-26T01:00:00+00:00,2005-01-26,2005,2004,2SAM,6,1,11940,Argentina U20,22991,Venezuela U20,away,1,0,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+4644698,2005-01-28T01:00:00+00:00,2005-01-28,2005,2004,2SAM,7,1,11940,Argentina U20,23657,Chile U20,away,1,1,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+4644702,2005-01-30T21:10:00+00:00,2005-01-30,2005,2004,2SAM,8,1,11940,Argentina U20,22989,Uruguay U20,away,0,0,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+4644714,2005-02-03T03:10:00+00:00,2005-02-03,2005,2004,2SAM,9,1,11940,Argentina U20,28266,Colombia U20,away,1,1,regularly_terminated,90,5520,played,True,90,0,,0,,0,0,0,0,1,1,1,0
+4644725,2005-02-06T23:45:00+00:00,2005-02-06,2005,2004,2SAM,10,1,11940,Argentina U20,7658,Brazil U20,away,2,1,regularly_terminated,90,5520,played,True,90,1,,0,,0,0,0,0,0,2,1,0
+3764284,2005-02-11T22:00:00+00:00,2005-02-11,04/05,2004,ARGC,1,0,1775,CA San Lorenzo de Almagro,7468,Club Olimpo,away,0,3,regularly_terminated,90,38969,not in squad,False,,,,,,,,,,,,,0
+3764512,2005-02-20T20:00:00+00:00,2005-02-20,04/05,2004,ARGC,2,0,1775,CA San Lorenzo de Almagro,189,CA Boca Juniors,home,3,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+3298172,2005-02-24T13:00:00+00:00,2005-02-24,2005,2004,CLI,9,0,1775,CA San Lorenzo de Almagro,6984,Once Caldas,away,0,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+3764519,2005-02-27T20:00:00+00:00,2005-02-27,04/05,2004,ARGC,3,0,1775,CA San Lorenzo de Almagro,1106,Club de Gimnasia y Esgrima La Plata,away,1,3,regularly_terminated,90,38969,not in squad,False,,,,,,,,,,,,,0
+3764527,2005-03-06T00:00:00+00:00,2005-03-06,04/05,2004,ARGC,4,0,1775,CA San Lorenzo de Almagro,1234,CA Independiente,home,2,4,regularly_terminated,90,38969,not in squad,False,,,,,,,,,,,,,0
+3298174,2005-03-10T22:30:00+00:00,2005-03-10,2005,2004,CLI,9,0,1775,CA San Lorenzo de Almagro,9103,CD Cobreloa,home,0,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+3764545,2005-03-13T00:00:00+00:00,2005-03-13,04/05,2004,ARGC,5,0,1775,CA San Lorenzo de Almagro,1029,CA Vélez Sarsfield,away,0,2,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+3764565,2005-03-19T00:00:00+00:00,2005-03-19,04/05,2004,ARGC,6,0,1775,CA San Lorenzo de Almagro,1418,CA Rosario Central,home,1,3,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+3298176,2005-03-23T13:00:00+00:00,2005-03-23,2005,2004,CLI,9,0,1775,CA San Lorenzo de Almagro,6711,Deportivo Guadalajara,away,1,2,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+3764684,2005-04-01T23:00:00+00:00,2005-04-01,04/05,2004,ARGC,7,0,1775,CA San Lorenzo de Almagro,14400,CA Huracán (Tres Arroyos),away,2,2,regularly_terminated,90,38969,not in squad,False,,,,,,,,,,,,,0
+3298177,2005-04-04T22:00:00+00:00,2005-04-04,2005,2004,CLI,9,0,1775,CA San Lorenzo de Almagro,6711,Deportivo Guadalajara,home,0,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+3764698,2005-04-10T16:00:00+00:00,2005-04-10,04/05,2004,ARGC,8,0,1775,CA San Lorenzo de Almagro,1070,CA Colón,home,0,0,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+3764707,2005-04-17T16:00:00+00:00,2005-04-17,04/05,2004,ARGC,9,0,1775,CA San Lorenzo de Almagro,830,CA Banfield,away,0,1,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3764716,2005-04-22T23:00:00+00:00,2005-04-22,04/05,2004,ARGC,10,0,1775,CA San Lorenzo de Almagro,1030,AA Argentinos Juniors,home,0,2,regularly_terminated,90,38969,not in squad,False,,,,,,,,,,,,,0
+3298180,2005-04-26T21:15:00+00:00,2005-04-26,2005,2004,CLI,9,0,1775,CA San Lorenzo de Almagro,9103,CD Cobreloa,away,0,2,regularly_terminated,90,38969,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+3764733,2005-04-30T16:00:00+00:00,2005-04-30,04/05,2004,ARGC,11,0,1775,CA San Lorenzo de Almagro,1829,Instituto ACC,away,1,1,regularly_terminated,90,62926,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3298182,2005-05-05T12:00:00+00:00,2005-05-05,2005,2004,CLI,9,0,1775,CA San Lorenzo de Almagro,6984,Once Caldas,home,0,1,regularly_terminated,90,62926,not in squad,False,,,,,,,,,,,,,0
+3764760,2005-05-08T18:00:00+00:00,2005-05-08,04/05,2004,ARGC,12,0,1775,CA San Lorenzo de Almagro,209,CA River Plate,home,3,1,regularly_terminated,90,62926,played,True,90,1,,0,,0,0,0,0,0,3,1,1
+3765044,2005-05-13T22:45:00+00:00,2005-05-13,04/05,2004,ARGC,13,0,1775,CA San Lorenzo de Almagro,288,Club Estudiantes de La Plata,away,1,0,regularly_terminated,90,62926,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3765186,2005-05-20T22:45:00+00:00,2005-05-20,04/05,2004,ARGC,14,0,1775,CA San Lorenzo de Almagro,4673,Arsenal FC,home,1,2,regularly_terminated,90,62926,played,False,27,0,,0,,0,0,0,0,0,0,1,1
+3765246,2005-05-28T18:00:00+00:00,2005-05-28,04/05,2004,ARGC,15,0,1775,CA San Lorenzo de Almagro,1286,CA Newell's Old Boys,away,1,1,regularly_terminated,90,62926,played,False,13,0,,0,,0,0,0,0,0,0,0,1
+2410269,2005-06-11T15:30:00+00:00,2005-06-11,2005,2004,20WC,1,1,11940,Argentina U20,11946,United States U20,away,0,1,regularly_terminated,90,14522,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+3765255,2005-06-11T20:30:00+00:00,2005-06-11,04/05,2004,ARGC,16,0,1775,CA San Lorenzo de Almagro,1826,Quilmes AC,home,2,0,regularly_terminated,90,62926,absent,False,,,,,,,,,,,,,0
+2410271,2005-06-13T22:00:00+00:00,2005-06-13,2005,2004,20WC,2,1,11940,Argentina U20,16121,Egypt U20,away,2,0,regularly_terminated,90,14522,played,True,90,1,,0,,0,0,0,0,0,2,0,0
+2410273,2005-06-17T22:00:00+00:00,2005-06-17,2005,2004,20WC,3,1,11940,Argentina U20,5709,Germany U20,away,1,0,regularly_terminated,90,14522,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+3765264,2005-06-17T23:00:00+00:00,2005-06-17,04/05,2004,ARGC,17,0,1775,CA San Lorenzo de Almagro,14977,Club Almagro,away,1,3,regularly_terminated,90,62926,absent,False,,,,,,,,,,,,,0
+2410303,2005-06-22T14:00:00+00:00,2005-06-22,2005,2004,20WC,4,1,11940,Argentina U20,28266,Colombia U20,away,2,1,regularly_terminated,90,14522,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2410318,2005-06-25T16:00:00+00:00,2005-06-25,2005,2004,20WC,5,1,11940,Argentina U20,20911,Spain U20,away,3,1,regularly_terminated,90,14522,played,True,90,1,,0,,0,0,0,0,0,3,1,0
+3765282,2005-06-25T23:00:00+00:00,2005-06-25,04/05,2004,ARGC,18,0,1775,CA San Lorenzo de Almagro,333,CA Lanús,home,3,1,regularly_terminated,90,62926,absent,False,,,,,,,,,,,,,0
+2410329,2005-06-28T12:00:00+00:00,2005-06-28,2005,2004,20WC,6,1,11940,Argentina U20,7658,Brazil U20,away,2,1,regularly_terminated,90,14522,played,True,90,1,,0,,0,0,0,0,1,2,1,0
+2410342,2005-07-01T22:00:00+00:00,2005-07-01,2005,2004,20WC,8,1,11940,Argentina U20,22981,Nigeria U20,away,2,1,regularly_terminated,90,14522,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+3765300,2005-07-01T23:00:00+00:00,2005-07-01,04/05,2004,ARGC,19,0,1775,CA San Lorenzo de Almagro,1444,Racing Club,away,1,0,regularly_terminated,90,4871,absent,False,,,,,,,,,,,,,0
+1053246,2005-08-06T21:20:00+00:00,2005-08-06,05/06,2005,ARG1,1,0,1775,CA San Lorenzo de Almagro,1029,CA Vélez Sarsfield,home,3,2,regularly_terminated,90,4871,not in squad,False,,,,,,,,,,,,,0
+1055950,2005-08-14T18:30:00+00:00,2005-08-14,05/06,2005,ARG1,2,0,1775,CA San Lorenzo de Almagro,288,Club Estudiantes de La Plata,away,1,0,regularly_terminated,90,4871,not in squad,False,,,,,,,,,,,,,0
+1059978,2005-08-17T15:30:00+00:00,2005-08-17,05/06,2005,FS,1,1,3437,Argentina,3468,Hungary,away,2,1,regularly_terminated,90,2541,played,False,8,0,,0,,0,0,0,0,0,0,0,0
+37216,2005-08-28T17:00:00+00:00,2005-08-28,05/06,2005,ES1,1,0,714,RCD Espanyol Barcelona,3709,Getafe CF,home,0,2,regularly_terminated,90,630,played,True,68,0,,0,,0,0,0,0,0,0,2,1
+2373422,2005-09-03T19:00:00+00:00,2005-09-03,04/05,2004,WMQ4,16,1,3437,Argentina,3581,Paraguay,away,0,1,regularly_terminated,90,2541,played,True,90,0,,0,,0,0,0,0,1,0,1,0
+35965,2005-09-11T19:00:00+00:00,2005-09-11,05/06,2005,ES1,2,0,714,RCD Espanyol Barcelona,1084,Málaga CF,away,2,1,regularly_terminated,90,630,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+38261,2005-09-15T16:30:00+00:00,2005-09-15,05/06,2005,UEFA,1,0,714,RCD Espanyol Barcelona,814,FK Teplice,away,1,1,regularly_terminated,90,630,played,True,63,0,,0,,0,0,0,0,0,1,1,1
+35973,2005-09-18T17:00:00+00:00,2005-09-18,05/06,2005,ES1,3,0,714,RCD Espanyol Barcelona,418,Real Madrid,home,1,0,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+35980,2005-09-21T19:00:00+00:00,2005-09-21,05/06,2005,ES1,4,0,714,RCD Espanyol Barcelona,630,Racing Santander,away,0,1,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+37229,2005-09-24T18:00:00+00:00,2005-09-24,05/06,2005,ES1,5,0,714,RCD Espanyol Barcelona,1050,Villarreal CF,home,1,2,regularly_terminated,90,630,played,False,45,0,,0,,0,0,0,0,0,1,1,1
+38729,2005-09-29T12:00:00+00:00,2005-09-29,05/06,2005,UEFA,2,0,714,RCD Espanyol Barcelona,814,FK Teplice,home,2,0,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+37234,2005-10-02T15:00:00+00:00,2005-10-02,05/06,2005,ES1,6,0,714,RCD Espanyol Barcelona,368,Sevilla FC,away,1,1,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2373430,2005-10-08T22:00:00+00:00,2005-10-08,04/05,2004,WMQ4,17,1,3437,Argentina,3584,Peru,home,2,0,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+2373435,2005-10-13T00:30:00+00:00,2005-10-13,04/05,2004,WMQ4,18,1,3437,Argentina,3449,Uruguay,away,0,1,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+37240,2005-10-16T17:00:00+00:00,2005-10-16,05/06,2005,ES1,7,0,714,RCD Espanyol Barcelona,2687,Cádiz CF,home,0,2,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+46117,2005-10-19T15:30:00+00:00,2005-10-19,05/06,2005,UEFA,3,0,714,RCD Espanyol Barcelona,932,Lokomotiv Moscow,away,1,0,regularly_terminated,90,630,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+35867,2005-10-23T15:00:00+00:00,2005-10-23,05/06,2005,ES1,8,0,714,RCD Espanyol Barcelona,940,Celta de Vigo,away,0,1,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+49096,2005-10-27T18:00:00+00:00,2005-10-27,05/06,2005,ES1,11,0,714,RCD Espanyol Barcelona,1108,Deportivo Alavés,away,1,1,regularly_terminated,90,630,played,True,66,0,,0,,0,0,0,0,1,1,1,1
+49102,2005-10-30T17:00:00+00:00,2005-10-30,05/06,2005,ES1,9,0,714,RCD Espanyol Barcelona,331,CA Osasuna,away,0,2,regularly_terminated,90,630,played,True,53,0,,0,,0,0,0,0,0,0,1,1
+49117,2005-11-05T20:00:00+00:00,2005-11-05,05/06,2005,ES1,10,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,home,1,1,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+1059979,2005-11-10T23:00:00+00:00,2005-11-10,05/06,2005,FS,1,1,3437,Argentina,3299,England,away,2,3,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+1059980,2005-11-16T15:30:00+00:00,2005-11-16,05/06,2005,FS,1,1,3437,Argentina,14162,Qatar,away,3,0,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+35883,2005-11-20T17:00:00+00:00,2005-11-20,05/06,2005,ES1,12,0,714,RCD Espanyol Barcelona,237,RCD Mallorca,home,2,0,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+49244,2005-11-24T20:15:00+00:00,2005-11-24,05/06,2005,UEFA,5,0,714,RCD Espanyol Barcelona,458,Palermo FC,home,1,1,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+35888,2005-11-27T17:00:00+00:00,2005-11-27,05/06,2005,ES1,13,0,714,RCD Espanyol Barcelona,13,Atlético de Madrid,away,1,1,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+49260,2005-11-30T19:45:00+00:00,2005-11-30,05/06,2005,UEFA,6,0,714,RCD Espanyol Barcelona,206,Bröndby IF,away,1,1,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+35893,2005-12-04T17:00:00+00:00,2005-12-04,05/06,2005,ES1,14,0,714,RCD Espanyol Barcelona,1049,Valencia CF,home,1,3,regularly_terminated,90,630,played,True,77,0,,0,,0,0,0,0,1,1,3,1
+37267,2005-12-11T17:00:00+00:00,2005-12-11,05/06,2005,ES1,15,0,714,RCD Espanyol Barcelona,150,Real Betis Balompié,away,0,0,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+49275,2005-12-15T19:45:00+00:00,2005-12-15,05/06,2005,UEFA,7,0,714,RCD Espanyol Barcelona,3785,Maccabi Petah Tikva,home,1,0,regularly_terminated,90,630,in squad,False,,,,,,,,,,,,,0
+36011,2005-12-18T17:00:00+00:00,2005-12-18,05/06,2005,ES1,16,0,714,RCD Espanyol Barcelona,142,Real Zaragoza,home,2,2,regularly_terminated,90,630,played,True,69,0,,0,,0,0,0,0,0,1,2,1
+37278,2005-12-21T20:00:00+00:00,2005-12-21,05/06,2005,ES1,17,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,away,2,1,regularly_terminated,90,630,played,False,36,0,,0,,0,0,0,0,0,2,1,1
+2423087,2006-01-04T19:45:00+00:00,2006-01-04,05/06,2005,CDR,7,0,714,RCD Espanyol Barcelona,3709,Getafe CF,away,1,0,regularly_terminated,90,630,played,False,17,0,,0,,0,0,0,0,0,1,0,1
+36017,2006-01-07T22:00:00+00:00,2006-01-07,05/06,2005,ES1,18,0,714,RCD Espanyol Barcelona,131,FC Barcelona,home,1,2,regularly_terminated,90,630,played,True,57,0,,0,,0,0,0,0,0,0,2,1
+2423095,2006-01-11T20:00:00+00:00,2006-01-11,05/06,2005,CDR,8,0,714,RCD Espanyol Barcelona,3709,Getafe CF,home,3,3,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+37289,2006-01-15T17:00:00+00:00,2006-01-15,05/06,2005,ES1,19,0,714,RCD Espanyol Barcelona,681,Real Sociedad,away,1,0,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2423102,2006-01-18T19:00:00+00:00,2006-01-18,05/06,2005,CDR,9,0,714,RCD Espanyol Barcelona,2687,Cádiz CF,away,2,0,regularly_terminated,90,630,played,True,89,0,,0,,0,0,0,0,1,2,0,1
+36027,2006-01-22T16:00:00+00:00,2006-01-22,05/06,2005,ES1,20,0,714,RCD Espanyol Barcelona,3709,Getafe CF,away,0,5,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,1,0,5,1
+2423105,2006-01-24T23:00:00+00:00,2006-01-24,05/06,2005,CDR,10,0,714,RCD Espanyol Barcelona,2687,Cádiz CF,home,2,0,regularly_terminated,90,630,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+35910,2006-01-29T16:00:00+00:00,2006-01-29,05/06,2005,ES1,21,0,714,RCD Espanyol Barcelona,1084,Málaga CF,home,3,1,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+36037,2006-02-04T20:00:00+00:00,2006-02-04,05/06,2005,ES1,22,0,714,RCD Espanyol Barcelona,418,Real Madrid,away,0,4,regularly_terminated,90,630,played,True,65,0,,0,,0,0,0,0,0,0,4,1
+2423109,2006-02-09T19:00:00+00:00,2006-02-09,05/06,2005,CDR,11,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,home,2,1,regularly_terminated,90,630,in squad,False,,,,,,,,,,,,,0
+37304,2006-02-12T17:00:00+00:00,2006-02-12,05/06,2005,ES1,23,0,714,RCD Espanyol Barcelona,630,Racing Santander,home,0,2,regularly_terminated,90,630,in squad,False,,,,,,,,,,,,,0
+49866,2006-02-15T19:00:00+00:00,2006-02-15,05/06,2005,UEFA,8,0,714,RCD Espanyol Barcelona,33,FC Schalke 04,away,1,2,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+37310,2006-02-18T18:00:00+00:00,2006-02-18,05/06,2005,ES1,24,0,714,RCD Espanyol Barcelona,1050,Villarreal CF,away,0,4,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+49882,2006-02-23T20:30:00+00:00,2006-02-23,05/06,2005,UEFA,9,0,714,RCD Espanyol Barcelona,33,FC Schalke 04,home,0,3,regularly_terminated,90,630,played,True,68,0,,0,,0,0,0,0,0,0,1,1
+37311,2006-02-26T17:00:00+00:00,2006-02-26,05/06,2005,ES1,25,0,714,RCD Espanyol Barcelona,368,Sevilla FC,home,5,0,regularly_terminated,90,630,played,True,90,1,,0,,0,0,0,0,0,5,0,1
+1059981,2006-03-01T18:15:00+00:00,2006-03-01,05/06,2005,FS,1,1,3437,Argentina,3556,Croatia,away,2,3,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+36047,2006-03-05T18:00:00+00:00,2006-03-05,05/06,2005,ES1,26,0,714,RCD Espanyol Barcelona,2687,Cádiz CF,away,0,2,regularly_terminated,90,630,played,True,76,0,,0,,0,0,0,0,1,0,1,1
+37323,2006-03-12T18:00:00+00:00,2006-03-12,05/06,2005,ES1,27,0,714,RCD Espanyol Barcelona,940,Celta de Vigo,home,2,0,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2423110,2006-03-15T19:00:00+00:00,2006-03-15,05/06,2005,CDR,12,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,away,0,0,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+35922,2006-03-19T18:00:00+00:00,2006-03-19,05/06,2005,ES1,28,0,714,RCD Espanyol Barcelona,331,CA Osasuna,home,2,4,regularly_terminated,90,630,played,True,45,0,,0,,0,0,0,0,0,1,3,1
+35928,2006-03-22T18:00:00+00:00,2006-03-22,05/06,2005,ES1,29,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,away,1,1,regularly_terminated,90,630,in squad,False,,,,,,,,,,,,,0
+35932,2006-03-26T16:00:00+00:00,2006-03-26,05/06,2005,ES1,30,0,714,RCD Espanyol Barcelona,1108,Deportivo Alavés,home,0,0,regularly_terminated,90,630,in squad,False,,,,,,,,,,,,,0
+37344,2006-04-02T16:00:00+00:00,2006-04-02,05/06,2005,ES1,31,0,714,RCD Espanyol Barcelona,237,RCD Mallorca,away,0,0,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+35940,2006-04-09T16:00:00+00:00,2006-04-09,05/06,2005,ES1,32,0,714,RCD Espanyol Barcelona,13,Atlético de Madrid,home,1,1,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1080992,2006-04-12T19:35:00+00:00,2006-04-12,05/06,2005,CDR,13,0,714,RCD Espanyol Barcelona,142,Real Zaragoza,home,4,1,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+37355,2006-04-16T16:00:00+00:00,2006-04-16,05/06,2005,ES1,33,0,714,RCD Espanyol Barcelona,1049,Valencia CF,away,0,4,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+35948,2006-04-23T16:00:00+00:00,2006-04-23,05/06,2005,ES1,34,0,714,RCD Espanyol Barcelona,150,Real Betis Balompié,home,2,0,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+37361,2006-04-30T16:00:00+00:00,2006-04-30,05/06,2005,ES1,35,0,714,RCD Espanyol Barcelona,142,Real Zaragoza,away,1,1,regularly_terminated,90,630,not in squad,False,,,,,,,,,,,,,0
+36068,2006-05-03T18:00:00+00:00,2006-05-03,05/06,2005,ES1,36,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,home,1,2,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+36071,2006-05-07T16:00:00+00:00,2006-05-07,05/06,2005,ES1,37,0,714,RCD Espanyol Barcelona,131,FC Barcelona,away,0,2,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+36079,2006-05-13T20:00:00+00:00,2006-05-13,05/06,2005,ES1,38,0,714,RCD Espanyol Barcelona,681,Real Sociedad,home,1,0,regularly_terminated,90,630,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1059982,2006-05-29T19:00:00+00:00,2006-05-29,05/06,2005,FS,1,1,3437,Argentina,3585,Angola,away,2,0,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+38133,2006-06-10T19:00:00+00:00,2006-06-10,2006,2005,FIWC,1,1,3437,Argentina,3591,Ivory Coast,away,2,1,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+1126204,2006-06-16T13:00:00+00:00,2006-06-16,2006,2005,FIWC,2,1,3437,Argentina,23380,Serbia and Montenegro,away,6,0,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+49340,2006-06-21T19:00:00+00:00,2006-06-21,2006,2005,FIWC,3,1,3437,Argentina,3379,Netherlands,away,0,0,regularly_terminated,90,2541,not in squad,False,,,,,,,,,,,,,0
+53478,2006-06-24T19:00:00+00:00,2006-06-24,2006,2005,FIWC,4,1,3437,Argentina,6303,Mexico,away,2,1,extra_time,120,2541,not in squad,False,,,,,,,,,,,,,0
+53484,2006-06-30T15:00:00+00:00,2006-06-30,2006,2005,FIWC,5,1,3437,Argentina,3262,Germany,away,3,5,penalty_shootout,120,2541,not in squad,False,,,,,,,,,,,,,0
+1097467,2006-08-17T20:00:00+00:00,2006-08-17,06/07,2006,SUC,1,0,714,RCD Espanyol Barcelona,131,FC Barcelona,home,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1097466,2006-08-20T20:00:00+00:00,2006-08-20,06/07,2006,SUC,2,0,714,RCD Espanyol Barcelona,131,FC Barcelona,away,0,3,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+58418,2006-08-27T17:00:00+00:00,2006-08-27,06/07,2006,ES1,1,0,714,RCD Espanyol Barcelona,5648,Gimnàstic de Tarragona,home,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+1059972,2006-09-02T10:00:00+00:00,2006-09-02,06/07,2006,FS,1,1,3437,Argentina,3439,Brazil,away,0,3,regularly_terminated,90,3586,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+58435,2006-09-10T19:00:00+00:00,2006-09-10,06/07,2006,ES1,2,0,714,RCD Espanyol Barcelona,142,Real Zaragoza,away,0,3,regularly_terminated,90,1559,played,False,25,0,,0,,0,0,0,0,0,0,2,1
+66024,2006-09-14T16:45:00+00:00,2006-09-14,06/07,2006,UEFA,1,0,714,RCD Espanyol Barcelona,2781,FC Petrzalka,away,2,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+58440,2006-09-17T18:00:00+00:00,2006-09-17,06/07,2006,ES1,3,0,714,RCD Espanyol Barcelona,940,Celta de Vigo,home,2,1,regularly_terminated,90,1559,in squad,False,,,,,,,,,,,,,0
+58452,2006-09-24T18:00:00+00:00,2006-09-24,06/07,2006,ES1,4,0,714,RCD Espanyol Barcelona,237,RCD Mallorca,away,0,1,regularly_terminated,90,1559,in squad,False,,,,,,,,,,,,,0
+66064,2006-09-28T19:30:00+00:00,2006-09-28,06/07,2006,UEFA,2,0,714,RCD Espanyol Barcelona,2781,FC Petrzalka,home,3,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+58456,2006-10-01T16:00:00+00:00,2006-10-01,06/07,2006,ES1,5,0,714,RCD Espanyol Barcelona,331,CA Osasuna,home,0,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1059973,2006-10-11T18:00:00+00:00,2006-10-11,06/07,2006,FS,1,1,3437,Argentina,3375,Spain,away,1,2,regularly_terminated,90,3586,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+58474,2006-10-15T15:00:00+00:00,2006-10-15,06/07,2006,ES1,6,0,714,RCD Espanyol Barcelona,1050,Villarreal CF,away,0,0,regularly_terminated,90,1559,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+66391,2006-10-19T18:15:00+00:00,2006-10-19,06/07,2006,UEFA,3,0,714,RCD Espanyol Barcelona,197,AC Sparta Praha,away,2,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+58477,2006-10-22T15:00:00+00:00,2006-10-22,06/07,2006,ES1,7,0,714,RCD Espanyol Barcelona,630,Racing Santander,home,2,2,regularly_terminated,90,1559,played,True,75,0,,0,,0,0,0,0,0,1,1,1
+2283308,2006-10-25T18:45:00+00:00,2006-10-25,06/07,2006,CDR,4,0,714,RCD Espanyol Barcelona,367,Rayo Vallecano,away,1,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58491,2006-10-29T17:00:00+00:00,2006-10-29,06/07,2006,ES1,8,0,714,RCD Espanyol Barcelona,3368,Levante UD,away,0,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+58498,2006-11-05T21:00:00+00:00,2006-11-05,06/07,2006,ES1,9,0,714,RCD Espanyol Barcelona,1049,Valencia CF,home,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2283292,2006-11-08T19:45:00+00:00,2006-11-08,06/07,2006,CDR,5,0,714,RCD Espanyol Barcelona,367,Rayo Vallecano,home,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+58514,2006-11-12T17:00:00+00:00,2006-11-12,06/07,2006,ES1,10,0,714,RCD Espanyol Barcelona,681,Real Sociedad,away,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+58516,2006-11-19T17:00:00+00:00,2006-11-19,06/07,2006,ES1,11,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,home,3,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+66438,2006-11-23T20:30:00+00:00,2006-11-23,06/07,2006,UEFA,5,0,714,RCD Espanyol Barcelona,3508,Zulte Waregem,home,6,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,6,2,1
+58529,2006-11-26T16:00:00+00:00,2006-11-26,06/07,2006,ES1,12,0,714,RCD Espanyol Barcelona,150,Real Betis Balompié,away,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+66449,2006-11-30T19:45:00+00:00,2006-11-30,06/07,2006,UEFA,6,0,714,RCD Espanyol Barcelona,610,Ajax Amsterdam,away,2,0,regularly_terminated,90,1559,played,False,18,0,,0,,0,0,0,0,0,1,0,1
+58537,2006-12-03T18:00:00+00:00,2006-12-03,06/07,2006,ES1,13,0,714,RCD Espanyol Barcelona,368,Sevilla FC,home,2,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+58547,2006-12-10T18:00:00+00:00,2006-12-10,06/07,2006,ES1,14,0,714,RCD Espanyol Barcelona,13,Atlético de Madrid,away,2,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+66457,2006-12-13T19:45:00+00:00,2006-12-13,06/07,2006,UEFA,7,0,714,RCD Espanyol Barcelona,14,Austria Vienna,home,1,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58558,2006-12-17T18:00:00+00:00,2006-12-17,06/07,2006,ES1,15,0,714,RCD Espanyol Barcelona,418,Real Madrid,home,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+58569,2006-12-20T18:00:00+00:00,2006-12-20,06/07,2006,ES1,16,0,714,RCD Espanyol Barcelona,3709,Getafe CF,away,1,0,regularly_terminated,90,1559,played,True,61,0,,0,,0,0,0,0,1,0,0,1
+58578,2007-01-07T18:00:00+00:00,2007-01-07,06/07,2006,ES1,17,0,714,RCD Espanyol Barcelona,2867,Recreativo Huelva,home,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+58588,2007-01-14T18:00:00+00:00,2007-01-14,06/07,2006,ES1,18,0,714,RCD Espanyol Barcelona,131,FC Barcelona,home,3,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58600,2007-01-21T18:00:00+00:00,2007-01-21,06/07,2006,ES1,19,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,away,0,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58610,2007-01-28T18:00:00+00:00,2007-01-28,06/07,2006,ES1,20,0,714,RCD Espanyol Barcelona,5648,Gimnàstic de Tarragona,away,0,4,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58618,2007-02-03T19:00:00+00:00,2007-02-03,06/07,2006,ES1,21,0,714,RCD Espanyol Barcelona,142,Real Zaragoza,home,1,2,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+1059974,2007-02-07T20:00:00+00:00,2007-02-07,06/07,2006,FS,1,1,3437,Argentina,3377,France,away,1,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+58629,2007-02-11T16:00:00+00:00,2007-02-11,06/07,2006,ES1,22,0,714,RCD Espanyol Barcelona,940,Celta de Vigo,away,2,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+66478,2007-02-14T19:45:00+00:00,2007-02-14,06/07,2006,UEFA,8,0,714,RCD Espanyol Barcelona,1210,US Livorno 1915,away,2,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58637,2007-02-18T18:00:00+00:00,2007-02-18,06/07,2006,ES1,23,0,714,RCD Espanyol Barcelona,237,RCD Mallorca,home,3,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+66532,2007-02-22T20:30:00+00:00,2007-02-22,06/07,2006,UEFA,9,0,714,RCD Espanyol Barcelona,1210,US Livorno 1915,home,2,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58653,2007-02-25T18:00:00+00:00,2007-02-25,06/07,2006,ES1,24,0,714,RCD Espanyol Barcelona,331,CA Osasuna,away,2,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58657,2007-03-04T16:00:00+00:00,2007-03-04,06/07,2006,ES1,25,0,714,RCD Espanyol Barcelona,1050,Villarreal CF,home,1,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+66656,2007-03-08T18:45:00+00:00,2007-03-08,06/07,2006,UEFA,10,0,714,RCD Espanyol Barcelona,1064,Maccabi Haifa,away,0,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58674,2007-03-11T16:00:00+00:00,2007-03-11,06/07,2006,ES1,26,0,714,RCD Espanyol Barcelona,630,Racing Santander,away,1,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+67665,2007-03-15T21:30:00+00:00,2007-03-15,06/07,2006,UEFA,11,0,714,RCD Espanyol Barcelona,1064,Maccabi Haifa,home,4,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58677,2007-03-18T16:00:00+00:00,2007-03-18,06/07,2006,ES1,27,0,714,RCD Espanyol Barcelona,3368,Levante UD,home,1,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58695,2007-03-31T18:00:00+00:00,2007-03-31,06/07,2006,ES1,28,0,714,RCD Espanyol Barcelona,1049,Valencia CF,away,2,3,regularly_terminated,90,1559,played,False,23,0,,0,,0,0,0,0,0,0,0,1
+67670,2007-04-05T18:45:00+00:00,2007-04-05,06/07,2006,UEFA,12,0,714,RCD Espanyol Barcelona,294,SL Benfica,home,3,2,regularly_terminated,90,1559,played,True,69,0,,0,,0,0,0,0,1,3,2,1
+58697,2007-04-08T15:00:00+00:00,2007-04-08,06/07,2006,ES1,29,0,714,RCD Espanyol Barcelona,681,Real Sociedad,home,1,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+67674,2007-04-12T18:45:00+00:00,2007-04-12,06/07,2006,UEFA,13,0,714,RCD Espanyol Barcelona,294,SL Benfica,away,0,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+58706,2007-04-15T15:00:00+00:00,2007-04-15,06/07,2006,ES1,30,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,away,1,2,regularly_terminated,90,1559,in squad,False,,,,,,,,,,,,,0
+1059975,2007-04-18T23:30:00+00:00,2007-04-18,06/07,2006,FS,1,1,3437,Argentina,3700,Chile,home,0,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+58716,2007-04-22T15:00:00+00:00,2007-04-22,06/07,2006,ES1,31,0,714,RCD Espanyol Barcelona,150,Real Betis Balompié,home,2,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+68031,2007-04-26T18:45:00+00:00,2007-04-26,06/07,2006,UEFA,14,0,714,RCD Espanyol Barcelona,86,SV Werder Bremen,home,3,0,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58734,2007-04-29T15:00:00+00:00,2007-04-29,06/07,2006,ES1,32,0,714,RCD Espanyol Barcelona,368,Sevilla FC,away,1,3,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,1,3,1
+68033,2007-05-03T18:45:00+00:00,2007-05-03,06/07,2006,UEFA,15,0,714,RCD Espanyol Barcelona,86,SV Werder Bremen,away,2,1,regularly_terminated,90,1559,played,True,65,0,,0,,0,0,0,0,1,2,1,1
+58737,2007-05-06T17:00:00+00:00,2007-05-06,06/07,2006,ES1,33,0,714,RCD Espanyol Barcelona,13,Atlético de Madrid,home,2,1,regularly_terminated,90,1559,played,True,87,0,,0,,0,0,0,0,1,2,0,1
+58752,2007-05-12T18:00:00+00:00,2007-05-12,06/07,2006,ES1,34,0,714,RCD Espanyol Barcelona,418,Real Madrid,away,3,4,regularly_terminated,90,1559,in squad,False,,,,,,,,,,,,,0
+68268,2007-05-16T18:45:00+00:00,2007-05-16,06/07,2006,UEFA,16,0,714,RCD Espanyol Barcelona,368,Sevilla FC,home,3,5,penalty_shootout,120,1559,played,True,120,0,,0,,0,0,0,0,0,2,2,1
+58758,2007-05-20T15:00:00+00:00,2007-05-20,06/07,2006,ES1,35,0,714,RCD Espanyol Barcelona,3709,Getafe CF,home,1,5,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58772,2007-05-27T15:00:00+00:00,2007-05-27,06/07,2006,ES1,36,0,714,RCD Espanyol Barcelona,2867,Recreativo Huelva,away,1,0,regularly_terminated,90,1559,played,True,79,0,,0,,0,0,0,0,0,0,0,1
+1059976,2007-06-01T22:00:00+00:00,2007-06-01,06/07,2006,FS,1,1,3437,Argentina,3384,Switzerland,away,1,1,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+1059977,2007-06-05T18:00:00+00:00,2007-06-05,06/07,2006,FS,1,1,3437,Argentina,3614,Algeria,away,4,3,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+58777,2007-06-09T19:00:00+00:00,2007-06-09,06/07,2006,ES1,37,0,714,RCD Espanyol Barcelona,131,FC Barcelona,away,2,2,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+58788,2007-06-17T15:00:00+00:00,2007-06-17,06/07,2006,ES1,38,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,home,1,3,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+1021914,2007-06-29T00:50:00+00:00,2007-06-29,2007,2006,COPA,1,1,3437,Argentina,3505,United States,away,4,1,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+1021935,2007-07-03T00:50:00+00:00,2007-07-03,2007,2006,COPA,2,1,3437,Argentina,3816,Colombia,away,4,2,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+1021956,2007-07-06T00:50:00+00:00,2007-07-06,2007,2006,COPA,3,1,3437,Argentina,3581,Paraguay,away,1,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+1021970,2007-07-08T22:50:00+00:00,2007-07-08,2007,2006,COPA,4,1,3437,Argentina,3584,Peru,away,4,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+1021977,2007-07-12T00:50:00+00:00,2007-07-12,2007,2006,COPA,5,1,3437,Argentina,6303,Mexico,away,3,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+1021979,2007-07-15T21:00:00+00:00,2007-07-15,2007,2006,COPA,7,1,3437,Argentina,3439,Brazil,away,0,3,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+1059968,2007-08-22T17:00:00+00:00,2007-08-22,07/08,2007,FS,2,1,3437,Argentina,3440,Norway,away,1,2,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+78786,2007-08-26T19:00:00+00:00,2007-08-26,07/08,2007,ES1,1,0,714,RCD Espanyol Barcelona,366,Real Valladolid CF,home,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+78797,2007-09-02T16:00:00+00:00,2007-09-02,07/08,2007,ES1,2,0,714,RCD Espanyol Barcelona,150,Real Betis Balompié,away,2,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1059969,2007-09-11T10:30:00+00:00,2007-09-11,07/08,2007,FS,2,1,3437,Argentina,3433,Australia,away,1,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+78806,2007-09-16T15:00:00+00:00,2007-09-16,07/08,2007,ES1,3,0,714,RCD Espanyol Barcelona,3709,Getafe CF,home,1,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+78820,2007-09-22T18:00:00+00:00,2007-09-22,07/08,2007,ES1,4,0,714,RCD Espanyol Barcelona,2867,Recreativo Huelva,away,1,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+78832,2007-09-25T19:00:00+00:00,2007-09-25,07/08,2007,ES1,5,0,714,RCD Espanyol Barcelona,368,Sevilla FC,away,3,2,regularly_terminated,90,1559,played,False,11,0,,0,,0,0,0,0,0,1,0,1
+78837,2007-09-30T15:00:00+00:00,2007-09-30,07/08,2007,ES1,6,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,home,1,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+78852,2007-10-06T20:00:00+00:00,2007-10-06,07/08,2007,ES1,7,0,714,RCD Espanyol Barcelona,1049,Valencia CF,away,2,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+910344,2007-10-13T20:40:00+00:00,2007-10-13,08/09,2008,WMQ4,1,1,3437,Argentina,3700,Chile,home,2,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+910348,2007-10-17T00:40:00+00:00,2007-10-17,08/09,2008,WMQ4,2,1,3437,Argentina,3504,Venezuela,away,2,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+78858,2007-10-20T20:00:00+00:00,2007-10-20,07/08,2007,ES1,8,0,714,RCD Espanyol Barcelona,418,Real Madrid,home,2,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+78867,2007-10-27T17:00:00+00:00,2007-10-27,07/08,2007,ES1,9,0,714,RCD Espanyol Barcelona,237,RCD Mallorca,away,2,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+78878,2007-11-01T21:00:00+00:00,2007-11-01,07/08,2007,ES1,10,0,714,RCD Espanyol Barcelona,171,Real Murcia CF,home,0,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+78891,2007-11-04T16:00:00+00:00,2007-11-04,07/08,2007,ES1,11,0,714,RCD Espanyol Barcelona,630,Racing Santander,away,1,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+78897,2007-11-11T16:00:00+00:00,2007-11-11,07/08,2007,ES1,12,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,home,2,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+910353,2007-11-17T19:00:00+00:00,2007-11-17,08/09,2008,WMQ4,3,1,3437,Argentina,5233,Bolivia,home,3,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+910359,2007-11-21T00:50:00+00:00,2007-11-21,08/09,2008,WMQ4,4,1,3437,Argentina,3816,Colombia,away,1,2,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+78909,2007-11-25T16:00:00+00:00,2007-11-25,07/08,2007,ES1,13,0,714,RCD Espanyol Barcelona,331,CA Osasuna,away,2,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+78917,2007-12-01T21:00:00+00:00,2007-12-01,07/08,2007,ES1,14,0,714,RCD Espanyol Barcelona,131,FC Barcelona,home,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+78933,2007-12-09T16:00:00+00:00,2007-12-09,07/08,2007,ES1,15,0,714,RCD Espanyol Barcelona,142,Real Zaragoza,away,3,3,regularly_terminated,90,1559,played,True,90,1,,0,,0,0,0,0,0,3,3,1
+78936,2007-12-15T19:00:00+00:00,2007-12-15,07/08,2007,ES1,16,0,714,RCD Espanyol Barcelona,3368,Levante UD,home,1,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+86917,2007-12-19T19:45:00+00:00,2007-12-19,07/08,2007,CDR,4,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,home,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+78945,2007-12-23T16:00:00+00:00,2007-12-23,07/08,2007,ES1,17,0,714,RCD Espanyol Barcelona,13,Atlético de Madrid,away,2,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+87624,2008-01-02T20:00:00+00:00,2008-01-02,07/08,2007,CDR,5,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,away,2,1,extra_time,120,1559,played,True,120,0,,0,,0,0,0,0,0,2,1,1
+78955,2008-01-05T21:00:00+00:00,2008-01-05,07/08,2007,ES1,18,0,714,RCD Espanyol Barcelona,1050,Villarreal CF,home,3,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+88426,2008-01-09T19:00:00+00:00,2008-01-09,07/08,2007,CDR,6,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,away,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+78964,2008-01-13T16:00:00+00:00,2008-01-13,07/08,2007,ES1,19,0,714,RCD Espanyol Barcelona,3302,UD Almería,away,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+88434,2008-01-16T19:00:00+00:00,2008-01-16,07/08,2007,CDR,7,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,home,4,5,penalty_shootout,120,1559,played,True,22,0,,0,,0,0,0,0,0,1,0,1
+78981,2008-01-20T16:00:00+00:00,2008-01-20,07/08,2007,ES1,20,0,714,RCD Espanyol Barcelona,366,Real Valladolid CF,away,1,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+78986,2008-01-27T16:00:00+00:00,2008-01-27,07/08,2007,ES1,21,0,714,RCD Espanyol Barcelona,150,Real Betis Balompié,home,1,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+78998,2008-02-03T20:00:00+00:00,2008-02-03,07/08,2007,ES1,22,0,714,RCD Espanyol Barcelona,3709,Getafe CF,away,1,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+79006,2008-02-10T16:00:00+00:00,2008-02-10,07/08,2007,ES1,23,0,714,RCD Espanyol Barcelona,2867,Recreativo Huelva,home,1,2,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+79017,2008-02-16T19:00:00+00:00,2008-02-16,07/08,2007,ES1,24,0,714,RCD Espanyol Barcelona,368,Sevilla FC,home,2,4,regularly_terminated,90,1559,played,True,64,0,,1,,0,0,0,0,0,1,2,1
+79026,2008-02-24T16:00:00+00:00,2008-02-24,07/08,2007,ES1,25,0,714,RCD Espanyol Barcelona,897,Deportivo A Coruña,away,0,2,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+79038,2008-03-01T21:00:00+00:00,2008-03-01,07/08,2007,ES1,26,0,714,RCD Espanyol Barcelona,1049,Valencia CF,home,2,0,regularly_terminated,90,1559,played,True,84,0,,0,,0,0,0,0,0,2,0,1
+79049,2008-03-08T19:00:00+00:00,2008-03-08,07/08,2007,ES1,27,0,714,RCD Espanyol Barcelona,418,Real Madrid,away,1,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+79058,2008-03-16T16:00:00+00:00,2008-03-16,07/08,2007,ES1,28,0,714,RCD Espanyol Barcelona,237,RCD Mallorca,home,2,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+79068,2008-03-23T16:00:00+00:00,2008-03-23,07/08,2007,ES1,29,0,714,RCD Espanyol Barcelona,171,Real Murcia CF,away,0,4,regularly_terminated,90,1559,played,True,73,0,,0,,0,0,0,0,0,0,3,1
+946096,2008-03-26T19:00:00+00:00,2008-03-26,07/08,2007,FS,4,1,3437,Argentina,3672,Egypt,away,2,0,regularly_terminated,90,3586,played,False,7,0,,0,,0,0,0,0,0,0,0,0
+79077,2008-03-30T15:00:00+00:00,2008-03-30,07/08,2007,ES1,30,0,714,RCD Espanyol Barcelona,630,Racing Santander,home,0,3,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+79085,2008-04-06T15:00:00+00:00,2008-04-06,07/08,2007,ES1,31,0,714,RCD Espanyol Barcelona,621,Athletic Bilbao,away,0,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+79097,2008-04-13T15:00:00+00:00,2008-04-13,07/08,2007,ES1,32,0,714,RCD Espanyol Barcelona,331,CA Osasuna,home,0,1,regularly_terminated,90,1559,not in squad,False,,,,,,,,,,,,,0
+79106,2008-04-19T18:00:00+00:00,2008-04-19,07/08,2007,ES1,33,0,714,RCD Espanyol Barcelona,131,FC Barcelona,away,0,0,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+79116,2008-04-27T15:00:00+00:00,2008-04-27,07/08,2007,ES1,34,0,714,RCD Espanyol Barcelona,142,Real Zaragoza,home,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+79133,2008-05-04T15:00:00+00:00,2008-05-04,07/08,2007,ES1,35,0,714,RCD Espanyol Barcelona,3368,Levante UD,away,1,1,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+79136,2008-05-08T19:00:00+00:00,2008-05-08,07/08,2007,ES1,36,0,714,RCD Espanyol Barcelona,13,Atlético de Madrid,home,0,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+79152,2008-05-11T19:00:00+00:00,2008-05-11,07/08,2007,ES1,37,0,714,RCD Espanyol Barcelona,1050,Villarreal CF,away,0,2,regularly_terminated,90,1559,played,True,45,0,,0,,0,0,0,0,0,0,2,1
+79155,2008-05-18T19:00:00+00:00,2008-05-18,07/08,2007,ES1,38,0,714,RCD Espanyol Barcelona,3302,UD Almería,home,1,2,regularly_terminated,90,1559,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+910140,2008-06-05T03:00:00+00:00,2008-06-05,07/08,2007,FS,17,1,3437,Argentina,6303,Mexico,away,4,1,regularly_terminated,90,3586,in squad,False,,,,,,,,,,,,,0
+1059971,2008-06-08T20:30:00+00:00,2008-06-08,07/08,2007,FS,2,1,3437,Argentina,3505,United States,away,0,0,regularly_terminated,90,3586,played,True,77,0,,0,,0,0,0,0,0,0,0,0
+910366,2008-06-15T21:10:00+00:00,2008-06-15,08/09,2008,WMQ4,5,1,3437,Argentina,5750,Ecuador,home,1,1,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+910371,2008-06-19T00:50:00+00:00,2008-06-19,08/09,2008,WMQ4,6,1,3437,Argentina,3439,Brazil,away,0,0,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+2688705,2008-08-07T11:45:00+00:00,2008-08-07,2008,2007,OLYM,1,1,53819,Argentina Olympic Team,53842,Ivory Coast Olympic Team,away,2,1,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2688706,2008-08-10T09:00:00+00:00,2008-08-10,2008,2007,OLYM,2,1,53819,Argentina Olympic Team,53845,Australia Olympic Team,away,1,0,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+2688709,2008-08-13T11:45:00+00:00,2008-08-13,2008,2007,OLYM,3,1,53819,Argentina Olympic Team,53841,Serbia Olympic Team,away,2,0,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2688730,2008-08-16T13:00:00+00:00,2008-08-16,2008,2007,OLYM,4,1,53819,Argentina Olympic Team,53838,Netherlands Olympic Team,away,2,1,extra_time,120,6179,played,True,120,0,,0,,0,0,0,0,0,2,1,0
+2688733,2008-08-19T13:00:00+00:00,2008-08-19,2008,2007,OLYM,5,1,53819,Argentina Olympic Team,53818,Brazil Olympic Team,away,3,0,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,1,3,0,0
+923175,2008-08-20T17:00:00+00:00,2008-08-20,08/09,2008,FS,1,1,3437,Argentina,3450,Belarus,away,0,0,regularly_terminated,90,3586,absent,False,,,,,,,,,,,,,0
+2688735,2008-08-23T04:00:00+00:00,2008-08-23,2008,2007,OLYM,7,1,53819,Argentina Olympic Team,53810,Nigeria Olympic Team,away,1,0,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+920339,2008-08-30T18:00:00+00:00,2008-08-30,08/09,2008,ES1,1,0,714,RCD Espanyol Barcelona,366,Real Valladolid CF,home,1,0,regularly_terminated,90,5365,not in squad,False,,,,,,,,,,,,,0
+923127,2008-08-31T14:00:00+00:00,2008-08-31,08/09,2008,GB1,3,0,281,Manchester City,289,Sunderland AFC,away,3,0,regularly_terminated,90,1646,not in squad,False,,,,,,,,,,,,,0
+911910,2008-09-06T19:00:00+00:00,2008-09-06,08/09,2008,WMQ4,7,1,3437,Argentina,3581,Paraguay,home,1,1,regularly_terminated,90,3586,in squad,False,,,,,,,,,,,,,0
+911929,2008-09-11T02:30:00+00:00,2008-09-11,08/09,2008,WMQ4,8,1,3437,Argentina,3584,Peru,away,1,1,regularly_terminated,90,3586,played,False,2,0,,0,,0,0,0,0,0,0,1,0
+923131,2008-09-13T16:30:00+00:00,2008-09-13,08/09,2008,GB1,4,0,281,Manchester City,631,Chelsea FC,home,1,3,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+923768,2008-09-18T17:00:00+00:00,2008-09-18,08/09,2008,UEFA,1,0,281,Manchester City,829,Omonia Nicosia,away,2,1,regularly_terminated,90,1646,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+923952,2008-09-21T14:00:00+00:00,2008-09-21,08/09,2008,GB1,5,0,281,Manchester City,1020,Portsmouth FC,home,6,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+929507,2008-09-24T18:45:00+00:00,2008-09-24,08/09,2008,CGB,2,0,281,Manchester City,1237,Brighton & Hove Albion,away,3,5,penalty_shootout,120,1646,played,True,120,0,,0,,0,0,0,0,0,2,2,1
+923964,2008-09-28T15:00:00+00:00,2008-09-28,08/09,2008,GB1,6,0,281,Manchester City,1071,Wigan Athletic,away,1,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+926393,2008-10-02T18:45:00+00:00,2008-10-02,08/09,2008,UEFA,2,0,281,Manchester City,829,Omonia Nicosia,home,2,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+923967,2008-10-05T14:00:00+00:00,2008-10-05,08/09,2008,GB1,7,0,281,Manchester City,31,Liverpool FC,home,2,3,regularly_terminated,90,1646,played,True,67,0,,0,,0,0,0,0,0,2,1,1
+911935,2008-10-11T21:10:00+00:00,2008-10-11,08/09,2008,WMQ4,9,1,3437,Argentina,3449,Uruguay,home,2,1,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+927236,2008-10-15T23:15:00+00:00,2008-10-15,08/09,2008,WMQ4,10,1,3437,Argentina,3700,Chile,away,0,1,regularly_terminated,90,3586,not in squad,False,,,,,,,,,,,,,0
+926251,2008-10-20T19:00:00+00:00,2008-10-20,08/09,2008,GB1,8,0,281,Manchester City,762,Newcastle United,away,2,2,regularly_terminated,90,1646,absent,False,,,,,,,,,,,,,0
+926260,2008-10-26T15:00:00+00:00,2008-10-26,08/09,2008,GB1,9,0,281,Manchester City,512,Stoke City,home,3,0,regularly_terminated,90,1646,absent,False,,,,,,,,,,,,,0
+926264,2008-10-29T20:00:00+00:00,2008-10-29,08/09,2008,GB1,10,0,281,Manchester City,641,Middlesbrough FC,away,0,2,regularly_terminated,90,1646,absent,False,,,,,,,,,,,,,0
+926289,2008-11-02T16:00:00+00:00,2008-11-02,08/09,2008,GB1,11,0,281,Manchester City,355,Bolton Wanderers,away,0,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+926773,2008-11-06T19:45:00+00:00,2008-11-06,08/09,2008,UEFA,4,0,281,Manchester City,317,FC Twente Enschede,home,3,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,1,3,2,1
+928546,2008-11-09T15:00:00+00:00,2008-11-09,08/09,2008,GB1,12,0,281,Manchester City,148,Tottenham Hotspur,home,1,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+928556,2008-11-16T16:00:00+00:00,2008-11-16,08/09,2008,GB1,13,0,281,Manchester City,3008,Hull City,away,2,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+930115,2008-11-19T20:00:00+00:00,2008-11-19,08/09,2008,FS,2,1,3437,Argentina,3380,Scotland,away,1,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+928560,2008-11-22T15:00:00+00:00,2008-11-22,08/09,2008,GB1,14,0,281,Manchester City,11,Arsenal FC,home,3,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+927300,2008-11-27T18:00:00+00:00,2008-11-27,08/09,2008,UEFA,5,0,281,Manchester City,33,FC Schalke 04,away,2,0,regularly_terminated,90,1646,not in squad,False,,,,,,,,,,,,,0
+930685,2008-11-30T13:30:00+00:00,2008-11-30,08/09,2008,GB1,15,0,281,Manchester City,985,Manchester United,home,0,1,regularly_terminated,90,1646,played,False,45,0,,0,,0,0,0,0,0,0,0,1
+927316,2008-12-03T19:45:00+00:00,2008-12-03,08/09,2008,UEFA,6,0,281,Manchester City,583,Paris Saint-Germain,home,0,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+930692,2008-12-06T12:45:00+00:00,2008-12-06,08/09,2008,GB1,16,0,281,Manchester City,931,Fulham FC,away,1,1,regularly_terminated,90,1646,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+930701,2008-12-13T15:00:00+00:00,2008-12-13,08/09,2008,GB1,17,0,281,Manchester City,29,Everton FC,home,0,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+927332,2008-12-18T19:45:00+00:00,2008-12-18,08/09,2008,UEFA,7,0,281,Manchester City,630,Racing Santander,away,1,3,regularly_terminated,90,1646,played,True,90,0,,1,,0,0,0,0,1,1,3,1
+930717,2008-12-21T13:30:00+00:00,2008-12-21,08/09,2008,GB1,18,0,281,Manchester City,984,West Bromwich Albion,away,1,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+930722,2008-12-26T15:00:00+00:00,2008-12-26,08/09,2008,GB1,19,0,281,Manchester City,3008,Hull City,home,5,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+930730,2008-12-28T16:15:00+00:00,2008-12-28,08/09,2008,GB1,20,0,281,Manchester City,164,Blackburn Rovers,away,2,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+933453,2009-01-03T15:00:00+00:00,2009-01-03,08/09,2008,FAC,5,0,281,Manchester City,703,Nottingham Forest,home,0,3,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+933615,2009-01-17T15:00:00+00:00,2009-01-17,08/09,2008,GB1,22,0,281,Manchester City,1071,Wigan Athletic,home,1,0,regularly_terminated,90,1646,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+934248,2009-01-28T19:45:00+00:00,2009-01-28,08/09,2008,GB1,23,0,281,Manchester City,762,Newcastle United,home,2,1,regularly_terminated,90,1646,played,True,82,0,,1,,0,0,0,0,0,2,1,1
+934257,2009-01-31T12:45:00+00:00,2009-01-31,08/09,2008,GB1,24,0,281,Manchester City,512,Stoke City,away,0,1,regularly_terminated,90,1646,played,True,55,0,,0,,0,0,0,0,0,0,1,1
+934264,2009-02-07T12:45:00+00:00,2009-02-07,08/09,2008,GB1,25,0,281,Manchester City,641,Middlesbrough FC,home,1,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+934867,2009-02-11T20:00:00+00:00,2009-02-11,08/09,2008,FS,3,1,3437,Argentina,3377,France,away,2,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+933608,2009-02-14T15:00:00+00:00,2009-02-14,08/09,2008,GB1,21,0,281,Manchester City,1020,Portsmouth FC,away,0,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+933647,2009-02-19T19:05:00+00:00,2009-02-19,08/09,2008,UEFA,8,0,281,Manchester City,190,FC Copenhagen,away,2,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+936007,2009-02-22T15:00:00+00:00,2009-02-22,08/09,2008,GB1,26,0,281,Manchester City,31,Liverpool FC,away,1,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+933663,2009-02-26T19:45:00+00:00,2009-02-26,08/09,2008,UEFA,9,0,281,Manchester City,190,FC Copenhagen,home,2,1,regularly_terminated,90,1646,played,True,82,0,,0,,0,0,0,0,0,2,0,1
+936019,2009-03-01T12:30:00+00:00,2009-03-01,08/09,2008,GB1,27,0,281,Manchester City,379,West Ham United,away,0,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+936025,2009-03-04T19:45:00+00:00,2009-03-04,08/09,2008,GB1,28,0,281,Manchester City,405,Aston Villa,home,2,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+937705,2009-03-12T19:45:00+00:00,2009-03-12,08/09,2008,UEFA,10,0,281,Manchester City,1053,Aalborg BK,home,2,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+936038,2009-03-15T13:30:00+00:00,2009-03-15,08/09,2008,GB1,29,0,281,Manchester City,631,Chelsea FC,away,0,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+937713,2009-03-19T20:00:00+00:00,2009-03-19,08/09,2008,UEFA,11,0,281,Manchester City,1053,Aalborg BK,away,4,3,penalty_shootout,120,1646,played,True,120,0,,0,,0,0,0,0,0,0,2,1
+936042,2009-03-22T15:00:00+00:00,2009-03-22,08/09,2008,GB1,30,0,281,Manchester City,289,Sunderland AFC,home,1,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+911980,2009-03-28T22:10:00+00:00,2009-03-28,08/09,2008,WMQ4,11,1,3437,Argentina,3504,Venezuela,home,4,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+911981,2009-04-01T19:30:00+00:00,2009-04-01,08/09,2008,WMQ4,12,1,3437,Argentina,5233,Bolivia,away,1,6,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+940293,2009-04-04T14:00:00+00:00,2009-04-04,08/09,2008,GB1,31,0,281,Manchester City,11,Arsenal FC,away,0,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+940388,2009-04-09T18:45:00+00:00,2009-04-09,08/09,2008,UEFA,12,0,281,Manchester City,41,Hamburger SV,away,1,3,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+940352,2009-04-12T15:10:00+00:00,2009-04-12,08/09,2008,GB1,32,0,281,Manchester City,931,Fulham FC,home,1,3,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+940392,2009-04-16T18:45:00+00:00,2009-04-16,08/09,2008,UEFA,13,0,281,Manchester City,41,Hamburger SV,home,2,1,regularly_terminated,90,1646,played,True,77,0,,0,,0,0,0,0,0,2,1,1
+940355,2009-04-19T14:00:00+00:00,2009-04-19,08/09,2008,GB1,33,0,281,Manchester City,984,West Bromwich Albion,home,4,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+940365,2009-04-25T14:00:00+00:00,2009-04-25,08/09,2008,GB1,34,0,281,Manchester City,29,Everton FC,away,2,1,regularly_terminated,90,1646,not in squad,False,,,,,,,,,,,,,0
+943625,2009-05-02T14:00:00+00:00,2009-05-02,08/09,2008,GB1,35,0,281,Manchester City,164,Blackburn Rovers,home,3,1,regularly_terminated,90,1646,not in squad,False,,,,,,,,,,,,,0
+943640,2009-05-10T12:30:00+00:00,2009-05-10,08/09,2008,GB1,36,0,281,Manchester City,985,Manchester United,away,0,2,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+943649,2009-05-16T14:00:00+00:00,2009-05-16,08/09,2008,GB1,37,0,281,Manchester City,148,Tottenham Hotspur,away,1,2,regularly_terminated,90,1646,played,False,58,0,,0,,0,0,0,0,1,1,1,1
+1059967,2009-05-20T12:00:00+00:00,2009-05-20,08/09,2008,FS,1,1,3437,Argentina,3577,Panama,home,3,1,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+943659,2009-05-24T15:00:00+00:00,2009-05-24,08/09,2008,GB1,38,0,281,Manchester City,355,Bolton Wanderers,home,1,0,regularly_terminated,90,1646,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+911988,2009-06-06T21:00:00+00:00,2009-06-06,08/09,2008,WMQ4,13,1,3437,Argentina,3816,Colombia,home,1,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+911991,2009-06-10T21:00:00+00:00,2009-06-10,08/09,2008,WMQ4,14,1,3437,Argentina,5750,Ecuador,away,0,2,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+966570,2009-08-12T15:00:00+00:00,2009-08-12,09/10,2009,FS,2,1,3437,Argentina,3448,Russia,away,3,2,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+954253,2009-08-15T14:00:00+00:00,2009-08-15,09/10,2009,GB1,1,0,281,Manchester City,164,Blackburn Rovers,away,2,0,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+954274,2009-08-22T14:00:00+00:00,2009-08-22,09/10,2009,GB1,3,0,281,Manchester City,543,Wolverhampton Wanderers,home,1,0,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+966745,2009-08-27T19:00:00+00:00,2009-08-27,09/10,2009,CGB,2,0,281,Manchester City,873,Crystal Palace,away,2,0,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+954285,2009-08-30T12:30:00+00:00,2009-08-30,09/10,2009,GB1,4,0,281,Manchester City,1020,Portsmouth FC,away,1,0,regularly_terminated,90,1646,played,False,30,0,,0,,0,0,0,0,1,0,0,1
+911997,2009-09-06T00:30:00+00:00,2009-09-06,08/09,2008,WMQ4,15,1,3437,Argentina,3439,Brazil,home,1,3,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+912001,2009-09-09T23:00:00+00:00,2009-09-09,08/09,2008,WMQ4,16,1,3437,Argentina,3581,Paraguay,away,0,1,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+954293,2009-09-12T14:00:00+00:00,2009-09-12,09/10,2009,GB1,5,0,281,Manchester City,11,Arsenal FC,home,4,2,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+954521,2009-09-20T12:30:00+00:00,2009-09-20,09/10,2009,GB1,6,0,281,Manchester City,985,Manchester United,away,3,4,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+971272,2009-09-23T19:00:00+00:00,2009-09-23,09/10,2009,CGB,3,0,281,Manchester City,931,Fulham FC,home,2,1,extra_time,120,1646,played,True,120,0,,0,,0,0,0,0,0,2,1,1
+954528,2009-09-28T19:00:00+00:00,2009-09-28,09/10,2009,GB1,7,0,281,Manchester City,379,West Ham United,home,3,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1059963,2009-10-01T00:00:00+00:00,2009-10-01,09/10,2009,FS,4,1,3437,Argentina,3441,Ghana,home,2,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+954535,2009-10-05T19:00:00+00:00,2009-10-05,09/10,2009,GB1,8,0,281,Manchester City,405,Aston Villa,away,1,1,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+912009,2009-10-10T21:00:00+00:00,2009-10-10,08/09,2008,WMQ4,17,1,3437,Argentina,3584,Peru,home,2,1,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+912011,2009-10-14T23:00:00+00:00,2009-10-14,08/09,2008,WMQ4,18,1,3437,Argentina,3449,Uruguay,away,1,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+954553,2009-10-18T15:00:00+00:00,2009-10-18,09/10,2009,GB1,9,0,281,Manchester City,1071,Wigan Athletic,away,1,1,regularly_terminated,90,1646,played,True,65,0,,0,,0,0,0,0,0,1,1,1
+954560,2009-10-25T15:00:00+00:00,2009-10-25,09/10,2009,GB1,10,0,281,Manchester City,931,Fulham FC,home,2,2,regularly_terminated,90,1646,injured,False,,,,,,,,,,,,,0
+974562,2009-10-28T19:45:00+00:00,2009-10-28,09/10,2009,CGB,4,0,281,Manchester City,2964,Scunthorpe United,home,5,1,regularly_terminated,90,1646,played,True,90,0,,1,,0,0,0,0,1,5,1,1
+960963,2009-11-01T16:00:00+00:00,2009-11-01,09/10,2009,GB1,11,0,281,Manchester City,337,Birmingham City,away,0,0,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+960966,2009-11-07T15:00:00+00:00,2009-11-07,09/10,2009,GB1,12,0,281,Manchester City,1132,Burnley FC,home,3,3,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+971550,2009-11-14T19:45:00+00:00,2009-11-14,09/10,2009,FS,5,1,3437,Argentina,3375,Spain,away,1,2,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+960974,2009-11-21T12:45:00+00:00,2009-11-21,09/10,2009,GB1,13,0,281,Manchester City,31,Liverpool FC,away,2,2,regularly_terminated,90,1646,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+960987,2009-11-28T15:00:00+00:00,2009-11-28,09/10,2009,GB1,14,0,281,Manchester City,3008,Hull City,home,1,1,regularly_terminated,90,1646,not in squad,False,,,,,,,,,,,,,0
+981628,2009-12-02T19:45:00+00:00,2009-12-02,09/10,2009,CGB,5,0,281,Manchester City,11,Arsenal FC,home,3,0,regularly_terminated,90,1646,not in squad,False,,,,,,,,,,,,,0
+961000,2009-12-05T17:30:00+00:00,2009-12-05,09/10,2009,GB1,15,0,281,Manchester City,631,Chelsea FC,home,2,1,regularly_terminated,90,1646,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+961006,2009-12-12T15:00:00+00:00,2009-12-12,09/10,2009,GB1,16,0,281,Manchester City,355,Bolton Wanderers,away,3,3,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+961021,2009-12-16T20:00:00+00:00,2009-12-16,09/10,2009,GB1,17,0,281,Manchester City,148,Tottenham Hotspur,away,0,3,regularly_terminated,90,1646,in squad,False,,,,,,,,,,,,,0
+961030,2009-12-19T15:00:00+00:00,2009-12-19,09/10,2009,GB1,18,0,281,Manchester City,289,Sunderland AFC,home,4,3,regularly_terminated,90,1646,played,False,68,0,,0,,0,0,0,0,1,2,2,1
+961041,2009-12-26T15:00:00+00:00,2009-12-26,09/10,2009,GB1,19,0,281,Manchester City,512,Stoke City,home,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+961054,2009-12-28T19:45:00+00:00,2009-12-28,09/10,2009,GB1,20,0,281,Manchester City,543,Wolverhampton Wanderers,away,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+988770,2010-01-02T15:00:00+00:00,2010-01-02,09/10,2009,FAC,5,0,281,Manchester City,641,Middlesbrough FC,away,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+961061,2010-01-11T20:00:00+00:00,2010-01-11,09/10,2009,GB1,21,0,281,Manchester City,164,Blackburn Rovers,home,4,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,4,1,1
+961069,2010-01-16T17:30:00+00:00,2010-01-16,09/10,2009,GB1,22,0,281,Manchester City,29,Everton FC,away,0,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+986977,2010-01-19T20:00:00+00:00,2010-01-19,09/10,2009,CGB,6,0,281,Manchester City,985,Manchester United,home,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+993198,2010-01-24T16:00:00+00:00,2010-01-24,09/10,2009,FAC,7,0,281,Manchester City,2964,Scunthorpe United,away,4,2,regularly_terminated,90,524,played,False,24,0,,0,,0,0,0,0,0,1,1,1
+1059964,2010-01-27T01:00:00+00:00,2010-01-27,09/10,2009,FS,7,1,3437,Argentina,8497,Costa Rica,home,3,2,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+986978,2010-01-27T20:00:00+00:00,2010-01-27,09/10,2009,CGB,7,0,281,Manchester City,985,Manchester United,away,1,3,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+961091,2010-01-31T13:30:00+00:00,2010-01-31,09/10,2009,GB1,24,0,281,Manchester City,1020,Portsmouth FC,home,2,0,regularly_terminated,90,524,played,True,38,0,,0,,0,0,0,0,0,0,0,1
+961099,2010-02-06T15:00:00+00:00,2010-02-06,09/10,2009,GB1,25,0,281,Manchester City,3008,Hull City,away,1,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+961112,2010-02-09T19:45:00+00:00,2010-02-09,09/10,2009,GB1,26,0,281,Manchester City,355,Bolton Wanderers,home,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1059965,2010-02-11T01:00:00+00:00,2010-02-11,09/10,2009,FS,8,1,3437,Argentina,3671,Jamaica,home,2,1,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+997769,2010-02-13T17:15:00+00:00,2010-02-13,09/10,2009,FAC,9,0,281,Manchester City,512,Stoke City,home,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+961077,2010-02-16T19:45:00+00:00,2010-02-16,09/10,2009,GB1,23,0,281,Manchester City,512,Stoke City,away,1,1,regularly_terminated,90,524,played,False,9,0,,0,,0,0,0,0,0,1,0,1
+961120,2010-02-21T15:00:00+00:00,2010-02-21,09/10,2009,GB1,27,0,281,Manchester City,31,Liverpool FC,home,0,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+999409,2010-02-24T19:45:00+00:00,2010-02-24,09/10,2009,FAC,10,0,281,Manchester City,512,Stoke City,away,1,3,extra_time,120,524,played,True,120,0,,0,,0,0,0,0,1,1,3,1
+961128,2010-02-27T12:45:00+00:00,2010-02-27,09/10,2009,GB1,28,0,281,Manchester City,631,Chelsea FC,away,4,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,4,2,1
+982185,2010-03-03T19:45:00+00:00,2010-03-03,09/10,2009,FS,9,1,3437,Argentina,3262,Germany,away,1,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+961153,2010-03-14T16:00:00+00:00,2010-03-14,09/10,2009,GB1,30,0,281,Manchester City,289,Sunderland AFC,away,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+961158,2010-03-21T15:00:00+00:00,2010-03-21,09/10,2009,GB1,31,0,281,Manchester City,931,Fulham FC,away,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+960953,2010-03-24T19:45:00+00:00,2010-03-24,09/10,2009,GB1,2,0,281,Manchester City,29,Everton FC,home,0,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+961171,2010-03-29T19:00:00+00:00,2010-03-29,09/10,2009,GB1,32,0,281,Manchester City,1071,Wigan Athletic,home,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+961178,2010-04-03T16:30:00+00:00,2010-04-03,09/10,2009,GB1,33,0,281,Manchester City,1132,Burnley FC,away,6,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+961189,2010-04-11T15:00:00+00:00,2010-04-11,09/10,2009,GB1,34,0,281,Manchester City,337,Birmingham City,home,5,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+961199,2010-04-17T11:45:00+00:00,2010-04-17,09/10,2009,GB1,35,0,281,Manchester City,985,Manchester United,home,0,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+961205,2010-04-24T16:30:00+00:00,2010-04-24,09/10,2009,GB1,36,0,281,Manchester City,11,Arsenal FC,away,0,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+961219,2010-05-01T14:00:00+00:00,2010-05-01,09/10,2009,GB1,37,0,281,Manchester City,405,Aston Villa,home,3,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+961144,2010-05-05T19:00:00+00:00,2010-05-05,09/10,2009,GB1,29,0,281,Manchester City,148,Tottenham Hotspur,home,0,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1059966,2010-05-05T21:00:00+00:00,2010-05-05,09/10,2009,FS,11,1,3437,Argentina,14161,Haiti,home,4,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+961233,2010-05-09T15:00:00+00:00,2010-05-09,09/10,2009,GB1,38,0,281,Manchester City,379,West Ham United,away,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1023424,2010-05-24T19:00:00+00:00,2010-05-24,09/10,2009,FS,11,1,3437,Argentina,3510,Canada,home,5,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+986781,2010-06-12T14:00:00+00:00,2010-06-12,2010,2009,FIWC,1,1,3437,Argentina,3444,Nigeria,away,1,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+986796,2010-06-17T11:30:00+00:00,2010-06-17,2010,2009,FIWC,2,1,3437,Argentina,3589,South Korea,away,4,1,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+986809,2010-06-22T18:30:00+00:00,2010-06-22,2010,2009,FIWC,3,1,3437,Argentina,3378,Greece,away,2,0,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+1026847,2010-06-27T18:30:00+00:00,2010-06-27,2010,2009,FIWC,4,1,3437,Argentina,6303,Mexico,away,3,1,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+1027750,2010-07-03T14:00:00+00:00,2010-07-03,2010,2009,FIWC,5,1,3437,Argentina,3262,Germany,away,0,4,regularly_terminated,90,8111,not in squad,False,,,,,,,,,,,,,0
+1045205,2010-08-11T18:45:00+00:00,2010-08-11,10/11,2010,FS,1,1,3437,Argentina,3509,Republic of Ireland,away,1,0,regularly_terminated,90,6179,played,False,45,0,,0,,0,0,0,0,0,0,0,0
+1028917,2010-08-14T11:45:00+00:00,2010-08-14,10/11,2010,GB1,1,0,281,Manchester City,148,Tottenham Hotspur,away,0,0,regularly_terminated,90,524,played,False,45,0,,0,,0,0,0,0,1,0,0,1
+1048480,2010-08-19T19:00:00+00:00,2010-08-19,10/11,2010,ELQ,7,0,281,Manchester City,7074,Politehnica Timisoara (- 2012),away,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1028932,2010-08-23T19:00:00+00:00,2010-08-23,10/11,2010,GB1,2,0,281,Manchester City,31,Liverpool FC,home,3,0,regularly_terminated,90,524,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+1054023,2010-08-26T18:45:00+00:00,2010-08-26,10/11,2010,ELQ,8,0,281,Manchester City,7074,Politehnica Timisoara (- 2012),home,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1028963,2010-08-29T14:00:00+00:00,2010-08-29,10/11,2010,GB1,3,0,281,Manchester City,289,Sunderland AFC,away,0,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1043565,2010-09-07T20:00:00+00:00,2010-09-07,10/11,2010,FS,2,1,3437,Argentina,3375,Spain,home,4,1,regularly_terminated,90,6179,not in squad,False,,,,,,,,,,,,,0
+1029367,2010-09-11T14:00:00+00:00,2010-09-11,10/11,2010,GB1,4,0,281,Manchester City,164,Blackburn Rovers,home,1,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1050230,2010-09-16T17:00:00+00:00,2010-09-16,10/11,2010,EL,1,0,281,Manchester City,409,Red Bull Salzburg,away,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1029382,2010-09-19T14:00:00+00:00,2010-09-19,10/11,2010,GB1,5,0,281,Manchester City,1071,Wigan Athletic,away,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1050890,2010-09-22T19:00:00+00:00,2010-09-22,10/11,2010,CGB,3,0,281,Manchester City,984,West Bromwich Albion,away,1,2,regularly_terminated,90,524,played,False,36,0,,0,,0,0,0,0,0,0,2,1
+1029389,2010-09-25T11:45:00+00:00,2010-09-25,10/11,2010,GB1,6,0,281,Manchester City,631,Chelsea FC,home,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+1053798,2010-09-30T19:05:00+00:00,2010-09-30,10/11,2010,EL,2,0,281,Manchester City,506,Juventus FC,home,1,1,regularly_terminated,90,524,played,True,45,0,,0,,0,0,0,0,0,1,1,1
+1029396,2010-10-03T12:30:00+00:00,2010-10-03,10/11,2010,GB1,7,0,281,Manchester City,762,Newcastle United,home,2,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1057709,2010-10-08T10:50:00+00:00,2010-10-08,10/11,2010,FS,1,1,3437,Argentina,3435,Japan,away,0,1,regularly_terminated,90,6179,not in squad,False,,,,,,,,,,,,,0
+1029406,2010-10-17T15:00:00+00:00,2010-10-17,10/11,2010,GB1,8,0,281,Manchester City,1181,Blackpool FC,away,3,2,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1050289,2010-10-21T19:05:00+00:00,2010-10-21,10/11,2010,EL,3,0,281,Manchester City,238,Lech Poznań,home,3,1,regularly_terminated,90,524,played,True,85,0,,0,,0,0,0,0,0,3,1,1
+1029416,2010-10-24T15:00:00+00:00,2010-10-24,10/11,2010,GB1,9,0,281,Manchester City,11,Arsenal FC,home,0,3,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1029432,2010-10-30T14:00:00+00:00,2010-10-30,10/11,2010,GB1,10,0,281,Manchester City,543,Wolverhampton Wanderers,away,1,2,regularly_terminated,90,524,played,False,13,0,,0,,0,0,0,0,1,0,0,1
+1050290,2010-11-04T18:00:00+00:00,2010-11-04,10/11,2010,EL,4,0,281,Manchester City,238,Lech Poznań,away,1,3,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+1029442,2010-11-07T15:00:00+00:00,2010-11-07,10/11,2010,GB1,11,0,281,Manchester City,984,West Bromwich Albion,away,2,0,regularly_terminated,90,524,played,True,88,0,,0,,0,0,0,0,1,2,0,1
+1029450,2010-11-10T20:00:00+00:00,2010-11-10,10/11,2010,GB1,12,0,281,Manchester City,985,Manchester United,home,0,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1029456,2010-11-13T15:00:00+00:00,2010-11-13,10/11,2010,GB1,13,0,281,Manchester City,337,Birmingham City,home,0,0,regularly_terminated,90,524,played,False,9,0,,0,,0,0,0,0,0,0,0,1
+1063987,2010-11-17T17:00:00+00:00,2010-11-17,10/11,2010,FS,6,1,3437,Argentina,3439,Brazil,away,1,0,regularly_terminated,90,6179,in squad,False,,,,,,,,,,,,,0
+1029468,2010-11-21T16:00:00+00:00,2010-11-21,10/11,2010,GB1,14,0,281,Manchester City,931,Fulham FC,away,4,1,regularly_terminated,90,524,played,True,90,1,,1,,0,0,0,0,1,4,1,1
+1029479,2010-11-27T15:00:00+00:00,2010-11-27,10/11,2010,GB1,15,0,281,Manchester City,512,Stoke City,away,1,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1050234,2010-12-01T20:05:00+00:00,2010-12-01,10/11,2010,EL,5,0,281,Manchester City,409,Red Bull Salzburg,home,3,0,regularly_terminated,90,524,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+1029489,2010-12-04T15:00:00+00:00,2010-12-04,10/11,2010,GB1,16,0,281,Manchester City,355,Bolton Wanderers,home,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1029516,2010-12-11T15:00:00+00:00,2010-12-11,10/11,2010,GB1,17,0,281,Manchester City,379,West Ham United,away,3,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,3,1,1
+1053863,2010-12-16T18:00:00+00:00,2010-12-16,10/11,2010,EL,6,0,281,Manchester City,506,Juventus FC,away,1,1,regularly_terminated,90,524,played,False,29,0,,0,,0,0,0,0,1,1,0,1
+1029524,2010-12-20T20:00:00+00:00,2010-12-20,10/11,2010,GB1,18,0,281,Manchester City,29,Everton FC,home,1,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1029537,2010-12-26T15:00:00+00:00,2010-12-26,10/11,2010,GB1,19,0,281,Manchester City,762,Newcastle United,away,3,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1029542,2010-12-28T15:00:00+00:00,2010-12-28,10/11,2010,GB1,20,0,281,Manchester City,405,Aston Villa,home,4,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+1029552,2011-01-01T15:00:00+00:00,2011-01-01,10/11,2010,GB1,21,0,281,Manchester City,1181,Blackpool FC,home,1,0,regularly_terminated,90,524,played,False,32,0,,0,,0,0,0,0,0,0,0,1
+1029559,2011-01-05T19:45:00+00:00,2011-01-05,10/11,2010,GB1,22,0,281,Manchester City,11,Arsenal FC,away,0,0,regularly_terminated,90,524,played,True,89,0,,0,,0,0,0,0,0,0,0,1
+1072693,2011-01-09T15:00:00+00:00,2011-01-09,10/11,2010,FAC,5,0,281,Manchester City,1003,Leicester City,away,2,2,regularly_terminated,90,524,played,False,16,0,,0,,0,0,0,0,0,0,0,1
+1029572,2011-01-15T15:00:00+00:00,2011-01-15,10/11,2010,GB1,23,0,281,Manchester City,543,Wolverhampton Wanderers,home,4,3,regularly_terminated,90,524,played,True,90,0,,1,,0,0,0,0,0,4,3,1
+1073434,2011-01-18T19:45:00+00:00,2011-01-18,10/11,2010,FAC,6,0,281,Manchester City,1003,Leicester City,home,4,2,regularly_terminated,90,524,played,True,90,0,,1,,0,0,0,0,0,4,2,1
+1029580,2011-01-22T17:30:00+00:00,2011-01-22,10/11,2010,GB1,24,0,281,Manchester City,405,Aston Villa,away,0,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1074696,2011-01-30T14:00:00+00:00,2011-01-30,10/11,2010,FAC,7,0,281,Manchester City,1045,Notts County,away,1,1,regularly_terminated,90,524,played,True,77,0,,0,,0,0,0,0,0,0,1,1
+1029590,2011-02-02T19:45:00+00:00,2011-02-02,10/11,2010,GB1,25,0,281,Manchester City,337,Birmingham City,away,2,2,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1029602,2011-02-05T15:00:00+00:00,2011-02-05,10/11,2010,GB1,26,0,281,Manchester City,984,West Bromwich Albion,home,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+1078435,2011-02-09T20:00:00+00:00,2011-02-09,10/11,2010,FS,2,1,3437,Argentina,3300,Portugal,away,2,1,regularly_terminated,90,6179,played,False,28,0,,0,,0,0,0,0,0,1,0,0
+1029616,2011-02-12T12:45:00+00:00,2011-02-12,10/11,2010,GB1,27,0,281,Manchester City,985,Manchester United,away,1,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1069767,2011-02-15T17:00:00+00:00,2011-02-15,10/11,2010,EL,7,0,281,Manchester City,605,Aris Thessaloniki,away,0,0,regularly_terminated,90,524,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+1076763,2011-02-20T14:00:00+00:00,2011-02-20,10/11,2010,FAC,8,0,281,Manchester City,1045,Notts County,home,5,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+1069793,2011-02-24T20:05:00+00:00,2011-02-24,10/11,2010,EL,8,0,281,Manchester City,605,Aris Thessaloniki,home,3,0,regularly_terminated,90,524,played,False,55,0,,0,,0,0,0,0,0,1,0,1
+1029622,2011-02-27T15:00:00+00:00,2011-02-27,10/11,2010,GB1,28,0,281,Manchester City,931,Fulham FC,home,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1080425,2011-03-02T19:45:00+00:00,2011-03-02,10/11,2010,FAC,9,0,281,Manchester City,405,Aston Villa,home,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1029635,2011-03-05T17:30:00+00:00,2011-03-05,10/11,2010,GB1,29,0,281,Manchester City,1071,Wigan Athletic,home,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1081203,2011-03-10T20:05:00+00:00,2011-03-10,10/11,2010,EL,9,0,281,Manchester City,338,Dynamo Kyiv,away,0,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1082896,2011-03-13T16:45:00+00:00,2011-03-13,10/11,2010,FAC,11,0,281,Manchester City,1032,Reading FC,home,1,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1089438,2011-03-15T23:00:00+00:00,2011-03-15,10/11,2010,FS,5,1,3437,Argentina,3504,Venezuela,home,4,1,regularly_terminated,90,6179,not in squad,False,,,,,,,,,,,,,0
+1081211,2011-03-17T18:00:00+00:00,2011-03-17,10/11,2010,EL,10,0,281,Manchester City,338,Dynamo Kyiv,home,1,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1029641,2011-03-20T16:00:00+00:00,2011-03-20,10/11,2010,GB1,30,0,281,Manchester City,631,Chelsea FC,away,0,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1090277,2011-03-26T23:10:00+00:00,2011-03-26,10/11,2010,FS,10,1,3437,Argentina,3505,United States,away,1,1,regularly_terminated,90,6179,not in squad,False,,,,,,,,,,,,,0
+1113495,2011-03-29T01:00:00+00:00,2011-03-29,10/11,2010,FS,7,1,3437,Argentina,8497,Costa Rica,away,0,0,regularly_terminated,90,6179,in squad,False,,,,,,,,,,,,,0
+1029653,2011-04-03T15:00:00+00:00,2011-04-03,10/11,2010,GB1,31,0,281,Manchester City,289,Sunderland AFC,home,5,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1029664,2011-04-11T19:00:00+00:00,2011-04-11,10/11,2010,GB1,32,0,281,Manchester City,31,Liverpool FC,away,0,3,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1089876,2011-04-16T16:15:00+00:00,2011-04-16,10/11,2010,FAC,12,0,281,Manchester City,985,Manchester United,home,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+1113496,2011-04-20T23:00:00+00:00,2011-04-20,10/11,2010,FS,8,1,3437,Argentina,5750,Ecuador,home,2,2,regularly_terminated,90,6179,not in squad,False,,,,,,,,,,,,,0
+1029680,2011-04-25T19:00:00+00:00,2011-04-25,10/11,2010,GB1,34,0,281,Manchester City,164,Blackburn Rovers,away,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1029695,2011-05-01T15:10:00+00:00,2011-05-01,10/11,2010,GB1,35,0,281,Manchester City,379,West Ham United,home,2,1,regularly_terminated,90,524,played,True,90,1,,0,,0,0,0,0,1,2,1,1
+1029701,2011-05-07T14:00:00+00:00,2011-05-07,10/11,2010,GB1,36,0,281,Manchester City,29,Everton FC,away,1,2,regularly_terminated,90,524,played,True,82,0,,0,,0,0,0,0,0,1,2,1
+1029673,2011-05-10T18:45:00+00:00,2011-05-10,10/11,2010,GB1,33,0,281,Manchester City,148,Tottenham Hotspur,home,1,0,regularly_terminated,90,524,played,True,57,0,,0,,0,0,0,0,0,1,0,1
+1097276,2011-05-14T14:00:00+00:00,2011-05-14,10/11,2010,FAC,13,0,281,Manchester City,512,Stoke City,home,1,0,regularly_terminated,90,524,played,False,3,0,,0,,0,0,0,0,0,0,0,1
+1102316,2011-05-17T18:45:00+00:00,2011-05-17,10/11,2010,GB1,37,0,281,Manchester City,512,Stoke City,home,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1029720,2011-05-22T15:00:00+00:00,2011-05-22,10/11,2010,GB1,38,0,281,Manchester City,355,Bolton Wanderers,away,2,0,regularly_terminated,90,524,played,True,87,0,,0,,0,0,0,0,0,2,0,1
+1113497,2011-05-25T19:00:00+00:00,2011-05-25,10/11,2010,FS,9,1,3437,Argentina,3581,Paraguay,home,4,2,regularly_terminated,90,6179,not in squad,False,,,,,,,,,,,,,0
+1113498,2011-06-01T18:00:00+00:00,2011-06-01,10/11,2010,FS,10,1,3437,Argentina,3444,Nigeria,away,1,4,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,0,1,4,0
+1113499,2011-06-05T15:00:00+00:00,2011-06-05,10/11,2010,FS,11,1,3437,Argentina,3442,Poland,away,1,2,regularly_terminated,90,6179,played,True,45,0,,0,,0,0,0,0,0,0,1,0
+1113500,2011-06-20T18:00:00+00:00,2011-06-20,10/11,2010,FS,12,1,3437,Argentina,3561,Albania,home,4,0,regularly_terminated,90,6179,played,False,45,0,,0,,0,0,0,0,0,2,0,0
+1103439,2011-07-02T00:45:00+00:00,2011-07-02,2011,2010,COPA,1,1,3437,Argentina,5233,Bolivia,home,1,1,regularly_terminated,90,6179,in squad,False,,,,,,,,,,,,,0
+1103445,2011-07-07T00:45:00+00:00,2011-07-07,2011,2010,COPA,2,1,3437,Argentina,3816,Colombia,home,0,0,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+1103452,2011-07-12T00:45:00+00:00,2011-07-12,2011,2010,COPA,3,1,3437,Argentina,8497,Costa Rica,home,3,0,regularly_terminated,90,6179,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+1127604,2011-07-16T22:15:00+00:00,2011-07-16,2011,2010,COPA,4,1,3437,Argentina,3449,Uruguay,home,5,6,penalty_shootout,120,6179,played,True,120,0,,0,,0,0,0,0,1,1,1,0
+1124329,2011-08-07T13:30:00+00:00,2011-08-07,11/12,2011,GBCS,1,0,281,Manchester City,985,Manchester United,away,2,3,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131348,2011-08-15T19:00:00+00:00,2011-08-15,11/12,2011,GB1,1,0,281,Manchester City,2288,Swansea City,home,4,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131357,2011-08-21T15:00:00+00:00,2011-08-21,11/12,2011,GB1,2,0,281,Manchester City,355,Bolton Wanderers,away,3,2,regularly_terminated,90,524,played,False,2,0,,0,,0,0,0,0,0,0,0,1
+1131372,2011-08-28T12:30:00+00:00,2011-08-28,11/12,2011,GB1,3,0,281,Manchester City,148,Tottenham Hotspur,away,5,1,regularly_terminated,90,524,played,True,64,0,,0,,0,0,0,0,1,4,0,1
+1144551,2011-09-02T13:30:00+00:00,2011-09-02,11/12,2011,FS,1,1,3437,Argentina,3504,Venezuela,away,1,0,regularly_terminated,90,9507,played,True,83,0,,0,,0,0,0,0,0,1,0,0
+1147842,2011-09-06T13:00:00+00:00,2011-09-06,11/12,2011,FS,1,1,3437,Argentina,3444,Nigeria,away,3,1,regularly_terminated,90,9507,played,True,83,0,,0,,0,0,0,0,0,3,1,0
+1131379,2011-09-10T14:00:00+00:00,2011-09-10,11/12,2011,GB1,4,0,281,Manchester City,1071,Wigan Athletic,home,3,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1141848,2011-09-14T18:45:00+00:00,2011-09-14,11/12,2011,CL,1,0,281,Manchester City,6195,SSC Napoli,home,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+1150309,2011-09-15T00:50:00+00:00,2011-09-15,11/12,2011,FS,1,1,3437,Argentina,3439,Brazil,home,0,0,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+1131389,2011-09-18T14:00:00+00:00,2011-09-18,11/12,2011,GB1,5,0,281,Manchester City,931,Fulham FC,away,2,2,regularly_terminated,90,524,played,False,21,0,,0,,0,0,0,0,0,0,1,1
+1150074,2011-09-21T18:45:00+00:00,2011-09-21,11/12,2011,CGB,4,0,281,Manchester City,337,Birmingham City,home,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1131398,2011-09-24T11:45:00+00:00,2011-09-24,11/12,2011,GB1,6,0,281,Manchester City,29,Everton FC,home,2,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1141856,2011-09-27T18:45:00+00:00,2011-09-27,11/12,2011,CL,2,0,281,Manchester City,27,FC Bayern Munich,away,0,2,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1152688,2011-09-29T00:50:00+00:00,2011-09-29,11/12,2011,FS,1,1,3437,Argentina,3439,Brazil,away,0,2,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+1131407,2011-10-01T14:00:00+00:00,2011-10-01,11/12,2011,GB1,7,0,281,Manchester City,164,Blackburn Rovers,away,4,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,4,0,1
+1154327,2011-10-07T23:10:00+00:00,2011-10-07,11/12,2011,WMQ4,1,1,3437,Argentina,3700,Chile,home,4,1,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,4,1,0
+1154332,2011-10-12T00:50:00+00:00,2011-10-12,11/12,2011,WMQ4,2,1,3437,Argentina,3504,Venezuela,away,0,1,regularly_terminated,90,9507,played,True,66,0,,0,,0,0,0,0,0,0,1,0
+1131419,2011-10-15T14:00:00+00:00,2011-10-15,11/12,2011,GB1,8,0,281,Manchester City,405,Aston Villa,home,4,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141873,2011-10-18T18:45:00+00:00,2011-10-18,11/12,2011,CL,3,0,281,Manchester City,1050,Villarreal CF,home,2,1,regularly_terminated,90,524,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+1131432,2011-10-23T12:30:00+00:00,2011-10-23,11/12,2011,GB1,9,0,281,Manchester City,985,Manchester United,away,6,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1158666,2011-10-26T18:45:00+00:00,2011-10-26,11/12,2011,CGB,5,0,281,Manchester City,543,Wolverhampton Wanderers,away,5,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,5,2,1
+1131438,2011-10-29T14:00:00+00:00,2011-10-29,11/12,2011,GB1,10,0,281,Manchester City,543,Wolverhampton Wanderers,home,3,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1141897,2011-11-02T19:45:00+00:00,2011-11-02,11/12,2011,CL,4,0,281,Manchester City,1050,Villarreal CF,away,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1131454,2011-11-05T17:30:00+00:00,2011-11-05,11/12,2011,GB1,11,0,281,Manchester City,1039,Queens Park Rangers,away,3,2,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1154336,2011-11-11T20:00:00+00:00,2011-11-11,11/12,2011,WMQ4,3,1,3437,Argentina,5233,Bolivia,home,1,1,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1154338,2011-11-15T21:00:00+00:00,2011-11-15,11/12,2011,WMQ4,4,1,3437,Argentina,3816,Colombia,away,2,1,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+1131458,2011-11-19T15:00:00+00:00,2011-11-19,11/12,2011,GB1,12,0,281,Manchester City,762,Newcastle United,home,3,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141910,2011-11-22T19:45:00+00:00,2011-11-22,11/12,2011,CL,5,0,281,Manchester City,6195,SSC Napoli,away,1,2,regularly_terminated,90,524,played,True,86,0,,0,,0,0,0,0,0,1,2,1
+1131469,2011-11-27T16:00:00+00:00,2011-11-27,11/12,2011,GB1,13,0,281,Manchester City,31,Liverpool FC,away,1,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1161160,2011-11-29T20:00:00+00:00,2011-11-29,11/12,2011,CGB,6,0,281,Manchester City,11,Arsenal FC,away,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1131480,2011-12-03T15:00:00+00:00,2011-12-03,11/12,2011,GB1,14,0,281,Manchester City,1123,Norwich City,home,5,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141934,2011-12-07T19:45:00+00:00,2011-12-07,11/12,2011,CL,6,0,281,Manchester City,27,FC Bayern Munich,home,2,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131488,2011-12-12T20:00:00+00:00,2011-12-12,11/12,2011,GB1,15,0,281,Manchester City,631,Chelsea FC,away,1,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1131500,2011-12-18T16:10:00+00:00,2011-12-18,11/12,2011,GB1,16,0,281,Manchester City,11,Arsenal FC,home,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1131513,2011-12-21T19:45:00+00:00,2011-12-21,11/12,2011,GB1,17,0,281,Manchester City,512,Stoke City,home,3,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131525,2011-12-26T15:00:00+00:00,2011-12-26,11/12,2011,GB1,18,0,281,Manchester City,984,West Bromwich Albion,away,0,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1131533,2012-01-01T15:00:00+00:00,2012-01-01,11/12,2011,GB1,19,0,281,Manchester City,289,Sunderland AFC,away,0,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1131540,2012-01-03T20:00:00+00:00,2012-01-03,11/12,2011,GB1,20,0,281,Manchester City,31,Liverpool FC,home,3,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1174177,2012-01-08T13:00:00+00:00,2012-01-08,11/12,2011,FAC,5,0,281,Manchester City,985,Manchester United,home,2,3,regularly_terminated,90,524,played,False,45,0,,0,,0,0,0,0,0,2,0,1
+1168988,2012-01-11T19:45:00+00:00,2012-01-11,11/12,2011,CGB,7,0,281,Manchester City,31,Liverpool FC,home,0,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131555,2012-01-16T20:00:00+00:00,2012-01-16,11/12,2011,GB1,21,0,281,Manchester City,1071,Wigan Athletic,away,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+1131560,2012-01-22T13:30:00+00:00,2012-01-22,11/12,2011,GB1,22,0,281,Manchester City,148,Tottenham Hotspur,home,3,2,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1168990,2012-01-25T19:45:00+00:00,2012-01-25,11/12,2011,CGB,8,0,281,Manchester City,31,Liverpool FC,away,2,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1131573,2012-01-31T20:00:00+00:00,2012-01-31,11/12,2011,GB1,23,0,281,Manchester City,29,Everton FC,away,0,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131579,2012-02-04T17:30:00+00:00,2012-02-04,11/12,2011,GB1,24,0,281,Manchester City,931,Fulham FC,home,3,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131586,2012-02-12T16:00:00+00:00,2012-02-12,11/12,2011,GB1,25,0,281,Manchester City,405,Aston Villa,away,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1182344,2012-02-16T20:05:00+00:00,2012-02-16,11/12,2011,EL,9,0,281,Manchester City,720,FC Porto,away,2,1,regularly_terminated,90,524,played,False,2,0,,0,,0,0,0,0,0,0,0,1
+1182346,2012-02-22T17:00:00+00:00,2012-02-22,11/12,2011,EL,10,0,281,Manchester City,720,FC Porto,home,4,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131599,2012-02-25T17:30:00+00:00,2012-02-25,11/12,2011,GB1,26,0,281,Manchester City,164,Blackburn Rovers,home,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1179858,2012-02-29T19:30:00+00:00,2012-02-29,11/12,2011,FS,16,1,3437,Argentina,3384,Switzerland,away,3,1,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+1131609,2012-03-03T15:00:00+00:00,2012-03-03,11/12,2011,GB1,27,0,281,Manchester City,355,Bolton Wanderers,home,2,0,regularly_terminated,90,524,played,True,19,0,,0,,0,0,0,0,0,0,0,1
+1187751,2012-03-08T18:00:00+00:00,2012-03-08,11/12,2011,EL,11,0,281,Manchester City,336,Sporting CP,away,0,1,regularly_terminated,90,524,injured,False,,,,,,,,,,,,,0
+1131625,2012-03-11T14:00:00+00:00,2012-03-11,11/12,2011,GB1,28,0,281,Manchester City,2288,Swansea City,away,0,1,regularly_terminated,90,524,injured,False,,,,,,,,,,,,,0
+1187759,2012-03-15T20:05:00+00:00,2012-03-15,11/12,2011,EL,12,0,281,Manchester City,336,Sporting CP,home,3,2,regularly_terminated,90,524,injured,False,,,,,,,,,,,,,0
+1131631,2012-03-21T19:45:00+00:00,2012-03-21,11/12,2011,GB1,29,0,281,Manchester City,631,Chelsea FC,home,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1131643,2012-03-24T17:30:00+00:00,2012-03-24,11/12,2011,GB1,30,0,281,Manchester City,512,Stoke City,away,1,1,regularly_terminated,90,524,played,True,84,0,,0,,0,0,0,0,0,1,1,1
+1131651,2012-03-31T14:00:00+00:00,2012-03-31,11/12,2011,GB1,31,0,281,Manchester City,289,Sunderland AFC,home,3,3,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131657,2012-04-08T15:00:00+00:00,2012-04-08,11/12,2011,GB1,32,0,281,Manchester City,11,Arsenal FC,away,0,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+1131671,2012-04-11T18:45:00+00:00,2012-04-11,11/12,2011,GB1,33,0,281,Manchester City,984,West Bromwich Albion,home,4,0,regularly_terminated,90,524,played,False,9,0,,0,,0,0,0,0,0,0,0,1
+1131682,2012-04-14T11:45:00+00:00,2012-04-14,11/12,2011,GB1,34,0,281,Manchester City,1123,Norwich City,away,6,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,6,1,1
+1131696,2012-04-22T15:00:00+00:00,2012-04-22,11/12,2011,GB1,35,0,281,Manchester City,543,Wolverhampton Wanderers,away,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1131699,2012-04-30T19:00:00+00:00,2012-04-30,11/12,2011,GB1,36,0,281,Manchester City,985,Manchester United,home,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1131714,2012-05-06T12:30:00+00:00,2012-05-06,11/12,2011,GB1,37,0,281,Manchester City,762,Newcastle United,away,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+1131719,2012-05-13T14:00:00+00:00,2012-05-13,11/12,2011,GB1,38,0,281,Manchester City,1039,Queens Park Rangers,home,3,2,regularly_terminated,90,524,played,True,90,1,,0,,0,0,0,0,0,3,2,1
+2217964,2012-06-02T22:30:00+00:00,2012-06-02,11/12,2011,WMQ4,5,1,3437,Argentina,5750,Ecuador,home,4,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,4,0,0
+2218649,2012-06-09T13:00:00+00:00,2012-06-09,11/12,2011,FS,18,1,3437,Argentina,3439,Brazil,away,4,3,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,4,3,0
+2236593,2012-08-12T12:30:00+00:00,2012-08-12,12/13,2012,GBCS,1,0,281,Manchester City,631,Chelsea FC,away,3,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2255568,2012-08-15T18:45:00+00:00,2012-08-15,12/13,2012,FS,19,1,3437,Argentina,3262,Germany,away,3,1,regularly_terminated,90,9507,played,True,65,0,,0,,0,0,0,0,1,2,0,0
+2230145,2012-08-19T15:00:00+00:00,2012-08-19,12/13,2012,GB1,1,0,281,Manchester City,180,Southampton FC,home,3,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2225452,2012-08-26T15:00:00+00:00,2012-08-26,12/13,2012,GB1,2,0,281,Manchester City,31,Liverpool FC,away,2,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2225458,2012-09-01T16:30:00+00:00,2012-09-01,12/13,2012,GB1,3,0,281,Manchester City,1039,Queens Park Rangers,home,3,1,regularly_terminated,90,524,played,True,74,0,,0,,0,0,0,0,0,2,1,1
+2264921,2012-09-07T23:10:00+00:00,2012-09-07,11/12,2011,WMQ4,7,1,3437,Argentina,3581,Paraguay,home,3,1,regularly_terminated,90,9507,in squad,False,,,,,,,,,,,,,0
+2264926,2012-09-12T01:25:00+00:00,2012-09-12,11/12,2011,WMQ4,8,1,3437,Argentina,3584,Peru,away,1,1,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+2225463,2012-09-15T14:00:00+00:00,2012-09-15,12/13,2012,GB1,4,0,281,Manchester City,512,Stoke City,away,1,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+2262153,2012-09-18T18:45:00+00:00,2012-09-18,12/13,2012,CL,1,0,281,Manchester City,418,Real Madrid,away,2,3,regularly_terminated,90,524,played,False,16,0,,0,,0,0,0,0,0,1,3,1
+2265626,2012-09-20T01:00:00+00:00,2012-09-20,12/13,2012,FS,4,1,3437,Argentina,3439,Brazil,away,1,2,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+2225484,2012-09-23T15:00:00+00:00,2012-09-23,12/13,2012,GB1,5,0,281,Manchester City,11,Arsenal FC,home,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2262322,2012-09-25T18:45:00+00:00,2012-09-25,12/13,2012,CGB,3,0,281,Manchester City,405,Aston Villa,home,2,4,extra_time,120,524,in squad,False,,,,,,,,,,,,,0
+2225496,2012-09-29T14:00:00+00:00,2012-09-29,12/13,2012,GB1,6,0,281,Manchester City,931,Fulham FC,away,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2262178,2012-10-03T18:45:00+00:00,2012-10-03,12/13,2012,CL,2,0,281,Manchester City,16,Borussia Dortmund,home,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2225492,2012-10-06T11:45:00+00:00,2012-10-06,12/13,2012,GB1,7,0,281,Manchester City,289,Sunderland AFC,home,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2268954,2012-10-13T00:00:00+00:00,2012-10-13,11/12,2011,WMQ4,9,1,3437,Argentina,3449,Uruguay,home,3,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+2268955,2012-10-17T00:05:00+00:00,2012-10-17,11/12,2011,WMQ4,10,1,3437,Argentina,3700,Chile,away,2,1,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2225507,2012-10-20T14:00:00+00:00,2012-10-20,12/13,2012,GB1,8,0,281,Manchester City,984,West Bromwich Albion,away,2,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+2262194,2012-10-24T18:45:00+00:00,2012-10-24,12/13,2012,CL,3,0,281,Manchester City,610,Ajax Amsterdam,away,1,3,regularly_terminated,90,524,injured,False,,,,,,,,,,,,,0
+2225522,2012-10-27T16:30:00+00:00,2012-10-27,12/13,2012,GB1,9,0,281,Manchester City,2288,Swansea City,home,1,0,regularly_terminated,90,524,injured,False,,,,,,,,,,,,,0
+2225540,2012-11-03T17:30:00+00:00,2012-11-03,12/13,2012,GB1,10,0,281,Manchester City,379,West Ham United,away,0,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+2262201,2012-11-06T19:45:00+00:00,2012-11-06,12/13,2012,CL,4,0,281,Manchester City,610,Ajax Amsterdam,home,2,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2225529,2012-11-11T13:30:00+00:00,2012-11-11,12/13,2012,GB1,11,0,281,Manchester City,148,Tottenham Hotspur,home,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2281070,2012-11-14T17:00:00+00:00,2012-11-14,12/13,2012,FS,25,1,3437,Argentina,3807,Saudi Arabia,away,0,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,1,0,0,0
+2225544,2012-11-17T15:00:00+00:00,2012-11-17,12/13,2012,GB1,12,0,281,Manchester City,405,Aston Villa,home,5,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+2262225,2012-11-21T19:45:00+00:00,2012-11-21,12/13,2012,CL,5,0,281,Manchester City,418,Real Madrid,home,1,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+2279014,2012-11-22T00:00:00+00:00,2012-11-22,12/13,2012,FS,7,1,3437,Argentina,3439,Brazil,home,2,1,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+2225550,2012-11-25T16:00:00+00:00,2012-11-25,12/13,2012,GB1,13,0,281,Manchester City,631,Chelsea FC,away,0,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+2225571,2012-11-28T20:00:00+00:00,2012-11-28,12/13,2012,GB1,14,0,281,Manchester City,1071,Wigan Athletic,away,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2250047,2012-12-01T15:00:00+00:00,2012-12-01,12/13,2012,GB1,15,0,281,Manchester City,29,Everton FC,home,1,1,regularly_terminated,90,524,played,False,83,0,,0,,0,0,0,0,1,1,1,1
+2262233,2012-12-04T19:45:00+00:00,2012-12-04,12/13,2012,CL,6,0,281,Manchester City,16,Borussia Dortmund,away,0,1,regularly_terminated,90,524,played,False,21,0,,0,,0,0,0,0,0,0,0,1
+2258919,2012-12-09T13:30:00+00:00,2012-12-09,12/13,2012,GB1,16,0,281,Manchester City,985,Manchester United,home,2,3,regularly_terminated,90,524,played,True,90,1,,0,,0,0,0,0,0,2,3,1
+2258929,2012-12-15T12:45:00+00:00,2012-12-15,12/13,2012,GB1,17,0,281,Manchester City,762,Newcastle United,away,3,1,regularly_terminated,90,524,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+2258938,2012-12-22T15:00:00+00:00,2012-12-22,12/13,2012,GB1,18,0,281,Manchester City,1032,Reading FC,home,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2258955,2012-12-26T15:00:00+00:00,2012-12-26,12/13,2012,GB1,19,0,281,Manchester City,289,Sunderland AFC,away,0,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2258961,2012-12-29T15:00:00+00:00,2012-12-29,12/13,2012,GB1,20,0,281,Manchester City,1123,Norwich City,away,4,3,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,4,3,1
+2258968,2013-01-01T15:00:00+00:00,2013-01-01,12/13,2012,GB1,21,0,281,Manchester City,512,Stoke City,home,3,0,regularly_terminated,90,524,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+2285328,2013-01-05T15:00:00+00:00,2013-01-05,12/13,2012,FAC,5,0,281,Manchester City,1010,Watford FC,home,3,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+2258976,2013-01-13T16:00:00+00:00,2013-01-13,12/13,2012,GB1,22,0,281,Manchester City,11,Arsenal FC,away,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2258988,2013-01-19T15:00:00+00:00,2013-01-19,12/13,2012,GB1,23,0,281,Manchester City,931,Fulham FC,home,2,0,regularly_terminated,90,524,played,True,64,0,,0,,0,0,0,0,0,1,0,1
+2287196,2013-01-26T12:45:00+00:00,2013-01-26,12/13,2012,FAC,7,0,281,Manchester City,512,Stoke City,away,1,0,regularly_terminated,90,524,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+2259001,2013-01-29T19:45:00+00:00,2013-01-29,12/13,2012,GB1,24,0,281,Manchester City,1039,Queens Park Rangers,away,0,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+2250145,2013-02-03T16:00:00+00:00,2013-02-03,12/13,2012,GB1,25,0,281,Manchester City,31,Liverpool FC,home,2,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2289046,2013-02-06T19:30:00+00:00,2013-02-06,12/13,2012,FS,14,1,3437,Argentina,3557,Sweden,away,3,2,regularly_terminated,90,9507,played,True,61,0,,0,,0,0,0,0,0,3,1,0
+2250157,2013-02-09T17:30:00+00:00,2013-02-09,12/13,2012,GB1,26,0,281,Manchester City,180,Southampton FC,away,1,3,regularly_terminated,90,524,played,True,90,0,,1,,0,0,0,0,0,1,3,1
+2291440,2013-02-17T14:00:00+00:00,2013-02-17,12/13,2012,FAC,9,0,281,Manchester City,399,Leeds United,home,4,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2250165,2013-02-24T13:30:00+00:00,2013-02-24,12/13,2012,GB1,27,0,281,Manchester City,631,Chelsea FC,home,2,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2225705,2013-03-04T20:00:00+00:00,2013-03-04,12/13,2012,GB1,28,0,281,Manchester City,405,Aston Villa,away,1,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2300139,2013-03-09T17:30:00+00:00,2013-03-09,12/13,2012,FAC,11,0,281,Manchester City,349,Barnsley FC,home,5,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+2225704,2013-03-16T12:45:00+00:00,2013-03-16,12/13,2012,GB1,30,0,281,Manchester City,29,Everton FC,away,0,2,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2268959,2013-03-23T00:00:00+00:00,2013-03-23,11/12,2011,WMQ4,11,1,3437,Argentina,3504,Venezuela,home,3,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,1,3,0,0
+2268963,2013-03-26T20:00:00+00:00,2013-03-26,11/12,2011,WMQ4,12,1,3437,Argentina,5233,Bolivia,away,1,1,regularly_terminated,90,9507,in squad,False,,,,,,,,,,,,,0
+2225709,2013-03-30T15:00:00+00:00,2013-03-30,12/13,2012,GB1,31,0,281,Manchester City,762,Newcastle United,home,4,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2225807,2013-04-08T19:00:00+00:00,2013-04-08,12/13,2012,GB1,32,0,281,Manchester City,985,Manchester United,away,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2305765,2013-04-14T15:00:00+00:00,2013-04-14,12/13,2012,FAC,13,0,281,Manchester City,631,Chelsea FC,away,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2225735,2013-04-17T18:45:00+00:00,2013-04-17,12/13,2012,GB1,29,0,281,Manchester City,1071,Wigan Athletic,home,1,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+2225780,2013-04-21T12:30:00+00:00,2013-04-21,12/13,2012,GB1,34,0,281,Manchester City,148,Tottenham Hotspur,away,1,3,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2225787,2013-04-27T11:45:00+00:00,2013-04-27,12/13,2012,GB1,35,0,281,Manchester City,379,West Ham United,home,2,1,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2225795,2013-05-04T14:00:00+00:00,2013-05-04,12/13,2012,GB1,36,0,281,Manchester City,2288,Swansea City,away,0,0,regularly_terminated,90,524,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2225755,2013-05-07T18:45:00+00:00,2013-05-07,12/13,2012,GB1,33,0,281,Manchester City,984,West Bromwich Albion,home,1,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+2312295,2013-05-11T14:00:00+00:00,2013-05-11,12/13,2012,FAC,14,0,281,Manchester City,1071,Wigan Athletic,away,0,1,regularly_terminated,90,524,played,True,84,0,,0,,0,0,0,0,0,0,0,1
+2225751,2013-05-14T19:00:00+00:00,2013-05-14,12/13,2012,GB1,37,0,281,Manchester City,1032,Reading FC,away,2,0,regularly_terminated,90,24703,not in squad,False,,,,,,,,,,,,,0
+2225747,2013-05-19T15:00:00+00:00,2013-05-19,12/13,2012,GB1,38,0,281,Manchester City,1123,Norwich City,home,2,3,regularly_terminated,90,24703,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2303482,2013-06-07T22:05:00+00:00,2013-06-07,11/12,2011,WMQ4,13,1,3437,Argentina,3816,Colombia,home,0,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,1,0,0,0
+2303486,2013-06-11T21:00:00+00:00,2013-06-11,11/12,2011,WMQ4,14,1,3437,Argentina,5750,Ecuador,away,1,1,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+2317005,2013-06-15T02:00:00+00:00,2013-06-15,12/13,2012,FS,10,1,3437,Argentina,13342,Guatemala,away,4,0,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+2346490,2013-08-14T18:45:00+00:00,2013-08-14,13/14,2013,FS,1,1,3437,Argentina,3376,Italy,away,2,1,regularly_terminated,90,9507,in squad,False,,,,,,,,,,,,,0
+2350367,2013-08-19T19:00:00+00:00,2013-08-19,13/14,2013,GB1,1,0,281,Manchester City,762,Newcastle United,home,4,0,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,4,0,1
+2331957,2013-08-25T15:00:00+00:00,2013-08-25,13/14,2013,GB1,2,0,281,Manchester City,603,Cardiff City,away,2,3,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2350377,2013-08-31T11:45:00+00:00,2013-08-31,13/14,2013,GB1,3,0,281,Manchester City,3008,Hull City,home,2,0,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+2303496,2013-09-11T01:40:00+00:00,2013-09-11,11/12,2011,WMQ4,16,1,3437,Argentina,3581,Paraguay,away,5,2,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,1,5,2,0
+2332005,2013-09-14T14:00:00+00:00,2013-09-14,13/14,2013,GB1,4,0,281,Manchester City,512,Stoke City,away,0,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2367034,2013-09-17T18:45:00+00:00,2013-09-17,13/14,2013,CL,1,0,281,Manchester City,941,FC Viktoria Plzen,away,3,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2332001,2013-09-22T15:00:00+00:00,2013-09-22,13/14,2013,GB1,5,0,281,Manchester City,985,Manchester United,home,4,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2366875,2013-09-24T18:45:00+00:00,2013-09-24,13/14,2013,CGB,3,0,281,Manchester City,1071,Wigan Athletic,home,5,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2331982,2013-09-28T14:00:00+00:00,2013-09-28,13/14,2013,GB1,6,0,281,Manchester City,405,Aston Villa,away,2,3,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2367108,2013-10-02T18:45:00+00:00,2013-10-02,13/14,2013,CL,2,0,281,Manchester City,27,FC Bayern Munich,home,1,3,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2332118,2013-10-05T11:45:00+00:00,2013-10-05,13/14,2013,GB1,7,0,281,Manchester City,29,Everton FC,home,3,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,3,1,1
+2303498,2013-10-11T23:00:00+00:00,2013-10-11,11/12,2011,WMQ4,17,1,3437,Argentina,3584,Peru,home,3,1,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+2303502,2013-10-15T23:30:00+00:00,2013-10-15,11/12,2011,WMQ4,18,1,3437,Argentina,3449,Uruguay,away,2,3,regularly_terminated,90,9507,in squad,False,,,,,,,,,,,,,0
+2332128,2013-10-19T16:30:00+00:00,2013-10-19,13/14,2013,GB1,8,0,281,Manchester City,379,West Ham United,away,3,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2368438,2013-10-23T16:00:00+00:00,2013-10-23,13/14,2013,CL,3,0,281,Manchester City,2410,CSKA Moscow,away,2,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2332077,2013-10-27T16:00:00+00:00,2013-10-27,13/14,2013,GB1,9,0,281,Manchester City,631,Chelsea FC,away,1,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+2370515,2013-10-30T19:45:00+00:00,2013-10-30,13/14,2013,CGB,4,0,281,Manchester City,762,Newcastle United,away,2,0,extra_time,120,1558,played,False,37,0,,0,,0,0,0,0,0,2,0,1
+2332123,2013-11-02T15:00:00+00:00,2013-11-02,13/14,2013,GB1,10,0,281,Manchester City,1123,Norwich City,home,7,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,7,0,1
+2368453,2013-11-05T19:45:00+00:00,2013-11-05,13/14,2013,CL,4,0,281,Manchester City,2410,CSKA Moscow,home,5,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,5,2,1
+2332079,2013-11-10T14:05:00+00:00,2013-11-10,13/14,2013,GB1,11,0,281,Manchester City,289,Sunderland AFC,away,0,1,regularly_terminated,90,1558,played,False,19,0,,0,,0,0,0,0,0,0,0,1
+2378615,2013-11-16T01:00:00+00:00,2013-11-16,13/14,2013,FS,2,1,3437,Argentina,5750,Ecuador,away,0,0,regularly_terminated,90,9507,played,False,27,0,,0,,0,0,0,0,0,0,0,0
+2379653,2013-11-19T01:30:00+00:00,2013-11-19,13/14,2013,FS,1,1,3437,Argentina,3446,Bosnia-Herzegovina,away,2,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2332070,2013-11-24T13:30:00+00:00,2013-11-24,13/14,2013,GB1,12,0,281,Manchester City,148,Tottenham Hotspur,home,6,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+2368475,2013-11-27T19:45:00+00:00,2013-11-27,13/14,2013,CL,5,0,281,Manchester City,941,FC Viktoria Plzen,home,4,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2332073,2013-12-01T16:10:00+00:00,2013-12-01,13/14,2013,GB1,13,0,281,Manchester City,2288,Swansea City,home,3,0,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+2332054,2013-12-04T20:00:00+00:00,2013-12-04,13/14,2013,GB1,14,0,281,Manchester City,984,West Bromwich Albion,away,3,2,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,3,2,1
+2332033,2013-12-07T15:00:00+00:00,2013-12-07,13/14,2013,GB1,15,0,281,Manchester City,180,Southampton FC,away,1,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2368483,2013-12-10T19:45:00+00:00,2013-12-10,13/14,2013,CL,6,0,281,Manchester City,27,FC Bayern Munich,away,3,2,regularly_terminated,90,1558,played,False,74,0,,0,,0,0,0,0,1,3,0,1
+2332028,2013-12-14T12:45:00+00:00,2013-12-14,13/14,2013,GB1,16,0,281,Manchester City,11,Arsenal FC,home,6,3,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,6,3,1
+2379854,2013-12-17T19:45:00+00:00,2013-12-17,13/14,2013,CGB,5,0,281,Manchester City,1003,Leicester City,away,3,1,regularly_terminated,90,1558,played,True,12,0,,0,,0,0,0,0,0,1,0,1
+2331994,2013-12-21T15:00:00+00:00,2013-12-21,13/14,2013,GB1,17,0,281,Manchester City,931,Fulham FC,away,4,2,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2332009,2013-12-26T17:30:00+00:00,2013-12-26,13/14,2013,GB1,18,0,281,Manchester City,31,Liverpool FC,home,2,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2331998,2013-12-28T15:00:00+00:00,2013-12-28,13/14,2013,GB1,19,0,281,Manchester City,873,Crystal Palace,home,1,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2332116,2014-01-01T12:45:00+00:00,2014-01-01,13/14,2013,GB1,20,0,281,Manchester City,2288,Swansea City,away,3,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,3,2,1
+2387450,2014-01-04T12:45:00+00:00,2014-01-04,13/14,2013,FAC,5,0,281,Manchester City,164,Blackburn Rovers,away,1,1,regularly_terminated,90,1558,played,False,2,0,,0,,0,0,0,0,0,0,0,1
+2387196,2014-01-08T19:45:00+00:00,2014-01-08,13/14,2013,CGB,6,0,281,Manchester City,379,West Ham United,home,6,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+2332229,2014-01-12T14:05:00+00:00,2014-01-12,13/14,2013,GB1,21,0,281,Manchester City,762,Newcastle United,away,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2388690,2014-01-15T20:10:00+00:00,2014-01-15,13/14,2013,FAC,6,0,281,Manchester City,164,Blackburn Rovers,home,5,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2332246,2014-01-18T15:00:00+00:00,2014-01-18,13/14,2013,GB1,22,0,281,Manchester City,603,Cardiff City,home,4,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+2387199,2014-01-21T19:45:00+00:00,2014-01-21,13/14,2013,CGB,7,0,281,Manchester City,379,West Ham United,away,3,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2421963,2014-01-25T15:00:00+00:00,2014-01-25,13/14,2013,FAC,7,0,281,Manchester City,1010,Watford FC,home,4,2,regularly_terminated,90,1558,played,False,45,0,,0,,0,0,0,0,0,4,0,1
+2332219,2014-01-29T19:45:00+00:00,2014-01-29,13/14,2013,GB1,23,0,281,Manchester City,148,Tottenham Hotspur,away,5,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,5,1,1
+2332190,2014-02-03T20:00:00+00:00,2014-02-03,13/14,2013,GB1,24,0,281,Manchester City,631,Chelsea FC,home,0,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2332242,2014-02-08T15:00:00+00:00,2014-02-08,13/14,2013,GB1,25,0,281,Manchester City,1123,Norwich City,away,0,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2423908,2014-02-15T17:15:00+00:00,2014-02-15,13/14,2013,FAC,9,0,281,Manchester City,631,Chelsea FC,home,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2385037,2014-02-18T19:45:00+00:00,2014-02-18,13/14,2013,CL,7,0,281,Manchester City,131,FC Barcelona,home,0,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2332162,2014-02-22T15:00:00+00:00,2014-02-22,13/14,2013,GB1,27,0,281,Manchester City,512,Stoke City,home,1,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2422851,2014-03-02T14:00:00+00:00,2014-03-02,13/14,2013,CGB,8,0,281,Manchester City,289,Sunderland AFC,home,3,1,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+2385458,2014-03-05T19:00:00+00:00,2014-03-05,13/14,2013,FS,15,1,3437,Argentina,3447,Romania,away,0,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2437465,2014-03-09T16:05:00+00:00,2014-03-09,13/14,2013,FAC,11,0,281,Manchester City,1071,Wigan Athletic,home,1,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2385045,2014-03-12T19:45:00+00:00,2014-03-12,13/14,2013,CL,8,0,281,Manchester City,131,FC Barcelona,away,1,2,regularly_terminated,90,1558,played,True,79,0,,0,,0,0,0,0,0,0,1,1
+2332131,2014-03-15T12:45:00+00:00,2014-03-15,13/14,2013,GB1,30,0,281,Manchester City,3008,Hull City,away,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2332147,2014-03-22T15:00:00+00:00,2014-03-22,13/14,2013,GB1,31,0,281,Manchester City,931,Fulham FC,home,5,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+2332199,2014-03-25T19:45:00+00:00,2014-03-25,13/14,2013,GB1,28,0,281,Manchester City,985,Manchester United,away,3,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2332149,2014-03-29T17:30:00+00:00,2014-03-29,13/14,2013,GB1,32,0,281,Manchester City,11,Arsenal FC,away,1,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2332298,2014-04-05T11:45:00+00:00,2014-04-05,13/14,2013,GB1,33,0,281,Manchester City,180,Southampton FC,home,4,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2332292,2014-04-13T12:35:00+00:00,2014-04-13,13/14,2013,GB1,34,0,281,Manchester City,31,Liverpool FC,away,2,3,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,3,1
+2332168,2014-04-16T18:45:00+00:00,2014-04-16,13/14,2013,GB1,26,0,281,Manchester City,289,Sunderland AFC,home,2,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+2332305,2014-04-21T19:00:00+00:00,2014-04-21,13/14,2013,GB1,35,0,281,Manchester City,984,West Bromwich Albion,home,3,1,regularly_terminated,90,1558,played,True,90,1,,0,,0,0,0,0,0,3,1,1
+2332306,2014-04-27T15:10:00+00:00,2014-04-27,13/14,2013,GB1,36,0,281,Manchester City,873,Crystal Palace,away,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2332259,2014-05-03T16:30:00+00:00,2014-05-03,13/14,2013,GB1,37,0,281,Manchester City,29,Everton FC,away,3,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2332183,2014-05-07T18:45:00+00:00,2014-05-07,13/14,2013,GB1,29,0,281,Manchester City,405,Aston Villa,home,4,0,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,4,0,1
+2332255,2014-05-11T14:00:00+00:00,2014-05-11,13/14,2013,GB1,38,0,281,Manchester City,379,West Ham United,home,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2460385,2014-06-04T22:15:00+00:00,2014-06-04,13/14,2013,FS,25,1,3437,Argentina,7149,Trinidad and Tobago,home,3,0,regularly_terminated,90,9507,in squad,False,,,,,,,,,,,,,0
+2522998,2014-06-07T18:45:00+00:00,2014-06-07,13/14,2013,FS,26,1,3437,Argentina,3588,Slovenia,home,2,0,regularly_terminated,90,9507,not in squad,False,,,,,,,,,,,,,0
+2384338,2014-06-15T22:00:00+00:00,2014-06-15,2014,2013,FIWC,1,1,3437,Argentina,3446,Bosnia-Herzegovina,away,2,1,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2384354,2014-06-21T16:00:00+00:00,2014-06-21,2014,2013,FIWC,2,1,3437,Argentina,3582,Iran,away,1,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+2384322,2014-06-25T16:00:00+00:00,2014-06-25,2014,2013,FIWC,3,1,3437,Argentina,3444,Nigeria,away,3,2,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,3,2,0
+2462533,2014-07-01T16:00:00+00:00,2014-07-01,2014,2013,FIWC,4,1,3437,Argentina,3384,Switzerland,away,1,0,extra_time,120,9507,played,True,120,0,,0,,0,0,0,0,0,1,0,0
+2463354,2014-07-05T16:00:00+00:00,2014-07-05,2014,2013,FIWC,5,1,3437,Argentina,3382,Belgium,away,1,0,regularly_terminated,90,9507,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+2464610,2014-07-09T20:00:00+00:00,2014-07-09,2014,2013,FIWC,6,1,3437,Argentina,3379,Netherlands,away,4,2,penalty_shootout,120,9507,played,True,120,0,,0,,0,0,0,0,0,0,0,0
+2466308,2014-07-13T19:00:00+00:00,2014-07-13,2014,2013,FIWC,8,1,3437,Argentina,3262,Germany,away,0,1,extra_time,120,9507,played,True,120,0,,0,,0,0,0,0,0,0,1,0
+2458586,2014-08-10T14:00:00+00:00,2014-08-10,14/15,2014,GBCS,1,0,281,Manchester City,11,Arsenal FC,away,0,3,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2460301,2014-08-17T15:00:00+00:00,2014-08-17,14/15,2014,GB1,1,0,281,Manchester City,762,Newcastle United,away,2,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2478488,2014-08-25T19:00:00+00:00,2014-08-25,14/15,2014,GB1,2,0,281,Manchester City,31,Liverpool FC,home,3,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,1,0,3,1,1
+2486491,2014-08-30T14:00:00+00:00,2014-08-30,14/15,2014,GB1,3,0,281,Manchester City,512,Stoke City,home,0,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2451569,2014-09-03T18:45:00+00:00,2014-09-03,14/15,2014,FS,1,1,3437,Argentina,3262,Germany,away,4,2,regularly_terminated,90,5616,played,True,77,0,,0,,0,0,0,0,0,4,1,0
+2486499,2014-09-13T11:45:00+00:00,2014-09-13,14/15,2014,GB1,4,0,281,Manchester City,11,Arsenal FC,away,2,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+2490851,2014-09-17T18:45:00+00:00,2014-09-17,14/15,2014,CL,1,0,281,Manchester City,27,FC Bayern Munich,away,0,1,regularly_terminated,90,5362,not in squad,False,,,,,,,,,,,,,0
+2486518,2014-09-21T15:00:00+00:00,2014-09-21,14/15,2014,GB1,5,0,281,Manchester City,631,Chelsea FC,home,1,1,regularly_terminated,90,1558,played,True,66,0,,0,,0,0,0,0,0,0,0,1
+2490248,2014-09-24T18:45:00+00:00,2014-09-24,14/15,2014,CGB,3,0,281,Manchester City,1035,Sheffield Wednesday,home,7,0,regularly_terminated,90,1558,absent,False,,,,,,,,,,,,,0
+2486522,2014-09-27T14:00:00+00:00,2014-09-27,14/15,2014,GB1,6,0,281,Manchester City,3008,Hull City,away,4,2,regularly_terminated,90,1558,played,True,90,0,,2,,0,0,0,0,0,4,2,1
+2495295,2014-09-30T18:45:00+00:00,2014-09-30,14/15,2014,CL,2,0,281,Manchester City,12,AS Roma,home,1,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+2486535,2014-10-04T16:30:00+00:00,2014-10-04,14/15,2014,GB1,7,0,281,Manchester City,405,Aston Villa,away,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2504246,2014-10-11T12:05:00+00:00,2014-10-11,14/15,2014,FS,1,1,3437,Argentina,3439,Brazil,away,0,2,regularly_terminated,90,5616,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+2500518,2014-10-14T12:00:00+00:00,2014-10-14,14/15,2014,FS,4,1,3437,Argentina,15977,Hong Kong,away,7,0,regularly_terminated,90,5616,played,False,29,0,,0,,0,0,0,0,0,3,0,0
+2486539,2014-10-18T11:45:00+00:00,2014-10-18,14/15,2014,GB1,8,0,281,Manchester City,148,Tottenham Hotspur,home,4,1,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2495310,2014-10-21T16:00:00+00:00,2014-10-21,14/15,2014,CL,3,0,281,Manchester City,2410,CSKA Moscow,away,2,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2486554,2014-10-25T11:45:00+00:00,2014-10-25,14/15,2014,GB1,9,0,281,Manchester City,379,West Ham United,away,1,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2500670,2014-10-29T19:45:00+00:00,2014-10-29,14/15,2014,CGB,4,0,281,Manchester City,762,Newcastle United,home,0,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2486566,2014-11-02T13:30:00+00:00,2014-11-02,14/15,2014,GB1,10,0,281,Manchester City,985,Manchester United,home,1,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2495334,2014-11-05T19:45:00+00:00,2014-11-05,14/15,2014,CL,4,0,281,Manchester City,2410,CSKA Moscow,home,1,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2486572,2014-11-08T17:30:00+00:00,2014-11-08,14/15,2014,GB1,11,0,281,Manchester City,1039,Queens Park Rangers,away,2,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2510920,2014-11-12T19:45:00+00:00,2014-11-12,14/15,2014,FS,2,1,3437,Argentina,3556,Croatia,away,2,1,regularly_terminated,90,5616,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2511692,2014-11-18T19:45:00+00:00,2014-11-18,14/15,2014,FS,1,1,3437,Argentina,3300,Portugal,away,0,1,regularly_terminated,90,5616,in squad,False,,,,,,,,,,,,,0
+2486582,2014-11-22T15:00:00+00:00,2014-11-22,14/15,2014,GB1,12,0,281,Manchester City,2288,Swansea City,home,2,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2495344,2014-11-25T19:45:00+00:00,2014-11-25,14/15,2014,CL,5,0,281,Manchester City,27,FC Bayern Munich,home,3,2,regularly_terminated,90,1558,played,False,22,0,,0,,0,0,0,0,1,2,0,1
+2486597,2014-11-30T13:30:00+00:00,2014-11-30,14/15,2014,GB1,13,0,281,Manchester City,180,Southampton FC,away,3,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2486608,2014-12-03T19:45:00+00:00,2014-12-03,14/15,2014,GB1,14,0,281,Manchester City,289,Sunderland AFC,away,4,1,regularly_terminated,90,1558,played,True,90,1,,0,,0,0,0,0,0,4,1,1
+2486612,2014-12-06T17:30:00+00:00,2014-12-06,14/15,2014,GB1,15,0,281,Manchester City,29,Everton FC,home,1,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2495366,2014-12-10T19:45:00+00:00,2014-12-10,14/15,2014,CL,6,0,281,Manchester City,12,AS Roma,away,2,0,regularly_terminated,90,1558,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+2486624,2014-12-13T15:00:00+00:00,2014-12-13,14/15,2014,GB1,16,0,281,Manchester City,1003,Leicester City,away,1,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2486632,2014-12-20T12:45:00+00:00,2014-12-20,14/15,2014,GB1,17,0,281,Manchester City,873,Crystal Palace,home,3,0,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+2486648,2014-12-26T15:00:00+00:00,2014-12-26,14/15,2014,GB1,18,0,281,Manchester City,984,West Bromwich Albion,away,3,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2486652,2014-12-28T15:00:00+00:00,2014-12-28,14/15,2014,GB1,19,0,281,Manchester City,1132,Burnley FC,home,2,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+2486662,2015-01-01T15:00:00+00:00,2015-01-01,14/15,2014,GB1,20,0,281,Manchester City,289,Sunderland AFC,home,3,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,3,2,1
+2517326,2015-01-04T15:00:00+00:00,2015-01-04,14/15,2014,FAC,5,0,281,Manchester City,1035,Sheffield Wednesday,home,2,1,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2486673,2015-01-10T15:00:00+00:00,2015-01-10,14/15,2014,GB1,21,0,281,Manchester City,29,Everton FC,away,1,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2486683,2015-01-18T16:00:00+00:00,2015-01-18,14/15,2014,GB1,22,0,281,Manchester City,11,Arsenal FC,home,0,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2527276,2015-01-24T15:00:00+00:00,2015-01-24,14/15,2014,FAC,7,0,281,Manchester City,641,Middlesbrough FC,home,0,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2486690,2015-01-31T17:30:00+00:00,2015-01-31,14/15,2014,GB1,23,0,281,Manchester City,631,Chelsea FC,away,1,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2486703,2015-02-07T15:00:00+00:00,2015-02-07,14/15,2014,GB1,24,0,281,Manchester City,3008,Hull City,home,1,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2486717,2015-02-11T19:45:00+00:00,2015-02-11,14/15,2014,GB1,25,0,281,Manchester City,512,Stoke City,away,4,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2486724,2015-02-21T17:30:00+00:00,2015-02-21,14/15,2014,GB1,26,0,281,Manchester City,762,Newcastle United,home,5,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+2517513,2015-02-24T19:45:00+00:00,2015-02-24,14/15,2014,CL,7,0,281,Manchester City,131,FC Barcelona,home,1,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2486732,2015-03-01T12:00:00+00:00,2015-03-01,14/15,2014,GB1,27,0,281,Manchester City,31,Liverpool FC,away,1,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2486745,2015-03-04T19:45:00+00:00,2015-03-04,14/15,2014,GB1,28,0,281,Manchester City,1003,Leicester City,home,2,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2486750,2015-03-14T17:30:00+00:00,2015-03-14,14/15,2014,GB1,29,0,281,Manchester City,1132,Burnley FC,away,0,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2517521,2015-03-18T19:45:00+00:00,2015-03-18,14/15,2014,CL,8,0,281,Manchester City,131,FC Barcelona,away,0,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2486762,2015-03-21T12:45:00+00:00,2015-03-21,14/15,2014,GB1,30,0,281,Manchester City,984,West Bromwich Albion,home,3,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2536625,2015-03-28T20:30:00+00:00,2015-03-28,14/15,2014,FS,15,1,3437,Argentina,13951,El Salvador,away,2,0,regularly_terminated,90,5616,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2536629,2015-04-01T00:00:00+00:00,2015-04-01,14/15,2014,FS,15,1,3437,Argentina,5750,Ecuador,away,2,1,regularly_terminated,90,5616,in squad,False,,,,,,,,,,,,,0
+2486772,2015-04-06T19:00:00+00:00,2015-04-06,14/15,2014,GB1,31,0,281,Manchester City,873,Crystal Palace,away,1,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2486781,2015-04-12T15:00:00+00:00,2015-04-12,14/15,2014,GB1,32,0,281,Manchester City,985,Manchester United,away,2,4,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,2,4,1
+2486796,2015-04-19T12:30:00+00:00,2015-04-19,14/15,2014,GB1,33,0,281,Manchester City,379,West Ham United,home,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2486803,2015-04-25T16:30:00+00:00,2015-04-25,14/15,2014,GB1,34,0,281,Manchester City,405,Aston Villa,home,3,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2486817,2015-05-03T15:00:00+00:00,2015-05-03,14/15,2014,GB1,35,0,281,Manchester City,148,Tottenham Hotspur,away,1,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2486826,2015-05-10T12:30:00+00:00,2015-05-10,14/15,2014,GB1,36,0,281,Manchester City,1039,Queens Park Rangers,home,6,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+2486835,2015-05-17T12:30:00+00:00,2015-05-17,14/15,2014,GB1,37,0,281,Manchester City,2288,Swansea City,away,4,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,4,2,1
+2486846,2015-05-24T14:00:00+00:00,2015-05-24,14/15,2014,GB1,38,0,281,Manchester City,180,Southampton FC,home,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2539148,2015-06-06T23:00:00+00:00,2015-06-06,14/15,2014,FS,15,1,3437,Argentina,5233,Bolivia,home,5,0,regularly_terminated,90,5616,in squad,False,,,,,,,,,,,,,0
+2547017,2015-06-13T21:30:00+00:00,2015-06-13,2015,2014,COPA,1,1,3437,Argentina,3581,Paraguay,away,2,2,regularly_terminated,90,5616,in squad,False,,,,,,,,,,,,,0
+2547023,2015-06-16T23:30:00+00:00,2015-06-16,2015,2014,COPA,2,1,3437,Argentina,3449,Uruguay,away,1,0,regularly_terminated,90,5616,played,True,90,0,,1,,0,0,0,0,0,1,0,0
+2547029,2015-06-20T21:30:00+00:00,2015-06-20,2015,2014,COPA,3,1,3437,Argentina,3671,Jamaica,away,1,0,regularly_terminated,90,5616,played,True,90,0,,0,,0,0,0,0,1,1,0,0
+2580100,2015-06-26T23:30:00+00:00,2015-06-26,2015,2014,COPA,4,1,3437,Argentina,3816,Colombia,away,5,4,penalty_shootout,90,5616,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2583053,2015-06-30T23:30:00+00:00,2015-06-30,2015,2014,COPA,5,1,3437,Argentina,3581,Paraguay,away,6,1,regularly_terminated,90,5616,played,True,90,0,,0,,0,0,0,0,0,6,1,0
+2584679,2015-07-04T20:00:00+00:00,2015-07-04,2015,2014,COPA,7,1,3437,Argentina,3700,Chile,away,1,4,penalty_shootout,120,5616,played,True,120,0,,0,,0,0,0,0,0,0,0,0
+2577866,2015-08-10T19:00:00+00:00,2015-08-10,15/16,2015,GB1,1,0,281,Manchester City,984,West Bromwich Albion,away,3,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2577887,2015-08-16T15:00:00+00:00,2015-08-16,15/16,2015,GB1,2,0,281,Manchester City,631,Chelsea FC,home,3,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2577896,2015-08-23T15:00:00+00:00,2015-08-23,15/16,2015,GB1,3,0,281,Manchester City,29,Everton FC,away,2,0,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2577940,2015-08-29T14:00:00+00:00,2015-08-29,15/16,2015,GB1,4,0,281,Manchester City,1010,Watford FC,home,2,0,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2620570,2015-09-05T00:30:00+00:00,2015-09-05,15/16,2015,FS,10,1,3437,Argentina,5233,Bolivia,away,7,0,regularly_terminated,90,5616,injured,False,,,,,,,,,,,,,0
+2569275,2015-09-09T02:30:00+00:00,2015-09-09,15/16,2015,FS,3,1,3437,Argentina,6303,Mexico,away,2,2,regularly_terminated,90,5616,injured,False,,,,,,,,,,,,,0
+2577952,2015-09-12T14:00:00+00:00,2015-09-12,15/16,2015,GB1,5,0,281,Manchester City,873,Crystal Palace,away,1,0,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2618541,2015-09-15T18:45:00+00:00,2015-09-15,15/16,2015,CL,1,0,281,Manchester City,506,Juventus FC,home,1,2,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2577965,2015-09-19T16:30:00+00:00,2015-09-19,15/16,2015,GB1,6,0,281,Manchester City,379,West Ham United,home,1,2,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2617973,2015-09-22T18:45:00+00:00,2015-09-22,15/16,2015,CGB,3,0,281,Manchester City,289,Sunderland AFC,away,4,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2577969,2015-09-26T11:45:00+00:00,2015-09-26,15/16,2015,GB1,7,0,281,Manchester City,148,Tottenham Hotspur,away,1,4,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2618570,2015-09-30T18:45:00+00:00,2015-09-30,15/16,2015,CL,2,0,281,Manchester City,18,Borussia Mönchengladbach,away,2,1,regularly_terminated,90,1558,played,False,1,0,,0,,0,0,0,0,0,1,0,1
+2577987,2015-10-03T14:00:00+00:00,2015-10-03,15/16,2015,GB1,8,0,281,Manchester City,762,Newcastle United,home,6,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,6,1,1
+2626888,2015-10-09T00:00:00+00:00,2015-10-09,15/16,2015,WMQ4,1,1,3437,Argentina,5750,Ecuador,home,0,2,regularly_terminated,90,5616,in squad,False,,,,,,,,,,,,,0
+2626891,2015-10-14T00:00:00+00:00,2015-10-14,15/16,2015,WMQ4,2,1,3437,Argentina,3581,Paraguay,away,0,0,regularly_terminated,90,5616,played,True,90,0,,0,,0,0,0,0,1,0,0,0
+2577982,2015-10-17T14:00:00+00:00,2015-10-17,15/16,2015,GB1,9,0,281,Manchester City,989,AFC Bournemouth,home,5,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+2618593,2015-10-21T18:45:00+00:00,2015-10-21,15/16,2015,CL,3,0,281,Manchester City,368,Sevilla FC,home,2,1,regularly_terminated,90,1558,played,True,60,0,,0,,0,0,0,0,0,1,1,1
+2577998,2015-10-25T14:05:00+00:00,2015-10-25,15/16,2015,GB1,10,0,281,Manchester City,985,Manchester United,away,0,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2628864,2015-10-28T19:45:00+00:00,2015-10-28,15/16,2015,CGB,4,0,281,Manchester City,873,Crystal Palace,home,5,1,regularly_terminated,90,1558,played,True,56,0,,0,,0,0,0,0,0,2,0,1
+2578014,2015-10-31T15:00:00+00:00,2015-10-31,15/16,2015,GB1,11,0,281,Manchester City,1123,Norwich City,home,2,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2618600,2015-11-03T19:45:00+00:00,2015-11-03,15/16,2015,CL,4,0,281,Manchester City,368,Sevilla FC,away,3,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2578016,2015-11-08T13:30:00+00:00,2015-11-08,15/16,2015,GB1,12,0,281,Manchester City,405,Aston Villa,away,0,0,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2626897,2015-11-14T00:00:00+00:00,2015-11-14,15/16,2015,WMQ4,3,1,3437,Argentina,3439,Brazil,home,1,1,regularly_terminated,90,5616,injured,False,,,,,,,,,,,,,0
+2626899,2015-11-17T20:30:00+00:00,2015-11-17,15/16,2015,WMQ4,4,1,3437,Argentina,3816,Colombia,away,1,0,regularly_terminated,90,5616,injured,False,,,,,,,,,,,,,0
+2578037,2015-11-21T17:30:00+00:00,2015-11-21,15/16,2015,GB1,13,0,281,Manchester City,31,Liverpool FC,home,1,4,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2618616,2015-11-25T19:45:00+00:00,2015-11-25,15/16,2015,CL,5,0,281,Manchester City,506,Juventus FC,away,0,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2578041,2015-11-28T15:00:00+00:00,2015-11-28,15/16,2015,GB1,14,0,281,Manchester City,180,Southampton FC,home,3,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2636347,2015-12-01T19:45:00+00:00,2015-12-01,15/16,2015,CGB,5,0,281,Manchester City,3008,Hull City,home,4,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2578067,2015-12-05T12:45:00+00:00,2015-12-05,15/16,2015,GB1,15,0,281,Manchester City,512,Stoke City,away,0,2,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2618632,2015-12-08T19:45:00+00:00,2015-12-08,15/16,2015,CL,6,0,281,Manchester City,18,Borussia Mönchengladbach,home,4,2,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2578059,2015-12-12T15:00:00+00:00,2015-12-12,15/16,2015,GB1,16,0,281,Manchester City,2288,Swansea City,home,2,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2578064,2015-12-21T20:00:00+00:00,2015-12-21,15/16,2015,GB1,17,0,281,Manchester City,11,Arsenal FC,away,1,2,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2578075,2015-12-26T15:00:00+00:00,2015-12-26,15/16,2015,GB1,18,0,281,Manchester City,289,Sunderland AFC,home,4,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+2578230,2015-12-29T19:45:00+00:00,2015-12-29,15/16,2015,GB1,19,0,281,Manchester City,1003,Leicester City,away,0,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2578239,2016-01-02T17:30:00+00:00,2016-01-02,15/16,2015,GB1,20,0,281,Manchester City,1010,Watford FC,away,2,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2642840,2016-01-06T20:00:00+00:00,2016-01-06,15/16,2015,CGB,6,0,281,Manchester City,29,Everton FC,away,1,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2646171,2016-01-09T15:00:00+00:00,2016-01-09,15/16,2015,FAC,5,0,281,Manchester City,1123,Norwich City,away,3,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2578094,2016-01-13T19:45:00+00:00,2016-01-13,15/16,2015,GB1,21,0,281,Manchester City,29,Everton FC,home,0,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2578117,2016-01-16T15:00:00+00:00,2016-01-16,15/16,2015,GB1,22,0,281,Manchester City,873,Crystal Palace,home,4,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2578115,2016-01-23T17:30:00+00:00,2016-01-23,15/16,2015,GB1,23,0,281,Manchester City,379,West Ham United,away,2,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2642841,2016-01-27T19:45:00+00:00,2016-01-27,15/16,2015,CGB,7,0,281,Manchester City,29,Everton FC,home,3,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2657393,2016-01-30T15:00:00+00:00,2016-01-30,15/16,2015,FAC,7,0,281,Manchester City,405,Aston Villa,away,4,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,4,0,1
+2578119,2016-02-02T19:45:00+00:00,2016-02-02,15/16,2015,GB1,24,0,281,Manchester City,289,Sunderland AFC,away,1,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2578141,2016-02-06T12:45:00+00:00,2016-02-06,15/16,2015,GB1,25,0,281,Manchester City,1003,Leicester City,home,1,3,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,1,3,1
+2578147,2016-02-14T16:15:00+00:00,2016-02-14,15/16,2015,GB1,26,0,281,Manchester City,148,Tottenham Hotspur,home,1,2,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2660165,2016-02-21T16:00:00+00:00,2016-02-21,15/16,2015,FAC,9,0,281,Manchester City,631,Chelsea FC,away,1,5,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,5,1
+2645813,2016-02-24T19:45:00+00:00,2016-02-24,15/16,2015,CL,7,0,281,Manchester City,338,Dynamo Kyiv,away,3,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2666203,2016-02-28T16:30:00+00:00,2016-02-28,15/16,2015,CGB,8,0,281,Manchester City,31,Liverpool FC,away,4,2,penalty_shootout,120,1558,played,False,29,0,,0,,0,0,0,0,0,0,0,1
+2578178,2016-03-02T20:00:00+00:00,2016-03-02,15/16,2015,GB1,28,0,281,Manchester City,31,Liverpool FC,away,0,3,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2578167,2016-03-05T15:00:00+00:00,2016-03-05,15/16,2015,GB1,29,0,281,Manchester City,405,Aston Villa,home,4,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2578189,2016-03-12T12:45:00+00:00,2016-03-12,15/16,2015,GB1,30,0,281,Manchester City,1123,Norwich City,away,0,0,regularly_terminated,90,1558,played,False,5,0,,0,,0,0,0,0,0,0,0,1
+2645821,2016-03-15T19:45:00+00:00,2016-03-15,15/16,2015,CL,8,0,281,Manchester City,338,Dynamo Kyiv,home,0,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2578202,2016-03-20T16:00:00+00:00,2016-03-20,15/16,2015,GB1,31,0,281,Manchester City,985,Manchester United,home,0,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2643077,2016-03-24T23:30:00+00:00,2016-03-24,15/16,2015,WMQ4,5,1,3437,Argentina,3700,Chile,away,2,1,regularly_terminated,90,5616,in squad,False,,,,,,,,,,,,,0
+2643084,2016-03-29T23:30:00+00:00,2016-03-29,15/16,2015,WMQ4,6,1,3437,Argentina,5233,Bolivia,home,2,0,regularly_terminated,90,5616,in squad,False,,,,,,,,,,,,,0
+2578213,2016-04-02T14:00:00+00:00,2016-04-02,15/16,2015,GB1,32,0,281,Manchester City,989,AFC Bournemouth,away,4,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2675296,2016-04-06T18:45:00+00:00,2016-04-06,15/16,2015,CL,9,0,281,Manchester City,583,Paris Saint-Germain,away,2,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2578210,2016-04-09T16:30:00+00:00,2016-04-09,15/16,2015,GB1,33,0,281,Manchester City,984,West Bromwich Albion,home,2,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2675300,2016-04-12T18:45:00+00:00,2016-04-12,15/16,2015,CL,10,0,281,Manchester City,583,Paris Saint-Germain,home,1,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2578271,2016-04-16T16:30:00+00:00,2016-04-16,15/16,2015,GB1,34,0,281,Manchester City,631,Chelsea FC,away,3,0,regularly_terminated,90,1558,played,True,67,0,,0,,0,0,0,0,1,2,0,1
+2578150,2016-04-19T18:45:00+00:00,2016-04-19,15/16,2015,GB1,27,0,281,Manchester City,762,Newcastle United,away,1,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2578231,2016-04-23T11:45:00+00:00,2016-04-23,15/16,2015,GB1,35,0,281,Manchester City,512,Stoke City,home,4,0,regularly_terminated,90,1558,played,True,90,0,,1,,0,0,0,0,0,4,0,1
+2682239,2016-04-26T18:45:00+00:00,2016-04-26,15/16,2015,CL,11,0,281,Manchester City,418,Real Madrid,home,0,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+2578285,2016-05-01T15:30:00+00:00,2016-05-01,15/16,2015,GB1,36,0,281,Manchester City,180,Southampton FC,away,2,4,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+2682241,2016-05-04T18:45:00+00:00,2016-05-04,15/16,2015,CL,12,0,281,Manchester City,418,Real Madrid,away,0,1,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2578287,2016-05-08T15:00:00+00:00,2016-05-08,15/16,2015,GB1,37,0,281,Manchester City,11,Arsenal FC,home,2,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2578282,2016-05-15T14:00:00+00:00,2016-05-15,15/16,2015,GB1,38,0,281,Manchester City,2288,Swansea City,away,1,1,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+2679402,2016-05-27T23:00:00+00:00,2016-05-27,15/16,2015,FS,18,1,3437,Argentina,3590,Honduras,home,1,0,regularly_terminated,90,5616,not in squad,False,,,,,,,,,,,,,0
+2666779,2016-06-07T02:00:00+00:00,2016-06-07,2016,2015,CA16,1,1,3437,Argentina,3700,Chile,away,2,1,regularly_terminated,90,5616,not in squad,False,,,,,,,,,,,,,0
+2666780,2016-06-11T01:30:00+00:00,2016-06-11,2016,2015,CA16,2,1,3437,Argentina,3577,Panama,away,5,0,regularly_terminated,90,5616,not in squad,False,,,,,,,,,,,,,0
+2666783,2016-06-15T02:00:00+00:00,2016-06-15,2016,2015,CA16,3,1,3437,Argentina,5233,Bolivia,away,3,0,regularly_terminated,90,5616,not in squad,False,,,,,,,,,,,,,0
+2698017,2016-06-18T23:00:00+00:00,2016-06-18,2016,2015,CA16,4,1,3437,Argentina,3504,Venezuela,away,4,1,regularly_terminated,90,5616,not in squad,False,,,,,,,,,,,,,0
+2700488,2016-06-22T01:00:00+00:00,2016-06-22,2016,2015,CA16,5,1,3437,Argentina,3505,United States,away,4,0,regularly_terminated,90,5616,not in squad,False,,,,,,,,,,,,,0
+2702104,2016-06-27T00:00:00+00:00,2016-06-27,2016,2015,CA16,7,1,3437,Argentina,3700,Chile,away,2,4,penalty_shootout,120,5616,not in squad,False,,,,,,,,,,,,,0
+2697993,2016-08-13T16:30:00+00:00,2016-08-13,16/17,2016,GB1,1,0,281,Manchester City,289,Sunderland AFC,home,2,1,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2740117,2016-08-16T18:45:00+00:00,2016-08-16,16/17,2016,CLQ,7,0,281,Manchester City,301,FCSB,away,5,0,regularly_terminated,90,5672,played,True,70,0,,0,,0,0,0,0,1,3,0,1
+2697999,2016-08-20T11:30:00+00:00,2016-08-20,16/17,2016,GB1,2,0,281,Manchester City,512,Stoke City,away,4,1,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,1,4,1,1
+2740475,2016-08-24T18:45:00+00:00,2016-08-24,16/17,2016,CLQ,8,0,281,Manchester City,301,FCSB,home,1,0,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2698011,2016-08-28T15:00:00+00:00,2016-08-28,16/17,2016,GB1,3,0,281,Manchester City,379,West Ham United,home,3,1,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2757659,2016-09-01T23:30:00+00:00,2016-09-01,15/16,2015,WMQ4,7,1,3437,Argentina,3449,Uruguay,home,1,0,regularly_terminated,90,7625,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+2757661,2016-09-06T23:30:00+00:00,2016-09-06,15/16,2015,WMQ4,8,1,3437,Argentina,3504,Venezuela,away,2,2,regularly_terminated,90,7625,played,True,90,0,,0,,0,0,0,0,0,2,2,0
+2698094,2016-09-10T11:30:00+00:00,2016-09-10,16/17,2016,GB1,4,0,281,Manchester City,985,Manchester United,away,2,1,regularly_terminated,90,5672,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+2754182,2016-09-14T18:45:00+00:00,2016-09-14,16/17,2016,CL,1,0,281,Manchester City,18,Borussia Mönchengladbach,home,4,0,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2698099,2016-09-17T14:00:00+00:00,2016-09-17,16/17,2016,GB1,5,0,281,Manchester City,989,AFC Bournemouth,home,4,0,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2753640,2016-09-21T18:45:00+00:00,2016-09-21,16/17,2016,CGB,3,0,281,Manchester City,2288,Swansea City,away,2,1,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2698114,2016-09-24T14:00:00+00:00,2016-09-24,16/17,2016,GB1,6,0,281,Manchester City,2288,Swansea City,away,3,1,regularly_terminated,90,5672,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+2754911,2016-09-28T18:45:00+00:00,2016-09-28,16/17,2016,CL,2,0,281,Manchester City,371,Celtic FC,away,3,3,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+2698116,2016-10-02T13:15:00+00:00,2016-10-02,16/17,2016,GB1,7,0,281,Manchester City,148,Tottenham Hotspur,away,0,2,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2764254,2016-10-07T02:15:00+00:00,2016-10-07,15/16,2015,WMQ4,9,1,3437,Argentina,3584,Peru,away,2,2,regularly_terminated,90,7625,played,True,90,0,,1,,0,0,0,0,1,2,2,0
+2764258,2016-10-11T23:30:00+00:00,2016-10-11,15/16,2015,WMQ4,10,1,3437,Argentina,3581,Paraguay,home,0,1,regularly_terminated,90,7625,absent,False,,,,,,,,,,,,,0
+2698134,2016-10-15T14:00:00+00:00,2016-10-15,16/17,2016,GB1,8,0,281,Manchester City,29,Everton FC,home,1,1,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2754919,2016-10-19T18:45:00+00:00,2016-10-19,16/17,2016,CL,3,0,281,Manchester City,131,FC Barcelona,away,0,4,regularly_terminated,90,5672,played,True,58,0,,0,,0,0,0,0,0,0,1,1
+2698140,2016-10-23T12:30:00+00:00,2016-10-23,16/17,2016,GB1,9,0,281,Manchester City,180,Southampton FC,home,1,1,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2762880,2016-10-26T19:00:00+00:00,2016-10-26,16/17,2016,CGB,4,0,281,Manchester City,985,Manchester United,away,0,1,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2698186,2016-10-29T14:00:00+00:00,2016-10-29,16/17,2016,GB1,10,0,281,Manchester City,984,West Bromwich Albion,away,4,0,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2755694,2016-11-01T19:45:00+00:00,2016-11-01,16/17,2016,CL,4,0,281,Manchester City,131,FC Barcelona,home,3,1,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2698185,2016-11-05T15:00:00+00:00,2016-11-05,16/17,2016,GB1,11,0,281,Manchester City,641,Middlesbrough FC,home,1,1,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2778775,2016-11-10T23:45:00+00:00,2016-11-10,15/16,2015,WMQ4,11,1,3437,Argentina,3439,Brazil,away,0,3,regularly_terminated,90,7625,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+2778778,2016-11-15T23:30:00+00:00,2016-11-15,15/16,2015,WMQ4,12,1,3437,Argentina,3816,Colombia,home,3,0,regularly_terminated,90,7625,in squad,False,,,,,,,,,,,,,0
+2698178,2016-11-19T15:00:00+00:00,2016-11-19,16/17,2016,GB1,12,0,281,Manchester City,873,Crystal Palace,away,2,1,regularly_terminated,90,5672,played,False,53,0,,0,,0,0,0,0,0,2,1,1
+2755718,2016-11-23T19:45:00+00:00,2016-11-23,16/17,2016,CL,5,0,281,Manchester City,18,Borussia Mönchengladbach,away,1,1,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2698181,2016-11-26T12:30:00+00:00,2016-11-26,16/17,2016,GB1,13,0,281,Manchester City,1132,Burnley FC,away,2,1,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698138,2016-12-03T12:30:00+00:00,2016-12-03,16/17,2016,GB1,14,0,281,Manchester City,631,Chelsea FC,home,1,3,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2755734,2016-12-06T19:45:00+00:00,2016-12-06,16/17,2016,CL,6,0,281,Manchester City,371,Celtic FC,home,1,1,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2698221,2016-12-10T17:30:00+00:00,2016-12-10,16/17,2016,GB1,15,0,281,Manchester City,1003,Leicester City,away,2,4,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+2698229,2016-12-14T20:00:00+00:00,2016-12-14,16/17,2016,GB1,16,0,281,Manchester City,1010,Watford FC,home,2,0,regularly_terminated,90,5672,played,True,90,1,,0,,0,0,0,0,1,2,0,1
+2698237,2016-12-18T16:00:00+00:00,2016-12-18,16/17,2016,GB1,17,0,281,Manchester City,11,Arsenal FC,home,2,1,regularly_terminated,90,5672,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+2698218,2016-12-26T17:15:00+00:00,2016-12-26,16/17,2016,GB1,18,0,281,Manchester City,3008,Hull City,away,3,0,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698232,2016-12-31T17:30:00+00:00,2016-12-31,16/17,2016,GB1,19,0,281,Manchester City,31,Liverpool FC,away,0,1,regularly_terminated,90,5672,played,True,86,0,,0,,0,0,0,0,0,0,1,1
+2698277,2017-01-02T15:00:00+00:00,2017-01-02,16/17,2016,GB1,20,0,281,Manchester City,1132,Burnley FC,home,2,1,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2808905,2017-01-06T19:55:00+00:00,2017-01-06,16/17,2016,FAC,5,0,281,Manchester City,379,West Ham United,away,5,0,regularly_terminated,90,5672,played,True,90,0,,1,,0,0,0,0,0,5,0,1
+2698302,2017-01-15T13:30:00+00:00,2017-01-15,16/17,2016,GB1,21,0,281,Manchester City,29,Everton FC,away,0,4,regularly_terminated,90,5672,played,True,62,0,,0,,0,0,0,0,0,0,2,1
+2698294,2017-01-21T17:30:00+00:00,2017-01-21,16/17,2016,GB1,22,0,281,Manchester City,148,Tottenham Hotspur,home,2,2,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2816204,2017-01-28T15:00:00+00:00,2017-01-28,16/17,2016,FAC,7,0,281,Manchester City,873,Crystal Palace,away,3,0,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698242,2017-02-01T19:45:00+00:00,2017-02-01,16/17,2016,GB1,23,0,281,Manchester City,379,West Ham United,away,4,0,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698288,2017-02-05T13:30:00+00:00,2017-02-05,16/17,2016,GB1,24,0,281,Manchester City,2288,Swansea City,home,2,1,regularly_terminated,90,5672,played,False,12,0,,0,,0,0,0,0,0,1,1,1
+2698269,2017-02-13T20:00:00+00:00,2017-02-13,16/17,2016,GB1,25,0,281,Manchester City,989,AFC Bournemouth,away,2,0,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2819146,2017-02-18T15:00:00+00:00,2017-02-18,16/17,2016,FAC,9,0,281,Manchester City,1110,Huddersfield Town,away,0,0,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2805637,2017-02-21T19:45:00+00:00,2017-02-21,16/17,2016,CL,7,0,281,Manchester City,162,AS Monaco,home,5,3,regularly_terminated,90,5672,played,False,28,0,,0,,0,0,0,0,1,3,0,1
+2827654,2017-03-01T19:45:00+00:00,2017-03-01,16/17,2016,FAC,10,0,281,Manchester City,1110,Huddersfield Town,home,5,1,regularly_terminated,90,5672,played,True,90,1,,0,,0,0,0,0,0,5,1,1
+2698352,2017-03-05T16:00:00+00:00,2017-03-05,16/17,2016,GB1,27,0,281,Manchester City,289,Sunderland AFC,away,2,0,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2698307,2017-03-08T20:00:00+00:00,2017-03-08,16/17,2016,GB1,28,0,281,Manchester City,512,Stoke City,home,0,0,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2835829,2017-03-11T12:15:00+00:00,2017-03-11,16/17,2016,FAC,11,0,281,Manchester City,641,Middlesbrough FC,away,2,0,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2805645,2017-03-15T19:45:00+00:00,2017-03-15,16/17,2016,CL,8,0,281,Manchester City,162,AS Monaco,away,1,3,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698311,2017-03-19T16:30:00+00:00,2017-03-19,16/17,2016,GB1,29,0,281,Manchester City,31,Liverpool FC,home,1,1,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2698430,2017-04-02T15:00:00+00:00,2017-04-02,16/17,2016,GB1,30,0,281,Manchester City,11,Arsenal FC,away,2,2,regularly_terminated,90,5672,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+2698348,2017-04-05T19:00:00+00:00,2017-04-05,16/17,2016,GB1,31,0,281,Manchester City,631,Chelsea FC,away,1,2,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698354,2017-04-08T14:00:00+00:00,2017-04-08,16/17,2016,GB1,32,0,281,Manchester City,3008,Hull City,home,3,1,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698368,2017-04-15T16:30:00+00:00,2017-04-15,16/17,2016,GB1,33,0,281,Manchester City,180,Southampton FC,away,3,0,regularly_terminated,90,5672,played,False,9,0,,0,,0,0,0,0,0,0,0,1
+2839904,2017-04-23T14:00:00+00:00,2017-04-23,16/17,2016,FAC,12,0,281,Manchester City,11,Arsenal FC,away,1,2,extra_time,120,5672,in squad,False,,,,,,,,,,,,,0
+2698338,2017-04-27T19:00:00+00:00,2017-04-27,16/17,2016,GB1,26,0,281,Manchester City,985,Manchester United,home,0,0,regularly_terminated,90,5672,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2698384,2017-04-30T13:05:00+00:00,2017-04-30,16/17,2016,GB1,35,0,281,Manchester City,641,Middlesbrough FC,away,2,2,regularly_terminated,90,5672,in squad,False,,,,,,,,,,,,,0
+2698363,2017-05-06T11:30:00+00:00,2017-05-06,16/17,2016,GB1,36,0,281,Manchester City,873,Crystal Palace,home,5,0,regularly_terminated,90,5672,played,False,22,0,,1,,0,0,0,0,0,2,0,1
+2698369,2017-05-13T11:30:00+00:00,2017-05-13,16/17,2016,GB1,37,0,281,Manchester City,1003,Leicester City,home,2,1,regularly_terminated,90,5672,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+2698382,2017-05-16T19:00:00+00:00,2017-05-16,16/17,2016,GB1,34,0,281,Manchester City,984,West Bromwich Albion,home,3,1,regularly_terminated,90,5672,played,False,28,0,,0,,0,0,0,0,0,0,1,1
+2698361,2017-05-21T14:00:00+00:00,2017-05-21,16/17,2016,GB1,38,0,281,Manchester City,1010,Watford FC,away,5,0,regularly_terminated,90,5672,not in squad,False,,,,,,,,,,,,,0
+2872120,2017-08-13T15:00:00+00:00,2017-08-13,17/18,2017,GB1,1,0,379,West Ham United,985,Manchester United,away,0,4,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,1,0,4,1
+2872134,2017-08-19T14:00:00+00:00,2017-08-19,17/18,2017,GB1,2,0,379,West Ham United,180,Southampton FC,away,2,3,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,1,2,3,1
+2914333,2017-08-23T18:45:00+00:00,2017-08-23,17/18,2017,CGB,2,0,379,West Ham United,3371,Cheltenham Town,away,2,0,regularly_terminated,90,3598,not in squad,False,,,,,,,,,,,,,0
+2872141,2017-08-26T14:00:00+00:00,2017-08-26,17/18,2017,GB1,3,0,379,West Ham United,762,Newcastle United,away,0,3,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2872154,2017-09-11T19:00:00+00:00,2017-09-11,17/18,2017,GB1,4,0,379,West Ham United,1110,Huddersfield Town,home,2,0,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2872164,2017-09-16T14:00:00+00:00,2017-09-16,17/18,2017,GB1,5,0,379,West Ham United,984,West Bromwich Albion,away,0,0,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+2927238,2017-09-19T18:45:00+00:00,2017-09-19,17/18,2017,CGB,3,0,379,West Ham United,355,Bolton Wanderers,home,3,0,regularly_terminated,90,3598,not in squad,False,,,,,,,,,,,,,0
+2872174,2017-09-23T11:30:00+00:00,2017-09-23,17/18,2017,GB1,6,0,379,West Ham United,148,Tottenham Hotspur,home,2,3,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2872184,2017-09-30T14:00:00+00:00,2017-09-30,17/18,2017,GB1,7,0,379,West Ham United,2288,Swansea City,home,1,0,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2872186,2017-10-14T14:00:00+00:00,2017-10-14,17/18,2017,GB1,8,0,379,West Ham United,1132,Burnley FC,away,1,1,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2872204,2017-10-20T19:00:00+00:00,2017-10-20,17/18,2017,GB1,9,0,379,West Ham United,1237,Brighton & Hove Albion,home,0,3,regularly_terminated,90,3598,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2929866,2017-10-25T19:00:00+00:00,2017-10-25,17/18,2017,CGB,4,0,379,West Ham United,148,Tottenham Hotspur,away,3,2,regularly_terminated,90,3598,not in squad,False,,,,,,,,,,,,,0
+2872209,2017-10-28T14:00:00+00:00,2017-10-28,17/18,2017,GB1,10,0,379,West Ham United,873,Crystal Palace,away,2,2,regularly_terminated,90,3598,played,True,62,0,,0,,0,0,0,0,1,2,1,1
+2872224,2017-11-04T17:30:00+00:00,2017-11-04,17/18,2017,GB1,11,0,379,West Ham United,31,Liverpool FC,home,1,4,regularly_terminated,90,3598,absent,False,,,,,,,,,,,,,0
+2872233,2017-11-19T16:00:00+00:00,2017-11-19,17/18,2017,GB1,12,0,379,West Ham United,1010,Watford FC,away,0,2,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2872244,2017-11-24T20:00:00+00:00,2017-11-24,17/18,2017,GB1,13,0,379,West Ham United,1003,Leicester City,home,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2872252,2017-11-29T20:00:00+00:00,2017-11-29,17/18,2017,GB1,14,0,379,West Ham United,29,Everton FC,away,0,4,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,1,0,4,1
+2872261,2017-12-03T16:00:00+00:00,2017-12-03,17/18,2017,GB1,15,0,379,West Ham United,281,Manchester City,away,1,2,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2872274,2017-12-09T12:30:00+00:00,2017-12-09,17/18,2017,GB1,16,0,379,West Ham United,631,Chelsea FC,home,1,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2872280,2017-12-13T20:00:00+00:00,2017-12-13,17/18,2017,GB1,17,0,379,West Ham United,11,Arsenal FC,home,0,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2872292,2017-12-16T16:00:00+00:00,2017-12-16,17/18,2017,GB1,18,0,379,West Ham United,512,Stoke City,away,3,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2950420,2017-12-19T19:45:00+00:00,2017-12-19,17/18,2017,CGB,5,0,379,West Ham United,11,Arsenal FC,away,0,1,regularly_terminated,90,450,in squad,False,,,,,,,,,,,,,0
+2872303,2017-12-23T15:00:00+00:00,2017-12-23,17/18,2017,GB1,19,0,379,West Ham United,762,Newcastle United,home,2,3,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2872305,2017-12-26T15:00:00+00:00,2017-12-26,17/18,2017,GB1,20,0,379,West Ham United,989,AFC Bournemouth,away,3,3,regularly_terminated,90,450,played,True,79,0,,0,,0,0,0,0,1,1,2,1
+2872334,2018-01-02T19:45:00+00:00,2018-01-02,17/18,2017,GB1,22,0,379,West Ham United,984,West Bromwich Albion,home,2,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2872322,2018-01-04T20:00:00+00:00,2018-01-04,17/18,2017,GB1,21,0,379,West Ham United,148,Tottenham Hotspur,away,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2984218,2018-01-07T14:00:00+00:00,2018-01-07,17/18,2017,FAC,5,0,379,West Ham United,3054,Shrewsbury Town,away,0,0,regularly_terminated,90,450,not in squad,False,,,,,,,,,,,,,0
+2872338,2018-01-13T15:00:00+00:00,2018-01-13,17/18,2017,GB1,23,0,379,West Ham United,1110,Huddersfield Town,away,4,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2988375,2018-01-16T19:45:00+00:00,2018-01-16,17/18,2017,FAC,6,0,379,West Ham United,3054,Shrewsbury Town,home,1,0,extra_time,120,450,played,False,30,0,,0,,0,0,0,0,0,1,0,1
+2872354,2018-01-20T15:00:00+00:00,2018-01-20,17/18,2017,GB1,24,0,379,West Ham United,989,AFC Bournemouth,home,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2990430,2018-01-27T15:00:00+00:00,2018-01-27,17/18,2017,FAC,7,0,379,West Ham United,1071,Wigan Athletic,away,0,2,regularly_terminated,90,450,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+2872357,2018-01-30T19:45:00+00:00,2018-01-30,17/18,2017,GB1,25,0,379,West Ham United,873,Crystal Palace,home,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2872367,2018-02-03T15:00:00+00:00,2018-02-03,17/18,2017,GB1,26,0,379,West Ham United,1237,Brighton & Hove Albion,away,1,3,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2872384,2018-02-10T15:00:00+00:00,2018-02-10,17/18,2017,GB1,27,0,379,West Ham United,1010,Watford FC,home,2,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2872391,2018-02-24T15:00:00+00:00,2018-02-24,17/18,2017,GB1,28,0,379,West Ham United,31,Liverpool FC,away,1,4,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+2872402,2018-03-03T15:00:00+00:00,2018-03-03,17/18,2017,GB1,29,0,379,West Ham United,2288,Swansea City,away,1,4,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+2872414,2018-03-10T15:00:00+00:00,2018-03-10,17/18,2017,GB1,30,0,379,West Ham United,1132,Burnley FC,home,0,3,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2872432,2018-03-31T14:00:00+00:00,2018-03-31,17/18,2017,GB1,32,0,379,West Ham United,180,Southampton FC,home,3,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2872438,2018-04-08T15:30:00+00:00,2018-04-08,17/18,2017,GB1,33,0,379,West Ham United,631,Chelsea FC,away,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2872454,2018-04-16T19:00:00+00:00,2018-04-16,17/18,2017,GB1,34,0,379,West Ham United,512,Stoke City,home,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2872456,2018-04-22T12:30:00+00:00,2018-04-22,17/18,2017,GB1,35,0,379,West Ham United,11,Arsenal FC,away,1,4,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,1,1,4,1
+2872474,2018-04-29T13:15:00+00:00,2018-04-29,17/18,2017,GB1,36,0,379,West Ham United,281,Manchester City,home,1,4,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,1,0,1,4,1
+2872480,2018-05-05T14:00:00+00:00,2018-05-05,17/18,2017,GB1,37,0,379,West Ham United,1003,Leicester City,away,2,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2872424,2018-05-10T18:45:00+00:00,2018-05-10,17/18,2017,GB1,31,0,379,West Ham United,985,Manchester United,home,0,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2872494,2018-05-13T14:00:00+00:00,2018-05-13,17/18,2017,GB1,38,0,379,West Ham United,29,Everton FC,home,3,1,regularly_terminated,90,450,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+3050171,2018-08-12T12:30:00+00:00,2018-08-12,18/19,2018,GB1,1,0,379,West Ham United,31,Liverpool FC,away,0,4,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3050186,2018-08-18T14:00:00+00:00,2018-08-18,18/19,2018,GB1,2,0,379,West Ham United,989,AFC Bournemouth,home,1,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,1,1,2,1
+3050187,2018-08-25T14:00:00+00:00,2018-08-25,18/19,2018,GB1,3,0,379,West Ham United,11,Arsenal FC,away,1,3,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3093814,2018-08-28T18:45:00+00:00,2018-08-28,18/19,2018,CGB,2,0,379,West Ham United,3884,AFC Wimbledon,away,3,1,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3050206,2018-09-01T14:00:00+00:00,2018-09-01,18/19,2018,GB1,4,0,379,West Ham United,543,Wolverhampton Wanderers,home,0,1,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3050209,2018-09-16T15:00:00+00:00,2018-09-16,18/19,2018,GB1,5,0,379,West Ham United,29,Everton FC,away,3,1,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,1,3,1,1
+3050226,2018-09-23T12:30:00+00:00,2018-09-23,18/19,2018,GB1,6,0,379,West Ham United,631,Chelsea FC,home,0,0,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+3098072,2018-09-26T18:45:00+00:00,2018-09-26,18/19,2018,CGB,3,0,379,West Ham United,2436,Macclesfield Town (- 2020),home,8,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050235,2018-09-29T11:30:00+00:00,2018-09-29,18/19,2018,GB1,7,0,379,West Ham United,985,Manchester United,home,3,1,regularly_terminated,90,1558,played,True,90,0,0,1,1,0,0,0,0,0,3,1,1
+3050237,2018-10-05T19:00:00+00:00,2018-10-05,18/19,2018,GB1,8,0,379,West Ham United,1237,Brighton & Hove Albion,away,0,1,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3050255,2018-10-20T14:00:00+00:00,2018-10-20,18/19,2018,GB1,9,0,379,West Ham United,148,Tottenham Hotspur,home,0,1,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3050261,2018-10-27T16:30:00+00:00,2018-10-27,18/19,2018,GB1,10,0,379,West Ham United,1003,Leicester City,away,1,1,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,1,1,1,1
+3112901,2018-10-31T19:45:00+00:00,2018-10-31,18/19,2018,CGB,4,0,379,West Ham United,148,Tottenham Hotspur,home,1,3,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050275,2018-11-03T15:00:00+00:00,2018-11-03,18/19,2018,GB1,11,0,379,West Ham United,1132,Burnley FC,home,4,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,4,2,1
+3050281,2018-11-10T15:00:00+00:00,2018-11-10,18/19,2018,GB1,12,0,379,West Ham United,1110,Huddersfield Town,away,1,1,regularly_terminated,90,1558,played,True,73,0,0,0,0,0,0,0,0,0,0,1,1
+3050295,2018-11-24T15:00:00+00:00,2018-11-24,18/19,2018,GB1,13,0,379,West Ham United,281,Manchester City,home,0,4,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,4,1
+3050305,2018-12-01T15:00:00+00:00,2018-12-01,18/19,2018,GB1,14,0,379,West Ham United,762,Newcastle United,away,3,0,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,1,3,0,1
+3050312,2018-12-04T19:45:00+00:00,2018-12-04,18/19,2018,GB1,15,0,379,West Ham United,603,Cardiff City,home,3,1,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3050326,2018-12-08T15:00:00+00:00,2018-12-08,18/19,2018,GB1,16,0,379,West Ham United,873,Crystal Palace,home,3,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,3,2,1
+3050329,2018-12-15T17:30:00+00:00,2018-12-15,18/19,2018,GB1,17,0,379,West Ham United,931,Fulham FC,away,2,0,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3050345,2018-12-22T15:00:00+00:00,2018-12-22,18/19,2018,GB1,18,0,379,West Ham United,1010,Watford FC,home,0,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3050424,2018-12-27T19:45:00+00:00,2018-12-27,18/19,2018,GB1,19,0,379,West Ham United,180,Southampton FC,away,2,1,regularly_terminated,90,1558,injured,False,,,,,,,,,,,,,0
+3050348,2018-12-30T14:15:00+00:00,2018-12-30,18/19,2018,GB1,20,0,379,West Ham United,1132,Burnley FC,away,0,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050365,2019-01-02T19:45:00+00:00,2019-01-02,18/19,2018,GB1,21,0,379,West Ham United,1237,Brighton & Hove Albion,home,2,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3136603,2019-01-05T12:30:00+00:00,2019-01-05,18/19,2018,FAC,5,0,379,West Ham United,337,Birmingham City,home,2,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050376,2019-01-12T12:30:00+00:00,2019-01-12,18/19,2018,GB1,22,0,379,West Ham United,11,Arsenal FC,home,1,0,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3050378,2019-01-19T15:00:00+00:00,2019-01-19,18/19,2018,GB1,23,0,379,West Ham United,989,AFC Bournemouth,away,0,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3147871,2019-01-26T19:45:00+00:00,2019-01-26,18/19,2018,FAC,7,0,379,West Ham United,3884,AFC Wimbledon,away,2,4,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050391,2019-01-29T19:45:00+00:00,2019-01-29,18/19,2018,GB1,24,0,379,West Ham United,543,Wolverhampton Wanderers,away,0,3,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,3,1
+3050406,2019-02-04T20:00:00+00:00,2019-02-04,18/19,2018,GB1,25,0,379,West Ham United,31,Liverpool FC,home,1,1,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3050408,2019-02-09T15:00:00+00:00,2019-02-09,18/19,2018,GB1,26,0,379,West Ham United,873,Crystal Palace,away,1,1,regularly_terminated,90,1558,played,False,6,0,0,0,0,0,0,0,0,0,0,0,1
+3050436,2019-02-22T19:45:00+00:00,2019-02-22,18/19,2018,GB1,27,0,379,West Ham United,931,Fulham FC,home,3,1,regularly_terminated,90,1558,played,True,45,0,0,0,0,0,0,0,0,0,2,1,1
+3050446,2019-02-27T20:00:00+00:00,2019-02-27,18/19,2018,GB1,28,0,379,West Ham United,281,Manchester City,away,0,1,regularly_terminated,90,1558,played,False,27,0,0,0,0,0,0,0,0,0,0,0,1
+3050455,2019-03-02T17:30:00+00:00,2019-03-02,18/19,2018,GB1,29,0,379,West Ham United,762,Newcastle United,home,2,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050458,2019-03-09T15:00:00+00:00,2019-03-09,18/19,2018,GB1,30,0,379,West Ham United,603,Cardiff City,away,0,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050483,2019-03-16T15:00:00+00:00,2019-03-16,18/19,2018,GB1,31,0,379,West Ham United,1110,Huddersfield Town,home,4,3,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,4,3,1
+3050494,2019-03-30T17:30:00+00:00,2019-03-30,18/19,2018,GB1,32,0,379,West Ham United,29,Everton FC,home,0,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3050496,2019-04-08T19:00:00+00:00,2019-04-08,18/19,2018,GB1,33,0,379,West Ham United,631,Chelsea FC,away,0,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+3050519,2019-04-13T16:30:00+00:00,2019-04-13,18/19,2018,GB1,34,0,379,West Ham United,985,Manchester United,away,1,2,regularly_terminated,90,1558,played,True,76,0,0,0,0,0,0,0,0,0,1,1,1
+3050531,2019-04-20T14:00:00+00:00,2019-04-20,18/19,2018,GB1,35,0,379,West Ham United,1003,Leicester City,home,2,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3050541,2019-04-27T11:30:00+00:00,2019-04-27,18/19,2018,GB1,36,0,379,West Ham United,148,Tottenham Hotspur,away,1,0,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3050559,2019-05-04T14:00:00+00:00,2019-05-04,18/19,2018,GB1,37,0,379,West Ham United,180,Southampton FC,home,3,0,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3050570,2019-05-12T14:00:00+00:00,2019-05-12,18/19,2018,GB1,38,0,379,West Ham United,1010,Watford FC,away,4,1,regularly_terminated,90,1558,played,False,64,0,0,0,0,0,0,0,0,0,3,1,1
+3194818,2019-08-10T11:30:00+00:00,2019-08-10,19/20,2019,GB1,1,0,379,West Ham United,281,Manchester City,home,0,5,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219433,2019-08-17T14:00:00+00:00,2019-08-17,19/20,2019,GB1,2,0,379,West Ham United,1237,Brighton & Hove Albion,away,1,1,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219426,2019-08-24T14:00:00+00:00,2019-08-24,19/20,2019,GB1,3,0,379,West Ham United,1010,Watford FC,away,3,1,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3245170,2019-08-27T18:45:00+00:00,2019-08-27,19/20,2019,CGB,2,0,379,West Ham United,3716,Newport County,away,2,0,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3219420,2019-08-31T14:00:00+00:00,2019-08-31,19/20,2019,GB1,4,0,379,West Ham United,1123,Norwich City,home,2,0,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219079,2019-09-16T19:00:00+00:00,2019-09-16,19/20,2019,GB1,5,0,379,West Ham United,405,Aston Villa,away,0,0,regularly_terminated,90,1558,played,False,21,0,0,0,0,0,0,0,0,0,0,0,1
+3219073,2019-09-22T13:00:00+00:00,2019-09-22,19/20,2019,GB1,6,0,379,West Ham United,985,Manchester United,home,2,0,regularly_terminated,90,1558,played,False,10,0,0,0,0,0,0,0,0,0,1,0,1
+3251874,2019-09-25T18:45:00+00:00,2019-09-25,19/20,2019,CGB,3,0,379,West Ham United,988,Oxford United,away,0,4,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,0,4,1
+3219408,2019-09-28T14:00:00+00:00,2019-09-28,19/20,2019,GB1,7,0,379,West Ham United,989,AFC Bournemouth,away,2,2,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219394,2019-10-05T16:30:00+00:00,2019-10-05,19/20,2019,GB1,8,0,379,West Ham United,873,Crystal Palace,home,1,2,regularly_terminated,90,1558,played,False,6,0,0,0,0,0,0,0,0,0,0,1,1
+3219393,2019-10-19T11:30:00+00:00,2019-10-19,19/20,2019,GB1,9,0,379,West Ham United,29,Everton FC,away,0,2,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219374,2019-10-26T14:00:00+00:00,2019-10-26,19/20,2019,GB1,10,0,379,West Ham United,350,Sheffield United,home,1,1,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3219367,2019-11-02T15:00:00+00:00,2019-11-02,19/20,2019,GB1,11,0,379,West Ham United,762,Newcastle United,home,2,3,regularly_terminated,90,1558,played,True,72,0,0,0,0,0,0,0,0,0,0,3,1
+3219368,2019-11-09T15:00:00+00:00,2019-11-09,19/20,2019,GB1,12,0,379,West Ham United,1132,Burnley FC,away,0,3,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219340,2019-11-23T12:30:00+00:00,2019-11-23,19/20,2019,GB1,13,0,379,West Ham United,148,Tottenham Hotspur,home,2,3,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219347,2019-11-30T15:00:00+00:00,2019-11-30,19/20,2019,GB1,14,0,379,West Ham United,631,Chelsea FC,away,1,0,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219337,2019-12-04T19:30:00+00:00,2019-12-04,19/20,2019,GB1,15,0,379,West Ham United,543,Wolverhampton Wanderers,away,0,2,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219311,2019-12-09T20:00:00+00:00,2019-12-09,19/20,2019,GB1,16,0,379,West Ham United,11,Arsenal FC,home,1,3,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219305,2019-12-14T17:30:00+00:00,2019-12-14,19/20,2019,GB1,17,0,379,West Ham United,180,Southampton FC,away,1,0,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219296,2019-12-26T15:00:00+00:00,2019-12-26,19/20,2019,GB1,19,0,379,West Ham United,873,Crystal Palace,away,1,2,regularly_terminated,90,1558,played,True,90,0,0,0,0,0,0,0,0,1,1,2,1
+3219267,2019-12-28T17:30:00+00:00,2019-12-28,19/20,2019,GB1,20,0,379,West Ham United,1003,Leicester City,home,1,2,regularly_terminated,90,1558,in squad,False,,,0,,0,,,,,,,,0
+3219268,2020-01-01T17:30:00+00:00,2020-01-01,19/20,2019,GB1,21,0,379,West Ham United,989,AFC Bournemouth,home,4,0,regularly_terminated,90,450,in squad,False,,,0,,0,,,,,,,,0
+3300795,2020-01-05T18:16:00+00:00,2020-01-05,19/20,2019,FAC,5,0,379,West Ham United,2814,Gillingham FC,away,2,0,regularly_terminated,90,450,played,False,47,1,1,0,0,0,0,0,0,1,2,0,1
+3219256,2020-01-10T20:00:00+00:00,2020-01-10,19/20,2019,GB1,22,0,379,West Ham United,350,Sheffield United,away,0,1,regularly_terminated,90,450,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3219241,2020-01-18T15:00:00+00:00,2020-01-18,19/20,2019,GB1,23,0,379,West Ham United,29,Everton FC,home,1,1,regularly_terminated,90,450,played,True,90,0,0,0,0,0,0,0,0,1,1,1,1
+3219239,2020-01-22T19:30:00+00:00,2020-01-22,19/20,2019,GB1,24,0,379,West Ham United,1003,Leicester City,away,1,4,regularly_terminated,90,450,played,True,90,0,0,0,0,0,0,0,0,0,1,4,1
+3306912,2020-01-25T15:00:00+00:00,2020-01-25,19/20,2019,FAC,7,0,379,West Ham United,984,West Bromwich Albion,home,0,1,regularly_terminated,90,450,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3219288,2020-01-29T19:45:00+00:00,2020-01-29,19/20,2019,GB1,18,0,379,West Ham United,31,Liverpool FC,home,0,2,regularly_terminated,90,450,in squad,False,,,0,,0,,,,,,,,0
+3219227,2020-02-01T15:00:00+00:00,2020-02-01,19/20,2019,GB1,25,0,379,West Ham United,1237,Brighton & Hove Albion,home,3,3,regularly_terminated,90,450,in squad,False,,,0,,0,,,,,,,,0
+3219229,2020-02-19T19:30:00+00:00,2020-02-19,19/20,2019,GB1,26,0,379,West Ham United,281,Manchester City,away,0,2,regularly_terminated,90,450,played,False,30,0,0,0,0,0,0,0,0,0,0,1,1
+3219192,2020-02-24T20:00:00+00:00,2020-02-24,19/20,2019,GB1,27,0,379,West Ham United,31,Liverpool FC,away,2,3,regularly_terminated,90,450,in squad,False,,,0,,0,,,,,,,,0
+3219122,2020-02-29T15:00:00+00:00,2020-02-29,19/20,2019,GB1,28,0,379,West Ham United,180,Southampton FC,home,3,1,regularly_terminated,90,450,in squad,False,,,0,,0,,,,,,,,0
+3219112,2020-03-07T15:00:00+00:00,2020-03-07,19/20,2019,GB1,29,0,379,West Ham United,11,Arsenal FC,away,0,1,regularly_terminated,90,450,in squad,False,,,0,,0,,,,,,,,0
+3219164,2020-06-20T16:30:00+00:00,2020-06-20,19/20,2019,GB1,30,0,379,West Ham United,543,Wolverhampton Wanderers,home,0,2,regularly_terminated,90,450,not in squad,False,,,,,,,,,,,,,0
+3219159,2020-06-23T19:15:00+00:00,2020-06-23,19/20,2019,GB1,31,0,379,West Ham United,148,Tottenham Hotspur,away,0,2,regularly_terminated,90,450,not in squad,False,,,,,,,,,,,,,0

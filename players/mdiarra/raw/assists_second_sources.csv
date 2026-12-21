@@ -1,0 +1,17 @@
+gameId,date_local,club,comp,opponent,tm_minute,score_before_club_opp,tm_scorer,tm_assist_type,tm_penalty,tm_own_goal,espn_keyevent,espn_commentary,uefa_api,repo_teammate,n_independent_second_sources,flags,note
+2606112,1999-05-30,OFI Crete,GR1,Panathinaikos,43,0-3,Harouna Diarra,Pass,0,0,,,,,0,,"두 번째 출처 못 찾음(형 Harouna Diarra 골, TM 패스 도움)"
+1015184,2000-09-23,Vitesse,NL1,Fortuna Sittard,21,0-0,Matthew Amoah,,0,0,,,,,0,TM assist type blank/without,두 번째 출처 못 찾음(vitesse.org 2000-09에 라인업 없음)
+1014570,2001-09-07,Vitesse,NL1,SC Heerenveen,85,0-1,Remco van der Schaaf,,0,0,,,,,0,TM assist type blank/without,vitesse.org(9월 기사): 85분 Van der Schaaf 동점 헤더는 코너킥 상황에서 골키퍼 Vonk가 놓친 공을 넘어지며 머리로 넣음 — 코너 키커·마지막 패스 언급 없음. Diarra 46분 교체 투입 확인. 도움 근거 못 찾음(골키퍼 실수 뒤 골 — 굴절성 판정 검토)
+1014794,2001-11-24,Vitesse,NL1,Roda JC Kerkrade,71,1-0,Victor Sikora,,0,0,,,,,0,TM assist type blank/without,vitesse.org 라인업: Diarra 46분 투입 확인. 도움 서술 못 찾음
+1002145,2002-11-23,Olympique Lyon,FR1,LOSC Lille,89,0-2,Frédéric Née,Pass,0,0,,,,,0,,두 번째 출처 못 찾음(ESPN 도움 없음)
+27434,2004-10-19,Olympique Lyon,CL,Fenerbahce,66,1-0,Cris,Header,0,0,,,66 ASSIST,,1,,
+24307,2005-04-02,Olympique Lyon,FR1,RC Lens,64,0-0,Juninho Pernambucano,Pass,0,0,,,,,0,,두 번째 출처 못 찾음
+39603,2006-05-13,Olympique Lyon,FR1,Le Mans FC,18,0-1,Fred,,0,0,,,,,0,TM assist type blank/without,"같은 경기 두 도움(18·39분 Fred) — 두 번째 출처 못 찾음, TM 도움 유형 빈칸"
+39603,2006-05-13,Olympique Lyon,FR1,Le Mans FC,39,3-1,Fred,,0,0,,,,,0,TM assist type blank/without,"같은 경기 두 도움(18·39분 Fred) — 두 번째 출처 못 찾음, TM 도움 유형 빈칸"
+64839,2006-09-26,Real Madrid,CL,Dynamo Kyiv,45,2-0,José Antonio Reyes,Cross,0,0,,"46' Goal!  Real Madrid 3, Dinamo Kiev 0. José Antonio Reyes (Real Madrid) left footed shot from the centre of the box to the bottom right corner. Assisted by Mahamadou Diarra with a cross.",45+1 ASSIST,,2,,
+66352,2006-10-17,Real Madrid,CL,FCSB,76,3-1,Ruud van Nistelrooy,Pass,0,0,,"76' Goal!  Steaua Bucharest 1, Real Madrid 4. Ruud van Nistelrooy (Real Madrid) right footed shot from the right side of the box to the centre of the goal. Assisted by Mahamadou Diarra.",76 ASSIST,,2,,
+78830,2007-09-27,Real Madrid,ES1,Real Betis Balompié,84,1-0,Júlio Baptista,,0,0,,,,,0,TM assist type blank/without,ESPN keyEvents 85분 Júlio Baptista 골에 도움자 없음. 두 번째 출처 못 찾음
+79140,2008-05-07,Real Madrid,ES1,FC Barcelona,64,2-0,Gonzalo Higuaín,Pass,0,0,,"63' Goal!  Real Madrid 3, Barcelona 0. Gonzalo Higuaín (Real Madrid) left footed shot from the centre of the box to the bottom right corner. Assisted by Mahamadou Diarra.",,,1,,
+1043463,2011-02-26,AS Monaco,FR1,SM Caen,62,1-0,Chu-young Park,Pass,0,0,,"62' Goal!  Monaco 2, Caen 0. Park Chu-Young (Monaco) right footed shot from outside the box to the top right corner. Assisted by Mahamadou Diarra.",,,1,,
+1131607,2012-03-04,Fulham,GB1,Wolverhampton Wanderers,83,4-0,Clint Dempsey,Pass,0,0,,"83' Goal!  Fulham 5, Wolverhampton Wanderers 0. Clint Dempsey (Fulham) left footed shot from the centre of the box to the top left corner. Assisted by Mahamadou Diarra with a through ball.",,,1,,"en.wiki 본문: 풀럼 데뷔전(교체) ""assisting the fifth goal in a 5–0 win"" — TM 83분 Dempsey 골 도움과 일치"
+1131658,2012-04-07,Fulham,GB1,Bolton Wanderers,29,0-0,Clint Dempsey,,0,0,,,,,0,TM assist type blank/without,TM: 29분 Dempsey 직접 프리킥(Direct free kick) 골에 Diarra 도움 — 직접 프리킥이면 도움 성립 의문(프리킥을 내준 반칙 유도 등). ESPN 도움 없음. 검토 필요
