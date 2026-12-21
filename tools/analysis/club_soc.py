@@ -26,6 +26,17 @@ BY_PLAYER = {
     ('그라피치', '알아흘리'): '샤바브 알아흘리', ('파비오 칸나바로', '알아흘리'): '샤바브 알아흘리',
     ('히카르두 콰레스마', '알아흘리'): '샤바브 알아흘리',
 }
+BIG5 = {'잉글랜드': ('프리미어리그', '챔피언십', '잉글랜드 '), '스페인': ('라리가', '세군다', '스페인 '),
+        '이탈리아': ('세리에A', '세리에B', '이탈리아 '), '독일': ('분데스리가', '2. 분데스리가', '독일 '), '프랑스': ('리그1', '리그2', '프랑스 ')}
+
+
+def country(lg):
+    for k, pre in BIG5.items():
+        if lg in pre[:2] or lg.startswith(pre[2]):
+            return k
+    return '그 외'
+
+
 MIN_N = 5  # 목록(선택 상자)에 올리는 최소 수록 선수 수
 
 
@@ -52,11 +63,17 @@ for p in D:
         acc[(club(p['n'], r['club']), p['n'])]['seasons'].add(r['season'])
 
 n_by = collections.Counter(c for c, _ in acc)
+lgc = collections.defaultdict(collections.Counter)  # 클럽 → 리그 경기 라벨의 나라(5대 리그 나라·그 외) 빈도
+for p in D:
+    for r in p['recs']:
+        if r.get('lg'):
+            lgc[club(p['n'], r['club'])][country(r['lg'])] += 1
+ctry = {c: (lgc[c].most_common(1)[0][0] if lgc[c] else '그 외') for c in n_by}
 skey = lambda s: (int(str(s)[:4]), 1 if '-' in str(s) else 0)
 rows = []
 for (c, pl), a in acc.items():
     ss = sorted(a['seasons'], key=skey)
-    rows.append({'club': c, 'player': pl, 'id': a['id'], 'soc': round(a['soc'], 2), 'goals': a['goals'], 'pk_goals': a['pk'],
+    rows.append({'club': c, 'country': ctry[c], 'player': pl, 'id': a['id'], 'soc': round(a['soc'], 2), 'goals': a['goals'], 'pk_goals': a['pk'],
                  'assists': a['assists'], 'games': a['games'], 'minutes': a['minutes'],
                  'first': ss[0] if ss else '', 'last': ss[-1] if ss else '', 'n_club': n_by[c], 'listed': n_by[c] >= MIN_N})
 rows.sort(key=lambda r: (r['club'], -r['soc']))
