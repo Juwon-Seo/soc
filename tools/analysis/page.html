@@ -44,6 +44,8 @@
   .sa .cdd-sugg .cdd-list { margin-top: 0; max-height: 15em; }
   .sa td .plink { cursor: pointer; text-decoration: underline; text-decoration-color: var(--color-border); text-underline-offset: 3px; }
   .sa td .plink:hover { text-decoration-color: currentColor; }
+  .sa .morebar { margin: 6px 0 0; }
+  .sa .more-btn { min-width: 0; text-align: center; }
   .sa td .rk { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   .sa .tbl-scroll thead th { position: sticky; top: 0; background: var(--color-bg); }
   .sa tr.pick { cursor: pointer; }
@@ -258,6 +260,7 @@
         <tbody data-draw="clubtbl"></tbody>
       </table>
     </div>
+    <p class="morebar"><button type="button" class="cdd-btn more-btn" id="clubmore" hidden></button></p>
   </section>
 
   <section id="club-most">
@@ -981,7 +984,7 @@ const plOf = () => dash.params().cpl || '';
 const CGRP = ['스페인', '잉글랜드', '이탈리아', '독일', '프랑스', '그 외'];
 let CLUBS = null;
 function clubDraw() { ['clubhead', 'clubtbl'].forEach((k) => dash.draw(k)); }
-function clubSet(c) { dash.setParams({ club: c === '레알 마드리드' ? null : c, cpl: null }); const q = document.getElementById('plq'); if (q) q.value = ''; clubDraw(); }
+function clubSet(c) { dash.setParams({ club: c === '레알 마드리드' ? null : c, cpl: null, call: null }); const q = document.getElementById('plq'); if (q) q.value = ''; clubDraw(); }
 function plSet(p) { dash.setParams({ cpl: p || null }); const q = document.getElementById('plq'); if (q && p) q.value = p; clubDraw(); }
 function clubPop(open) {
   const pop = document.getElementById('clubpop'), btn = document.getElementById('clubbtn'), q = document.getElementById('clubq'); if (!pop) return;
@@ -1047,7 +1050,10 @@ const seasonTxt = (a, b) => (a === b ? a : `${a} ~ ${b}`);
 dash.draw('clubtbl', (tb) => {
   clubInit(); const r = SA.ok('clubsoc'); tb.replaceChildren(); if (!r) return; const p = plOf(), c = clubOf();
   const rows = p ? r.data.filter((d) => d.player === p) : r.data.filter((d) => d.club === c);
-  rows.sort((a, b) => b.soc - a.soc).forEach((d, i) => { const tr = document.createElement('tr'); tr.dataset.key = p ? d.club : d.player; if (!p && d.id === 'son') tr.className = 'son';
+  rows.sort((a, b) => b.soc - a.soc); const all = p || dash.params().call === '1', mb = document.getElementById('clubmore');
+  if (mb) { mb.hidden = p || rows.length <= 10; mb.textContent = all ? '위 10명만 보기' : `${rows.length}명 모두 보기`;
+    if (!mb.dataset.on) { mb.dataset.on = 1; mb.addEventListener('click', () => { const on = dash.params().call === '1'; dash.setParams({ call: on ? null : '1' }); dash.draw('clubtbl'); if (on) document.getElementById('clubs')?.scrollIntoView({ block: 'start' }); }); } }
+  rows.slice(0, all ? rows.length : 10).forEach((d, i) => { const tr = document.createElement('tr'); tr.dataset.key = p ? d.club : d.player; if (!p && d.id === 'son') tr.className = 'son';
     const cells = [i + 1, null, SA.num(d.soc, 1), d.games, d.pk_goals ? `${d.goals} (${d.pk_goals})` : d.goals, d.assists, d3.format(',')(d.minutes), seasonTxt(d.first, d.last)];
     cells.forEach((t, j) => { const td = document.createElement('td');
       if (j === 1) { if (p) { td.append(`${d.club} ${d.rank}위`); const sp = document.createElement('span'); sp.className = 'rk'; sp.textContent = ` /${d.n_club}명`; td.append(sp); } else { const a = document.createElement('span'); a.className = 'plink'; a.textContent = d.player; a.tabIndex = 0; a.setAttribute('role', 'button'); a.title = `${d.player} 선수의 클럽별 순위 보기`; const go = () => { plSet(d.player); document.getElementById('clubs')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; a.addEventListener('click', go); a.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); }); td.append(a); } }
