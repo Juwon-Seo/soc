@@ -40,6 +40,10 @@
   .sa .cdd-o span:last-child { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
   .sa .cdd-o:hover, .sa .cdd-o:focus, .sa .cdd-o.on { background: var(--color-panel); outline: none; }
   .sa .cdd-none { color: var(--color-fg-muted); padding: 6px; }
+  .sa .cdd-sugg { width: min(16em, calc(100vw - 32px)); padding: 4px; }
+  .sa .cdd-sugg .cdd-list { margin-top: 0; max-height: 15em; }
+  .sa td .plink { cursor: pointer; text-decoration: underline; text-decoration-color: var(--color-border); text-underline-offset: 3px; }
+  .sa td .plink:hover { text-decoration-color: currentColor; }
   .sa td .rk { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   .sa .tbl-scroll thead th { position: sticky; top: 0; background: var(--color-bg); }
   .sa tr.pick { cursor: pointer; }
@@ -231,7 +235,7 @@
 
   <section id="clubs">
     <h2><span class="ht"><span class="nw">클럽별 누적 SOC 순위:</span> <span class="hs">한 클럽에서 쌓은 SOC만 더하면</span></span></h2>
-    <p class="muted">선수가 그 클럽 소속일 때 기록한 골·도움의 SOC만 더한 값입니다(임대 시절 포함, 여러 번 뛰었으면 모두 합침). 수록 선수 505명 안에서의 순위라, 그 클럽의 역대 순위가 아니라 계산기에 있는 선수끼리의 순위입니다. 클럽 버튼을 누르면 수록 선수가 5명 이상인 클럽이 스페인·잉글랜드·이탈리아·독일·프랑스·그 외(주로 뛴 리그의 나라 기준)로 묶여 수록 선수가 많은 순으로 나오고, 맨 위 검색창에서는 모든 클럽을 찾을 수 있습니다. 선수 이름을 찾으면 그 선수가 뛴 클럽들과 각 클럽에서의 순위가 나옵니다. 같은 클럽의 다른 표기(레알·레알 마드리드 등)는 하나로 묶었습니다.</p>
+    <p class="muted">선수가 그 클럽 소속일 때 기록한 골·도움의 SOC만 더한 값입니다(임대 시절 포함, 여러 번 뛰었으면 모두 합침). 수록 선수 505명 안에서의 순위라, 그 클럽의 역대 순위가 아니라 계산기에 있는 선수끼리의 순위입니다. 클럽 버튼을 누르면 수록 선수가 5명 이상인 클럽이 스페인·잉글랜드·이탈리아·독일·프랑스·그 외(주로 뛴 리그의 나라 기준)로 묶여 수록 선수가 많은 순으로 나오고, 맨 위 검색창에서는 모든 클럽을 찾을 수 있습니다. 선수 이름을 찾거나 표의 선수 이름을 누르면 그 선수가 뛴 클럽들과 각 클럽에서의 순위가 나옵니다. 같은 클럽의 다른 표기(레알·레알 마드리드 등)는 하나로 묶었습니다.</p>
     <div class="clubpick">
       <span class="muted">클럽</span>
       <div class="cdd">
@@ -242,8 +246,10 @@
         </div>
       </div>
       <label class="muted" for="plq">선수 찾기</label>
-      <input id="plq" type="search" list="pllist" placeholder="선수 이름" aria-label="선수 이름으로 찾기" autocomplete="off">
-      <datalist id="pllist"></datalist>
+      <div class="cdd">
+        <input id="plq" type="search" placeholder="선수 이름" aria-label="선수 이름으로 찾기" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="plbox">
+        <div class="cdd-pop cdd-sugg" id="plpop" hidden><div class="cdd-list" id="plbox" role="listbox" aria-label="선수 후보"></div></div>
+      </div>
     </div>
     <p data-read lang="ko" data-draw="clubhead"></p>
     <div class="tbl-wrap tbl-scroll">
@@ -976,7 +982,7 @@ const CGRP = ['스페인', '잉글랜드', '이탈리아', '독일', '프랑스'
 let CLUBS = null;
 function clubDraw() { ['clubhead', 'clubtbl'].forEach((k) => dash.draw(k)); }
 function clubSet(c) { dash.setParams({ club: c === '레알 마드리드' ? null : c, cpl: null }); const q = document.getElementById('plq'); if (q) q.value = ''; clubDraw(); }
-function plSet(p) { dash.setParams({ cpl: p || null }); clubDraw(); }
+function plSet(p) { dash.setParams({ cpl: p || null }); const q = document.getElementById('plq'); if (q && p) q.value = p; clubDraw(); }
 function clubPop(open) {
   const pop = document.getElementById('clubpop'), btn = document.getElementById('clubbtn'), q = document.getElementById('clubq'); if (!pop) return;
   pop.hidden = !open; btn.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -997,7 +1003,7 @@ function clubList(qv) {
 function clubInit() {
   const r = SA.ok('clubsoc'); if (!r || !r.data) return;
   if (!CLUBS) CLUBS = d3.rollups(r.data, (v) => ({ n: v[0].n_club, g: v[0].country || '그 외' }), (d) => d.club).map(([c, o]) => ({ c, ...o })).sort((a, b) => b.n - a.n || d3.ascending(a.c, b.c));
-  const btn = document.getElementById('clubbtn'), q = document.getElementById('clubq'), pq = document.getElementById('plq'), dl = document.getElementById('pllist');
+  const btn = document.getElementById('clubbtn'), q = document.getElementById('clubq'), pq = document.getElementById('plq');
   if (btn && !btn.dataset.on) { btn.dataset.on = 1;
     btn.addEventListener('click', () => clubPop(document.getElementById('clubpop').hidden));
     q.addEventListener('input', () => clubList(q.value));
@@ -1005,10 +1011,21 @@ function clubInit() {
     document.getElementById('clubbox').addEventListener('keydown', (e) => { if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; e.preventDefault(); const o = [...document.querySelectorAll('#clubbox .cdd-o')], i = o.indexOf(document.activeElement); const n = o[i + (e.key === 'ArrowDown' ? 1 : -1)]; if (n) n.focus(); else if (e.key === 'ArrowUp') q.focus(); });
     document.addEventListener('pointerdown', (e) => { const pop = document.getElementById('clubpop'); if (pop && !pop.hidden && !e.target.closest('.cdd')) clubPop(false); });
     document.addEventListener('keydown', (e) => { const pop = document.getElementById('clubpop'); if (e.key === 'Escape' && pop && !pop.hidden) { clubPop(false); btn.focus(); } }); }
-  if (dl && !dl.options.length) [...new Set(r.data.map((d) => d.player))].sort(d3.ascending).forEach((p) => { const o = document.createElement('option'); o.value = p; dl.append(o); });
-  if (pq && !pq.dataset.on) { pq.dataset.on = 1; const names = new Set(r.data.map((d) => d.player));
-    const go = () => { const v = pq.value.trim(); if (!v) { if (plOf()) plSet(null); } else if (names.has(v) && v !== plOf()) plSet(v); };
-    pq.addEventListener('change', go); pq.addEventListener('input', go); }
+  if (pq && !pq.dataset.on) { pq.dataset.on = 1; const names = [...new Set(r.data.map((d) => d.player))].sort(d3.ascending), set = new Set(names);
+    const pop = document.getElementById('plpop'), box = document.getElementById('plbox');
+    const hide = () => { pop.hidden = true; pq.setAttribute('aria-expanded', 'false'); };
+    const pick = (n) => { hide(); pq.value = n; if (n !== plOf()) plSet(n); };
+    const show = () => { const v = pq.value.trim().toLowerCase(); box.replaceChildren(); if (!v || set.has(pq.value.trim())) { hide(); return; }
+      const m = names.filter((n) => n.toLowerCase().startsWith(v)).concat(names.filter((n) => !n.toLowerCase().startsWith(v) && n.toLowerCase().includes(v))).slice(0, 8);
+      if (!m.length) { const d = document.createElement('div'); d.className = 'cdd-none'; d.textContent = '맞는 선수가 없습니다.'; box.append(d); }
+      m.forEach((n) => { const d = document.createElement('div'); d.className = 'cdd-o'; d.setAttribute('role', 'option'); d.tabIndex = 0; d.textContent = n;
+        d.addEventListener('click', () => pick(n)); d.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); pick(n); } }); box.append(d); });
+      pop.hidden = false; pq.setAttribute('aria-expanded', 'true'); pop.style.left = '0px'; const rc = pop.getBoundingClientRect(), vw = document.documentElement.clientWidth; if (rc.right > vw - 8) pop.style.left = Math.round(vw - 8 - rc.right) + 'px'; };
+    pq.addEventListener('input', () => { const v = pq.value.trim(); if (!v) { hide(); if (plOf()) plSet(null); return; } if (set.has(v)) { hide(); if (v !== plOf()) plSet(v); return; } show(); });
+    pq.addEventListener('focus', show);
+    pq.addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { e.preventDefault(); box.querySelector('.cdd-o')?.focus(); } else if (e.key === 'Enter') { const f = box.querySelector('.cdd-o'); if (f && !pop.hidden) { e.preventDefault(); f.click(); } } else if (e.key === 'Escape') hide(); });
+    box.addEventListener('keydown', (e) => { if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' && e.key !== 'Escape') return; e.preventDefault(); if (e.key === 'Escape') { hide(); pq.focus(); return; } const o = [...box.querySelectorAll('.cdd-o')], i = o.indexOf(document.activeElement); const n = o[i + (e.key === 'ArrowDown' ? 1 : -1)]; if (n) n.focus(); else if (e.key === 'ArrowUp') pq.focus(); });
+    document.addEventListener('pointerdown', (e) => { if (!pop.hidden && !e.target.closest('#plpop') && e.target !== pq) hide(); }); }
   if (pq && plOf() && pq.value !== plOf() && document.activeElement !== pq) pq.value = plOf();
   if (btn) { const c = CLUBS.find((x) => x.c === clubOf()); btn.textContent = plOf() ? '선수 보기 중 — 클럽 고르기 ▾' : `${clubOf()}${c ? ` (${c.n}명)` : ''} ▾`; }
   const t0 = document.getElementById('clubth0'), t1 = document.getElementById('clubth1'); if (t0) t0.textContent = plOf() ? '#' : '순위'; if (t1) t1.textContent = plOf() ? '클럽 (클럽 안 순위)' : '선수';
@@ -1033,7 +1050,7 @@ dash.draw('clubtbl', (tb) => {
   rows.sort((a, b) => b.soc - a.soc).forEach((d, i) => { const tr = document.createElement('tr'); tr.dataset.key = p ? d.club : d.player; if (!p && d.id === 'son') tr.className = 'son';
     const cells = [i + 1, null, SA.num(d.soc, 1), d.games, d.pk_goals ? `${d.goals} (${d.pk_goals})` : d.goals, d.assists, d3.format(',')(d.minutes), seasonTxt(d.first, d.last)];
     cells.forEach((t, j) => { const td = document.createElement('td');
-      if (j === 1) { if (p) { td.append(`${d.club} ${d.rank}위`); const sp = document.createElement('span'); sp.className = 'rk'; sp.textContent = ` /${d.n_club}명`; td.append(sp); } else td.textContent = d.player; }
+      if (j === 1) { if (p) { td.append(`${d.club} ${d.rank}위`); const sp = document.createElement('span'); sp.className = 'rk'; sp.textContent = ` /${d.n_club}명`; td.append(sp); } else { const a = document.createElement('span'); a.className = 'plink'; a.textContent = d.player; a.tabIndex = 0; a.setAttribute('role', 'button'); a.title = `${d.player} 선수의 클럽별 순위 보기`; const go = () => { plSet(d.player); document.getElementById('clubs')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; a.addEventListener('click', go); a.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); }); td.append(a); } }
       else td.textContent = t;
       if (j === 2) td.style.fontWeight = '600'; tr.append(td); });
     if (p) { tr.classList.add('pick'); tr.tabIndex = 0; const go = () => clubSet(d.club); tr.addEventListener('click', go); tr.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); }); }
