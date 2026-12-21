@@ -192,10 +192,10 @@ def tm_min(e):
     if e.get("addedTime") and e["addedTime"] not in ("", "0") and "+" not in m: m = f"{m}+{e['addedTime']}"
     return m
 
-# 골 시각은 TM 기준. 고친 것 1개(다른 출처 셋이 같은 값):
+# 골 시각은 TM 기준. 고친 것 2개(다른 출처 셋 이상이 같은 값):
 EV_MIN_FIX = {
-    ("2492404", "90", ME): "90+2",   # 2014.11.27 유로파 조별 셀틱전 결승골: UEFA 경기 기록·ESPN·영어 위키백과 경기 상자 90+2(TM·soccerbase 90)
-    ("2872071", "58", ME): "59",     # 2018.4.21 호펜하임 원정 골: soccerbase·ESPN 59분(TM 58)
+    ("2492404", "90", ME): "90+2",   # 2014.11.27 유로파 조별 셀틱 원정 셋째 골: UEFA 경기 기록·ESPN·영어 위키백과 경기 상자 90+2, Sports Mole 92, The Scotsman(Celtic Wiki 인용) '추가시간 2분째'(TM·soccerbase 90)
+    ("2872071", "58", ME): "59",     # 2018.4.21 호펜하임전(라이프치히 홈) 골: soccerbase·ESPN·영어 위키백과 호펜하임 2017-18 시즌 경기 상자 59분(TM·Eurosport·Footballia 58). 우트 59분 골보다 먼저(1-3)
 }
 PK_FIX = {}
 GOAL_EXCL = {}

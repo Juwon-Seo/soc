@@ -177,15 +177,17 @@ def tm_min(e):
 EV_MIN_FIX = {
     ("1168797", "103", ME): "102",   # 2011.12.8 코파 이탈리아 볼로냐전 연장 결승골: ESPN·영어 위키백과 102분(TM 103)
     ("1137408", "53", ME): "52",     # 2012.4.22 로마전 골: ESPN·영어 위키백과 52분(TM 53)
+    ("1137126", "90+2", ME): "90+3", # 2011.10.2 밀란전 둘째 골: ESPN·영어 위키백과·유벤투스 공식 기사·l'Unità 2011.10.3 경기 기록('nel st 42' e 48' Marchisio') 90+3 대 TM·Sky Sports·Sky Italia 90+2 → 4 대 3
 }
 PK_FIX = {}
 GOAL_EXCL = {}
 A_CHECK = {}   # 개별 판정(judgments.md): key "현지 날짜|분" -> (넣음 여부, 근거)
 exec(open(os.path.join(HERE, "acheck_marchisio.py"), encoding="utf-8").read())
 # TM에 마르키시오 도움 행이 없는 도움(출처 2곳 이상 + 경기 기사): (gameId, TM 골 시각) -> 근거
-ADD_A = {
-    ("84049", "64"): "세리에A 엠폴리 4-0 칼리아리 64분 포치 헤더 골(TM 도움 부셰 Cross — TM은 10분 골도 부셰 크로스): ESPN 해설 'Assisted by Claudio Marchisio with a cross'·ESPN 선수 통계 도움 1, Sport Senators 경기 회고 기사 '64분 마르키시오가 왼쪽을 아무 방해 없이 내려가 크로스, 포치가 헤더로 오른쪽 구석'",
-}
+ADD_A = {}
+# 2007.12.9 엠폴리 4-1 칼리아리 64분 포치 헤더 골은 넣지 않음(도움자 출처 2 대 2: ESPN 해설 'Assisted by Claudio Marchisio with a cross'·Sport Senators 회고 기사(2025.1.9)
+# 'al 64' Marchisio scende indisturbato sulla sinistra, crossa per Pozzi' 대 TM 도움 부셰 'Cross'·Goal.com 이탈리아판 포치 회고 기사 'al 64' ... colpo di testa su cross dalla sinistra del solito Buscè'
+# → 같은 수면 TM 기준(골 시각 동률 선례)).
 SEC = {}
 for r in rd("assists_second_sources.csv"): SEC[(r["gameId"], r["tm_minute"])] = r
 A_STATUS = []
