@@ -50,7 +50,7 @@
   .sa > section:not(#summary) { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-xl); }
   .sa > section:not(#summary) > h2 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.25; display: flex; align-items: baseline; gap: 12px; }
   .sa > section:not(#summary) > h2::before { counter-increment: chap; content: counter(chap); flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 1.7em; height: 1.7em; border-radius: 999px; background: var(--color-fg); color: var(--color-panel); font-family: var(--font-anthropic-sans); font-size: .55em; font-weight: var(--cds-font-weight-medium); transform: translateY(-.15em); }
-  .sa .two > section > h2, .sa section section > h2 { border-left: 3px solid var(--color-fg); padding-left: 10px; line-height: 1.3; }
+  .sa .peers-wrap > section > h2, .sa .two > section > h2, .sa section section > h2 { border-left: 3px solid var(--color-fg); padding-left: 10px; line-height: 1.3; }
   .sa .toc { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
   .sa .toc-h { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
   .sa .toc ol { list-style: none; margin: 0; padding: 0; }
@@ -206,6 +206,7 @@
     </section>
   </div>
 
+  <div class="peers-wrap">
   <section id="peers">
     <h2><span class="ht">프리미어리그 동시대 공격수와 비교</span></h2>
     <div class="tbl-wrap">
@@ -215,6 +216,7 @@
       </table>
     </div>
   </section>
+  </div>
 
   <section id="clubs">
     <h2><span class="ht"><span class="nw">클럽별 누적 SOC 순위:</span> <span class="hs">한 클럽에서 쌓은 SOC만 더하면</span></span></h2>
