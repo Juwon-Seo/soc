@@ -43,12 +43,24 @@
 - 8월 1일 기준, 2020년 8월 유로파 경기는 2019-20(공통 규칙). 사우샘프턴 ~2014-07-01, 맨유 이후. 손 예외 없음.
 
 ## 7. 우승·수상
-- TM 업적 페이지(transfermarkt.com HTML erfolge, 2026-12-22 확인): Europa League winner 16/17, English FA Cup winner 2024, English League Cup winner 2023·2017, English Super Cup winner 16/17 → hon t 그대로.
-- en.wiki는 FA컵 2023-24(결승 명단 밖, 편집 주석으로 일부러 뺌)·리그컵 2016-17을 우승 목록에 넣지 않음 → 사용자 확인 항목.
-- 개인(en.wiki): PFA 올해의 팀 2013-14·2020-21, 매트 버스비 경 올해의 선수 2018-19, 선수단 선정 올해의 선수 2018-19·2020-21.
+- (보완 조사) 판정 단계에서 transfermarkt.com HTML 업적 페이지를 연 것은 규칙 위반이라 그 목록은 쓰지 않음. TM JSON API에는 업적 엔드포인트가 없음(raw/README, nkeita 때 404) → 위키백과 7개 언어 선수 문서(action=raw, 2026-12-22) + 경기 기록(tm_games.csv 대회 출전)으로 다시 만듦.
+  - 유로파 2016-17: en·de·fr·it·es·nl·pt 모두. 결승 결장, 대회 4경기 출전 → 넣음.
+  - 리그컵 2022-23: 7개 모두, 결승 선발 → 넣음. 커뮤니티 실드 2016: 7개 모두(선발 69분) → 넣음.
+  - 리그컵 2016-17: de·fr·it·es·nl·pt 넣음, en만 뺌. 대회 2경기 출전(2016-10-26 맨시티 90분, 2016-11-30 웨스트햄 45분), 결승 명단 밖.
+  - FA컵 2023-24: de·fr·it·pt 넣음, en(편집 주석 "not in the matchday squad … do not add without a source that he received a medal")·es·nl 뺌. 대회 1경기 출전(2024-01-28 뉴포트 82분), 결승 명단 밖.
+  - FA컵 2015-16: de("ohne Einsatz")·it만 넣음, 대회 출전 0(부상) → 뺌.
+  - 선례: hon.js는 그 시즌 대회에 나왔으면 결승에 없어도 우승을 넣음(살라 LC 2015 첼시 — 결승 전 1월 이적, 슈바인슈타이거 LC 2017 맨유, 이전 문서 11절 '우승 횟수는 그 시즌 소속이면 출전이 적어도 넣은 대로 셈'). 같은 시즌 맨유 리그컵 2017은 카릭·마타·데파이 등 9명, FA컵 2024는 카세미루·에릭센 등에 이미 있음. → 리그컵 2016-17·FA컵 2023-24 넣음(대회 출전 + 위키백과 다수 언어), FA컵 2015-16 뺌(대회 출전 없음).
+  - 결과적으로 hon t는 이전과 같음(UEL 16/17, DC 2024, LC 2023·2017, SC 16/17); 근거만 TM HTML → 위키백과·경기 기록으로 바뀜.
+- 개인(en.wiki, 근거 BBC·manutd.com 인용): PFA 올해의 팀 2013-14·2020-21, 매트 버스비 경 올해의 선수 2018-19, 선수단 선정 올해의 선수 2018-19·2020-21. it.wiki의 FIFPro World XI 2021은 다른 언어판에 없고 표 항목도 없어 뺌.
 
 ## 8. 사용자 확인 항목
 - 첼시 2013-01-16 펀천 골 도움(TM은 라미레스) — 넣음. 빼면 도움 32.
 - 팰리스 2023-02-04 래시퍼드 골 도움(TM 없음) — 넣음. 빼면 도움 32(둘 다 빼면 31).
 - 더비 2020-03-05 이갈로 골 도움(ESPN 없음, 기사 2곳) — 넣음.
-- hon: FA컵 2024·리그컵 2017(TM 우승 표기, 결승 명단 밖) — TM 규칙대로 넣음.
+- hon: FA컵 2024·리그컵 2017(결승 명단 밖, 대회 출전 있음) — 위키백과 다수 언어 + hon.js 선례대로 넣음(영어 위키백과는 둘 다 뺌).
+
+## 9. 보완 조사 (2026-12-22, 추가 출처)
+- 2013-01-16 첼시 펀천 75분: Irish Times 경기 보고 "Saints conjure comeback at the Bridge"(https://www.irishtimes.com/sport/soccer/saints-conjure-comeback-at-the-bridge-1.1081020) "Luke Shaw charged 50 yards down the left and pulled the cross back for Puncheon, who teed the ball up with his first touch and powered a volley past Cech with his second"; Fox Sports "Saints battle to Chelsea draw"(https://foxsports.com/stories/soccer/saints-battle-to-chelsea-draw) 같은 문안(통신 기사로 보여 1곳으로 셈). 반대: AP(SI 게재 https://www.si.com/soccer/2013/01/16/chelsea-southampton-2-2-draw) "Shaw … rampaged down the left flank … Ramirez clipped the ball across to Puncheon". the42.ie·Sports Mole 결과 기사는 도움 장면 없음. BBC·Guardian·Telegraph·Daily Echo·saintsfc는 검색에 안 나옴, Sky Sports 보고서 404. → 쇼 크로스가 곧장 펀천: Irish Times 'Chelsea caught late by sucker Puncheon' 'Ramirez could not make contact', Irish Times/Fox 통신 문안, Sports Mole 문자 중계, ESPN 기록 = 독립 3곳 이상; AP 1곳만 라미레스 → **유지**(설명에 AP 차이 적음).
+- 2023-02-04 팰리스 래시퍼드 62분: Sky Sports 경기 보고(https://www.skysports.com/football/news/11661/12801989/man-utd-2-1-crystal-palace-casemiro-red-card-almost-costly-but-hosts-hang-on-for-victory) "a ball through to Luke Shaw was squared for Rashford to side-foot home"(FPL 통계 도움 쇼) → **유지**, 근거 4곳. manutd.com 403.
+- 2020-03-05 더비 이갈로 41분(맨유 두 번째 골): TNT Sports 문자 중계(https://www.tntsports.co.uk/football/the-emirates-fa-cup/2019-2020/derby-county-v-manchester-united-live-fa-cup-updates_sto7690779/story.shtml) "Now Shaw has an assist! He cuts in from the left and finds Ighalo neat the penalty spot" → **유지**, 근거 TM + 기사 3곳. NBC Sports는 도움자 안 적음.
+- 합계 바뀜 없음: 403경기 6골 33도움.

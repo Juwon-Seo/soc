@@ -39,8 +39,9 @@ for _k in EVS: EVS[_k].sort(key=lambda e: (int(e["minute"] or 0), sum(map(int, e
 # 날짜: TM date_local(경기장 나라 시간대). 다른 출처와 실제 날짜 차이 없음(raw/date_source_diffs.csv: 킥오프 시각 2, soccerbase 영국 날짜 2 — 2017.2.1 체세나는 TM·ESPN 2월 1일).
 DATE_FIX = {
 }
-# 출전 분: TM 그대로(교체·퇴장 계산 차이 0, raw/tm_minutes_check.csv). 출처 간 차이(judgments.md 5절): 2014.12.6 샬케 TM 88분 아웃 대
-# ESPN·DFB·soccerbase 풀타임, 2022.10.11 샤흐타르 원정 TM 90+7 아웃(97분) 대 UEFA·ESPN·soccerbase 교체 없음, 2013.8.8 보테프 TM 64분 투입 대 ESPN 62분 — 규칙대로 TM 값.
+# 출전 분: TM 그대로(교체·퇴장 계산 차이 0, raw/tm_minutes_check.csv). 출처 간 차이(judgments.md 5절): 2014.12.6 샬케(홈 0-4) TM 88분 아웃(들어온 선수 없음) —
+# 슈투트가르트 구단 경기 보고(vfb.de 325648 'Clear defeat': 종료 직전 부상으로 나가 10명으로 끝냄)·ESPN 문자 중계(87분 뤼디거 부상으로 경기 지연, 88분 재개)가 TM과 같아
+# 88분 유지(ESPN 명단·DFB·soccerbase 풀타임 표기는 부상 퇴장을 놓친 것), 2022.10.11 샤흐타르 원정 TM 90+7 아웃(97분) 대 UEFA·ESPN·soccerbase 교체 없음, 2013.8.8 보테프 TM 64분 투입 대 ESPN 62분 — 규칙대로 TM 값.
 MIN_FIX = {}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 OPP_RENAME = {}

@@ -9,7 +9,7 @@
 범위: TM performance-game 1군 클럽 공식 경기 261경기 전부(바이에른 뮌헨·맨체스터 유나이티드·맨체스터 시티). TM에 없는 경기 없음.
 바이에른 II(레기오날리가 쥐트 26경기 6골)는 2군이라 제외(저장소 선례).
 골은 TM 경기 기록 + DFB 데이터센터·soccerbase·ESPN·UEFA·mufcinfo·en.wiki 경기 상자(raw/goals_check.csv).
-도움은 모두 2014.8 전: TM(선례) + 가능한 두 번째 출처(UEFA·ESPN 해설), 제외 유형(PK 유도)은 뺌(acheck_hargreaves.py).
+도움은 모두 2014.8 전: TM(선례) + 가능한 두 번째 출처(UEFA·ESPN 해설·경기 기사), 제외 유형(PK 유도)과 기사가 혼자 만든 골로 적은 것은 뺌(acheck_hargreaves.py).
 """
 import csv, json, os, re, sys, unicodedata, collections, glob, subprocess, io, contextlib, functools
 
@@ -38,9 +38,10 @@ for _k in EVS: EVS[_k].sort(key=lambda e: (int(e["minute"] or 0), sum(map(int, e
 # ---------------------------------------------------------------- 날짜·출전 분
 # 날짜: TM date_local(경기장 나라 시간대). 현지 날짜로 고친 6경기(raw/date_source_diffs.csv + 경기 기사):
 DATE_FIX = {"1169665": "2001-11-27"}   # 2001 인터콘티넨털컵 보카(도쿄, 19:20 JST): TM 2001-11-28(UTC 시각 저장 오류) → en.wiki·UEFA·soccerbase·elb.js·piz.js 2001-11-27
-# 출전 분: TM 그대로(교체·퇴장 계산 차이 0, raw/tm_minutes_check.csv). 다른 출처와 다른 교체 분(1860·보훔·아약스·맨유 1분)은 TM대로(judgments.md).
+# 출전 분: TM 그대로(교체·퇴장 계산 차이 0, raw/tm_minutes_check.csv). 다른 출처와 다른 교체 분(1860·아약스·맨유 1분)은 TM대로(judgments.md).
+# 2002.10.5 보훔(19134): 투입 TM 71분 → 68분(DFB 데이터센터·ESPN·soccerbase 세 독립 출처 68, 보완 조사: 출전 분은 더 많은 독립 출처 쪽) → 22분
 # 리그컵(DFL-Ligapokal)은 연장 없이 바로 승부차기(de.wiki 대회 규정) → TM 120을 90으로(같은 경기 다른 바이에른 선수 자료는 120으로 둠, 보고)
-MIN_FIX = {"956028": 90, "55129": 90}
+MIN_FIX = {"956028": 90, "55129": 90, "19134": 22}
 def ldate(g): return DATE_FIX.get(g["gameId"], g["date_local"])
 OPP_RENAME = {}   # 상대 Elo 통합표에 이미 있는 표기로 맞춤
 def opp(g):

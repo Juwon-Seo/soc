@@ -177,8 +177,8 @@ A_CHECK = {}   # 개별 판정(judgments.md): key "현지 날짜|분" -> (넣음
 exec(open(os.path.join(HERE, "acheck_lukeshaw.py"), encoding="utf-8").read())
 # TM에 쇼 도움 행이 없는 도움(출처 2곳 이상 + 경기 기사): (gameId, TM 골 시각) -> 근거
 ADD_A = {
-    ("2258926", "75"): "2013.1.16 첼시 원정 75분 펀천 동점골(TM은 가스톤 라미레스 패스 도움): ESPN 경기 기록 도움자 쇼, Irish Times 경기 기사 'Shaw crossed, … Ramirez, could not make contact but Puncheon did so', Sports Mole 문자 중계 '쇼의 크로스가 라미레스 뒤로 지나 펀천에게' — 라미레스는 공에 닿지 않음",
-    ("3838776", "62"): "2023.2.4 크리스털 팰리스전 62분 래시퍼드 골(TM 도움 없음): ESPN 선수 통계 도움 1, 크리스털 팰리스 공식 문자 중계 'Shaw … drills into the six-yard box for Rashford to tuck home', Evening Standard 경기 기사 'Luke Shaw played the cross into the middle … Rashford … unmarked six yards out'",
+    ("2258926", "75"): "2013.1.16 첼시 원정 75분 펀천 동점골(TM은 가스톤 라미레스 패스 도움): ESPN 경기 기록 도움자 쇼, Irish Times 경기 기사 'Shaw crossed, … Ramirez, could not make contact but Puncheon did so', Sports Mole 문자 중계 '쇼의 크로스가 라미레스 뒤로 지나 펀천에게', Irish Times 경기 보고 'Saints conjure comeback at the Bridge'·Fox Sports 'Saints battle to Chelsea draw'(같은 통신 문안) 'Luke Shaw charged 50 yards down the left and pulled the cross back for Puncheon' — 라미레스는 공에 닿지 않음(AP 기사만 'Ramirez clipped the ball across to Puncheon')",
+    ("3838776", "62"): "2023.2.4 크리스털 팰리스전 62분 래시퍼드 골(TM 도움 없음): ESPN 선수 통계 도움 1, 크리스털 팰리스 공식 문자 중계 'Shaw … drills into the six-yard box for Rashford to tuck home', Evening Standard 경기 기사 'Luke Shaw played the cross into the middle … Rashford … unmarked six yards out', Sky Sports 경기 보고 'a ball through to Luke Shaw was squared for Rashford to side-foot home'",
 }
 SEC = {}
 for r in rd("assists_second_sources.csv"): SEC[(r["gameId"], r["tm_minute"])] = r
