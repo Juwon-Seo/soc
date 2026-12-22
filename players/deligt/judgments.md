@@ -20,17 +20,17 @@
 - 같은 경기 동료 도움 행 19개(ziy·cua·kim·mus·san·brf·hig·dyb·dgc) 모두 분·스코어 같음.
 - 본인 자책골 2018-05-06 엑셀시오르 원정 20분 → 골 아님.
 
-## 5. 도움 7 (TM 12)
+## 5. 도움 8 (TM 12)
 넣음:
 - ESPN 경기 기록 도움자 더리흐트(자동): 2017-12-20 트벤터(컵) 18분 클라위버르트, 2021-04-21 파르마 43분 알렉스 산드루(als.js 같음), 2022-05-01 베네치아 7분 보누치(lbo.js 같음), 2023-04-01 도르트문트 18분 뮐러(mul.js 같음).
-- 2017-11-05 위트레흐트 41분 피르허버르: TM + afc-ajax.info "40 Goal Nick Viergever, assist: Matthijs de Ligt, from free kick (indirect)" + sporteden 이벤트 도움 더리흐트. FC 위트레흐트 구단 기사(https://fcutrecht.nl/nieuws/2017/11/fc-utrecht-beat-ajax-in-amsterdam)는 코너킥 뒤 다시 들어온 공을 피르허버르가 골키퍼보다 먼저 마무리했다고만 적음(전달자 없음).
+- 2017-11-05 위트레흐트 41분 피르허버르: TM + afc-ajax.info "40 Goal Nick Viergever, assist: Matthijs de Ligt, from free kick (indirect)" + Opta 문자 중계(Sporting Life https://www.sportinglife.com/football/live/32963/ajax-vs-fc-utrecht/commentary "Assisted by Matthijs de Ligt with a headed pass following a corner.") + VI 경기 페이지(https://www.vi.nl/wedstrijden/2017/11/05/nederland/eredivisie/ajax-vs-fc-utrecht "41' Nick Viergever / Matthijs de Ligt") + sporteden 이벤트 도움 더리흐트. FC 위트레흐트 구단 기사(https://fcutrecht.nl/nieuws/2017/11/fc-utrecht-beat-ajax-in-amsterdam)는 코너킥 뒤 다시 들어온 공을 피르허버르가 골키퍼보다 먼저 마무리(Opta '코너킥 뒤 헤더 패스'와 맞음). 후속 조사로 확정(사용자 확인 항목에서 뺌).
 - 2018-04-29 AZ 38분 판더베이크 헤더: TM + afc-ajax.info(assist de Ligt) + 에레디비시 공식 기사(https://eredivisie.com/news/ajax-pay-tribute-to-abdelhak-nouri-as-close-friend-scores/) "headed in after some neat play from Matthijs de Ligt on the right".
+- 2018-10-07 AZ 61분 지예크(후속 조사로 뺌→넣음): TM + Opta 문자 중계(Sporting Life https://www.sportinglife.com/football/live/57142/ajax-vs-az/commentary "Goal! Ajax 4, AZ 0. Hakim Ziyech (Ajax) left footed shot from the centre of the box to the bottom left corner. Assisted by Matthijs de Ligt.") + VI 경기 페이지(https://www.vi.nl/wedstrijden/2018/10/07/nederland/eredivisie/ajax-vs-AZ "61' Hakim Ziyech / Matthijs de Ligt"). 기사 묘사: NOS(https://nos.nl/artikel/2253809) '지예크가 판리인을 두 번 쉽게 제치고 슈팅', Ajax Showtime(https://www.ajaxshowtime.com/hoofdnieuws/ajax-ruim-en-met-speels-gemak-langs-az) '오른쪽에서 치고 나가 수비 사이를 지나 마무리', ajax.supporters.nl '멋진 단독 돌파' — 전달자 언급 없음(받은 뒤 돌파라 도움 기록과 어긋나지 않음). afc-ajax.info·ESPN·ziy.js는 도움자 없음. 패스 장면을 직접 묘사한 기사는 못 찾음 → **사용자 확인 2**.
 - 2024-03-05 라치오 45+2 뮐러 헤더: TM 유형 'Shot on goal'이지만 ESPN 도움자·UEFA ASSIST·fcbayern.com 리포트 도움 더리흐트, theScore(https://www.thescore.com/deu_fed/news/2860808) "De Ligt's volley was going wide before Müller redirected it with his head" → 같은 팀 선수가 빗맞은 슈팅을 곧바로 이어받아 넣은 장면 = 도움(v1.311 규칙). mul.js 같은 골 행(47분, 45+2, 합산 [2,1,0,1,0,1])과 같음, gue.js·kan.js 같은 경기 라벨 같음.
 
 뺌:
 - PK 유도 3: 2019-04-13 엑셀시오르 60분·2019-04-23 비테서 55분 타디치(dta.js 골 행 그대로), 2020-06-22 볼로냐 23분 호날두.
-- 2018-10-07 AZ 61분 지예크: TM 단일 출처(afc-ajax.info 도움자 없음, ESPN 득점자만, NOS https://nos.nl/artikel/2253809 ·VI 기사 지예크 개인 돌파). ziy.js 같은 골 행도 도움자 없음.
-- 2019-01-24 KNVB컵 8강 헤이렌베인 16분 판더베이크: TM 헤더 도움 + afc-ajax.info "from corner (indirect)" 더리흐트 도움, 그러나 ESPN 해설 "right footed shot ... following a corner"(도움자 없음). NH Nieuws(https://www.nhnieuws.nl/nieuws/239179/ajax-heeft-geen-kind-aan-heerenveen) "Donny van de Beek kreeg de bal met het nodige fortuin en zijn linkerarm voor zijn voeten en passeerde de grabbelende doelman", NOS(https://nos.nl/l/2268904)·Voetbalprimeur는 판더베이크 핸드볼(VAR 고장)만 언급 → 패스 장면 묘사 없음, 혼전에서 운 좋게 흐른 공으로 보고 뺌. **사용자 확인 1**.
+- 2019-01-24 KNVB컵 8강 헤이렌베인 16분 판더베이크: TM 헤더 도움 + afc-ajax.info "from corner (indirect)" 더리흐트 도움, 그러나 ESPN 해설 "right footed shot ... following a corner"(도움자 없음). NH Nieuws(https://www.nhnieuws.nl/nieuws/239179/ajax-heeft-geen-kind-aan-heerenveen) "Donny van de Beek kreeg de bal met het nodige fortuin en zijn linkerarm voor zijn voeten en passeerde de grabbelende doelman", Voetbalzone(https://www.voetbalzone.nl/doc.asp?uid=345361) "Donny van de Beek leek de bal tegen de hand of arm te krijgen, alvorens raak te schieten vanuit het strafschopgebied", NOS(https://nos.nl/l/2268904)·Voetbalprimeur(https://www.voetbalprimeur.nl/nieuws/862432/)는 판더베이크 핸드볼(VAR 고장)만 언급. 후속 조사: VI 경기 페이지(https://www.vi.nl/wedstrijden/2019/01/24/nederland/knvb-beker/ajax-vs-sc-heerenveen)도 "16' Donny van de Beek" 도움자 없음(같은 경기 3분 마즈라위·38분 판더베이크 골은 도움자 적음). voetbalkrant·Sports Mole 득점자만. 컵 경기라 Sporting Life(Opta) 중계 없음, fcupdate·footballcritic 403. → 패스 장면 묘사 없음, 팔에 맞고 흐른 공으로 보고 뺌 유지. **사용자 확인 1**.
 - 상대 PK 관여(본인 핸드볼) 5: 2019-10-06 인테르, 2019-10-26 레체, 2020-07-04 토리노, 2022-03-16 비야레알, 2025-01-05 리버풀 → 도움 아님.
 - ESPN 선수 통계만 도움인 2023-04-15 호펜하임: 해설의 바이에른 골(17분 파바르) 도움자는 코망 → 넣지 않음.
 - 2021-09-22 스페치아 본인 골(72분)의 ESPN 보누치 도움 표기: 더리흐트 기록 영향 없음(TM 도움자 없음).
@@ -53,6 +53,6 @@
 - 넣지 않음: 코파 트로피 2019·FIFPro World11·UEFA 올해의 팀·IFFHS(계산기 수상 키 없음, 기존 자료 관례), 요한 크라위프 상(유망주)·아약스 유망주상·브론즈 슈·NOC*NSF·이달의 신인·시즌의 골, 대표팀·유소년.
 
 ## 10. 사용자 확인
-1. 2019-01-24 헤이렌베인(컵) 16분 판더베이크 골 도움(뺌; TM·afc-ajax.info는 도움, ESPN 도움자 없음, 기사는 '운 좋게 흐른 공'): 넣으면 도움 8.
-2. 2017-11-05 위트레흐트 41분 피르허버르 도움(넣음; TM + afc-ajax.info + sporteden, 장면 기사는 전달자 미상): 빼면 도움 6.
+1. 2019-01-24 헤이렌베인(컵) 16분 판더베이크 골 도움(뺌; TM·afc-ajax.info는 도움, ESPN·VI 도움자 없음, 기사는 '팔에 맞고 흐른 공'): 넣으면 도움 9.
+2. 2018-10-07 AZ 61분 지예크 골 도움(넣음; TM + Opta + VI 도움 더리흐트, 기사는 지예크 개인 돌파로 서술·전달자 미상, afc-ajax.info 도움자 없음): 빼면 도움 7.
 3. 코파 트로피·FIFPro World11 등 수상 키 밖 상은 넣지 않음(기존 관례).

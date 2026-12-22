@@ -204,7 +204,7 @@ EV_MIN_FIX = {}
 GOAL_EXCL = {}
 ESPN_A = "2014.8 이후 Transfermarkt + ESPN 경기 기록 해설 'Assisted by Takehiro Tomiyasu'"
 A_CHECK = {      # 개별 판정(judgments.md 4절): key "날짜|분" -> (넣음 여부, 근거)
-    "2016-08-31|90": (False, "2014.8 이후 Transfermarkt 단독 — J리그 공식 문자 속보는 '미시마가 화려한 페인트로 페널티 지역 오른쪽에서 왼발 슈팅'으로 패스한 선수를 적지 않았고, FC 도쿄 공식 경기 결과·사커킹 2차전 기사에도 도움 서술 없음. 두 번째 출처 없음"),
+    "2016-08-31|90": (False, "2014.8 이후 Transfermarkt 단독 — J리그 공식 문자 속보는 '미시마가 화려한 페인트로 페널티 지역 오른쪽에서 왼발 슈팅'으로 패스한 선수를 적지 않았고, FC 도쿄 공식 경기 결과(fctokyo.co.jp/match/schedule/result/20160831/)·J리그 공식 대회 기사(jleague.jp/leaguecup/2016/news/20160831.html '90분 미시마에게 동점골 허용')·사커킹 2차전 기사에도 도움 서술 없음, 아비스파 공식 경기 보고는 검색되지 않음. 두 번째 출처 없음"),
     "2019-12-15|53": (True, ESPN_A),
     "2020-02-22|92": (True, ESPN_A + "(ESPN 90+1분)"),
     "2020-07-12|16": (True, ESPN_A),
@@ -214,7 +214,7 @@ A_CHECK = {      # 개별 판정(judgments.md 4절): key "날짜|분" -> (넣음
     "2023-11-29|27": (True, ESPN_A + "(UEFA 경기 기록에는 이 골 도움자 없음)"),
     "2023-11-29|46": (True, ESPN_A + " + UEFA 경기 기록 도움"),
     "2023-12-02|6": (True, ESPN_A),
-    "2026-05-24|96": (True, "2014.8 이후 Transfermarkt + ESPN 경기 기록(keyEvent·해설 'Assisted by Takehiro Tomiyasu following a set piece situation', 직전 막힌 슈팅 기록 없음). NOS '프리킥 뒤 공이 발 앞에 떨어짐'·Flashscore '흘러나온 공' — 도미야스가 세트피스에서 떨어뜨려 준 공으로 봄(엔도 2018.3.7 헤더 떨어뜨림 선례)"),
+    "2026-05-24|96": (False, "2014.8 이후 Transfermarkt + ESPN 경기 기록('Assisted by Takehiro Tomiyasu following a set piece situation')이 도움으로 적었지만 장면 묘사는 도미야스의 패스가 아님 — 풋볼채널(https://www.footballchannel.jp/?p=898674) '고츠의 프리킥 뒤 흘러나온 공을 클라선이 왼발로 넣었고, 그 슈팅 전에 공이 도미야스 몸에 맞았다고 해서 도움이 붙음(가입 뒤 첫 도움은 뜻밖의 형태)', 사커킹(https://www.soccer-king.jp/news/world/ned/20260524/2163320.html) '크로스의 흘러나온 공을 클라선이 발리', Sporza(https://sporza.be/nl/sport/voetbal/~3335571/) '갑자기 공이 클라선 발 앞에 떨어짐', NOS '프리킥 뒤 발 앞에 떨어진 공', Flashscore '흘러나온 공', 아약스 공식 경기 보고(english.ajax.nl)·Fox Sports 도움자 없음 → 몸에 맞고 흐른 공(굴절)이라 뺌"),
 }
 SEC = {}
 for r in rd("assists_second_sources.csv"): SEC[(r["date_local"], r["tm_minute"])] = r

@@ -28,11 +28,12 @@
 - 본인 자책골 3(2012-11-30·2017-01-12·2017-01-25) 골 아님.
 - dim.js 2023-02-28 토리노 46분(dm "45+1")은 이 자료 45+1(분 46)과 같은 골·같은 표기.
 
-## 5. 도움 44 (TM 49)
-뺌 5:
+## 5. 도움 43 (TM 49)
+뺌 6:
 - PK 유도 2: 2014-12-19 세투발 22분, 2015-04-11 리우 아브 25분(콰레스마). qua.js 두 PK 골 행 있음.
 - 상대 자책골 유도 2: 2011-07-02 아메리카 MG 7분(프리킥), 2014-09-26 스포르팅 56분(나비 사르).
-- 2010-04-04 77분 호드리구(TM 유형 빈칸): Jornal de Brasília "Aos 32 minutos, o lateral Rodrigo encheu o pé na cobrança de falta" → 직접 프리킥.
+- 2010-04-04 77분 호드리구(TM 유형 빈칸): Jornal de Brasília "Aos 32 minutos, o lateral Rodrigo encheu o pé na cobrança de falta" → 직접 프리킥. 보완 조사(근거 보완 차례): A Tarde(https://atarde.com.br/esportes/correcao-fabiano-marca-3-mas-atletico-empata-24827) "com o meia Rodrigo, num chute forte de fora da área", 아틀레치쿠 구단(https://atletico.com.br/luxemburgo-destaca-poder-de-reacao-da-equipe/) "sofrendo o empate em lance de bola parada na etapa final" → 세 출처 모두 다닐루 전달 장면 없음, 뺌 유지.
+- 2013-04-03 타사 다 리가 준결승 리우 아브 홈 90+3분 망갈라(TM 'Free kick' 도움): Domínio de Bola(https://www.dominiodebola.com/taca-da-liga-1213-meia-final-fcporto-4-0-rio-ave/) "numa recarga fácil após livre de Danilo, que Ederson defendeu para o poste", Público 2013-04-03 경기 기사(https://www.publico.pt/2013/04/03/desporto/noticia/fc-porto-goleou-e-marcou-encontro-com-o-braga-na-final-1590044, 직접 열기는 403 — 검색 색인 발췌 "numa recarga após um livre directo de Danilo") → 다닐루 직접 프리킥 슈팅을 골키퍼가 막아 골대 맞고 나온 공 재차 슈팅 = 슈팅 리바운드, 뺌(근거 보완 차례에서 바뀜).
 - (2014-12-19 본인 PK 골 TM 'assist' 브라이미 PK 유도 — 다닐루 도움 아님, 2023-05-03 레체 37분 상대 PK는 다닐루 핸드볼.)
 
 2014.8 이후 TM만/출처 갈림 → 기사로 넣음:
@@ -40,11 +41,20 @@
 - 2025-02-12 카리오카 보타포구 55분 레우 오르치스: 플라멩구 구단 기사(https://www.flamengo.com.br/en/noticias/futebol/flamengo-vence-botafogo-em-jogo-atrasado-e-assume-a-lideranca-do-carioca)·CNN Brasil·Trivela — 아라스카에타 세트피스를 다닐루가 헤더로 떨궈 레우 오르치스 마무리.
 - 2015-12-08 말뫼: TM·ESPN 50분 호날두 골 도움, UEFA는 47분 골 도움 → 50분(2:1). ron.js 47·50 골 둘 다 있음.
 - 2016-10-18 레기아 16분 베일: TM+ESPN(UEFA 도움 없음) → 넣음.
-2014.8 이전 두 번째 출처 없는 도움 11(산투스 3: 2010-10-13·2010-10-24·2011-09-07, 포르투 8: 2012-10-07·2012-11-25·2012-12-30·2013-04-03·2013-08-25·2013-11-02·2013-11-23·2014-05-10): 저장소 선례 TM 유지. 2012-10-07 스포르팅전은 기사 검색으로 장면 확인 못 함. 같은 경기 jmo.js(2012-12-30)·jro.js(2012-11-25) 득점 행과 분·스코어 같음.
+2014.8 이전 두 번째 출처 없던 도움 11 — 근거 보완 차례 결과(acheck_danilo.py A_CHECK):
+- 장면 확인 5(넣음 유지, 근거 보강):
+  - 2012-10-07 스포르팅 홈 9분 잭슨: Trivela(https://trivela.com.br/portugal/golaco-martinez-marca-gol-de-placa-e-porto-bate-sporting/) "O atacante recebeu de Danilo, dominou fazendo embaixada e, de costas, tocou de calcanhar". (Maisfutebol 크로니카도 다닐루 패스로 색인되나 직접 열기 403.)
+  - 2013-08-25 마리티무 홈 37분 리카: RTP 문자 중계(https://www.rtp.pt/noticias/desporto/porto-3-0-maritimo-2a-jornada-da-i-liga_e675894) "Licá aparece que nem um relâmpago na pequena-área do Marítimo para finalizar com sucesso uma combinação perfeita entre Josué e Danilo". (Vavel BR는 다닐루 크로스로 색인, 직접 열기 403.)
+  - 2013-11-02 벨레넨스스 원정 30분 망갈라: FourFourTwo(Reuters 정리, https://fourfourtwo.com/news/primeira-liga-wrap-porto-held-sporting-fight-back) "he headed in Danilo's left-wing free-kick", Bola na Rede(https://bolanarede.pt/nacional/porto/pronuncia-do-norte-2) "Mangala, que cabeceou na sequência de um livre sobre a esquerda".
+  - 2013-11-23 나시오날 홈 52분 잭슨: ESPN Deportes 기사(https://espndeportes.espn.com/noticias/nota/_/id/1963826/s/fut/tipo/story, 검색 발췌 '다닐루의 오른쪽 크로스를 헤더') + AP(nzherald 게재) "Jackson Martinez headed Porto in front in the 52nd".
+  - 2014-05-10 벤피카 홈 4분 리카르두: Bola na Rede(https://bolanarede.pt/nacional/porto/fc-porto-2-1-benfica-o-menor-dos-males) "uma recuperação de bola de Defour e passou por um passe cheio de intenção de Danilo (4')". RTP는 전달자 언급 없음.
+- 반박 1(뺌): 2013-04-03 망갈라(위 뺌 목록).
+- 장면 못 찾음 5(선례대로 TM 유지): 2010-10-13 인테르나시오나우 27분 네이마르, 2010-10-24 바루에리 21분 케이리송, 2011-09-07 아바이 원정 77분 펠리피 안데르송(Jornal de Brasília "se aproveitou de um vacilo de Gustavo Bastos para tirar a marcação", DOL "driblou dois marcadores, invadiu a área e mandou no ângulo" — 개인 돌파 묘사, 전달자 언급 없음; 반박으로 보지 않았으나 판단 갈림), 2012-11-25 브라가 원정 90분 제임스(RTP "ganha no duelo com Alan, puxa para o pé esquerdo e dispara tenso, com a bola a bater em Douglão"; Record 평점 기사 다닐루 항목 "estando na génese do golo de James"), 2012-12-30 에스토릴 원정 89분 무티뉴(Público 등은 '페널티 지역 밖 슈팅'으로만 색인, 본문 403).
+- 같은 경기 jmo.js(2012-12-30)·jro.js(2012-11-25) 득점 행과 분·스코어 같음.
 
 TM에 없는 후보(넣지 않음):
-- 2010-04-04 7분 라에르시우 골: Jornal de Brasília "aproveitando cruzamento da direita do lateral Danilo"만(TM 도움 없음, galodigital 경기 페이지는 득점자·분만) → 단일 출처, 사용자 확인.
-- 2018-04-22 스완지 54분 더브라위너: ESPN keyEvents·Sky 경기 기록 도움자 다닐루, TM·kdb.js 도움 없음, Sky·Sports Mole 기사는 더브라위너가 30야드 밖에서 공을 잡아 찼다고만 → 뺌, 사용자 확인.
+- 2010-04-04 7분 라에르시우 골: Jornal de Brasília "aproveitando cruzamento da direita do lateral Danilo"만(TM 도움 없음, galodigital 경기 페이지는 득점자·분만). 보완 조사: A Tarde "o atacante Laécio aproveitou cruzamento rasteiro da direita e concluiu no ângulo"(크로스한 선수 이름 없음), 아틀레치쿠 구단 기사 2건(득점자·과정 없음). ge.globo·Estado de Minas·O Tempo·Hoje em Dia·아메리카 구단 기사는 검색에 안 나옴 → 이름을 적은 출처 1곳, 출처 부족으로 뺌 유지.
+- 2018-04-22 프리미어리그 스완지 홈(날짜 확인: 2018-04-22 일요일 15:30, PL 기사·스완지 구단·Sky) 54분 더브라위너: ESPN keyEvents('Assisted by Danilo')·Sky 경기 기록·프리미어리그 공식 기사(https://premierleague.com/news/670914) Assists 목록 "Danilo 54'" — 셋 다 Opta 자료. 장면 묘사: Telegraph 기사(Yahoo 게재, https://uk.sports.yahoo.com/news/manchester-city-vs-swansea-premier-143527089.html) "Laporte nipped in front and prodded the ball to De Bruyne", 같은 면 문자 중계 "Swansea get a foot in but only manage to half clear their lines", 스완지 구단(https://www.swanseacity.com/news/22042018-1530-v-man-city) "made the most of a loose ball", Sky·FourFourTwo는 '30야드 밖에서 공을 잡아'만. 다닐루 패스 장면 묘사 0, 라포르트·흘러나온 공 묘사 2 → 뺌 유지(TM·kdb.js와 같음).
 
 ## 6. 상대 Elo
 - 58건 같은 경기 다른 선수 자료, 24건 통합표 같은 팀×시즌, 9건 직접 라벨(man_danilo.py):
@@ -70,10 +80,12 @@ TM에 없는 후보(넣지 않음):
 ## 9. 우승·수상 (en/pt.wiki, Transfermarkt HTML 안 봄)
 - 넣음: UCL 15/16·16/17, LG 11/12·12/13 포르투·16/17 레알·17/18·18/19 맨시티·19/20 유벤투스·2025·2026 플라멩구, DC 2019 맨시티(FA컵)·20/21·23/24 유벤투스, LC 2018·2019 맨시티, SC 20/21 유벤투스·2025 플라멩구, 기타 리베르타도레스 2011·2025, 카리오카 2025·2026, 파울리스타 2011, 브라질 세리에 C 2009.
 - 뺌: UEFA 슈퍼컵 2016·클럽 월드컵 2016(명단만, 미출전), 인터콘티넨털컵 2025 단계 트로피(데르비 오브 디 아메리카스·챌린저컵 — als.js·jrg.js 관례대로 안 넣음, 결승 준우승), 대표팀·연령별.
-- 수상 XI: `2025 리베르타도레스 · CONMEBOL(대회 베스트 11)`(en·pt.wiki). 뺌: 미네이루 2010 신인상, 리베르타도레스 2011 대회 팀(pt.wiki만), 포르투 시즌 최우수 2013-14(pt.wiki만), IFFHS·엘 파이스 남미 올해의 팀, Total Italian Football 시즌 팀, L'Altropallone.
+- 수상 XI: `2025 리베르타도레스 · CONMEBOL(대회 베스트 11)`(en·pt.wiki). 보완: 2025-12-02 CONMEBOL 발표 — Gazeta Esportiva(https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/time-ideal-libertadores-palmeiras-flamengo/, CONMEBOL 트윗 인용 '기술 연구 그룹' 선정), Montevideo Portal(https://www.montevideo.com.uy/Deportes/Conmebol-dio-a-conocer-el-once-ideal-de-la-Copa-Libertadores-con-De-Arrascaeta-incluido-uc945239, 수비 Gustavo Gómez·Danilo·Léo Pereira), El Gráfico. conmebol.com 원문은 검색에 안 나옴. 뺌: 미네이루 2010 신인상, 리베르타도레스 2011 대회 팀(pt.wiki만 — 보완 검색에서 CONMEBOL 발표 못 찾음), 포르투 시즌 최우수 2013-14(pt.wiki만 — 구단·드라곤스 드 오루 발표 못 찾음), IFFHS·엘 파이스 남미 올해의 팀, Total Italian Football 시즌 팀, L'Altropallone.
 
 ## 10. 사용자 확인
-1. 2010-04-04 7분 라에르시우 골 도움 후보(뺌, 기사 1곳): 넣으면 도움 45.
-2. 2018-04-22 스완지 54분 더브라위너 골 도움(뺌, ESPN·Sky 기록만): 넣으면 도움 45.
-3. 2010-04-04 77분 호드리구 직접 프리킥 TM 도움(뺌): 넣으면 도움 45.
-4. 리베르타도레스 2025 대회 베스트 11 수상 표기(저장소에 같은 종류 선례 없음 — 챔스·AFC 대회 선정 선례는 있음).
+1. 2010-04-04 7분 라에르시우 골 도움 후보(뺌, 이름 적은 기사 1곳 + A Tarde '오른쪽 낮은 크로스'): 넣으면 도움 44.
+2. 2018-04-22 스완지 54분 더브라위너 골(뺌, Opta 계열 기록 셋은 다닐루 도움, 기사 장면은 라포르트·흘러나온 공): 넣으면 도움 44.
+3. 2010-04-04 77분 호드리구 직접 프리킥 TM 도움(뺌, 기사 3곳 직접 슈팅): 넣으면 도움 44.
+4. 2013-04-03 망갈라 90+3분(근거 보완 차례에서 뺌, 프리킥 슈팅 리바운드): 되살리면 도움 44.
+5. 2011-09-07 펠리피 안데르송 77분(TM 유지, 기사 둘이 개인 돌파로 묘사·전달자 없음): 빼면 도움 42.
+6. 리베르타도레스 2025 대회 베스트 11 수상 표기(CONMEBOL 기술 연구 그룹 선정 확인).
