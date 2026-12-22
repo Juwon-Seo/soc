@@ -1,0 +1,15 @@
+{"preset":"depaul","name":"로드리고 데 폴","prefix":"RDP",
+ "clubs":[
+  {"key":"racrdp","name":"라싱 클루브","short":"라싱","years":"2013~2014","until":"2014-07-01"},
+  {"key":"valrdp","name":"발렌시아","short":"발렌시아","years":"2014~2016","until":"2016-02-01"},
+  {"key":"racrdp","name":"라싱 클루브","short":"라싱","years":"2016","until":"2016-07-01"},
+  {"key":"udirdp","name":"우디네세","short":"우디네세","years":"2016~2021","until":"2021-07-01"},
+  {"key":"atmrdp","name":"아틀레티코 마드리드","short":"아틀레티코","years":"2021~2025","until":"2025-07-01"},
+  {"key":"miardp","name":"인터 마이애미","short":"마이애미","years":"2025~","until":null}],
+ "season":{"calendar":["miardp"],"jul10":[],"jul1":[]},
+ "pos":"CM","pos_sub":["AM","RM"],"flag":"AR","retired":false,
+ "colors":{"racrdp":["#009DDD","#FFFFFF"],"valrdp":["#FFFFFF","#000000","#EE3524"],"udirdp":["#000000","#FFFFFF"],
+           "atmrdp":["#CB3524","#FFFFFF","#272E61"],"miardp":["#F7B5CD","#231F20"]},
+ "hon":{"t":{},
+        "o":[["MLS컵","24/25 마이애미"],["캄페오네스컵","25/26 마이애미"]],
+        "a":{}}}
