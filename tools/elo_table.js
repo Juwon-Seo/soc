@@ -281,7 +281,7 @@ function fixKey(k, e) {
 // 절대 묶지 않을 짝(정규화 키, 양방향)
 const NEVER = [['los angeles', 'los angeles galaxy'], ['moscow', 'spartak moscow'], ['nk zagreb', 'nk lokomotiva zagreb'], ['barcelona', 'espanyol barcelona'], ['porto', 'gremio foot ball porto alegrense'], ['arsenal', 'arsenal sarandi'], ['racing santander', 'racing club'],
   ['real madrid', 'atletico madrid'], ['inter', 'inter miami'], ['atletico madrid', 'atletico mineiro'],
-  ['milan', 'inter'], ['zurich', 'grasshopper zurich'], ['ajaccio', 'gazelec ajaccio'], ['portland timbers', 'portland timbers 2']];
+  ['milan', 'inter'], ['zurich', 'grasshopper zurich'], ['ajaccio', 'gazelec ajaccio'], ['portland timbers', 'portland timbers 2'], ['dundee', 'dundee united']];
 const never = (a, b) => NEVER.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
 
 const toks = k => k.split(' ').filter(Boolean);
