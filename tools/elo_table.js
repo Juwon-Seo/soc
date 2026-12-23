@@ -243,6 +243,7 @@ const SAME_V1362 = {
 };
 // v1.364: 해체 뒤 다시 세운 팀·합병으로 이어진 팀(사용자 결정: 옛 팀과 같은 팀) → 지금 이름
 const SAME_V1364 = {
+  'K Lierse SK': 'Lierse SK (-2018)',
   'FC Boby Brno': '1. FC Brno', 'FC Stavo Artikel Brno': '1. FC Brno',
   '1.FC Kosice (1951 - 2004)': 'MFK Kosice', '1.FC Kosice': 'MFK Kosice',
   'AC Viareggio': 'FC Esperia Viareggio', 'AOK Kerkyra': 'AO Kerkyra',
