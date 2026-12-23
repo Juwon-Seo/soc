@@ -1,0 +1,826 @@
+gameId,dateUTC,date,season,seasonId,competitionId,gameDay,isNational,clubId,club,opponentId,opponent,venue,score_club,score_opp,gameState,gameDuration,coachId,participation,isStarting,playedMinutes,goals,goalsOfficial,assists,assistsOfficial,penGoals,penMissed,penAttempts,ownGoals,yellowNet,teamGoalsOnPitch,oppGoalsOnPitch,api_game_json
+1060539,2006-03-04T23:00:00+00:00,2006-03-04,2006,2005,JAP1,1,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,4,3,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,4,3,1
+1060516,2006-03-10T23:00:00+00:00,2006-03-10,2006,2005,JAP1,2,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,0,3,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+1060526,2006-03-17T23:00:00+00:00,2006-03-17,2006,2005,JAP1,3,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,0,0,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1060530,2006-03-20T23:00:00+00:00,2006-03-20,2006,2005,JAP1,4,0,2241,Kashima Antlers,10999,Ventforet Kofu,home,3,1,regularly_terminated,90,2699,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+1060546,2006-03-24T23:00:00+00:00,2006-03-24,2006,2005,JAP1,5,0,2241,Kashima Antlers,672,JEF United Chiba,away,1,0,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2590382,2006-03-28T22:00:00+00:00,2006-03-28,2006,2005,JAPC,1,0,2241,Kashima Antlers,3935,Oita Trinita,home,4,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1060553,2006-04-01T22:00:00+00:00,2006-04-01,2006,2005,JAP1,6,0,2241,Kashima Antlers,7452,RB Omiya Ardija,home,2,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1060572,2006-04-07T22:00:00+00:00,2006-04-07,2006,2005,JAP1,7,0,2241,Kashima Antlers,596,Gamba Osaka,away,0,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2753419,2006-04-11T22:00:00+00:00,2006-04-11,2006,2005,JAPC,2,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,3,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1060575,2006-04-14T22:00:00+00:00,2006-04-14,2006,2005,JAP1,8,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,3,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1060588,2006-04-21T22:00:00+00:00,2006-04-21,2006,2005,JAP1,9,0,2241,Kashima Antlers,593,Kyoto Sanga,away,2,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2753426,2006-04-25T22:00:00+00:00,2006-04-25,2006,2005,JAPC,3,0,2241,Kashima Antlers,3935,Oita Trinita,away,0,1,regularly_terminated,90,2699,played,False,10,0,,0,,0,0,0,0,0,0,0,1
+1060593,2006-04-28T22:00:00+00:00,2006-04-28,2006,2005,JAP1,10,0,2241,Kashima Antlers,9597,Avispa Fukuoka,home,4,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1060603,2006-05-02T22:00:00+00:00,2006-05-02,2006,2005,JAP1,11,0,2241,Kashima Antlers,3935,Oita Trinita,home,0,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1060798,2006-05-06T22:00:00+00:00,2006-05-06,2006,2005,JAP1,12,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,0,4,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,0,4,1
+2753433,2006-05-13T22:00:00+00:00,2006-05-13,2006,2005,JAPC,4,0,2241,Kashima Antlers,593,Kyoto Sanga,home,3,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2753441,2006-05-16T22:00:00+00:00,2006-05-16,2006,2005,JAPC,5,0,2241,Kashima Antlers,593,Kyoto Sanga,away,1,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+2753449,2006-05-20T22:00:00+00:00,2006-05-20,2006,2005,JAPC,6,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,1,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2753464,2006-06-04T09:00:00+00:00,2006-06-04,2006,2005,JAPC,9,0,2241,Kashima Antlers,596,Gamba Osaka,home,0,0,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2753469,2006-06-08T09:00:00+00:00,2006-06-08,2006,2005,JAPC,10,0,2241,Kashima Antlers,596,Gamba Osaka,away,2,0,regularly_terminated,90,2699,played,True,45,0,,0,,0,0,0,0,0,0,0,1
+1060800,2006-07-18T22:00:00+00:00,2006-07-18,2006,2005,JAP1,13,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,2,4,regularly_terminated,90,2699,played,True,75,0,,0,,0,0,0,0,0,2,3,1
+1060809,2006-07-21T22:00:00+00:00,2006-07-21,2006,2005,JAP1,14,0,2241,Kashima Antlers,6631,FC Tokyo,away,4,2,regularly_terminated,90,2699,played,True,90,1,,0,,0,0,0,0,0,4,2,1
+1060820,2006-07-25T22:00:00+00:00,2006-07-25,2006,2005,JAP1,15,0,2241,Kashima Antlers,8344,Albirex Niigata,away,1,0,regularly_terminated,90,2699,played,True,65,0,,0,,0,0,0,0,0,0,0,1
+1060830,2006-07-28T22:00:00+00:00,2006-07-28,2006,2005,JAP1,16,0,2241,Kashima Antlers,1022,Cerezo Osaka,home,2,0,regularly_terminated,90,2699,played,True,45,0,,0,,0,0,0,0,0,0,0,1
+1060840,2006-08-11T22:00:00+00:00,2006-08-11,2006,2005,JAP1,17,0,2241,Kashima Antlers,937,Júbilo Iwata,away,3,3,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+1060849,2006-08-18T22:00:00+00:00,2006-08-18,2006,2005,JAP1,18,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,2,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+1060862,2006-08-22T22:00:00+00:00,2006-08-22,2006,2005,JAP1,19,0,2241,Kashima Antlers,10999,Ventforet Kofu,away,1,2,regularly_terminated,90,2699,not in squad,False,,,,,,,,,,,,,1
+1060868,2006-08-25T22:00:00+00:00,2006-08-25,2006,2005,JAP1,20,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,0,2,regularly_terminated,90,2699,played,True,54,0,,0,,0,0,0,0,0,0,1,1
+1060877,2006-08-29T22:00:00+00:00,2006-08-29,2006,2005,JAP1,21,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,2,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2753470,2006-09-02T09:00:00+00:00,2006-09-02,2006,2005,JAPC,11,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,1,0,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1060892,2006-09-09T22:00:00+00:00,2006-09-09,2006,2005,JAP1,22,0,2241,Kashima Antlers,593,Kyoto Sanga,home,1,0,regularly_terminated,90,2699,played,True,69,0,,0,,0,0,0,0,0,0,0,1
+1060896,2006-09-15T22:00:00+00:00,2006-09-15,2006,2005,JAP1,23,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,2,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2753472,2006-09-20T09:00:00+00:00,2006-09-20,2006,2005,JAPC,12,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,1,2,regularly_terminated,90,2699,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+1060910,2006-09-23T22:00:00+00:00,2006-09-23,2006,2005,JAP1,24,0,2241,Kashima Antlers,6631,FC Tokyo,home,3,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,3,2,1
+1060918,2006-09-29T22:00:00+00:00,2006-09-29,2006,2005,JAP1,25,0,2241,Kashima Antlers,1022,Cerezo Osaka,away,2,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1060928,2006-10-06T22:00:00+00:00,2006-10-06,2006,2005,JAP1,26,0,2241,Kashima Antlers,9597,Avispa Fukuoka,away,1,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+1060933,2006-10-13T22:00:00+00:00,2006-10-13,2006,2005,JAP1,27,0,2241,Kashima Antlers,672,JEF United Chiba,home,0,4,regularly_terminated,90,2699,in squad,False,,,,,,,,,,,,,1
+1060940,2006-10-20T22:00:00+00:00,2006-10-20,2006,2005,JAP1,28,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,1,2,regularly_terminated,90,2699,not in squad,False,,,,,,,,,,,,,1
+1060956,2006-10-28T22:00:00+00:00,2006-10-28,2006,2005,JAP1,29,0,2241,Kashima Antlers,3935,Oita Trinita,away,0,2,regularly_terminated,90,2699,not in squad,False,,,,,,,,,,,,,1
+2753474,2006-11-03T05:00:00+00:00,2006-11-03,2006,2005,JAPC,13,0,2241,Kashima Antlers,672,JEF United Chiba,home,0,2,regularly_terminated,90,2699,not in squad,False,,,,,,,,,,,,,1
+3134144,2006-11-07T23:00:00+00:00,2006-11-07,2006,2005,JEMP,4,0,2241,Kashima Antlers,23570,Honda FC,home,4,0,regularly_terminated,90,2699,not in squad,False,,,,,,,,,,,,,1
+1060957,2006-11-10T23:00:00+00:00,2006-11-10,2006,2005,JAP1,30,0,2241,Kashima Antlers,596,Gamba Osaka,home,3,1,regularly_terminated,90,2699,not in squad,False,,,,,,,,,,,,,1
+1060966,2006-11-17T23:00:00+00:00,2006-11-17,2006,2005,JAP1,31,0,2241,Kashima Antlers,7452,RB Omiya Ardija,away,3,0,regularly_terminated,90,2699,not in squad,False,,,,,,,,,,,,,1
+1061013,2006-11-22T23:00:00+00:00,2006-11-22,2006,2005,JAP1,32,0,2241,Kashima Antlers,8344,Albirex Niigata,home,5,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1061024,2006-11-25T23:00:00+00:00,2006-11-25,2006,2005,JAP1,33,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,2,3,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+1061031,2006-12-01T23:00:00+00:00,2006-12-01,2006,2005,JAP1,34,0,2241,Kashima Antlers,937,Júbilo Iwata,home,3,0,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+3134128,2006-12-08T23:00:00+00:00,2006-12-08,2006,2005,JEMP,5,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,2,1,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+3134123,2006-12-22T23:00:00+00:00,2006-12-22,2006,2005,JEMP,6,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,3,2,regularly_terminated,90,2699,played,True,90,0,,2,,0,0,0,0,0,3,2,1
+3134120,2006-12-28T23:00:00+00:00,2006-12-28,2006,2005,JEMP,7,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,1,2,regularly_terminated,90,2699,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1058130,2007-03-02T23:00:00+00:00,2007-03-02,2007,2006,JAP1,1,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,0,1,regularly_terminated,90,7573,played,True,88,0,,0,,0,0,0,0,0,0,1,1
+1058284,2007-03-10T23:00:00+00:00,2007-03-10,2007,2006,JAP1,2,0,2241,Kashima Antlers,596,Gamba Osaka,home,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1058290,2007-03-16T23:00:00+00:00,2007-03-16,2007,2006,JAP1,3,0,2241,Kashima Antlers,672,JEF United Chiba,away,3,3,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+1134133,2007-03-20T23:00:00+00:00,2007-03-20,2007,2006,JAPC,1,0,2241,Kashima Antlers,8344,Albirex Niigata,away,1,3,regularly_terminated,90,7573,played,True,73,0,,0,,0,0,0,0,0,1,2,1
+1134140,2007-03-24T23:00:00+00:00,2007-03-24,2007,2006,JAPC,2,0,2241,Kashima Antlers,8344,Albirex Niigata,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1058302,2007-03-30T22:00:00+00:00,2007-03-30,2007,2006,JAP1,4,0,2241,Kashima Antlers,3958,Vissel Kobe,away,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1134148,2007-04-03T22:00:00+00:00,2007-04-03,2007,2006,JAPC,3,0,2241,Kashima Antlers,10999,Ventforet Kofu,home,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1058309,2007-04-06T22:00:00+00:00,2007-04-06,2007,2006,JAP1,5,0,2241,Kashima Antlers,7452,RB Omiya Ardija,home,0,0,regularly_terminated,90,7573,played,True,84,0,,0,,0,0,0,0,0,0,0,1
+1134156,2007-04-10T22:00:00+00:00,2007-04-10,2007,2006,JAPC,4,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1058400,2007-04-13T22:00:00+00:00,2007-04-13,2007,2006,JAP1,6,0,2241,Kashima Antlers,943,Yokohama FC,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1058413,2007-04-20T22:00:00+00:00,2007-04-20,2007,2006,JAP1,7,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1058425,2007-04-28T22:00:00+00:00,2007-04-28,2007,2006,JAP1,8,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1058429,2007-05-02T22:00:00+00:00,2007-05-02,2007,2006,JAP1,9,0,2241,Kashima Antlers,6631,FC Tokyo,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1058439,2007-05-05T22:00:00+00:00,2007-05-05,2007,2006,JAP1,10,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+1134164,2007-05-08T22:00:00+00:00,2007-05-08,2007,2006,JAPC,5,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,4,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1058448,2007-05-11T22:00:00+00:00,2007-05-11,2007,2006,JAP1,11,0,2241,Kashima Antlers,937,Júbilo Iwata,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1058455,2007-05-18T22:00:00+00:00,2007-05-18,2007,2006,JAP1,12,0,2241,Kashima Antlers,8344,Albirex Niigata,away,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1134172,2007-05-22T22:00:00+00:00,2007-05-22,2007,2006,JAPC,6,0,2241,Kashima Antlers,10999,Ventforet Kofu,away,3,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1058466,2007-05-25T22:00:00+00:00,2007-05-25,2007,2006,JAP1,13,0,2241,Kashima Antlers,10999,Ventforet Kofu,home,2,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1107553,2007-05-31T19:00:00+00:00,2007-05-31,06/07,2006,FS,7,1,29810,Japan U21,3817,Germany U21,away,2,1,regularly_terminated,90,,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+1058481,2007-06-08T22:00:00+00:00,2007-06-08,2007,2006,JAP1,14,0,2241,Kashima Antlers,3935,Oita Trinita,away,2,2,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1058497,2007-06-15T22:00:00+00:00,2007-06-15,2007,2006,JAP1,15,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,5,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+1058509,2007-06-19T22:00:00+00:00,2007-06-19,2007,2006,JAP1,16,0,2241,Kashima Antlers,6632,Kashiwa Reysol,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1058525,2007-06-23T22:00:00+00:00,2007-06-23,2007,2006,JAP1,17,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+1058528,2007-06-29T22:00:00+00:00,2007-06-29,2007,2006,JAP1,18,0,2241,Kashima Antlers,6631,FC Tokyo,home,1,2,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+998665,2007-06-30T22:00:00+00:00,2007-06-30,2007,2006,20WC,1,1,22360,Japan U20,27269,Scotland U20,away,3,1,regularly_terminated,90,12993,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+998697,2007-07-03T22:00:00+00:00,2007-07-03,2007,2006,20WC,2,1,22360,Japan U20,22977,Costa Rica U20,away,1,0,regularly_terminated,90,12993,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+998719,2007-07-06T22:00:00+00:00,2007-07-06,2007,2006,20WC,3,1,22360,Japan U20,22981,Nigeria U20,away,0,0,regularly_terminated,90,12993,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+1134176,2007-07-07T22:00:00+00:00,2007-07-07,2007,2006,JAPC,7,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,0,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+998724,2007-07-10T22:00:00+00:00,2007-07-10,2007,2006,20WC,4,1,22360,Japan U20,22987,Czechia U20,away,3,4,penalty_shootout,120,12993,played,True,120,0,,0,,0,0,0,0,1,2,2,0
+1134180,2007-07-14T22:00:00+00:00,2007-07-14,2007,2006,JAPC,8,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,3,1,regularly_terminated,90,7573,played,True,71,0,,0,,0,0,0,0,0,3,1,1
+1058543,2007-08-11T22:00:00+00:00,2007-08-11,2007,2006,JAP1,19,0,2241,Kashima Antlers,10999,Ventforet Kofu,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1058544,2007-08-14T22:00:00+00:00,2007-08-14,2007,2006,JAP1,20,0,2241,Kashima Antlers,672,JEF United Chiba,home,3,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1058560,2007-08-18T22:00:00+00:00,2007-08-18,2007,2006,JAP1,21,0,2241,Kashima Antlers,7452,RB Omiya Ardija,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1060261,2007-08-24T22:00:00+00:00,2007-08-24,2007,2006,JAP1,22,0,2241,Kashima Antlers,943,Yokohama FC,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+1060276,2007-08-28T22:00:00+00:00,2007-08-28,2007,2006,JAP1,23,0,2241,Kashima Antlers,596,Gamba Osaka,away,1,5,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,5,1
+1060280,2007-08-31T22:00:00+00:00,2007-08-31,2007,2006,JAP1,24,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,4,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1060294,2007-09-14T22:00:00+00:00,2007-09-14,2007,2006,JAP1,25,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,0,3,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+1060398,2007-09-21T22:00:00+00:00,2007-09-21,2007,2006,JAP1,26,0,2241,Kashima Antlers,8344,Albirex Niigata,home,3,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1060416,2007-09-29T22:00:00+00:00,2007-09-29,2007,2006,JAP1,27,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+1060440,2007-10-05T22:00:00+00:00,2007-10-05,2007,2006,JAP1,28,0,2241,Kashima Antlers,3958,Vissel Kobe,home,3,2,regularly_terminated,90,7573,absent,False,,,,,,,,,,,,,1
+1134183,2007-10-09T22:00:00+00:00,2007-10-09,2007,2006,JAPC,9,0,2241,Kashima Antlers,596,Gamba Osaka,away,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+1134184,2007-10-12T22:00:00+00:00,2007-10-12,2007,2006,JAPC,10,0,2241,Kashima Antlers,596,Gamba Osaka,home,3,2,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1060450,2007-10-19T22:00:00+00:00,2007-10-19,2007,2006,JAP1,29,0,2241,Kashima Antlers,937,Júbilo Iwata,away,3,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1060462,2007-10-26T22:00:00+00:00,2007-10-26,2007,2006,JAP1,30,0,2241,Kashima Antlers,3935,Oita Trinita,home,3,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+3134101,2007-11-03T23:00:00+00:00,2007-11-03,2007,2006,JEMP,4,0,2241,Kashima Antlers,21975,Mito HollyHock,home,2,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1060468,2007-11-09T23:00:00+00:00,2007-11-09,2007,2006,JAP1,31,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,3,2,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+1060476,2007-11-17T23:00:00+00:00,2007-11-17,2007,2006,JAP1,32,0,2241,Kashima Antlers,6632,Kashiwa Reysol,home,1,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1060485,2007-11-23T23:00:00+00:00,2007-11-23,2007,2006,JAP1,33,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,1,0,regularly_terminated,90,7573,played,True,87,0,,0,,0,0,0,0,1,1,0,1
+1060494,2007-11-30T23:00:00+00:00,2007-11-30,2007,2006,JAP1,34,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,3,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+3134085,2007-12-07T23:00:00+00:00,2007-12-07,2007,2006,JEMP,5,0,2241,Kashima Antlers,10999,Ventforet Kofu,home,2,1,extra_time,120,7573,played,True,120,0,,0,,0,0,0,0,1,2,1,1
+3134086,2007-12-22T23:00:00+00:00,2007-12-22,2007,2006,JEMP,6,0,2241,Kashima Antlers,23570,Honda FC,home,1,0,extra_time,120,7573,played,True,120,0,,0,,0,0,0,0,0,1,0,1
+3134076,2007-12-28T23:00:00+00:00,2007-12-28,2007,2006,JEMP,7,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3134074,2007-12-31T23:00:00+00:00,2007-12-31,2007,2006,JEMP,8,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,2,0,regularly_terminated,90,7573,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+1136874,2008-01-25T23:00:00+00:00,2008-01-25,07/08,2007,FS,4,1,3435,Japan,3700,Chile,home,0,0,regularly_terminated,90,5634,played,True,71,0,,0,,0,0,0,0,0,0,0,0
+943270,2008-01-30T10:20:00+00:00,2008-01-30,07/08,2007,FS,2,1,3435,Japan,3446,Bosnia-Herzegovina,home,3,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+1125711,2008-02-06T10:20:00+00:00,2008-02-06,08/09,2008,WMQ1,5,1,3435,Japan,5676,Thailand,home,4,1,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,4,1,0
+3543377,2008-02-17T10:30:00+00:00,2008-02-17,2008,2007,EAFC,7,1,3435,Japan,15457,North Korea,away,1,1,regularly_terminated,90,5634,played,True,77,0,,0,,0,0,0,0,0,1,1,0
+3543379,2008-02-20T10:30:00+00:00,2008-02-20,2008,2007,EAFC,8,1,3435,Japan,5598,China,away,1,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,1,1,0,0
+3543381,2008-02-23T10:30:00+00:00,2008-02-23,2008,2007,EAFC,9,1,3435,Japan,3589,South Korea,away,1,1,regularly_terminated,90,5634,played,True,90,0,,1,,0,0,0,0,0,1,1,0
+1031844,2008-02-29T23:00:00+00:00,2008-02-29,2008,2007,JASP,1,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,5,6,penalty_shootout,120,7573,played,True,120,0,,0,,0,0,0,0,0,2,2,1
+1023817,2008-03-08T07:00:00+00:00,2008-03-08,2008,2007,JAP1,1,0,2241,Kashima Antlers,16032,Hokkaido Consadole Sapporo,home,4,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+1018628,2008-03-12T08:30:00+00:00,2008-03-12,2008,2007,AFCL,1,0,2241,Kashima Antlers,6729,Krung Thai Bank FC (1977-2009),away,9,1,regularly_terminated,90,7573,played,True,76,0,,0,,0,0,0,0,0,8,0,1
+1023897,2008-03-16T07:00:00+00:00,2008-03-16,2008,2007,JAP1,2,0,2241,Kashima Antlers,3734,Tokyo Verdy,away,2,0,regularly_terminated,90,7573,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+1018630,2008-03-19T10:00:00+00:00,2008-03-19,2008,2007,AFCL,2,0,2241,Kashima Antlers,13950,Thep Xanh Nam Dinh FC,home,6,0,regularly_terminated,90,7573,played,True,90,0,,2,,0,0,0,0,0,6,0,1
+1125714,2008-03-25T23:00:00+00:00,2008-03-25,08/09,2008,WMQ1,6,1,3435,Japan,7214,Bahrain,away,0,1,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+1023902,2008-03-30T07:00:00+00:00,2008-03-30,2008,2007,JAP1,3,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,2,1,regularly_terminated,90,7573,played,True,87,0,,0,,0,0,0,0,0,2,1,1
+1023912,2008-04-02T10:00:00+00:00,2008-04-02,2008,2007,JAP1,4,0,2241,Kashima Antlers,8344,Albirex Niigata,away,2,0,regularly_terminated,90,7573,played,True,85,0,,0,,0,0,0,0,0,2,0,1
+1023918,2008-04-05T05:00:00+00:00,2008-04-05,2008,2007,JAP1,5,0,2241,Kashima Antlers,672,JEF United Chiba,home,4,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1018633,2008-04-09T10:00:00+00:00,2008-04-09,2008,2007,AFCL,3,0,2241,Kashima Antlers,3176,Beijing Guoan,home,1,0,regularly_terminated,90,7573,played,True,78,0,,0,,0,0,0,0,0,1,0,1
+1023932,2008-04-13T07:00:00+00:00,2008-04-13,2008,2007,JAP1,6,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,0,2,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1023935,2008-04-19T07:00:00+00:00,2008-04-19,2008,2007,JAP1,7,0,2241,Kashima Antlers,596,Gamba Osaka,home,0,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1018635,2008-04-23T12:00:00+00:00,2008-04-23,2008,2007,AFCL,4,0,2241,Kashima Antlers,3176,Beijing Guoan,away,0,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1023950,2008-04-27T07:00:00+00:00,2008-04-27,2008,2007,JAP1,8,0,2241,Kashima Antlers,7452,RB Omiya Ardija,away,1,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1023959,2008-04-30T10:00:00+00:00,2008-04-30,2008,2007,JAP1,9,0,2241,Kashima Antlers,3958,Vissel Kobe,home,2,2,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1023968,2008-05-03T10:00:00+00:00,2008-05-03,2008,2007,JAP1,10,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,2,3,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1018636,2008-05-07T10:00:00+00:00,2008-05-07,2008,2007,AFCL,5,0,2241,Kashima Antlers,6729,Krung Thai Bank FC (1977-2009),home,8,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1024759,2008-05-11T04:00:00+00:00,2008-05-11,2008,2007,JAP1,12,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,0,1,regularly_terminated,90,7573,played,True,82,0,,0,,0,0,0,0,0,0,1,1
+1024765,2008-05-17T07:00:00+00:00,2008-05-17,2008,2007,JAP1,13,0,2241,Kashima Antlers,6632,Kashiwa Reysol,home,1,1,regularly_terminated,90,7573,played,False,33,0,,0,,0,0,0,0,0,0,0,1
+1018638,2008-05-21T10:00:00+00:00,2008-05-21,2008,2007,AFCL,6,0,2241,Kashima Antlers,13950,Thep Xanh Nam Dinh FC,away,4,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+1090279,2008-05-24T10:20:00+00:00,2008-05-24,07/08,2007,FS,1,1,3435,Japan,3591,Ivory Coast,home,1,0,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+1136869,2008-05-26T22:00:00+00:00,2008-05-26,07/08,2007,FS,7,1,3435,Japan,3581,Paraguay,home,0,0,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+1125715,2008-06-01T22:00:00+00:00,2008-06-01,08/09,2008,WMQ1,7,1,3435,Japan,14165,Oman,home,3,0,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+1125717,2008-06-06T22:00:00+00:00,2008-06-06,08/09,2008,WMQ1,8,1,3435,Japan,14165,Oman,away,1,1,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1125719,2008-06-14T10:20:00+00:00,2008-06-14,08/09,2008,WMQ1,9,1,3435,Japan,5676,Thailand,away,3,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+1125721,2008-06-22T10:20:00+00:00,2008-06-22,08/09,2008,WMQ1,10,1,3435,Japan,7214,Bahrain,home,1,0,regularly_terminated,90,5634,played,True,90,1,,0,,0,0,0,0,0,1,0,0
+1024750,2008-06-25T10:00:00+00:00,2008-06-25,2008,2007,JAP1,11,0,2241,Kashima Antlers,3935,Oita Trinita,home,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1024775,2008-06-28T10:00:00+00:00,2008-06-28,2008,2007,JAP1,14,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,4,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,4,0,1
+1069000,2008-07-01T22:00:00+00:00,2008-07-01,2008,2007,JAPC,7,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,0,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1024783,2008-07-05T10:00:00+00:00,2008-07-05,2008,2007,JAP1,15,0,2241,Kashima Antlers,937,Júbilo Iwata,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1024794,2008-07-13T10:00:00+00:00,2008-07-13,2008,2007,JAP1,16,0,2241,Kashima Antlers,6631,FC Tokyo,home,4,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1024798,2008-07-16T10:00:00+00:00,2008-07-16,2008,2007,JAP1,17,0,2241,Kashima Antlers,593,Kyoto Sanga,away,1,2,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1025598,2008-07-20T10:00:00+00:00,2008-07-20,2008,2007,JAP1,18,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,2,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1025610,2008-07-27T09:30:00+00:00,2008-07-27,2008,2007,JAP1,19,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,1,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1069004,2008-08-05T22:00:00+00:00,2008-08-05,2008,2007,JAPC,8,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,1,2,regularly_terminated,90,18046,not in squad,False,,,,,,,,,,,,,1
+2688710,2008-08-07T09:00:00+00:00,2008-08-07,2008,2007,OLYM,1,1,53813,Japan Olympic Team,53846,United States Olympic Team,away,0,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1025615,2008-08-09T10:00:00+00:00,2008-08-09,2008,2007,JAP1,20,0,2241,Kashima Antlers,672,JEF United Chiba,away,1,3,regularly_terminated,90,7573,absent,False,,,,,,,,,,,,,1
+2688712,2008-08-10T09:00:00+00:00,2008-08-10,2008,2007,OLYM,2,1,53813,Japan Olympic Team,53810,Nigeria Olympic Team,away,1,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+2688714,2008-08-13T09:00:00+00:00,2008-08-13,2008,2007,OLYM,3,1,53813,Japan Olympic Team,53838,Netherlands Olympic Team,away,0,1,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1025622,2008-08-16T09:30:00+00:00,2008-08-16,2008,2007,JAP1,21,0,2241,Kashima Antlers,3734,Tokyo Verdy,home,4,1,regularly_terminated,90,7573,absent,False,,,,,,,,,,,,,1
+923170,2008-08-20T10:10:00+00:00,2008-08-20,08/09,2008,FS,1,1,3435,Japan,3449,Uruguay,home,1,3,regularly_terminated,90,5634,absent,False,,,,,,,,,,,,,0
+1027059,2008-08-23T09:30:00+00:00,2008-08-23,2008,2007,JAP1,22,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,1,2,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1027076,2008-08-27T10:00:00+00:00,2008-08-27,2008,2007,JAP1,23,0,2241,Kashima Antlers,3958,Vissel Kobe,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+911936,2008-09-06T18:30:00+00:00,2008-09-06,08/09,2008,WMQ1,11,1,3435,Japan,7214,Bahrain,away,3,2,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,3,2,0
+1027084,2008-09-13T09:00:00+00:00,2008-09-13,2008,2007,JAP1,24,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1018652,2008-09-17T10:00:00+00:00,2008-09-17,2008,2007,AFCL,7,0,2241,Kashima Antlers,875,Adelaide United,home,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1027099,2008-09-20T06:00:00+00:00,2008-09-20,2008,2007,JAP1,25,0,2241,Kashima Antlers,6632,Kashiwa Reysol,away,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1018656,2008-09-24T10:00:00+00:00,2008-09-24,2008,2007,AFCL,8,0,2241,Kashima Antlers,875,Adelaide United,away,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1027120,2008-09-28T06:00:00+00:00,2008-09-28,2008,2007,JAP1,27,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,2,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1027112,2008-10-01T10:00:00+00:00,2008-10-01,2008,2007,JAP1,26,0,2241,Kashima Antlers,7452,RB Omiya Ardija,home,2,0,regularly_terminated,90,7573,played,True,78,0,,0,,0,0,0,0,0,2,0,1
+1027127,2008-10-04T06:00:00+00:00,2008-10-04,2008,2007,JAP1,28,0,2241,Kashima Antlers,596,Gamba Osaka,away,0,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+948659,2008-10-09T10:20:00+00:00,2008-10-09,08/09,2008,FS,1,1,3435,Japan,5147,United Arab Emirates,home,1,1,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+911945,2008-10-15T10:30:00+00:00,2008-10-15,08/09,2008,WMQ1,13,1,3435,Japan,3563,Uzbekistan,home,1,1,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1027134,2008-10-18T06:00:00+00:00,2008-10-18,2008,2007,JAP1,29,0,2241,Kashima Antlers,593,Kyoto Sanga,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+1027147,2008-10-26T05:00:00+00:00,2008-10-26,2008,2007,JAP1,30,0,2241,Kashima Antlers,6631,FC Tokyo,away,2,3,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+3134044,2008-11-01T23:00:00+00:00,2008-11-01,2008,2007,JEMP,4,0,2241,Kashima Antlers,23985,Kokushikan University,home,5,2,penalty_shootout,120,7573,played,True,120,0,,0,,0,0,0,0,0,2,1,1
+1027157,2008-11-09T07:00:00+00:00,2008-11-09,2008,2007,JAP1,31,0,2241,Kashima Antlers,8344,Albirex Niigata,home,0,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+948660,2008-11-13T10:20:00+00:00,2008-11-13,08/09,2008,FS,1,1,3435,Japan,13674,Syria,home,3,1,regularly_terminated,90,5634,played,True,78,0,,0,,0,0,0,0,1,3,1,0
+3136215,2008-11-14T23:00:00+00:00,2008-11-14,2008,2007,JEMP,5,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,3,4,extra_time,120,7573,not in squad,False,,,,,,,,,,,,,1
+911949,2008-11-19T16:30:00+00:00,2008-11-19,08/09,2008,WMQ1,14,1,3435,Japan,14162,Qatar,away,3,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+1027162,2008-11-23T04:00:00+00:00,2008-11-23,2008,2007,JAP1,32,0,2241,Kashima Antlers,3935,Oita Trinita,away,1,0,regularly_terminated,90,7573,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+1027170,2008-11-29T05:00:00+00:00,2008-11-29,2008,2007,JAP1,33,0,2241,Kashima Antlers,937,Júbilo Iwata,home,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1027178,2008-12-06T05:30:00+00:00,2008-12-06,2008,2007,JAP1,34,0,2241,Kashima Antlers,16032,Hokkaido Consadole Sapporo,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3525660,2009-01-20T10:20:00+00:00,2009-01-20,07/08,2007,ACQU,2,1,3435,Japan,15922,Yemen,home,2,1,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+3525663,2009-01-28T16:15:00+00:00,2009-01-28,07/08,2007,ACQU,3,1,3435,Japan,7214,Bahrain,away,0,1,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+935677,2009-02-03T23:00:00+00:00,2009-02-03,08/09,2008,FS,3,1,3435,Japan,3443,Finland,home,5,1,regularly_terminated,90,5634,played,True,72,0,,2,,0,0,0,0,0,4,1,0
+911952,2009-02-11T10:20:00+00:00,2009-02-11,08/09,2008,WMQ1,15,1,3435,Japan,3433,Australia,home,0,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+1021769,2009-02-28T04:35:00+00:00,2009-02-28,2009,2008,JASP,1,0,2241,Kashima Antlers,596,Gamba Osaka,home,3,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+953500,2009-03-07T07:00:00+00:00,2009-03-07,2009,2008,JAP1,1,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,2,0,regularly_terminated,90,7573,played,True,90,0,,1,,0,0,0,0,1,2,0,1
+1018491,2009-03-11T11:00:00+00:00,2009-03-11,2009,2008,AFCL,1,0,2241,Kashima Antlers,3301,Suwon Samsung Bluewings,away,1,4,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+953544,2009-03-15T05:00:00+00:00,2009-03-15,2009,2008,JAP1,2,0,2241,Kashima Antlers,8344,Albirex Niigata,away,1,2,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1018493,2009-03-18T10:00:00+00:00,2009-03-18,2009,2008,AFCL,2,0,2241,Kashima Antlers,3183,Shanghai Shenhua,home,2,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+953553,2009-03-22T07:00:00+00:00,2009-03-22,2009,2008,JAP1,3,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+911957,2009-03-28T10:23:00+00:00,2009-03-28,08/09,2008,WMQ1,16,1,3435,Japan,7214,Bahrain,home,1,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+953563,2009-04-04T05:00:00+00:00,2009-04-04,2009,2008,JAP1,4,0,2241,Kashima Antlers,593,Kyoto Sanga,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1018495,2009-04-07T11:30:00+00:00,2009-04-07,2009,2008,AFCL,3,0,2241,Kashima Antlers,15356,Warriors FC,away,4,1,regularly_terminated,90,7573,played,True,66,1,,0,,0,0,0,0,0,3,1,1
+953576,2009-04-12T04:00:00+00:00,2009-04-12,2009,2008,JAP1,5,0,2241,Kashima Antlers,6631,FC Tokyo,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+953583,2009-04-18T06:00:00+00:00,2009-04-18,2009,2008,JAP1,6,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,0,0,regularly_terminated,90,7573,played,True,78,0,,0,,0,0,0,0,0,0,0,1
+1018497,2009-04-22T10:00:00+00:00,2009-04-22,2009,2008,AFCL,4,0,2241,Kashima Antlers,15356,Warriors FC,home,5,0,regularly_terminated,90,7573,played,True,57,0,,0,,0,0,0,0,0,4,0,1
+954426,2009-04-25T04:00:00+00:00,2009-04-25,2009,2008,JAP1,7,0,2241,Kashima Antlers,16190,Montedio Yamagata,away,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+954440,2009-04-29T10:00:00+00:00,2009-04-29,2009,2008,JAP1,8,0,2241,Kashima Antlers,3958,Vissel Kobe,home,1,0,regularly_terminated,90,7573,played,True,79,0,,0,,0,0,0,0,0,1,0,1
+954446,2009-05-02T07:00:00+00:00,2009-05-02,2009,2008,JAP1,9,0,2241,Kashima Antlers,672,JEF United Chiba,away,2,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1018499,2009-05-05T06:00:00+00:00,2009-05-05,2009,2008,AFCL,5,0,2241,Kashima Antlers,3301,Suwon Samsung Bluewings,home,3,0,regularly_terminated,90,7573,played,True,55,0,,0,,0,0,0,0,0,2,0,1
+954466,2009-05-10T06:00:00+00:00,2009-05-10,2009,2008,JAP1,11,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,2,1,regularly_terminated,90,7573,played,True,69,0,,0,,0,0,0,0,0,2,1,1
+954472,2009-05-16T07:00:00+00:00,2009-05-16,2009,2008,JAP1,12,0,2241,Kashima Antlers,6632,Kashiwa Reysol,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1018502,2009-05-19T12:00:00+00:00,2009-05-19,2009,2008,AFCL,6,0,2241,Kashima Antlers,3183,Shanghai Shenhua,away,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+954483,2009-05-24T04:00:00+00:00,2009-05-24,2009,2008,JAP1,13,0,2241,Kashima Antlers,596,Gamba Osaka,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+948168,2009-05-27T09:35:00+00:00,2009-05-27,08/09,2008,FS,4,1,3435,Japan,3700,Chile,home,4,0,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+948169,2009-05-31T10:20:00+00:00,2009-05-31,08/09,2008,FS,5,1,3435,Japan,3382,Belgium,home,4,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,4,0,0
+911964,2009-06-06T14:05:00+00:00,2009-06-06,08/09,2008,WMQ1,18,1,3435,Japan,3563,Uzbekistan,away,1,0,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+911969,2009-06-10T10:35:00+00:00,2009-06-10,08/09,2008,WMQ1,19,1,3435,Japan,14162,Qatar,home,1,1,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+911972,2009-06-17T10:20:00+00:00,2009-06-17,08/09,2008,WMQ1,20,1,3435,Japan,3433,Australia,away,1,2,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+954491,2009-06-20T07:00:00+00:00,2009-06-20,2009,2008,JAP1,14,0,2241,Kashima Antlers,937,Júbilo Iwata,home,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1018521,2009-06-24T10:00:00+00:00,2009-06-24,2009,2008,AFCL,7,0,2241,Kashima Antlers,6500,FC Seoul,home,6,7,penalty_shootout,120,7573,played,True,120,0,,0,,0,0,0,0,0,2,2,1
+954504,2009-06-28T07:00:00+00:00,2009-06-28,2009,2008,JAP1,15,0,2241,Kashima Antlers,3935,Oita Trinita,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+954459,2009-07-01T10:00:00+00:00,2009-07-01,2009,2008,JAP1,10,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,3,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+954513,2009-07-05T10:00:00+00:00,2009-07-05,2009,2008,JAP1,16,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,1,1,regularly_terminated,90,7573,played,True,33,0,,0,,0,0,0,0,0,0,0,1
+955969,2009-07-11T09:00:00+00:00,2009-07-11,2009,2008,JAP1,17,0,2241,Kashima Antlers,7452,RB Omiya Ardija,home,2,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1021812,2009-07-15T10:00:00+00:00,2009-07-15,2009,2008,JAPC,8,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,1,0,regularly_terminated,90,7573,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+957231,2009-07-18T10:00:00+00:00,2009-07-18,2009,2008,JAP1,18,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,2,2,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+963222,2009-07-25T10:00:00+00:00,2009-07-25,2009,2008,JAP1,19,0,2241,Kashima Antlers,6632,Kashiwa Reysol,home,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+1021819,2009-07-29T10:00:00+00:00,2009-07-29,2009,2008,JAPC,9,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,0,3,extra_time,120,7573,played,True,120,0,,0,,0,0,0,0,0,0,3,1
+964113,2009-08-01T10:00:00+00:00,2009-08-01,2009,2008,JAP1,20,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+966254,2009-08-15T09:30:00+00:00,2009-08-15,2009,2008,JAP1,21,0,2241,Kashima Antlers,3935,Oita Trinita,home,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+966267,2009-08-19T10:00:00+00:00,2009-08-19,2009,2008,JAP1,22,0,2241,Kashima Antlers,3958,Vissel Kobe,away,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+970471,2009-08-23T09:30:00+00:00,2009-08-23,2009,2008,JAP1,23,0,2241,Kashima Antlers,6631,FC Tokyo,home,3,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+971035,2009-08-29T09:00:00+00:00,2009-08-29,2009,2008,JAP1,24,0,2241,Kashima Antlers,7452,RB Omiya Ardija,away,1,3,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+965010,2009-09-05T12:00:00+00:00,2009-09-05,09/10,2009,FS,3,1,3435,Japan,3379,Netherlands,away,0,3,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+972059,2009-09-08T22:00:00+00:00,2009-09-08,09/10,2009,FS,3,1,3435,Japan,3441,Ghana,away,4,3,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+971057,2009-09-19T07:00:00+00:00,2009-09-19,2009,2008,JAP1,26,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,1,2,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+974530,2009-09-26T09:00:00+00:00,2009-09-26,2009,2008,JAP1,27,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,1,4,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+974907,2009-10-04T07:00:00+00:00,2009-10-04,2009,2008,JAP1,28,0,2241,Kashima Antlers,8344,Albirex Niigata,home,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+971044,2009-10-07T10:00:00+00:00,2009-10-07,2009,2008,JAP1,25,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,2,3,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+3525664,2009-10-08T09:20:00+00:00,2009-10-08,07/08,2007,ACQU,4,1,3435,Japan,15977,Hong Kong,home,6,0,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+972114,2009-10-10T10:20:00+00:00,2009-10-10,09/10,2009,FS,4,1,3435,Japan,3380,Scotland,home,2,0,regularly_terminated,90,5634,played,True,67,0,,0,,0,0,0,0,0,0,0,0
+3135047,2009-10-10T22:00:00+00:00,2009-10-10,2009,2008,JEMP,2,0,2241,Kashima Antlers,23566,Arte Takasaki (-2011),home,1,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+972115,2009-10-14T10:00:00+00:00,2009-10-14,09/10,2009,FS,4,1,3435,Japan,3815,Togo,home,5,0,regularly_terminated,90,5634,played,False,45,0,,0,,0,0,0,0,0,2,0,0
+974916,2009-10-17T10:00:00+00:00,2009-10-17,2009,2008,JAP1,29,0,2241,Kashima Antlers,937,Júbilo Iwata,away,0,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+974920,2009-10-24T07:00:00+00:00,2009-10-24,2009,2008,JAP1,30,0,2241,Kashima Antlers,672,JEF United Chiba,home,3,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+3134010,2009-10-30T23:00:00+00:00,2009-10-30,2009,2008,JEMP,3,0,2241,Kashima Antlers,9597,Avispa Fukuoka,home,3,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+974929,2009-11-08T06:00:00+00:00,2009-11-08,2009,2008,JAP1,31,0,2241,Kashima Antlers,16190,Montedio Yamagata,home,2,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+975231,2009-11-13T23:00:00+00:00,2009-11-13,09/10,2009,FS,5,1,3435,Japan,3806,South Africa,away,0,0,regularly_terminated,90,5634,played,True,71,0,,0,,0,0,0,0,0,0,0,0
+3134002,2009-11-14T06:00:00+00:00,2009-11-14,2009,2008,JEMP,4,0,2241,Kashima Antlers,3958,Vissel Kobe,home,2,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+3525666,2009-11-18T10:30:00+00:00,2009-11-18,07/08,2007,ACQU,5,1,3435,Japan,15977,Hong Kong,away,4,0,regularly_terminated,90,5634,played,True,90,0,,1,,0,0,0,0,0,4,0,0
+974942,2009-11-21T05:00:00+00:00,2009-11-21,2009,2008,JAP1,32,0,2241,Kashima Antlers,593,Kyoto Sanga,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+974947,2009-11-28T05:00:00+00:00,2009-11-28,2009,2008,JAP1,33,0,2241,Kashima Antlers,596,Gamba Osaka,home,5,1,regularly_terminated,90,7573,played,True,76,0,,0,,0,0,0,0,0,3,1,1
+974957,2009-12-05T06:30:00+00:00,2009-12-05,2009,2008,JAP1,34,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,1,0,regularly_terminated,90,7573,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+3133998,2009-12-12T06:00:00+00:00,2009-12-12,2009,2008,JEMP,5,0,2241,Kashima Antlers,596,Gamba Osaka,home,1,2,regularly_terminated,90,7573,played,True,82,0,,0,,0,0,0,0,0,1,2,1
+3525668,2010-01-06T14:15:00+00:00,2010-01-06,07/08,2007,ACQU,6,1,3435,Japan,15922,Yemen,away,3,2,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+991884,2010-02-02T10:10:00+00:00,2010-02-02,09/10,2009,FS,8,1,3435,Japan,3504,Venezuela,home,0,0,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+3542948,2010-02-06T10:15:00+00:00,2010-02-06,2010,2009,EAFC,7,1,3435,Japan,5598,China,home,0,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+3543345,2010-02-11T10:15:00+00:00,2010-02-11,2010,2009,EAFC,8,1,3435,Japan,15977,Hong Kong,home,3,0,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+3543347,2010-02-14T10:15:00+00:00,2010-02-14,2010,2009,EAFC,9,1,3435,Japan,3589,South Korea,home,1,3,regularly_terminated,90,5634,played,True,90,0,,0,,0,0,0,0,0,1,3,0
+1016837,2010-02-23T10:00:00+00:00,2010-02-23,2010,2009,AFCL,1,0,2241,Kashima Antlers,4768,Changchun Yatai,home,1,0,regularly_terminated,90,7573,played,True,84,0,,0,,0,0,0,0,0,1,0,1
+1000492,2010-02-27T04:35:00+00:00,2010-02-27,2010,2009,JASP,1,0,2241,Kashima Antlers,596,Gamba Osaka,home,6,4,penalty_shootout,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3525670,2010-03-03T10:00:00+00:00,2010-03-03,07/08,2007,ACQU,7,1,3435,Japan,7214,Bahrain,home,2,0,regularly_terminated,90,5634,played,True,90,0,,1,,0,0,0,0,1,2,0,0
+998750,2010-03-06T07:00:00+00:00,2010-03-06,2010,2009,JAP1,1,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,2,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+1016870,2010-03-09T10:00:00+00:00,2010-03-09,2010,2009,AFCL,2,0,2241,Kashima Antlers,6502,Jeonbuk Hyundai Motors,away,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1001901,2010-03-14T04:00:00+00:00,2010-03-14,2010,2009,JAP1,2,0,2241,Kashima Antlers,593,Kyoto Sanga,away,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1001909,2010-03-20T07:00:00+00:00,2010-03-20,2010,2009,JAP1,3,0,2241,Kashima Antlers,7452,RB Omiya Ardija,away,1,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1016872,2010-03-24T10:00:00+00:00,2010-03-24,2010,2009,AFCL,3,0,2241,Kashima Antlers,14111,Persipura Jayapura,home,5,0,regularly_terminated,90,7573,played,True,90,0,,1,,0,0,0,0,0,5,0,1
+1001924,2010-03-27T05:00:00+00:00,2010-03-27,2010,2009,JAP1,4,0,2241,Kashima Antlers,16190,Montedio Yamagata,home,3,1,regularly_terminated,90,7573,played,True,79,0,,1,,0,0,0,0,0,3,1,1
+1016873,2010-03-30T09:00:00+00:00,2010-03-30,2010,2009,AFCL,4,0,2241,Kashima Antlers,14111,Persipura Jayapura,away,3,1,regularly_terminated,90,7573,played,True,90,1,,0,,0,0,0,0,0,3,1,1
+1004077,2010-04-04T04:00:00+00:00,2010-04-04,2010,2009,JAP1,5,0,2241,Kashima Antlers,6395,Vegalta Sendai,away,1,2,regularly_terminated,90,7573,played,True,64,0,,0,,0,0,0,0,0,0,2,1
+1004874,2010-04-07T10:20:00+00:00,2010-04-07,09/10,2009,FS,10,1,3435,Japan,3438,Serbia,home,0,3,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+1004095,2010-04-10T10:00:00+00:00,2010-04-10,2010,2009,JAP1,6,0,2241,Kashima Antlers,6631,FC Tokyo,away,1,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1016875,2010-04-14T06:30:00+00:00,2010-04-14,2010,2009,AFCL,5,0,2241,Kashima Antlers,4768,Changchun Yatai,away,1,0,regularly_terminated,90,7573,played,True,88,0,,0,,0,0,0,0,0,1,0,1
+1004277,2010-04-18T06:00:00+00:00,2010-04-18,2010,2009,JAP1,7,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,0,0,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+1004283,2010-04-24T08:00:00+00:00,2010-04-24,2010,2009,JAP1,8,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,3,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,1,3,1,1
+1016878,2010-04-28T10:00:00+00:00,2010-04-28,2010,2009,AFCL,6,0,2241,Kashima Antlers,6502,Jeonbuk Hyundai Motors,home,2,1,regularly_terminated,90,7573,played,True,73,0,,0,,0,0,0,0,0,2,0,1
+1004292,2010-05-01T07:00:00+00:00,2010-05-01,2010,2009,JAP1,9,0,2241,Kashima Antlers,596,Gamba Osaka,home,2,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,1
+1004301,2010-05-05T05:00:00+00:00,2010-05-05,2010,2009,JAP1,10,0,2241,Kashima Antlers,1022,Cerezo Osaka,away,1,2,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1017425,2010-05-12T10:00:00+00:00,2010-05-12,2010,2009,AFCL,7,0,2241,Kashima Antlers,311,Pohang Steelers,home,0,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1019897,2010-05-16T07:00:00+00:00,2010-05-16,2010,2009,JAP1,12,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,4,1,regularly_terminated,90,7573,in squad,False,,,,,,,,,,,,,1
+1023196,2010-05-24T10:20:00+00:00,2010-05-24,09/10,2009,FS,13,1,3435,Japan,3589,South Korea,home,0,2,regularly_terminated,90,5634,not in squad,False,,,,,,,,,,,,,0
+1023694,2010-05-30T12:15:00+00:00,2010-05-30,09/10,2009,FS,14,1,3435,Japan,3299,England,away,1,2,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+1024512,2010-06-03T22:00:00+00:00,2010-06-03,09/10,2009,FS,12,1,3435,Japan,3591,Ivory Coast,away,0,2,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+986788,2010-06-14T14:00:00+00:00,2010-06-14,2010,2009,FIWC,1,1,3435,Japan,3434,Cameroon,away,1,0,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+986801,2010-06-19T11:30:00+00:00,2010-06-19,2010,2009,FIWC,2,1,3435,Japan,3379,Netherlands,away,0,1,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+986816,2010-06-24T18:30:00+00:00,2010-06-24,2010,2009,FIWC,3,1,3435,Japan,3436,Denmark,away,3,1,regularly_terminated,90,5634,in squad,False,,,,,,,,,,,,,0
+1027049,2010-06-29T14:00:00+00:00,2010-06-29,2010,2009,FIWC,4,1,3435,Japan,3581,Paraguay,away,3,5,penalty_shootout,120,5634,in squad,False,,,,,,,,,,,,,0
+1055645,2010-08-07T15:45:00+00:00,2010-08-07,10/11,2010,DFL,1,0,33,FC Schalke 04,27,FC Bayern Munich,away,0,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1024564,2010-08-16T18:30:00+00:00,2010-08-16,10/11,2010,DFB,1,0,33,FC Schalke 04,83,VfR Aalen,away,2,1,regularly_terminated,90,149,played,True,45,0,,0,,0,0,0,0,0,2,0,1
+1029858,2010-08-21T16:30:00+00:00,2010-08-21,10/11,2010,L1,1,0,33,FC Schalke 04,41,Hamburger SV,away,1,2,regularly_terminated,90,149,played,False,31,0,,0,,0,0,0,0,0,1,1,1
+1029961,2010-08-28T13:30:00+00:00,2010-08-28,10/11,2010,L1,2,0,33,FC Schalke 04,42,Hannover 96,home,1,2,regularly_terminated,90,149,played,True,62,0,,0,,0,0,0,0,0,0,2,1
+1051960,2010-09-04T10:20:00+00:00,2010-09-04,10/11,2010,FS,1,1,3435,Japan,3581,Paraguay,home,1,0,regularly_terminated,90,10923,played,True,89,0,,0,,0,0,0,0,1,1,0,0
+1051959,2010-09-07T10:45:00+00:00,2010-09-07,10/11,2010,FS,2,1,3435,Japan,13342,Guatemala,home,2,1,regularly_terminated,90,10923,in squad,False,,,,,,,,,,,,,0
+1029974,2010-09-10T18:30:00+00:00,2010-09-10,10/11,2010,L1,3,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,0,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+1050070,2010-09-14T18:45:00+00:00,2010-09-14,10/11,2010,CL,1,0,33,FC Schalke 04,1041,Olympique Lyon,away,0,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,1
+1029980,2010-09-19T15:30:00+00:00,2010-09-19,10/11,2010,L1,4,0,33,FC Schalke 04,16,Borussia Dortmund,home,1,3,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+1029994,2010-09-22T18:00:00+00:00,2010-09-22,10/11,2010,L1,5,0,33,FC Schalke 04,60,SC Freiburg,away,2,1,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+1029998,2010-09-25T13:30:00+00:00,2010-09-25,10/11,2010,L1,6,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,2,2,regularly_terminated,90,149,played,False,45,0,,0,,0,0,0,0,0,2,0,1
+1050095,2010-09-29T18:45:00+00:00,2010-09-29,10/11,2010,CL,2,0,33,FC Schalke 04,294,SL Benfica,home,2,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+1030014,2010-10-02T13:30:00+00:00,2010-10-02,10/11,2010,L1,7,0,33,FC Schalke 04,4,1.FC Nuremberg,away,1,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+1057709,2010-10-08T10:50:00+00:00,2010-10-08,10/11,2010,FS,1,1,3435,Japan,3437,Argentina,home,1,0,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+1059326,2010-10-11T22:00:00+00:00,2010-10-11,10/11,2010,FS,4,1,3435,Japan,3589,South Korea,away,0,0,regularly_terminated,90,628,played,False,75,0,,0,,0,0,0,0,0,0,0,0
+1030016,2010-10-16T13:30:00+00:00,2010-10-16,10/11,2010,L1,8,0,33,FC Schalke 04,79,VfB Stuttgart,home,2,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1050111,2010-10-20T18:45:00+00:00,2010-10-20,10/11,2010,CL,3,0,33,FC Schalke 04,1017,Hapoel Tel Aviv,home,3,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1030028,2010-10-23T13:30:00+00:00,2010-10-23,10/11,2010,L1,9,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,0,regularly_terminated,90,149,played,True,85,0,,0,,0,0,0,0,0,0,0,1
+1049673,2010-10-26T18:30:00+00:00,2010-10-26,10/11,2010,DFB,2,0,33,FC Schalke 04,293,FSV Frankfurt,away,1,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1030034,2010-10-30T16:30:00+00:00,2010-10-30,10/11,2010,L1,10,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,0,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1050120,2010-11-02T19:45:00+00:00,2010-11-02,10/11,2010,CL,4,0,33,FC Schalke 04,1017,Hapoel Tel Aviv,away,0,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1030042,2010-11-05T19:30:00+00:00,2010-11-05,10/11,2010,L1,11,0,33,FC Schalke 04,35,FC St. Pauli,home,3,0,regularly_terminated,90,149,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+1030054,2010-11-13T14:30:00+00:00,2010-11-13,10/11,2010,L1,12,0,33,FC Schalke 04,82,VfL Wolfsburg,away,2,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+1030060,2010-11-20T14:30:00+00:00,2010-11-20,10/11,2010,L1,13,0,33,FC Schalke 04,86,SV Werder Bremen,home,4,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,4,0,1
+1050143,2010-11-24T19:45:00+00:00,2010-11-24,10/11,2010,CL,5,0,33,FC Schalke 04,1041,Olympique Lyon,home,3,0,regularly_terminated,90,149,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+1030077,2010-11-27T14:30:00+00:00,2010-11-27,10/11,2010,L1,14,0,33,FC Schalke 04,2,1.FC Kaiserslautern,away,0,5,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,5,1
+1030078,2010-12-04T17:30:00+00:00,2010-12-04,10/11,2010,L1,15,0,33,FC Schalke 04,27,FC Bayern Munich,home,2,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1050151,2010-12-07T19:45:00+00:00,2010-12-07,10/11,2010,CL,6,0,33,FC Schalke 04,294,SL Benfica,away,2,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1030090,2010-12-12T16:30:00+00:00,2010-12-12,10/11,2010,L1,16,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,0,regularly_terminated,90,149,played,True,87,0,,0,,0,0,0,0,0,1,0,1
+1030096,2010-12-18T14:30:00+00:00,2010-12-18,10/11,2010,L1,17,0,33,FC Schalke 04,3,1.FC Köln,home,3,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1061430,2010-12-21T19:30:00+00:00,2010-12-21,10/11,2010,DFB,3,0,33,FC Schalke 04,167,FC Augsburg,away,1,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1023742,2011-01-09T13:15:00+00:00,2011-01-09,2011,2010,AFAC,1,1,3435,Japan,15737,Jordan,away,1,1,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1023751,2011-01-13T16:15:00+00:00,2011-01-13,2011,2010,AFAC,2,1,3435,Japan,13674,Syria,away,2,1,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,1,2,1,0
+1030109,2011-01-15T17:30:00+00:00,2011-01-15,10/11,2010,L1,18,0,33,FC Schalke 04,41,Hamburger SV,home,0,1,regularly_terminated,90,149,absent,False,,,,,,,,,,,,,0
+1023758,2011-01-17T13:15:00+00:00,2011-01-17,2011,2010,AFAC,3,1,3435,Japan,3807,Saudi Arabia,away,5,0,regularly_terminated,90,628,played,True,45,0,,0,,0,0,0,0,1,3,0,0
+1074104,2011-01-21T15:25:00+00:00,2011-01-21,2011,2010,AFAC,4,1,3435,Japan,14162,Qatar,away,3,2,regularly_terminated,90,628,absent,False,,,,,,,,,,,,,0
+1030138,2011-01-22T14:30:00+00:00,2011-01-22,10/11,2010,L1,19,0,33,FC Schalke 04,42,Hannover 96,away,1,0,regularly_terminated,90,149,absent,False,,,,,,,,,,,,,0
+1074870,2011-01-25T13:25:00+00:00,2011-01-25,2011,2010,AFAC,5,1,3435,Japan,3589,South Korea,away,5,3,penalty_shootout,120,628,played,True,120,0,,0,,0,0,0,0,1,2,2,0
+1074097,2011-01-25T19:30:00+00:00,2011-01-25,10/11,2010,DFB,4,0,33,FC Schalke 04,4,1.FC Nuremberg,home,3,2,extra_time,120,149,not in squad,False,,,,,,,,,,,,,1
+1030147,2011-01-29T14:30:00+00:00,2011-01-29,10/11,2010,L1,20,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,0,1,regularly_terminated,90,149,absent,False,,,,,,,,,,,,,0
+1074995,2011-01-29T15:00:00+00:00,2011-01-29,2011,2010,AFAC,7,1,3435,Japan,3433,Australia,away,1,0,extra_time,120,628,played,True,120,0,,0,,0,0,0,0,0,1,0,0
+1030260,2011-02-04T19:30:00+00:00,2011-02-04,10/11,2010,L1,21,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1030190,2011-02-12T14:30:00+00:00,2011-02-12,10/11,2010,L1,22,0,33,FC Schalke 04,60,SC Freiburg,home,1,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1069433,2011-02-15T19:45:00+00:00,2011-02-15,10/11,2010,CL,7,0,33,FC Schalke 04,1049,Valencia CF,away,1,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1030211,2011-02-20T16:30:00+00:00,2011-02-20,10/11,2010,L1,23,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1030216,2011-02-26T14:30:00+00:00,2011-02-26,10/11,2010,L1,24,0,33,FC Schalke 04,4,1.FC Nuremberg,home,1,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1076138,2011-03-02T19:30:00+00:00,2011-03-02,10/11,2010,DFB,5,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+1030226,2011-03-05T14:30:00+00:00,2011-03-05,10/11,2010,L1,25,0,33,FC Schalke 04,79,VfB Stuttgart,away,0,1,regularly_terminated,90,149,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+1083670,2011-03-09T19:45:00+00:00,2011-03-09,10/11,2010,CL,8,0,33,FC Schalke 04,1049,Valencia CF,home,3,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1030234,2011-03-12T14:30:00+00:00,2011-03-12,10/11,2010,L1,26,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,2,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1030242,2011-03-20T14:30:00+00:00,2011-03-20,10/11,2010,L1,27,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,0,2,regularly_terminated,90,55,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+1030259,2011-04-01T18:30:00+00:00,2011-04-01,10/11,2010,L1,28,0,33,FC Schalke 04,35,FC St. Pauli,away,2,0,suspended,88,196,played,True,88,0,,0,,0,0,0,0,0,2,0,1
+1088513,2011-04-05T18:45:00+00:00,2011-04-05,10/11,2010,CL,9,0,33,FC Schalke 04,46,Inter Milan,away,5,2,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,5,2,1
+1030261,2011-04-09T13:30:00+00:00,2011-04-09,10/11,2010,L1,29,0,33,FC Schalke 04,82,VfL Wolfsburg,home,1,0,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1088517,2011-04-13T18:45:00+00:00,2011-04-13,10/11,2010,CL,10,0,33,FC Schalke 04,46,Inter Milan,home,2,1,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1030271,2011-04-16T16:30:00+00:00,2011-04-16,10/11,2010,L1,30,0,33,FC Schalke 04,86,SV Werder Bremen,away,1,1,regularly_terminated,90,196,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+1030279,2011-04-23T13:30:00+00:00,2011-04-23,10/11,2010,L1,31,0,33,FC Schalke 04,2,1.FC Kaiserslautern,home,0,1,regularly_terminated,90,196,in squad,False,,,,,,,,,,,,,0
+1093387,2011-04-26T18:45:00+00:00,2011-04-26,10/11,2010,CL,11,0,33,FC Schalke 04,985,Manchester United,home,0,2,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1030288,2011-04-30T16:30:00+00:00,2011-04-30,10/11,2010,L1,32,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,4,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+1093388,2011-05-04T18:45:00+00:00,2011-05-04,10/11,2010,CL,12,0,33,FC Schalke 04,985,Manchester United,away,1,4,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+1030297,2011-05-07T13:30:00+00:00,2011-05-07,10/11,2010,L1,33,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,1,3,regularly_terminated,90,196,played,True,84,0,,0,,0,0,0,0,0,1,2,1
+1030311,2011-05-14T13:30:00+00:00,2011-05-14,10/11,2010,L1,34,0,33,FC Schalke 04,3,1.FC Köln,away,1,2,regularly_terminated,90,196,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+1082782,2011-05-21T18:00:00+00:00,2011-05-21,10/11,2010,DFB,6,0,33,FC Schalke 04,52,MSV Duisburg,away,5,0,regularly_terminated,90,196,played,False,9,0,,0,,0,0,0,0,0,0,0,1
+1107345,2011-06-01T10:20:00+00:00,2011-06-01,10/11,2010,FS,5,1,3435,Japan,3584,Peru,home,0,0,regularly_terminated,90,628,in squad,False,,,,,,,,,,,,,0
+1107346,2011-06-07T10:30:00+00:00,2011-06-07,10/11,2010,FS,6,1,3435,Japan,3445,Czechia,home,0,0,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+1128250,2011-07-23T18:30:00+00:00,2011-07-23,11/12,2011,DFL,1,0,33,FC Schalke 04,16,Borussia Dortmund,home,4,3,penalty_shootout,90,196,in squad,False,,,,,,,,,,,,,0
+1115085,2011-07-31T15:30:00+00:00,2011-07-31,11/12,2011,DFB,1,0,33,FC Schalke 04,2983,FC Teningen,away,11,1,regularly_terminated,90,196,in squad,False,,,,,,,,,,,,,1
+1121018,2011-08-06T13:30:00+00:00,2011-08-06,11/12,2011,L1,1,0,33,FC Schalke 04,79,VfB Stuttgart,away,0,3,regularly_terminated,90,196,in squad,False,,,,,,,,,,,,,0
+1135418,2011-08-10T10:33:00+00:00,2011-08-10,11/12,2011,FS,1,1,3435,Japan,3589,South Korea,home,3,0,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+1121033,2011-08-13T13:40:00+00:00,2011-08-13,11/12,2011,L1,2,0,33,FC Schalke 04,3,1.FC Köln,home,5,1,regularly_terminated,90,196,in squad,False,,,,,,,,,,,,,0
+1135827,2011-08-18T16:30:00+00:00,2011-08-18,11/12,2011,ELQ,7,0,33,FC Schalke 04,1008,HJK Helsinki,away,0,2,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1121045,2011-08-21T13:30:00+00:00,2011-08-21,11/12,2011,L1,3,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,4,2,regularly_terminated,90,196,in squad,False,,,,,,,,,,,,,0
+1135828,2011-08-25T18:20:00+00:00,2011-08-25,11/12,2011,ELQ,8,0,33,FC Schalke 04,1008,HJK Helsinki,home,6,1,regularly_terminated,90,196,played,False,12,0,,0,,0,0,0,0,0,1,0,1
+1121051,2011-08-28T15:30:00+00:00,2011-08-28,11/12,2011,L1,4,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,1,0,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1135453,2011-09-01T22:00:00+00:00,2011-09-01,11/12,2011,WMQ1,5,1,3435,Japan,15457,North Korea,home,1,0,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+1135463,2011-09-05T22:00:00+00:00,2011-09-05,11/12,2011,WMQ1,6,1,3435,Japan,3563,Uzbekistan,away,1,1,regularly_terminated,90,628,played,True,90,0,,1,,0,0,0,0,0,1,1,0
+1121065,2011-09-11T15:30:00+00:00,2011-09-11,11/12,2011,L1,5,0,33,FC Schalke 04,82,VfL Wolfsburg,away,1,2,regularly_terminated,90,196,in squad,False,,,,,,,,,,,,,0
+1144549,2011-09-15T19:05:00+00:00,2011-09-15,11/12,2011,EL,3,0,33,FC Schalke 04,301,FCSB,away,0,0,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1121069,2011-09-18T15:30:00+00:00,2011-09-18,11/12,2011,L1,6,0,33,FC Schalke 04,27,FC Bayern Munich,home,0,2,regularly_terminated,90,196,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1121078,2011-09-24T13:30:00+00:00,2011-09-24,11/12,2011,L1,7,0,33,FC Schalke 04,60,SC Freiburg,home,4,2,regularly_terminated,90,55,played,True,90,0,,1,,0,0,0,0,0,4,2,1
+1145836,2011-09-29T17:00:00+00:00,2011-09-29,11/12,2011,EL,4,0,33,FC Schalke 04,1064,Maccabi Haifa,home,3,1,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,1
+1121088,2011-10-02T15:30:00+00:00,2011-10-02,11/12,2011,L1,8,0,33,FC Schalke 04,41,Hamburger SV,away,2,1,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,0
+1144437,2011-10-07T10:45:00+00:00,2011-10-07,11/12,2011,FS,1,1,3435,Japan,8778,Vietnam,home,1,0,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+1140483,2011-10-11T10:45:00+00:00,2011-10-11,11/12,2011,WMQ1,7,1,3435,Japan,13975,Tajikistan,home,8,0,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+1121096,2011-10-15T16:30:00+00:00,2011-10-15,11/12,2011,L1,9,0,33,FC Schalke 04,2,1.FC Kaiserslautern,home,1,2,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,0
+1145858,2011-10-20T17:00:00+00:00,2011-10-20,11/12,2011,EL,5,0,33,FC Schalke 04,2156,AEK Larnaca,away,5,0,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,1
+1121105,2011-10-23T13:30:00+00:00,2011-10-23,11/12,2011,L1,10,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,1,0,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,0
+1136315,2011-10-26T17:00:00+00:00,2011-10-26,11/12,2011,DFB,2,0,33,FC Schalke 04,48,Karlsruher SC,away,2,0,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,1
+1121114,2011-10-29T13:30:00+00:00,2011-10-29,11/12,2011,L1,11,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,3,1,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+1145880,2011-11-03T20:05:00+00:00,2011-11-03,11/12,2011,EL,6,0,33,FC Schalke 04,2156,AEK Larnaca,home,0,0,regularly_terminated,90,300,played,True,77,0,,0,,0,0,0,0,0,0,0,1
+1121125,2011-11-06T14:30:00+00:00,2011-11-06,11/12,2011,L1,12,0,33,FC Schalke 04,42,Hannover 96,away,2,2,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+1140484,2011-11-11T09:00:00+00:00,2011-11-11,11/12,2011,WMQ1,8,1,3435,Japan,13975,Tajikistan,away,4,0,regularly_terminated,90,628,played,True,89,0,,0,,0,0,0,0,0,3,0,0
+1135518,2011-11-15T07:00:00+00:00,2011-11-15,11/12,2011,WMQ1,9,1,3435,Japan,15457,North Korea,away,0,1,regularly_terminated,90,628,played,False,28,0,,0,,0,0,0,0,0,0,0,0
+1121132,2011-11-19T14:30:00+00:00,2011-11-19,11/12,2011,L1,13,0,33,FC Schalke 04,4,1.FC Nuremberg,home,4,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+1121140,2011-11-26T14:30:00+00:00,2011-11-26,11/12,2011,L1,14,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,2,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+1146164,2011-12-01T18:00:00+00:00,2011-12-01,11/12,2011,EL,7,0,33,FC Schalke 04,301,FCSB,home,2,1,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,1
+1121151,2011-12-04T16:30:00+00:00,2011-12-04,11/12,2011,L1,15,0,33,FC Schalke 04,167,FC Augsburg,home,3,1,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+1121166,2011-12-09T19:30:00+00:00,2011-12-09,11/12,2011,L1,16,0,33,FC Schalke 04,44,Hertha BSC,away,2,1,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,0
+1146220,2011-12-14T20:05:00+00:00,2011-12-14,11/12,2011,EL,8,0,33,FC Schalke 04,1064,Maccabi Haifa,away,3,0,regularly_terminated,90,55,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1121169,2011-12-17T17:30:00+00:00,2011-12-17,11/12,2011,L1,17,0,33,FC Schalke 04,86,SV Werder Bremen,home,5,0,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,0
+1161270,2011-12-21T19:30:00+00:00,2011-12-21,11/12,2011,DFB,3,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,3,regularly_terminated,90,55,not in squad,False,,,,,,,,,,,,,1
+1121180,2012-01-21T14:30:00+00:00,2012-01-21,11/12,2011,L1,18,0,33,FC Schalke 04,79,VfB Stuttgart,home,3,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1121186,2012-01-28T17:30:00+00:00,2012-01-28,11/12,2011,L1,19,0,33,FC Schalke 04,3,1.FC Köln,away,4,1,regularly_terminated,90,300,played,True,45,0,,0,,0,0,0,0,1,0,1,1
+1121198,2012-02-04T14:30:00+00:00,2012-02-04,11/12,2011,L1,20,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,1,1,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,0
+1121204,2012-02-11T17:30:00+00:00,2012-02-11,11/12,2011,L1,21,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,0,3,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,0
+1182343,2012-02-16T18:00:00+00:00,2012-02-16,11/12,2011,EL,9,0,33,FC Schalke 04,941,FC Viktoria Plzen,away,1,1,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,1
+1121218,2012-02-19T14:30:00+00:00,2012-02-19,11/12,2011,L1,22,0,33,FC Schalke 04,82,VfL Wolfsburg,home,4,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+1182357,2012-02-23T20:05:00+00:00,2012-02-23,11/12,2011,EL,10,0,33,FC Schalke 04,941,FC Viktoria Plzen,home,3,1,extra_time,120,300,in squad,False,,,,,,,,,,,,,1
+1179882,2012-02-24T10:24:00+00:00,2012-02-24,11/12,2011,FS,1,1,3435,Japan,3574,Iceland,home,3,1,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+1121222,2012-02-26T14:30:00+00:00,2012-02-26,11/12,2011,L1,23,0,33,FC Schalke 04,27,FC Bayern Munich,away,0,2,regularly_terminated,90,300,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+1135539,2012-02-29T10:30:00+00:00,2012-02-29,11/12,2011,WMQ1,10,1,3435,Japan,3563,Uzbekistan,home,0,1,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1121231,2012-03-03T14:30:00+00:00,2012-03-03,11/12,2011,L1,24,0,33,FC Schalke 04,60,SC Freiburg,away,1,2,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+1187752,2012-03-08T18:00:00+00:00,2012-03-08,11/12,2011,EL,11,0,33,FC Schalke 04,317,FC Twente Enschede,away,0,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1121240,2012-03-11T16:30:00+00:00,2012-03-11,11/12,2011,L1,25,0,33,FC Schalke 04,41,Hamburger SV,home,3,1,regularly_terminated,90,300,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+1187760,2012-03-15T20:05:00+00:00,2012-03-15,11/12,2011,EL,12,0,33,FC Schalke 04,317,FC Twente Enschede,home,4,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1121253,2012-03-18T14:30:00+00:00,2012-03-18,11/12,2011,L1,26,0,33,FC Schalke 04,2,1.FC Kaiserslautern,away,4,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1121258,2012-03-24T17:30:00+00:00,2012-03-24,11/12,2011,L1,27,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,2,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1193032,2012-03-29T19:05:00+00:00,2012-03-29,11/12,2011,EL,13,0,33,FC Schalke 04,621,Athletic Bilbao,home,2,4,regularly_terminated,90,300,played,True,90,0,,1,,0,0,0,0,1,2,4,1
+1121267,2012-04-01T15:30:00+00:00,2012-04-01,11/12,2011,L1,28,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,1,1,regularly_terminated,90,300,played,True,55,0,,0,,0,0,0,0,0,0,1,1
+1193036,2012-04-05T19:05:00+00:00,2012-04-05,11/12,2011,EL,14,0,33,FC Schalke 04,621,Athletic Bilbao,away,2,2,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,1
+1121278,2012-04-08T13:30:00+00:00,2012-04-08,11/12,2011,L1,29,0,33,FC Schalke 04,42,Hannover 96,home,3,0,regularly_terminated,90,300,played,True,83,0,,0,,0,0,0,0,0,3,0,1
+1121285,2012-04-11T18:00:00+00:00,2012-04-11,11/12,2011,L1,30,0,33,FC Schalke 04,4,1.FC Nuremberg,away,1,4,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+1121293,2012-04-14T13:30:00+00:00,2012-04-14,11/12,2011,L1,31,0,33,FC Schalke 04,16,Borussia Dortmund,home,1,2,regularly_terminated,90,300,played,True,86,0,,0,,0,0,0,0,0,1,2,1
+1121304,2012-04-22T13:30:00+00:00,2012-04-22,11/12,2011,L1,32,0,33,FC Schalke 04,167,FC Augsburg,away,1,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1121319,2012-04-28T13:30:00+00:00,2012-04-28,11/12,2011,L1,33,0,33,FC Schalke 04,44,Hertha BSC,home,4,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+1121322,2012-05-05T13:30:00+00:00,2012-05-05,11/12,2011,L1,34,0,33,FC Schalke 04,86,SV Werder Bremen,away,3,2,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2211843,2012-05-23T10:15:00+00:00,2012-05-23,11/12,2011,FS,1,1,3435,Japan,8605,Azerbaijan,home,2,0,regularly_terminated,90,628,played,True,45,0,,0,,0,0,0,0,0,1,0,0
+1191719,2012-06-03T10:30:00+00:00,2012-06-03,11/12,2011,WMQ1,11,1,3435,Japan,14165,Oman,home,3,0,regularly_terminated,90,628,played,True,57,0,,0,,0,0,0,0,1,3,0,0
+1191723,2012-06-08T10:30:00+00:00,2012-06-08,11/12,2011,WMQ1,12,1,3435,Japan,15737,Jordan,home,6,0,regularly_terminated,90,628,played,True,90,0,,1,,0,0,0,0,0,6,0,0
+1191726,2012-06-12T10:00:00+00:00,2012-06-12,11/12,2011,WMQ1,13,1,3435,Japan,3433,Australia,away,1,1,regularly_terminated,90,628,played,True,73,0,,0,,0,0,0,0,1,1,1,0
+2254276,2012-08-15T10:30:00+00:00,2012-08-15,12/13,2012,FS,1,1,3435,Japan,3504,Venezuela,home,1,1,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+2221775,2012-08-19T14:00:00+00:00,2012-08-19,12/13,2012,DFB,1,0,33,FC Schalke 04,1,1.FC Saarbrücken,away,5,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+2222536,2012-08-26T15:30:00+00:00,2012-08-26,12/13,2012,L1,1,0,33,FC Schalke 04,42,Hannover 96,away,2,2,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2231391,2012-09-01T13:30:00+00:00,2012-09-01,12/13,2012,L1,2,0,33,FC Schalke 04,167,FC Augsburg,home,3,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2254277,2012-09-06T10:20:00+00:00,2012-09-06,12/13,2012,FS,5,1,3435,Japan,5147,United Arab Emirates,home,1,0,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+2261970,2012-09-11T10:34:00+00:00,2012-09-11,11/12,2011,WMQ1,14,1,3435,Japan,3560,Iraq,home,1,0,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+2231422,2012-09-15T16:30:00+00:00,2012-09-15,12/13,2012,L1,3,0,33,FC Schalke 04,65,SpVgg Greuther Fürth,away,2,0,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+2262150,2012-09-18T18:45:00+00:00,2012-09-18,12/13,2012,CL,1,0,33,FC Schalke 04,683,Olympiacos Piraeus,away,2,1,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,1
+2231423,2012-09-22T13:30:00+00:00,2012-09-22,12/13,2012,L1,4,0,33,FC Schalke 04,27,FC Bayern Munich,home,0,2,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+2231438,2012-09-25T18:00:00+00:00,2012-09-25,12/13,2012,L1,5,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,3,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2231397,2012-09-28T18:30:00+00:00,2012-09-28,12/13,2012,L1,6,0,33,FC Schalke 04,38,Fortuna Düsseldorf,away,2,2,regularly_terminated,90,300,in squad,False,,,,,,,,,,,,,0
+2262175,2012-10-03T18:45:00+00:00,2012-10-03,12/13,2012,CL,2,0,33,FC Schalke 04,969,Montpellier HSC,home,2,2,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2231406,2012-10-06T13:30:00+00:00,2012-10-06,12/13,2012,L1,7,0,33,FC Schalke 04,82,VfL Wolfsburg,home,3,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2262307,2012-10-12T19:00:00+00:00,2012-10-12,12/13,2012,FS,2,1,3435,Japan,3377,France,away,1,0,regularly_terminated,90,628,played,False,4,0,,0,,0,0,0,0,0,1,0,0
+2268854,2012-10-16T12:10:00+00:00,2012-10-16,12/13,2012,FS,6,1,3435,Japan,3439,Brazil,away,0,4,regularly_terminated,90,628,played,True,45,0,,0,,0,0,0,0,0,0,2,0
+2231504,2012-10-20T13:30:00+00:00,2012-10-20,12/13,2012,L1,8,0,33,FC Schalke 04,16,Borussia Dortmund,away,2,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2262189,2012-10-24T18:45:00+00:00,2012-10-24,12/13,2012,CL,3,0,33,FC Schalke 04,11,Arsenal FC,away,2,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2231491,2012-10-27T13:30:00+00:00,2012-10-27,12/13,2012,L1,9,0,33,FC Schalke 04,4,1.FC Nuremberg,home,1,0,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2258319,2012-10-30T19:30:00+00:00,2012-10-30,12/13,2012,DFB,2,0,33,FC Schalke 04,254,SV Sandhausen,home,3,0,regularly_terminated,90,300,not in squad,False,,,,,,,,,,,,,1
+2231497,2012-11-03T14:30:00+00:00,2012-11-03,12/13,2012,L1,10,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,2,3,regularly_terminated,90,300,played,True,90,1,,0,,0,0,0,0,0,2,3,1
+2262197,2012-11-06T19:45:00+00:00,2012-11-06,12/13,2012,CL,4,0,33,FC Schalke 04,11,Arsenal FC,home,2,2,regularly_terminated,90,300,played,True,25,0,,0,,0,0,0,0,0,0,1,1
+2231448,2012-11-10T14:30:00+00:00,2012-11-10,12/13,2012,L1,11,0,33,FC Schalke 04,86,SV Werder Bremen,home,2,1,regularly_terminated,90,300,injured,False,,,,,,,,,,,,,0
+2261985,2012-11-14T11:30:00+00:00,2012-11-14,11/12,2011,WMQ1,16,1,3435,Japan,14165,Oman,away,2,1,regularly_terminated,90,628,injured,False,,,,,,,,,,,,,0
+2231477,2012-11-17T17:30:00+00:00,2012-11-17,12/13,2012,L1,12,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,0,2,regularly_terminated,90,300,injured,False,,,,,,,,,,,,,0
+2262222,2012-11-21T19:45:00+00:00,2012-11-21,12/13,2012,CL,5,0,33,FC Schalke 04,683,Olympiacos Piraeus,home,1,0,regularly_terminated,90,300,injured,False,,,,,,,,,,,,,1
+2231453,2012-11-24T14:30:00+00:00,2012-11-24,12/13,2012,L1,13,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,1,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2231439,2012-11-27T19:00:00+00:00,2012-11-27,12/13,2012,L1,14,0,33,FC Schalke 04,41,Hamburger SV,away,1,3,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2231442,2012-12-01T14:30:00+00:00,2012-12-01,12/13,2012,L1,15,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,1,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2262230,2012-12-04T19:45:00+00:00,2012-12-04,12/13,2012,CL,6,0,33,FC Schalke 04,969,Montpellier HSC,away,1,1,regularly_terminated,90,300,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2231509,2012-12-08T14:30:00+00:00,2012-12-08,12/13,2012,L1,16,0,33,FC Schalke 04,79,VfB Stuttgart,away,1,3,regularly_terminated,90,300,played,True,71,0,,0,,0,0,0,0,0,1,3,1
+2231522,2012-12-15T17:30:00+00:00,2012-12-15,12/13,2012,L1,17,0,33,FC Schalke 04,60,SC Freiburg,home,1,3,regularly_terminated,90,300,played,True,29,0,,0,,0,0,0,0,0,1,1,1
+2271114,2012-12-18T18:00:00+00:00,2012-12-18,12/13,2012,DFB,3,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,1,2,regularly_terminated,90,12312,not in squad,False,,,,,,,,,,,,,1
+2231557,2013-01-18T19:30:00+00:00,2013-01-18,12/13,2012,L1,18,0,33,FC Schalke 04,42,Hannover 96,home,5,4,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,1,5,4,1
+2231570,2013-01-26T14:30:00+00:00,2013-01-26,12/13,2012,L1,19,0,33,FC Schalke 04,167,FC Augsburg,away,0,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2231572,2013-02-02T14:30:00+00:00,2013-02-02,12/13,2012,L1,20,0,33,FC Schalke 04,65,SpVgg Greuther Fürth,home,1,2,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2289026,2013-02-06T10:20:00+00:00,2013-02-06,12/13,2012,FS,5,1,3435,Japan,3555,Latvia,home,3,0,regularly_terminated,90,628,played,True,62,0,,1,,0,0,0,0,0,3,0,0
+2231546,2013-02-09T17:30:00+00:00,2013-02-09,12/13,2012,L1,21,0,33,FC Schalke 04,27,FC Bayern Munich,away,0,4,regularly_terminated,90,12312,not in squad,False,,,,,,,,,,,,,0
+2231531,2013-02-16T14:30:00+00:00,2013-02-16,12/13,2012,L1,22,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,2,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2284440,2013-02-20T19:45:00+00:00,2013-02-20,12/13,2012,CL,7,0,33,FC Schalke 04,141,Galatasaray,away,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,1
+2231577,2013-02-23T17:30:00+00:00,2013-02-23,12/13,2012,L1,23,0,33,FC Schalke 04,38,Fortuna Düsseldorf,home,2,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2231612,2013-03-02T14:30:00+00:00,2013-03-02,12/13,2012,L1,24,0,33,FC Schalke 04,82,VfL Wolfsburg,away,4,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2231598,2013-03-09T14:30:00+00:00,2013-03-09,12/13,2012,L1,25,0,33,FC Schalke 04,16,Borussia Dortmund,home,2,1,regularly_terminated,90,12312,played,True,90,0,,2,,0,0,0,0,0,2,1,1
+2284441,2013-03-12T19:45:00+00:00,2013-03-12,12/13,2012,CL,8,0,33,FC Schalke 04,141,Galatasaray,home,2,3,regularly_terminated,90,12312,played,True,90,0,,1,,0,0,0,0,0,2,3,1
+2231613,2013-03-16T14:30:00+00:00,2013-03-16,12/13,2012,L1,26,0,33,FC Schalke 04,4,1.FC Nuremberg,away,0,3,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2289027,2013-03-22T17:00:00+00:00,2013-03-22,12/13,2012,FS,6,1,3435,Japan,3510,Canada,away,2,1,regularly_terminated,90,628,played,True,45,0,,0,,0,0,0,0,0,1,0,0
+2261988,2013-03-26T14:00:00+00:00,2013-03-26,11/12,2011,WMQ1,17,1,3435,Japan,15737,Jordan,away,1,2,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+2231623,2013-03-30T14:30:00+00:00,2013-03-30,12/13,2012,L1,27,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,3,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2231635,2013-04-06T13:30:00+00:00,2013-04-06,12/13,2012,L1,28,0,33,FC Schalke 04,86,SV Werder Bremen,away,2,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2231636,2013-04-13T16:30:00+00:00,2013-04-13,12/13,2012,L1,29,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,2,2,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2231638,2013-04-20T13:30:00+00:00,2013-04-20,12/13,2012,L1,30,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2231604,2013-04-28T15:30:00+00:00,2013-04-28,12/13,2012,L1,31,0,33,FC Schalke 04,41,Hamburger SV,home,4,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2231679,2013-05-03T18:30:00+00:00,2013-05-03,12/13,2012,L1,32,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,0,regularly_terminated,90,12312,played,True,45,0,,0,,0,0,0,0,0,0,0,1
+2231670,2013-05-11T13:30:00+00:00,2013-05-11,12/13,2012,L1,33,0,33,FC Schalke 04,79,VfB Stuttgart,home,1,2,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2231658,2013-05-18T13:30:00+00:00,2013-05-18,12/13,2012,L1,34,0,33,FC Schalke 04,60,SC Freiburg,away,2,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2318612,2013-05-30T10:20:00+00:00,2013-05-30,12/13,2012,FS,17,1,3435,Japan,3394,Bulgaria,home,0,2,regularly_terminated,90,628,played,True,45,0,,0,,0,0,0,0,0,0,1,0
+2261989,2013-06-04T10:30:00+00:00,2013-06-04,11/12,2011,WMQ1,18,1,3435,Japan,3433,Australia,home,1,1,regularly_terminated,90,628,played,True,85,0,,0,,0,0,0,0,0,0,1,0
+2261992,2013-06-11T14:30:00+00:00,2013-06-11,11/12,2011,WMQ1,19,1,3435,Japan,3560,Iraq,away,1,0,regularly_terminated,90,628,in squad,False,,,,,,,,,,,,,0
+2290982,2013-06-15T19:00:00+00:00,2013-06-15,2013,2012,CONC,1,1,3435,Japan,3439,Brazil,away,0,3,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+2290987,2013-06-19T22:01:00+00:00,2013-06-19,2013,2012,CONC,2,1,3435,Japan,3376,Italy,away,3,4,regularly_terminated,90,628,played,True,73,0,,0,,0,0,0,1,0,3,3,0
+2290990,2013-06-22T19:00:00+00:00,2013-06-22,2013,2012,CONC,3,1,3435,Japan,6303,Mexico,away,1,2,regularly_terminated,90,628,played,False,31,0,,0,,0,0,0,0,0,1,1,0
+3542922,2013-07-21T12:00:00+00:00,2013-07-21,2013,2012,EAFC,9,1,3435,Japan,5598,China,away,3,3,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+3542924,2013-07-25T11:00:00+00:00,2013-07-25,2013,2012,EAFC,10,1,3435,Japan,3433,Australia,away,3,2,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+3542926,2013-07-28T11:00:00+00:00,2013-07-28,2013,2012,EAFC,11,1,3435,Japan,3589,South Korea,away,2,1,regularly_terminated,90,628,not in squad,False,,,,,,,,,,,,,0
+2320456,2013-08-05T16:30:00+00:00,2013-08-05,13/14,2013,DFB,1,0,33,FC Schalke 04,1203,FC Nöttingen,away,2,0,regularly_terminated,90,12312,played,False,27,0,,0,,0,0,0,0,0,1,0,1
+2321027,2013-08-11T15:30:00+00:00,2013-08-11,13/14,2013,L1,1,0,33,FC Schalke 04,41,Hamburger SV,home,3,3,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+2361332,2013-08-14T10:20:00+00:00,2013-08-14,13/14,2013,FS,1,1,3435,Japan,3449,Uruguay,home,2,4,regularly_terminated,90,628,played,True,83,0,,0,,0,0,0,0,0,2,4,0
+2321047,2013-08-17T13:30:00+00:00,2013-08-17,13/14,2013,L1,2,0,33,FC Schalke 04,82,VfL Wolfsburg,away,0,4,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+2363717,2013-08-21T18:45:00+00:00,2013-08-21,13/14,2013,CLQ,7,0,33,FC Schalke 04,1091,PAOK Thessaloniki,home,1,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+2321056,2013-08-24T13:30:00+00:00,2013-08-24,13/14,2013,L1,3,0,33,FC Schalke 04,42,Hannover 96,away,1,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2363718,2013-08-27T18:45:00+00:00,2013-08-27,13/14,2013,CLQ,8,0,33,FC Schalke 04,1091,PAOK Thessaloniki,away,3,2,regularly_terminated,90,12312,played,True,90,0,,1,,0,0,0,0,0,3,2,1
+2321063,2013-08-31T16:30:00+00:00,2013-08-31,13/14,2013,L1,4,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,2,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2367822,2013-09-06T10:25:00+00:00,2013-09-06,13/14,2013,FS,1,1,3435,Japan,13342,Guatemala,home,3,0,regularly_terminated,90,628,in squad,False,,,,,,,,,,,,,0
+2369965,2013-09-10T10:20:00+00:00,2013-09-10,13/14,2013,FS,1,1,3435,Japan,3441,Ghana,home,3,1,regularly_terminated,90,628,played,True,54,0,,0,,0,0,0,0,1,1,1,0
+2321077,2013-09-14T13:30:00+00:00,2013-09-14,13/14,2013,L1,5,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2367093,2013-09-18T18:45:00+00:00,2013-09-18,13/14,2013,CL,1,0,33,FC Schalke 04,301,FCSB,home,3,0,regularly_terminated,90,12312,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+2321081,2013-09-21T16:30:00+00:00,2013-09-21,13/14,2013,L1,6,0,33,FC Schalke 04,27,FC Bayern Munich,home,0,4,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+2361070,2013-09-25T18:30:00+00:00,2013-09-25,13/14,2013,DFB,2,0,33,FC Schalke 04,105,SV Darmstadt 98,away,3,1,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,1
+2321112,2013-09-28T13:30:00+00:00,2013-09-28,13/14,2013,L1,7,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,3,3,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+2367103,2013-10-01T18:45:00+00:00,2013-10-01,13/14,2013,CL,2,0,33,FC Schalke 04,26,FC Basel 1893,away,1,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2321117,2013-10-05T13:30:00+00:00,2013-10-05,13/14,2013,L1,8,0,33,FC Schalke 04,167,FC Augsburg,home,4,1,regularly_terminated,90,12312,played,True,90,0,,2,,0,0,0,0,1,4,1,1
+2372280,2013-10-11T15:30:00+00:00,2013-10-11,13/14,2013,FS,1,1,3435,Japan,3438,Serbia,away,0,2,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+2319113,2013-10-15T12:15:00+00:00,2013-10-15,13/14,2013,FS,1,1,3435,Japan,3450,Belarus,away,0,1,regularly_terminated,90,628,played,True,86,0,,0,,0,0,0,0,0,0,1,0
+2321132,2013-10-19T13:30:00+00:00,2013-10-19,13/14,2013,L1,9,0,33,FC Schalke 04,23,Eintracht Braunschweig,away,3,2,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,1,3,2,1
+2368431,2013-10-22T18:45:00+00:00,2013-10-22,13/14,2013,CL,3,0,33,FC Schalke 04,631,Chelsea FC,home,0,3,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2321136,2013-10-26T13:30:00+00:00,2013-10-26,13/14,2013,L1,10,0,33,FC Schalke 04,16,Borussia Dortmund,home,1,3,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2321152,2013-11-02T14:30:00+00:00,2013-11-02,13/14,2013,L1,11,0,33,FC Schalke 04,44,Hertha BSC,away,2,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2368455,2013-11-06T19:45:00+00:00,2013-11-06,13/14,2013,CL,4,0,33,FC Schalke 04,631,Chelsea FC,away,0,3,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+2321154,2013-11-09T14:30:00+00:00,2013-11-09,13/14,2013,L1,12,0,33,FC Schalke 04,86,SV Werder Bremen,home,3,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2381602,2013-11-16T12:15:00+00:00,2013-11-16,13/14,2013,FS,1,1,3435,Japan,3379,Netherlands,away,2,2,regularly_terminated,90,628,played,True,79,0,,0,,0,0,0,0,0,2,2,0
+2382179,2013-11-19T20:00:00+00:00,2013-11-19,13/14,2013,FS,1,1,3435,Japan,3382,Belgium,away,3,2,regularly_terminated,90,628,in squad,False,,,,,,,,,,,,,0
+2321169,2013-11-23T14:30:00+00:00,2013-11-23,13/14,2013,L1,13,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,3,3,regularly_terminated,90,12312,played,True,90,0,,1,,0,0,0,0,0,3,3,1
+2368463,2013-11-26T19:45:00+00:00,2013-11-26,13/14,2013,CL,5,0,33,FC Schalke 04,301,FCSB,away,0,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2321172,2013-11-30T17:30:00+00:00,2013-11-30,13/14,2013,L1,14,0,33,FC Schalke 04,79,VfB Stuttgart,home,3,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2370751,2013-12-03T19:30:00+00:00,2013-12-03,13/14,2013,DFB,3,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,1,3,regularly_terminated,90,12312,played,True,45,0,,0,,0,0,0,0,1,0,3,1
+2321182,2013-12-07T14:30:00+00:00,2013-12-07,13/14,2013,L1,15,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,2,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+2368484,2013-12-11T19:45:00+00:00,2013-12-11,13/14,2013,CL,6,0,33,FC Schalke 04,26,FC Basel 1893,home,2,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2321191,2013-12-15T14:30:00+00:00,2013-12-15,13/14,2013,L1,16,0,33,FC Schalke 04,60,SC Freiburg,home,2,0,regularly_terminated,90,12312,not in squad,False,,,,,,,,,,,,,0
+2321203,2013-12-21T17:30:00+00:00,2013-12-21,13/14,2013,L1,17,0,33,FC Schalke 04,4,1.FC Nuremberg,away,0,0,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2321215,2014-01-26T16:30:00+00:00,2014-01-26,13/14,2013,L1,18,0,33,FC Schalke 04,41,Hamburger SV,away,3,0,regularly_terminated,90,12312,played,True,81,0,,0,,0,0,0,0,1,3,0,1
+2321218,2014-02-01T14:30:00+00:00,2014-02-01,13/14,2013,L1,19,0,33,FC Schalke 04,82,VfL Wolfsburg,home,2,1,regularly_terminated,90,12312,absent,False,,,,,,,,,,,,,0
+2321226,2014-02-09T16:30:00+00:00,2014-02-09,13/14,2013,L1,20,0,33,FC Schalke 04,42,Hannover 96,home,2,0,regularly_terminated,90,12312,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+2321237,2014-02-15T17:30:00+00:00,2014-02-15,13/14,2013,L1,21,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,2,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321244,2014-02-21T19:30:00+00:00,2014-02-21,13/14,2013,L1,22,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,0,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2385042,2014-02-26T19:45:00+00:00,2014-02-26,13/14,2013,CL,7,0,33,FC Schalke 04,418,Real Madrid,home,1,6,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,1
+2321254,2014-03-01T17:30:00+00:00,2014-03-01,13/14,2013,L1,23,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,5,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2425471,2014-03-05T10:40:00+00:00,2014-03-05,13/14,2013,FS,11,1,3435,Japan,9171,New Zealand,home,4,2,regularly_terminated,90,628,injured,False,,,,,,,,,,,,,0
+2321262,2014-03-08T14:30:00+00:00,2014-03-08,13/14,2013,L1,24,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,4,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321275,2014-03-14T19:30:00+00:00,2014-03-14,13/14,2013,L1,25,0,33,FC Schalke 04,167,FC Augsburg,away,2,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2385050,2014-03-18T19:45:00+00:00,2014-03-18,13/14,2013,CL,8,0,33,FC Schalke 04,418,Real Madrid,away,1,3,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,1
+2321280,2014-03-22T14:30:00+00:00,2014-03-22,13/14,2013,L1,26,0,33,FC Schalke 04,23,Eintracht Braunschweig,home,3,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321289,2014-03-25T19:00:00+00:00,2014-03-25,13/14,2013,L1,27,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321299,2014-03-28T19:30:00+00:00,2014-03-28,13/14,2013,L1,28,0,33,FC Schalke 04,44,Hertha BSC,home,2,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321309,2014-04-05T13:30:00+00:00,2014-04-05,13/14,2013,L1,29,0,33,FC Schalke 04,86,SV Werder Bremen,away,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321317,2014-04-11T18:30:00+00:00,2014-04-11,13/14,2013,L1,30,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,2,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321326,2014-04-20T15:30:00+00:00,2014-04-20,13/14,2013,L1,31,0,33,FC Schalke 04,79,VfB Stuttgart,away,1,3,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321335,2014-04-27T15:30:00+00:00,2014-04-27,13/14,2013,L1,32,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,0,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321348,2014-05-03T13:30:00+00:00,2014-05-03,13/14,2013,L1,33,0,33,FC Schalke 04,60,SC Freiburg,away,2,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321353,2014-05-10T13:30:00+00:00,2014-05-10,13/14,2013,L1,34,0,33,FC Schalke 04,4,1.FC Nuremberg,home,4,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2445266,2014-05-27T10:30:00+00:00,2014-05-27,13/14,2013,FS,20,1,3435,Japan,3668,Cyprus,home,1,0,regularly_terminated,90,628,played,True,45,1,,0,,0,0,0,0,0,1,0,0
+2437478,2014-06-03T01:00:00+00:00,2014-06-03,13/14,2013,FS,21,1,3435,Japan,8497,Costa Rica,away,3,1,regularly_terminated,90,628,played,True,71,0,,0,,0,0,0,0,0,1,1,0
+2511628,2014-06-06T23:30:00+00:00,2014-06-06,13/14,2013,FS,8,1,3435,Japan,3703,Zambia,away,4,3,regularly_terminated,90,628,played,True,66,0,,0,,0,0,0,0,0,1,2,0
+2384333,2014-06-15T01:00:00+00:00,2014-06-15,2014,2013,FIWC,1,1,3435,Japan,3591,Ivory Coast,away,1,2,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+2384349,2014-06-19T22:00:00+00:00,2014-06-19,2014,2013,FIWC,2,1,3435,Japan,3378,Greece,away,0,0,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2384316,2014-06-24T20:00:00+00:00,2014-06-24,2014,2013,FIWC,3,1,3435,Japan,3816,Colombia,away,1,4,regularly_terminated,90,628,played,True,90,0,,0,,0,0,0,0,0,1,4,0
+2458317,2014-08-18T18:30:00+00:00,2014-08-18,14/15,2014,DFB,1,0,33,FC Schalke 04,129,SG Dynamo Dresden,away,1,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,1
+2460630,2014-08-23T13:30:00+00:00,2014-08-23,14/15,2014,L1,1,0,33,FC Schalke 04,42,Hannover 96,away,1,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460635,2014-08-30T16:30:00+00:00,2014-08-30,14/15,2014,L1,2,0,33,FC Schalke 04,27,FC Bayern Munich,home,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2494615,2014-09-05T10:25:00+00:00,2014-09-05,14/15,2014,FS,1,1,3435,Japan,3449,Uruguay,home,0,2,regularly_terminated,90,1548,injured,False,,,,,,,,,,,,,0
+2496080,2014-09-09T10:50:00+00:00,2014-09-09,14/15,2014,FS,1,1,3435,Japan,3504,Venezuela,home,2,2,regularly_terminated,90,1548,injured,False,,,,,,,,,,,,,0
+2460647,2014-09-13T16:30:00+00:00,2014-09-13,14/15,2014,L1,3,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,4,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2490854,2014-09-17T18:45:00+00:00,2014-09-17,14/15,2014,CL,1,0,33,FC Schalke 04,631,Chelsea FC,away,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,1
+2470827,2014-09-20T11:00:00+00:00,2014-09-20,14/15,2014,RLW3,8,0,34,FC Schalke 04 II,56,Rot-Weiss Essen,home,1,1,regularly_terminated,90,1016,played,True,62,0,,0,,0,0,0,0,0,0,1,0
+2460653,2014-09-20T13:30:00+00:00,2014-09-20,14/15,2014,L1,4,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,2,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460669,2014-09-23T18:00:00+00:00,2014-09-23,14/15,2014,L1,5,0,33,FC Schalke 04,86,SV Werder Bremen,away,3,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2460671,2014-09-27T13:30:00+00:00,2014-09-27,14/15,2014,L1,6,0,33,FC Schalke 04,16,Borussia Dortmund,home,2,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2495299,2014-09-30T18:45:00+00:00,2014-09-30,14/15,2014,CL,2,0,33,FC Schalke 04,790,NK Maribor,home,1,1,regularly_terminated,90,12312,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+2460685,2014-10-04T13:30:00+00:00,2014-10-04,14/15,2014,L1,7,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,1,2,regularly_terminated,90,12312,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+2511629,2014-10-10T10:25:00+00:00,2014-10-10,14/15,2014,FS,8,1,3435,Japan,3671,Jamaica,home,1,0,regularly_terminated,90,1548,not in squad,False,,,,,,,,,,,,,0
+2504663,2014-10-13T22:00:00+00:00,2014-10-13,14/15,2014,FS,7,1,3435,Japan,3439,Brazil,away,0,4,regularly_terminated,90,1548,not in squad,False,,,,,,,,,,,,,0
+2460690,2014-10-18T16:30:00+00:00,2014-10-18,14/15,2014,L1,8,0,33,FC Schalke 04,44,Hertha BSC,home,2,0,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2495314,2014-10-21T18:45:00+00:00,2014-10-21,14/15,2014,CL,3,0,33,FC Schalke 04,336,Sporting CP,home,4,3,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,4,3,1
+2460699,2014-10-25T16:30:00+00:00,2014-10-25,14/15,2014,L1,9,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,0,1,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+2460708,2014-10-31T19:30:00+00:00,2014-10-31,14/15,2014,L1,10,0,33,FC Schalke 04,167,FC Augsburg,home,1,0,regularly_terminated,90,6783,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+2495339,2014-11-05T19:45:00+00:00,2014-11-05,14/15,2014,CL,4,0,33,FC Schalke 04,336,Sporting CP,away,2,4,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+2460724,2014-11-08T14:30:00+00:00,2014-11-08,14/15,2014,L1,11,0,33,FC Schalke 04,60,SC Freiburg,away,0,2,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2511584,2014-11-14T10:35:00+00:00,2014-11-14,14/15,2014,FS,7,1,3435,Japan,3590,Honduras,home,6,0,regularly_terminated,90,1548,played,True,90,0,,0,,0,0,0,0,0,6,0,0
+2511630,2014-11-18T10:20:00+00:00,2014-11-18,14/15,2014,FS,9,1,3435,Japan,3433,Australia,home,2,1,regularly_terminated,90,1548,in squad,False,,,,,,,,,,,,,0
+2460726,2014-11-22T14:30:00+00:00,2014-11-22,14/15,2014,L1,12,0,33,FC Schalke 04,82,VfL Wolfsburg,home,3,2,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2495347,2014-11-25T19:45:00+00:00,2014-11-25,14/15,2014,CL,5,0,33,FC Schalke 04,631,Chelsea FC,home,0,5,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,0,5,1
+2460734,2014-11-29T14:30:00+00:00,2014-11-29,14/15,2014,L1,13,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,4,1,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2460748,2014-12-06T14:30:00+00:00,2014-12-06,14/15,2014,L1,14,0,33,FC Schalke 04,79,VfB Stuttgart,away,4,0,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2495370,2014-12-10T19:45:00+00:00,2014-12-10,14/15,2014,CL,6,0,33,FC Schalke 04,790,NK Maribor,away,1,0,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2460752,2014-12-13T14:30:00+00:00,2014-12-13,14/15,2014,L1,15,0,33,FC Schalke 04,3,1.FC Köln,home,1,2,regularly_terminated,90,6783,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+2460769,2014-12-17T19:00:00+00:00,2014-12-17,14/15,2014,L1,16,0,33,FC Schalke 04,127,SC Paderborn 07,away,2,1,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2460770,2014-12-20T14:30:00+00:00,2014-12-20,14/15,2014,L1,17,0,33,FC Schalke 04,41,Hamburger SV,home,0,0,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2485599,2015-01-12T07:00:00+00:00,2015-01-12,2015,2014,AFAC,1,1,3435,Japan,17758,Palestine,away,4,0,regularly_terminated,90,1548,not in squad,False,,,,,,,,,,,,,0
+2450323,2015-01-16T09:00:00+00:00,2015-01-16,2015,2014,AFAC,2,1,3435,Japan,3560,Iraq,away,1,0,regularly_terminated,90,1548,not in squad,False,,,,,,,,,,,,,0
+2450330,2015-01-20T09:00:00+00:00,2015-01-20,2015,2014,AFAC,3,1,3435,Japan,15737,Jordan,away,2,0,regularly_terminated,90,1548,not in squad,False,,,,,,,,,,,,,0
+2528975,2015-01-23T09:30:00+00:00,2015-01-23,2015,2014,AFAC,4,1,3435,Japan,5147,United Arab Emirates,away,5,6,penalty_shootout,120,1548,not in squad,False,,,,,,,,,,,,,0
+2460779,2015-01-31T14:30:00+00:00,2015-01-31,14/15,2014,L1,18,0,33,FC Schalke 04,42,Hannover 96,home,1,0,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2460788,2015-02-03T19:00:00+00:00,2015-02-03,14/15,2014,L1,19,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,1,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2460797,2015-02-06T19:40:00+00:00,2015-02-06,14/15,2014,L1,20,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,1,0,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2460814,2015-02-14T17:30:00+00:00,2015-02-14,14/15,2014,L1,21,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,1,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2517516,2015-02-18T19:45:00+00:00,2015-02-18,14/15,2014,CL,7,0,33,FC Schalke 04,418,Real Madrid,home,0,2,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2460815,2015-02-21T14:30:00+00:00,2015-02-21,14/15,2014,L1,22,0,33,FC Schalke 04,86,SV Werder Bremen,home,1,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460825,2015-02-28T14:30:00+00:00,2015-02-28,14/15,2014,L1,23,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,3,regularly_terminated,90,6783,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2460833,2015-03-07T14:30:00+00:00,2015-03-07,14/15,2014,L1,24,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,3,1,regularly_terminated,90,6783,played,False,55,0,,0,,0,0,0,0,0,2,1,1
+2517524,2015-03-10T19:45:00+00:00,2015-03-10,14/15,2014,CL,8,0,33,FC Schalke 04,418,Real Madrid,away,4,3,regularly_terminated,90,6783,played,False,9,0,,0,,0,0,0,0,0,1,0,1
+2460848,2015-03-14T14:30:00+00:00,2015-03-14,14/15,2014,L1,25,0,33,FC Schalke 04,44,Hertha BSC,away,2,2,regularly_terminated,90,6783,in squad,False,,,,,,,,,,,,,0
+2460852,2015-03-21T17:30:00+00:00,2015-03-21,14/15,2014,L1,26,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,0,1,regularly_terminated,90,6783,in squad,False,,,,,,,,,,,,,0
+2548891,2015-03-27T10:30:00+00:00,2015-03-27,14/15,2014,FS,13,1,3435,Japan,3670,Tunisia,home,2,0,regularly_terminated,90,1231,played,False,6,0,,0,,0,0,0,0,0,0,0,0
+2548892,2015-03-31T10:25:00+00:00,2015-03-31,14/15,2014,FS,14,1,3435,Japan,3563,Uzbekistan,home,5,1,regularly_terminated,90,1231,played,True,45,0,,0,,0,0,0,0,0,1,0,0
+2460863,2015-04-05T13:30:00+00:00,2015-04-05,14/15,2014,L1,27,0,33,FC Schalke 04,167,FC Augsburg,away,0,0,regularly_terminated,90,6783,in squad,False,,,,,,,,,,,,,0
+2460870,2015-04-11T13:30:00+00:00,2015-04-11,14/15,2014,L1,28,0,33,FC Schalke 04,60,SC Freiburg,home,0,0,regularly_terminated,90,6783,in squad,False,,,,,,,,,,,,,0
+2460880,2015-04-19T15:30:00+00:00,2015-04-19,14/15,2014,L1,29,0,33,FC Schalke 04,82,VfL Wolfsburg,away,1,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460890,2015-04-24T18:30:00+00:00,2015-04-24,14/15,2014,L1,30,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,0,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460896,2015-05-02T13:30:00+00:00,2015-05-02,14/15,2014,L1,31,0,33,FC Schalke 04,79,VfB Stuttgart,home,3,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460912,2015-05-10T15:30:00+00:00,2015-05-10,14/15,2014,L1,32,0,33,FC Schalke 04,3,1.FC Köln,away,0,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460914,2015-05-16T13:30:00+00:00,2015-05-16,14/15,2014,L1,33,0,33,FC Schalke 04,127,SC Paderborn 07,home,1,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460929,2015-05-23T13:30:00+00:00,2015-05-23,14/15,2014,L1,34,0,33,FC Schalke 04,41,Hamburger SV,away,0,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2576671,2015-08-08T13:30:00+00:00,2015-08-08,15/16,2015,DFB,1,0,33,FC Schalke 04,52,MSV Duisburg,away,5,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581149,2015-08-15T13:30:00+00:00,2015-08-15,15/16,2015,L1,1,0,33,FC Schalke 04,86,SV Werder Bremen,away,3,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581174,2015-08-22T13:30:00+00:00,2015-08-22,15/16,2015,L1,2,0,33,FC Schalke 04,105,SV Darmstadt 98,home,1,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581185,2015-08-28T18:30:00+00:00,2015-08-28,15/16,2015,L1,3,0,33,FC Schalke 04,82,VfL Wolfsburg,away,0,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581193,2015-09-13T15:30:00+00:00,2015-09-13,15/16,2015,L1,4,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,2,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2618741,2015-09-17T19:05:00+00:00,2015-09-17,15/16,2015,EL,1,0,33,FC Schalke 04,2784,APOEL Nicosia,away,3,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581636,2015-09-20T13:30:00+00:00,2015-09-20,15/16,2015,L1,5,0,33,FC Schalke 04,79,VfB Stuttgart,away,1,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581643,2015-09-23T18:00:00+00:00,2015-09-23,15/16,2015,L1,6,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,2,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581653,2015-09-26T16:30:00+00:00,2015-09-26,15/16,2015,L1,7,0,33,FC Schalke 04,41,Hamburger SV,away,1,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2618766,2015-10-01T17:00:00+00:00,2015-10-01,15/16,2015,EL,2,0,33,FC Schalke 04,6676,Asteras Aktor,home,4,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581667,2015-10-04T13:30:00+00:00,2015-10-04,15/16,2015,L1,8,0,33,FC Schalke 04,3,1.FC Köln,home,0,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581675,2015-10-17T13:30:00+00:00,2015-10-17,15/16,2015,L1,9,0,33,FC Schalke 04,44,Hertha BSC,home,2,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2618801,2015-10-22T17:00:00+00:00,2015-10-22,15/16,2015,EL,3,0,33,FC Schalke 04,197,AC Sparta Praha,home,2,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581693,2015-10-25T16:30:00+00:00,2015-10-25,15/16,2015,L1,10,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2615037,2015-10-28T19:30:00+00:00,2015-10-28,15/16,2015,DFB,2,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,0,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581699,2015-10-31T14:30:00+00:00,2015-10-31,15/16,2015,L1,11,0,33,FC Schalke 04,4795,FC Ingolstadt 04,home,1,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2618803,2015-11-05T20:05:00+00:00,2015-11-05,15/16,2015,EL,4,0,33,FC Schalke 04,197,AC Sparta Praha,away,1,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581715,2015-11-08T14:30:00+00:00,2015-11-08,15/16,2015,L1,12,0,33,FC Schalke 04,16,Borussia Dortmund,away,2,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581723,2015-11-21T17:30:00+00:00,2015-11-21,15/16,2015,L1,13,0,33,FC Schalke 04,27,FC Bayern Munich,home,1,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2618805,2015-11-26T18:00:00+00:00,2015-11-26,15/16,2015,EL,5,0,33,FC Schalke 04,2784,APOEL Nicosia,home,1,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581740,2015-11-29T16:30:00+00:00,2015-11-29,15/16,2015,L1,14,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,1,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581753,2015-12-04T19:30:00+00:00,2015-12-04,15/16,2015,L1,15,0,33,FC Schalke 04,42,Hannover 96,home,3,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2618808,2015-12-10T20:05:00+00:00,2015-12-10,15/16,2015,EL,6,0,33,FC Schalke 04,6676,Asteras Aktor,away,4,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581766,2015-12-13T14:30:00+00:00,2015-12-13,15/16,2015,L1,16,0,33,FC Schalke 04,167,FC Augsburg,away,1,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581777,2015-12-18T19:30:00+00:00,2015-12-18,15/16,2015,L1,17,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,1,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581786,2016-01-24T16:30:00+00:00,2016-01-24,15/16,2015,L1,18,0,33,FC Schalke 04,86,SV Werder Bremen,home,1,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581815,2016-01-30T14:30:00+00:00,2016-01-30,15/16,2015,L1,19,0,33,FC Schalke 04,105,SV Darmstadt 98,away,2,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581822,2016-02-06T14:30:00+00:00,2016-02-06,15/16,2015,L1,20,0,33,FC Schalke 04,82,VfL Wolfsburg,home,3,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581850,2016-02-12T19:30:00+00:00,2016-02-12,15/16,2015,L1,21,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2646012,2016-02-18T20:05:00+00:00,2016-02-18,15/16,2015,EL,7,0,33,FC Schalke 04,660,Shakhtar Donetsk,away,0,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581853,2016-02-21T16:30:00+00:00,2016-02-21,15/16,2015,L1,22,0,33,FC Schalke 04,79,VfB Stuttgart,home,1,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2646027,2016-02-25T18:00:00+00:00,2016-02-25,15/16,2015,EL,8,0,33,FC Schalke 04,660,Shakhtar Donetsk,home,0,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,1
+2581873,2016-02-28T18:30:00+00:00,2016-02-28,15/16,2015,L1,23,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581889,2016-03-02T19:00:00+00:00,2016-03-02,15/16,2015,L1,24,0,33,FC Schalke 04,41,Hamburger SV,home,3,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581910,2016-03-05T14:30:00+00:00,2016-03-05,15/16,2015,L1,25,0,33,FC Schalke 04,3,1.FC Köln,away,3,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581923,2016-03-11T19:30:00+00:00,2016-03-11,15/16,2015,L1,26,0,33,FC Schalke 04,44,Hertha BSC,away,0,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581933,2016-03-18T19:30:00+00:00,2016-03-18,15/16,2015,L1,27,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,2,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581949,2016-04-02T13:30:00+00:00,2016-04-02,15/16,2015,L1,28,0,33,FC Schalke 04,4795,FC Ingolstadt 04,away,0,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581951,2016-04-10T13:30:00+00:00,2016-04-10,15/16,2015,L1,29,0,33,FC Schalke 04,16,Borussia Dortmund,home,2,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581960,2016-04-16T16:30:00+00:00,2016-04-16,15/16,2015,L1,30,0,33,FC Schalke 04,27,FC Bayern Munich,away,0,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581969,2016-04-23T16:30:00+00:00,2016-04-23,15/16,2015,L1,31,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,2,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581983,2016-04-30T13:30:00+00:00,2016-04-30,15/16,2015,L1,32,0,33,FC Schalke 04,42,Hannover 96,away,3,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581987,2016-05-07T13:30:00+00:00,2016-05-07,15/16,2015,L1,33,0,33,FC Schalke 04,167,FC Augsburg,home,1,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2582002,2016-05-14T13:30:00+00:00,2016-05-14,15/16,2015,L1,34,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,4,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2699231,2016-08-20T13:30:00+00:00,2016-08-20,16/17,2016,DFB,1,0,33,FC Schalke 04,951,FC 08 Villingen,away,4,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704212,2016-08-27T13:30:00+00:00,2016-08-27,16/17,2016,L1,1,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704223,2016-09-09T18:30:00+00:00,2016-09-09,16/17,2016,L1,2,0,33,FC Schalke 04,27,FC Bayern Munich,home,0,2,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2754300,2016-09-15T19:05:00+00:00,2016-09-15,16/17,2016,EL,1,0,33,FC Schalke 04,417,OGC Nice,away,1,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704234,2016-09-18T15:30:00+00:00,2016-09-18,16/17,2016,L1,3,0,33,FC Schalke 04,44,Hertha BSC,away,0,2,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704242,2016-09-21T18:00:00+00:00,2016-09-21,16/17,2016,L1,4,0,33,FC Schalke 04,3,1.FC Köln,home,1,3,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704258,2016-09-25T13:30:00+00:00,2016-09-25,16/17,2016,L1,5,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,1,2,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2754323,2016-09-29T17:00:00+00:00,2016-09-29,16/17,2016,EL,2,0,33,FC Schalke 04,409,Red Bull Salzburg,home,3,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704262,2016-10-02T15:30:00+00:00,2016-10-02,16/17,2016,L1,6,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,4,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704274,2016-10-15T13:30:00+00:00,2016-10-15,16/17,2016,L1,7,0,33,FC Schalke 04,167,FC Augsburg,away,1,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2758699,2016-10-20T17:00:00+00:00,2016-10-20,16/17,2016,EL,3,0,33,FC Schalke 04,16704,FC Krasnodar,away,1,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704280,2016-10-23T15:30:00+00:00,2016-10-23,16/17,2016,L1,8,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,3,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2754876,2016-10-26T18:45:00+00:00,2016-10-26,16/17,2016,DFB,2,0,33,FC Schalke 04,4,1.FC Nuremberg,away,3,2,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704304,2016-10-29T16:30:00+00:00,2016-10-29,16/17,2016,L1,9,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2758741,2016-11-03T20:05:00+00:00,2016-11-03,16/17,2016,EL,4,0,33,FC Schalke 04,16704,FC Krasnodar,home,2,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704315,2016-11-06T16:30:00+00:00,2016-11-06,16/17,2016,L1,10,0,33,FC Schalke 04,86,SV Werder Bremen,home,3,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704335,2016-11-19T14:30:00+00:00,2016-11-19,16/17,2016,L1,11,0,33,FC Schalke 04,82,VfL Wolfsburg,away,1,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2765898,2016-11-24T18:00:00+00:00,2016-11-24,16/17,2016,EL,5,0,33,FC Schalke 04,417,OGC Nice,home,2,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704353,2016-11-27T14:30:00+00:00,2016-11-27,16/17,2016,L1,12,0,33,FC Schalke 04,105,SV Darmstadt 98,home,3,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704368,2016-12-03T17:30:00+00:00,2016-12-03,16/17,2016,L1,13,0,33,FC Schalke 04,23826,RB Leipzig,away,1,2,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2765933,2016-12-08T20:05:00+00:00,2016-12-08,16/17,2016,EL,6,0,33,FC Schalke 04,409,Red Bull Salzburg,away,0,2,regularly_terminated,90,8513,played,False,7,0,,0,,0,0,0,0,0,0,1,1
+2704427,2016-12-11T16:30:00+00:00,2016-12-11,16/17,2016,L1,14,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,0,1,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704435,2016-12-17T14:30:00+00:00,2016-12-17,16/17,2016,L1,15,0,33,FC Schalke 04,60,SC Freiburg,home,1,1,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704457,2016-12-20T19:00:00+00:00,2016-12-20,16/17,2016,L1,16,0,33,FC Schalke 04,41,Hamburger SV,away,1,2,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704462,2017-01-21T14:30:00+00:00,2017-01-21,16/17,2016,L1,17,0,33,FC Schalke 04,4795,FC Ingolstadt 04,home,1,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704480,2017-01-27T19:30:00+00:00,2017-01-27,16/17,2016,L1,18,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,0,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704497,2017-02-04T14:30:00+00:00,2017-02-04,16/17,2016,L1,19,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2770145,2017-02-08T17:30:00+00:00,2017-02-08,16/17,2016,DFB,3,0,33,FC Schalke 04,254,SV Sandhausen,away,4,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704507,2017-02-11T17:30:00+00:00,2017-02-11,16/17,2016,L1,20,0,33,FC Schalke 04,44,Hertha BSC,home,2,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2805668,2017-02-16T20:05:00+00:00,2017-02-16,16/17,2016,EL,7,0,33,FC Schalke 04,1091,PAOK Thessaloniki,away,3,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704528,2017-02-19T16:30:00+00:00,2017-02-19,16/17,2016,L1,21,0,33,FC Schalke 04,3,1.FC Köln,away,1,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2805684,2017-02-22T17:00:00+00:00,2017-02-22,16/17,2016,EL,8,0,33,FC Schalke 04,1091,PAOK Thessaloniki,home,1,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704544,2017-02-26T16:30:00+00:00,2017-02-26,16/17,2016,L1,22,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,1,1,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2823316,2017-03-01T19:45:00+00:00,2017-03-01,16/17,2016,DFB,4,0,33,FC Schalke 04,27,FC Bayern Munich,away,0,3,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704552,2017-03-04T17:30:00+00:00,2017-03-04,16/17,2016,L1,23,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,2,4,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2831519,2017-03-09T20:05:00+00:00,2017-03-09,16/17,2016,EL,9,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,1,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704571,2017-03-12T14:30:00+00:00,2017-03-12,16/17,2016,L1,24,0,33,FC Schalke 04,167,FC Augsburg,home,3,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2831537,2017-03-16T20:05:00+00:00,2017-03-16,16/17,2016,EL,10,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,2,2,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,1
+2704580,2017-03-19T14:30:00+00:00,2017-03-19,16/17,2016,L1,25,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,0,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704589,2017-04-01T13:30:00+00:00,2017-04-01,16/17,2016,L1,26,0,33,FC Schalke 04,16,Borussia Dortmund,home,1,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704611,2017-04-04T18:02:00+00:00,2017-04-04,16/17,2016,L1,27,0,33,FC Schalke 04,86,SV Werder Bremen,away,0,3,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704624,2017-04-08T13:30:00+00:00,2017-04-08,16/17,2016,L1,28,0,33,FC Schalke 04,82,VfL Wolfsburg,home,4,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2840955,2017-04-13T19:05:00+00:00,2017-04-13,16/17,2016,EL,11,0,33,FC Schalke 04,610,Ajax Amsterdam,away,0,2,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,1
+2704647,2017-04-16T15:30:00+00:00,2017-04-16,16/17,2016,L1,29,0,33,FC Schalke 04,105,SV Darmstadt 98,away,1,2,regularly_terminated,90,8513,in squad,False,,,,,,,,,,,,,0
+2840959,2017-04-20T19:05:00+00:00,2017-04-20,16/17,2016,EL,12,0,33,FC Schalke 04,610,Ajax Amsterdam,home,3,2,extra_time,120,8513,not in squad,False,,,,,,,,,,,,,1
+2704652,2017-04-23T15:30:00+00:00,2017-04-23,16/17,2016,L1,30,0,33,FC Schalke 04,23826,RB Leipzig,home,1,1,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704669,2017-04-28T18:30:00+00:00,2017-04-28,16/17,2016,L1,31,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,4,1,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704685,2017-05-07T15:30:00+00:00,2017-05-07,16/17,2016,L1,32,0,33,FC Schalke 04,60,SC Freiburg,away,0,2,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704696,2017-05-13T13:30:00+00:00,2017-05-13,16/17,2016,L1,33,0,33,FC Schalke 04,41,Hamburger SV,home,1,1,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704710,2017-05-20T13:30:00+00:00,2017-05-20,16/17,2016,L1,34,0,33,FC Schalke 04,4795,FC Ingolstadt 04,away,1,1,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2864739,2017-08-14T16:30:00+00:00,2017-08-14,17/18,2017,DFB,1,0,33,FC Schalke 04,222,BFC Dynamo,away,2,0,regularly_terminated,90,30857,not in squad,False,,,,,,,,,,,,,1
+2871500,2017-08-19T16:30:00+00:00,2017-08-19,17/18,2017,L1,1,0,33,FC Schalke 04,23826,RB Leipzig,home,2,0,regularly_terminated,90,30857,not in squad,False,,,,,,,,,,,,,0
+2871566,2017-08-27T11:30:00+00:00,2017-08-27,17/18,2017,L2,4,0,89,1.FC Union Berlin,10,Arminia Bielefeld,home,1,1,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2871587,2017-09-10T11:30:00+00:00,2017-09-10,17/18,2017,L2,5,0,89,1.FC Union Berlin,38,Fortuna Düsseldorf,away,2,3,regularly_terminated,90,12312,played,False,15,0,,1,,0,0,0,0,0,1,2,1
+2871601,2017-09-15T17:00:00+00:00,2017-09-15,17/18,2017,L2,6,0,89,1.FC Union Berlin,23,Eintracht Braunschweig,home,1,1,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2871613,2017-09-19T16:30:00+00:00,2017-09-19,17/18,2017,L2,7,0,89,1.FC Union Berlin,254,SV Sandhausen,away,0,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2871619,2017-09-25T18:30:00+00:00,2017-09-25,17/18,2017,L2,8,0,89,1.FC Union Berlin,2,1.FC Kaiserslautern,home,5,0,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2871634,2017-09-30T11:00:00+00:00,2017-09-30,17/18,2017,L2,9,0,89,1.FC Union Berlin,94,FC Erzgebirge Aue,away,2,1,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2871645,2017-10-15T11:30:00+00:00,2017-10-15,17/18,2017,L2,10,0,89,1.FC Union Berlin,109,SSV Jahn Regensburg,away,2,0,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2871666,2017-10-21T11:00:00+00:00,2017-10-21,17/18,2017,L2,11,0,89,1.FC Union Berlin,65,SpVgg Greuther Fürth,home,3,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2914247,2017-10-24T16:35:00+00:00,2017-10-24,17/18,2017,DFB,2,0,89,1.FC Union Berlin,15,Bayer 04 Leverkusen,away,1,4,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,1
+2871689,2017-10-29T12:30:00+00:00,2017-10-29,17/18,2017,L2,12,0,89,1.FC Union Berlin,52,MSV Duisburg,away,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2871701,2017-11-04T12:00:00+00:00,2017-11-04,17/18,2017,L2,13,0,89,1.FC Union Berlin,35,FC St. Pauli,home,1,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2871712,2017-11-18T12:00:00+00:00,2017-11-18,17/18,2017,L2,14,0,89,1.FC Union Berlin,2036,1.FC Heidenheim 1846,away,3,4,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2871737,2017-11-24T17:30:00+00:00,2017-11-24,17/18,2017,L2,15,0,89,1.FC Union Berlin,105,SV Darmstadt 98,home,3,3,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2871749,2017-12-03T12:30:00+00:00,2017-12-03,17/18,2017,L2,16,0,89,1.FC Union Berlin,80,VfL Bochum,away,1,2,regularly_terminated,90,12312,not in squad,False,,,,,,,,,,,,,0
+2871765,2017-12-09T12:00:00+00:00,2017-12-09,17/18,2017,L2,17,0,89,1.FC Union Berlin,129,SG Dynamo Dresden,home,0,1,regularly_terminated,90,4645,not in squad,False,,,,,,,,,,,,,0
+2871783,2017-12-15T17:30:00+00:00,2017-12-15,17/18,2017,L2,18,0,89,1.FC Union Berlin,4795,FC Ingolstadt 04,home,1,2,regularly_terminated,90,4645,not in squad,False,,,,,,,,,,,,,0
+2979572,2018-02-14T10:00:00+00:00,2018-02-14,2018,2017,AFCL,1,0,2241,Kashima Antlers,3183,Shanghai Shenhua,home,1,1,regularly_terminated,90,20401,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+2995321,2018-02-21T10:00:00+00:00,2018-02-21,2018,2017,AFCL,2,0,2241,Kashima Antlers,3301,Suwon Samsung Bluewings,away,2,1,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+2988800,2018-02-25T04:00:00+00:00,2018-02-25,2018,2017,JAP1,1,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,0,0,regularly_terminated,90,20401,played,True,84,0,0,0,0,0,0,0,0,0,0,0,1
+2988805,2018-03-03T07:00:00+00:00,2018-03-03,2018,2017,JAP1,2,0,2241,Kashima Antlers,596,Gamba Osaka,home,1,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2979574,2018-03-07T08:30:00+00:00,2018-03-07,2018,2017,AFCL,3,0,2241,Kashima Antlers,8054,Sydney FC,away,2,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2994585,2018-03-10T06:00:00+00:00,2018-03-10,2018,2017,JAP1,3,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,0,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2979575,2018-03-13T10:00:00+00:00,2018-03-13,2018,2017,AFCL,4,0,2241,Kashima Antlers,8054,Sydney FC,home,1,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2994595,2018-03-18T07:00:00+00:00,2018-03-18,2018,2017,JAP1,4,0,2241,Kashima Antlers,22177,Sagan Tosu,away,1,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2994600,2018-03-31T06:00:00+00:00,2018-03-31,2018,2017,JAP1,5,0,2241,Kashima Antlers,16032,Hokkaido Consadole Sapporo,home,0,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2979576,2018-04-03T12:00:00+00:00,2018-04-03,2018,2017,AFCL,5,0,2241,Kashima Antlers,3183,Shanghai Shenhua,away,2,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2994610,2018-04-07T10:00:00+00:00,2018-04-07,2018,2017,JAP1,6,0,2241,Kashima Antlers,8457,Shonan Bellmare,away,1,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2994616,2018-04-11T10:00:00+00:00,2018-04-11,2018,2017,JAP1,7,0,2241,Kashima Antlers,6631,FC Tokyo,away,1,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2994624,2018-04-14T05:00:00+00:00,2018-04-14,2018,2017,JAP1,8,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,2,0,regularly_terminated,90,20401,played,True,77,0,0,0,0,0,0,0,0,1,1,0,1
+2995325,2018-04-17T10:00:00+00:00,2018-04-17,2018,2017,AFCL,6,0,2241,Kashima Antlers,3301,Suwon Samsung Bluewings,home,0,1,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+2994637,2018-04-21T07:00:00+00:00,2018-04-21,2018,2017,JAP1,9,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,1,4,regularly_terminated,90,20401,played,True,66,0,0,0,0,0,0,0,0,0,1,3,1
+2994643,2018-04-25T10:00:00+00:00,2018-04-25,2018,2017,JAP1,10,0,2241,Kashima Antlers,3958,Vissel Kobe,home,1,1,regularly_terminated,90,20401,played,True,82,0,0,1,0,0,0,0,0,0,1,1,1
+2994658,2018-04-28T10:00:00+00:00,2018-04-28,2018,2017,JAP1,11,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,0,3,regularly_terminated,90,20401,played,True,62,0,0,0,0,0,0,0,0,0,0,2,1
+2994660,2018-05-02T10:00:00+00:00,2018-05-02,2018,2017,JAP1,12,0,2241,Kashima Antlers,23581,V-Varen Nagasaki,home,2,1,regularly_terminated,90,20401,played,True,90,0,0,1,1,0,0,0,0,0,2,1,1
+2994673,2018-05-05T08:00:00+00:00,2018-05-05,2018,2017,JAP1,13,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,1,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3033946,2018-05-09T10:00:00+00:00,2018-05-09,2018,2017,AFCL,7,0,2241,Kashima Antlers,27190,Shanghai Port,home,3,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3033954,2018-05-16T12:00:00+00:00,2018-05-16,2018,2017,AFCL,8,0,2241,Kashima Antlers,27190,Shanghai Port,away,1,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+2994690,2018-05-20T05:00:00+00:00,2018-05-20,2018,2017,JAP1,15,0,2241,Kashima Antlers,6395,Vegalta Sendai,home,1,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3045230,2018-06-06T10:00:00+00:00,2018-06-06,2018,2017,JEMP,2,0,2241,Kashima Antlers,23570,Honda FC,home,6,1,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3047249,2018-07-11T09:30:00+00:00,2018-07-11,2018,2017,JEMP,3,0,2241,Kashima Antlers,23568,Machida Zelvia,home,5,1,regularly_terminated,90,20401,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+2994701,2018-07-18T10:00:00+00:00,2018-07-18,2018,2017,JAP1,16,0,2241,Kashima Antlers,937,Júbilo Iwata,away,3,3,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+2994707,2018-07-22T09:30:00+00:00,2018-07-22,2018,2017,JAP1,17,0,2241,Kashima Antlers,6632,Kashiwa Reysol,home,6,2,regularly_terminated,90,20401,played,False,26,0,0,0,0,0,0,0,0,0,1,1,1
+2994682,2018-07-25T10:00:00+00:00,2018-07-25,2018,2017,JAP1,14,0,2241,Kashima Antlers,1022,Cerezo Osaka,away,2,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+2994719,2018-07-28T10:00:00+00:00,2018-07-28,2018,2017,JAP1,18,0,2241,Kashima Antlers,596,Gamba Osaka,away,1,1,regularly_terminated,90,20401,played,True,85,0,,0,,0,0,0,0,0,1,1,1
+2994724,2018-08-01T10:00:00+00:00,2018-08-01,2018,2017,JAP1,19,0,2241,Kashima Antlers,6631,FC Tokyo,home,1,2,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+2994734,2018-08-05T09:30:00+00:00,2018-08-05,2018,2017,JAP1,20,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,1,0,regularly_terminated,90,20401,played,False,4,0,0,0,0,0,0,0,0,0,1,0,1
+2994744,2018-08-11T09:00:00+00:00,2018-08-11,2018,2017,JAP1,21,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,2,4,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+2994757,2018-08-15T10:00:00+00:00,2018-08-15,2018,2017,JAP1,22,0,2241,Kashima Antlers,23581,V-Varen Nagasaki,away,2,1,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+2994763,2018-08-19T09:30:00+00:00,2018-08-19,2018,2017,JAP1,23,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,1,0,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+2994768,2018-08-24T10:00:00+00:00,2018-08-24,2018,2017,JAP1,24,0,2241,Kashima Antlers,937,Júbilo Iwata,home,1,1,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+3044701,2018-08-28T10:00:00+00:00,2018-08-28,2018,2017,AFCL,9,0,2241,Kashima Antlers,33714,Tianjin Tianhai (-2019),home,2,0,regularly_terminated,90,20401,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3022168,2018-09-01T10:00:00+00:00,2018-09-01,2018,2017,JAP1,25,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,1,3,regularly_terminated,90,20401,played,False,6,0,0,0,0,0,0,0,0,0,0,0,1
+3083754,2018-09-05T10:00:00+00:00,2018-09-05,2018,2017,JAPC,9,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,1,1,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3083758,2018-09-09T10:00:00+00:00,2018-09-09,2018,2017,JAPC,10,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,3,1,regularly_terminated,90,20401,played,True,90,0,,0,,0,0,0,0,1,3,1,1
+3022167,2018-09-14T10:00:00+00:00,2018-09-14,2018,2017,JAP1,26,0,2241,Kashima Antlers,8457,Shonan Bellmare,home,2,1,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3044704,2018-09-18T11:30:00+00:00,2018-09-18,2018,2017,AFCL,10,0,2241,Kashima Antlers,33714,Tianjin Tianhai (-2019),away,3,0,regularly_terminated,90,20401,played,True,90,0,0,1,1,0,0,0,0,0,3,0,1
+3022169,2018-09-23T10:00:00+00:00,2018-09-23,2018,2017,JAP1,27,0,2241,Kashima Antlers,16032,Hokkaido Consadole Sapporo,away,2,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3071936,2018-09-26T10:00:00+00:00,2018-09-26,2018,2017,JEMP,4,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,2,0,extra_time,120,20401,played,True,120,0,,0,,0,0,0,0,0,2,0,1
+3022191,2018-09-29T07:00:00+00:00,2018-09-29,2018,2017,JAP1,28,0,2241,Kashima Antlers,3958,Vissel Kobe,away,5,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3108622,2018-10-03T10:00:00+00:00,2018-10-03,2018,2017,AFCL,11,0,2241,Kashima Antlers,3301,Suwon Samsung Bluewings,home,3,2,regularly_terminated,90,20401,played,True,90,1,1,0,0,0,0,0,1,0,3,2,1
+3022194,2018-10-07T04:00:00+00:00,2018-10-07,2018,2017,JAP1,29,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,0,0,regularly_terminated,90,20401,played,False,12,0,0,0,0,0,0,0,0,0,0,0,1
+3104826,2018-10-10T10:00:00+00:00,2018-10-10,2018,2017,JAPC,11,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,1,2,regularly_terminated,90,20401,played,True,80,0,,0,,0,0,0,0,0,0,1,1
+3104828,2018-10-14T05:00:00+00:00,2018-10-14,2018,2017,JAPC,12,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,2,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3022209,2018-10-20T07:00:00+00:00,2018-10-20,2018,2017,JAP1,30,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,1,3,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3108624,2018-10-24T10:00:00+00:00,2018-10-24,2018,2017,AFCL,12,0,2241,Kashima Antlers,3301,Suwon Samsung Bluewings,away,3,3,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3022205,2018-10-31T10:00:00+00:00,2018-10-31,2018,2017,JAP1,31,0,2241,Kashima Antlers,1022,Cerezo Osaka,home,1,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3119517,2018-11-03T06:00:00+00:00,2018-11-03,2018,2017,AFCL,13,0,2241,Kashima Antlers,6079,Persepolis FC,home,2,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3022211,2018-11-06T10:00:00+00:00,2018-11-06,2018,2017,JAP1,32,0,2241,Kashima Antlers,6632,Kashiwa Reysol,away,3,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3119518,2018-11-10T15:00:00+00:00,2018-11-10,2018,2017,AFCL,14,0,2241,Kashima Antlers,6079,Persepolis FC,away,0,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3106558,2018-11-21T10:00:00+00:00,2018-11-21,2018,2017,JEMP,5,0,2241,Kashima Antlers,10999,Ventforet Kofu,home,1,0,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3022219,2018-11-24T05:00:00+00:00,2018-11-24,2018,2017,JAP1,33,0,2241,Kashima Antlers,6395,Vegalta Sendai,away,3,0,regularly_terminated,90,20401,played,False,8,0,0,0,0,0,0,0,0,0,0,0,1
+3022229,2018-12-01T05:00:00+00:00,2018-12-01,2018,2017,JAP1,34,0,2241,Kashima Antlers,22177,Sagan Tosu,home,0,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3121496,2018-12-05T10:00:00+00:00,2018-12-05,2018,2017,JEMP,6,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,0,1,regularly_terminated,90,20401,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3133269,2018-12-15T13:00:00+00:00,2018-12-15,18/19,2018,KLUB,2,0,2241,Kashima Antlers,6711,Deportivo Guadalajara,home,3,2,regularly_terminated,90,20401,played,True,90,0,0,0,0,0,0,0,0,0,3,2,1
+3135203,2018-12-19T16:30:00+00:00,2018-12-19,18/19,2018,KLUB,4,0,2241,Kashima Antlers,418,Real Madrid,home,1,3,regularly_terminated,90,20401,played,False,45,0,,0,,0,0,0,0,0,1,2,1
+3136570,2018-12-22T13:30:00+00:00,2018-12-22,18/19,2018,KLUB,5,0,2241,Kashima Antlers,209,CA River Plate,home,0,4,regularly_terminated,90,20401,played,True,76,0,0,0,0,0,0,0,0,0,0,2,1
+3159858,2019-02-19T10:00:00+00:00,2019-02-19,2019,2018,ACLQ,3,0,2241,Kashima Antlers,5551,Newcastle United Jets,home,4,1,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3145727,2019-02-23T06:00:00+00:00,2019-02-23,2019,2018,JAP1,1,0,2241,Kashima Antlers,3935,Oita Trinita,home,1,2,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3149439,2019-03-01T10:00:00+00:00,2019-03-01,2019,2018,JAP1,2,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,1,1,regularly_terminated,90,20401,played,True,90,0,0,1,1,0,0,0,0,0,1,1,1
+3160003,2019-03-05T10:00:00+00:00,2019-03-05,2019,2018,AFCL,1,0,2241,Kashima Antlers,15817,Johor Darul Ta'zim,home,2,1,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3149443,2019-03-09T07:00:00+00:00,2019-03-09,2019,2018,JAP1,3,0,2241,Kashima Antlers,8457,Shonan Bellmare,home,1,0,regularly_terminated,90,20401,played,True,86,0,0,0,0,0,0,0,0,0,1,0,1
+3160006,2019-03-12T07:30:00+00:00,2019-03-12,2019,2018,AFCL,2,0,2241,Kashima Antlers,3182,Shandong Taishan,away,2,2,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3149449,2019-03-17T05:00:00+00:00,2019-03-17,2019,2018,JAP1,4,0,2241,Kashima Antlers,16032,Hokkaido Consadole Sapporo,away,3,1,regularly_terminated,90,20401,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3149460,2019-03-30T06:00:00+00:00,2019-03-30,2019,2018,JAP1,5,0,2241,Kashima Antlers,937,Júbilo Iwata,away,1,1,regularly_terminated,90,20401,played,True,58,0,0,0,0,0,0,0,0,0,0,1,1
+3149465,2019-04-05T10:00:00+00:00,2019-04-05,2019,2018,JAP1,6,0,2241,Kashima Antlers,1066,Nagoya Grampus,home,2,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3160010,2019-04-09T09:30:00+00:00,2019-04-09,2019,2018,AFCL,3,0,2241,Kashima Antlers,16696,Gyeongnam FC,away,3,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149476,2019-04-14T05:00:00+00:00,2019-04-14,2019,2018,JAP1,7,0,2241,Kashima Antlers,6631,FC Tokyo,away,1,3,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149489,2019-04-20T06:00:00+00:00,2019-04-20,2019,2018,JAP1,8,0,2241,Kashima Antlers,6395,Vegalta Sendai,home,1,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3160014,2019-04-24T10:00:00+00:00,2019-04-24,2019,2018,AFCL,4,0,2241,Kashima Antlers,16696,Gyeongnam FC,home,0,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149494,2019-04-28T04:00:00+00:00,2019-04-28,2019,2018,JAP1,9,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,away,1,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149503,2019-05-03T06:00:00+00:00,2019-05-03,2019,2018,JAP1,10,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,home,3,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3160018,2019-05-08T12:45:00+00:00,2019-05-08,2019,2018,AFCL,5,0,2241,Kashima Antlers,15817,Johor Darul Ta'zim,away,0,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149516,2019-05-12T05:00:00+00:00,2019-05-12,2019,2018,JAP1,11,0,2241,Kashima Antlers,3958,Vissel Kobe,away,1,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149525,2019-05-18T06:00:00+00:00,2019-05-18,2019,2018,JAP1,12,0,2241,Kashima Antlers,25765,Matsumoto Yamaga,home,5,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3160021,2019-05-22T10:00:00+00:00,2019-05-22,2019,2018,AFCL,6,0,2241,Kashima Antlers,3182,Shandong Taishan,home,2,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149533,2019-05-26T05:00:00+00:00,2019-05-26,2019,2018,JAP1,13,0,2241,Kashima Antlers,22177,Sagan Tosu,away,0,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149545,2019-06-01T10:00:00+00:00,2019-06-01,2019,2018,JAP1,14,0,2241,Kashima Antlers,596,Gamba Osaka,away,1,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149553,2019-06-14T10:00:00+00:00,2019-06-14,2019,2018,JAP1,15,0,2241,Kashima Antlers,1022,Cerezo Osaka,home,2,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3189203,2019-06-18T10:00:00+00:00,2019-06-18,2019,2018,AFCL,7,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,1,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3189897,2019-06-25T10:00:00+00:00,2019-06-25,2019,2018,AFCL,8,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,2,3,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149566,2019-06-30T09:30:00+00:00,2019-06-30,2019,2018,JAP1,17,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,home,2,2,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3189877,2019-07-03T10:00:00+00:00,2019-07-03,2019,2018,JEMP,2,0,2241,Kashima Antlers,50392,Hokuriku University,home,3,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149574,2019-07-06T10:00:00+00:00,2019-07-06,2019,2018,JAP1,18,0,2241,Kashima Antlers,937,Júbilo Iwata,home,2,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149592,2019-07-13T10:00:00+00:00,2019-07-13,2019,2018,JAP1,19,0,2241,Kashima Antlers,6395,Vegalta Sendai,away,4,0,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149586,2019-07-20T09:30:00+00:00,2019-07-20,2019,2018,JAP1,20,0,2241,Kashima Antlers,22177,Sagan Tosu,home,2,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149562,2019-07-31T10:30:00+00:00,2019-07-31,2019,2018,JAP1,16,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,1,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149604,2019-08-03T10:00:00+00:00,2019-08-03,2019,2018,JAP1,21,0,2241,Kashima Antlers,8457,Shonan Bellmare,away,2,3,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3149611,2019-08-10T09:30:00+00:00,2019-08-10,2019,2018,JAP1,22,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,2,1,regularly_terminated,90,20401,injured,False,,,,,,,,,,,,,0
+3207465,2019-08-14T10:00:00+00:00,2019-08-14,2019,2018,JEMP,3,0,2241,Kashima Antlers,22179,Tochigi SC,home,4,0,regularly_terminated,90,20401,played,False,6,0,,0,,0,0,0,0,0,1,0,1
+3149624,2019-08-17T10:00:00+00:00,2019-08-17,2019,2018,JAP1,23,0,2241,Kashima Antlers,3935,Oita Trinita,away,1,0,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+3149632,2019-08-23T10:00:00+00:00,2019-08-23,2019,2018,JAP1,24,0,2241,Kashima Antlers,596,Gamba Osaka,home,2,2,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+3207209,2019-08-28T12:00:00+00:00,2019-08-28,2019,2018,AFCL,9,0,2241,Kashima Antlers,10948,Guangzhou FC (1954 - 2024),away,0,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3149641,2019-09-01T09:00:00+00:00,2019-09-01,2019,2018,JAP1,25,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,4,0,regularly_terminated,90,20401,played,False,5,0,0,0,0,0,0,0,0,0,1,0,1
+3229028,2019-09-04T10:30:00+00:00,2019-09-04,2019,2018,JAPC,9,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,3,2,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3229031,2019-09-08T09:30:00+00:00,2019-09-08,2019,2018,JAPC,10,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,2,2,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3149651,2019-09-14T10:00:00+00:00,2019-09-14,2019,2018,JAP1,26,0,2241,Kashima Antlers,6631,FC Tokyo,home,2,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3207211,2019-09-18T10:00:00+00:00,2019-09-18,2019,2018,AFCL,10,0,2241,Kashima Antlers,10948,Guangzhou FC (1954 - 2024),home,1,1,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3244551,2019-09-25T10:00:00+00:00,2019-09-25,2019,2018,JEMP,4,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,4,1,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3149655,2019-09-28T06:00:00+00:00,2019-09-28,2019,2018,JAP1,27,0,2241,Kashima Antlers,16032,Hokkaido Consadole Sapporo,home,1,1,regularly_terminated,90,20401,played,True,77,0,0,0,0,0,0,0,0,0,1,1,1
+3149669,2019-10-06T06:00:00+00:00,2019-10-06,2019,2018,JAP1,28,0,2241,Kashima Antlers,1022,Cerezo Osaka,away,1,0,regularly_terminated,90,20401,not in squad,False,,,,,,,,,,,,,0
+3256742,2019-10-09T10:00:00+00:00,2019-10-09,2019,2018,JAPC,11,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,1,3,regularly_terminated,90,20401,played,True,81,0,,0,,0,0,0,0,0,1,1,1
+3256745,2019-10-13T10:00:00+00:00,2019-10-13,2019,2018,JAPC,12,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,0,0,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3149672,2019-10-18T10:00:00+00:00,2019-10-18,2019,2018,JAP1,29,0,2241,Kashima Antlers,25765,Matsumoto Yamaga,away,1,1,regularly_terminated,90,20401,played,True,45,0,0,0,0,0,0,0,0,0,0,1,1
+3263623,2019-10-23T10:00:00+00:00,2019-10-23,2019,2018,JEMP,5,0,2241,Kashima Antlers,23570,Honda FC,home,1,0,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3149682,2019-11-01T10:00:00+00:00,2019-11-01,2019,2018,JAP1,30,0,2241,Kashima Antlers,828,Urawa Red Diamonds,home,1,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3149697,2019-11-09T05:00:00+00:00,2019-11-09,2019,2018,JAP1,31,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,0,2,regularly_terminated,90,20401,played,True,73,0,0,0,0,0,0,0,0,0,0,2,1
+3149707,2019-11-23T05:00:00+00:00,2019-11-23,2019,2018,JAP1,32,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,0,0,regularly_terminated,90,20401,played,True,68,0,0,0,0,0,0,0,0,0,0,0,1
+3149709,2019-11-30T05:00:00+00:00,2019-11-30,2019,2018,JAP1,33,0,2241,Kashima Antlers,3958,Vissel Kobe,home,1,3,regularly_terminated,90,20401,played,True,63,0,0,0,0,0,0,0,0,0,1,2,1
+3149722,2019-12-07T05:00:00+00:00,2019-12-07,2019,2018,JAP1,34,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,1,0,regularly_terminated,90,20401,in squad,False,,,0,,0,,,,,,,,0
+3273922,2019-12-21T07:05:00+00:00,2019-12-21,2019,2018,JEMP,6,0,2241,Kashima Antlers,23581,V-Varen Nagasaki,home,3,2,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3295226,2020-01-01T05:35:00+00:00,2020-01-01,2019,2018,JEMP,7,0,2241,Kashima Antlers,3958,Vissel Kobe,away,0,2,regularly_terminated,90,20401,in squad,False,,,,,,,,,,,,,0
+3307783,2020-01-28T10:00:00+00:00,2020-01-28,2020,2019,ACLQ,3,0,2241,Kashima Antlers,7006,Melbourne Victory,home,0,1,regularly_terminated,90,10374,in squad,False,,,0,,0,,,,,,,,0
+3305605,2020-02-16T05:00:00+00:00,2020-02-16,2020,2019,JAPC,1,0,2241,Kashima Antlers,1066,Nagoya Grampus,away,0,1,regularly_terminated,90,10374,injured,False,,,,,,,,,,,,,0
+3304656,2020-02-23T05:00:00+00:00,2020-02-23,2020,2019,JAP1,1,0,2241,Kashima Antlers,2697,Sanfrecce Hiroshima,away,0,3,regularly_terminated,90,10374,injured,False,,,,,,,,,,,,,0
+3385107,2020-07-04T10:00:00+00:00,2020-07-04,2020,2019,JAP1,2,0,2241,Kashima Antlers,9598,Kawasaki Frontale,away,1,2,regularly_terminated,90,10374,played,True,60,0,0,0,0,0,0,0,0,1,1,2,1
+3385113,2020-07-08T10:00:00+00:00,2020-07-08,2020,2019,JAP1,3,0,2241,Kashima Antlers,16032,Hokkaido Consadole Sapporo,home,0,2,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385124,2020-07-12T10:00:00+00:00,2020-07-12,2020,2019,JAP1,4,0,2241,Kashima Antlers,828,Urawa Red Diamonds,away,0,1,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385129,2020-07-18T09:00:00+00:00,2020-07-18,2020,2019,JAP1,5,0,2241,Kashima Antlers,3828,Yokohama F. Marinos,home,4,2,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385138,2020-07-22T10:00:00+00:00,2020-07-22,2020,2019,JAP1,6,0,2241,Kashima Antlers,8457,Shonan Bellmare,away,0,1,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385150,2020-07-26T09:30:00+00:00,2020-07-26,2020,2019,JAP1,7,0,2241,Kashima Antlers,6631,FC Tokyo,home,2,2,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385162,2020-08-01T10:00:00+00:00,2020-08-01,2020,2019,JAP1,8,0,2241,Kashima Antlers,3935,Oita Trinita,away,4,1,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385444,2020-08-05T10:00:00+00:00,2020-08-05,2020,2019,JAPC,2,0,2241,Kashima Antlers,9598,Kawasaki Frontale,home,2,3,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385166,2020-08-08T09:30:00+00:00,2020-08-08,2020,2019,JAP1,9,0,2241,Kashima Antlers,22177,Sagan Tosu,home,2,0,regularly_terminated,90,10374,in squad,False,,,0,,0,,,,,,,,0
+3385451,2020-08-12T10:00:00+00:00,2020-08-12,2020,2019,JAPC,3,0,2241,Kashima Antlers,1062,Shimizu S-Pulse,away,3,2,regularly_terminated,90,10374,played,True,69,0,,0,,0,0,0,0,0,1,2,1
+3385181,2020-08-16T09:30:00+00:00,2020-08-16,2020,2019,JAP1,10,0,2241,Kashima Antlers,3958,Vissel Kobe,home,2,2,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385183,2020-08-19T10:00:00+00:00,2020-08-19,2020,2019,JAP1,11,0,2241,Kashima Antlers,943,Yokohama FC,away,0,1,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385194,2020-08-23T10:00:00+00:00,2020-08-23,2020,2019,JAP1,12,0,2241,Kashima Antlers,596,Gamba Osaka,home,1,1,regularly_terminated,90,10374,played,False,74,0,0,0,0,0,0,0,0,1,1,0,1
+3425915,2020-08-26T10:00:00+00:00,2020-08-26,2020,2019,JAP1,26,0,2241,Kashima Antlers,6631,FC Tokyo,away,2,1,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0
+3385203,2020-08-29T10:00:00+00:00,2020-08-29,2020,2019,JAP1,13,0,2241,Kashima Antlers,6632,Kashiwa Reysol,away,3,2,regularly_terminated,90,10374,not in squad,False,,,,,,,,,,,,,0

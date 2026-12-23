@@ -1,0 +1,660 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_panucci,stadium,city,home_coach,away_coach
+2216663,1992-05-24T14:00:00+00:00,True,IT1,34,SSC Napoli,6195,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,,True,bench,Diego Armando Maradona,Napoli,456,23465
+2838678,1992-09-01T22:00:00+00:00,True,CIT,3,Genoa CFC,252,Ancona Calcio,1388,5-1,n.V.,after_extra_time,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,26033,23014
+2216058,1992-09-06T14:00:00+00:00,True,IT1,1,ACF Fiorentina,430,Genoa CFC,252,1-1,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,20811,26033
+2216077,1992-09-20T14:00:00+00:00,True,IT1,3,Genoa CFC,252,Juventus FC,506,2-2,none,none,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,26033,262
+2216080,1992-09-27T14:00:00+00:00,True,IT1,4,SS Lazio,398,Genoa CFC,252,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2049,26033
+2216095,1992-10-04T14:00:00+00:00,True,IT1,5,Genoa CFC,252,Ancona Calcio,1388,4-4,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,26033,23014
+2838693,1992-10-07T19:30:00+00:00,True,CIT,4,Juventus FC,506,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2838707"", ""home"": 3, ""away"": 4, ""homeClubId"": ""252"", ""awayClubId"": ""506"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Delle Alpi,Torino,262,26033
+2216104,1992-10-18T14:00:00+00:00,True,IT1,6,Calcio Foggia 1920,704,Genoa CFC,252,2-2,none,none,RegularlyTerminated,,,True,start,Pino Zaccheria,Foggia,1186,26033
+2216113,1992-10-25T13:30:00+00:00,True,IT1,7,Genoa CFC,252,Delfino Pescara 1936,2921,4-3,none,none,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,26033,3064
+2838707,1992-10-28T19:30:00+00:00,True,CIT,5,Genoa CFC,252,Juventus FC,506,3-4,none,none,RegularlyTerminated,"{""gameId"": ""2838693"", ""home"": 1, ""away"": 0, ""homeClubId"": ""506"", ""awayClubId"": ""252"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Luigi Ferraris,Genova,26033,262
+2216118,1992-11-01T13:30:00+00:00,True,IT1,8,UC Sampdoria,1038,Genoa CFC,252,4-1,none,none,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,1100,26033
+2216131,1992-11-08T13:30:00+00:00,True,IT1,9,Genoa CFC,252,Cagliari Calcio,1390,2-3,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,26033,1932
+2216135,1992-11-22T13:30:00+00:00,True,IT1,10,Udinese Calcio,410,Genoa CFC,252,3-0,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,4282,19736
+2216149,1992-11-29T13:30:00+00:00,True,IT1,11,Genoa CFC,252,Torino FC,416,2-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,19736,1810
+2216156,1992-12-06T13:30:00+00:00,True,IT1,12,Brescia Calcio (- 2025),19,Genoa CFC,252,2-2,none,none,RegularlyTerminated,,,True,start,Mario Rigamonti,Brescia,805,19736
+2216167,1992-12-13T13:30:00+00:00,True,IT1,13,Genoa CFC,252,SSC Napoli,6195,2-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,19736,23117
+2216175,1993-01-03T13:30:00+00:00,True,IT1,14,Inter Milan,46,Genoa CFC,252,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,23465,19736
+2216177,1993-01-10T13:30:00+00:00,True,IT1,15,Parma Calcio 1913,130,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,693,19736
+2216194,1993-01-17T13:30:00+00:00,True,IT1,16,Genoa CFC,252,Atalanta BC,800,1-0,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,19736,525
+2216197,1993-01-24T13:30:00+00:00,True,IT1,17,AC Milan,5,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,19736
+2216274,1993-01-31T13:30:00+00:00,True,IT1,18,Genoa CFC,252,ACF Fiorentina,430,2-2,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,19736,26287
+2216209,1993-02-07T13:30:00+00:00,True,IT1,19,AS Roma,12,Genoa CFC,252,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,8772,19736
+2216220,1993-02-14T14:00:00+00:00,True,IT1,20,Juventus FC,506,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,262,19736
+2216230,1993-02-28T14:00:00+00:00,True,IT1,21,Genoa CFC,252,SS Lazio,398,2-3,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,19736,2049
+2216248,1993-03-14T14:00:00+00:00,True,IT1,23,Genoa CFC,252,Calcio Foggia 1920,704,0-0,none,none,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,27028,1186
+2216283,1993-04-04T14:00:00+00:00,True,IT1,26,Cagliari Calcio,1390,Genoa CFC,252,3-0,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,1932,27028
+2216293,1993-04-10T14:00:00+00:00,True,IT1,27,Genoa CFC,252,Udinese Calcio,410,1-0,none,none,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,27028,4282
+2216297,1993-04-18T14:00:00+00:00,True,IT1,28,Torino FC,416,Genoa CFC,252,1-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,1810,27028
+2216310,1993-04-25T14:00:00+00:00,True,IT1,29,Genoa CFC,252,Brescia Calcio (- 2025),19,1-1,none,none,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,27028,805
+2216312,1993-05-09T14:00:00+00:00,True,IT1,30,SSC Napoli,6195,Genoa CFC,252,2-2,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,23117,27028
+2216328,1993-05-16T14:00:00+00:00,True,IT1,31,Genoa CFC,252,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,27028,23465
+2216336,1993-05-23T14:00:00+00:00,True,IT1,32,Genoa CFC,252,Parma Calcio 1913,130,1-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,27028,693
+2216346,1993-05-30T14:30:00+00:00,True,IT1,33,Atalanta BC,800,Genoa CFC,252,1-2,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,525,27028
+2216353,1993-06-06T14:30:00+00:00,True,IT1,34,Genoa CFC,252,AC Milan,5,2-2,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,27028,518
+2816116,1993-10-06T19:30:00+00:00,True,CIT,2,AC Milan,5,LR Vicenza,2655,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,5432
+2215813,1993-10-17T14:00:00+00:00,True,IT1,8,Calcio Foggia 1920,704,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,bench,Pino Zaccheria,Foggia,1186,518
+983442,1993-10-20T19:30:00+00:00,True,CL,3,FC Copenhagen,190,AC Milan,5,0-6,none,none,RegularlyTerminated,,,True,start,Idraetsparken,Kopenhagen,8368,518
+2215825,1993-10-24T19:30:00+00:00,True,IT1,9,AC Milan,5,Juventus FC,506,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,262
+2816132,1993-10-27T19:30:00+00:00,True,CIT,3,LR Vicenza,2655,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Romeo Menti,Vicenza,5432,518
+2215827,1993-10-31T13:30:00+00:00,True,IT1,10,UC Sampdoria,1038,AC Milan,5,3-2,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,1100,518
+983449,1993-11-02T23:00:00+00:00,True,CL,4,AC Milan,5,FC Copenhagen,190,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,8368
+2215840,1993-11-07T13:30:00+00:00,True,IT1,11,Inter Milan,46,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,23465,518
+2215847,1993-11-21T19:30:00+00:00,True,IT1,12,AC Milan,5,SSC Napoli,6195,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,525
+983312,1993-11-24T19:30:00+00:00,True,CL,5,RSC Anderlecht,58,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),2365,518
+2215858,1993-11-28T13:30:00+00:00,True,IT1,13,Parma Calcio 1913,130,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,693,518
+983313,1993-12-01T19:30:00+00:00,True,CL,6,AC Milan,5,FC Porto,720,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,9599
+2215865,1993-12-05T13:30:00+00:00,True,IT1,14,AC Milan,5,Torino FC,416,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1810
+1169655,1993-12-12T03:00:00+00:00,True,WEPO,1,São Paulo Futebol Clube,585,AC Milan,5,3-2,none,none,RegularlyTerminated,,,True,start,"National Stadium ""Kokuritsu""",Tokyo,3110,518
+2816156,1993-12-15T19:30:00+00:00,True,CIT,5,Piacenza Calcio 1919,1408,AC Milan,5,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2816148"", ""home"": 1, ""away"": 1, ""homeClubId"": ""5"", ""awayClubId"": ""1408"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Leonardo Garilli,Piacenza,2823,518
+2215887,1993-12-19T13:30:00+00:00,True,IT1,16,AC Milan,5,Cagliari Calcio,1390,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,26033
+2215892,1994-01-02T13:30:00+00:00,True,IT1,17,AC Reggiana 1919,5621,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Mirabello,Reggio Emilia,27137,518
+2215872,1994-01-06T19:30:00+00:00,True,IT1,15,Udinese Calcio,410,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,27377,518
+2215898,1994-01-09T13:30:00+00:00,True,IT1,18,AC Milan,5,US Lecce,1005,0-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,518,23249
+986605,1994-01-12T19:30:00+00:00,True,USC,1,Parma Calcio 1913,130,AC Milan,5,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""986606"", ""home"": 0, ""away"": 2, ""homeClubId"": ""5"", ""awayClubId"": ""130"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,bench,Ennio Tardini,Parma,693,518
+2215907,1994-01-16T13:30:00+00:00,True,IT1,19,Genoa CFC,252,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,25934,518
+2215917,1994-01-23T13:30:00+00:00,True,IT1,20,AC Milan,5,Piacenza Calcio 1919,1408,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,2823
+2215929,1994-01-30T13:30:00+00:00,True,IT1,21,Atalanta BC,800,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,521,518
+986606,1994-02-02T19:30:00+00:00,True,USC,2,AC Milan,5,Parma Calcio 1913,130,0-2,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""986605"", ""home"": 0, ""away"": 1, ""homeClubId"": ""130"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,518,693
+2215965,1994-02-27T14:00:00+00:00,True,IT1,25,AC Milan,5,Calcio Foggia 1920,704,2-1,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,518,1186
+2215993,1994-03-20T19:30:00+00:00,True,IT1,28,AC Milan,5,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,24136
+2216000,1994-03-27T14:00:00+00:00,True,IT1,29,SSC Napoli,6195,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,525,518
+983317,1994-04-13T18:30:00+00:00,True,CL,10,FC Porto,720,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,bench,Estádio das Antas,Porto,461,518
+2216040,1994-04-24T14:00:00+00:00,True,IT1,33,Cagliari Calcio,1390,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,26033,518
+983319,1994-04-27T18:30:00+00:00,True,CL,11,AC Milan,5,AS Monaco,162,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,280
+2216044,1994-05-01T14:00:00+00:00,True,IT1,34,AC Milan,5,AC Reggiana 1919,5621,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,27137
+983320,1994-05-18T18:30:00+00:00,True,CL,12,AC Milan,5,FC Barcelona,131,4-0,none,none,RegularlyTerminated,,,True,start,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,518,553
+2816040,1994-08-31T18:30:00+00:00,True,CIT,2,AC Milan,5,Palermo FC,458,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,18590
+2215455,1994-09-11T14:00:00+00:00,True,IT1,2,Cagliari Calcio,1390,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,2917,518
+2215458,1994-09-18T14:00:00+00:00,True,IT1,3,AC Milan,5,SS Lazio,398,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1186
+2816056,1994-09-21T18:30:00+00:00,True,CIT,3,Palermo FC,458,AC Milan,5,2-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,18590,518
+2215472,1994-09-25T14:00:00+00:00,True,IT1,4,US Cremonese,2239,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,Giovanni Zini,Cremona,2027,518
+1019761,1994-09-28T19:30:00+00:00,True,CL,2,AC Milan,5,Red Bull Salzburg,409,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,13
+2215476,1994-10-02T14:00:00+00:00,True,IT1,5,AC Milan,5,Brescia Calcio (- 2025),19,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,805
+2816071,1994-10-12T19:30:00+00:00,True,CIT,4,AC Milan,5,Inter Milan,46,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""2816079"", ""home"": 2, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,518,23117
+2215491,1994-10-16T14:00:00+00:00,True,IT1,6,Calcio Padova,3037,AC Milan,5,2-0,none,none,RegularlyTerminated,,,True,start,Euganeo,Padova,13651,518
+1019768,1994-10-18T23:00:00+00:00,True,CL,3,AEK Athens,2441,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,bench,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,1154,518
+2215501,1994-10-23T13:30:00+00:00,True,IT1,7,AC Milan,5,UC Sampdoria,1038,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1100
+2816079,1994-10-25T23:00:00+00:00,True,CIT,5,Inter Milan,46,AC Milan,5,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2816071"", ""home"": 1, ""away"": 2, ""homeClubId"": ""5"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,23117,518
+2215510,1994-10-30T13:30:00+00:00,True,IT1,8,Juventus FC,506,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,525,518
+1019776,1994-11-01T23:00:00+00:00,True,CL,4,AC Milan,5,AEK Athens,2441,2-1,none,none,RegularlyTerminated,,,True,start,Nereo Rocco,Trieste,518,1154
+2215515,1994-11-06T13:30:00+00:00,True,IT1,9,AC Milan,5,Parma Calcio 1913,130,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,693
+2215528,1994-11-20T19:30:00+00:00,True,IT1,10,AC Milan,5,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,23117
+1019784,1994-11-22T23:00:00+00:00,True,CL,5,AC Milan,5,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Nereo Rocco,Trieste,518,2029
+1019793,1994-12-07T19:30:00+00:00,True,CL,6,Red Bull Salzburg,409,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Ernst-Happel-Stadion,Wien,13,518
+1169658,1994-12-11T13:00:00+00:00,False,WEPO,1,CA Vélez Sarsfield,1029,AC Milan,5,2-0,none,none,RegularlyTerminated,,,True,bench,"National Stadium ""Kokuritsu""",Tokyo,2588,518
+2215566,1995-01-08T13:30:00+00:00,True,IT1,15,AC Milan,5,SSC Napoli,6195,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,8772
+2215546,1995-01-11T19:30:00+00:00,True,IT1,12,AC Milan,5,AC Reggiana 1919,5621,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,27493
+2215580,1995-01-15T19:30:00+00:00,True,IT1,16,SSC Bari,332,AC Milan,5,3-5,none,none,RegularlyTerminated,,,True,start,San Nicola,Bari,5416,518
+2215587,1995-01-22T13:30:00+00:00,True,IT1,17,AC Milan,5,ACF Fiorentina,430,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,456
+986545,1995-02-08T19:30:00+00:00,True,USC,2,AC Milan,5,Arsenal FC,11,2-0,none,none,RegularlyTerminated,"{""gameId"": ""986546"", ""home"": 0, ""away"": 0, ""homeClubId"": ""11"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,518,2636
+2215608,1995-02-12T14:00:00+00:00,True,IT1,19,AC Milan,5,Cagliari Calcio,1390,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,2917
+2215600,1995-02-15T19:30:00+00:00,True,IT1,18,Genoa CFC,252,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,27137,518
+2215611,1995-02-19T14:00:00+00:00,True,IT1,20,SS Lazio,398,AC Milan,5,4-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,1186,518
+2215625,1995-02-26T14:00:00+00:00,True,IT1,21,AC Milan,5,US Cremonese,2239,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,2027
+1019797,1995-02-28T23:00:00+00:00,True,CL,7,AC Milan,5,SL Benfica,294,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""1019801"", ""home"": 0, ""away"": 0, ""homeClubId"": ""294"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,518,3033
+2215636,1995-03-05T14:00:00+00:00,True,IT1,22,Brescia Calcio (- 2025),19,AC Milan,5,0-5,none,none,RegularlyTerminated,,,True,start,Mario Rigamonti,Brescia,19736,518
+2215645,1995-03-12T14:00:00+00:00,True,IT1,23,AC Milan,5,Calcio Padova,3037,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,13651
+1019801,1995-03-14T23:00:00+00:00,True,CL,8,SL Benfica,294,AC Milan,5,0-0,none,none,RegularlyTerminated,"{""gameId"": ""1019797"", ""home"": 2, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""294"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio da Luz,Lisboa,3033,518
+2215654,1995-03-19T14:00:00+00:00,True,IT1,24,UC Sampdoria,1038,AC Milan,5,0-3,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,1100,518
+2215659,1995-04-01T18:30:00+00:00,True,IT1,25,AC Milan,5,Juventus FC,506,0-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,525
+1019803,1995-04-04T22:00:00+00:00,True,CL,9,Paris Saint-Germain,583,AC Milan,5,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""1019805"", ""home"": 2, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""583"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Parc des Princes,Paris,2674,518
+2215671,1995-04-09T14:00:00+00:00,True,IT1,26,Parma Calcio 1913,130,AC Milan,5,2-3,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,693,518
+2215681,1995-04-15T18:30:00+00:00,True,IT1,27,Inter Milan,46,AC Milan,5,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,23117,518
+1019805,1995-04-18T22:00:00+00:00,True,CL,10,AC Milan,5,Paris Saint-Germain,583,2-0,none,none,RegularlyTerminated,"{""gameId"": ""1019803"", ""home"": 0, ""away"": 1, ""homeClubId"": ""583"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,518,2674
+2215695,1995-04-30T14:00:00+00:00,True,IT1,29,AC Reggiana 1919,5621,AC Milan,5,0-4,none,none,RegularlyTerminated,,,True,start,Mapei Stadium - Città del Tricolore,Reggio Emilia,27493,518
+2215704,1995-05-07T14:00:00+00:00,True,IT1,30,AC Milan,5,Calcio Foggia 1920,704,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,22437
+2215713,1995-05-14T14:00:00+00:00,True,IT1,31,AC Milan,5,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1932
+1019806,1995-05-24T18:30:00+00:00,True,CL,11,Ajax Amsterdam,610,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,Ernst-Happel-Stadion,Wien,2029,518
+2215734,1995-05-28T14:30:00+00:00,True,IT1,33,AC Milan,5,SSC Bari,332,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,5416
+2215740,1995-06-04T14:30:00+00:00,True,IT1,34,ACF Fiorentina,430,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,456,518
+2215138,1995-08-27T14:00:00+00:00,True,IT1,1,Calcio Padova,3037,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Euganeo,Padova,13651,518
+2815991,1995-08-30T18:30:00+00:00,True,CIT,2,Delfino Pescara 1936,2921,AC Milan,5,1-4,none,none,RegularlyTerminated,,,True,start,Adriatico,Pescara,27985,518
+2215148,1995-09-10T14:00:00+00:00,True,IT1,2,AC Milan,5,Udinese Calcio,410,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,628
+1169801,1995-09-12T18:45:00+00:00,True,UEFA,1,AC Milan,5,Zaglebie Lubin,168,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,112339
+2215155,1995-09-17T18:30:00+00:00,True,IT1,3,AS Roma,12,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,1932,518
+2215164,1995-09-24T14:00:00+00:00,True,IT1,4,AC Milan,5,Atalanta BC,800,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1810
+2215178,1995-10-15T14:00:00+00:00,True,IT1,6,AC Milan,5,Juventus FC,506,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,525
+1170392,1995-10-17T20:00:00+00:00,True,UEFA,3,RC Strasbourg Alsace,667,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Stade de la Meinau,Strasbourg,1613,518
+2215190,1995-10-22T13:30:00+00:00,True,IT1,7,LR Vicenza,2655,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Romeo Menti,Vicenza,530,518
+2215196,1995-10-29T13:30:00+00:00,True,IT1,8,Inter Milan,46,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,1775,518
+1170393,1995-10-31T19:45:00+00:00,True,UEFA,4,AC Milan,5,RC Strasbourg Alsace,667,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1613
+2215213,1995-11-05T19:30:00+00:00,True,IT1,9,AC Milan,5,Cagliari Calcio,1390,3-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,262
+2215216,1995-11-19T13:30:00+00:00,True,IT1,10,Parma Calcio 1913,130,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,693,518
+1170408,1995-11-21T19:45:00+00:00,True,UEFA,5,AC Milan,5,AC Sparta Praha,197,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""1170409"", ""home"": 0, ""away"": 0, ""homeClubId"": ""197"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,518,7416
+2215227,1995-11-26T13:30:00+00:00,True,IT1,11,AC Milan,5,Piacenza Calcio 1919,1408,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,2823
+2816008,1995-11-27T23:00:00+00:00,True,CIT,4,Bologna FC 1909,1025,AC Milan,5,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2816012"", ""home"": 7, ""away"": 8, ""homeClubId"": ""5"", ""awayClubId"": ""1025"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Stadio Renato Dall’Ara,Bologna,5432,518
+2215240,1995-12-03T13:30:00+00:00,True,IT1,12,SS Lazio,398,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,1186,518
+1170409,1995-12-05T19:15:00+00:00,True,UEFA,6,AC Sparta Praha,197,AC Milan,5,0-0,none,none,RegularlyTerminated,"{""gameId"": ""1170408"", ""home"": 2, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""197"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,epet Arena,Praha,7416,518
+2215242,1995-12-10T19:30:00+00:00,True,IT1,13,AC Milan,5,SSC Napoli,6195,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,8772
+2215265,1995-12-23T13:30:00+00:00,True,IT1,15,ACF Fiorentina,430,AC Milan,5,2-2,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,456,518
+2215268,1996-01-07T13:30:00+00:00,True,IT1,16,AC Milan,5,UC Sampdoria,1038,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1100
+2215284,1996-01-14T13:30:00+00:00,True,IT1,17,US Cremonese,2239,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Giovanni Zini,Cremona,2027,518
+2215290,1996-01-21T13:30:00+00:00,True,IT1,18,AC Milan,5,Calcio Padova,3037,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,13651
+2215300,1996-01-28T13:30:00+00:00,True,IT1,19,Udinese Calcio,410,AC Milan,5,0-2,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,628,518
+2215306,1996-02-04T13:30:00+00:00,True,IT1,20,AC Milan,5,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1932
+2215317,1996-02-11T14:00:00+00:00,True,IT1,21,Atalanta BC,800,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,1810,518
+2215340,1996-03-02T14:00:00+00:00,True,IT1,24,AC Milan,5,LR Vicenza,2655,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,530
+1170420,1996-03-05T19:45:00+00:00,True,UEFA,7,AC Milan,5,FC Girondins Bordeaux,40,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""1170421"", ""home"": 3, ""away"": 0, ""homeClubId"": ""40"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,518,824
+2215349,1996-03-10T19:30:00+00:00,True,IT1,25,AC Milan,5,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1775
+1170421,1996-03-19T19:30:00+00:00,True,UEFA,8,FC Girondins Bordeaux,40,AC Milan,5,3-0,none,none,RegularlyTerminated,"{""gameId"": ""1170420"", ""home"": 2, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""40"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stade Atlantique Bordeaux Métropole,Bordeaux,824,518
+2215371,1996-03-31T14:00:00+00:00,True,IT1,28,Piacenza Calcio 1919,1408,AC Milan,5,0-2,none,none,RegularlyTerminated,,,True,start,Leonardo Garilli,Piacenza,2823,518
+2215380,1996-04-06T14:00:00+00:00,True,IT1,29,AC Milan,5,SS Lazio,398,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,1186
+2215385,1996-04-10T18:30:00+00:00,True,IT1,26,Cagliari Calcio,1390,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,26033,518
+2215394,1996-04-14T14:00:00+00:00,True,IT1,30,SSC Napoli,6195,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,8772,518
+2215411,1996-04-20T14:00:00+00:00,True,IT1,31,Torino FC,416,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,27513,518
+2215418,1996-04-28T14:00:00+00:00,True,IT1,32,AC Milan,5,ACF Fiorentina,430,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,456
+2215421,1996-05-05T14:00:00+00:00,True,IT1,33,UC Sampdoria,1038,AC Milan,5,3-0,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,1100,518
+2215436,1996-05-12T14:00:00+00:00,True,IT1,34,AC Milan,5,US Cremonese,2239,7-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,518,2027
+2214832,1996-09-08T14:00:00+00:00,True,IT1,1,AC Milan,5,Hellas Verona,276,4-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2917,2823
+1067657,1996-09-11T18:30:00+00:00,True,CL,1,AC Milan,5,FC Porto,720,2-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2917,26741
+2214839,1996-09-15T18:30:00+00:00,True,IT1,2,UC Sampdoria,1038,AC Milan,5,2-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,1100,2917
+2214849,1996-09-22T14:00:00+00:00,True,IT1,3,Bologna FC 1909,1025,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,5432,2917
+1067661,1996-09-25T18:45:00+00:00,True,CL,2,Rosenborg BK,195,AC Milan,5,1-4,none,none,RegularlyTerminated,,,True,start,Lerkendal Stadion,Trondheim,9,2917
+2214854,1996-09-29T14:00:00+00:00,True,IT1,4,AC Milan,5,AC Perugia Calcio,839,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2917,3064
+2214863,1996-10-12T18:30:00+00:00,True,IT1,5,AS Roma,12,AC Milan,5,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2588,2917
+1067664,1996-10-16T18:30:00+00:00,True,CL,3,IFK Göteborg,801,AC Milan,5,2-1,none,none,RegularlyTerminated,,,True,start,Gamla Ullevi,Göteborg,678,2917
+2214872,1996-10-20T13:30:00+00:00,True,IT1,6,AC Milan,5,SSC Napoli,6195,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2917,2027
+2214887,1996-10-27T13:30:00+00:00,True,IT1,7,ACF Fiorentina,430,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,456,2917
+1067669,1996-10-30T19:45:00+00:00,True,CL,4,AC Milan,5,IFK Göteborg,801,4-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2917,678
+2214898,1996-11-03T13:30:00+00:00,True,IT1,8,AC Milan,5,Atalanta BC,800,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2917,1810
+1067672,1996-11-20T20:30:00+00:00,True,CL,5,FC Porto,720,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Estádio das Antas,Porto,26741,2917
+2214910,1996-11-24T19:30:00+00:00,True,IT1,10,AC Milan,5,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2917,1775
+2428406,1996-11-26T23:00:00+00:00,True,CIT,7,LR Vicenza,2655,AC Milan,5,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2428402"", ""home"": 1, ""away"": 1, ""homeClubId"": ""5"", ""awayClubId"": ""2655"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Romeo Menti,Vicenza,530,2917
+1067677,1996-12-04T19:45:00+00:00,True,CL,6,AC Milan,5,Rosenborg BK,195,1-2,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,2728,9
+2214926,1996-12-08T13:30:00+00:00,True,IT1,12,AC Milan,5,Udinese Calcio,410,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2728,628
+2214943,1996-12-15T13:30:00+00:00,True,IT1,13,AC Reggiana 1919,5621,AC Milan,5,0-3,none,none,RegularlyTerminated,,,True,start,Mapei Stadium - Città del Tricolore,Reggio Emilia,27985,2728
+2214948,1996-12-22T13:30:00+00:00,True,IT1,14,AC Milan,5,Parma Calcio 1913,130,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2728,523
+2214957,1997-01-05T19:30:00+00:00,True,IT1,15,SS Lazio,398,AC Milan,5,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,1186,2728
+2290278,1997-01-17T23:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Real Madrid,418,1-4,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,7418,518
+2290296,1997-01-25T23:00:00+00:00,True,ES1,21,Real Madrid,418,Celta de Vigo,940,4-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,5925
+2422562,1997-01-29T23:00:00+00:00,True,CDR,7,FC Barcelona,131,Real Madrid,418,3-2,none,none,RegularlyTerminated,,"{""gameId"": ""2422570"", ""home"": 1, ""away"": 1, ""homeClubId"": ""418"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Spotify Camp Nou,Barcelona,461,518
+2290306,1997-02-01T23:00:00+00:00,True,ES1,22,Real Madrid,418,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,1825
+2422570,1997-02-05T23:00:00+00:00,True,CDR,8,Real Madrid,418,FC Barcelona,131,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2422562"", ""home"": 3, ""away"": 2, ""homeClubId"": ""131"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,518,461
+2290322,1997-02-14T23:00:00+00:00,True,ES1,24,Real Madrid,418,Real Betis Balompié,150,2-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,1552
+2290339,1997-02-18T23:00:00+00:00,True,ES1,25,Rayo Vallecano,367,Real Madrid,418,1-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,27016,518
+2290363,1997-02-22T23:00:00+00:00,True,ES1,26,Real Madrid,418,Real Oviedo,2497,6-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,6259
+2290539,1997-03-02T23:00:00+00:00,True,ES1,27,RCD Espanyol Barcelona,714,Real Madrid,418,0-2,none,none,RegularlyTerminated,,,True,start,Estadio de Sarriá,Barcelona,5762,518
+2290550,1997-03-09T23:00:00+00:00,True,ES1,28,Real Madrid,418,Racing Santander,630,2-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,6375
+2290561,1997-03-16T23:00:00+00:00,True,ES1,29,Real Sociedad,681,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,1556,518
+2290592,1997-03-22T23:00:00+00:00,True,ES1,30,Real Madrid,418,Real Zaragoza,142,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,18712
+2290616,1997-04-06T22:00:00+00:00,True,ES1,32,Real Madrid,418,SD Compostela,2855,0-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,16535
+2290776,1997-04-20T22:00:00+00:00,True,ES1,35,Valencia CF,1049,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,10826,518
+2290786,1997-05-03T22:00:00+00:00,True,ES1,36,Real Madrid,418,Sporting Gijón,2448,3-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,28120
+2290789,1997-05-09T22:00:00+00:00,True,ES1,37,FC Barcelona,131,Real Madrid,418,1-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,461,518
+2290867,1997-05-17T22:00:00+00:00,True,ES1,38,Real Madrid,418,Real Valladolid CF,366,1-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,27051
+2290871,1997-05-24T22:00:00+00:00,True,ES1,39,Athletic Bilbao,621,Real Madrid,418,1-0,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,2674,518
+2290888,1997-05-31T22:00:00+00:00,True,ES1,40,Real Madrid,418,CF Extremadura (- 2010),811,5-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,27123
+2290892,1997-06-13T22:00:00+00:00,True,ES1,41,Real Madrid,418,Atlético de Madrid,13,3-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,518,7418
+2290905,1997-06-21T22:00:00+00:00,True,ES1,42,Celta de Vigo,940,Real Madrid,418,4-0,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,5925,518
+2424034,1997-08-22T22:00:00+00:00,True,SUC,2,Real Madrid,418,FC Barcelona,131,4-1,none,none,RegularlyTerminated,"{""gameId"": ""2424033"", ""home"": 2, ""away"": 1, ""homeClubId"": ""131"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,90,2029
+2208247,1997-08-29T22:00:00+00:00,True,ES1,1,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,7418
+2208272,1997-09-13T22:00:00+00:00,True,ES1,3,Real Madrid,418,Real Sociedad,681,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,129
+1069354,1997-09-16T22:00:00+00:00,True,CL,1,Real Madrid,418,Rosenborg BK,195,4-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,9
+2208278,1997-09-27T22:00:00+00:00,True,ES1,4,Valencia CF,1049,Real Madrid,418,0-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,456,90
+1069363,1997-10-01T18:45:00+00:00,True,CL,2,FC Porto,720,Real Madrid,418,0-2,none,none,RegularlyTerminated,,,True,start,Estádio das Antas,Porto,26741,90
+2208288,1997-10-04T22:00:00+00:00,True,ES1,5,Real Madrid,418,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,18295
+2208299,1997-10-14T22:00:00+00:00,True,ES1,6,Sporting Gijón,2448,Real Madrid,418,0-2,none,none,RegularlyTerminated,,,True,start,El Molinón - Enrique Castro 'Quini',Gijón,33147,90
+2208309,1997-10-18T22:00:00+00:00,True,ES1,7,Real Madrid,418,CD Tenerife,648,3-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,641
+2208329,1997-10-31T23:00:00+00:00,True,ES1,9,Real Madrid,418,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,2029
+1069382,1997-11-04T23:00:00+00:00,True,CL,4,Olympiacos Piraeus,683,Real Madrid,418,0-0,none,none,RegularlyTerminated,,,True,start,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,1154,90
+2208437,1998-01-09T23:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,7418,90
+2208450,1998-01-17T23:00:00+00:00,True,ES1,21,Real Madrid,418,UD Salamanca (- 2013),1087,1-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,14612
+2422267,1998-01-20T23:00:00+00:00,True,CDR,8,Real Madrid,418,Deportivo Alavés,1108,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2422254"", ""home"": 1, ""away"": 0, ""homeClubId"": ""1108"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,90,4198
+2208462,1998-01-24T23:00:00+00:00,True,ES1,22,Real Sociedad,681,Real Madrid,418,4-2,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,129,90
+2208476,1998-02-01T23:00:00+00:00,True,ES1,23,Real Madrid,418,Valencia CF,1049,1-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,456
+2208488,1998-02-14T23:00:00+00:00,True,ES1,25,Real Madrid,418,Sporting Gijón,2448,3-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,29652
+2208497,1998-02-20T23:00:00+00:00,True,ES1,26,CD Tenerife,648,Real Madrid,418,4-3,none,none,RegularlyTerminated,,,True,start,Heliodoro Rodríguez López,Santa Cruz de Tenerife,6259,90
+2208507,1998-02-27T23:00:00+00:00,True,ES1,27,Real Madrid,418,RCD Mallorca,237,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,526
+1069413,1998-03-03T23:00:00+00:00,True,CL,7,Bayer 04 Leverkusen,15,Real Madrid,418,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""1069415"", ""home"": 3, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""15"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,BayArena,Leverkusen,38,90
+2208517,1998-03-06T23:00:00+00:00,True,ES1,28,FC Barcelona,131,Real Madrid,418,3-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,2029,90
+1069415,1998-03-17T23:00:00+00:00,True,CL,8,Real Madrid,418,Bayer 04 Leverkusen,15,3-0,none,none,RegularlyTerminated,"{""gameId"": ""1069413"", ""home"": 1, ""away"": 1, ""homeClubId"": ""15"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,90,38
+2208540,1998-03-21T23:00:00+00:00,True,ES1,30,Real Madrid,418,SD Compostela,2855,2-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,6589
+1069418,1998-04-01T20:00:00+00:00,True,CL,9,Real Madrid,418,Borussia Dortmund,16,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""1069420"", ""home"": 0, ""away"": 0, ""homeClubId"": ""16"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,90,693
+2208562,1998-04-04T22:00:00+00:00,True,ES1,32,Real Madrid,418,Athletic Bilbao,621,0-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,2674
+2208568,1998-04-10T22:00:00+00:00,True,ES1,33,Celta de Vigo,940,Real Madrid,418,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,1556,90
+1069420,1998-04-15T18:45:00+00:00,True,CL,10,Borussia Dortmund,16,Real Madrid,418,0-0,none,none,RegularlyTerminated,"{""gameId"": ""1069418"", ""home"": 2, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""16"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,SIGNAL IDUNA PARK,Dortmund,693,90
+2208583,1998-04-18T22:00:00+00:00,True,ES1,34,Real Madrid,418,Real Oviedo,2497,5-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,2917
+2266979,1998-04-25T22:00:00+00:00,True,ES1,35,CP Mérida (- 2000),38011,Real Madrid,418,2-2,none,none,RegularlyTerminated,,,True,start,Estadio Romano José Fouto,Mérida,13569,90
+2208606,1998-05-03T22:00:00+00:00,True,ES1,36,Real Madrid,418,Real Zaragoza,142,0-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,18712
+2208607,1998-05-08T22:00:00+00:00,True,ES1,37,RCD Espanyol Barcelona,714,Real Madrid,418,1-0,none,none,RegularlyTerminated,,,True,start,Olímpic Lluís Companys,Barcelona,780,90
+2208623,1998-05-14T22:00:00+00:00,True,ES1,38,Real Madrid,418,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,90,624
+1069421,1998-05-20T18:45:00+00:00,True,CL,11,Real Madrid,418,Juventus FC,506,1-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,90,525
+986538,1998-08-28T18:45:00+00:00,True,USC,1,Real Madrid,418,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,506,2640
+2193500,1998-08-31T19:00:00+00:00,True,ES1,1,Real Madrid,418,Villarreal CF,1050,4-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,31340
+2193502,1998-09-12T17:00:00+00:00,True,ES1,2,Real Valladolid CF,366,Real Madrid,418,0-1,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,5051,506
+984711,1998-09-16T18:45:00+00:00,True,CL,1,Real Madrid,418,Inter Milan,46,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,2027
+2193511,1998-09-19T19:00:00+00:00,True,ES1,3,Real Madrid,418,FC Barcelona,131,2-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,2029
+2193522,1998-09-26T18:30:00+00:00,True,ES1,4,Athletic Bilbao,621,Real Madrid,418,2-3,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,2674,506
+984856,1998-09-30T18:45:00+00:00,True,CL,2,Spartak Moscow,232,Real Madrid,418,2-1,none,none,RegularlyTerminated,,,True,start,,,1827,506
+2193537,1998-10-04T17:30:00+00:00,True,ES1,5,Real Madrid,418,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,27051
+2193543,1998-10-16T22:00:00+00:00,True,ES1,6,Real Zaragoza,142,Real Madrid,418,3-4,none,none,RegularlyTerminated,,,True,start,La Romareda,Zaragoza,14612,506
+984864,1998-10-21T18:45:00+00:00,True,CL,3,Real Madrid,418,SK Sturm Graz,122,6-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,2436
+2193561,1998-10-30T23:00:00+00:00,True,ES1,8,CF Extremadura (- 2010),811,Real Madrid,418,1-5,none,none,RegularlyTerminated,,,True,start,Francisco de la Hera,Almendralejo,1522,506
+984872,1998-11-05T19:45:00+00:00,True,CL,4,SK Sturm Graz,122,Real Madrid,418,1-5,none,none,RegularlyTerminated,,,True,start,Stadion Graz-Liebenau,Graz,2436,506
+2193575,1998-11-07T23:00:00+00:00,True,ES1,9,Deportivo Alavés,1108,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,4198,506
+2193581,1998-11-13T23:00:00+00:00,True,ES1,10,Real Madrid,418,Celta de Vigo,940,1-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,641
+1169662,1998-12-01T13:00:00+00:00,False,WEPO,1,Real Madrid,418,Clube de Regatas Vasco da Gama,978,2-1,none,none,RegularlyTerminated,,,True,start,"National Stadium ""Kokuritsu""",Tokyo,506,4725
+2193612,1998-12-04T23:00:00+00:00,True,ES1,13,RCD Espanyol Barcelona,714,Real Madrid,418,0-0,none,none,RegularlyTerminated,,,True,start,Olímpic Lluís Companys,Barcelona,5803,506
+984900,1998-12-09T19:45:00+00:00,True,CL,6,Real Madrid,418,Spartak Moscow,232,2-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,1827
+2193629,1998-12-12T23:00:00+00:00,True,ES1,14,Real Madrid,418,Real Sociedad,681,3-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,129
+2193633,1998-12-19T23:00:00+00:00,True,ES1,15,Real Oviedo,2497,Real Madrid,418,1-0,none,none,RegularlyTerminated,,,True,start,Carlos Tartiere,Oviedo,16535,506
+2193642,1999-01-02T23:00:00+00:00,True,ES1,16,Real Madrid,418,CD Tenerife,648,4-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,27769
+2193610,1999-01-05T23:00:00+00:00,True,ES1,12,Real Madrid,418,UD Salamanca (- 2013),1087,3-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,18643
+2193657,1999-01-09T23:00:00+00:00,True,ES1,17,RCD Mallorca,237,Real Madrid,418,2-1,none,none,RegularlyTerminated,,,True,start,Lluis Sitjar,Palma de Mallorca,526,506
+2193667,1999-01-16T23:00:00+00:00,True,ES1,18,Real Madrid,418,Atlético de Madrid,13,4-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,2728
+2193679,1999-01-23T23:00:00+00:00,True,ES1,19,Deportivo A Coruña,897,Real Madrid,418,4-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,1556,506
+2193691,1999-01-30T23:00:00+00:00,True,ES1,20,Villarreal CF,1050,Real Madrid,418,0-2,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,31340,506
+2193759,1999-02-06T23:00:00+00:00,True,ES1,21,Real Madrid,418,Real Valladolid CF,366,3-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,5051
+2193770,1999-02-13T23:00:00+00:00,True,ES1,22,FC Barcelona,131,Real Madrid,418,3-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,2029,506
+2422203,1999-02-16T23:00:00+00:00,True,CDR,11,Racing Santander,630,Real Madrid,418,2-6,none,none,RegularlyTerminated,,"{""gameId"": ""2422197"", ""home"": 1, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""630"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,El Sardinero,Santander,13457,506
+2193773,1999-02-19T23:00:00+00:00,True,ES1,23,Real Madrid,418,Athletic Bilbao,621,0-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,506,2674
+2422197,1999-02-23T23:00:00+00:00,True,CDR,12,Real Madrid,418,Racing Santander,630,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2422203"", ""home"": 2, ""away"": 6, ""homeClubId"": ""630"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,506,13457
+2193784,1999-02-26T23:00:00+00:00,True,ES1,24,Real Betis Balompié,150,Real Madrid,418,3-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,2661,1825
+983040,1999-03-03T19:45:00+00:00,True,CL,7,Real Madrid,418,Dynamo Kyiv,338,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""983041"", ""home"": 2, ""away"": 0, ""homeClubId"": ""338"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,1825,5563
+983041,1999-03-17T19:45:00+00:00,True,CL,8,Dynamo Kyiv,338,Real Madrid,418,2-0,none,none,RegularlyTerminated,"{""gameId"": ""983040"", ""home"": 1, ""away"": 1, ""homeClubId"": ""418"", ""awayClubId"": ""338"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,NSK Olimpiskyi,Kyiv,5563,1825
+2193885,1999-04-03T22:00:00+00:00,True,ES1,28,Real Madrid,418,Deportivo Alavés,1108,3-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,1825,4198
+2193897,1999-04-10T22:00:00+00:00,True,ES1,29,Celta de Vigo,940,Real Madrid,418,5-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,641,1825
+2193906,1999-04-17T22:00:00+00:00,True,ES1,30,Real Madrid,418,Valencia CF,1049,3-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,1825,456
+2193941,1999-04-24T22:00:00+00:00,True,ES1,31,UD Salamanca (- 2013),1087,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,True,start,Helmántico,Villares de la Reina (Salamanca),15121,1825
+2193948,1999-04-30T22:00:00+00:00,True,ES1,32,Real Madrid,418,RCD Espanyol Barcelona,714,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,1825,5803
+2193958,1999-05-07T22:00:00+00:00,True,ES1,33,Real Sociedad,681,Real Madrid,418,3-2,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,129,1825
+2193982,1999-05-22T22:00:00+00:00,True,ES1,35,CD Tenerife,648,Real Madrid,418,2-3,none,none,RegularlyTerminated,,,True,start,Heliodoro Rodríguez López,Santa Cruz de Tenerife,33381,1825
+2193997,1999-05-29T22:00:00+00:00,True,ES1,36,Real Madrid,418,RCD Mallorca,237,2-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,1825,526
+2194014,1999-06-19T22:00:00+00:00,True,ES1,38,Real Madrid,418,Deportivo A Coruña,897,3-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,1825,1556
+2211291,1999-08-29T13:00:00+00:00,True,IT1,1,Inter Milan,46,Hellas Verona,276,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,521
+2211301,1999-09-12T18:30:00+00:00,True,IT1,2,AS Roma,12,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,525
+2211310,1999-09-19T18:30:00+00:00,True,IT1,3,Inter Milan,46,Parma Calcio 1913,130,5-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,522
+2211321,1999-09-26T13:00:00+00:00,True,IT1,4,Torino FC,416,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,1810,525
+2211325,1999-10-02T13:00:00+00:00,True,IT1,5,Inter Milan,46,Piacenza Calcio 1919,1408,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,2027
+2211339,1999-10-17T13:00:00+00:00,True,IT1,6,Venezia FC,607,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Pier Luigi Penzo,Venezia,517,525
+2211343,1999-10-23T18:30:00+00:00,True,IT1,7,Inter Milan,46,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,628
+2211352,1999-10-30T18:30:00+00:00,True,IT1,8,Inter Milan,46,SS Lazio,398,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,1100
+2211367,1999-11-07T14:00:00+00:00,True,IT1,9,Bologna FC 1909,1025,Inter Milan,46,3-0,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,530,525
+2211372,1999-11-21T14:00:00+00:00,True,IT1,10,Inter Milan,46,US Lecce,1005,6-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,2060
+2211381,1999-11-28T14:00:00+00:00,True,IT1,11,Reggina 1914,1386,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Oreste Granillo,Reggio Calabria,519,525
+2428114,1999-11-30T19:30:00+00:00,True,CIT,9,Inter Milan,46,Bologna FC 1909,1025,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2428123"", ""home"": 1, ""away"": 3, ""homeClubId"": ""1025"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,525,530
+2211394,1999-12-05T14:00:00+00:00,True,IT1,12,Inter Milan,46,Udinese Calcio,410,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,2028
+2211400,1999-12-12T19:30:00+00:00,True,IT1,13,Juventus FC,506,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,523,525
+2428123,1999-12-15T19:45:00+00:00,True,CIT,10,Bologna FC 1909,1025,Inter Milan,46,1-3,none,none,RegularlyTerminated,"{""gameId"": ""2428114"", ""home"": 2, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""1025"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Stadio Renato Dall’Ara,Bologna,530,525
+2211407,1999-12-18T19:30:00+00:00,True,IT1,14,SSC Bari,332,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,San Nicola,Bari,14324,525
+2211422,2000-01-06T14:00:00+00:00,True,IT1,15,Inter Milan,46,AC Perugia Calcio,839,5-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,1932
+2211425,2000-01-09T19:30:00+00:00,True,IT1,16,ACF Fiorentina,430,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,262,525
+2211450,2000-01-23T14:00:00+00:00,True,IT1,18,Hellas Verona,276,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,521,525
+2428137,2000-01-27T19:45:00+00:00,True,CIT,12,Inter Milan,46,AC Milan,5,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2428130"", ""home"": 2, ""away"": 3, ""homeClubId"": ""5"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,525,628
+2211457,2000-01-30T19:30:00+00:00,True,IT1,19,Inter Milan,46,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,518
+2211465,2000-02-06T14:00:00+00:00,True,IT1,20,Parma Calcio 1913,130,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,522,525
+2211474,2000-02-13T14:00:00+00:00,True,IT1,21,Inter Milan,46,Torino FC,416,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,1810
+2428141,2000-02-17T19:30:00+00:00,True,CIT,14,Inter Milan,46,Cagliari Calcio,1390,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2428138"", ""home"": 1, ""away"": 3, ""homeClubId"": ""1390"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,525,5432
+2211486,2000-02-20T14:00:00+00:00,True,IT1,22,Piacenza Calcio 1919,1408,Inter Milan,46,1-3,none,none,RegularlyTerminated,,,True,start,Leonardo Garilli,Piacenza,8653,525
+2211492,2000-02-27T14:00:00+00:00,True,IT1,23,Inter Milan,46,Venezia FC,607,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,525,27985
+2211502,2000-03-05T19:45:00+00:00,True,IT1,24,AC Milan,5,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,628,525
+2211505,2000-03-11T19:30:00+00:00,True,IT1,25,SS Lazio,398,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,1100,525
+2211528,2000-03-25T14:00:00+00:00,True,IT1,27,US Lecce,1005,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Via del Mare - Ettore Giardiniero,Lecce,2060,525
+2211541,2000-04-08T18:30:00+00:00,True,IT1,29,Udinese Calcio,410,Inter Milan,46,3-0,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,2028,525
+2428142,2000-04-12T18:50:00+00:00,True,CIT,15,SS Lazio,398,Inter Milan,46,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2428143"", ""home"": 0, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""398"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,1100,525
+1041973,2000-08-19T14:00:00+00:00,True,GB1,1,Chelsea FC,631,West Ham United,379,4-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,2640,448
+1041983,2000-08-22T18:45:00+00:00,True,GB1,2,Bradford City,1027,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,bench,Mbanq Valley Parade,Bradford,1994,2640
+1042001,2000-08-27T15:00:00+00:00,True,GB1,3,Aston Villa,405,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,2704,2640
+1042010,2000-09-06T19:00:00+00:00,True,GB1,4,Chelsea FC,631,Arsenal FC,11,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,2640,280
+1042017,2000-09-09T14:00:00+00:00,True,GB1,5,Newcastle United,762,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,,,461,2640
+2264667,2000-09-14T18:45:00+00:00,True,UEFA,1,Chelsea FC,631,FC St. Gallen 1879,257,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,2639,531
+1042031,2000-09-17T14:00:00+00:00,True,GB1,6,Chelsea FC,631,Leicester City,1003,0-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,2639,1650
+1042059,2000-09-23T10:30:00+00:00,True,GB1,7,Manchester United,985,Chelsea FC,631,3-3,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,456
+2264668,2000-09-28T12:00:00+00:00,False,UEFA,2,FC St. Gallen 1879,257,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Hardturm (1929-2007),Zürich,531,456
+1042114,2000-11-04T15:00:00+00:00,True,GB1,12,Southampton FC,180,Chelsea FC,631,3-2,none,none,RegularlyTerminated,,,True,start,The Dell,Southampton,459,456
+1002982,2001-01-13T19:00:00+00:00,True,FR1,23,AS Monaco,162,CS Sedan-Ardennes,1081,1-0,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,5722
+2997450,2001-01-19T23:00:00+00:00,True,FRC,3,Olympique de Valence,1424,AS Monaco,162,1-0,none,none,RegularlyTerminated,,,True,start,Stade Georges-Pompidou,Ville de Valence,5433,1240
+1002993,2001-01-27T19:00:00+00:00,True,FR1,24,FC Toulouse,415,AS Monaco,162,2-1,none,none,RegularlyTerminated,,,True,start,Stadium Municipal,Toulouse,1237,1240
+2690798,2001-01-31T17:00:00+00:00,True,FRL,3,AS Monaco,162,SC Bastia,595,2-1,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,2302
+1002998,2001-02-03T19:00:00+00:00,True,FR1,25,AS Monaco,162,FC Metz,347,6-1,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,1166
+1003006,2001-02-07T19:00:00+00:00,True,FR1,26,FC Girondins Bordeaux,40,AS Monaco,162,2-1,none,none,RegularlyTerminated,,,True,start,Stade Atlantique Bordeaux Métropole,Bordeaux,1291,1240
+1003015,2001-02-17T19:00:00+00:00,True,FR1,27,AS Monaco,162,SC Bastia,595,2-1,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,2302
+2690801,2001-02-24T19:45:00+00:00,True,FRL,4,LB Châteauroux,1175,AS Monaco,162,0-1,none,none,RegularlyTerminated,,,True,start,Stade Gaston-Petit,Chateauroux,1536,1240
+1003035,2001-03-17T19:00:00+00:00,True,FR1,29,AS Monaco,162,ESTAC Troyes,1095,4-3,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,2146
+2690805,2001-04-11T18:45:00+00:00,True,FRL,5,AS Monaco,162,Chamois Niortais FC (- 2025),1161,2-0,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,3975
+1003053,2001-04-14T18:00:00+00:00,True,FR1,31,AS Monaco,162,AS Saint-Étienne,618,5-3,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,1537
+1003060,2001-04-28T18:00:00+00:00,True,FR1,32,Paris Saint-Germain,583,AS Monaco,162,1-1,none,none,RegularlyTerminated,,,True,start,Parc des Princes,Paris,2674,1240
+2690806,2001-05-05T18:45:00+00:00,True,FRL,6,AS Monaco,162,Olympique Lyon,1041,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Stade de France,Saint-Denis,1240,1647
+1003071,2001-05-12T18:00:00+00:00,True,FR1,33,AS Monaco,162,RC Lens,826,0-0,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1240,14908
+1002379,2001-07-28T18:00:00+00:00,True,FR1,1,AS Monaco,162,FC Sochaux-Montbéliard,750,0-1,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1229,1230
+1002474,2001-08-04T18:00:00+00:00,True,FR1,2,AS Monaco,162,Montpellier HSC,969,0-0,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1229,13293
+1002476,2001-08-11T15:15:00+00:00,True,FR1,3,Stade Rennais FC,273,AS Monaco,162,3-0,none,none,RegularlyTerminated,,,True,start,Roazhon Park,Rennes,1539,1229
+1002485,2001-08-18T15:15:00+00:00,True,FR1,4,AS Monaco,162,Paris Saint-Germain,583,2-2,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1229,2674
+1002497,2001-08-25T18:00:00+00:00,True,FR1,5,FC Lorient,1158,AS Monaco,162,2-0,none,none,RegularlyTerminated,,,True,start,Stade du Moustoir,Lorient,3975,1229
+1127554,2001-09-16T13:00:00+00:00,True,IT1,3,Piacenza Calcio 1919,1408,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,bench,Leonardo Garilli,Piacenza,515,518
+1127563,2001-09-23T13:00:00+00:00,True,IT1,4,AS Roma,12,ACF Fiorentina,430,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,524
+1133192,2001-09-29T18:30:00+00:00,True,IT1,5,Juventus FC,506,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,525,518
+1133211,2001-10-13T18:30:00+00:00,True,IT1,7,AC Perugia Calcio,839,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Renato Curi,Perugia,520,518
+1133355,2001-10-21T13:00:00+00:00,True,IT1,8,AS Roma,12,US Lecce,1005,5-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,2060
+1133385,2001-11-04T14:00:00+00:00,True,IT1,10,Atalanta BC,800,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,6195,518
+2427650,2001-11-11T14:00:00+00:00,True,CIT,6,Piacenza Calcio 1919,1408,AS Roma,12,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427654"", ""home"": 3, ""away"": 0, ""homeClubId"": ""12"", ""awayClubId"": ""1408"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Leonardo Garilli,Piacenza,515,518
+1133236,2001-11-17T19:30:00+00:00,True,IT1,11,AS Roma,12,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,518,526
+1133250,2001-11-25T14:00:00+00:00,True,IT1,12,Bologna FC 1909,1025,AS Roma,12,1-3,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,530,518
+2427654,2001-11-27T19:45:00+00:00,True,CIT,7,AS Roma,12,Piacenza Calcio 1919,1408,3-0,none,none,RegularlyTerminated,"{""gameId"": ""2427650"", ""home"": 2, ""away"": 1, ""homeClubId"": ""1408"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,518,515
+1133255,2001-12-02T14:00:00+00:00,True,IT1,13,AS Roma,12,Venezia FC,607,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,43320
+1133266,2001-12-09T14:00:00+00:00,True,IT1,14,Parma Calcio 1913,130,AS Roma,12,1-2,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,2081,518
+2427663,2001-12-12T19:45:00+00:00,True,CIT,8,AS Roma,12,Brescia Calcio (- 2025),19,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427666"", ""home"": 3, ""away"": 0, ""homeClubId"": ""19"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,518,1932
+1133280,2001-12-16T19:30:00+00:00,True,IT1,15,AS Roma,12,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,523
+1133201,2001-12-19T14:00:00+00:00,True,IT1,6,AS Roma,12,Brescia Calcio (- 2025),19,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,1932
+1133281,2001-12-22T19:30:00+00:00,True,IT1,16,Chievo Verona,862,AS Roma,12,0-3,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,528,518
+1133291,2002-01-06T14:00:00+00:00,True,IT1,17,AS Roma,12,Torino FC,416,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,5385
+2427666,2002-01-08T20:00:00+00:00,True,CIT,9,Brescia Calcio (- 2025),19,AS Roma,12,3-0,none,none,RegularlyTerminated,"{""gameId"": ""2427663"", ""home"": 0, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""19"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Mario Rigamonti,Brescia,1932,518
+1133299,2002-01-13T14:00:00+00:00,True,IT1,18,AS Roma,12,Hellas Verona,276,3-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,522
+1133310,2002-01-20T14:00:00+00:00,True,IT1,19,Udinese Calcio,410,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,3109,518
+1133319,2002-01-27T14:00:00+00:00,True,IT1,20,AS Roma,12,Piacenza Calcio 1919,1408,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,515
+1133334,2002-02-03T14:00:00+00:00,True,IT1,21,ACF Fiorentina,430,AS Roma,12,2-2,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,23117,518
+1133353,2002-02-10T19:30:00+00:00,True,IT1,22,AS Roma,12,Juventus FC,506,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,525
+1133404,2002-02-17T14:00:00+00:00,True,IT1,23,Brescia Calcio (- 2025),19,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Mario Rigamonti,Brescia,1932,518
+1023575,2002-02-20T19:45:00+00:00,True,CL,9,FC Barcelona,131,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,14124,518
+1133406,2002-02-23T19:30:00+00:00,True,IT1,24,AS Roma,12,AC Perugia Calcio,839,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,520
+1023582,2002-02-26T19:45:00+00:00,True,CL,10,AS Roma,12,FC Barcelona,131,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,14124
+1133434,2002-03-03T14:00:00+00:00,True,IT1,25,US Lecce,1005,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Via del Mare - Ettore Giardiniero,Lecce,516,518
+1133512,2002-03-10T19:30:00+00:00,True,IT1,26,SS Lazio,398,AS Roma,12,1-5,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,628,518
+1023594,2002-03-13T19:45:00+00:00,True,CL,11,AS Roma,12,Galatasaray,141,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,805
+1133513,2002-03-16T19:30:00+00:00,True,IT1,27,AS Roma,12,Atalanta BC,800,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,6195
+1023598,2002-03-19T19:45:00+00:00,True,CL,12,Liverpool FC,31,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,460,518
+1133530,2002-03-24T19:30:00+00:00,True,IT1,28,Inter Milan,46,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,526,518
+1133531,2002-03-30T14:00:00+00:00,True,IT1,29,AS Roma,12,Bologna FC 1909,1025,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,530
+1133542,2002-04-07T13:00:00+00:00,True,IT1,30,Venezia FC,607,AS Roma,12,2-2,none,none,RegularlyTerminated,,,True,start,Pier Luigi Penzo,Venezia,43320,518
+1133549,2002-04-14T13:00:00+00:00,True,IT1,31,AS Roma,12,Parma Calcio 1913,130,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,1937
+1133561,2002-04-21T13:00:00+00:00,True,IT1,32,AC Milan,5,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,523,518
+1133567,2002-04-28T13:00:00+00:00,True,IT1,33,AS Roma,12,Chievo Verona,862,5-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,528
+1133577,2002-05-05T13:00:00+00:00,True,IT1,34,Torino FC,416,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,5385,518
+1022412,2002-09-14T13:00:00+00:00,True,IT1,2,Bologna FC 1909,1025,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,530,518
+985062,2002-09-17T18:45:00+00:00,True,CL,1,AS Roma,12,Real Madrid,418,0-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,40
+1022428,2002-09-22T18:30:00+00:00,True,IT1,3,AS Roma,12,Modena FC,1385,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,529
+1019515,2002-09-25T18:45:00+00:00,True,CL,2,AEK Athens,2441,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Stadio Nikos Goumas,Athen,1154,518
+1019525,2002-10-02T18:45:00+00:00,True,CL,3,KRC Genk,1184,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Christal Arena,,718,518
+1022439,2002-10-05T18:30:00+00:00,True,IT1,5,AS Roma,12,Udinese Calcio,410,4-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,517
+1022447,2002-10-19T16:00:00+00:00,True,IT1,6,FC Empoli,749,AS Roma,12,1-3,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,527,518
+1019535,2002-10-22T18:45:00+00:00,True,CL,4,AS Roma,12,KRC Genk,1184,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,718
+1022464,2002-10-27T19:30:00+00:00,True,IT1,7,SS Lazio,398,AS Roma,12,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,524,518
+1019553,2002-10-30T19:45:00+00:00,True,CL,5,Real Madrid,418,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,40,518
+1022467,2002-11-03T14:00:00+00:00,True,IT1,8,AS Roma,12,AC Perugia Calcio,839,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,520
+1022408,2002-11-06T19:30:00+00:00,True,IT1,1,AS Roma,12,Como 1907,1047,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,2889
+1022475,2002-11-09T19:30:00+00:00,True,IT1,9,Piacenza Calcio 1919,1408,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Leonardo Garilli,Piacenza,2122,518
+1019570,2002-11-12T19:45:00+00:00,True,CL,6,AS Roma,12,AEK Athens,2441,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,1154
+1022484,2002-11-16T19:30:00+00:00,True,IT1,10,AS Roma,12,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,526
+1022496,2002-11-24T14:00:00+00:00,True,IT1,11,Parma Calcio 1913,130,AS Roma,12,3-0,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,521,518
+985074,2002-11-27T19:45:00+00:00,True,CL,7,AS Roma,12,Arsenal FC,11,1-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,280
+1022508,2002-12-01T19:30:00+00:00,True,IT1,12,AS Roma,12,Juventus FC,506,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,525
+2427622,2002-12-04T17:15:00+00:00,True,CIT,6,US Triestina,4271,AS Roma,12,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427626"", ""home"": 5, ""away"": 2, ""homeClubId"": ""12"", ""awayClubId"": ""4271"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,bench,Nereo Rocco,Trieste,2136,518
+1022510,2002-12-07T19:30:00+00:00,True,IT1,13,AC Milan,5,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,523,518
+1019582,2002-12-10T19:45:00+00:00,True,CL,8,Ajax Amsterdam,610,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,439,518
+1022521,2002-12-15T14:00:00+00:00,True,IT1,14,AS Roma,12,Reggina 1914,1386,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,2028
+1022529,2002-12-21T19:30:00+00:00,True,IT1,15,Torino FC,416,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,5432,518
+1022540,2003-01-12T14:00:00+00:00,True,IT1,16,AS Roma,12,Chievo Verona,862,0-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,528
+1022548,2003-01-19T14:00:00+00:00,True,IT1,17,Atalanta BC,800,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,6195,518
+2427639,2003-01-22T16:30:00+00:00,True,CIT,9,AS Roma,12,LR Vicenza,2655,6-3,none,none,RegularlyTerminated,"{""gameId"": ""2427637"", ""home"": 1, ""away"": 2, ""homeClubId"": ""2655"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,518,1294
+1022565,2003-02-01T19:30:00+00:00,True,IT1,19,AS Roma,12,Bologna FC 1909,1025,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,530
+2427642,2003-02-04T23:00:00+00:00,True,CIT,10,SS Lazio,398,AS Roma,12,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""2427645"", ""home"": 1, ""away"": 0, ""homeClubId"": ""12"", ""awayClubId"": ""398"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,524,518
+1022577,2003-02-09T14:00:00+00:00,True,IT1,20,Modena FC,1385,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Alberto Braglia,Modena,529,518
+1022583,2003-02-15T19:30:00+00:00,True,IT1,21,AS Roma,12,Brescia Calcio (- 2025),19,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,1932
+1019601,2003-02-18T19:45:00+00:00,True,CL,9,AS Roma,12,Valencia CF,1049,0-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,1522
+1022595,2003-02-23T14:00:00+00:00,True,IT1,22,Udinese Calcio,410,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,517,518
+1022610,2003-03-08T19:30:00+00:00,True,IT1,24,AS Roma,12,SS Lazio,398,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,524
+1019617,2003-03-11T19:45:00+00:00,True,CL,11,Arsenal FC,11,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Highbury,London,280,518
+1022620,2003-03-16T14:00:00+00:00,True,IT1,25,AC Perugia Calcio,839,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Renato Curi,Perugia,520,518
+1019624,2003-03-19T19:45:00+00:00,True,CL,12,AS Roma,12,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,439
+1022631,2003-03-23T14:00:00+00:00,True,IT1,26,AS Roma,12,Piacenza Calcio 1919,1408,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,2823
+1022644,2003-04-06T18:30:00+00:00,True,IT1,27,Inter Milan,46,AS Roma,12,3-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,526,518
+1022649,2003-04-13T13:00:00+00:00,True,IT1,28,AS Roma,12,Parma Calcio 1913,130,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,521
+2427645,2003-04-16T18:45:00+00:00,True,CIT,11,AS Roma,12,SS Lazio,398,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2427642"", ""home"": 1, ""away"": 2, ""homeClubId"": ""398"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,518,524
+1022662,2003-04-19T18:30:00+00:00,True,IT1,29,Juventus FC,506,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,525,518
+1022664,2003-04-26T18:30:00+00:00,True,IT1,30,AS Roma,12,AC Milan,5,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,523
+1022672,2003-05-03T13:00:00+00:00,True,IT1,31,Reggina 1914,1386,AS Roma,12,2-3,none,none,RegularlyTerminated,,,True,start,Oreste Granillo,Reggio Calabria,2028,518
+1022691,2003-05-17T13:00:00+00:00,True,IT1,33,Chievo Verona,862,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,528,518
+2265592,2003-05-20T18:45:00+00:00,True,CIT,12,AS Roma,12,AC Milan,5,1-4,none,none,RegularlyTerminated,,"{""gameId"": ""2265593"", ""home"": 2, ""away"": 2, ""homeClubId"": ""5"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,518,523
+2265593,2003-05-31T18:45:00+00:00,True,CIT,13,AC Milan,5,AS Roma,12,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2265592"", ""home"": 1, ""away"": 4, ""homeClubId"": ""12"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,523,518
+508,2003-08-31T13:00:00+00:00,True,IT1,1,Udinese Calcio,410,AS Roma,12,1-2,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,517,518
+1913,2003-11-02T14:00:00+00:00,True,IT1,8,AS Roma,12,Reggina 1914,1386,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,519
+239,2003-11-06T20:00:00+00:00,True,UEFA,3,AS Roma,12,HNK Hajduk Split,447,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,3423
+2111,2003-11-09T19:30:00+00:00,True,IT1,9,AS Roma,12,SS Lazio,398,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,524
+2309,2003-11-23T14:00:00+00:00,True,IT1,10,Bologna FC 1909,1025,AS Roma,12,0-4,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,1932,518
+2507,2003-11-30T14:00:00+00:00,True,IT1,11,AS Roma,12,US Lecce,1005,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,516
+2427436,2003-12-04T17:00:00+00:00,True,CIT,6,AS Roma,12,Palermo FC,458,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2427442"", ""home"": 1, ""away"": 2, ""homeClubId"": ""458"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,518,527
+2908,2003-12-14T19:30:00+00:00,True,IT1,13,AS Roma,12,Modena FC,1385,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,522
+3102,2003-12-20T19:30:00+00:00,True,IT1,14,FC Empoli,749,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,634,518
+3307,2004-01-06T19:30:00+00:00,True,IT1,15,AS Roma,12,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,523
+3689,2004-01-18T14:00:00+00:00,True,IT1,17,AS Roma,12,UC Sampdoria,1038,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,515
+2427454,2004-01-22T20:00:00+00:00,True,CIT,9,AS Roma,12,AC Milan,5,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2427449"", ""home"": 2, ""away"": 1, ""homeClubId"": ""5"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,518,523
+3854,2004-01-25T14:00:00+00:00,True,IT1,18,AS Roma,12,Udinese Calcio,410,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,517
+4017,2004-01-31T19:30:00+00:00,True,IT1,19,Brescia Calcio (- 2025),19,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Mario Rigamonti,Brescia,529,518
+4228,2004-02-08T19:30:00+00:00,True,IT1,20,AS Roma,12,Juventus FC,506,4-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,525
+4414,2004-02-15T14:00:00+00:00,True,IT1,21,Ancona Calcio,1388,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Del Conero,Ancona,3064,518
+4579,2004-02-22T14:00:00+00:00,True,IT1,22,AS Roma,12,Siena FC,1387,6-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,514
+4779,2004-02-29T14:00:00+00:00,True,IT1,23,Parma Calcio 1913,130,AS Roma,12,1-4,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,521,518
+986230,2004-03-03T16:30:00+00:00,True,UEFA,6,AS Roma,12,Gaziantepspor (1969-2020),524,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,806
+4996,2004-03-07T19:30:00+00:00,True,IT1,24,AS Roma,12,Inter Milan,46,4-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,628
+986250,2004-03-11T20:30:00+00:00,True,UEFA,7,Villarreal CF,1050,AS Roma,12,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""986258"", ""home"": 2, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""1050"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,La Cerámica,Villarreal,1554,518
+5605,2004-03-28T13:00:00+00:00,True,IT1,27,AS Roma,12,Bologna FC 1909,1025,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,518,1932
+6006,2004-04-10T13:00:00+00:00,True,IT1,29,AS Roma,12,Chievo Verona,862,3-1,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,518,528
+6226,2004-04-18T18:30:00+00:00,True,IT1,30,Modena FC,1385,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Alberto Braglia,Modena,1809,518
+5511,2004-04-21T16:00:00+00:00,True,IT1,26,SS Lazio,398,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,524,518
+6431,2004-04-25T13:00:00+00:00,True,IT1,31,AS Roma,12,FC Empoli,749,3-0,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,518,634
+6649,2004-05-02T13:00:00+00:00,True,IT1,32,AC Milan,5,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,523,518
+6850,2004-05-09T13:00:00+00:00,True,IT1,33,AS Roma,12,AC Perugia Calcio,839,1-3,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,518,520
+7060,2004-05-16T13:00:00+00:00,True,IT1,34,UC Sampdoria,1038,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,515,518
+27535,2004-09-12T13:00:00+00:00,True,IT1,1,AS Roma,12,ACF Fiorentina,430,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,680,1810
+27419,2004-09-15T18:45:00+00:00,True,CL,1,AS Roma,12,Dynamo Kyiv,338,0-3,none,none,Suspended,,,True,start,Olimpico di Roma,Roma,680,5240
+27545,2004-09-19T13:00:00+00:00,True,IT1,2,ACR Messina,1104,AS Roma,12,4-3,none,none,RegularlyTerminated,,,True,start,San Filippo-Franco Scoglio,Messina,1295,680
+27556,2004-09-22T18:30:00+00:00,True,IT1,3,AS Roma,12,US Lecce,1005,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,680,1186
+27421,2004-09-28T18:45:00+00:00,True,CL,2,Real Madrid,418,AS Roma,12,4-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,1578,13956
+27579,2004-10-03T18:30:00+00:00,True,IT1,5,AS Roma,12,Inter Milan,46,3-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,524
+27584,2004-10-16T16:00:00+00:00,True,IT1,6,US Livorno 1915,1210,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,start,Armando Picchi,Livorno,519,528
+27422,2004-10-19T18:45:00+00:00,True,CL,3,Bayer 04 Leverkusen,15,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,10,528
+27650,2004-11-27T19:30:00+00:00,True,IT1,13,Siena FC,1387,AS Roma,12,0-4,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Siena,2027,528
+27663,2004-12-05T19:30:00+00:00,True,IT1,14,AS Roma,12,UC Sampdoria,1038,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,515
+27679,2004-12-12T14:00:00+00:00,True,IT1,15,Brescia Calcio (- 2025),19,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Mario Rigamonti,Brescia,529,528
+27685,2004-12-19T14:00:00+00:00,True,IT1,16,AS Roma,12,Parma Calcio 1913,130,5-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,1937
+27695,2005-01-06T19:30:00+00:00,True,IT1,17,SS Lazio,398,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,514,528
+27702,2005-01-09T14:00:00+00:00,True,IT1,18,AS Roma,12,Atalanta BC,800,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,516
+27732,2005-01-30T14:00:00+00:00,True,IT1,21,AS Roma,12,ACR Messina,1104,3-2,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,528,1295
+27745,2005-02-02T19:30:00+00:00,True,IT1,22,US Lecce,1005,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Via del Mare - Ettore Giardiniero,Lecce,1186,528
+27757,2005-02-06T14:00:00+00:00,True,IT1,23,AS Roma,12,Bologna FC 1909,1025,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,1932
+27762,2005-02-12T19:30:00+00:00,True,IT1,24,Inter Milan,46,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,528
+27770,2005-02-20T14:00:00+00:00,True,IT1,25,AS Roma,12,US Livorno 1915,1210,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,2047
+27781,2005-02-27T14:00:00+00:00,True,IT1,26,Palermo FC,458,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,530,528
+27795,2005-03-05T19:30:00+00:00,True,IT1,27,AS Roma,12,Juventus FC,506,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,518
+27812,2005-03-20T19:30:00+00:00,True,IT1,29,AS Roma,12,AC Milan,5,0-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2099,523
+27833,2005-04-16T18:30:00+00:00,True,IT1,31,AS Roma,12,Reggina 1914,1386,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2099,1933
+27842,2005-04-20T18:30:00+00:00,True,IT1,32,AS Roma,12,Siena FC,1387,0-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2099,2028
+27855,2005-04-24T13:00:00+00:00,True,IT1,33,UC Sampdoria,1038,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,515,2099
+27869,2005-05-01T13:00:00+00:00,True,IT1,34,AS Roma,12,Brescia Calcio (- 2025),19,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2099,2060
+27875,2005-05-08T13:00:00+00:00,True,IT1,35,Parma Calcio 1913,130,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,1937,2099
+2427428,2005-05-11T19:00:00+00:00,True,CIT,10,AS Roma,12,Udinese Calcio,410,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427430"", ""home"": 1, ""away"": 2, ""homeClubId"": ""410"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,2099,517
+27885,2005-05-15T13:00:00+00:00,True,IT1,36,AS Roma,12,SS Lazio,398,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2099,514
+2427430,2005-05-19T19:00:00+00:00,True,CIT,11,Udinese Calcio,410,AS Roma,12,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2427428"", ""home"": 1, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""410"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Bluenergy Stadium,Udine,517,2099
+27904,2005-05-29T13:00:00+00:00,True,IT1,38,AS Roma,12,Chievo Verona,862,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,2099,2254
+2265588,2005-06-12T19:30:00+00:00,True,CIT,12,AS Roma,12,Inter Milan,46,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""2265589"", ""home"": 1, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,2099,524
+2265589,2005-06-15T18:45:00+00:00,True,CIT,13,Inter Milan,46,AS Roma,12,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2265588"", ""home"": 0, ""away"": 2, ""homeClubId"": ""12"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,524,2099
+35505,2005-08-28T13:00:00+00:00,True,IT1,1,Reggina 1914,1386,AS Roma,12,0-3,none,none,RegularlyTerminated,,,True,start,Oreste Granillo,Reggio Calabria,1933,517
+37208,2005-09-11T13:00:00+00:00,True,IT1,2,AS Roma,12,Udinese Calcio,410,0-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,520
+38285,2005-09-15T19:00:00+00:00,True,UEFA,1,AS Roma,12,Aris Thessaloniki,605,5-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,6816
+40923,2005-09-18T18:30:00+00:00,True,IT1,3,US Livorno 1915,1210,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Armando Picchi,Livorno,2047,517
+40931,2005-09-21T18:30:00+00:00,True,IT1,4,AS Roma,12,Parma Calcio 1913,130,4-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1931
+40941,2005-09-25T13:00:00+00:00,True,IT1,5,Cagliari Calcio,1390,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,3793,517
+38753,2005-09-29T19:00:00+00:00,True,UEFA,2,Aris Thessaloniki,605,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Novibet Stadium Kleanthis Vikelidis,Thessaloniki,6816,517
+40952,2005-10-02T13:00:00+00:00,True,IT1,6,AS Roma,12,Siena FC,1387,2-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2028
+40956,2005-10-16T13:00:00+00:00,True,IT1,7,FC Empoli,749,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,2133,517
+46124,2005-10-20T18:45:00+00:00,True,UEFA,3,Tromsø IL,1293,AS Roma,12,1-2,none,none,RegularlyTerminated,,,True,start,Romssa Arena,Tromsø,2600,517
+40970,2005-10-23T18:30:00+00:00,True,IT1,8,AS Roma,12,SS Lazio,398,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,516
+40977,2005-10-26T18:30:00+00:00,True,IT1,9,Inter Milan,46,AS Roma,12,2-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,517
+40990,2005-10-30T14:00:00+00:00,True,IT1,10,AS Roma,12,Ascoli Calcio,408,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2137
+40999,2005-11-06T14:00:00+00:00,True,IT1,11,ACR Messina,1104,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,start,San Filippo-Franco Scoglio,Messina,1295,517
+41010,2005-11-19T19:30:00+00:00,True,IT1,12,AS Roma,12,Juventus FC,506,1-4,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,518
+49250,2005-11-24T20:00:00+00:00,True,UEFA,5,AS Roma,12,RC Strasbourg Alsace,667,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1613
+41022,2005-11-27T19:30:00+00:00,True,IT1,13,AS Roma,12,ACF Fiorentina,430,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,521
+49265,2005-12-01T19:45:00+00:00,True,UEFA,6,Red Star Belgrade,159,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,Rajko Mitić,Belgrade ,1799,517
+41028,2005-12-04T19:30:00+00:00,True,IT1,14,US Lecce,1005,AS Roma,12,2-2,none,none,RegularlyTerminated,,,True,start,Via del Mare - Ettore Giardiniero,Lecce,527,517
+49375,2005-12-11T14:00:00+00:00,True,IT1,15,AS Roma,12,Palermo FC,458,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,528
+49281,2005-12-14T19:45:00+00:00,True,UEFA,7,AS Roma,12,FC Basel 1893,26,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,532
+49367,2005-12-18T19:30:00+00:00,True,IT1,16,UC Sampdoria,1038,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,515,517
+41062,2005-12-21T19:30:00+00:00,True,IT1,17,AS Roma,12,Chievo Verona,862,4-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2134
+41073,2006-01-08T14:00:00+00:00,True,IT1,18,Treviso FBC 1993,2251,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Omobono Tenni,Treviso,2060,517
+41082,2006-01-15T19:30:00+00:00,True,IT1,19,AS Roma,12,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,523
+41091,2006-01-18T19:30:00+00:00,True,IT1,20,AS Roma,12,Reggina 1914,1386,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1933
+2427394,2006-01-26T20:00:00+00:00,True,CIT,6,Juventus FC,506,AS Roma,12,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""2427397"", ""home"": 0, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""506"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Delle Alpi,Torino,518,517
+41111,2006-01-29T14:00:00+00:00,True,IT1,22,AS Roma,12,US Livorno 1915,1210,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2047
+2427397,2006-02-01T20:00:00+00:00,True,CIT,7,AS Roma,12,Juventus FC,506,0-1,none,none,RegularlyTerminated,"{""gameId"": ""2427394"", ""home"": 2, ""away"": 3, ""homeClubId"": ""506"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,517,518
+41120,2006-02-04T19:30:00+00:00,True,IT1,23,Parma Calcio 1913,130,AS Roma,12,0-3,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,1931,517
+41132,2006-02-08T19:30:00+00:00,True,IT1,24,AS Roma,12,Cagliari Calcio,1390,4-3,none,none,RegularlyTerminated,,,True,start,Centro d'Italia - Manlio Scopigno,Rieti,517,2139
+49871,2006-02-15T19:45:00+00:00,True,UEFA,8,Club Brugge KV,2282,AS Roma,12,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""49887"", ""home"": 2, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""2282"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Jan Breydelstadion,Brugge,857,517
+41150,2006-02-19T14:00:00+00:00,True,IT1,26,AS Roma,12,FC Empoli,749,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2823
+41159,2006-02-26T19:30:00+00:00,True,IT1,27,SS Lazio,398,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,516,517
+41170,2006-03-05T19:30:00+00:00,True,IT1,28,AS Roma,12,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,524
+52449,2006-03-09T20:00:00+00:00,True,UEFA,10,Middlesbrough FC,641,AS Roma,12,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""52457"", ""home"": 2, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""641"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Riverside Stadium,Middlesbrough,458,517
+41174,2006-03-12T14:00:00+00:00,True,IT1,29,Ascoli Calcio,408,AS Roma,12,3-2,none,none,RegularlyTerminated,,,True,start,Cino e Lillo Del Duca,Ascoli Piceno,2137,517
+52457,2006-03-15T20:00:00+00:00,True,UEFA,11,AS Roma,12,Middlesbrough FC,641,2-1,none,none,RegularlyTerminated,"{""gameId"": ""52449"", ""home"": 1, ""away"": 0, ""homeClubId"": ""641"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Olimpico di Roma,Roma,517,458
+41190,2006-03-19T19:30:00+00:00,True,IT1,30,AS Roma,12,ACR Messina,1104,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1295
+2427400,2006-03-22T17:15:00+00:00,True,CIT,8,Palermo FC,458,AS Roma,12,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427402"", ""home"": 1, ""away"": 0, ""homeClubId"": ""12"", ""awayClubId"": ""458"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,514,517
+41197,2006-03-25T19:30:00+00:00,True,IT1,31,Juventus FC,506,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,518,517
+41205,2006-04-02T13:00:00+00:00,True,IT1,32,ACF Fiorentina,430,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,521,517
+41222,2006-04-09T13:00:00+00:00,True,IT1,33,AS Roma,12,US Lecce,1005,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2834
+2427402,2006-04-12T19:00:00+00:00,True,CIT,9,AS Roma,12,Palermo FC,458,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2427400"", ""home"": 2, ""away"": 1, ""homeClubId"": ""458"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,517,514
+41230,2006-04-15T13:00:00+00:00,True,IT1,34,Palermo FC,458,AS Roma,12,3-3,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,514,517
+41242,2006-04-22T13:00:00+00:00,True,IT1,35,AS Roma,12,UC Sampdoria,1038,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,515
+41245,2006-04-30T13:00:00+00:00,True,IT1,36,Chievo Verona,862,AS Roma,12,4-4,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,2134,517
+2265586,2006-05-03T18:45:00+00:00,True,CIT,10,AS Roma,12,Inter Milan,46,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2265587"", ""home"": 3, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,524
+41262,2006-05-07T13:00:00+00:00,True,IT1,37,AS Roma,12,Treviso FBC 1993,2251,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2928
+2265587,2006-05-11T18:45:00+00:00,True,CIT,11,Inter Milan,46,AS Roma,12,3-1,none,none,RegularlyTerminated,"{""gameId"": ""2265586"", ""home"": 1, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,524,517
+41268,2006-05-14T13:00:00+00:00,True,IT1,38,AC Milan,5,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,523,517
+934552,2006-08-26T18:45:00+00:00,True,SCI,1,Inter Milan,46,AS Roma,12,4-3,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,517
+65171,2006-09-09T16:00:00+00:00,True,IT1,1,AS Roma,12,US Livorno 1915,1210,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1934
+64821,2006-09-12T18:45:00+00:00,True,CL,1,AS Roma,12,Shakhtar Donetsk,660,4-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,805
+65189,2006-09-17T13:00:00+00:00,True,IT1,2,Siena FC,1387,AS Roma,12,1-3,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Siena,1931,517
+65192,2006-09-20T18:30:00+00:00,True,IT1,3,AS Roma,12,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,524
+65207,2006-09-24T13:00:00+00:00,True,IT1,4,Parma Calcio 1913,130,AS Roma,12,0-4,none,none,RegularlyTerminated,,,True,bench,Ennio Tardini,Parma,2135,517
+64838,2006-09-27T18:45:00+00:00,True,CL,2,Valencia CF,1049,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1553,517
+65216,2006-10-01T13:00:00+00:00,True,IT1,5,AS Roma,12,FC Empoli,749,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2823
+66343,2006-10-18T18:45:00+00:00,True,CL,3,Olympiacos Piraeus,683,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Stadio Georgios Karaiskakis,Piraeus,1097,517
+65239,2006-10-22T13:00:00+00:00,True,IT1,7,AS Roma,12,Chievo Verona,862,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,528
+65247,2006-10-25T18:30:00+00:00,True,IT1,8,AS Roma,12,Ascoli Calcio,408,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2141
+65260,2006-10-28T16:00:00+00:00,True,IT1,9,Udinese Calcio,410,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,3064,517
+66346,2006-10-31T20:45:00+00:00,True,CL,4,AS Roma,12,Olympiacos Piraeus,683,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1097
+65268,2006-11-05T19:30:00+00:00,True,IT1,10,AS Roma,12,ACF Fiorentina,430,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,521
+65276,2006-11-11T19:30:00+00:00,True,IT1,11,AC Milan,5,AS Roma,12,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,523,517
+65288,2006-11-19T14:00:00+00:00,True,IT1,12,AS Roma,12,Catania FC,1627,7-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,3776
+66348,2006-11-22T20:45:00+00:00,True,CL,5,Shakhtar Donetsk,660,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,RSK Olimpiyskiy,Donetsk,805,517
+65299,2006-11-26T14:00:00+00:00,True,IT1,13,UC Sampdoria,1038,AS Roma,12,2-4,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,515,517
+65308,2006-12-02T19:30:00+00:00,True,IT1,14,AS Roma,12,Atalanta BC,800,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2127
+66349,2006-12-05T20:45:00+00:00,True,CL,6,AS Roma,12,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1553
+65316,2006-12-10T19:30:00+00:00,True,IT1,15,SS Lazio,398,AS Roma,12,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,516,517
+65328,2006-12-17T19:30:00+00:00,True,IT1,16,AS Roma,12,Palermo FC,458,4-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,530
+65348,2006-12-23T14:00:00+00:00,True,IT1,18,AS Roma,12,Cagliari Calcio,1390,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,519
+2366692,2007-01-10T20:00:00+00:00,True,CIT,6,AS Roma,12,Parma Calcio 1913,130,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2366253"", ""home"": 2, ""away"": 2, ""homeClubId"": ""130"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,2135
+65356,2007-01-14T14:00:00+00:00,True,IT1,19,ACR Messina,1104,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,San Filippo-Franco Scoglio,Messina,3474,517
+2366253,2007-01-17T16:30:00+00:00,True,CIT,7,Parma Calcio 1913,130,AS Roma,12,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2366692"", ""home"": 2, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""130"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Ennio Tardini,Parma,2135,517
+65366,2007-01-21T14:00:00+00:00,True,IT1,20,US Livorno 1915,1210,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Armando Picchi,Livorno,1934,517
+2366251,2007-01-25T20:15:00+00:00,True,CIT,8,AC Milan,5,AS Roma,12,2-2,none,none,RegularlyTerminated,,"{""gameId"": ""2366248"", ""home"": 3, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,523,517
+65378,2007-01-28T14:00:00+00:00,True,IT1,21,AS Roma,12,Siena FC,1387,1-0,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,1931
+2366248,2007-01-31T20:15:00+00:00,True,CIT,9,AS Roma,12,AC Milan,5,3-1,none,none,RegularlyTerminated,"{""gameId"": ""2366251"", ""home"": 2, ""away"": 2, ""homeClubId"": ""5"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,517,523
+65398,2007-02-11T14:00:00+00:00,True,IT1,23,AS Roma,12,Parma Calcio 1913,130,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2135
+65404,2007-02-17T14:00:00+00:00,True,IT1,24,FC Empoli,749,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,2823,517
+66502,2007-02-21T20:45:00+00:00,True,CL,7,AS Roma,12,Olympique Lyon,1041,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""67335"", ""home"": 0, ""away"": 2, ""homeClubId"": ""1041"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,460
+65419,2007-02-25T14:00:00+00:00,True,IT1,25,AS Roma,12,Reggina 1914,1386,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1933
+65431,2007-03-03T14:00:00+00:00,True,IT1,27,Ascoli Calcio,408,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Cino e Lillo Del Duca,Ascoli Piceno,2139,517
+65454,2007-03-18T14:00:00+00:00,True,IT1,29,ACF Fiorentina,430,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,521,517
+65468,2007-03-31T18:30:00+00:00,True,IT1,30,AS Roma,12,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,523
+67387,2007-04-04T18:45:00+00:00,True,CL,9,AS Roma,12,Manchester United,985,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""67391"", ""home"": 7, ""away"": 1, ""homeClubId"": ""985"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,4
+65472,2007-04-07T13:00:00+00:00,True,IT1,31,Catania FC,1627,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,bench,Via del Mare - Ettore Giardiniero,Lecce,3776,517
+67391,2007-04-10T18:45:00+00:00,True,CL,10,Manchester United,985,AS Roma,12,7-1,none,none,RegularlyTerminated,"{""gameId"": ""67387"", ""home"": 2, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""985"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Old Trafford,Manchester,4,517
+65488,2007-04-15T13:00:00+00:00,True,IT1,32,AS Roma,12,UC Sampdoria,1038,4-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,515
+65384,2007-04-18T15:30:00+00:00,True,IT1,22,Inter Milan,46,AS Roma,12,1-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,517
+65491,2007-04-22T13:00:00+00:00,True,IT1,33,Atalanta BC,800,AS Roma,12,2-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,2127,517
+65507,2007-04-29T13:00:00+00:00,True,IT1,34,AS Roma,12,SS Lazio,398,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,516
+65518,2007-05-06T13:00:00+00:00,True,IT1,35,Palermo FC,458,AS Roma,12,1-2,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,19917,517
+2265584,2007-05-09T16:00:00+00:00,True,CIT,10,AS Roma,12,Inter Milan,46,6-2,none,none,RegularlyTerminated,,"{""gameId"": ""2265585"", ""home"": 2, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,524
+65528,2007-05-13T13:00:00+00:00,True,IT1,36,AS Roma,12,Torino FC,416,0-1,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,529
+2265585,2007-05-17T15:30:00+00:00,True,CIT,11,Inter Milan,46,AS Roma,12,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2265584"", ""home"": 6, ""away"": 2, ""homeClubId"": ""12"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,524,517
+65532,2007-05-20T13:00:00+00:00,True,IT1,37,Cagliari Calcio,1390,AS Roma,12,3-2,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,3257,517
+65548,2007-05-27T13:00:00+00:00,True,IT1,38,AS Roma,12,ACR Messina,1104,4-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2123
+924946,2007-08-19T18:45:00+00:00,True,SCI,1,Inter Milan,46,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,517
+82684,2007-08-26T18:30:00+00:00,True,IT1,1,Palermo FC,458,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,2127,517
+82690,2007-09-02T13:00:00+00:00,True,IT1,2,AS Roma,12,Siena FC,1387,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1294
+83957,2007-09-26T18:30:00+00:00,True,IT1,5,ACF Fiorentina,430,AS Roma,12,2-2,none,none,RegularlyTerminated,,,True,bench,Artemio Franchi,Firenze,521,517
+83962,2007-09-29T16:00:00+00:00,True,IT1,6,AS Roma,12,Inter Milan,46,1-4,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,524
+83971,2007-10-07T13:00:00+00:00,True,IT1,7,Parma Calcio 1913,130,AS Roma,12,0-3,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,4593,517
+83986,2007-10-20T16:00:00+00:00,True,IT1,8,AS Roma,12,SSC Napoli,6195,4-4,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,3158
+83351,2007-10-23T17:45:00+00:00,True,CL,3,AS Roma,12,Sporting CP,336,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2594
+83998,2007-10-28T14:00:00+00:00,True,IT1,9,AC Milan,5,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,523,517
+84008,2007-10-31T19:30:00+00:00,True,IT1,10,AS Roma,12,SS Lazio,398,3-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,516
+84031,2007-11-24T17:00:00+00:00,True,IT1,13,Genoa CFC,252,AS Roma,12,0-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3436,517
+83383,2007-11-27T19:45:00+00:00,True,CL,5,Dynamo Kyiv,338,AS Roma,12,1-4,none,none,RegularlyTerminated,,,True,start,NSK Olimpiskyi,Kyiv,5439,517
+84044,2007-12-02T14:00:00+00:00,True,IT1,14,AS Roma,12,Udinese Calcio,410,2-1,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,3776
+84024,2007-12-05T19:30:00+00:00,True,IT1,12,AS Roma,12,Cagliari Calcio,1390,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,2139
+84054,2007-12-09T14:00:00+00:00,True,IT1,15,US Livorno 1915,1210,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Armando Picchi,Livorno,5385,517
+84067,2007-12-16T14:00:00+00:00,True,IT1,16,Torino FC,416,AS Roma,12,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,515,517
+84076,2007-12-22T19:30:00+00:00,True,IT1,17,AS Roma,12,UC Sampdoria,1038,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1933
+84079,2008-01-13T14:00:00+00:00,True,IT1,18,Atalanta BC,800,AS Roma,12,1-2,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,528,517
+927214,2008-01-23T17:30:00+00:00,True,CIT,6,UC Sampdoria,1038,AS Roma,12,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""927217"", ""home"": 1, ""away"": 0, ""homeClubId"": ""12"", ""awayClubId"": ""1038"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Luigi Ferraris,Genova,1933,517
+927217,2008-01-29T20:00:00+00:00,True,CIT,7,AS Roma,12,UC Sampdoria,1038,1-0,none,none,RegularlyTerminated,"{""gameId"": ""927214"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1038"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Olimpico di Roma,Roma,517,1933
+84125,2008-02-09T19:30:00+00:00,True,IT1,22,AS Roma,12,Reggina 1914,1386,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,5432
+88390,2008-02-19T19:45:00+00:00,True,CL,7,AS Roma,12,Real Madrid,418,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""88398"", ""home"": 1, ""away"": 2, ""homeClubId"": ""418"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,555
+84166,2008-03-01T17:00:00+00:00,True,IT1,26,AS Roma,12,Parma Calcio 1913,130,4-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,4593
+88398,2008-03-05T19:45:00+00:00,True,CL,8,Real Madrid,418,AS Roma,12,1-2,none,none,RegularlyTerminated,"{""gameId"": ""88390"", ""home"": 2, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Santiago Bernabéu,Madrid,555,517
+84174,2008-03-09T14:00:00+00:00,True,IT1,27,SSC Napoli,6195,AS Roma,12,0-2,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,3158,517
+84186,2008-03-15T19:30:00+00:00,True,IT1,28,AS Roma,12,AC Milan,5,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,523
+84193,2008-03-19T20:15:00+00:00,True,IT1,29,SS Lazio,398,AS Roma,12,3-2,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,516,517
+84204,2008-03-22T14:00:00+00:00,True,IT1,30,AS Roma,12,FC Empoli,749,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,522
+90145,2008-04-01T18:45:00+00:00,True,CL,9,AS Roma,12,Manchester United,985,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""90149"", ""home"": 1, ""away"": 0, ""homeClubId"": ""985"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,4
+84225,2008-04-05T16:00:00+00:00,True,IT1,32,AS Roma,12,Genoa CFC,252,3-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,3436
+90149,2008-04-09T18:45:00+00:00,True,CL,10,Manchester United,985,AS Roma,12,1-0,none,none,RegularlyTerminated,"{""gameId"": ""90145"", ""home"": 0, ""away"": 2, ""homeClubId"": ""12"", ""awayClubId"": ""985"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Old Trafford,Manchester,4,517
+84238,2008-04-13T13:00:00+00:00,True,IT1,33,Udinese Calcio,410,AS Roma,12,1-3,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,3776,517
+927221,2008-04-16T16:00:00+00:00,True,CIT,8,AS Roma,12,Catania FC,1627,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""927224"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1627"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,517,1799
+84245,2008-04-19T16:00:00+00:00,True,IT1,34,AS Roma,12,US Livorno 1915,1210,1-1,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,5385
+84265,2008-05-04T13:00:00+00:00,True,IT1,36,UC Sampdoria,1038,AS Roma,12,0-3,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,1933,517
+927224,2008-05-08T19:00:00+00:00,True,CIT,9,Catania FC,1627,AS Roma,12,1-1,none,none,RegularlyTerminated,"{""gameId"": ""927221"", ""home"": 1, ""away"": 0, ""homeClubId"": ""12"", ""awayClubId"": ""1627"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Cibali - Angelo Massimino,Catania,1799,517
+84277,2008-05-11T13:00:00+00:00,True,IT1,37,AS Roma,12,Atalanta BC,800,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,528
+84288,2008-05-18T13:00:00+00:00,True,IT1,38,Catania FC,1627,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Cibali - Angelo Massimino,Catania,1799,517
+927225,2008-05-24T19:00:00+00:00,True,CIT,10,AS Roma,12,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,524
+924220,2008-09-13T16:00:00+00:00,True,IT1,2,Palermo FC,458,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,3793,517
+923730,2008-09-16T18:45:00+00:00,True,CL,1,AS Roma,12,CFR Cluj,7769,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,7688
+924777,2008-09-20T18:30:00+00:00,True,IT1,3,AS Roma,12,Reggina 1914,1386,3-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,6128
+925627,2008-09-24T18:30:00+00:00,True,IT1,4,Genoa CFC,252,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3436,517
+926041,2008-09-28T13:00:00+00:00,True,IT1,5,AS Roma,12,Atalanta BC,800,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,528
+923856,2008-10-01T18:45:00+00:00,True,CL,2,FC Girondins Bordeaux,40,AS Roma,12,1-3,none,none,RegularlyTerminated,,,True,start,Stade Chaban-Delmas,Bordeaux,4589,517
+926358,2008-10-05T13:00:00+00:00,True,IT1,6,Siena FC,1387,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Siena,3257,517
+923872,2008-10-22T18:45:00+00:00,True,CL,3,Chelsea FC,631,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,517
+927693,2008-10-26T14:00:00+00:00,True,IT1,8,Udinese Calcio,410,AS Roma,12,3-1,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,3776,517
+928477,2008-11-01T19:30:00+00:00,True,IT1,10,Juventus FC,506,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,456,517
+923880,2008-11-04T19:45:00+00:00,True,CL,4,AS Roma,12,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1068
+928651,2008-11-08T19:30:00+00:00,True,IT1,11,Bologna FC 1909,1025,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,3896,517
+929574,2008-11-16T19:30:00+00:00,True,IT1,12,AS Roma,12,SS Lazio,398,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,516
+923913,2008-12-09T19:45:00+00:00,True,CL,6,AS Roma,12,FC Girondins Bordeaux,40,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,4589
+931906,2008-12-14T14:00:00+00:00,True,IT1,16,AS Roma,12,Cagliari Calcio,1390,3-2,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,7671
+926473,2008-12-17T20:00:00+00:00,True,CIT,5,AS Roma,12,Bologna FC 1909,1025,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,3896
+927703,2009-01-14T19:30:00+00:00,True,IT1,9,AS Roma,12,UC Sampdoria,1038,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1933
+932399,2009-03-01T19:30:00+00:00,True,IT1,26,Inter Milan,46,AS Roma,12,3-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,781,517
+932391,2009-03-07T15:00:00+00:00,True,IT1,27,AS Roma,12,Udinese Calcio,410,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,3776
+932351,2009-03-15T14:00:00+00:00,True,IT1,28,UC Sampdoria,1038,AS Roma,12,2-2,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,1933,517
+932343,2009-03-21T19:30:00+00:00,True,IT1,29,AS Roma,12,Juventus FC,506,1-4,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,456
+932224,2009-04-05T13:00:00+00:00,True,IT1,30,AS Roma,12,Bologna FC 1909,1025,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,3896
+932205,2009-04-11T13:00:00+00:00,True,IT1,31,SS Lazio,398,AS Roma,12,4-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,516,517
+932194,2009-04-25T18:30:00+00:00,True,IT1,33,ACF Fiorentina,430,AS Roma,12,4-1,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,521,517
+932304,2009-05-03T13:00:00+00:00,True,IT1,34,AS Roma,12,Chievo Verona,862,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,4593
+932276,2009-05-10T13:00:00+00:00,True,IT1,35,Cagliari Calcio,1390,AS Roma,12,2-2,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,7671,517
+932256,2009-05-16T16:00:00+00:00,True,IT1,36,AS Roma,12,Catania FC,1627,4-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,1799
+932225,2009-05-31T13:00:00+00:00,True,IT1,38,AS Roma,12,Torino FC,416,3-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,5385
+967175,2009-08-14T16:00:00+00:00,True,CIT,3,Parma Calcio 1913,130,Novara FC,6692,1-2,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,9122
+964279,2009-08-23T18:45:00+00:00,True,IT1,1,Udinese Calcio,410,Parma Calcio 1913,130,2-2,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,3776,530
+964286,2009-08-30T18:45:00+00:00,True,IT1,2,Parma Calcio 1913,130,Catania FC,1627,2-1,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,7518
+964296,2009-09-13T13:00:00+00:00,True,IT1,3,Inter Milan,46,Parma Calcio 1913,130,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,781,530
+964307,2009-09-20T13:00:00+00:00,True,IT1,4,Parma Calcio 1913,130,Palermo FC,458,1-0,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,1799
+964338,2009-10-04T13:00:00+00:00,True,IT1,7,UC Sampdoria,1038,Parma Calcio 1913,130,1-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,528,530
+964352,2009-10-18T13:00:00+00:00,True,IT1,8,Parma Calcio 1913,130,Siena FC,1387,1-0,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,3257
+964354,2009-10-25T14:00:00+00:00,True,IT1,9,Atalanta BC,800,Parma Calcio 1913,130,3-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,3517,530
+964372,2009-10-28T19:45:00+00:00,True,IT1,10,Parma Calcio 1913,130,SSC Bari,332,2-0,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,3109
+964374,2009-10-31T19:45:00+00:00,True,IT1,11,AC Milan,5,Parma Calcio 1913,130,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,8631,530
+964395,2009-11-21T19:45:00+00:00,True,IT1,13,ACF Fiorentina,430,Parma Calcio 1913,130,2-3,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,521,530
+964412,2009-11-29T14:00:00+00:00,True,IT1,14,Parma Calcio 1913,130,SSC Napoli,6195,1-1,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,1933
+964421,2009-12-06T14:00:00+00:00,True,IT1,15,Genoa CFC,252,Parma Calcio 1913,130,2-2,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3436,530
+964431,2009-12-13T14:00:00+00:00,True,IT1,16,Parma Calcio 1913,130,Bologna FC 1909,1025,2-1,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,519
+964442,2009-12-20T14:00:00+00:00,True,IT1,17,AS Roma,12,Parma Calcio 1913,130,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,456,530
+964448,2010-01-06T14:00:00+00:00,True,IT1,18,Parma Calcio 1913,130,Juventus FC,506,1-2,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,3333
+964460,2010-01-10T14:00:00+00:00,True,IT1,19,US Livorno 1915,1210,Parma Calcio 1913,130,2-1,none,none,RegularlyTerminated,,,True,start,Armando Picchi,Livorno,520,530
+964475,2010-01-23T17:00:00+00:00,True,IT1,21,Catania FC,1627,Parma Calcio 1913,130,3-0,none,none,RegularlyTerminated,,,True,start,Cibali - Angelo Massimino,Catania,3896,530
+964503,2010-02-06T17:00:00+00:00,True,IT1,23,Palermo FC,458,Parma Calcio 1913,130,2-1,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,516,530
+964507,2010-02-14T14:00:00+00:00,True,IT1,24,Parma Calcio 1913,130,SS Lazio,398,0-2,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,530,3158
