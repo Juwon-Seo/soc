@@ -270,6 +270,12 @@ th.sorted .thbtn{color:var(--fg)}
 .duelTbl td.v0{text-align:right;width:38%}.duelTbl td.v1{text-align:left;width:38%}
 .duelTbl td.lb{text-align:center;color:var(--muted);font-size:.82rem}
 .duelTbl .win{font-weight:800;color:var(--win-goal)}
+.duelTbl td.lb.h1{background:color-mix(in srgb,var(--pitch) 40%,transparent);color:var(--fg);font-weight:700;border-radius:6px}
+.duelTbl td.lb.h2{background:color-mix(in srgb,var(--pitch) 15%,transparent);color:var(--fg);border-radius:6px}
+.duelKey{font-size:.78rem;color:var(--muted);margin:8px 0 0;text-align:center}
+.duelKey i{display:inline-block;width:.9em;height:.9em;border-radius:3px;vertical-align:-1px;margin:0 4px 0 10px}
+.duelKey i.k1{background:color-mix(in srgb,var(--pitch) 40%,transparent)}
+.duelKey i.k2{background:color-mix(in srgb,var(--pitch) 15%,transparent)}
 .duelList{display:grid;grid-template-columns:auto auto;gap:0 10px;margin:10px 0 0;font-variant-numeric:tabular-nums}
 .duelList dt{color:var(--muted);font-size:.82rem;padding:4px 0;border-top:1px solid var(--line)}
 .duelList dd{margin:0;text-align:right;padding:4px 0;border-top:1px solid var(--line)}
@@ -519,7 +525,7 @@ table.hon td:first-child{word-break:keep-all}
 <div class="wrap">
   <header>
     <button type="button" class="reload" id="reloadBtn" title="페이지를 새로 불러옵니다" aria-label="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg><span>새로고침</span></button>
-    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.427</span></h1>
+    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.428</span></h1>
     <p>국가대표 SOC 계산기와 같은 방식으로 클럽 경력의 누적 기여도를 셉니다. 골·도움마다 그 순간 팀의 기대 승점이 얼마나 올랐는지(S), 상대 팀의 수준을 추정 Elo로 환산한 상대 보정(O), 리그·컵·대륙 대회의 비중(C)을 곱해 값어치를 매기고 클럽 경력 전체를 더합니다.</p>
     <div class="formula">SOC = Σ 기본값 × S × O × C<br>기본값 = 골 1.0 (PK 골 <span id="fPk">0.8</span>) · 도움 <span id="fAst">0.6</span><br>S = [ 골 넣은 뒤 기대 승점 − 골 넣기 전 기대 승점 ] ÷ 평균적인 골 1개의 기대 승점 증가량 · 리그는 무승부 1점, 단판 토너먼트는 1.5점<br>두 경기 합산 토너먼트의 S = [ 골 뒤 진출 기대값 − 골 전 진출 기대값 ] ÷ 평균적인 골 1개의 기대 승점 증가량(단판과 같은 기준, 최대 2.83) · 진출 기대값 = 3 × 진출 확률 (원정 다득점·연장·승부차기 반영)<br>O = e^(계수 × (상대 추정 Elo − 기준 Elo)) · 추정 Elo = 리그 수준 + 그 시즌 최종 순위 (리그 표가 없는 상대는 당시 수준 추정)<br>C = (대회 중요도 ÷ 25)^강도 · 국내컵 &lt; 리그 = 유로파 &lt; 챔스 리그·조별 &lt; 챔스 토너먼트 · 준결승·결승은 가산</div>
   </header>
@@ -657,7 +663,7 @@ table.hon td:first-child{word-break:keep-all}
     <section id="duelSec">
       <h2>두 선수 비교</h2>
       <div class="duel" id="duelBox"></div>
-      <p class="hint">기록은 위에서 고른 기간·대회 필터와 계수를 따름 · 두 선수 중 더 좋은 값은 굵은 파란 글씨 · <b>유사도</b>는 골·도움 개수 대신 SOC 값만으로 잼 = 규모(누적 SOC·SOC-CAR·최고 3·5·10시즌 평균, 로그 척도) 50% + 구성(SOC/90·경기당 SOC·평균 상황 보정 S·평균 상대 Elo·전성기 집중도 = 최고 3시즌 ÷ 최고 10시즌) 50%. 각 항목 차이를 수록 선수 전체의 흩어짐(표준편차)으로 나눠 재고, 규모는 차이의 거리 그대로(작은 차이도 바로 감점), 구성은 차이의 제곱(작은 출렁임은 너그럽게)으로 점수를 매김. 포지션이 달라도 경기에 준 영향의 크기와 패턴이 비슷하면 유사도가 높게 나옴 · 비슷한 선수는 유사도 상위 5명</p>
+      <p class="hint">기록은 위에서 고른 기간·대회 필터와 계수를 따름 · 두 선수 중 더 좋은 값은 굵은 파란 글씨 · <b>유사도</b>는 골·도움 개수 대신 SOC 값만으로 잼 = 규모(누적 SOC·SOC-CAR·최고 3·5·10시즌 평균, 로그 척도) 50% + 구성(SOC/90·경기당 SOC·평균 상황 보정 S·평균 상대 Elo·전성기 집중도 = 최고 3시즌 ÷ 최고 10시즌) 50%. 각 항목 차이를 수록 선수 전체의 흩어짐(표준편차)으로 나눠 재고, 규모는 차이의 거리 그대로(작은 차이도 바로 감점), 구성은 차이의 제곱(작은 출렁임은 너그럽게)으로 점수를 매김. 포지션이 달라도 경기에 준 영향의 크기와 패턴이 비슷하면 유사도가 높게 나옴 · 비슷한 선수는 유사도 상위 5명 · 가운데 항목 이름 칸의 보라색은 그 항목만 따로 잰 유사도(같은 식, 95% 이상 진하게·90% 이상 옅게)</p>
     </section>
     </div>
 
@@ -2412,12 +2418,14 @@ function renderDuel(){const box=$("duelBox");if(!box)return;const S=duelStats(),
   const head=(s,i)=>{const pr=s.p.preset,fl=pr&&FLAG_OF[pr],ps=pr&&POS_OF[pr];const ys=s.M.length?s.M[0].date.slice(0,4)+"–"+(pr&&RETIRED.has(pr)?s.M[s.M.length-1].date.slice(0,4):""):"";return `<div class="duelHead"><button type="button" class="duelX" data-x="${i}" aria-label="${E(s.p.name)} 빼기" title="빼기">×</button><div class="nm">${fl?flagSVG(fl):""}<span><button type="button" class="plink" data-dgo="${E(s.p.id)}"${s.p.id===st.active?' aria-current="true"':""} title="${E(s.p.name)} 선택">${E(s.p.name)}</button></span></div><div class="meta">${ps?E(POSN[ps]||ps):""}${fl?" · "+E(FLAG_NAME[fl]||fl):""}${ys?" · "+ys:""}<br>${E(s.clubTop||"")}${s.clubMore?` 외 ${s.clubMore}팀`:""}</div></div>`};
   const add=i=>`<button type="button" class="duelAdd" data-add="${i}" aria-label="비교 선수 ${i+1} 선택" aria-haspopup="listbox">+</button><div class="duelCap">비교 선수 ${i+1} 선택</div>`;
   let h="";
-  if(A&&B){const sm=duelSim(S,A,B);h=`<div class="duelTop"><div class="duelSlot s0">${head(A,0)}</div><div class="duelMid" title="규모 ${(sm.m*100).toFixed(1)}% × 0.5 + 구성 ${(sm.c*100).toFixed(1)}% × 0.5"><span class="lb">유사도</span><span class="pct">${(sm.v*100).toFixed(1)}%</span><span class="br"><span>규모 ${(sm.m*100).toFixed(1)}</span><span>구성 ${(sm.c*100).toFixed(1)}</span></span></div><div class="duelSlot s1">${head(B,1)}</div></div><table class="duelTbl"><tbody>`+R.map(r=>{const a=r[1](A),b=r[1](B);const ok=a!=null&&b!=null&&isFinite(a)&&isFinite(b);const ra=ok?+a.toFixed(r[2]):0,rb=ok?+b.toFixed(r[2]):0;const wa=ok&&ra>rb,wb=ok&&rb>ra;return `<tr><td class="v0${wa?" win":""}">${cell(r,A)}</td><td class="lb">${r[0]}</td><td class="v1${wb?" win":""}">${cell(r,B)}</td></tr>`}).join("")+`</tbody></table>`}
+  if(A&&B){const sm=duelSim(S,A,B);h=`<div class="duelTop"><div class="duelSlot s0">${head(A,0)}</div><div class="duelMid" title="규모 ${(sm.m*100).toFixed(1)}% × 0.5 + 구성 ${(sm.c*100).toFixed(1)}% × 0.5"><span class="lb">유사도</span><span class="pct">${(sm.v*100).toFixed(1)}%</span><span class="br"><span>규모 ${(sm.m*100).toFixed(1)}</span><span>구성 ${(sm.c*100).toFixed(1)}</span></span></div><div class="duelSlot s1">${head(B,1)}</div></div><table class="duelTbl"><tbody>`+R.map((r,ri)=>{const a=r[1](A),b=r[1](B);const hs=duelRowSim(S,R,ri,a,b);const hc=hs==null?"":hs>=.95?" h1":hs>=.9?" h2":"";const ht=hs==null?"":` title="이 항목 유사도 ${(hs*100).toFixed(1)}%"`;const ok=a!=null&&b!=null&&isFinite(a)&&isFinite(b);const ra=ok?+a.toFixed(r[2]):0,rb=ok?+b.toFixed(r[2]):0;const wa=ok&&ra>rb,wb=ok&&rb>ra;return `<tr><td class="v0${wa?" win":""}">${cell(r,A)}</td><td class="lb${hc}"${ht}>${r[0]}</td><td class="v1${wb?" win":""}">${cell(r,B)}</td></tr>`}).join("")+`</tbody></table><p class="duelKey"><i class="k1"></i>95% 이상 유사<i class="k2"></i>90% 이상 유사</p>`}
   else if(A){const rec=S.filter(s=>s.p.id!==A.p.id).map(s=>({s,v:duelSim(S,A,s).v})).sort((x,y)=>y.v-x.v).slice(0,5);h=`<div class="duelOne"><div class="duelSlot s0">${head(A,0)}<dl class="duelList">${R.map(r=>`<dt>${r[0]}</dt><dd>${cell(r,A)}</dd>`).join("")}</dl></div><div><div class="duelSlot s1">${add(1)}</div><div class="duelRecs"><h3>비슷한 선수</h3>${rec.map(x=>{const pr=x.s.p.preset,fl=pr&&FLAG_OF[pr];return `<button type="button" class="duelRec" data-rec="${x.s.p.id}" title="${E(x.s.p.name)}와 비교">${fl?flagSVG(fl):""}<span class="nm">${E(x.s.p.name)}</span><span class="pc">${(x.v*100).toFixed(1)}%</span></button>`}).join("")}</div></div></div>`}
   else h=`<div class="duelOne"><div class="duelSlot s0">${add(0)}</div><div></div></div>`;
   box.innerHTML=h}
 function duelSet(i,id){const d=duelIds();d[i]=id;st.duel=d.filter(Boolean);save();renderDuel()}
 function duelClose(){const p=document.querySelector(".duelPop");if(p)p.remove()}
+/* 항목별 유사도: 개수 항목(앞 9줄)은 로그, 나머지는 값 그대로. 차이 ÷ 전체 표준편차 = d, 유사도 = e^(−|d|/1.488)(규모 점수와 같은 식) */
+function duelRowSim(S,R,ri,a,b){if(a==null||b==null||!isFinite(a)||!isFinite(b))return null;if(duelRowSim.S!==S){duelRowSim.S=S;duelRowSim.sd=[]}const T=ri<9?(x=>Math.log1p(Math.max(0,x))):(x=>x);let sd=duelRowSim.sd[ri];if(sd==null){const v=S.map(s=>R[ri][1](s)).filter(x=>x!=null&&isFinite(x)).map(T);const m=v.reduce((p,q)=>p+q,0)/v.length;sd=duelRowSim.sd[ri]=Math.sqrt(v.reduce((p,q)=>p+(q-m)*(q-m),0)/v.length)||1}return Math.exp(-Math.abs(T(a)-T(b))/sd/1.488)}
 function duelPopRender(pop){const q=pop.querySelector("input").value.trim(),ul=pop.querySelector("ul"),ids=duelIds();const E=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const PO=p=>p.preset?POS_OF[p.preset]:"";const cnt={};st.players.forEach(p=>{const c=PO(p);if(c)cnt[c]=(cnt[c]||0)+1});let fp=duelOpen.pos||"";if(fp&&!cnt[fp])fp=duelOpen.pos="";
   const pb=pop.querySelector(".duelPos");if(pb){const bt=c=>`<button type="button" data-dp="${c}" title="${POSN[c]} ${cnt[c]||0}명" aria-label="${POSN[c]} ${cnt[c]||0}명" aria-pressed="${fp===c}"${cnt[c]?"":" disabled"}>${c}</button>`;pb.innerHTML=`<div class="gb"><button type="button" data-dp="" aria-pressed="${!fp}">전체 ${st.players.length}</button>${["CF","SS","LW","RW"].map(bt).join("")}</div><div class="gb">${["AM","CM","DM","LB","RB","CB"].map(bt).join("")}</div>`;pop.querySelector(".duelPosCap").textContent=fp?`${POSN[fp]} ${cnt[fp]}명 (주 포지션 기준)`:""}
