@@ -1,0 +1,489 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_martins,stadium,city,home_coach,away_coach
+2942005,2001-04-14T14:00:00+00:00,True,IT3A,30,AC Reggiana 1919,5621,Como 1907,1047,0-2,none,none,RegularlyTerminated,,,True,start,Mapei Stadium - Città del Tricolore,Reggio Emilia,67015,2889
+2942015,2001-04-22T14:00:00+00:00,True,IT3A,31,Alessandria Calcio 1912,2721,AC Reggiana 1919,5621,0-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Moccagatta,Alessandria,32812,67015
+2427620,2002-12-04T20:00:00+00:00,True,CIT,6,SSC Bari,332,Inter Milan,46,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2427632"", ""home"": 1, ""away"": 2, ""homeClubId"": ""46"", ""awayClubId"": ""332"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,San Nicola,Bari,634,526
+2427632,2002-12-19T20:00:00+00:00,True,CIT,7,Inter Milan,46,SSC Bari,332,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2427620"", ""home"": 1, ""away"": 0, ""homeClubId"": ""332"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,526,634
+1022536,2002-12-22T19:30:00+00:00,True,IT1,15,Parma Calcio 1913,130,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,521,526
+1019607,2003-02-26T19:45:00+00:00,True,CL,10,Inter Milan,46,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,526,7418
+1019615,2003-03-11T19:45:00+00:00,True,CL,11,Inter Milan,46,Newcastle United,762,2-2,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,526,461
+1019622,2003-03-19T19:45:00+00:00,True,CL,12,Bayer 04 Leverkusen,15,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,350,526
+1022671,2003-04-27T18:30:00+00:00,True,IT1,30,Inter Milan,46,SS Lazio,398,1-1,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,526,524
+1022678,2003-05-03T13:00:00+00:00,True,IT1,31,Atalanta BC,800,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,18153,526
+1022689,2003-05-10T13:00:00+00:00,True,IT1,32,Inter Milan,46,Parma Calcio 1913,130,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,526,521
+985128,2003-05-13T18:45:00+00:00,True,CL,16,Inter Milan,46,AC Milan,5,1-1,none,none,RegularlyTerminated,"{""gameId"": ""985126"", ""home"": 0, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Giuseppe Meazza,Milano,526,523
+504,2003-08-31T13:00:00+00:00,True,IT1,1,Inter Milan,46,Modena FC,1385,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,526,522
+716,2003-09-14T13:00:00+00:00,True,IT1,2,Siena FC,1387,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,bench,Artemio Franchi,Siena,514,526
+4,2003-09-17T18:45:00+00:00,True,CL,1,Arsenal FC,11,Inter Milan,46,0-3,none,none,RegularlyTerminated,,,True,start,Highbury,London,280,526
+912,2003-09-21T13:00:00+00:00,True,IT1,3,Inter Milan,46,UC Sampdoria,1038,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,526,515
+1110,2003-09-27T18:30:00+00:00,True,IT1,4,Udinese Calcio,410,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,bench,Bluenergy Stadium,Udine,517,526
+55,2003-09-30T18:45:00+00:00,True,CL,2,Inter Milan,46,Dynamo Kyiv,338,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,526,5720
+1316,2003-10-05T18:30:00+00:00,True,IT1,5,Inter Milan,46,AC Milan,5,1-3,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,526,523
+152,2003-10-21T16:30:00+00:00,True,CL,3,Lokomotiv Moscow,932,Inter Milan,46,3-0,none,none,RegularlyTerminated,,,True,bench,RZD Arena,Moscow,580,8678
+1910,2003-11-02T19:30:00+00:00,True,IT1,8,Chievo Verona,862,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,bench,Marcantonio Bentegodi,Verona,528,628
+2106,2003-11-09T14:00:00+00:00,True,IT1,9,Inter Milan,46,Ancona Calcio,1388,3-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,628,2139
+2305,2003-11-22T19:30:00+00:00,True,IT1,10,Inter Milan,46,Reggina 1914,1386,6-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,628,519
+157,2003-11-25T19:45:00+00:00,True,CL,5,Inter Milan,46,Arsenal FC,11,1-5,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,628,280
+2504,2003-11-29T19:30:00+00:00,True,IT1,11,Juventus FC,506,Inter Milan,46,1-3,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,525,628
+2427437,2003-12-04T20:00:00+00:00,True,CIT,6,Inter Milan,46,Reggina 1914,1386,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427443"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1386"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,628,5385
+159,2003-12-10T19:45:00+00:00,True,CL,6,Dynamo Kyiv,338,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,bench,NSK Olimpiskyi,Kyiv,5720,628
+2905,2003-12-14T14:00:00+00:00,True,IT1,13,Bologna FC 1909,1025,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,1932,628
+3109,2003-12-21T19:30:00+00:00,True,IT1,14,SS Lazio,398,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,524,628
+3303,2004-01-06T14:00:00+00:00,True,IT1,15,Inter Milan,46,US Lecce,1005,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,628,516
+3496,2004-01-10T19:30:00+00:00,True,IT1,16,Parma Calcio 1913,130,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,bench,Ennio Tardini,Parma,521,628
+2427447,2004-01-13T20:00:00+00:00,True,CIT,8,Udinese Calcio,410,Inter Milan,46,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""2427452"", ""home"": 3, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""410"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Bluenergy Stadium,Udine,517,628
+3690,2004-01-18T14:00:00+00:00,True,IT1,17,Inter Milan,46,FC Empoli,749,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,628,634
+2427452,2004-01-21T16:30:00+00:00,True,CIT,9,Inter Milan,46,Udinese Calcio,410,3-1,none,none,RegularlyTerminated,"{""gameId"": ""2427447"", ""home"": 0, ""away"": 0, ""homeClubId"": ""410"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,628,517
+3857,2004-01-25T14:00:00+00:00,True,IT1,18,Modena FC,1385,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Alberto Braglia,Modena,522,628
+4996,2004-03-07T19:30:00+00:00,True,IT1,24,AS Roma,12,Inter Milan,46,4-1,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,518,628
+986248,2004-03-11T20:00:00+00:00,True,UEFA,7,SL Benfica,294,Inter Milan,46,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""986256"", ""home"": 4, ""away"": 3, ""homeClubId"": ""46"", ""awayClubId"": ""294"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio da Luz,Lisboa,780,628
+5189,2004-03-14T14:00:00+00:00,True,IT1,25,Inter Milan,46,Chievo Verona,862,0-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,628,528
+5392,2004-03-21T14:00:00+00:00,True,IT1,26,Ancona Calcio,1388,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,bench,Del Conero,Ancona,3064,628
+986256,2004-03-25T20:00:00+00:00,True,UEFA,8,Inter Milan,46,SL Benfica,294,4-3,none,none,RegularlyTerminated,"{""gameId"": ""986248"", ""home"": 0, ""away"": 0, ""homeClubId"": ""294"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,628,780
+5608,2004-03-28T13:00:00+00:00,True,IT1,27,Reggina 1914,1386,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,Oreste Granillo,Reggio Calabria,5385,628
+5832,2004-04-04T18:30:00+00:00,True,IT1,28,Inter Milan,46,Juventus FC,506,3-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,628,525
+986261,2004-04-08T19:00:00+00:00,True,UEFA,9,Olympique Marseille,244,Inter Milan,46,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""986265"", ""home"": 0, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""244"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,CEPAC Vélodrome,Marseille,1226,628
+6019,2004-04-11T13:00:00+00:00,True,IT1,29,AC Perugia Calcio,839,Inter Milan,46,2-3,none,none,RegularlyTerminated,,,True,bench,Renato Curi,Perugia,520,628
+986265,2004-04-14T18:45:00+00:00,True,UEFA,10,Inter Milan,46,Olympique Marseille,244,0-1,none,none,RegularlyTerminated,"{""gameId"": ""986261"", ""home"": 1, ""away"": 0, ""homeClubId"": ""244"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,628,1226
+6223,2004-04-18T13:00:00+00:00,True,IT1,30,Inter Milan,46,Bologna FC 1909,1025,4-2,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,628,1932
+6432,2004-04-25T13:00:00+00:00,True,IT1,31,Inter Milan,46,SS Lazio,398,0-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,628,524
+6645,2004-05-02T13:00:00+00:00,True,IT1,32,US Lecce,1005,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,bench,Via del Mare - Ettore Giardiniero,Lecce,516,628
+7056,2004-05-16T13:00:00+00:00,True,IT1,34,FC Empoli,749,Inter Milan,46,2-3,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,634,628
+1003924,2004-08-11T18:45:00+00:00,True,CLQ,5,FC Basel 1893,26,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,bench,St. Jakob-Park,Basel,532,524
+27540,2004-09-18T18:30:00+00:00,True,IT1,2,Inter Milan,46,Palermo FC,458,1-1,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,530
+27559,2004-09-22T18:30:00+00:00,True,IT1,3,Atalanta BC,800,Inter Milan,46,2-3,none,none,RegularlyTerminated,,,True,bench,New Balance Arena - Bergamo,Bergamo,1294,524
+27569,2004-09-26T13:00:00+00:00,True,IT1,4,Inter Milan,46,Parma Calcio 1913,130,2-2,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,527
+27468,2004-09-29T18:45:00+00:00,True,CL,2,RSC Anderlecht,58,Inter Milan,46,1-3,none,none,RegularlyTerminated,,,True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),706,524
+27579,2004-10-03T18:30:00+00:00,True,IT1,5,AS Roma,12,Inter Milan,46,3-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,528,524
+27595,2004-10-24T18:30:00+00:00,True,IT1,7,AC Milan,5,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,523,524
+27601,2004-10-27T18:30:00+00:00,True,IT1,8,US Lecce,1005,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,start,Via del Mare - Ettore Giardiniero,Lecce,1186,524
+27473,2004-11-02T19:45:00+00:00,True,CL,4,Inter Milan,46,Valencia CF,1049,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,456
+27628,2004-11-07T14:00:00+00:00,True,IT1,10,ACF Fiorentina,430,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,bench,Artemio Franchi,Firenze,1832,524
+27638,2004-11-10T19:30:00+00:00,True,IT1,11,Inter Milan,46,Bologna FC 1909,1025,2-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,1932
+27648,2004-11-14T14:00:00+00:00,True,IT1,12,Cagliari Calcio,1390,Inter Milan,46,3-3,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,1934,524
+27475,2004-11-24T19:45:00+00:00,True,CL,5,SV Werder Bremen,86,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,bench,Weserstadion,Bremen,224,524
+27655,2004-11-28T19:30:00+00:00,True,IT1,13,Inter Milan,46,Juventus FC,506,2-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,518
+27476,2004-12-07T19:45:00+00:00,True,CL,6,Inter Milan,46,RSC Anderlecht,58,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,706
+27670,2004-12-12T14:00:00+00:00,True,IT1,15,Siena FC,1387,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,bench,Artemio Franchi,Siena,2027,524
+27696,2005-01-06T14:00:00+00:00,True,IT1,17,US Livorno 1915,1210,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,bench,Armando Picchi,Livorno,519,524
+27709,2005-01-09T14:00:00+00:00,True,IT1,18,Inter Milan,46,UC Sampdoria,1038,3-2,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,515
+2427413,2005-01-12T16:30:00+00:00,True,CIT,7,Bologna FC 1909,1025,Inter Milan,46,1-3,none,none,RegularlyTerminated,"{""gameId"": ""2427405"", ""home"": 3, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""1025"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stadio Renato Dall’Ara,Bologna,1932,524
+27713,2005-01-15T19:30:00+00:00,True,IT1,19,Reggina 1914,1386,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,bench,Oreste Granillo,Reggio Calabria,1933,524
+27723,2005-01-22T19:30:00+00:00,True,IT1,20,Inter Milan,46,Chievo Verona,862,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,1931
+2427420,2005-01-27T20:00:00+00:00,True,CIT,8,Atalanta BC,800,Inter Milan,46,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427424"", ""home"": 3, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""800"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,New Balance Arena - Bergamo,Bergamo,2127,524
+27739,2005-01-30T19:30:00+00:00,True,IT1,21,Palermo FC,458,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,530,524
+27747,2005-02-02T19:30:00+00:00,True,IT1,22,Inter Milan,46,Atalanta BC,800,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,516
+27759,2005-02-06T14:00:00+00:00,True,IT1,23,Parma Calcio 1913,130,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,start,Ennio Tardini,Parma,1937,524
+27762,2005-02-12T19:30:00+00:00,True,IT1,24,Inter Milan,46,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,528
+30831,2005-02-23T19:45:00+00:00,True,CL,7,FC Porto,720,Inter Milan,46,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""30847"", ""home"": 3, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""720"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio do Dragão,Porto,1589,524
+27785,2005-02-27T19:30:00+00:00,True,IT1,26,Inter Milan,46,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,523
+27791,2005-03-06T14:00:00+00:00,True,IT1,27,Inter Milan,46,US Lecce,1005,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,1186
+30847,2005-03-15T19:45:00+00:00,True,CL,8,Inter Milan,46,FC Porto,720,3-1,none,none,RegularlyTerminated,"{""gameId"": ""30831"", ""home"": 1, ""away"": 1, ""homeClubId"": ""720"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Giuseppe Meazza,Milano,524,1589
+27815,2005-03-20T14:00:00+00:00,True,IT1,29,Inter Milan,46,ACF Fiorentina,430,3-2,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,2049
+31087,2005-04-06T18:45:00+00:00,True,CL,9,AC Milan,5,Inter Milan,46,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""31091"", ""home"": 0, ""away"": 3, ""homeClubId"": ""46"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,523,524
+27829,2005-04-09T16:00:00+00:00,True,IT1,30,Bologna FC 1909,1025,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,bench,Stadio Renato Dall’Ara,Bologna,1932,524
+31091,2005-04-12T18:45:00+00:00,True,CL,10,Inter Milan,46,AC Milan,5,0-3,none,none,RegularlyTerminated,"{""gameId"": ""31087"", ""home"": 2, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Giuseppe Meazza,Milano,524,523
+27832,2005-04-17T13:00:00+00:00,True,IT1,31,Inter Milan,46,Cagliari Calcio,1390,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,1934
+27845,2005-04-20T18:30:00+00:00,True,IT1,32,Juventus FC,506,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,518,524
+27857,2005-04-24T13:00:00+00:00,True,IT1,33,ACR Messina,1104,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,bench,San Filippo-Franco Scoglio,Messina,1295,524
+27860,2005-05-01T13:00:00+00:00,True,IT1,34,Inter Milan,46,Siena FC,1387,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2028
+27878,2005-05-08T13:00:00+00:00,True,IT1,35,Brescia Calcio (- 2025),19,Inter Milan,46,0-3,none,none,RegularlyTerminated,,,True,start,Mario Rigamonti,Brescia,2060,524
+2427427,2005-05-12T19:00:00+00:00,True,CIT,10,Cagliari Calcio,1390,Inter Milan,46,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427429"", ""home"": 3, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""1390"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Sant'Elia,Cagliari,1934,524
+27886,2005-05-15T13:00:00+00:00,True,IT1,36,Inter Milan,46,US Livorno 1915,1210,1-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,2047
+2427429,2005-05-18T15:30:00+00:00,True,CIT,11,Inter Milan,46,Cagliari Calcio,1390,3-1,none,none,RegularlyTerminated,"{""gameId"": ""2427427"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1390"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,524,1934
+27898,2005-05-22T13:00:00+00:00,True,IT1,37,UC Sampdoria,1038,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,bench,Luigi Ferraris,Genova,515,524
+27903,2005-05-29T13:00:00+00:00,True,IT1,38,Inter Milan,46,Reggina 1914,1386,0-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,1933
+2265588,2005-06-12T19:30:00+00:00,True,CIT,12,AS Roma,12,Inter Milan,46,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""2265589"", ""home"": 1, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Olimpico di Roma,Roma,2099,524
+2265589,2005-06-15T18:45:00+00:00,True,CIT,13,Inter Milan,46,AS Roma,12,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2265588"", ""home"": 0, ""away"": 2, ""homeClubId"": ""12"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,524,2099
+43278,2005-08-10T18:00:00+00:00,True,CLQ,5,Shakhtar Donetsk,660,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,RSK Olimpiyskiy,Donetsk,805,524
+2426522,2005-08-20T19:00:00+00:00,True,SCI,1,Juventus FC,506,Inter Milan,46,0-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Delle Alpi,Torino,518,524
+37203,2005-09-10T16:00:00+00:00,True,IT1,2,Palermo FC,458,Inter Milan,46,3-2,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,528,524
+35590,2005-09-13T18:45:00+00:00,True,CL,1,FC Petrzalka,2781,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,bench,Tehelne Pole (1940),Bratislava,2707,524
+40915,2005-09-17T18:30:00+00:00,True,IT1,3,Inter Milan,46,US Lecce,1005,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2130
+40943,2005-09-25T18:30:00+00:00,True,IT1,5,Inter Milan,46,ACF Fiorentina,430,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,521
+35661,2005-09-28T18:45:00+00:00,True,CL,2,Inter Milan,46,Rangers FC,124,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,645
+40947,2005-10-02T18:30:00+00:00,True,IT1,6,Juventus FC,506,Inter Milan,46,2-0,none,none,RegularlyTerminated,,,True,start,Delle Alpi,Torino,518,524
+40973,2005-10-23T13:00:00+00:00,True,IT1,8,Udinese Calcio,410,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,bench,Bluenergy Stadium,Udine,520,524
+40977,2005-10-26T18:30:00+00:00,True,IT1,9,Inter Milan,46,AS Roma,12,2-3,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,517
+40991,2005-10-29T16:00:00+00:00,True,IT1,10,UC Sampdoria,1038,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,515,524
+35665,2005-11-01T19:45:00+00:00,True,CL,4,Inter Milan,46,FC Porto,720,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,501
+40998,2005-11-05T19:30:00+00:00,True,IT1,11,SS Lazio,398,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,516,524
+41006,2005-11-20T19:30:00+00:00,True,IT1,12,Inter Milan,46,Parma Calcio 1913,130,2-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,1931
+41019,2005-11-27T14:00:00+00:00,True,IT1,13,ACR Messina,1104,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,bench,San Filippo-Franco Scoglio,Messina,1295,524
+2427377,2005-11-30T20:00:00+00:00,True,CIT,4,Parma Calcio 1913,130,Inter Milan,46,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""2427389"", ""home"": 0, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""130"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Ennio Tardini,Parma,1931,524
+41026,2005-12-03T19:30:00+00:00,True,IT1,14,Inter Milan,46,Ascoli Calcio,408,1-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,2137
+35669,2005-12-06T19:45:00+00:00,True,CL,6,Rangers FC,124,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Ibrox Stadium,Glasgow,645,524
+49377,2005-12-11T19:30:00+00:00,True,IT1,15,Inter Milan,46,AC Milan,5,3-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,523
+49362,2005-12-18T14:00:00+00:00,True,IT1,16,Reggina 1914,1386,Inter Milan,46,0-4,none,none,RegularlyTerminated,,,True,start,Oreste Granillo,Reggio Calabria,1933,524
+41056,2005-12-21T19:30:00+00:00,True,IT1,17,Inter Milan,46,FC Empoli,749,4-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2133
+41072,2006-01-08T14:00:00+00:00,True,IT1,18,Siena FC,1387,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Siena,2028,524
+2427389,2006-01-12T20:00:00+00:00,True,CIT,5,Inter Milan,46,Parma Calcio 1913,130,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2427377"", ""home"": 0, ""away"": 1, ""homeClubId"": ""130"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Giuseppe Meazza,Milano,524,1931
+41076,2006-01-15T14:00:00+00:00,True,IT1,19,Inter Milan,46,Cagliari Calcio,1390,3-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2139
+41136,2006-02-12T19:30:00+00:00,True,IT1,25,Inter Milan,46,Juventus FC,506,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,518
+41147,2006-02-18T17:00:00+00:00,True,IT1,26,US Livorno 1915,1210,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,Armando Picchi,Livorno,1932,524
+49849,2006-02-22T19:45:00+00:00,True,CL,7,Ajax Amsterdam,610,Inter Milan,46,2-2,none,none,RegularlyTerminated,,"{""gameId"": ""49857"", ""home"": 1, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""610"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Johan Cruijff ArenA,Amsterdam,1870,524
+41157,2006-02-26T14:00:00+00:00,True,IT1,27,Inter Milan,46,Udinese Calcio,410,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2889
+41170,2006-03-05T19:30:00+00:00,True,IT1,28,AS Roma,12,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,bench,Olimpico di Roma,Roma,517,524
+41177,2006-03-11T19:30:00+00:00,True,IT1,29,Inter Milan,46,UC Sampdoria,1038,1-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,515
+49857,2006-03-14T19:45:00+00:00,True,CL,8,Inter Milan,46,Ajax Amsterdam,610,1-0,none,none,RegularlyTerminated,"{""gameId"": ""49849"", ""home"": 2, ""away"": 2, ""homeClubId"": ""610"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Giuseppe Meazza,Milano,524,1870
+2427399,2006-03-22T20:00:00+00:00,True,CIT,8,Inter Milan,46,Udinese Calcio,410,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2427401"", ""home"": 2, ""away"": 2, ""homeClubId"": ""410"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,524,3064
+41202,2006-03-25T17:00:00+00:00,True,IT1,31,Parma Calcio 1913,130,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,bench,Ennio Tardini,Parma,1931,524
+53419,2006-03-29T18:45:00+00:00,True,CL,9,Inter Milan,46,Villarreal CF,1050,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""53423"", ""home"": 1, ""away"": 0, ""homeClubId"": ""1050"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Giuseppe Meazza,Milano,524,1558
+41206,2006-04-01T18:30:00+00:00,True,IT1,32,Inter Milan,46,ACR Messina,1104,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,3109
+53423,2006-04-04T18:45:00+00:00,True,CL,10,Villarreal CF,1050,Inter Milan,46,1-0,none,none,RegularlyTerminated,"{""gameId"": ""53419"", ""home"": 2, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""1050"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,La Cerámica,Villarreal,1558,524
+41214,2006-04-08T18:30:00+00:00,True,IT1,33,Ascoli Calcio,408,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Cino e Lillo Del Duca,Ascoli Piceno,2137,524
+41229,2006-04-14T16:00:00+00:00,True,IT1,34,AC Milan,5,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,523,524
+41236,2006-04-22T13:00:00+00:00,True,IT1,35,Inter Milan,46,Reggina 1914,1386,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,1933
+41246,2006-04-30T13:00:00+00:00,True,IT1,36,FC Empoli,749,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,2823,524
+2265586,2006-05-03T18:45:00+00:00,True,CIT,10,AS Roma,12,Inter Milan,46,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2265587"", ""home"": 3, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""12"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Olimpico di Roma,Roma,517,524
+41256,2006-05-07T13:00:00+00:00,True,IT1,37,Inter Milan,46,Siena FC,1387,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2028
+2265587,2006-05-11T18:45:00+00:00,True,CIT,11,Inter Milan,46,AS Roma,12,3-1,none,none,RegularlyTerminated,"{""gameId"": ""2265586"", ""home"": 1, ""away"": 1, ""homeClubId"": ""12"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Giuseppe Meazza,Milano,524,517
+55459,2006-08-27T13:00:00+00:00,True,GB1,3,Aston Villa,405,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,176,2853
+55468,2006-09-09T14:00:00+00:00,True,GB1,4,Newcastle United,762,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,451
+66014,2006-09-14T14:55:00+00:00,True,UEFA,1,FCI Levadia,5771,Newcastle United,762,0-1,none,none,RegularlyTerminated,,,True,start,A.Le Coq Arena,Tallinn,4054,2853
+55483,2006-09-17T14:00:00+00:00,True,GB1,5,West Ham United,379,Newcastle United,762,0-2,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,1988,2853
+55451,2006-09-20T19:00:00+00:00,True,GB1,2,Liverpool FC,31,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1522,2853
+55494,2006-09-24T15:00:00+00:00,True,GB1,6,Newcastle United,762,Everton FC,29,1-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,450
+66054,2006-09-28T18:30:00+00:00,True,UEFA,2,Newcastle United,762,FCI Levadia,5771,2-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,4054
+55501,2006-10-01T14:00:00+00:00,True,GB1,7,Manchester United,985,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,bench,Old Trafford,Manchester,4,2853
+55514,2006-10-15T15:00:00+00:00,True,GB1,8,Newcastle United,762,Bolton Wanderers,355,1-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,445
+66398,2006-10-19T19:00:00+00:00,True,UEFA,3,Newcastle United,762,Fenerbahce,36,1-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,1834
+55521,2006-10-22T14:00:00+00:00,True,GB1,9,Middlesbrough FC,641,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,3358,2853
+1161359,2006-10-25T18:45:00+00:00,True,CGB,3,Newcastle United,762,Portsmouth FC,1020,3-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,448
+55556,2006-11-18T15:00:00+00:00,True,GB1,13,Arsenal FC,11,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,2853
+66437,2006-11-23T19:45:00+00:00,True,UEFA,5,Newcastle United,762,Celta de Vigo,940,2-1,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,2853,16535
+55574,2006-11-26T13:30:00+00:00,True,GB1,14,Newcastle United,762,Portsmouth FC,1020,1-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,448
+66453,2006-11-30T19:45:00+00:00,True,UEFA,6,Eintracht Frankfurt,24,Newcastle United,762,0-0,none,none,RegularlyTerminated,,,True,bench,Deutsche Bank Park,Frankfurt am Main,72,2853
+55594,2006-12-06T20:45:00+00:00,True,GB1,16,Newcastle United,762,Reading FC,1032,3-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,676
+55596,2006-12-09T16:00:00+00:00,True,GB1,17,Blackburn Rovers,164,Newcastle United,762,1-3,none,none,RegularlyTerminated,,,True,start,Ewood Park,Blackburn,1646,2853
+55584,2006-12-13T16:00:00+00:00,True,GB1,15,Chelsea FC,631,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,2853
+55611,2006-12-16T16:00:00+00:00,True,GB1,18,Newcastle United,762,Watford FC,1010,2-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,3245
+948842,2006-12-20T19:45:00+00:00,True,CGB,5,Newcastle United,762,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,781
+55622,2006-12-23T16:00:00+00:00,True,GB1,19,Newcastle United,762,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,500
+55628,2006-12-26T16:00:00+00:00,True,GB1,20,Bolton Wanderers,355,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,start,Toughsheet Community Stadium,Bolton,445,2853
+55640,2006-12-30T16:00:00+00:00,True,GB1,21,Everton FC,29,Newcastle United,762,3-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,2853
+55652,2007-01-01T17:15:00+00:00,True,GB1,22,Newcastle United,762,Manchester United,985,2-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,4
+66777,2007-01-06T15:00:00+00:00,True,FAC,5,Birmingham City,337,Newcastle United,762,2-2,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,21247,2853
+55663,2007-01-13T16:00:00+00:00,True,GB1,23,Tottenham Hotspur,148,Newcastle United,762,2-3,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,2853
+66812,2007-01-17T20:00:00+00:00,True,FAC,6,Newcastle United,762,Birmingham City,337,1-5,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,447
+55672,2007-01-20T16:00:00+00:00,True,GB1,24,Newcastle United,762,West Ham United,379,2-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,998
+55684,2007-01-31T20:45:00+00:00,True,GB1,25,Newcastle United,762,Aston Villa,405,3-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,176
+55689,2007-02-03T16:00:00+00:00,True,GB1,26,Fulham FC,931,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,451,2853
+55701,2007-02-10T15:00:00+00:00,True,GB1,27,Newcastle United,762,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,1522
+66485,2007-02-15T19:45:00+00:00,True,UEFA,8,Zulte Waregem,3508,Newcastle United,762,1-3,none,none,RegularlyTerminated,,"{""gameId"": ""66538"", ""home"": 1, ""away"": 0, ""homeClubId"": ""762"", ""awayClubId"": ""3508"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Regenboogstadion,Waregem,1848,2853
+66538,2007-02-22T19:45:00+00:00,True,UEFA,9,Newcastle United,762,Zulte Waregem,3508,1-0,none,none,RegularlyTerminated,"{""gameId"": ""66485"", ""home"": 1, ""away"": 3, ""homeClubId"": ""3508"", ""awayClubId"": ""762"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,St James' Park,Newcastle upon Tyne,2853,1848
+55715,2007-02-25T13:00:00+00:00,True,GB1,28,Wigan Athletic,1071,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,start,Brick Community Stadium ,Wigan,608,2853
+55721,2007-03-03T15:00:00+00:00,True,GB1,29,Newcastle United,762,Middlesbrough FC,641,0-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,3358
+66655,2007-03-08T19:30:00+00:00,True,UEFA,10,Newcastle United,762,AZ Alkmaar,1090,4-2,none,none,RegularlyTerminated,,"{""gameId"": ""67375"", ""home"": 2, ""away"": 0, ""homeClubId"": ""1090"", ""awayClubId"": ""762"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,St James' Park,Newcastle upon Tyne,2853,2029
+67375,2007-03-15T19:35:00+00:00,True,UEFA,11,AZ Alkmaar,1090,Newcastle United,762,2-0,none,none,RegularlyTerminated,"{""gameId"": ""66655"", ""home"": 4, ""away"": 2, ""homeClubId"": ""762"", ""awayClubId"": ""1090"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,AFAS Stadion,Alkmaar,2029,2853
+55728,2007-03-18T13:30:00+00:00,True,GB1,30,Charlton Athletic,358,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,start,The Valley,London,1988,2853
+55742,2007-03-31T14:00:00+00:00,True,GB1,31,Newcastle United,762,Manchester City,281,0-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,2090
+55754,2007-04-07T14:00:00+00:00,True,GB1,32,Sheffield United,350,Newcastle United,762,1-2,none,none,RegularlyTerminated,,,True,start,Bramall Lane,Sheffield,1527,2853
+55762,2007-04-09T14:00:00+00:00,True,GB1,33,Newcastle United,762,Arsenal FC,11,0-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,280
+55772,2007-04-14T14:00:00+00:00,True,GB1,34,Portsmouth FC,1020,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,start,Fratton Park,Portsmouth,448,2853
+55782,2007-04-22T12:30:00+00:00,True,GB1,35,Newcastle United,762,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,781
+55793,2007-04-30T19:00:00+00:00,True,GB1,36,Reading FC,1032,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,start,Select Car Leasing Stadium,Reading,676,2853
+55802,2007-05-05T14:00:00+00:00,True,GB1,37,Newcastle United,762,Blackburn Rovers,164,0-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,1646
+74704,2007-08-11T14:00:00+00:00,True,GB1,1,Bolton Wanderers,355,Newcastle United,762,1-3,none,none,RegularlyTerminated,,,True,start,Toughsheet Community Stadium,Bolton,2675,445
+81508,2007-08-18T16:15:00+00:00,True,GB1,3,Newcastle United,762,Aston Villa,405,0-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,176
+81519,2007-08-26T12:30:00+00:00,True,GB1,4,Middlesbrough FC,641,Newcastle United,762,2-2,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,3358,445
+947023,2007-08-29T18:45:00+00:00,True,CGB,2,Newcastle United,762,Barnsley FC,349,2-0,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,445,4107
+81526,2007-09-01T14:00:00+00:00,True,GB1,5,Newcastle United,762,Wigan Athletic,1071,1-0,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,445,1994
+81540,2007-09-17T19:00:00+00:00,True,GB1,6,Derby County,22,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,bench,Pride Park Stadium,Derby,1718,445
+81547,2007-09-23T12:30:00+00:00,True,GB1,7,Newcastle United,762,West Ham United,379,3-1,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,445,998
+947025,2007-09-25T18:45:00+00:00,True,CGB,3,Arsenal FC,11,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,445
+81851,2007-09-29T11:45:00+00:00,True,GB1,8,Manchester City,281,Newcastle United,762,3-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1100,445
+81689,2007-10-07T13:00:00+00:00,True,GB1,9,Newcastle United,762,Everton FC,29,3-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,450
+81578,2007-10-22T19:00:00+00:00,True,GB1,10,Newcastle United,762,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,500
+81588,2007-10-27T14:00:00+00:00,True,GB1,11,Reading FC,1032,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,start,Select Car Leasing Stadium,Reading,676,445
+81597,2007-11-03T15:00:00+00:00,True,GB1,12,Newcastle United,762,Portsmouth FC,1020,1-4,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,445,448
+81609,2007-11-10T12:45:00+00:00,True,GB1,13,Sunderland AFC,289,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,True,bench,Stadium of Light,Sunderland,3721,445
+81618,2007-11-24T12:45:00+00:00,True,GB1,14,Newcastle United,762,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,1522
+81622,2007-12-01T15:00:00+00:00,True,GB1,15,Blackburn Rovers,164,Newcastle United,762,3-1,none,none,RegularlyTerminated,,,True,start,Ewood Park,Blackburn,1646,445
+81498,2007-12-05T19:45:00+00:00,True,GB1,2,Newcastle United,762,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,280
+81648,2007-12-08T15:00:00+00:00,True,GB1,16,Newcastle United,762,Birmingham City,337,2-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,645
+81634,2007-12-15T17:15:00+00:00,True,GB1,17,Fulham FC,931,Newcastle United,762,0-1,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,2701,445
+81659,2007-12-23T14:00:00+00:00,True,GB1,18,Newcastle United,762,Derby County,22,2-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,608
+81670,2007-12-26T15:00:00+00:00,True,GB1,19,Wigan Athletic,1071,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,bench,Brick Community Stadium ,Wigan,447,445
+81672,2007-12-29T15:00:00+00:00,True,GB1,20,Chelsea FC,631,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,5232,445
+81569,2008-01-02T19:45:00+00:00,True,GB1,21,Newcastle United,762,Manchester City,281,0-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,1100
+81759,2008-03-01T15:00:00+00:00,True,GB1,28,Newcastle United,762,Blackburn Rovers,164,0-1,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,453,1646
+81774,2008-03-08T15:00:00+00:00,True,GB1,30,Liverpool FC,31,Newcastle United,762,3-0,none,none,RegularlyTerminated,,,True,bench,Anfield,Liverpool,1522,453
+81762,2008-03-17T20:00:00+00:00,True,GB1,29,Birmingham City,337,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,645,453
+81788,2008-03-22T15:00:00+00:00,True,GB1,31,Newcastle United,762,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,453,1775
+81800,2008-03-30T13:00:00+00:00,True,GB1,32,Tottenham Hotspur,148,Newcastle United,762,1-4,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,453
+81808,2008-04-05T13:00:00+00:00,True,GB1,33,Newcastle United,762,Reading FC,1032,3-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,453,676
+81817,2008-04-12T15:15:00+00:00,True,GB1,34,Portsmouth FC,1020,Newcastle United,762,0-0,none,none,RegularlyTerminated,,,True,start,Fratton Park,Portsmouth,448,453
+81828,2008-04-20T11:30:00+00:00,True,GB1,35,Newcastle United,762,Sunderland AFC,289,2-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,453,3721
+81839,2008-04-26T14:00:00+00:00,True,GB1,36,West Ham United,379,Newcastle United,762,2-2,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,998,453
+81854,2008-05-05T14:00:00+00:00,True,GB1,37,Newcastle United,762,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,453,5232
+921447,2008-08-17T15:00:00+00:00,True,GB1,1,Manchester United,985,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,453
+921451,2008-08-23T14:00:00+00:00,True,GB1,2,Newcastle United,762,Bolton Wanderers,355,1-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,453,600
+929544,2008-09-24T18:45:00+00:00,True,CGB,3,Newcastle United,762,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2654,448
+926251,2008-10-20T19:00:00+00:00,True,GB1,8,Newcastle United,762,Manchester City,281,2-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1941,1646
+926253,2008-10-25T11:45:00+00:00,True,GB1,9,Sunderland AFC,289,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,3721,1941
+926262,2008-10-28T19:45:00+00:00,True,GB1,10,Newcastle United,762,West Bromwich Albion,984,2-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1941,1584
+926290,2008-11-03T20:00:00+00:00,True,GB1,11,Newcastle United,762,Aston Villa,405,2-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1941,176
+928545,2008-11-09T16:00:00+00:00,True,GB1,12,Fulham FC,931,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,1775,1941
+928552,2008-11-15T15:00:00+00:00,True,GB1,13,Newcastle United,762,Wigan Athletic,1071,2-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1941,447
+928558,2008-11-22T15:00:00+00:00,True,GB1,14,Chelsea FC,631,Newcastle United,762,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,1941
+930680,2008-11-29T15:00:00+00:00,True,GB1,15,Middlesbrough FC,641,Newcastle United,762,0-0,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,3358,1941
+930695,2008-12-06T15:00:00+00:00,True,GB1,16,Newcastle United,762,Stoke City,512,2-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1941,617
+930708,2008-12-14T13:30:00+00:00,True,GB1,17,Portsmouth FC,1020,Newcastle United,762,0-3,none,none,RegularlyTerminated,,,True,start,Fratton Park,Portsmouth,703,1941
+936008,2009-02-22T16:00:00+00:00,True,GB1,26,Newcastle United,762,Everton FC,29,0-0,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,2654,450
+936016,2009-03-01T13:00:00+00:00,True,GB1,27,Bolton Wanderers,355,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,start,Toughsheet Community Stadium,Bolton,600,1941
+936026,2009-03-04T19:45:00+00:00,True,GB1,28,Newcastle United,762,Manchester United,985,1-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2654,4
+936033,2009-03-14T15:00:00+00:00,True,GB1,29,Hull City,3008,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,True,start,MKM Stadium,Hull,1690,1941
+936043,2009-03-21T17:30:00+00:00,True,GB1,30,Newcastle United,762,Arsenal FC,11,1-3,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2654,280
+940296,2009-04-04T14:00:00+00:00,True,GB1,31,Newcastle United,762,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,9633,506
+940360,2009-04-19T12:30:00+00:00,True,GB1,33,Tottenham Hotspur,148,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,bench,White Hart Lane,London,448,9633
+940372,2009-04-27T19:00:00+00:00,True,GB1,34,Newcastle United,762,Portsmouth FC,1020,0-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,9633,604
+943630,2009-05-03T12:30:00+00:00,True,GB1,35,Liverpool FC,31,Newcastle United,762,3-0,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1522,9633
+943642,2009-05-11T19:00:00+00:00,True,GB1,36,Newcastle United,762,Middlesbrough FC,641,3-1,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,9633,3358
+943647,2009-05-16T14:00:00+00:00,True,GB1,37,Newcastle United,762,Fulham FC,931,0-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,9633,1775
+943654,2009-05-24T15:00:00+00:00,True,GB1,38,Aston Villa,405,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,176,9633
+955498,2009-08-15T16:30:00+00:00,True,L1,2,1.FC Köln,3,VfL Wolfsburg,82,1-3,none,none,RegularlyTerminated,,,True,bench,RheinEnergieSTADION,Köln,5440,269
+955508,2009-08-23T15:30:00+00:00,True,L1,3,VfL Wolfsburg,82,Hamburger SV,41,2-4,none,none,RegularlyTerminated,,,True,bench,Volkswagen Arena,Wolfsburg,269,588
+955516,2009-08-29T16:30:00+00:00,True,L1,4,FC Bayern Munich,27,VfL Wolfsburg,82,3-0,none,none,RegularlyTerminated,,,True,bench,Allianz Arena,München,2029,269
+955519,2009-09-12T13:30:00+00:00,True,L1,5,VfL Wolfsburg,82,Bayer 04 Leverkusen,15,2-3,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,269,90
+972455,2009-09-15T18:45:00+00:00,True,CL,1,VfL Wolfsburg,82,CSKA Moscow,2410,3-1,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,269,2317
+959047,2009-09-18T18:30:00+00:00,True,L1,6,FC Schalke 04,33,VfL Wolfsburg,82,1-2,none,none,RegularlyTerminated,,,True,bench,Veltins-Arena,Gelsenkirchen,149,269
+966704,2009-09-23T18:30:00+00:00,True,DFB,2,1.FC Köln,3,VfL Wolfsburg,82,3-2,none,none,RegularlyTerminated,,,True,bench,RheinEnergieSTADION,Köln,5440,269
+972457,2009-09-30T18:45:00+00:00,True,CL,2,Manchester United,985,VfL Wolfsburg,82,2-1,none,none,RegularlyTerminated,,,True,bench,Old Trafford,Manchester,4,269
+959069,2009-10-03T13:30:00+00:00,True,L1,8,VfL Bochum,80,VfL Wolfsburg,82,1-1,none,none,RegularlyTerminated,,,True,bench,Vonovia Ruhrstadion,Bochum,360,269
+959071,2009-10-18T13:30:00+00:00,True,L1,9,VfL Wolfsburg,82,Borussia Mönchengladbach,18,2-1,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,269,1266
+959083,2009-10-25T14:30:00+00:00,True,L1,10,Hertha BSC,44,VfL Wolfsburg,82,0-0,none,none,RegularlyTerminated,,,True,start,Olympiastadion Berlin,Berlin,72,269
+959089,2009-10-31T14:30:00+00:00,True,L1,11,VfL Wolfsburg,82,1.FSV Mainz 05,39,3-3,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,269,7471
+972461,2009-11-03T19:45:00+00:00,True,CL,4,Beşiktaş JK,114,VfL Wolfsburg,82,0-3,none,none,RegularlyTerminated,,,True,start,İnönü Stadı,Istanbul,7875,269
+959112,2009-11-21T14:30:00+00:00,True,L1,13,VfL Wolfsburg,82,1.FC Nuremberg,4,2-3,none,none,RegularlyTerminated,,,True,bench,Volkswagen Arena,Wolfsburg,269,941
+972462,2009-11-25T17:30:00+00:00,True,CL,5,CSKA Moscow,2410,VfL Wolfsburg,82,2-1,none,none,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moscow,2763,269
+959220,2010-03-06T14:30:00+00:00,True,L1,25,VfL Wolfsburg,82,VfL Bochum,80,4-1,none,none,RegularlyTerminated,,,True,bench,Volkswagen Arena,Wolfsburg,126,4044
+1000553,2010-03-11T18:00:00+00:00,True,EL,9,Rubin Kazan,2698,VfL Wolfsburg,82,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""1000561"", ""home"": 2, ""away"": 1, ""homeClubId"": ""82"", ""awayClubId"": ""2698"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Central Stadium  Kazan,Kazan,2754,126
+959224,2010-03-13T14:30:00+00:00,True,L1,26,Borussia Mönchengladbach,18,VfL Wolfsburg,82,0-4,none,none,RegularlyTerminated,,,True,start,ista-Borussia-Park,Mönchengladbach,1266,126
+1000561,2010-03-18T20:05:00+00:00,True,EL,10,VfL Wolfsburg,82,Rubin Kazan,2698,2-1,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""1000553"", ""home"": 1, ""away"": 1, ""homeClubId"": ""2698"", ""awayClubId"": ""82"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Volkswagen Arena,Wolfsburg,126,2754
+959234,2010-03-21T16:30:00+00:00,True,L1,27,VfL Wolfsburg,82,Hertha BSC,44,1-5,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,126,72
+1003671,2010-04-01T19:05:00+00:00,True,EL,11,Fulham FC,931,VfL Wolfsburg,82,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""1003675"", ""home"": 0, ""away"": 1, ""homeClubId"": ""82"", ""awayClubId"": ""931"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Craven Cottage,London,1775,126
+1003675,2010-04-08T19:05:00+00:00,True,EL,12,VfL Wolfsburg,82,Fulham FC,931,0-1,none,none,RegularlyTerminated,"{""gameId"": ""1003671"", ""home"": 2, ""away"": 1, ""homeClubId"": ""931"", ""awayClubId"": ""82"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Volkswagen Arena,Wolfsburg,126,1775
+959260,2010-04-11T15:30:00+00:00,True,L1,30,1.FC Nuremberg,4,VfL Wolfsburg,82,0-2,none,none,RegularlyTerminated,,,True,bench,Max-Morlock-Stadion,Nürnberg,306,126
+959272,2010-04-17T13:30:00+00:00,True,L1,31,VfL Wolfsburg,82,SV Werder Bremen,86,2-4,none,none,RegularlyTerminated,,,True,bench,Volkswagen Arena,Wolfsburg,126,224
+959304,2010-05-08T13:30:00+00:00,True,L1,34,VfL Wolfsburg,82,Eintracht Frankfurt,24,3-1,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,126,681
+1030361,2010-07-31T12:00:00+00:00,True,RU1,15,Zenit St. Petersburg,964,Rubin Kazan,2698,2-0,none,none,RegularlyTerminated,,,True,bench,Petrovskiy,,517,2754
+1030369,2010-08-08T16:30:00+00:00,True,RU1,16,Rubin Kazan,2698,Tom Tomsk (-2023),3691,2-1,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,7927
+1030378,2010-08-15T16:45:00+00:00,True,RU1,17,Akhmat Grozny,3725,Rubin Kazan,2698,1-1,none,none,RegularlyTerminated,,,True,bench,Sultan Bilimkhanov,Grozny,13114,2754
+1030386,2010-08-22T14:30:00+00:00,True,RU1,18,Rubin Kazan,2698,Saturn Ramenskoe,2737,2-0,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,10164
+1030391,2010-08-28T17:45:00+00:00,True,RU1,19,Spartak Nalchik,8835,Rubin Kazan,2698,1-1,none,none,RegularlyTerminated,,,True,start,Republican Stadium Spartak,Nalchik,4346,2754
+1035117,2010-09-11T15:45:00+00:00,True,RU1,20,Rubin Kazan,2698,Amkar Perm,4128,3-0,none,none,RegularlyTerminated,,,True,bench,Central Stadium  Kazan,Kazan,2754,543
+1050075,2010-09-14T18:45:00+00:00,True,CL,1,FC Copenhagen,190,Rubin Kazan,2698,1-0,none,none,RegularlyTerminated,,,True,start,Parken - connected by 3,København Ø,3419,2754
+1035125,2010-09-19T12:15:00+00:00,True,RU1,21,Anzhi Makhachkala,2700,Rubin Kazan,2698,0-1,none,none,RegularlyTerminated,,,True,start,Dinamo,Makhachkala,2758,2754
+1035133,2010-09-25T14:00:00+00:00,True,RU1,22,Rubin Kazan,2698,Spartak Vladikavkaz (-2020),2703,1-0,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,2762
+1050098,2010-09-29T16:30:00+00:00,True,CL,2,Rubin Kazan,2698,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,True,bench,Central Stadium  Kazan,Kazan,2754,5672
+1035159,2010-10-16T14:30:00+00:00,True,RU1,24,Rubin Kazan,2698,FC Rostov,1083,2-1,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,2370
+1050115,2010-10-20T18:45:00+00:00,True,CL,3,Panathinaikos,265,Rubin Kazan,2698,0-0,none,none,RegularlyTerminated,,,True,bench,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,11562,2754
+1035171,2010-10-24T10:10:00+00:00,True,RU1,25,CSKA Moscow,2410,Rubin Kazan,2698,0-0,none,none,RegularlyTerminated,,,True,start,Arena Khimki,"Khimki, Moskau Region",2763,2754
+1035173,2010-10-29T14:45:00+00:00,True,RU1,26,Krylya Sovetov Samara,2696,Rubin Kazan,2698,0-2,none,none,RegularlyTerminated,,,True,start,Metalurg,,4767,2754
+1050124,2010-11-02T17:30:00+00:00,True,CL,4,Rubin Kazan,2698,Panathinaikos,265,0-0,none,none,RegularlyTerminated,,,True,bench,Central Stadium  Kazan,Kazan,2754,11562
+1035381,2010-11-28T11:00:00+00:00,True,RU1,30,Lokomotiv Moscow,932,Rubin Kazan,2698,0-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,580,2754
+1050156,2010-12-07T19:45:00+00:00,True,CL,6,FC Barcelona,131,Rubin Kazan,2698,2-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5672,2754
+1029610,2011-02-12T15:00:00+00:00,True,GB1,27,Birmingham City,337,Stoke City,512,1-0,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,645,617
+1029519,2011-02-15T19:45:00+00:00,True,GB1,18,Birmingham City,337,Newcastle United,762,0-2,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,645,1988
+1080427,2011-02-19T15:00:00+00:00,True,FAC,9,Birmingham City,337,Sheffield Wednesday,1035,3-0,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,645,600
+1075459,2011-02-27T16:00:00+00:00,True,CGB,8,Arsenal FC,11,Birmingham City,337,1-2,none,none,RegularlyTerminated,,,True,bench,Wembley Stadium,London,280,645
+1029630,2011-03-05T12:45:00+00:00,True,GB1,29,Birmingham City,337,West Bromwich Albion,984,1-3,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,645,1775
+1029648,2011-03-19T15:00:00+00:00,True,GB1,30,Wigan Athletic,1071,Birmingham City,337,2-1,none,none,RegularlyTerminated,,,True,bench,Brick Community Stadium ,Wigan,4328,645
+1135758,2011-08-24T16:00:00+00:00,True,CLQ,8,Rubin Kazan,2698,Olympique Lyon,1041,1-1,none,none,RegularlyTerminated,,,True,bench,Central Stadium  Kazan,Kazan,2754,3736
+1140271,2011-08-28T14:45:00+00:00,True,RU1,22,Rubin Kazan,2698,Krylya Sovetov Samara,2696,1-0,none,none,RegularlyTerminated,,,True,bench,Central Stadium  Kazan,Kazan,2754,4074
+1140578,2011-09-10T15:00:00+00:00,True,RU1,23,FC Krasnodar,16704,Rubin Kazan,2698,3-1,none,none,RegularlyTerminated,,,True,start,Kuban,Krasnodar,1300,2754
+1144850,2011-09-15T17:00:00+00:00,True,EL,3,Shamrock Rovers,3258,Rubin Kazan,2698,0-3,none,none,RegularlyTerminated,,,True,start,Tallaght Stadium,"Tallaght, Dublin",5354,2754
+1145842,2011-10-20T19:05:00+00:00,True,EL,5,Tottenham Hotspur,148,Rubin Kazan,2698,1-0,none,none,RegularlyTerminated,,,True,bench,White Hart Lane,London,448,2754
+1145864,2011-11-03T17:00:00+00:00,True,EL,6,Rubin Kazan,2698,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,448
+1167408,2011-11-18T16:15:00+00:00,True,RU1,31,CSKA Moscow,2410,Rubin Kazan,2698,1-2,none,none,RegularlyTerminated,,,True,start,,,2763,2754
+1146147,2011-11-30T17:00:00+00:00,True,EL,7,Rubin Kazan,2698,Shamrock Rovers,3258,4-1,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,5354
+1146226,2011-12-15T18:00:00+00:00,True,EL,8,PAOK Thessaloniki,1091,Rubin Kazan,2698,1-1,none,none,RegularlyTerminated,,,True,start,Toumba Stadium,Thessaloniki,1227,2754
+1182341,2012-02-14T11:00:00+00:00,True,EL,9,Rubin Kazan,2698,Olympiacos Piraeus,683,0-1,none,none,RegularlyTerminated,,,True,bench,,,2754,1559
+1182358,2012-02-23T20:05:00+00:00,True,EL,10,Olympiacos Piraeus,683,Rubin Kazan,2698,1-0,none,none,RegularlyTerminated,,,True,start,Stadio Georgios Karaiskakis,Piraeus,1559,2754
+1188352,2012-03-05T15:45:00+00:00,True,RU1,33,Rubin Kazan,2698,Spartak Moscow,232,1-1,none,none,RegularlyTerminated,,,True,bench,Central Stadium  Kazan,Kazan,2754,9879
+1192475,2012-03-18T10:15:00+00:00,True,RU1,35,Kuban Krasnodar (-2018),2439,Rubin Kazan,2698,1-0,none,none,RegularlyTerminated,,,True,bench,Kuban Stadium,Krasnodar,2730,2754
+2193470,2012-04-01T12:15:00+00:00,True,RU1,37,Rubin Kazan,2698,Anzhi Makhachkala,2700,1-0,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,506
+2194498,2012-04-07T11:00:00+00:00,True,RU1,38,Dynamo Moscow,121,Rubin Kazan,2698,1-1,none,none,RegularlyTerminated,,,True,start,Arena Khimki,"Khimki, Moskau Region",19207,2754
+2205118,2012-04-11T14:00:00+00:00,True,RUP,9,Rubin Kazan,2698,FC Rostov,1083,2-0,none,none,RegularlyTerminated,,,True,bench,Central Stadium  Kazan,Kazan,2754,2753
+2195494,2012-04-15T12:15:00+00:00,True,RU1,39,Spartak Moscow,232,Rubin Kazan,2698,2-0,none,none,RegularlyTerminated,,,True,bench,,,9879,2754
+2245041,2012-07-14T12:00:00+00:00,True,RUSS,1,Zenit St. Petersburg,964,Rubin Kazan,2698,0-2,none,none,RegularlyTerminated,,,True,start,Metalurg,,517,2754
+2242913,2012-09-23T14:00:00+00:00,True,ES1,5,Levante UD,3368,Real Sociedad,681,2-1,none,none,RegularlyTerminated,,,True,bench,Ciutat de València,València,5178,5065
+2242841,2012-09-30T16:00:00+00:00,True,ES1,6,CA Osasuna,331,Levante UD,3368,4-0,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,2662,5178
+2242846,2012-10-07T10:00:00+00:00,True,ES1,7,Levante UD,3368,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,7827
+2242865,2012-10-21T10:00:00+00:00,True,ES1,8,Getafe CF,3709,Levante UD,3368,0-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6444,5178
+2242907,2012-10-28T15:00:00+00:00,True,ES1,9,Levante UD,3368,Granada CF,16795,3-1,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,6526
+2269538,2012-11-01T17:00:00+00:00,True,CDR,4,UD Melilla,16492,Levante UD,3368,1-0,none,none,RegularlyTerminated,,,True,bench,Álvarez Claro,Melilla,27210,5178
+2242879,2012-11-04T20:30:00+00:00,True,ES1,10,Sevilla FC,368,Levante UD,3368,0-0,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,9897,5178
+2242915,2012-11-11T20:30:00+00:00,True,ES1,11,Levante UD,3368,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,781
+2243008,2012-11-18T11:00:00+00:00,True,ES1,12,Deportivo A Coruña,897,Levante UD,3368,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,5178
+2242996,2012-11-25T20:00:00+00:00,True,ES1,13,Levante UD,3368,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,5685
+2243022,2012-12-02T18:00:00+00:00,True,ES1,14,Celta de Vigo,940,Levante UD,3368,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,7282,5178
+2243054,2012-12-09T11:00:00+00:00,True,ES1,15,Levante UD,3368,RCD Mallorca,237,4-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,1550
+2282715,2012-12-13T19:00:00+00:00,True,CDR,6,Levante UD,3368,Real Zaragoza,142,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""2282724"", ""home"": 2, ""away"": 0, ""homeClubId"": ""142"", ""awayClubId"": ""3368"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Ciutat de València,València,5178,5113
+2243044,2012-12-16T11:00:00+00:00,True,ES1,16,Real Zaragoza,142,Levante UD,3368,0-1,none,none,RegularlyTerminated,,,True,start,La Romareda,Zaragoza,5113,5178
+2243040,2012-12-20T19:00:00+00:00,True,ES1,17,Rayo Vallecano,367,Levante UD,3368,3-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,5178
+2282724,2013-01-09T20:30:00+00:00,True,CDR,7,Real Zaragoza,142,Levante UD,3368,2-0,none,none,RegularlyTerminated,"{""gameId"": ""2282715"", ""home"": 0, ""away"": 1, ""homeClubId"": ""3368"", ""awayClubId"": ""142"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,La Romareda,Zaragoza,5113,5178
+2243078,2013-01-13T11:00:00+00:00,True,ES1,19,Real Betis Balompié,150,Levante UD,3368,2-0,none,none,RegularlyTerminated,,,True,bench,La Cartuja,Sevilla,6722,5178
+2243080,2013-01-20T18:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Levante UD,3368,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5178
+2243087,2013-01-26T17:00:00+00:00,True,ES1,21,Levante UD,3368,Real Valladolid CF,366,2-1,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,3778
+2243107,2013-02-02T19:00:00+00:00,True,ES1,22,RCD Espanyol Barcelona,714,Levante UD,3368,3-2,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,1548,5178
+2243109,2013-02-09T19:00:00+00:00,True,ES1,23,Levante UD,3368,Málaga CF,1084,1-2,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,1558
+2284471,2013-02-14T18:00:00+00:00,True,EL,9,Levante UD,3368,Olympiacos Piraeus,683,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""2284472"", ""home"": 0, ""away"": 1, ""homeClubId"": ""683"", ""awayClubId"": ""3368"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Ciutat de València,València,5178,9897
+2243119,2013-02-17T11:00:00+00:00,True,ES1,24,Real Sociedad,681,Levante UD,3368,1-1,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,5065,5178
+2284472,2013-02-21T20:05:00+00:00,True,EL,10,Olympiacos Piraeus,683,Levante UD,3368,0-1,none,none,RegularlyTerminated,"{""gameId"": ""2284471"", ""home"": 3, ""away"": 0, ""homeClubId"": ""3368"", ""awayClubId"": ""683"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stadio Georgios Karaiskakis,Piraeus,9897,5178
+2243133,2013-02-25T20:00:00+00:00,True,ES1,25,Levante UD,3368,CA Osasuna,331,0-2,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,2662
+2243150,2013-03-02T21:00:00+00:00,True,ES1,26,Valencia CF,1049,Levante UD,3368,2-2,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,1559,5178
+2293167,2013-03-07T20:05:00+00:00,True,EL,11,Levante UD,3368,Rubin Kazan,2698,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""2293175"", ""home"": 2, ""away"": 0, ""homeClubId"": ""2698"", ""awayClubId"": ""3368"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Ciutat de València,València,5178,2754
+2286421,2013-03-17T00:00:00+00:00,True,MLS1,3,Seattle Sounders FC,9636,Portland Timbers,4291,1-1,none,none,RegularlyTerminated,,,True,bench,Lumen Field,"Seattle, Washington",3238,23208
+2286439,2013-03-31T01:00:00+00:00,True,MLS1,5,Real Salt Lake City,6643,Seattle Sounders FC,9636,2-1,none,none,RegularlyTerminated,,,True,start,America First Field,"Sandy, Utah",6357,3238
+2310086,2013-04-20T22:00:00+00:00,True,MLS1,8,Colorado Rapids,1247,Seattle Sounders FC,9636,0-1,none,none,RegularlyTerminated,,,True,start,DICK'S Sporting Goods Park,"Commerce City, Colorado",22583,3238
+2315416,2013-05-11T20:00:00+00:00,True,MLS1,12,Seattle Sounders FC,9636,San Jose Earthquakes,218,4-0,none,none,RegularlyTerminated,,,True,bench,Lumen Field,"Seattle, Washington",3238,3248
+2315428,2013-05-19T02:30:00+00:00,True,MLS1,13,Seattle Sounders FC,9636,FC Dallas,8816,4-2,none,none,RegularlyTerminated,,,True,bench,Lumen Field,"Seattle, Washington",3238,7929
+2315441,2013-05-27T03:00:00+00:00,True,MLS1,14,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,4-0,none,none,RegularlyTerminated,,,True,start,Dignity Health Sports Park,"Carson, California",2544,3238
+2317446,2013-05-30T00:30:00+00:00,True,MLSP,4,Tampa Bay Rowdies,23565,Seattle Sounders FC,9636,1-0,none,none,RegularlyTerminated,,,True,bench,George M. Steinbrenner Field,Tampa,17691,3238
+2318707,2013-06-02T02:30:00+00:00,True,MLS1,15,CD Chivas USA (2004 - 2014),6642,Seattle Sounders FC,9636,0-2,none,none,RegularlyTerminated,,,True,start,StubHub Center,"Carson, Kalifornien",5103,3238
+2318965,2013-06-09T02:30:00+00:00,True,MLS1,16,Seattle Sounders FC,9636,Vancouver Whitecaps FC,6321,3-2,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,13551
+2320223,2013-06-23T01:30:00+00:00,True,MLS1,18,Real Salt Lake City,6643,Seattle Sounders FC,9636,2-0,none,none,RegularlyTerminated,,,True,start,America First Field,"Sandy, Utah",6357,3238
+2323337,2013-07-04T02:00:00+00:00,True,MLS1,20,Seattle Sounders FC,9636,D.C. United,2440,2-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,15012
+2323344,2013-07-07T03:00:00+00:00,True,MLS1,21,Vancouver Whitecaps FC,6321,Seattle Sounders FC,9636,2-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,3238
+2328022,2013-07-20T20:00:00+00:00,True,MLS1,23,Seattle Sounders FC,9636,Colorado Rapids,1247,1-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,22583
+2328038,2013-07-29T03:00:00+00:00,True,MLS1,24,Seattle Sounders FC,9636,CD Chivas USA (2004 - 2014),6642,2-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,12066
+2349624,2013-08-04T02:30:00+00:00,True,MLS1,25,Seattle Sounders FC,9636,FC Dallas,8816,3-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,7929
+2349627,2013-08-10T23:00:00+00:00,True,MLS1,26,Toronto FC,11141,Seattle Sounders FC,9636,1-2,none,none,RegularlyTerminated,,,True,start,BMO Field,Toronto ,27394,3238
+2366339,2013-09-08T02:00:00+00:00,True,MLS1,30,Seattle Sounders FC,9636,Chicago Fire FC,432,2-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,19465
+2367613,2013-09-14T02:00:00+00:00,True,MLS1,31,Seattle Sounders FC,9636,Real Salt Lake City,6643,2-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,6357
+2368298,2013-09-22T02:30:00+00:00,True,MLS1,32,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,1-1,none,none,RegularlyTerminated,,,True,start,Dignity Health Sports Park,"Carson, California",2544,3238
+2368307,2013-09-30T01:00:00+00:00,True,MLS1,33,Seattle Sounders FC,9636,Red Bull New York,623,1-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,18695
+2368319,2013-10-10T02:00:00+00:00,True,MLS1,35,Seattle Sounders FC,9636,Vancouver Whitecaps FC,6321,1-4,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,13551
+2378386,2013-11-08T04:00:00+00:00,True,POUS,3,Portland Timbers,4291,Seattle Sounders FC,9636,3-2,none,none,RegularlyTerminated,"{""gameId"": ""2378383"", ""home"": 1, ""away"": 2, ""homeClubId"": ""9636"", ""awayClubId"": ""4291"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Providence Park,Portland,23208,3238
+2389064,2014-03-08T21:00:00+00:00,True,MLS1,1,Seattle Sounders FC,9636,Sporting Kansas City,4284,1-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,6341
+2389076,2014-03-15T20:30:00+00:00,True,MLS1,2,Seattle Sounders FC,9636,Toronto FC,11141,1-2,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,27394
+2446322,2014-03-23T20:00:00+00:00,True,MLS1,3,CF Montréal,4078,Seattle Sounders FC,9636,0-2,none,none,RegularlyTerminated,,,True,start,Stade Saputo,"Montréal, Québec",19465,3238
+2446336,2014-03-30T02:00:00+00:00,True,MLS1,4,Seattle Sounders FC,9636,Columbus Crew,813,1-2,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,22272
+2451214,2014-04-05T19:00:00+00:00,True,MLS1,5,Portland Timbers,4291,Seattle Sounders FC,9636,4-4,none,none,RegularlyTerminated,,,True,start,Providence Park,Portland,23208,3238
+2452024,2014-04-13T00:30:00+00:00,True,MLS1,6,FC Dallas,8816,Seattle Sounders FC,9636,2-3,none,none,RegularlyTerminated,,,True,start,Toyota Stadium,"Frisco, Texas",22583,3238
+2452037,2014-04-20T02:30:00+00:00,True,MLS1,7,CD Chivas USA (2004 - 2014),6642,Seattle Sounders FC,9636,1-2,none,none,RegularlyTerminated,,,True,start,StubHub Center,"Carson, Kalifornien",19355,3238
+2452039,2014-04-26T20:00:00+00:00,True,MLS1,8,Seattle Sounders FC,9636,Colorado Rapids,1247,4-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,32926
+2455544,2014-05-04T02:00:00+00:00,True,MLS1,9,Seattle Sounders FC,9636,Philadelphia Union,25467,2-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,24421
+2456708,2014-05-08T02:00:00+00:00,True,MLS1,10,Seattle Sounders FC,9636,FC Dallas,8816,2-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,22583
+2456717,2014-05-11T22:00:00+00:00,True,MLS1,10,New England Revolution,626,Seattle Sounders FC,9636,5-0,none,none,RegularlyTerminated,,,True,start,Gillette Stadium,"Foxborough, Massachusetts",21776,3238
+2457364,2014-05-18T02:00:00+00:00,True,MLS1,11,Seattle Sounders FC,9636,San Jose Earthquakes,218,1-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,29189
+2457545,2014-05-24T23:00:00+00:00,True,MLS1,12,Vancouver Whitecaps FC,6321,Seattle Sounders FC,9636,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",22753,3238
+2457554,2014-05-31T21:00:00+00:00,True,MLS1,13,Seattle Sounders FC,9636,Real Salt Lake City,6643,4-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,17476
+2458392,2014-06-08T01:30:00+00:00,True,MLS1,14,Chicago Fire FC,432,Seattle Sounders FC,9636,2-3,none,none,RegularlyTerminated,,,True,start,SeatGeek Stadium,"Bridgeview, Illinois",3248,3238
+2480277,2014-07-14T02:00:00+00:00,True,MLS1,17,Seattle Sounders FC,9636,Portland Timbers,4291,2-0,none,none,RegularlyTerminated,,,True,bench,Lumen Field,"Seattle, Washington",3238,23208
+2480298,2014-07-29T02:00:00+00:00,True,MLS1,19,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,0-3,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,2544
+2480309,2014-08-03T02:30:00+00:00,True,MLS1,20,San Jose Earthquakes,218,Seattle Sounders FC,9636,1-0,none,none,RegularlyTerminated,,,True,start,Levi's Stadium,"Santa Clara, CA",29189,3238
+2480320,2014-08-11T02:30:00+00:00,True,MLS1,21,Seattle Sounders FC,9636,Houston Dynamo FC,9168,2-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,3237
+2484866,2014-08-14T02:30:00+00:00,True,MLSP,7,Seattle Sounders FC,9636,Chicago Fire FC,432,6-0,none,none,RegularlyTerminated,,,True,bench,Starfire Sports Stadium,"Tukwila, WA",3238,3248
+2486916,2014-08-21T02:00:00+00:00,True,MLS1,23,Seattle Sounders FC,9636,San Jose Earthquakes,218,1-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,29189
+2486924,2014-08-24T21:00:00+00:00,True,MLS1,23,Portland Timbers,4291,Seattle Sounders FC,9636,2-4,none,none,RegularlyTerminated,,,True,start,Providence Park,Portland,23208,3238
+2490367,2014-08-30T20:00:00+00:00,True,MLS1,24,Seattle Sounders FC,9636,Colorado Rapids,1247,1-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,32926
+2495893,2014-09-04T02:30:00+00:00,True,MLS1,25,CD Chivas USA (2004 - 2014),6642,Seattle Sounders FC,9636,2-4,none,none,RegularlyTerminated,,,True,start,StubHub Center,"Carson, Kalifornien",19355,3238
+2496140,2014-09-13T02:30:00+00:00,True,MLS1,26,Seattle Sounders FC,9636,Real Salt Lake City,6643,3-2,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,17476
+2498957,2014-09-16T23:30:00+00:00,True,MLSP,8,Philadelphia Union,25467,Seattle Sounders FC,9636,1-3,n.V.,after_extra_time,RegularlyTerminated,,,True,bench,Subaru Park,"Chester, Pennsylvania",26925,3238
+2498734,2014-09-20T23:30:00+00:00,True,MLS1,27,Red Bull New York,623,Seattle Sounders FC,9636,4-1,none,none,RegularlyTerminated,,,True,bench,Sports Illustrated Stadium,"Harrison, New Jersey",18695,3238
+2500524,2014-09-25T01:00:00+00:00,True,MLS1,28,FC Dallas,8816,Seattle Sounders FC,9636,3-1,none,none,RegularlyTerminated,,,True,start,Toyota Stadium,"Frisco, Texas",22583,3238
+2500528,2014-09-27T20:00:00+00:00,True,MLS1,28,Seattle Sounders FC,9636,CD Chivas USA (2004 - 2014),6642,4-2,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,19355
+2502406,2014-10-05T19:00:00+00:00,True,MLS1,29,Colorado Rapids,1247,Seattle Sounders FC,9636,1-4,none,none,RegularlyTerminated,,,True,start,DICK'S Sporting Goods Park,"Commerce City, Colorado",32926,3238
+2503853,2014-10-11T02:00:00+00:00,True,MLS1,30,Seattle Sounders FC,9636,Vancouver Whitecaps FC,6321,0-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,22753
+2503869,2014-10-20T00:30:00+00:00,True,MLS1,31,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,2-2,none,none,RegularlyTerminated,,,True,start,Dignity Health Sports Park,"Carson, California",2544,3238
+2506947,2014-10-25T18:30:00+00:00,True,MLS1,32,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,2-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,2544
+2510776,2014-11-02T23:00:00+00:00,True,POUS,2,FC Dallas,8816,Seattle Sounders FC,9636,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2510780"", ""home"": 0, ""away"": 0, ""homeClubId"": ""9636"", ""awayClubId"": ""8816"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Toyota Stadium,"Frisco, Texas",22583,3238
+2510780,2014-11-11T03:30:00+00:00,True,POUS,3,Seattle Sounders FC,9636,FC Dallas,8816,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2510776"", ""home"": 1, ""away"": 1, ""homeClubId"": ""8816"", ""awayClubId"": ""9636"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Lumen Field,"Seattle, Washington",3238,22583
+2511577,2014-11-23T22:00:00+00:00,True,POUS,4,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2511579"", ""home"": 2, ""away"": 1, ""homeClubId"": ""9636"", ""awayClubId"": ""1061"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Dignity Health Sports Park,"Carson, California",2544,3238
+2511579,2014-12-01T02:20:00+00:00,True,POUS,5,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2511577"", ""home"": 1, ""away"": 0, ""homeClubId"": ""1061"", ""awayClubId"": ""9636"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Lumen Field,"Seattle, Washington",3238,2544
+2538613,2015-03-09T01:30:00+00:00,True,MLS1,1,Seattle Sounders FC,9636,New England Revolution,626,3-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,21776
+2546759,2015-03-15T02:00:00+00:00,True,MLS1,2,Seattle Sounders FC,9636,San Jose Earthquakes,218,2-3,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,3237
+2549296,2015-04-05T02:00:00+00:00,True,MLS1,5,Seattle Sounders FC,9636,Houston Dynamo FC,9168,1-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,4121
+2551666,2015-04-12T23:00:00+00:00,True,MLS1,6,Los Angeles Galaxy,1061,Seattle Sounders FC,9636,1-0,none,none,RegularlyTerminated,,,True,start,Dignity Health Sports Park,"Carson, California",2544,3238
+2551833,2015-04-19T01:00:00+00:00,True,MLS1,7,Colorado Rapids,1247,Seattle Sounders FC,9636,1-3,none,none,RegularlyTerminated,,,True,start,DICK'S Sporting Goods Park,"Commerce City, Colorado",32926,3238
+2553093,2015-04-27T01:30:00+00:00,True,MLS1,8,Seattle Sounders FC,9636,Portland Timbers,4291,1-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,23208
+2553121,2015-05-03T23:00:00+00:00,True,MLS1,9,New York City FC,40058,Seattle Sounders FC,9636,1-3,none,none,RegularlyTerminated,,,True,start,Yankee Stadium,"South Bronx, New York City, New York",6357,3238
+2553138,2015-05-09T23:30:00+00:00,True,MLS1,10,Columbus Crew,813,Seattle Sounders FC,9636,3-2,none,none,RegularlyTerminated,,,True,start,Historic Crew Stadium,"Columbus, Ohio",22272,3238
+2553192,2015-05-28T02:00:00+00:00,True,MLS1,13,Seattle Sounders FC,9636,Colorado Rapids,1247,1-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,32926
+2553295,2015-05-31T21:00:00+00:00,True,MLS1,13,Seattle Sounders FC,9636,Red Bull New York,623,2-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,17275
+2553310,2015-06-14T02:00:00+00:00,True,MLS1,15,Seattle Sounders FC,9636,FC Dallas,8816,3-0,none,none,RegularlyTerminated,,,True,bench,Lumen Field,"Seattle, Washington",3238,22583
+2573356,2015-06-17T02:30:00+00:00,True,MLSP,5,Seattle Sounders FC,9636,Portland Timbers,4291,1-3,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Starfire Sports Stadium,"Tukwila, Washington",3238,23208
+2558257,2015-08-16T21:00:00+00:00,True,MLS1,24,Seattle Sounders FC,9636,Orlando City SC,45604,4-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,3099
+2558268,2015-08-23T02:00:00+00:00,True,MLS1,25,Real Salt Lake City,6643,Seattle Sounders FC,9636,2-0,none,none,RegularlyTerminated,,,True,start,America First Field,"Sandy, Utah",17476,3238
+2558280,2015-08-30T20:30:00+00:00,True,MLS1,26,Seattle Sounders FC,9636,Portland Timbers,4291,2-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,23208
+2558284,2015-09-06T02:00:00+00:00,True,MLS1,27,Seattle Sounders FC,9636,Toronto FC,11141,2-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,17495
+2558295,2015-09-13T02:30:00+00:00,True,MLS1,28,San Jose Earthquakes,218,Seattle Sounders FC,9636,1-1,none,none,RegularlyTerminated,,,True,start,PayPal Park,"San Jose, California",3237,3238
+2558305,2015-09-19T23:00:00+00:00,True,MLS1,29,Vancouver Whitecaps FC,6321,Seattle Sounders FC,9636,0-3,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",22753,3238
+2558321,2015-09-27T21:00:00+00:00,True,MLS1,30,Sporting Kansas City,4284,Seattle Sounders FC,9636,1-1,none,none,RegularlyTerminated,,,True,start,Sporting Park,"Kansas City, Kansas",6341,3238
+2558332,2015-10-05T01:30:00+00:00,True,MLS1,31,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,1-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,2544
+2558344,2015-10-18T21:00:00+00:00,True,MLS1,33,Houston Dynamo FC,9168,Seattle Sounders FC,9636,1-1,none,none,RegularlyTerminated,,,True,start,Shell Energy Stadium,"Houston, Texas",4121,3238
+2558356,2015-10-25T23:00:00+00:00,True,MLS1,34,Seattle Sounders FC,9636,Real Salt Lake City,6643,3-1,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,17476
+2639185,2015-10-29T02:00:00+00:00,True,POUS,1,Seattle Sounders FC,9636,Los Angeles Galaxy,1061,3-2,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,2544
+2639191,2015-11-02T02:30:00+00:00,True,POUS,2,Seattle Sounders FC,9636,FC Dallas,8816,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2639194"", ""home"": 6, ""away"": 3, ""homeClubId"": ""8816"", ""awayClubId"": ""9636"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Lumen Field,"Seattle, Washington",3238,22583
+2639194,2015-11-08T00:30:00+00:00,True,POUS,3,FC Dallas,8816,Seattle Sounders FC,9636,6-3,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""2639191"", ""home"": 2, ""away"": 1, ""homeClubId"": ""9636"", ""awayClubId"": ""8816"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Toyota Stadium,"Frisco, Texas",22583,3238
+2658184,2016-03-05T11:35:00+00:00,True,CSL,1,Shanghai Shenhua,3183,Yanbian Funde,8539,1-1,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,20834
+2658195,2016-03-11T11:35:00+00:00,True,CSL,2,Shanghai Port,27190,Shanghai Shenhua,3183,1-1,none,none,RegularlyTerminated,,,True,bench,Shanghai Stadium,Shanghai,1100,623
+2658199,2016-04-03T11:35:00+00:00,True,CSL,3,Shanghai Shenhua,3183,Cangzhou Mighty Lions,35272,3-1,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,14733
+2658211,2016-04-10T11:35:00+00:00,True,CSL,4,Shanghai Shenhua,3183,Shandong Taishan,3182,0-0,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,4734
+2658223,2016-04-24T11:35:00+00:00,True,CSL,6,Shanghai Shenhua,3183,Hebei FC (2010-2023),36630,2-0,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,24190
+2658229,2016-04-30T11:35:00+00:00,True,CSL,7,Guangzhou FC (1954 - 2024),10948,Shanghai Shenhua,3183,2-1,none,none,RegularlyTerminated,,,True,bench,Tianhe Stadium,"Guangzhou, Guangdong",1068,623
+2658240,2016-05-07T07:30:00+00:00,True,CSL,8,Liaoning FC (- 2019),1079,Shanghai Shenhua,3183,0-0,none,none,RegularlyTerminated,,,True,bench,Shenyang Olympic Sports Center Stadium,"Shenyang, Liaoning",22342,623
+2681330,2016-05-11T12:00:00+00:00,True,CHFA,6,Shanghai Shenhua,3183,Qingdao Hainiu,8536,5-0,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,28841
+2658288,2016-05-15T11:35:00+00:00,True,CSL,9,Shanghai Shenhua,3183,Guangzhou City (1995-2023),18916,5-1,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,5528
+2693771,2016-06-15T11:35:00+00:00,True,CSL,21,Hebei FC (2010-2023),36630,Shanghai Shenhua,3183,2-2,none,none,RegularlyTerminated,,,True,start,Hongta Sports Training Base Field 4,"Kunming, Yunnan",24190,623
+2692208,2016-06-19T11:35:00+00:00,True,CSL,13,Shanghai Shenhua,3183,Zhejiang FC,17276,4-0,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,11564
+2692224,2016-06-25T11:35:00+00:00,True,CSL,14,Beijing Guoan,3176,Shanghai Shenhua,3183,2-1,none,none,RegularlyTerminated,,,True,bench,Workers Stadium,Peking,24285,623
+2691300,2016-06-29T11:35:00+00:00,True,CHFA,7,Shanghai Shenhua,3183,Shandong Taishan,3182,1-0,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,149
+2692237,2016-07-03T11:35:00+00:00,True,CSL,15,Shanghai Shenhua,3183,Changchun Yatai,4768,3-0,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,7065
+2693732,2016-07-09T07:30:00+00:00,True,CSL,16,Yanbian Funde,8539,Shanghai Shenhua,3183,2-0,none,none,RegularlyTerminated,,,True,bench,Yanji People's Stadium,"Yanji, Jilin",20834,623
+2705220,2016-07-13T11:35:00+00:00,True,CHFA,8,Shanghai Shenhua,3183,Tianjin Tianhai (-2019),33714,4-0,none,none,RegularlyTerminated,,"{""gameId"": ""2705224"", ""home"": 0, ""away"": 1, ""homeClubId"": ""33714"", ""awayClubId"": ""3183"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Hongkou Football Stadium,Shanghai,623,22575
+2693743,2016-07-17T11:35:00+00:00,True,CSL,17,Shanghai Shenhua,3183,Shanghai Port,27190,2-1,none,none,RegularlyTerminated,,,True,bench,Hongkou Football Stadium,Shanghai,623,1100
+2693747,2016-07-21T11:35:00+00:00,True,CSL,18,Cangzhou Mighty Lions,35272,Shanghai Shenhua,3183,2-1,none,none,RegularlyTerminated,,,True,start,Yutong International Sports Center Stadium,Shijiazhuang,28851,623
+2693759,2016-07-24T11:35:00+00:00,True,CSL,19,Shandong Taishan,3182,Shanghai Shenhua,3183,0-1,none,none,RegularlyTerminated,,,True,start,Ji'nan Olympic Sports Center,"Jinan, Shandong",149,623
+2693767,2016-07-30T11:35:00+00:00,True,CSL,20,Shanghai Shenhua,3183,Jiangsu FC (1994 - 2021),22219,3-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,19256
+2693777,2016-08-13T11:35:00+00:00,True,CSL,22,Shanghai Shenhua,3183,Guangzhou FC (1954 - 2024),10948,2-1,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,1068
+2727466,2016-08-17T11:35:00+00:00,True,CHFA,10,Shanghai Shenhua,3183,Jiangsu FC (1994 - 2021),22219,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""2727468"", ""home"": 1, ""away"": 0, ""homeClubId"": ""22219"", ""awayClubId"": ""3183"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Hongkou Football Stadium,Shanghai,623,19256
+2693788,2016-08-20T11:35:00+00:00,True,CSL,23,Shanghai Shenhua,3183,Liaoning FC (- 2019),1079,2-1,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,22342
+2693796,2016-09-11T11:35:00+00:00,True,CSL,24,Guangzhou City (1995-2023),18916,Shanghai Shenhua,3183,1-1,none,none,RegularlyTerminated,,,True,start,Yuexiushan Stadium,"Guangzhou, Guangdong",5528,623
+2693806,2016-09-16T11:35:00+00:00,True,CSL,25,Shanghai Shenhua,3183,Chongqing Liangjiang Athletic,1326,2-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,10588
+2727468,2016-09-21T11:35:00+00:00,True,CHFA,11,Jiangsu FC (1994 - 2021),22219,Shanghai Shenhua,3183,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2727466"", ""home"": 2, ""away"": 3, ""homeClubId"": ""3183"", ""awayClubId"": ""22219"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Nanjing Olympic Sports Center Stadium,"Nanjing, Jiangsu",19256,623
+2693810,2016-09-25T11:35:00+00:00,True,CSL,26,Tianjin Jinmen Tiger,3187,Shanghai Shenhua,3183,1-3,none,none,RegularlyTerminated,,,True,start,Tianjin Olympic Center Stadium ,Tianjin,1037,623
+2693820,2016-10-16T11:35:00+00:00,True,CSL,27,Shanghai Shenhua,3183,Henan FC,9982,2-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,7568
+2693831,2016-10-23T11:35:00+00:00,True,CSL,28,Zhejiang FC,17276,Shanghai Shenhua,3183,0-0,none,none,RegularlyTerminated,,,True,start,Huanglong Sports Centre Stadium,"Hangzhou, Zhejiang",11564,623
+2693839,2016-10-26T11:35:00+00:00,True,CSL,29,Shanghai Shenhua,3183,Beijing Guoan,3176,0-0,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,623,24285
+2693844,2016-10-30T11:35:00+00:00,True,CSL,30,Changchun Yatai,4768,Shanghai Shenhua,3183,1-0,none,none,RegularlyTerminated,,,True,start,Development Area Stadium,"Changchun, Jilin",7065,623
+2819142,2017-02-08T11:45:00+00:00,True,ACLQ,3,Shanghai Shenhua,3183,Brisbane Roar,7831,0-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,4078,20143
+2835156,2017-04-15T07:00:00+00:00,True,CSL,5,Changchun Yatai,4768,Shanghai Shenhua,3183,2-3,none,none,RegularlyTerminated,,,True,start,Development Area Stadium,"Changchun, Jilin",7065,4078
+2835164,2017-04-22T11:35:00+00:00,True,CSL,6,Guizhou FC,36628,Shanghai Shenhua,3183,0-2,none,none,RegularlyTerminated,,,True,start,Guiyang Olympic Sports Center,"Guiyang, Guizhou",28394,4078
+2848826,2017-05-02T07:00:00+00:00,True,CHFA,6,Yunnan Flying Tigers,38864,Shanghai Shenhua,3183,0-3,none,none,RegularlyTerminated,,,True,start,Lijiang Sports Development Centre Stadium,"Lijiang, Yunnan",34740,4078
+2835185,2017-05-05T11:35:00+00:00,True,CSL,8,Guangzhou FC (1954 - 2024),10948,Shanghai Shenhua,3183,3-2,none,none,RegularlyTerminated,,,True,start,Tianhe Stadium,"Guangzhou, Guangdong",1068,4078
+2835189,2017-05-13T11:35:00+00:00,True,CSL,9,Henan FC,9982,Shanghai Shenhua,3183,0-0,none,none,RegularlyTerminated,,,True,start,Zhengzhou Hanghai Stadium,"Zhengzhou, Henan",7568,4078
+2835201,2017-05-20T07:30:00+00:00,True,CSL,10,Shanghai Shenhua,3183,Shanghai Port,27190,1-3,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,4078,1696
+2835213,2017-06-02T11:35:00+00:00,True,CSL,12,Tianjin Jinmen Tiger,3187,Shanghai Shenhua,3183,2-1,none,none,RegularlyTerminated,,,True,start,Tuanbo Stadium,Tianjin,14136,4078
+2835238,2017-06-30T11:35:00+00:00,True,CSL,15,Shanghai Shenhua,3183,Liaoning FC (- 2019),1079,8-1,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,4078,22342
+2867603,2017-07-19T12:00:00+00:00,True,CHFA,8,Shandong Taishan,3182,Shanghai Shenhua,3183,1-3,none,none,RegularlyTerminated,,"{""gameId"": ""2867607"", ""home"": 0, ""away"": 0, ""homeClubId"": ""3183"", ""awayClubId"": ""3182"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Ji'nan Olympic Sports Center,"Jinan, Shandong",149,4078
+2835264,2017-07-23T11:35:00+00:00,True,CSL,18,Shanghai Shenhua,3183,Beijing Guoan,3176,1-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,4078,3865
+2835273,2017-07-29T11:35:00+00:00,True,CSL,19,Shanghai Shenhua,3183,Hebei FC (2010-2023),36630,3-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,4078,1558
+2867607,2017-08-02T11:35:00+00:00,True,CHFA,9,Shanghai Shenhua,3183,Shandong Taishan,3182,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2867603"", ""home"": 1, ""away"": 3, ""homeClubId"": ""3182"", ""awayClubId"": ""3183"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Hongkou Football Stadium,Shanghai,4078,149
+2835284,2017-08-09T11:35:00+00:00,True,CSL,21,Shanghai Shenhua,3183,Guizhou FC,36628,0-3,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,4078,623
+2903767,2017-08-15T11:35:00+00:00,True,CHFA,10,Shanghai Shenhua,3183,Shanghai Shenxin (-2019),17238,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2903769"", ""home"": 0, ""away"": 1, ""homeClubId"": ""17238"", ""awayClubId"": ""3183"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Hongkou Football Stadium,Shanghai,4078,5178
+2835305,2017-08-19T11:35:00+00:00,True,CSL,23,Shanghai Shenhua,3183,Guangzhou FC (1954 - 2024),10948,0-3,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,4078,1068
+2903769,2017-09-29T11:35:00+00:00,True,CHFA,11,Shanghai Shenxin (-2019),17238,Shanghai Shenhua,3183,0-1,none,none,RegularlyTerminated,"{""gameId"": ""2903767"", ""home"": 1, ""away"": 0, ""homeClubId"": ""3183"", ""awayClubId"": ""17238"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Jinshan Stadium,Shanghai,5178,13216
+2835333,2017-10-15T11:35:00+00:00,True,CSL,27,Shanghai Shenhua,3183,Tianjin Jinmen Tiger,3187,1-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,13216,1464
+2835343,2017-10-22T11:35:00+00:00,True,CSL,28,Chongqing Liangjiang Athletic,1326,Shanghai Shenhua,3183,1-1,none,none,RegularlyTerminated,,,True,start,Chongqing Olympic Sports Center,Chongqing,10588,13216
+2931611,2017-11-19T11:35:00+00:00,True,CHFA,12,Shanghai Shenhua,3183,Shanghai Port,27190,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2931612"", ""home"": 3, ""away"": 2, ""homeClubId"": ""27190"", ""awayClubId"": ""3183"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Hongkou Football Stadium,Shanghai,13216,1696
+2931612,2017-11-26T12:00:00+00:00,True,CHFA,13,Shanghai Port,27190,Shanghai Shenhua,3183,3-2,none,none,RegularlyTerminated,"{""gameId"": ""2931611"", ""home"": 1, ""away"": 0, ""homeClubId"": ""3183"", ""awayClubId"": ""27190"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Shanghai Stadium,Shanghai,1696,13216
+2979572,2018-02-14T10:00:00+00:00,True,AFCL,1,Kashima Antlers,2241,Shanghai Shenhua,3183,1-1,none,none,RegularlyTerminated,,,True,start,MERCARI Stadium,"Kashima, Ibaraki",20401,13216
+2979573,2018-02-21T12:00:00+00:00,True,AFCL,2,Shanghai Shenhua,3183,Sydney FC,8054,2-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,13216,3342
+2988789,2018-02-25T23:00:00+00:00,True,CHSC,1,Shanghai Shenhua,3183,Guangzhou FC (1954 - 2024),10948,1-4,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,13216,22575
+2995322,2018-03-07T10:00:00+00:00,True,AFCL,3,Suwon Samsung Bluewings,3301,Shanghai Shenhua,3183,1-1,none,none,RegularlyTerminated,,,True,start,Suwon World Cup Stadium,"Suwon-si, Gyeonggi-do",20836,13216
+2995323,2018-03-13T12:00:00+00:00,True,AFCL,4,Shanghai Shenhua,3183,Suwon Samsung Bluewings,3301,0-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,13216,20836
+3003739,2018-03-31T11:35:00+00:00,True,CSL,4,Shanghai Shenhua,3183,Hebei FC (2010-2023),36630,4-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,13216,1558
+2979576,2018-04-03T12:00:00+00:00,True,AFCL,5,Shanghai Shenhua,3183,Kashima Antlers,2241,2-2,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,13216,20401
+3396448,2020-07-25T10:15:00+00:00,True,CSL,1,Guangzhou FC (1954 - 2024),10948,Shanghai Shenhua,3183,2-0,none,none,RegularlyTerminated,,,True,bench,Dalian Sports Centre Stadium,"Dalian, Liaoning",22575,8239
+3396456,2020-07-30T10:00:00+00:00,True,CSL,2,Shanghai Shenhua,3183,Shenzhen FC (1994-2024),1320,3-2,none,none,RegularlyTerminated,,,True,start,Dalian Sports Centre Stadium,"Dalian, Liaoning",8239,2047
+3396474,2020-08-10T10:00:00+00:00,True,CSL,4,Shanghai Shenhua,3183,Dalian Professional (2009-2024),33304,2-2,none,none,RegularlyTerminated,,,True,start,Jinzhou Stadium,Dalian,8239,1522
+3396502,2020-08-19T12:00:00+00:00,True,CSL,6,Shanghai Shenhua,3183,Guangzhou City (1995-2023),18916,2-3,none,none,RegularlyTerminated,,,True,bench,Dalian Sports Centre Stadium,"Dalian, Liaoning",8239,20014
+3396776,2020-09-22T11:35:00+00:00,True,CSL,12,Chongqing Liangjiang Athletic,1326,Wuhan Yangtze (2009 - 2023),6450,1-0,none,none,RegularlyTerminated,,,True,bench,Suzhou Olympic Sports Center Stadium,"Suzhou, Jiangsu",10588,1555
+3396784,2020-09-25T12:00:00+00:00,True,CSL,13,Wuhan Yangtze (2009 - 2023),6450,Hebei FC (2010-2023),36630,0-2,none,none,RegularlyTerminated,,,True,start,Suzhou Sports Centre Stadium,"Suzhou, Jiangsu",31001,24285
+3396792,2020-09-28T07:30:00+00:00,True,CSL,14,Tianjin Jinmen Tiger,3187,Wuhan Yangtze (2009 - 2023),6450,0-0,none,none,RegularlyTerminated,,,True,bench,Tianjin Olympic Center Stadium ,Tianjin,10434,31001
+3460257,2020-10-23T07:30:00+00:00,True,CSLR,2,Wuhan Yangtze (2009 - 2023),6450,Henan FC,9982,1-1,none,none,RegularlyTerminated,,,True,bench,Dalian Sports Centre Stadium,"Dalian, Liaoning",31001,16348
+3476991,2020-11-02T07:30:00+00:00,True,CSLR,4,Qingdao FC,38987,Wuhan Yangtze (2009 - 2023),6450,7-5,n.E.,after_shootout,RegularlyTerminated,,,True,bench,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",13216,31001
+3484221,2020-11-07T07:30:00+00:00,True,CSLR,5,Wuhan Yangtze (2009 - 2023),6450,Cangzhou Mighty Lions,35272,0-0,none,none,RegularlyTerminated,,,True,bench,Jinzhou Stadium,Dalian,31001,10324
