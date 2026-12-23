@@ -525,7 +525,7 @@ table.hon td:first-child{word-break:keep-all}
 <div class="wrap">
   <header>
     <button type="button" class="reload" id="reloadBtn" title="페이지를 새로 불러옵니다" aria-label="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg><span>새로고침</span></button>
-    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.431</span></h1>
+    <h1>클럽 SOC <span style="font-size:.72em"><span class="nw">(축구력)</span> 계산기</span> <span style="font-size:.5em;color:var(--muted);letter-spacing:.04em">v1.432</span></h1>
     <p>국가대표 SOC 계산기와 같은 방식으로 클럽 경력의 누적 기여도를 셉니다. 골·도움마다 그 순간 팀의 기대 승점이 얼마나 올랐는지(S), 상대 팀의 수준을 추정 Elo로 환산한 상대 보정(O), 리그·컵·대륙 대회의 비중(C)을 곱해 값어치를 매기고 클럽 경력 전체를 더합니다.</p>
     <div class="formula">SOC = Σ 기본값 × S × O × C<br>기본값 = 골 1.0 (PK 골 <span id="fPk">0.8</span>) · 도움 <span id="fAst">0.6</span><br>S = [ 골 넣은 뒤 기대 승점 − 골 넣기 전 기대 승점 ] ÷ 평균적인 골 1개의 기대 승점 증가량 · 리그는 무승부 1점, 단판 토너먼트는 1.5점<br>두 경기 합산 토너먼트의 S = [ 골 뒤 진출 기대값 − 골 전 진출 기대값 ] ÷ 평균적인 골 1개의 기대 승점 증가량(단판과 같은 기준, 최대 2.83) · 진출 기대값 = 3 × 진출 확률 (원정 다득점·연장·승부차기 반영)<br>O = e^(계수 × (상대 추정 Elo − 기준 Elo)) · 추정 Elo = 리그 수준 + 그 시즌 최종 순위 (리그 표가 없는 상대는 당시 수준 추정)<br>C = (대회 중요도 ÷ 25)^강도 · 국내컵 &lt; 리그 = 유로파 &lt; 챔스 리그·조별 &lt; 챔스 토너먼트 · 준결승·결승은 가산</div>
   </header>
@@ -663,7 +663,7 @@ table.hon td:first-child{word-break:keep-all}
     <section id="duelSec">
       <h2>두 선수 비교</h2>
       <div class="duel" id="duelBox"></div>
-      <p class="hint">기록은 위에서 고른 기간·대회 필터와 계수를 따름 · 두 선수 중 더 좋은 값은 굵은 파란 글씨 · <b>유사도</b>는 골·도움 개수 대신 SOC 값만으로 잼 = 규모(누적 SOC·SOC-CAR·최고 3·5·10시즌 평균, 로그 척도) 50% + 구성(SOC/90·경기당 SOC·평균 상황 보정 S·평균 상대 Elo·전성기 집중도 = 최고 3시즌 ÷ 최고 10시즌) 50%. 각 항목 차이를 수록 선수 전체의 흩어짐(표준편차)으로 나눠 재고, 규모는 차이의 거리 그대로(작은 차이도 바로 감점), 구성은 차이의 제곱(작은 출렁임은 너그럽게)으로 점수를 매김. 포지션이 달라도 경기에 준 영향의 크기와 패턴이 비슷하면 유사도가 높게 나옴 · 비슷한 선수는 유사도 상위 5명 · 가운데 항목 이름 칸의 보라색은 그 항목만 따로 잰 유사도(같은 식, 95% 이상 진하게·90% 이상 옅게)</p>
+      <p class="hint">기록은 위에서 고른 기간·대회 필터와 계수를 따름 · 두 선수 중 더 좋은 값은 굵은 파란 글씨 · <b>유사도</b>는 골·도움 개수 대신 SOC 값만으로 잼 = 규모(누적 SOC·SOC-CAR·최고 3·5·10시즌 평균, 로그 척도) 50% + 구성(SOC/90·경기당 SOC·가치 배율·평균 상대 Elo·전성기 집중도 = 최고 3시즌 ÷ 최고 10시즌) 50%. 각 항목 차이를 수록 선수 전체의 흩어짐(표준편차)으로 나눠 재고, 규모는 차이의 거리 그대로(작은 차이도 바로 감점), 구성은 차이의 제곱(작은 출렁임은 너그럽게)으로 점수를 매김. 포지션이 달라도 경기에 준 영향의 크기와 패턴이 비슷하면 유사도가 높게 나옴 · 비슷한 선수는 유사도 상위 5명 · 가운데 항목 이름 칸의 보라색은 그 항목만 따로 잰 유사도(같은 식, 95% 이상 진하게·90% 이상 옅게)</p>
     </section>
     </div>
 
@@ -2426,15 +2426,15 @@ function renderCompare(){
 }
 /* 두 선수 비교(st.duel=[id,id]) · 유사도(SOC 값만) = 규모 50% + 구성 50% */
 function duelStats(){const S=renderDuel.S||(renderDuel.S=st.players.map(p=>pStats(p,st.coef)));return S}
-function duelFeat(s){const L=Math.log1p,P=x=>x?Math.max(0,x.v):0,p3=P(s.pk3),p10=P(s.pk10);return {m:[L(Math.max(0,s.soc)),L(s.car?Math.max(0,s.car.v):0),L(p3),L(P(s.pk5)),L(p10)],c:[s.p90||0,s.pm||0,s.avgS||1,s.avgO||1500,p10>0?p3/p10:1]}}
+function duelFeat(s){const L=Math.log1p,P=x=>x?Math.max(0,x.v):0,p3=P(s.pk3),p10=P(s.pk10);return {m:[L(Math.max(0,s.soc)),L(s.car?Math.max(0,s.car.v):0),L(p3),L(P(s.pk5)),L(p10)],c:[s.p90||0,s.pm||0,s.ratio||1,s.avgO||1500,p10>0?p3/p10:1]}}
 function duelNorm(S){if(duelNorm.S===S)return duelNorm.r;const F=S.map(duelFeat);const z=k=>{const d=F[0][k].length,mu=[],sd=[];for(let i=0;i<d;i++){const v=F.map(f=>f[k][i]);const m=v.reduce((a,b)=>a+b,0)/v.length;mu.push(m);sd.push(Math.sqrt(v.reduce((a,b)=>a+(b-m)*(b-m),0)/v.length)||1)}return {mu,sd}};const r={m:z("m"),c:z("c"),F:new Map(S.map((s,i)=>[s.p.id,F[i]]))};duelNorm.S=S;duelNorm.r=r;return r}
 function duelSim(S,a,b){const N=duelNorm(S),fa=N.F.get(a.p.id),fb=N.F.get(b.p.id);const part=k=>{let t=0;const sd=N[k].sd;for(let i=0;i<sd.length;i++){const d=(fa[k][i]-fb[k][i])/sd[i];t+=d*d}const x=t/sd.length;return k==="m"?Math.exp(-Math.sqrt(x)/1.488):Math.exp(-x/1.3)};const m=part("m"),c=part("c");return {v:0.5*m+0.5*c,m,c}}
 function duelIds(){let d=(st.duel||[]).filter(id=>id&&st.players.some(p=>p.id===id));d=[...new Set(d)];return [d[0]||null,d[1]||null]}
 function renderDuel(){const box=$("duelBox");if(!box)return;const S=duelStats(),ids=duelIds(),by=new Map(S.map(s=>[s.p.id,s]));const A=ids[0]&&by.get(ids[0]),B=ids[1]&&by.get(ids[1]);
   const E=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const nf=(v,d)=>v==null||!isFinite(v)?"–":d?v.toFixed(d):Math.round(v).toLocaleString("ko-KR");
-  const R=[["누적 SOC",s=>s.soc,2],["SOC-CAR",s=>s.car&&s.car.v,2,s=>s.car&&s.car.k10<10],["최고 3시즌 평균",s=>s.pk3&&s.pk3.v,2,s=>s.pk3&&s.pk3.k<3],["최고 5시즌 평균",s=>s.pk5&&s.pk5.v,2,s=>s.pk5&&s.pk5.k<5],["최고 10시즌 평균",s=>s.pk10&&s.pk10.v,2,s=>s.pk10&&s.pk10.k<10],["경기",s=>s.n,0],["출전 시간(분)",s=>s.min,0],["골",s=>s.g,0],["도움",s=>s.a,0],["경기당 공격포인트",s=>s.n?(s.g+s.a)/s.n:null,2],["SOC/90",s=>s.p90,2],["경기당 SOC",s=>s.pm,3],["SOC/공격포인트",s=>s.pap,2],["평균 상황 보정 S",s=>s.avgS,2],["평균 상대 Elo",s=>s.avgO,0]];
-  const cell=(r,s)=>{const v=r[1](s);return nf(v,r[2])+(r[3]&&r[3](s)?"*":"")};
+  const R=[["누적 SOC",s=>s.soc,2],["SOC-CAR",s=>s.car&&s.car.v,2,s=>s.car&&s.car.k10<10],["최고 3시즌 평균",s=>s.pk3&&s.pk3.v,2,s=>s.pk3&&s.pk3.k<3],["최고 5시즌 평균",s=>s.pk5&&s.pk5.v,2,s=>s.pk5&&s.pk5.k<5],["최고 10시즌 평균",s=>s.pk10&&s.pk10.v,2,s=>s.pk10&&s.pk10.k<10],["경기",s=>s.n,0],["출전 시간(분)",s=>s.min,0],["골",s=>s.g,0],["도움",s=>s.a,0],["경기당 공격포인트",s=>s.n?(s.g+s.a)/s.n:null,2],["SOC/90",s=>s.p90,2],["경기당 SOC",s=>s.pm,3],["SOC/공격포인트",s=>s.pap,2],["가치 배율",s=>s.ratio,2,null,"배"],["평균 상대 Elo",s=>s.avgO,0]];
+  const cell=(r,s)=>{const v=r[1](s);return nf(v,r[2])+(r[4]&&v!=null?r[4]:"")+(r[3]&&r[3](s)?"*":"")};
   const head=(s,i)=>{const pr=s.p.preset,fl=pr&&FLAG_OF[pr],ps=pr&&POS_OF[pr];const ys=s.M.length?s.M[0].date.slice(0,4)+"–"+(pr&&RETIRED.has(pr)?s.M[s.M.length-1].date.slice(0,4):""):"";return `<div class="duelHead"><button type="button" class="duelX" data-x="${i}" aria-label="${E(s.p.name)} 빼기" title="빼기">×</button><div class="nm">${fl?flagSVG(fl):""}<span><button type="button" class="plink" data-dgo="${E(s.p.id)}"${s.p.id===st.active?' aria-current="true"':""} title="${E(s.p.name)} 선택">${E(s.p.name)}</button></span></div><div class="meta">${ps?E(POSN[ps]||ps):""}${fl?" · "+E(FLAG_NAME[fl]||fl):""}${ys?" · "+ys:""}<br>${E(s.clubTop||"")}${s.clubMore?` 외 ${s.clubMore}팀`:""}</div></div>`};
   const add=i=>`<button type="button" class="duelAdd" data-add="${i}" aria-label="비교 선수 ${i+1} 선택" aria-haspopup="listbox">+</button><div class="duelCap">비교 선수 ${i+1} 선택</div>`;
   let h="";
