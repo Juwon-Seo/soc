@@ -1,0 +1,41 @@
+{
+ "preset": "paredes",
+ "name": "레안드로 파레데스",
+ "prefix": "LPD",
+ "clubs": [
+  {"key": "bocprd", "name": "보카 주니어스", "short": "보카", "years": "2010~2013", "until": "2014-01-29"},
+  {"key": "chvprd", "name": "키에보 (임대)", "short": "키에보", "years": "2014", "until": "2014-07-01"},
+  {"key": "romprd", "name": "AS 로마", "short": "로마", "years": "2014~2015", "until": "2015-07-01"},
+  {"key": "empprd", "name": "엠폴리 (임대)", "short": "엠폴리", "years": "2015~2016", "until": "2016-07-01"},
+  {"key": "romprd", "name": "AS 로마", "short": "로마", "years": "2016~2017", "until": "2017-07-01"},
+  {"key": "zenprd", "name": "제니트 상트페테르부르크", "short": "제니트", "years": "2017~2018", "until": "2019-01-29"},
+  {"key": "psgprd", "name": "파리 생제르맹", "short": "PSG", "years": "2019~2022", "until": "2022-08-31"},
+  {"key": "juvprd", "name": "유벤투스 (임대)", "short": "유벤투스", "years": "2022~2023", "until": "2023-07-10"},
+  {"key": "romprd", "name": "AS 로마", "short": "로마", "years": "2023~2025", "until": "2025-07-01"},
+  {"key": "bocprd", "name": "보카 주니어스", "short": "보카", "years": "2025~", "until": null}
+ ],
+ "season": {"calendar": ["bocprd"], "jul10": ["zenprd"], "jul1": []},
+ "pos": "DM",
+ "pos_sub": ["CM"],
+ "flag": "AR",
+ "retired": false,
+ "colors": {
+  "bocprd": ["#103F79", "#F3B229"],
+  "chvprd": ["#FFE500", "#0B2DB8"],
+  "romprd": ["#990A2C", "#FBB900"],
+  "empprd": ["#0055FF", "#FFFFFF"],
+  "zenprd": ["#0067B1", "#FFFFFF", "#6CACE4"],
+  "psgprd": ["#003665", "#D32A31", "#FFFFFF"],
+  "juvprd": ["#000000", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["2026 보카(연간 순위표)", "22/23 PSG", "21/22 PSG", "19/20 PSG", "18/19 PSG", "18/19 제니트"],
+   "DC": ["2026 보카", "20/21 PSG", "19/20 PSG", "11/12 보카"],
+   "LC": ["19/20 PSG"],
+   "SC": ["22/23 PSG", "20/21 PSG", "19/20 PSG"]
+  },
+  "o": [["코파 수다메리카나", "2026 보카"]],
+  "a": {"XI": ["2026 아르헨티나 1부 아페르투라 · 사무국", "2026 코파 수다메리카나 · CONMEBOL(대회 베스트 11)", "2025 아르헨티나 1부 클라우수라 · 사무국"]}
+ }
+}
