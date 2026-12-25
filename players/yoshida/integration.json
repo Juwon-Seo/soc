@@ -1,0 +1,27 @@
+{
+ "preset": "yoshida",
+ "name": "요시다 마야",
+ "prefix": "YSD",
+ "clubs": [
+  {"key": "nagys", "name": "나고야 그램퍼스", "short": "나고야", "years": "2007~2009", "until": "2010-07-01"},
+  {"key": "vvvys", "name": "VVV-펜로", "short": "펜로", "years": "2010~2012", "until": "2012-08-31"},
+  {"key": "souys", "name": "사우샘프턴", "short": "사우샘프턴", "years": "2012~2020", "until": "2020-02-01"},
+  {"key": "samys", "name": "삼프도리아", "short": "삼프도리아", "years": "2020~2022", "until": "2022-07-01"},
+  {"key": "s04ys", "name": "샬케 04", "short": "샬케", "years": "2022~2023", "until": "2023-08-01"},
+  {"key": "lagys", "name": "LA 갤럭시", "short": "LA 갤럭시", "years": "2023~2026", "until": null}
+ ],
+ "season": {"calendar": ["lagys"], "jul10": ["souys", "s04ys"], "jul1": []},
+ "pos": "CB",
+ "pos_sub": ["RB"],
+ "flag": "JP",
+ "retired": false,
+ "colors": {
+  "nagys": ["#D70C18", "#F39800", "#FFFFFF"],
+  "vvvys": ["#FFDD00", "#000000"],
+  "souys": ["#D71920", "#FFFFFF", "#000000"],
+  "samys": ["#2345C0", "#FFFFFF", "#E2001A"],
+  "s04ys": ["#004D9D", "#FFFFFF"],
+  "lagys": ["#FFFFFF", "#15284B", "#FFCE00"]
+ },
+ "hon": {"t": {}, "o": [["MLS컵 우승", "2024 LA 갤럭시"]], "a": {}}
+}
