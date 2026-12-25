@@ -1,0 +1,12 @@
+{
+ "preset": "ndidi", "name": "윌프레드 은디디", "prefix": "WND",
+ "clubs": [
+  {"key": "gnkwnd", "name": "헹크", "short": "헹크", "years": "2015~2016", "until": "2017-01-01"},
+  {"key": "leiwnd", "name": "레스터 시티", "short": "레스터", "years": "2017~2025", "until": "2025-08-01"},
+  {"key": "beswnd", "name": "베식타시", "short": "베식타시", "years": "2025~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["gnkwnd"], "jul1": []},
+ "pos": "DM", "pos_sub": ["CM", "CB"], "flag": "NG", "retired": false,
+ "colors": {"gnkwnd": ["#007AFF", "#FFFFFF"], "leiwnd": ["#003090", "#FFFFFF"], "beswnd": ["#000000", "#FFFFFF"]},
+ "hon": {"t": {"DC": ["2021 레스터"], "SC": ["21/22 레스터"]}, "o": [["챔피언십(2부) 우승", "23/24 레스터"]], "a": {}}
+}
