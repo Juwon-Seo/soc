@@ -36,9 +36,9 @@ _N = {
  "Associação Chapecoense de Futebol": ["Chapecoense"], "CR Flamengo": ["Flamengo"], "Fenerbahce": ["Fenerbahçe"],
 }
 OPP_NAME = {v: k for k, l in _N.items() for v in l}
-# 출전은 확인됐지만 교체 여부를 확인하지 못한 경기
-MIN_EST = {"2014-02-17", "2017-09-19"}
-MIN = {"2013-11-04": 51}
+# 출전은 확인됐지만 교체 여부를 확인하지 못한 경기(없음)
+MIN_EST = set()
+MIN = {"2013-11-04": 51, "2013-11-25": 82}   # 구단 경기 기록(후반 6분 퇴장, 후반 37분 교체)
 # 출처로 다시 확인한 추가시간 분·골 전 스코어
 EV_FIX = {("2018-12-12", "goal"): ("90+5", 2, 3), ("2019-03-31", "assist"): ("90+6", 2, 1)}
 # 원자료 표에 없던 도움: 날짜, 분, 우리, 상대, 득점자

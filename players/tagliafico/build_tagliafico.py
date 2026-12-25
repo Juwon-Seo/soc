@@ -41,7 +41,7 @@ for p, (e, m) in OTH.items():
     for r in m: M_BY_DATE[r[0]].append((p, r))
 NAMES = collections.Counter(r[1] for e, m in OTH.values() for r in m)
 
-CLUBS = [("banntg", "반피엘드", "2012-08-01"), ("murntg", "레알 무르시아", "2013-07-01"), ("banntg", "반피엘드", "2015-01-01"), ("indntg", "인디펜디엔테", "2018-01-01"),
+CLUBS = [("banntg", "반필드", "2012-08-01"), ("murntg", "레알 무르시아", "2013-07-01"), ("banntg", "반필드", "2015-01-01"), ("indntg", "인데펜디엔테", "2018-01-01"),
          ("ajxntg", "아약스", "2022-07-01"), ("lyontg", "올랭피크 리옹", None)]
 TEAM = {"banntg": "CA Banfield", "murntg": "Real Murcia", "indntg": "CA Independiente", "ajxntg": "Ajax Amsterdam", "lyontg": "Olympique Lyon"}
 def club_of(d): return next(k for k, _, u in CLUBS if u is None or d < u)

@@ -13,7 +13,7 @@
 - 승부차기 경기 실제 스코어: 2017-12-12 포르데노네 0-0, 2019-01-31 라치오 1-1, 2025-03-13 레인저스 2-0(합계 3-3). 골·도움 없음.
 
 ## 2. 골 36 · 자책골 5
-- PK는 **8골**(모두 질리나): 2014-05-10, 2014-08-23, 2014-09-20, 2014-10-22(31분), 2015-05-05, 2015-08-23, 2015-09-15, 2015-10-03. 8개 모두 협회 기록에 PK로 적혀 있고, 2015-08-23을 뺀 7개는 구단 보고도 PK로 적음(2015-08-23 구단 보고는 득점만).
+- PK는 **8골**(모두 질리나): 2014-05-10, 2014-08-23, 2014-09-20, 2014-10-22(31분), 2015-05-05, 2015-08-23, 2015-09-15, 2015-10-03. 8개 모두 협회 기록과 구단 보고가 PK로 적음(2015-08-23은 리그 공식 페이지 http://www.nikeliga.sk/zapas/200-msk-sen 도 'Milan Škriniar (pen) (42)').
 - 골 시각이 협회·구단 1분 다른 3골은 협회 기록.
 - 자책골 2015-05-20 슬로반, 2018-09-25 피오렌티나, 2019-10-29 브레시아, 2022-09-18 우디네세, 2026-12-05 바샥셰히르: 골 아님.
 
@@ -22,7 +22,9 @@
 - 2019-02-17 삼프도리아 78 나잉골란: 제외. Sky Sport Italia "코너 뒤 공이 박스 밖으로 나와 나잉골란이 슛, 슈크리니아르의 가벼운 굴절", 인테르 구단 문자 중계 "슈크리니아르의 벨로(비켜 줌) 뒤 골". 슛 앞에 슈크리니아르의 패스가 없음. 도움으로 적은 기사 없음.
 - 2023-01-18 밀란 77 라우타로: 포함. 인테르 구단 보고(it·en) "Skriniar launched it forward", Sportmediaset "Skriniar calcia lungo per Lautaro"(https://www.sportmediaset.mediaset.it/calcio/supercoppa-italiana/supercoppa-italiana-milan-inter-0-3-festa-nerazzurra-con-dimarco-dzeko-e-lautaro_60017332-202302k.shtml). Sky Sport Italia만 바스토니.
 - 2025-02-20 안데를레흐트 63(UEFA·Habertürk), 2026-10-20 슬라비아 4(UEFA·Türkiye Today): 포함.
-- 2014-03-01 트렌친 30 윌리앙: 포함(2014년 8월 이전 단일 출처 선례). 구단 보고 https://mskzilina.sk/match/2011 "Škriniar poslal dopredu dlhú loptu, Rundič sa nedohodol s Volešákom a William poľahky otvoril skóre". 수비수·골키퍼가 서로 미룬 것이고 공을 건드렸다는 말은 없음. 다른 기사는 찾지 못함.
+- 2014-03-01 트렌친 30 윌리앙: 포함(2014년 8월 이전 단일 출처 선례). 구단 보고 https://mskzilina.sk/match/2011 "Škriniar poslal dopredu dlhú loptu, Rundič sa nedohodol s Volešákom a William poľahky otvoril skóre". 수비수·골키퍼가 서로 미룬 것이고 공을 건드렸다는 말은 없음. 추가 조사: 리그 공식 페이지(http://www.nikeliga.sk/zapas/679-tre-msk)와 슬로바키아 축구협회 옛 사이트의 20라운드 기사(old.futbalsfz.sk, 사이트 인증서가 검증되지 않아 참고로만, 'poslal v 30. min do vedenia William de Oliveira')는 30분 윌리앙 득점만 적고 도움·상대 터치 언급 없음. 도움 출처는 여전히 구단 보고 1곳, 반대 기록은 없음.
+- 2015-10-28 보르치체 33분 골: 협회 기록 외에 슬로바키아어 위키백과 'Slovnaft Cup 2015/2016'(gól 33 Milan Škriniar, 단 협회 경기 페이지를 출처로 적어 독립 출처는 아님).
+- 2026-11-21 코자엘리스포르 61분 골: 튀르키예 협회 + beIN(https://beinsports.com.tr/haber/kocaelispor-fenerbahce-2, 'Dk. 61 Skriniar', 이르판 잔 카흐베지 프리킥이 수비에 맞고 흐른 공).
 - 질리나·즐라테 모라브체 리그·컵은 협회 기록에 도움 항목이 없어 도움 자료 불완전.
 
 ## 4. 상대 Elo
