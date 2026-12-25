@@ -23,16 +23,18 @@
 
 넣음(쟁점)
 - 2013-08-24 풀럼 13 지루: Sports Mole "Ramsey's long-range shot went straight to the Frenchman". 같은 팀 선수가 빗맞은 슛을 바로 이어받음.
-- 2015-03-14 웨스트햄 45+1 지루: 데이터셋 + Sporting Life + arsenal.com(램지가 몰고 들어간 공을 지루가 이어받음). 반대: Sports Mole은 외질 패스.
+- 2015-03-14 웨스트햄 45+1 지루: 데이터셋 + Sporting Life + arsenal.com(램지가 몰고 들어간 공을 지루가 이어받음). 추가 조사: StatMuse "45' O. Giroud scores a goal. A. Ramsey assists on the shot." https://www.statmuse.com/fc/match/3-14-2015-ars-vs-whu-8886 , Sports Illustrated "Giroud took the ball off Ramsey and smashed a left-footed shot" https://www.si.com/soccer/2015/03/14/epl-arsenal-olivier-giroud-defeat-west-ham . 반대: Sports Mole은 외질 패스(전반 보고 "picked out by Mesut Ozil"도 같은 매체). 웨스트햄 구단 보고는 서버 오류로 못 엶.
 - 2018-09-23 에버턴 59 오바메양: 프리미어리그 공식 "Ramsey's second assist", FourFourTwo "Ramsey flicked on an under-hit Mesut Ozil pass", Sports Mole. 반대: Sky는 외질 패스.
 - 2021-01-03 우디네세 31 호날두: Tuttosport "Ramsey ruba palla a De Paul e serve Ronaldo" https://www.tuttosport.com/live/partita/juve-udinese-2137508 + 데이터셋·Sporting Life·Sky Italia.
 - 2009-10-04 블랙번 89 벤트너: 기존 선수 자료의 도움 기록 + youaremyarsenal.com "Ramsey set up the final goal with a pass to Bendtner" https://youaremyarsenal.com/?p=310
 - 2016-04-21 웨스트브롬 6 산체스: 데이터셋 + The42 "gathered Ramsey's square pass" https://www.the42.ie/2728969 . 반대: arsenal.com은 외질 패스.
 - 2018-11-11 울브스 86 므키타리안: 데이터셋 + Sporting Life. FourFourTwo·The42·Sports Mole·울브스 구단은 짧은 코너킥이라고만 적음(준 선수 이름 없음).
 
-근거가 한 곳뿐(넣음)
-- 2008-04-12 블랙풀 58 휘팅엄: nigelblues 블로그 "feed PETER WHITTINGHAM charging down the right" http://nigelblues.blogspot.com/2008/04/championship-match-report-cardiff-city_12.html . BBC 보고는 검색 요약만(원문 못 엶). urban75·카디프 구단·신문 모음은 도움 언급 없음.
-- 2009-12-27 빌라 90+1 디아비: 기존 선수 자료의 도움 기록. arsenal.com·Irish Times("solo effort")·Sky·MLSsoccer("powerful run")는 램지 언급 없음.
+근거가 한 곳뿐(넣음, 2026-12-25 추가 조사 뒤 1개)
+- 2008-04-12 블랙풀 58 휘팅엄: nigelblues 블로그 "feed PETER WHITTINGHAM charging down the right" http://nigelblues.blogspot.com/2008/04/championship-match-report-cardiff-city_12.html . BBC 보고는 검색 요약만(원문 못 엶, robots.txt가 막음). urban75·카디프 구단·신문 모음은 도움 언급 없음. 추가 조사: 검색 4회, 새 단서 없음(foot-direct에 이 대진 페이지 없음, Wales Online은 robots.txt가 막음).
+
+추가 조사로 확인(넣음)
+- 2009-12-27 빌라 90+1 디아비: 기존 선수 자료의 도움 기록 + StatMuse 경기 기록 "90' A. Diaby scores a goal. A. Ramsey assists on the shot." https://www.statmuse.com/fc/match/12-27-2009-ars-vs-avl-6891 + foot-direct "90' A. Diaby (P.D A. Ramsey)" https://www.foot-direct.com/live/7042156524203038358-arsenal-vs-aston-villa . 장면을 램지의 패스로 적은 기사는 없음(astonvillacentral.com "a somewhat speculative effort hit from just outside the D", 준 선수 언급 없음). arsenal.com·Irish Times("solo effort")·Sky·MLSsoccer("powerful run")는 램지 언급 없음.
 
 넣지 않은 후보 11
 - 2009-10-28 리버풀 50 벤트너: 메리다의 도움(위키백과 본문만 램지).
