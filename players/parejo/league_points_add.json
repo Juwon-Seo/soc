@@ -1,0 +1,359 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: map은 기존 시즌에 팀 추가, new_seasons는 새 시즌, append_tables는 기존 시즌에 표 추가",
+ "map": {
+  "챔피언십 2008-09": {
+   "Doncaster Rovers": [
+    0,
+    13
+   ]
+  },
+  "잉글랜드 3부 2008-09": {
+   "Carlisle United": [
+    0,
+    19
+   ]
+  },
+  "스페인 3부 2012-13": {
+   "UE Llagostera": [
+    2,
+    9
+   ]
+  },
+  "세군다 2017-18": {
+   "Real Zaragoza": [
+    0,
+    2
+   ]
+  },
+  "키프로스 1부 2010-11": {
+   "APOEL Nicosia": [
+    0,
+    0
+   ]
+  },
+  "스페인 4부 2025-26": {
+   "Club Atlético Antoniano": [
+    1,
+    11
+   ]
+  }
+ },
+ "new_seasons": {
+  "키프로스 1부 2010-11": {
+   "src": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Cypriot_First_Division",
+   "tables": [
+    {
+     "name": "Final standings: Second round > Group A > Table + Second round > Group B > Table + Second round > Group C > Table + 나머지(정규 단계) (누적 기록)",
+     "rows": [
+      [
+       "APOEL",
+       32,
+       24,
+       2,
+       6,
+       63,
+       22
+      ],
+      [
+       "Omonia Nicosia",
+       32,
+       18,
+       9,
+       5,
+       45,
+       19
+      ],
+      [
+       "Anorthosis Famagusta",
+       32,
+       16,
+       7,
+       9,
+       51,
+       34
+      ],
+      [
+       "AEK Larnaca",
+       32,
+       12,
+       6,
+       14,
+       37,
+       42
+      ],
+      [
+       "Apollon Limassol",
+       32,
+       14,
+       7,
+       11,
+       55,
+       44
+      ],
+      [
+       "Enosis Neon Paralimni",
+       32,
+       12,
+       8,
+       12,
+       33,
+       34
+      ],
+      [
+       "AEL Limassol",
+       32,
+       10,
+       11,
+       11,
+       37,
+       45
+      ],
+      [
+       "Olympiakos Nicosia",
+       32,
+       10,
+       11,
+       11,
+       48,
+       53
+      ],
+      [
+       "Ethnikos Achna",
+       32,
+       10,
+       9,
+       13,
+       29,
+       37
+      ],
+      [
+       "Alki Larnaca",
+       32,
+       11,
+       6,
+       15,
+       40,
+       48
+      ],
+      [
+       "Ermis Aradippou",
+       32,
+       9,
+       11,
+       12,
+       38,
+       45
+      ],
+      [
+       "AEP Paphos",
+       32,
+       8,
+       11,
+       13,
+       44,
+       44
+      ],
+      [
+       "Doxa Katokopias",
+       26,
+       5,
+       5,
+       16,
+       25,
+       55
+      ],
+      [
+       "APOP Kinyras",
+       26,
+       4,
+       7,
+       15,
+       24,
+       47
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "APOEL Nicosia": [
+     0,
+     0
+    ]
+   },
+   "note": "스플릿: 정규 단계 뒤 그룹 표를 이어 최종 순위표로 만듦",
+   "check": "wiki",
+   "league": "Cyprus|1"
+  }
+ },
+ "append_tables": {
+  "스페인 4부 2025-26": [
+   {
+    "name": "Group 4 > League table",
+    "rows": [
+     [
+      "Extremadura",
+      34,
+      17,
+      12,
+      5,
+      54,
+      38
+     ],
+     [
+      "Minera",
+      34,
+      19,
+      6,
+      9,
+      50,
+      33
+     ],
+     [
+      "Águilas",
+      34,
+      18,
+      7,
+      9,
+      45,
+      25
+     ],
+     [
+      "Xerez",
+      34,
+      17,
+      8,
+      9,
+      32,
+      24
+     ],
+     [
+      "Jaén",
+      34,
+      16,
+      10,
+      8,
+      43,
+      33
+     ],
+     [
+      "Recreativo",
+      34,
+      16,
+      9,
+      9,
+      41,
+      25
+     ],
+     [
+      "UCAM Murcia",
+      34,
+      16,
+      7,
+      11,
+      49,
+      41
+     ],
+     [
+      "Linares",
+      34,
+      11,
+      14,
+      9,
+      42,
+      45
+     ],
+     [
+      "La Unión Atlético",
+      34,
+      13,
+      6,
+      15,
+      44,
+      43
+     ],
+     [
+      "Lorca Deportiva",
+      34,
+      12,
+      9,
+      13,
+      32,
+      36
+     ],
+     [
+      "Yeclano",
+      34,
+      12,
+      8,
+      14,
+      33,
+      33
+     ],
+     [
+      "Atlético Antoniano",
+      34,
+      12,
+      8,
+      14,
+      38,
+      40
+     ],
+     [
+      "Estepona",
+      34,
+      12,
+      8,
+      14,
+      40,
+      44
+     ],
+     [
+      "Puente Genil",
+      34,
+      10,
+      10,
+      14,
+      28,
+      37
+     ],
+     [
+      "Xerez Deportivo",
+      34,
+      8,
+      12,
+      14,
+      34,
+      43
+     ],
+     [
+      "Melilla",
+      34,
+      7,
+      13,
+      14,
+      36,
+      40
+     ],
+     [
+      "Almería B",
+      34,
+      4,
+      9,
+      21,
+      26,
+      53
+     ],
+     [
+      "Atlético Malagueño",
+      34,
+      5,
+      6,
+      23,
+      32,
+      66
+     ]
+    ]
+   }
+  ]
+ }
+}
