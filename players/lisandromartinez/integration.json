@@ -1,0 +1,93 @@
+{
+ "preset": "lisandromartinez",
+ "name": "리산드로 마르티네스",
+ "prefix": "LSM",
+ "clubs": [
+  {
+   "key": "newlsm",
+   "name": "뉴웰스 올드 보이스",
+   "short": "뉴웰스",
+   "years": "2017",
+   "until": "2017-08-01"
+  },
+  {
+   "key": "dyjlsm",
+   "name": "데펜사 이 후스티시아",
+   "short": "데펜사",
+   "years": "2017~2019",
+   "until": "2019-07-01"
+  },
+  {
+   "key": "ajxlsm",
+   "name": "아약스",
+   "short": "아약스",
+   "years": "2019~2022",
+   "until": "2022-07-15"
+  },
+  {
+   "key": "munlsm",
+   "name": "맨체스터 유나이티드",
+   "short": "맨유",
+   "years": "2022~",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [
+   "dyjlsm",
+   "ajxlsm"
+  ],
+  "jul1": []
+ },
+ "pos": "CB",
+ "pos_sub": [
+  "DM",
+  "LB"
+ ],
+ "flag": "AR",
+ "retired": false,
+ "colors": {
+  "newlsm": [
+   "#E2001A",
+   "#000000"
+  ],
+  "dyjlsm": [
+   "#FFD700",
+   "#008C45"
+  ],
+  "ajxlsm": [
+   "#FFFFFF",
+   "#D2122E"
+  ],
+  "munlsm": [
+   "#DA020E",
+   "#FFFFFF",
+   "#000000"
+  ]
+ },
+ "hon": {
+  "t": {
+   "LG": [
+    "21/22 아약스",
+    "20/21 아약스"
+   ],
+   "DC": [
+    "2024 맨유",
+    "20/21 아약스"
+   ],
+   "LC": [
+    "2023 맨유"
+   ],
+   "SC": [
+    "19/20 아약스"
+   ]
+  },
+  "o": [],
+  "a": {
+   "FOY": [
+    "21/22 아약스"
+   ]
+  }
+ }
+}
