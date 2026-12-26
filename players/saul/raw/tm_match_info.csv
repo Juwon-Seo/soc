@@ -1,0 +1,557 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_saul,stadium,city,home_coach,away_coach
+1187756,2012-03-08T18:00:00+00:00,True,EL,11,Atlético de Madrid,13,Beşiktaş JK,114,3-1,none,none,RegularlyTerminated,,"{""gameId"": ""1187764"", ""home"": 0, ""away"": 3, ""homeClubId"": ""114"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Vicente Calderón,Madrid,2868,1588
+2262382,2012-09-20T17:00:00+00:00,True,EL,3,Hapoel Tel Aviv,1017,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,bench,Bloomfield,Tel Aviv Jaffa,16009,2868
+2262419,2012-10-04T19:05:00+00:00,True,EL,4,Atlético de Madrid,13,FC Viktoria Plzen,941,1-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,4861
+2262443,2012-10-25T19:05:00+00:00,True,EL,5,Atlético de Madrid,13,Académica Coimbra,2990,2-1,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,14217
+2269537,2012-10-31T19:00:00+00:00,True,CDR,4,Real Jaén CF,666,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,bench,Caja Rural La Victoria,Jaén,23887,2868
+2262454,2012-11-08T18:00:00+00:00,True,EL,6,Académica Coimbra,2990,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Cidade de Coimbra,Coimbra,14217,2868
+2269552,2012-11-28T18:30:00+00:00,True,CDR,5,Atlético de Madrid,13,Real Jaén CF,666,1-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,23887
+2262502,2012-12-06T18:00:00+00:00,True,EL,8,FC Viktoria Plzen,941,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,bench,Doosan Aréna,Plzeň,4861,2868
+2284483,2013-02-14T20:05:00+00:00,True,EL,9,Atlético de Madrid,13,Rubin Kazan,2698,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""2289025"", ""home"": 0, ""away"": 1, ""homeClubId"": ""2698"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Vicente Calderón,Madrid,2868,2754
+2289025,2013-02-21T17:00:00+00:00,True,EL,10,Rubin Kazan,2698,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,"{""gameId"": ""2284483"", ""home"": 0, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""2698"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,,,2754,2868
+2242950,2013-04-21T19:00:00+00:00,True,ES1,32,Sevilla FC,368,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Ramón Sánchez-Pizjuán,Sevilla,5075,2868
+2242939,2013-05-04T20:00:00+00:00,True,ES1,34,Deportivo A Coruña,897,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,16535,2868
+2341002,2013-08-19T18:00:00+00:00,True,ES1,1,Rayo Vallecano,367,Elche CF,1531,3-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,2562
+2341073,2013-08-25T17:00:00+00:00,True,ES1,2,Atlético de Madrid,13,Rayo Vallecano,367,5-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5174
+2341066,2013-08-30T21:00:00+00:00,True,ES1,3,Rayo Vallecano,367,Levante UD,3368,1-2,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,1550
+2341102,2013-09-15T17:00:00+00:00,True,ES1,4,Málaga CF,1084,Rayo Vallecano,367,5-0,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,555,5174
+2341178,2013-09-21T18:00:00+00:00,True,ES1,5,Rayo Vallecano,367,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,5616
+2341190,2013-09-25T18:00:00+00:00,True,ES1,6,Sevilla FC,368,Rayo Vallecano,367,4-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5075,5174
+2341191,2013-09-28T14:00:00+00:00,True,ES1,7,Valencia CF,1049,Rayo Vallecano,367,1-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,3778,5174
+2341143,2013-10-05T16:00:00+00:00,True,ES1,8,Rayo Vallecano,367,Real Sociedad,681,1-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,29192
+2341155,2013-10-20T15:00:00+00:00,True,ES1,9,UD Almería,3302,Rayo Vallecano,367,0-1,none,none,RegularlyTerminated,,,True,start,UD Almería Stadium,Almería,28876,5174
+2341131,2013-10-30T21:00:00+00:00,True,ES1,11,CA Osasuna,331,Rayo Vallecano,367,3-1,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,10254,5174
+2341248,2013-11-02T19:00:00+00:00,True,ES1,12,Rayo Vallecano,367,Real Madrid,418,2-3,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,523
+2341239,2013-11-09T21:00:00+00:00,True,ES1,13,Celta de Vigo,940,Rayo Vallecano,367,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,6499,5174
+2341245,2013-11-24T16:00:00+00:00,True,ES1,14,Rayo Vallecano,367,RCD Espanyol Barcelona,714,1-4,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,1548
+2341212,2013-12-01T11:00:00+00:00,True,ES1,15,Real Betis Balompié,150,Rayo Vallecano,367,2-2,none,none,RegularlyTerminated,,,True,start,La Cartuja,Sevilla,6722,5174
+2382240,2013-12-06T21:00:00+00:00,True,CDR,4,Real Valladolid CF,366,Rayo Vallecano,367,0-0,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,5178,5174
+2382265,2013-12-19T18:30:00+00:00,True,CDR,5,Rayo Vallecano,367,Real Valladolid CF,366,3-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,5178
+2341223,2013-12-22T18:00:00+00:00,True,ES1,17,Athletic Bilbao,621,Rayo Vallecano,367,2-1,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,5174
+2341231,2014-01-06T21:00:00+00:00,True,ES1,18,Rayo Vallecano,367,Villarreal CF,1050,2-5,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,5095
+2341055,2014-01-12T11:00:00+00:00,True,ES1,19,Getafe CF,3709,Rayo Vallecano,367,0-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6444,5174
+2396428,2014-01-15T20:30:00+00:00,True,CDR,7,Levante UD,3368,Rayo Vallecano,367,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2388766"", ""home"": 0, ""away"": 0, ""homeClubId"": ""367"", ""awayClubId"": ""3368"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Ciutat de València,València,1550,5174
+2341047,2014-01-18T17:00:00+00:00,True,ES1,20,Elche CF,1531,Rayo Vallecano,367,2-0,none,none,RegularlyTerminated,,,True,start,Manuel Martínez Valero,Elche,2562,5174
+2341024,2014-01-26T18:00:00+00:00,True,ES1,21,Rayo Vallecano,367,Atlético de Madrid,13,2-4,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,2868
+2341031,2014-02-01T17:00:00+00:00,True,ES1,22,Levante UD,3368,Rayo Vallecano,367,0-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,1550,5174
+2341004,2014-02-08T17:00:00+00:00,True,ES1,23,Rayo Vallecano,367,Málaga CF,1084,4-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,555
+2341117,2014-02-15T19:00:00+00:00,True,ES1,24,FC Barcelona,131,Rayo Vallecano,367,6-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5616,5174
+2341109,2014-02-23T11:00:00+00:00,True,ES1,25,Rayo Vallecano,367,Sevilla FC,368,0-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,5075
+2341115,2014-03-02T20:00:00+00:00,True,ES1,26,Rayo Vallecano,367,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,10838
+2341083,2014-03-10T21:00:00+00:00,True,ES1,27,Real Sociedad,681,Rayo Vallecano,367,2-3,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,29192,5174
+2341312,2014-03-22T19:00:00+00:00,True,ES1,29,Real Valladolid CF,366,Rayo Vallecano,367,1-1,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,5178,5174
+2341285,2014-03-26T19:00:00+00:00,True,ES1,30,Rayo Vallecano,367,CA Osasuna,331,1-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,10254
+2341302,2014-03-29T21:00:00+00:00,True,ES1,31,Real Madrid,418,Rayo Vallecano,367,5-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,523,5174
+2341267,2014-04-05T20:00:00+00:00,True,ES1,32,Rayo Vallecano,367,Celta de Vigo,940,3-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,6499
+2341304,2014-04-13T19:00:00+00:00,True,ES1,33,RCD Espanyol Barcelona,714,Rayo Vallecano,367,2-2,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,1548,5174
+2341359,2014-04-20T15:00:00+00:00,True,ES1,34,Rayo Vallecano,367,Real Betis Balompié,150,3-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,2546
+2341361,2014-04-26T14:00:00+00:00,True,ES1,35,Granada CF,16795,Rayo Vallecano,367,0-3,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,1549,5174
+2341339,2014-05-02T19:00:00+00:00,True,ES1,36,Rayo Vallecano,367,Athletic Bilbao,621,0-3,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,1559
+2341372,2014-05-10T18:00:00+00:00,True,ES1,37,Villarreal CF,1050,Rayo Vallecano,367,4-0,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,5095,5174
+2481145,2014-08-19T21:00:00+00:00,True,SUC,1,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2481146"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,523,2868
+2481146,2014-08-22T20:30:00+00:00,True,SUC,2,Atlético de Madrid,13,Real Madrid,418,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2481145"", ""home"": 1, ""away"": 1, ""homeClubId"": ""418"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Vicente Calderón,Madrid,2868,523
+2475182,2014-08-25T20:00:00+00:00,True,ES1,1,Rayo Vallecano,367,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,bench,Estadio de Vallecas,Madrid,5174,2868
+2475195,2014-08-30T19:00:00+00:00,True,ES1,2,Atlético de Madrid,13,SD Eibar,1533,2-1,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,10781
+2490842,2014-09-16T18:45:00+00:00,True,CL,1,Olympiacos Piraeus,683,Atlético de Madrid,13,3-2,none,none,RegularlyTerminated,,,True,bench,Stadio Georgios Karaiskakis,Piraeus,9897,2868
+2475223,2014-09-24T18:00:00+00:00,True,ES1,5,UD Almería,3302,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,UD Almería Stadium,Almería,28876,2868
+2475233,2014-09-27T18:00:00+00:00,True,ES1,6,Atlético de Madrid,13,Sevilla FC,368,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5075
+2495303,2014-10-01T18:45:00+00:00,True,CL,2,Atlético de Madrid,13,Juventus FC,506,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,7671
+2495319,2014-10-22T18:45:00+00:00,True,CL,3,Atlético de Madrid,13,Malmö FF,496,5-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,592
+2475261,2014-10-26T20:00:00+00:00,True,ES1,9,Getafe CF,3709,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Coliseum,Getafe,16059,2868
+2475271,2014-11-01T17:00:00+00:00,True,ES1,10,Atlético de Madrid,13,Córdoba CF,993,4-2,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,3778
+2475290,2014-11-22T15:00:00+00:00,True,ES1,12,Atlético de Madrid,13,Málaga CF,1084,3-1,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,10254
+2475300,2014-11-30T11:00:00+00:00,True,ES1,13,Atlético de Madrid,13,Deportivo A Coruña,897,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,641
+2505178,2014-12-03T19:00:00+00:00,True,CDR,4,CE L'Hospitalet,9477,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Municipal de L’Hospitalet,L'Hospitalet de Llobregat,26409,2868
+2505203,2014-12-18T19:00:00+00:00,True,CDR,5,Atlético de Madrid,13,CE L'Hospitalet,9477,2-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,26409
+2475332,2014-12-21T20:00:00+00:00,True,ES1,16,Athletic Bilbao,621,Atlético de Madrid,13,1-4,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,2868
+2475342,2015-01-03T15:00:00+00:00,True,ES1,17,Atlético de Madrid,13,Levante UD,3368,3-1,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,1549
+2518524,2015-01-07T20:00:00+00:00,True,CDR,6,Atlético de Madrid,13,Real Madrid,418,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""2518532"", ""home"": 2, ""away"": 2, ""homeClubId"": ""418"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,523
+2528140,2015-01-28T20:00:00+00:00,True,CDR,9,Atlético de Madrid,13,FC Barcelona,131,2-3,none,none,RegularlyTerminated,"{""gameId"": ""2528139"", ""home"": 1, ""away"": 0, ""homeClubId"": ""131"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Vicente Calderón,Madrid,2868,6499
+2475385,2015-01-31T17:00:00+00:00,True,ES1,21,SD Eibar,1533,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,10781,2868
+2475394,2015-02-07T15:00:00+00:00,True,ES1,22,Atlético de Madrid,13,Real Madrid,418,4-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,523
+2475404,2015-02-15T20:00:00+00:00,True,ES1,23,Celta de Vigo,940,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,22079,2868
+2475413,2015-02-21T19:00:00+00:00,True,ES1,24,Atlético de Madrid,13,UD Almería,3302,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5178
+2517514,2015-02-25T19:45:00+00:00,True,CL,7,Bayer 04 Leverkusen,15,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2517522"", ""home"": 4, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""15"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,BayArena,Leverkusen,3865,2868
+2475461,2015-04-04T16:00:00+00:00,True,ES1,29,Córdoba CF,993,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Bahrain Victorious Nuevo Arcángel,Córdoba,33468,2868
+2475470,2015-04-07T18:00:00+00:00,True,ES1,30,Atlético de Madrid,13,Real Sociedad,681,2-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,450
+2475480,2015-04-11T16:00:00+00:00,True,ES1,31,Málaga CF,1084,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,bench,La Rosaleda,Málaga,10254,2868
+2475490,2015-04-18T16:00:00+00:00,True,ES1,32,Deportivo A Coruña,897,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,17324,2868
+2547384,2015-04-22T18:45:00+00:00,True,CL,10,Real Madrid,418,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2547350"", ""home"": 0, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,523,2868
+2475501,2015-04-25T16:00:00+00:00,True,ES1,33,Atlético de Madrid,13,Elche CF,1531,3-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,2562
+2475511,2015-04-29T20:00:00+00:00,True,ES1,34,Villarreal CF,1050,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,La Cerámica,Villarreal,5095,2868
+2475522,2015-05-02T16:00:00+00:00,True,ES1,35,Atlético de Madrid,13,Athletic Bilbao,621,0-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,1559
+2475532,2015-05-10T10:00:00+00:00,True,ES1,36,Levante UD,3368,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,bench,Ciutat de València,València,1549,2868
+2475543,2015-05-17T17:00:00+00:00,True,ES1,37,Atlético de Madrid,13,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,6499
+2475553,2015-05-23T16:30:00+00:00,True,ES1,38,Granada CF,16795,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,14387,2868
+2594483,2015-08-30T18:30:00+00:00,True,ES1,2,Sevilla FC,368,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,bench,Ramón Sánchez-Pizjuán,Sevilla,5075,2868
+2618539,2015-09-15T18:45:00+00:00,True,CL,1,Galatasaray,141,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Ali Sami Yen Spor Kompleksi RAMS Park,Şişli/İstanbul,8536,2868
+2594514,2015-09-22T18:00:00+00:00,True,ES1,5,Atlético de Madrid,13,Getafe CF,3709,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2562
+2594525,2015-09-26T18:30:00+00:00,True,ES1,6,Villarreal CF,1050,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,5095,2868
+2618569,2015-09-30T18:45:00+00:00,True,CL,2,Atlético de Madrid,13,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,5638
+2594546,2015-10-18T14:00:00+00:00,True,ES1,8,Real Sociedad,681,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,bench,Anoeta,Donostia - San Sebastián,450,2868
+2618590,2015-10-21T18:45:00+00:00,True,CL,3,Atlético de Madrid,13,FC Astana,22220,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2934
+2594567,2015-10-30T19:30:00+00:00,True,ES1,10,Deportivo A Coruña,897,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,17324,2868
+2618598,2015-11-03T15:00:00+00:00,True,CL,4,FC Astana,22220,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Astana Arena,Astana,2934,2868
+2594588,2015-11-22T19:30:00+00:00,True,ES1,12,Real Betis Balompié,150,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,6722,2868
+2618614,2015-11-25T19:45:00+00:00,True,CL,5,Atlético de Madrid,13,Galatasaray,141,2-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,20881
+2594598,2015-11-28T17:15:00+00:00,True,ES1,13,Atlético de Madrid,13,RCD Espanyol Barcelona,714,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,33241
+2633812,2015-12-01T19:00:00+00:00,True,CDR,4,CF Reus Deportiu (-2020),13225,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Estadi Municipal de Reus (Camp Nou Municipal),Reus,24432,2868
+2594609,2015-12-05T17:15:00+00:00,True,ES1,14,Granada CF,16795,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,14387,2868
+2618631,2015-12-08T19:45:00+00:00,True,CL,6,SL Benfica,294,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,5638,2868
+2594619,2015-12-13T17:15:00+00:00,True,ES1,15,Atlético de Madrid,13,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1559
+2633843,2015-12-17T19:00:00+00:00,True,CDR,5,Atlético de Madrid,13,CF Reus Deportiu (-2020),13225,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,24432
+2594630,2015-12-20T19:30:00+00:00,True,ES1,16,Málaga CF,1084,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,10254,2868
+2594640,2015-12-30T17:15:00+00:00,True,ES1,17,Rayo Vallecano,367,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,2868
+2594650,2016-01-02T19:30:00+00:00,True,ES1,18,Atlético de Madrid,13,Levante UD,3368,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,24307
+2647659,2016-01-06T21:05:00+00:00,True,CDR,6,Rayo Vallecano,367,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2647660"", ""home"": 3, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""367"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Estadio de Vallecas,Madrid,5174,2868
+2594659,2016-01-10T19:30:00+00:00,True,ES1,19,Celta de Vigo,940,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,22079,2868
+2594670,2016-01-17T17:15:00+00:00,True,ES1,20,UD Las Palmas,472,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Estadio de Gran Canaria,Las Palmas de Gran Canari,12440,2868
+2594673,2016-01-24T15:00:00+00:00,True,ES1,21,Atlético de Madrid,13,Sevilla FC,368,0-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5075
+2656746,2016-01-27T19:30:00+00:00,True,CDR,9,Atlético de Madrid,13,Celta de Vigo,940,2-3,none,none,RegularlyTerminated,"{""gameId"": ""2656742"", ""home"": 0, ""away"": 0, ""homeClubId"": ""940"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,22079
+2594683,2016-01-30T15:00:00+00:00,True,ES1,22,FC Barcelona,131,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,6499,2868
+2594694,2016-02-06T15:00:00+00:00,True,ES1,23,Atlético de Madrid,13,SD Eibar,1533,3-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2662
+2594704,2016-02-14T17:15:00+00:00,True,ES1,24,Getafe CF,3709,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,2562,2868
+2594715,2016-02-21T19:30:00+00:00,True,ES1,25,Atlético de Madrid,13,Villarreal CF,1050,0-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5095
+2645811,2016-02-24T19:45:00+00:00,True,CL,7,PSV Eindhoven,383,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""2645819"", ""home"": 8, ""away"": 7, ""homeClubId"": ""13"", ""awayClubId"": ""383"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Philips Stadion,Eindhoven,6405,2868
+2594725,2016-02-27T15:00:00+00:00,True,ES1,26,Real Madrid,418,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,21284,2868
+2594736,2016-03-01T20:00:00+00:00,True,ES1,27,Atlético de Madrid,13,Real Sociedad,681,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,818
+2594746,2016-03-06T19:30:00+00:00,True,ES1,28,Valencia CF,1049,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,24009,2868
+2594757,2016-03-12T19:30:00+00:00,True,ES1,29,Atlético de Madrid,13,Deportivo A Coruña,897,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,17324
+2645819,2016-03-15T19:45:00+00:00,True,CL,8,Atlético de Madrid,13,PSV Eindhoven,383,8-7,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""2645811"", ""home"": 0, ""away"": 0, ""homeClubId"": ""383"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,6405
+2594767,2016-03-19T15:00:00+00:00,True,ES1,30,Sporting Gijón,2448,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,El Molinón - Enrique Castro 'Quini',Gijón,6809,2868
+2594778,2016-04-02T14:00:00+00:00,True,ES1,31,Atlético de Madrid,13,Real Betis Balompié,150,5-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6387
+2675295,2016-04-05T18:45:00+00:00,True,CL,9,FC Barcelona,131,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2675299"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Spotify Camp Nou,Barcelona,6499,2868
+2594788,2016-04-09T16:15:00+00:00,True,ES1,32,RCD Espanyol Barcelona,714,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,bench,RCDE Stadium,Cornellà de Llobregat,31157,2868
+2675299,2016-04-13T18:45:00+00:00,True,CL,10,Atlético de Madrid,13,FC Barcelona,131,2-0,none,none,RegularlyTerminated,"{""gameId"": ""2675295"", ""home"": 2, ""away"": 1, ""homeClubId"": ""131"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,6499
+2594799,2016-04-17T16:15:00+00:00,True,ES1,33,Atlético de Madrid,13,Granada CF,16795,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1555
+2594809,2016-04-20T18:45:00+00:00,True,ES1,34,Athletic Bilbao,621,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,2868
+2594820,2016-04-23T16:15:00+00:00,True,ES1,35,Atlético de Madrid,13,Málaga CF,1084,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,10254
+2682240,2016-04-27T18:45:00+00:00,True,CL,11,Atlético de Madrid,13,FC Bayern Munich,27,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2682242"", ""home"": 2, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,5672
+2682242,2016-05-03T18:45:00+00:00,True,CL,12,FC Bayern Munich,27,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2682240"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Allianz Arena,München,5672,2868
+2594840,2016-05-08T15:00:00+00:00,True,ES1,37,Levante UD,3368,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,24307,2868
+2594849,2016-05-14T17:30:00+00:00,True,ES1,38,Atlético de Madrid,13,Celta de Vigo,940,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,22079
+2690027,2016-05-28T18:45:00+00:00,True,CL,13,Real Madrid,418,Atlético de Madrid,13,6-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,21284,2868
+2718709,2016-08-21T20:15:00+00:00,True,ES1,1,Atlético de Madrid,13,Deportivo Alavés,1108,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,7827
+2718727,2016-08-27T20:15:00+00:00,True,ES1,2,CD Leganés,1244,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Ontime Butarque,Leganés,7921,2868
+2718737,2016-09-10T11:00:00+00:00,True,ES1,3,Celta de Vigo,940,Atlético de Madrid,13,0-4,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,22079,2868
+2754184,2016-09-13T18:45:00+00:00,True,CL,1,PSV Eindhoven,383,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,2868
+2718747,2016-09-17T14:15:00+00:00,True,ES1,4,Atlético de Madrid,13,Sporting Gijón,2448,5-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6809
+2718756,2016-09-21T20:00:00+00:00,True,ES1,5,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,6499,2868
+2754912,2016-09-28T18:45:00+00:00,True,CL,2,Atlético de Madrid,13,FC Bayern Munich,27,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,523
+2718775,2016-10-02T10:00:00+00:00,True,ES1,7,Valencia CF,1049,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,6372,2868
+2754920,2016-10-19T18:45:00+00:00,True,CL,3,FC Rostov,1083,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Olimp - 2,Rostov,32335,2868
+2718804,2016-10-29T16:30:00+00:00,True,ES1,10,Atlético de Madrid,13,Málaga CF,1084,4-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2317
+2755698,2016-11-01T19:45:00+00:00,True,CL,4,Atlético de Madrid,13,FC Rostov,1083,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,32335
+2718813,2016-11-05T15:15:00+00:00,True,ES1,11,Real Sociedad,681,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,818,2868
+2718823,2016-11-19T19:45:00+00:00,True,ES1,12,Atlético de Madrid,13,Real Madrid,418,0-3,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,21284
+2755720,2016-11-23T19:45:00+00:00,True,CL,5,Atlético de Madrid,13,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,6405
+2718832,2016-11-27T15:15:00+00:00,True,ES1,13,CA Osasuna,331,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,bench,El Sadar,Pamplona,1550,2868
+2767514,2016-11-30T20:00:00+00:00,True,CDR,4,CD Guijuelo,11615,Atlético de Madrid,13,0-6,none,none,RegularlyTerminated,,"{""gameId"": ""2767524"", ""home"": 4, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""11615"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Luis Ramos,Guijuelo,30563,2868
+2718842,2016-12-03T19:45:00+00:00,True,ES1,14,Atlético de Madrid,13,RCD Espanyol Barcelona,714,0-0,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2868,1553
+2755733,2016-12-06T19:45:00+00:00,True,CL,6,FC Bayern Munich,27,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,523,2868
+2718851,2016-12-12T19:45:00+00:00,True,ES1,15,Villarreal CF,1050,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,,True,bench,La Cerámica,Villarreal,2562,2868
+2718861,2016-12-17T15:15:00+00:00,True,ES1,16,Atlético de Madrid,13,UD Las Palmas,472,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,12440
+2767524,2016-12-20T20:00:00+00:00,True,CDR,5,Atlético de Madrid,13,CD Guijuelo,11615,4-1,none,none,RegularlyTerminated,"{""gameId"": ""2767514"", ""home"": 0, ""away"": 6, ""homeClubId"": ""11615"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,30563
+2810016,2017-01-03T20:15:00+00:00,True,CDR,6,UD Las Palmas,472,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""2810024"", ""home"": 2, ""away"": 3, ""homeClubId"": ""13"", ""awayClubId"": ""472"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estadio de Gran Canaria,Las Palmas de Gran Canari,12440,2868
+2718870,2017-01-07T15:15:00+00:00,True,ES1,17,SD Eibar,1533,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,2662,2868
+2810024,2017-01-10T20:15:00+00:00,True,CDR,7,Atlético de Madrid,13,UD Las Palmas,472,2-3,none,none,RegularlyTerminated,"{""gameId"": ""2810016"", ""home"": 0, ""away"": 2, ""homeClubId"": ""472"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,12440
+2718880,2017-01-14T17:30:00+00:00,True,ES1,18,Atlético de Madrid,13,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,17324
+2814840,2017-01-19T18:15:00+00:00,True,CDR,8,Atlético de Madrid,13,SD Eibar,1533,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""2814845"", ""home"": 2, ""away"": 2, ""homeClubId"": ""1533"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,2662
+2718889,2017-01-22T15:15:00+00:00,True,ES1,19,Athletic Bilbao,621,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,2868
+2814845,2017-01-25T18:15:00+00:00,True,CDR,9,SD Eibar,1533,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2814840"", ""home"": 3, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""1533"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Ipurua,Eibar,2662,2868
+2718899,2017-01-28T15:15:00+00:00,True,ES1,20,Deportivo Alavés,1108,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,7827,2868
+2818307,2017-02-01T20:00:00+00:00,True,CDR,10,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""2818309"", ""home"": 1, ""away"": 1, ""homeClubId"": ""131"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,6499
+2718917,2017-02-04T17:30:00+00:00,True,ES1,21,Atlético de Madrid,13,CD Leganés,1244,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,7921
+2818309,2017-02-07T20:00:00+00:00,True,CDR,11,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2818307"", ""home"": 1, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Spotify Camp Nou,Barcelona,6499,2868
+2718927,2017-02-12T19:45:00+00:00,True,ES1,22,Atlético de Madrid,13,Celta de Vigo,940,3-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,22079
+2718937,2017-02-18T12:00:00+00:00,True,ES1,23,Sporting Gijón,2448,Atlético de Madrid,13,1-4,none,none,RegularlyTerminated,,,True,bench,El Molinón - Enrique Castro 'Quini',Gijón,24307,2868
+2805642,2017-02-21T19:45:00+00:00,True,CL,7,Bayer 04 Leverkusen,15,Atlético de Madrid,13,2-4,none,none,RegularlyTerminated,,"{""gameId"": ""2805650"", ""home"": 0, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""15"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,BayArena,Leverkusen,3865,2868
+2718946,2017-02-26T15:15:00+00:00,True,ES1,24,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6499
+2718965,2017-03-05T15:15:00+00:00,True,ES1,26,Atlético de Madrid,13,Valencia CF,1049,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6372
+2718975,2017-03-11T19:45:00+00:00,True,ES1,27,Granada CF,16795,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,1549,2868
+2805650,2017-03-15T19:45:00+00:00,True,CL,8,Atlético de Madrid,13,Bayer 04 Leverkusen,15,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2805642"", ""home"": 2, ""away"": 4, ""homeClubId"": ""15"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,12668
+2718984,2017-03-19T15:15:00+00:00,True,ES1,28,Atlético de Madrid,13,Sevilla FC,368,3-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,10819
+2718994,2017-04-01T18:45:00+00:00,True,ES1,29,Málaga CF,1084,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,9897,2868
+2719003,2017-04-04T19:30:00+00:00,True,ES1,30,Atlético de Madrid,13,Real Sociedad,681,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,818
+2719013,2017-04-08T14:15:00+00:00,True,ES1,31,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,21284,2868
+2840935,2017-04-12T18:45:00+00:00,True,CL,9,Atlético de Madrid,13,Leicester City,1003,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2840939"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1003"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,5993
+2840939,2017-04-18T18:45:00+00:00,True,CL,10,Leicester City,1003,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2840935"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""1003"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,King Power Stadium,Leicester,5993,2868
+2719032,2017-04-22T18:45:00+00:00,True,ES1,33,RCD Espanyol Barcelona,714,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,1553,2868
+2719041,2017-04-25T19:30:00+00:00,True,ES1,34,Atlético de Madrid,13,Villarreal CF,1050,0-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2562
+2719051,2017-04-29T16:30:00+00:00,True,ES1,35,UD Las Palmas,472,Atlético de Madrid,13,0-5,none,none,RegularlyTerminated,,,True,start,Estadio de Gran Canaria,Las Palmas de Gran Canari,12440,2868
+2849342,2017-05-02T18:45:00+00:00,True,CL,11,Real Madrid,418,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""2849344"", ""home"": 2, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,21284,2868
+2719060,2017-05-06T14:15:00+00:00,True,ES1,36,Atlético de Madrid,13,SD Eibar,1533,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2662
+2849344,2017-05-10T18:45:00+00:00,True,CL,12,Atlético de Madrid,13,Real Madrid,418,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2849342"", ""home"": 3, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,21284
+2719070,2017-05-14T18:00:00+00:00,True,ES1,37,Real Betis Balompié,150,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,81196,2868
+2719079,2017-05-21T14:45:00+00:00,True,ES1,38,Atlético de Madrid,13,Athletic Bilbao,621,3-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1559
+2899567,2017-08-19T18:15:00+00:00,True,ES1,1,Girona FC,12321,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,Montilivi,Girona,6386,2868
+2899937,2017-08-26T20:15:00+00:00,True,ES1,2,UD Las Palmas,472,Atlético de Madrid,13,1-5,none,none,RegularlyTerminated,,,True,start,Estadio de Gran Canaria,Las Palmas de Gran Canari,23841,2868
+2899576,2017-09-09T14:15:00+00:00,True,ES1,3,Valencia CF,1049,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,5095,2868
+2917362,2017-09-12T18:45:00+00:00,True,CL,1,AS Roma,12,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,12924,2868
+2899585,2017-09-16T18:45:00+00:00,True,ES1,4,Atlético de Madrid,13,Málaga CF,1084,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,9897
+2899598,2017-09-20T18:00:00+00:00,True,ES1,5,Athletic Bilbao,621,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,3270,2868
+2899610,2017-09-23T11:00:00+00:00,True,ES1,6,Atlético de Madrid,13,Sevilla FC,368,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,22079
+2917385,2017-09-27T18:45:00+00:00,True,CL,2,Atlético de Madrid,13,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,3517
+2899612,2017-09-30T18:45:00+00:00,True,ES1,7,CD Leganés,1244,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Ontime Butarque,Leganés,7921,2868
+2899617,2017-10-14T18:45:00+00:00,True,ES1,8,Atlético de Madrid,13,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1559
+2917393,2017-10-18T16:00:00+00:00,True,CL,3,Qarabağ FK,10625,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Baku Olympic Stadium,Baku,10554,2868
+2899638,2017-10-22T14:15:00+00:00,True,ES1,9,Celta de Vigo,940,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,822,2868
+2929824,2017-10-25T19:30:00+00:00,True,CDR,4,Elche CF,1531,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2929836"", ""home"": 3, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""1531"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Manuel Martínez Valero,Elche,24758,2868
+2899647,2017-10-28T16:30:00+00:00,True,ES1,10,Atlético de Madrid,13,Villarreal CF,1050,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,42706
+2917409,2017-10-31T19:45:00+00:00,True,CL,4,Atlético de Madrid,13,Qarabağ FK,10625,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,10554
+2899652,2017-11-04T15:15:00+00:00,True,ES1,11,Deportivo A Coruña,897,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,10564,2868
+2899664,2017-11-18T19:45:00+00:00,True,ES1,12,Atlético de Madrid,13,Real Madrid,418,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,21284
+2917426,2017-11-22T19:45:00+00:00,True,CL,5,Atlético de Madrid,13,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,12924
+2899928,2017-11-25T19:45:00+00:00,True,ES1,13,Levante UD,3368,Atlético de Madrid,13,0-5,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5177,2868
+2929836,2017-11-29T20:30:00+00:00,True,CDR,5,Atlético de Madrid,13,Elche CF,1531,3-0,none,none,RegularlyTerminated,"{""gameId"": ""2929824"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1531"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Riyadh Air Metropolitano,Madrid,2868,35244
+2899680,2017-12-02T15:15:00+00:00,True,ES1,14,Atlético de Madrid,13,Real Sociedad,681,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,818
+2917441,2017-12-05T19:45:00+00:00,True,CL,6,Chelsea FC,631,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,3517,2868
+2899686,2017-12-10T15:15:00+00:00,True,ES1,15,Real Betis Balompié,150,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,2868
+2899700,2017-12-16T19:45:00+00:00,True,ES1,16,Atlético de Madrid,13,Deportivo Alavés,1108,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6809
+2899717,2017-12-22T20:30:00+00:00,True,ES1,17,RCD Espanyol Barcelona,714,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,1553,2868
+2978831,2018-01-03T18:00:00+00:00,True,CDR,6,Lleida CF,33593,Atlético de Madrid,13,0-4,none,none,RegularlyTerminated,,"{""gameId"": ""2978839"", ""home"": 3, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""33593"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Camp d'Esports de Lleida,Lleida,53573,2868
+2899731,2018-01-13T17:30:00+00:00,True,ES1,19,SD Eibar,1533,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,2662,2868
+2989783,2018-01-17T18:00:00+00:00,True,CDR,8,Atlético de Madrid,13,Sevilla FC,368,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""2989787"", ""home"": 3, ""away"": 1, ""homeClubId"": ""368"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Riyadh Air Metropolitano,Madrid,2868,11795
+2899734,2018-01-20T15:15:00+00:00,True,ES1,20,Atlético de Madrid,13,Girona FC,12321,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6386
+2989787,2018-01-23T20:30:00+00:00,True,CDR,9,Sevilla FC,368,Atlético de Madrid,13,3-1,none,none,RegularlyTerminated,"{""gameId"": ""2989783"", ""home"": 1, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""368"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Ramón Sánchez-Pizjuán,Sevilla,11795,2868
+2899757,2018-01-28T15:15:00+00:00,True,ES1,21,Atlético de Madrid,13,UD Las Palmas,472,3-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,5174
+2899777,2018-02-04T19:45:00+00:00,True,ES1,22,Atlético de Madrid,13,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,5095
+2899793,2018-02-10T15:15:00+00:00,True,ES1,23,Málaga CF,1084,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,1555,2868
+2982074,2018-02-15T20:05:00+00:00,True,EL,7,FC Copenhagen,190,Atlético de Madrid,13,1-4,none,none,RegularlyTerminated,,"{""gameId"": ""2982090"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""190"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Parken - connected by 3,København Ø,3419,2868
+2899785,2018-02-18T15:15:00+00:00,True,ES1,24,Atlético de Madrid,13,Athletic Bilbao,621,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,3270
+2982090,2018-02-22T18:00:00+00:00,True,EL,8,Atlético de Madrid,13,FC Copenhagen,190,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2982074"", ""home"": 1, ""away"": 4, ""homeClubId"": ""190"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Riyadh Air Metropolitano,Madrid,2868,3419
+2899795,2018-02-25T19:45:00+00:00,True,ES1,25,Sevilla FC,368,Atlético de Madrid,13,2-5,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,11795,2868
+2899799,2018-02-28T20:30:00+00:00,True,ES1,26,Atlético de Madrid,13,CD Leganés,1244,4-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,7921
+2899819,2018-03-04T15:15:00+00:00,True,ES1,27,FC Barcelona,131,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,1559,2868
+3009815,2018-03-08T18:00:00+00:00,True,EL,9,Atlético de Madrid,13,Lokomotiv Moscow,932,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""3009823"", ""home"": 1, ""away"": 5, ""homeClubId"": ""932"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Riyadh Air Metropolitano,Madrid,2868,580
+2899823,2018-03-11T15:15:00+00:00,True,ES1,28,Atlético de Madrid,13,Celta de Vigo,940,3-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,822
+3009823,2018-03-15T16:00:00+00:00,True,EL,10,Lokomotiv Moscow,932,Atlético de Madrid,13,1-5,none,none,RegularlyTerminated,"{""gameId"": ""3009815"", ""home"": 3, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""932"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,RZD Arena,Moscow,580,2868
+2899822,2018-03-18T17:30:00+00:00,True,ES1,29,Villarreal CF,1050,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,42706,2868
+2899816,2018-04-01T18:45:00+00:00,True,ES1,30,Atlético de Madrid,13,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,32998
+3018981,2018-04-05T19:05:00+00:00,True,EL,11,Atlético de Madrid,13,Sporting CP,336,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""3018985"", ""home"": 1, ""away"": 0, ""homeClubId"": ""336"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Riyadh Air Metropolitano,Madrid,2868,2145
+2899838,2018-04-08T14:15:00+00:00,True,ES1,31,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,21284,2868
+3018985,2018-04-12T19:05:00+00:00,True,EL,12,Sporting CP,336,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,"{""gameId"": ""3018981"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""336"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio José Alvalade,Lisboa,2145,2868
+2899904,2018-04-15T14:15:00+00:00,True,ES1,32,Atlético de Madrid,13,Levante UD,3368,3-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,8115
+2899891,2018-04-19T17:30:00+00:00,True,ES1,33,Real Sociedad,681,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,33333,2868
+2899858,2018-04-22T18:45:00+00:00,True,ES1,34,Atlético de Madrid,13,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,12440
+3030589,2018-04-26T19:05:00+00:00,True,EL,13,Arsenal FC,11,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""3030591"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""11"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Emirates Stadium,London,280,2868
+3030591,2018-05-03T19:05:00+00:00,True,EL,14,Atlético de Madrid,13,Arsenal FC,11,1-0,none,none,RegularlyTerminated,"{""gameId"": ""3030589"", ""home"": 1, ""away"": 1, ""homeClubId"": ""11"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Riyadh Air Metropolitano,Madrid,2868,280
+2899882,2018-05-06T14:15:00+00:00,True,ES1,36,Atlético de Madrid,13,RCD Espanyol Barcelona,714,0-2,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,47220
+2899912,2018-05-12T16:30:00+00:00,True,ES1,37,Getafe CF,3709,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,2868
+3038918,2018-05-16T18:45:00+00:00,True,EL,15,Olympique Marseille,244,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Groupama Stadium,Décines-Charpieu,1537,2868
+2899921,2018-05-20T16:30:00+00:00,True,ES1,38,Atlético de Madrid,13,SD Eibar,1533,2-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,2662
+3045430,2018-08-15T19:00:00+00:00,True,USC,1,Real Madrid,418,Atlético de Madrid,13,2-4,n.V.,after_extra_time,RegularlyTerminated,,,True,start,A.Le Coq Arena,Tallinn,6615,2868
+3079310,2018-08-20T18:00:00+00:00,True,ES1,1,Valencia CF,1049,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,5095,2868
+3079315,2018-08-25T18:15:00+00:00,True,ES1,2,Atlético de Madrid,13,Rayo Vallecano,367,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,33636
+3079330,2018-09-01T16:30:00+00:00,True,ES1,3,Celta de Vigo,940,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,4882,2868
+3079371,2018-09-15T11:00:00+00:00,True,ES1,4,Atlético de Madrid,13,SD Eibar,1533,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,2662
+3097956,2018-09-18T19:00:00+00:00,True,CL,1,AS Monaco,162,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,10682,2868
+3079387,2018-09-22T16:30:00+00:00,True,ES1,5,Getafe CF,3709,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,2868
+3079404,2018-09-29T18:45:00+00:00,True,ES1,7,Real Madrid,418,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,6615,2868
+3097979,2018-10-03T19:00:00+00:00,True,CL,2,Atlético de Madrid,13,Club Brugge KV,2282,3-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,34157
+3079412,2018-10-07T14:15:00+00:00,True,ES1,8,Atlético de Madrid,13,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,12440
+3079425,2018-10-20T16:30:00+00:00,True,ES1,9,Villarreal CF,1050,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,42706,2868
+3097996,2018-10-24T19:00:00+00:00,True,CL,3,Borussia Dortmund,16,Atlético de Madrid,13,4-0,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,535,2868
+3079434,2018-10-27T18:45:00+00:00,True,ES1,10,Atlético de Madrid,13,Real Sociedad,681,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,7921
+3079446,2018-11-03T12:00:00+00:00,True,ES1,11,CD Leganés,1244,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Ontime Butarque,Leganés,7827,2868
+3098011,2018-11-06T20:00:00+00:00,True,CL,4,Atlético de Madrid,13,Borussia Dortmund,16,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,535
+3079458,2018-11-10T17:30:00+00:00,True,ES1,12,Atlético de Madrid,13,Athletic Bilbao,621,3-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,22079
+3079461,2018-11-24T19:45:00+00:00,True,ES1,13,Atlético de Madrid,13,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1559
+3098027,2018-11-28T17:55:00+00:00,True,CL,5,Atlético de Madrid,13,AS Monaco,162,2-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,48805
+3079477,2018-12-02T15:15:00+00:00,True,ES1,14,Girona FC,12321,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Montilivi,Girona,818,2868
+3118599,2018-12-05T18:30:00+00:00,True,CDR,5,Atlético de Madrid,13,UE Sant Andreu,12697,4-0,none,none,RegularlyTerminated,"{""gameId"": ""3118584"", ""home"": 0, ""away"": 1, ""homeClubId"": ""12697"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Riyadh Air Metropolitano,Madrid,2868,60355
+3079490,2018-12-08T12:00:00+00:00,True,ES1,15,Atlético de Madrid,13,Deportivo Alavés,1108,3-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6809
+3098043,2018-12-11T20:00:00+00:00,True,CL,6,Club Brugge KV,2282,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,34157,2868
+3079500,2018-12-15T15:15:00+00:00,True,ES1,16,Real Valladolid CF,366,Atlético de Madrid,13,2-3,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,33241,2868
+3079506,2018-12-22T15:15:00+00:00,True,ES1,17,Atlético de Madrid,13,RCD Espanyol Barcelona,714,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,24307
+3079520,2019-01-06T15:15:00+00:00,True,ES1,18,Sevilla FC,368,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,6386,2868
+3142945,2019-01-09T18:30:00+00:00,True,CDR,6,Girona FC,12321,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""3142970"", ""home"": 3, ""away"": 3, ""homeClubId"": ""13"", ""awayClubId"": ""12321"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Montilivi,Girona,818,2868
+3142970,2019-01-16T18:30:00+00:00,True,CDR,7,Atlético de Madrid,13,Girona FC,12321,3-3,none,none,RegularlyTerminated,"{""gameId"": ""3142945"", ""home"": 1, ""away"": 1, ""homeClubId"": ""12321"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Riyadh Air Metropolitano,Madrid,2868,818
+3080774,2019-01-26T15:15:00+00:00,True,ES1,21,Atlético de Madrid,13,Getafe CF,3709,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6440
+3080792,2019-02-09T15:15:00+00:00,True,ES1,23,Atlético de Madrid,13,Real Madrid,418,1-3,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,30782
+3080807,2019-02-16T15:15:00+00:00,True,ES1,24,Rayo Vallecano,367,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,33636,2868
+3135799,2019-02-20T20:00:00+00:00,True,CL,7,Atlético de Madrid,13,Juventus FC,506,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""3135814"", ""home"": 3, ""away"": 0, ""homeClubId"": ""506"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Riyadh Air Metropolitano,Madrid,2868,7671
+3080814,2019-02-24T15:15:00+00:00,True,ES1,25,Atlético de Madrid,13,Villarreal CF,1050,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,42706
+3080829,2019-03-03T17:30:00+00:00,True,ES1,26,Real Sociedad,681,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,33333,2868
+3080834,2019-03-09T15:15:00+00:00,True,ES1,27,Atlético de Madrid,13,CD Leganés,1244,1-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,7827
+3135814,2019-03-12T20:00:00+00:00,True,CL,8,Juventus FC,506,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,"{""gameId"": ""3135799"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""506"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Allianz Stadium,Torino,7671,2868
+3080842,2019-03-16T17:30:00+00:00,True,ES1,28,Athletic Bilbao,621,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,10781,2868
+3080852,2019-03-30T19:45:00+00:00,True,ES1,29,Deportivo Alavés,1108,Atlético de Madrid,13,0-4,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,6809,2868
+3080863,2019-04-02T17:30:00+00:00,True,ES1,30,Atlético de Madrid,13,Girona FC,12321,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,818
+3080877,2019-04-06T18:45:00+00:00,True,ES1,31,FC Barcelona,131,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,1559,2868
+3080883,2019-04-13T16:30:00+00:00,True,ES1,32,Atlético de Madrid,13,Celta de Vigo,940,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,2562
+3080898,2019-04-20T14:15:00+00:00,True,ES1,33,SD Eibar,1533,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,2662,2868
+3081082,2019-04-24T17:30:00+00:00,True,ES1,34,Atlético de Madrid,13,Valencia CF,1049,3-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,5095
+3081091,2019-04-27T14:15:00+00:00,True,ES1,35,Atlético de Madrid,13,Real Valladolid CF,366,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,33241
+3081107,2019-05-04T14:15:00+00:00,True,ES1,36,RCD Espanyol Barcelona,714,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,24307,2868
+3081112,2019-05-12T16:30:00+00:00,True,ES1,37,Atlético de Madrid,13,Sevilla FC,368,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1550
+3208621,2019-08-18T20:00:00+00:00,True,ES1,1,Atlético de Madrid,13,Getafe CF,3709,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6440
+3208644,2019-08-25T17:00:00+00:00,True,ES1,2,CD Leganés,1244,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Ontime Butarque,Leganés,7827,2868
+3208650,2019-09-01T17:00:00+00:00,True,ES1,3,Atlético de Madrid,13,SD Eibar,1533,3-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,2662
+3208667,2019-09-14T16:30:00+00:00,True,ES1,4,Real Sociedad,681,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Anoeta,San Sebastián,33333,2868
+3252152,2019-09-18T19:00:00+00:00,True,CL,1,Atlético de Madrid,13,Juventus FC,506,2-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,10073
+3208670,2019-09-21T16:30:00+00:00,True,ES1,5,Atlético de Madrid,13,Celta de Vigo,940,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,2562
+3208684,2019-09-25T17:00:00+00:00,True,ES1,6,RCD Mallorca,237,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Mallorca Son Moix,Palma de Mallorca,19601,2868
+3208694,2019-09-28T19:00:00+00:00,True,ES1,7,Atlético de Madrid,13,Real Madrid,418,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,21284
+3252169,2019-10-01T19:00:00+00:00,True,CL,2,Lokomotiv Moscow,932,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,580,2868
+3208712,2019-10-06T14:00:00+00:00,True,ES1,8,Real Valladolid CF,366,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,33241,2868
+3208715,2019-10-19T14:00:00+00:00,True,ES1,9,Atlético de Madrid,13,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,34279
+3252192,2019-10-22T16:55:00+00:00,True,CL,3,Atlético de Madrid,13,Bayer 04 Leverkusen,15,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1269
+3208723,2019-10-26T19:00:00+00:00,True,ES1,10,Atlético de Madrid,13,Athletic Bilbao,621,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,10781
+3208742,2019-10-29T18:00:00+00:00,True,ES1,11,Deportivo Alavés,1108,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,7921,2868
+3208759,2019-11-02T17:30:00+00:00,True,ES1,12,Sevilla FC,368,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,6615,2868
+3252217,2019-11-06T20:00:00+00:00,True,CL,4,Bayer 04 Leverkusen,15,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,1269,2868
+3208764,2019-11-10T15:00:00+00:00,True,ES1,13,Atlético de Madrid,13,RCD Espanyol Barcelona,714,3-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6386
+3252225,2019-11-26T20:00:00+00:00,True,CL,5,Juventus FC,506,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,10073,2868
+3208784,2019-12-01T20:00:00+00:00,True,ES1,15,Atlético de Madrid,13,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1559
+3208800,2019-12-06T20:00:00+00:00,True,ES1,16,Villarreal CF,1050,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,42706,2868
+3252248,2019-12-11T20:00:00+00:00,True,CL,6,Atlético de Madrid,13,Lokomotiv Moscow,932,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,580
+3208804,2019-12-14T20:00:00+00:00,True,ES1,17,Atlético de Madrid,13,CA Osasuna,331,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,29192
+3208813,2019-12-22T15:00:00+00:00,True,ES1,18,Real Betis Balompié,150,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,2868
+3208823,2020-01-04T17:30:00+00:00,True,ES1,19,Atlético de Madrid,13,Levante UD,3368,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,8115
+3280660,2020-01-09T19:00:00+00:00,True,SUC,1,FC Barcelona,131,Atlético de Madrid,13,2-3,none,none,RegularlyTerminated,,,True,start,King Abdullah Sports City,Jeddah,1559,2868
+3304319,2020-01-12T18:00:00+00:00,True,SUC,2,Real Madrid,418,Atlético de Madrid,13,4-1,n.E.,after_shootout,RegularlyTerminated,,,True,start,King Abdullah Sports City,Jeddah,21284,2868
+3208835,2020-01-18T20:00:00+00:00,True,ES1,20,SD Eibar,1533,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,2662,2868
+3307690,2020-01-23T20:00:00+00:00,True,CDR,4,Cultural Leonesa,4542,Atlético de Madrid,13,2-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Reino de León,León,29130,2868
+3208843,2020-01-26T11:00:00+00:00,True,ES1,21,Atlético de Madrid,13,CD Leganés,1244,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1548
+3209798,2020-02-01T15:00:00+00:00,True,ES1,22,Real Madrid,418,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,21284,2868
+3209803,2020-02-08T20:00:00+00:00,True,ES1,23,Atlético de Madrid,13,Granada CF,16795,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,25435
+3209966,2020-02-14T20:00:00+00:00,True,ES1,24,Valencia CF,1049,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,34279,2868
+3291930,2020-02-18T20:00:00+00:00,True,CL,7,Atlético de Madrid,13,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3291938"", ""home"": 2, ""away"": 3, ""homeClubId"": ""31"", ""awayClubId"": ""13"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Riyadh Air Metropolitano,Madrid,2868,118
+3209969,2020-02-23T20:00:00+00:00,True,ES1,25,Atlético de Madrid,13,Villarreal CF,1050,3-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,42706
+3209980,2020-03-01T15:00:00+00:00,True,ES1,26,RCD Espanyol Barcelona,714,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,6809,2868
+3209998,2020-03-07T15:00:00+00:00,True,ES1,27,Atlético de Madrid,13,Sevilla FC,368,2-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6615
+3291938,2020-03-11T20:00:00+00:00,True,CL,8,Liverpool FC,31,Atlético de Madrid,13,2-3,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""3291930"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""31"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Anfield,Liverpool,118,2868
+3210016,2020-06-14T12:00:00+00:00,True,ES1,28,Athletic Bilbao,621,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,10781,2868
+3210041,2020-06-17T20:00:00+00:00,True,ES1,29,CA Osasuna,331,Atlético de Madrid,13,0-5,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,29192,2868
+3210078,2020-06-23T17:30:00+00:00,True,ES1,31,Levante UD,3368,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,8115,2868
+3210084,2020-06-27T20:00:00+00:00,True,ES1,32,Atlético de Madrid,13,Deportivo Alavés,1108,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,7921
+3210094,2020-06-30T20:00:00+00:00,True,ES1,33,FC Barcelona,131,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,12440,2868
+3210104,2020-07-03T20:00:00+00:00,True,ES1,34,Atlético de Madrid,13,RCD Mallorca,237,3-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,19601
+3210116,2020-07-07T20:00:00+00:00,True,ES1,35,Celta de Vigo,940,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,16362,2868
+3210124,2020-07-11T20:00:00+00:00,True,ES1,36,Atlético de Madrid,13,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,81196
+3210138,2020-07-16T19:00:00+00:00,True,ES1,37,Getafe CF,3709,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,2868
+3395236,2020-08-13T19:00:00+00:00,True,CL,9,RB Leipzig,23826,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Estádio José Alvalade,Lisboa,8402,2868
+3431925,2020-09-27T14:00:00+00:00,True,ES1,3,Atlético de Madrid,13,Granada CF,16795,6-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,25435
+3431939,2020-09-30T17:00:00+00:00,True,ES1,4,SD Huesca,5358,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,El Alcoraz,Huesca,33636,2868
+3441589,2020-10-03T14:00:00+00:00,True,ES1,5,Atlético de Madrid,13,Villarreal CF,1050,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,5075
+3461749,2020-11-03T17:55:00+00:00,True,CL,3,Lokomotiv Moscow,932,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,8142,2868
+3450990,2020-11-07T20:00:00+00:00,True,ES1,9,Atlético de Madrid,13,Cádiz CF,2687,4-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,15103
+3451002,2020-11-21T20:00:00+00:00,True,ES1,10,Atlético de Madrid,13,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,439
+3461766,2020-11-25T20:00:00+00:00,True,CL,4,Atlético de Madrid,13,Lokomotiv Moscow,932,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,8142
+3451019,2020-11-28T15:15:00+00:00,True,ES1,11,Valencia CF,1049,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,10254,2868
+3461803,2020-12-01T20:00:00+00:00,True,CL,5,Atlético de Madrid,13,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,67
+3451022,2020-12-05T17:30:00+00:00,True,ES1,12,Atlético de Madrid,13,Real Valladolid CF,366,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,33241
+3461809,2020-12-09T20:00:00+00:00,True,CL,6,Red Bull Salzburg,409,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Red Bull Arena Salzburg,Wals-Siezenheim,17275,2868
+3451036,2020-12-12T20:00:00+00:00,True,ES1,13,Real Madrid,418,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,bench,Estadio Alfredo Di Stéfano,Madrid,21284,2868
+3487492,2020-12-16T18:00:00+00:00,True,CDR,2,CD Cardassar,67321,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Camp Municipal d'Esports,,85948,2868
+3451041,2020-12-19T13:00:00+00:00,True,ES1,14,Atlético de Madrid,13,Elche CF,1531,3-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,10227
+3451056,2020-12-22T18:45:00+00:00,True,ES1,15,Real Sociedad,681,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,bench,Anoeta,San Sebastián,33333,2868
+3451061,2020-12-30T18:15:00+00:00,True,ES1,16,Atlético de Madrid,13,Getafe CF,3709,1-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,6440
+3451070,2021-01-03T15:15:00+00:00,True,ES1,17,Deportivo Alavés,1108,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,bench,Mendizorroza,Vitoria-Gasteiz,6386,2868
+3497870,2021-01-06T17:00:00+00:00,True,CDR,3,UE Cornellà,16196,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Nou Estadi Municipal de Cornellà,Cornellà de Llobregat,51352,2868
+3431905,2021-01-12T20:30:00+00:00,True,ES1,1,Atlético de Madrid,13,Sevilla FC,368,2-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,6615
+3451093,2021-01-21T20:30:00+00:00,True,ES1,19,SD Eibar,1533,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,2662,2868
+3451111,2021-01-31T15:15:00+00:00,True,ES1,21,Cádiz CF,2687,Atlético de Madrid,13,2-4,none,none,RegularlyTerminated,,,True,start,JP Financial,Cádiz,15103,2868
+3451130,2021-02-08T20:00:00+00:00,True,ES1,22,Atlético de Madrid,13,Celta de Vigo,940,2-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,38808
+3451151,2021-02-13T13:00:00+00:00,True,ES1,23,Granada CF,16795,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,25435,2868
+3431920,2021-02-17T18:00:00+00:00,True,ES1,2,Levante UD,3368,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,8115,2868
+3496450,2021-02-23T20:00:00+00:00,True,CL,7,Atlético de Madrid,13,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""3496458"", ""home"": 2, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Arena Națională,Bucharest,2868,7471
+3451183,2021-02-28T20:00:00+00:00,True,ES1,25,Villarreal CF,1050,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,5075,2868
+3451193,2021-03-07T15:15:00+00:00,True,ES1,26,Atlético de Madrid,13,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,21284
+3451080,2021-03-10T18:00:00+00:00,True,ES1,18,Atlético de Madrid,13,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,5095
+3451208,2021-03-13T20:00:00+00:00,True,ES1,27,Getafe CF,3709,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,2868
+3496458,2021-03-17T20:00:00+00:00,True,CL,8,Chelsea FC,631,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,"{""gameId"": ""3496450"", ""home"": 0, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,7471,2868
+3451374,2021-03-21T17:30:00+00:00,True,ES1,28,Atlético de Madrid,13,Deportivo Alavés,1108,1-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,6809
+3451392,2021-04-04T19:00:00+00:00,True,ES1,29,Sevilla FC,368,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,6615,2868
+3451398,2021-04-11T19:00:00+00:00,True,ES1,30,Real Betis Balompié,150,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,2868
+3451425,2021-04-18T14:15:00+00:00,True,ES1,33,Atlético de Madrid,13,SD Eibar,1533,5-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,2662
+3451404,2021-04-22T17:00:00+00:00,True,ES1,31,Atlético de Madrid,13,SD Huesca,5358,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,19446
+3451413,2021-04-25T19:00:00+00:00,True,ES1,32,Athletic Bilbao,621,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,5095,2868
+3451435,2021-05-01T14:15:00+00:00,True,ES1,34,Elche CF,1531,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Manuel Martínez Valero,Elche,2562,2868
+3451445,2021-05-08T14:15:00+00:00,True,ES1,35,FC Barcelona,131,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,bench,Spotify Camp Nou,Barcelona,439,2868
+3451453,2021-05-12T20:00:00+00:00,True,ES1,36,Atlético de Madrid,13,Real Sociedad,681,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,33333
+3451465,2021-05-16T16:30:00+00:00,True,ES1,37,Atlético de Madrid,13,CA Osasuna,331,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,29192
+3451481,2021-05-22T16:00:00+00:00,True,ES1,38,Real Valladolid CF,366,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,33241,2868
+3605040,2021-08-15T15:30:00+00:00,True,ES1,1,Celta de Vigo,940,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,38808,2868
+3605050,2021-08-22T17:30:00+00:00,True,ES1,2,Atlético de Madrid,13,Elche CF,1531,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,2562
+3605058,2021-08-29T20:00:00+00:00,True,ES1,3,Atlético de Madrid,13,Villarreal CF,1050,2-2,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,5075
+3592023,2021-09-11T16:30:00+00:00,True,GB1,4,Chelsea FC,631,Aston Villa,405,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,7471,15315
+3650437,2021-09-22T18:45:00+00:00,True,CGB,3,Chelsea FC,631,Aston Villa,405,5-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Stamford Bridge,London,7471,15315
+3651091,2021-10-20T19:00:00+00:00,True,CL,3,Chelsea FC,631,Malmö FF,496,4-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,7471,19838
+3666998,2021-10-26T18:45:00+00:00,True,CGB,4,Chelsea FC,631,Southampton FC,180,5-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Stamford Bridge,London,7471,2300
+3591976,2021-10-30T14:00:00+00:00,True,GB1,10,Newcastle United,762,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,7889,7471
+3651116,2021-11-23T20:00:00+00:00,True,CL,5,Chelsea FC,631,Juventus FC,506,4-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,7471,7671
+3592135,2021-12-01T19:30:00+00:00,True,GB1,14,Watford FC,1010,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,456,7471
+3651140,2021-12-08T17:45:00+00:00,True,CL,6,Zenit St. Petersburg,964,Chelsea FC,631,3-3,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,7471
+3592058,2021-12-16T19:45:00+00:00,True,GB1,17,Chelsea FC,631,Everton FC,29,1-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,7471,1522
+3592090,2021-12-19T14:00:00+00:00,True,GB1,18,Wolverhampton Wanderers,543,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,bench,Molineux Stadium,Wolverhampton,61477,7471
+3690565,2021-12-22T19:45:00+00:00,True,CGB,5,Brentford FC,1148,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Gtech Community Stadium,London,9002,7471
+3719011,2022-01-05T19:45:00+00:00,True,CGB,6,Chelsea FC,631,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""3719013"", ""home"": 0, ""away"": 1, ""homeClubId"": ""148"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Stamford Bridge,London,7471,3517
+3710337,2022-01-08T17:30:00+00:00,True,FAC,5,Chelsea FC,631,Chesterfield FC,1219,5-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,7471,86523
+3592123,2022-01-23T16:30:00+00:00,True,GB1,23,Chelsea FC,631,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,7471,3517
+3729267,2022-02-05T12:30:00+00:00,True,FAC,6,Chelsea FC,631,Plymouth Argyle,2262,2-1,n.V.,after_extra_time,RegularlyTerminated,,,True,bench,Stamford Bridge,London,7471,70039
+3749946,2022-02-12T16:30:00+00:00,True,KLUB,6,Chelsea FC,631,Sociedade Esportiva Palmeiras,1023,2-1,n.V.,after_extra_time,RegularlyTerminated,,,True,bench,Mohammed Bin Zayed Stadium,Abu Dhabi,7471,23009
+3714217,2022-02-22T20:00:00+00:00,True,CL,7,Chelsea FC,631,LOSC Lille,1082,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""3714225"", ""home"": 1, ""away"": 2, ""homeClubId"": ""1082"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Stamford Bridge,London,7471,14011
+3758672,2022-03-02T19:15:00+00:00,True,FAC,7,Luton Town,1031,Chelsea FC,631,2-3,none,none,RegularlyTerminated,,,True,start,Kenilworth Road,Luton,15622,7471
+3592142,2022-03-05T15:00:00+00:00,True,GB1,28,Burnley FC,1132,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,15856,7471
+3592243,2022-03-10T19:30:00+00:00,True,GB1,30,Norwich City,1123,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Carrow Road,Norwich,15315,7471
+3773448,2022-04-12T19:00:00+00:00,True,CL,10,Real Madrid,418,Chelsea FC,631,2-3,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""3773444"", ""home"": 1, ""away"": 3, ""homeClubId"": ""631"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Santiago Bernabéu,Madrid,523,7471
+3592213,2022-05-07T14:00:00+00:00,True,GB1,36,Chelsea FC,631,Wolverhampton Wanderers,543,2-2,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,7471,61477
+3592205,2022-05-22T15:00:00+00:00,True,GB1,38,Chelsea FC,631,Watford FC,1010,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,7471,1775
+3844095,2022-08-15T17:30:00+00:00,True,ES1,1,Getafe CF,3709,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,1553,2868
+3885851,2022-08-29T20:00:00+00:00,True,ES1,3,Valencia CF,1049,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,27803,2868
+3885856,2022-09-03T16:30:00+00:00,True,ES1,4,Real Sociedad,681,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Anoeta,San Sebastián,33333,2868
+3911745,2022-09-07T19:00:00+00:00,True,CL,1,Atlético de Madrid,13,FC Porto,720,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,22532
+3886301,2022-09-10T19:00:00+00:00,True,ES1,5,Atlético de Madrid,13,Celta de Vigo,940,4-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,38808
+3911739,2022-09-13T19:00:00+00:00,True,CL,2,Bayer 04 Leverkusen,15,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,23817,2868
+3858320,2022-09-18T19:00:00+00:00,True,ES1,6,Atlético de Madrid,13,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,523
+3886288,2022-10-01T16:30:00+00:00,True,ES1,7,Sevilla FC,368,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,6615,2868
+3886304,2022-10-08T14:15:00+00:00,True,ES1,8,Atlético de Madrid,13,Girona FC,12321,2-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,33636
+3911737,2022-10-12T16:45:00+00:00,True,CL,4,Atlético de Madrid,13,Club Brugge KV,2282,0-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,58865
+3886319,2022-10-15T19:00:00+00:00,True,ES1,9,Athletic Bilbao,621,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,San Mamés,Bilbao,1559,2868
+3886329,2022-10-18T19:00:00+00:00,True,ES1,10,Atlético de Madrid,13,Rayo Vallecano,367,1-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,60677
+3886364,2022-10-23T14:15:00+00:00,True,ES1,11,Real Betis Balompié,150,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,2868
+3911746,2022-10-26T19:00:00+00:00,True,CL,5,Atlético de Madrid,13,Bayer 04 Leverkusen,15,2-2,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,63052
+3886388,2022-10-29T14:15:00+00:00,True,ES1,12,Cádiz CF,2687,Atlético de Madrid,13,3-2,none,none,RegularlyTerminated,,,True,start,JP Financial,Cádiz,33241,2868
+3911735,2022-11-01T17:45:00+00:00,True,CL,6,FC Porto,720,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Estádio do Dragão,Porto,22532,2868
+3886463,2022-12-30T20:30:00+00:00,True,ES1,15,Atlético de Madrid,13,Elche CF,1531,2-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,6386
+3886493,2023-01-15T15:15:00+00:00,True,ES1,17,UD Almería,3302,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,bench,UD Almería Stadium,Almería,24307,2868
+3997412,2023-01-18T20:00:00+00:00,True,CDR,5,Levante UD,3368,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,bench,Ciutat de València,València,42706,2868
+3886501,2023-01-21T17:30:00+00:00,True,ES1,18,Atlético de Madrid,13,Real Valladolid CF,366,3-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,19446
+4004789,2023-01-26T20:00:00+00:00,True,CDR,6,Real Madrid,418,Atlético de Madrid,13,3-1,n.V.,after_extra_time,RegularlyTerminated,,,True,bench,Santiago Bernabéu,Madrid,523,2868
+3886514,2023-01-29T15:15:00+00:00,True,ES1,19,CA Osasuna,331,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,El Sadar,Pamplona,29192,2868
+3886521,2023-02-04T17:30:00+00:00,True,ES1,20,Atlético de Madrid,13,Getafe CF,3709,1-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1553
+3886535,2023-02-12T15:15:00+00:00,True,ES1,21,Celta de Vigo,940,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Abanca Balaídos,Vigo,1588,2868
+3886556,2023-02-19T17:30:00+00:00,True,ES1,22,Atlético de Madrid,13,Athletic Bilbao,621,1-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1559
+3886564,2023-02-25T17:30:00+00:00,True,ES1,23,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,523,2868
+3886569,2023-03-04T20:00:00+00:00,True,ES1,24,Atlético de Madrid,13,Sevilla FC,368,6-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,10819
+3886585,2023-03-13T20:00:00+00:00,True,ES1,25,Girona FC,12321,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Montilivi,Girona,33636,2868
+3886601,2023-04-02T19:00:00+00:00,True,ES1,27,Atlético de Madrid,13,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1558
+3886615,2023-04-09T19:00:00+00:00,True,ES1,28,Rayo Vallecano,367,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,bench,Estadio de Vallecas,Madrid,60677,2868
+3886629,2023-04-16T16:30:00+00:00,True,ES1,29,Atlético de Madrid,13,UD Almería,3302,2-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,24307
+3886633,2023-04-23T14:15:00+00:00,True,ES1,30,FC Barcelona,131,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,bench,Spotify Camp Nou,Barcelona,59876,2868
+3886641,2023-04-26T17:30:00+00:00,True,ES1,31,Atlético de Madrid,13,RCD Mallorca,237,3-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1548
+3886656,2023-04-30T19:00:00+00:00,True,ES1,32,Real Valladolid CF,366,Atlético de Madrid,13,2-5,none,none,RegularlyTerminated,,,True,bench,José Zorrilla,Valladolid,50425,2868
+3886681,2023-05-21T14:15:00+00:00,True,ES1,35,Atlético de Madrid,13,CA Osasuna,331,3-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,29192
+3886695,2023-05-24T20:00:00+00:00,True,ES1,36,RCD Espanyol Barcelona,714,Atlético de Madrid,13,3-3,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,72702,2868
+3886701,2023-05-28T17:00:00+00:00,True,ES1,37,Atlético de Madrid,13,Real Sociedad,681,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,33333
+3844558,2023-06-04T16:30:00+00:00,True,ES1,38,Villarreal CF,1050,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,12440,2868
+4112807,2023-08-14T19:30:00+00:00,True,ES1,1,Atlético de Madrid,13,Granada CF,16795,3-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,8115
+4113155,2023-08-20T19:30:00+00:00,True,ES1,2,Real Betis Balompié,150,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,2868
+4113090,2023-08-28T19:30:00+00:00,True,ES1,3,Rayo Vallecano,367,Atlético de Madrid,13,0-7,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,28876,2868
+4113170,2023-09-16T14:15:00+00:00,True,ES1,5,Valencia CF,1049,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,19552,2868
+4171279,2023-09-19T19:00:00+00:00,True,CL,1,SS Lazio,398,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,10073,2868
+4113117,2023-09-24T19:00:00+00:00,True,ES1,6,Atlético de Madrid,13,Real Madrid,418,3-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,523
+4113068,2023-09-28T19:30:00+00:00,True,ES1,7,CA Osasuna,331,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,29192,2868
+4112969,2023-10-01T19:00:00+00:00,True,ES1,8,Atlético de Madrid,13,Cádiz CF,2687,3-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,33241
+4171275,2023-10-04T16:45:00+00:00,True,CL,2,Atlético de Madrid,13,Feyenoord Rotterdam,234,3-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,34822
+4113055,2023-10-08T14:15:00+00:00,True,ES1,9,Atlético de Madrid,13,Real Sociedad,681,2-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,33333
+4113125,2023-10-21T19:00:00+00:00,True,ES1,10,Celta de Vigo,940,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,1522,2868
+4171282,2023-10-25T19:00:00+00:00,True,CL,3,Celtic FC,371,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,Celtic Park,Glasgow,1366,2868
+4113153,2023-10-29T20:00:00+00:00,True,ES1,11,Atlético de Madrid,13,Deportivo Alavés,1108,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,6444
+4113115,2023-11-03T20:00:00+00:00,True,ES1,12,UD Las Palmas,472,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,bench,Estadio de Gran Canaria,Las Palmas de Gran Canari,23730,2868
+4171277,2023-11-07T20:00:00+00:00,True,CL,4,Atlético de Madrid,13,Celtic FC,371,6-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1366
+4113092,2023-11-12T20:00:00+00:00,True,ES1,13,Atlético de Madrid,13,Villarreal CF,1050,3-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,40817
+4113075,2023-11-25T20:00:00+00:00,True,ES1,14,Atlético de Madrid,13,RCD Mallorca,237,1-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1548
+4171272,2023-11-28T20:00:00+00:00,True,CL,5,Feyenoord Rotterdam,234,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,bench,"Stadion Feijenoord ""De Kuip""",Rotterdam,34822,2868
+4113148,2023-12-03T20:00:00+00:00,True,ES1,15,FC Barcelona,131,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,bench,Olímpic Lluís Companys,Barcelona,59876,2868
+4112881,2023-12-10T13:00:00+00:00,True,ES1,16,Atlético de Madrid,13,UD Almería,3302,2-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,10781
+4171276,2023-12-13T20:00:00+00:00,True,CL,6,Atlético de Madrid,13,SS Lazio,398,2-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,10073
+4112846,2023-12-16T15:15:00+00:00,True,ES1,17,Athletic Bilbao,621,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,2868
+4112866,2023-12-19T20:30:00+00:00,True,ES1,18,Atlético de Madrid,13,Getafe CF,3709,3-3,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,6440
+4113046,2023-12-23T15:15:00+00:00,True,ES1,4,Atlético de Madrid,13,Sevilla FC,368,1-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1553
+4112859,2024-01-03T20:30:00+00:00,True,ES1,19,Girona FC,12321,Atlético de Madrid,13,4-3,none,none,RegularlyTerminated,,,True,bench,Montilivi,Girona,33636,2868
+4240831,2024-01-06T15:00:00+00:00,True,CDR,4,CD Lugo,11000,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Anxo Carro,Lugo,3032,2868
+4259012,2024-01-10T19:00:00+00:00,True,SUC,1,Real Madrid,418,Atlético de Madrid,13,5-3,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Al-Awwal Park,Riyadh,523,2868
+4259187,2024-01-18T20:30:00+00:00,True,CDR,5,Atlético de Madrid,13,Real Madrid,418,4-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,523
+4112830,2024-01-22T20:00:00+00:00,True,ES1,21,Granada CF,16795,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,47797,2868
+4270171,2024-01-25T20:00:00+00:00,True,CDR,6,Atlético de Madrid,13,Sevilla FC,368,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1553
+4112842,2024-01-28T20:00:00+00:00,True,ES1,22,Atlético de Madrid,13,Valencia CF,1049,2-0,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,19552
+4112817,2024-01-31T20:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Rayo Vallecano,367,2-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,28876
+4113042,2024-02-04T20:00:00+00:00,True,ES1,23,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,523,2868
+4113176,2024-02-17T13:00:00+00:00,True,ES1,25,Atlético de Madrid,13,UD Las Palmas,472,5-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,23730
+4243691,2024-02-20T20:00:00+00:00,True,CL,7,Inter Milan,46,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""4243699"", ""home"": 5, ""away"": 3, ""homeClubId"": ""13"", ""awayClubId"": ""46"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Giuseppe Meazza,Milano,21624,2868
+4113025,2024-02-24T20:00:00+00:00,True,ES1,26,UD Almería,3302,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,bench,UD Almería Stadium,Almería,10781,2868
+4275926,2024-02-29T20:30:00+00:00,True,CDR,8,Athletic Bilbao,621,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,"{""gameId"": ""4275924"", ""home"": 0, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""621"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,San Mamés,Bilbao,1559,2868
+4113006,2024-03-03T15:15:00+00:00,True,ES1,27,Atlético de Madrid,13,Real Betis Balompié,150,2-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1558
+4113002,2024-03-09T15:15:00+00:00,True,ES1,28,Cádiz CF,2687,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,JP Financial,Cádiz,7827,2868
+4243699,2024-03-13T20:00:00+00:00,True,CL,8,Atlético de Madrid,13,Inter Milan,46,5-3,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""4243691"", ""home"": 1, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Riyadh Air Metropolitano,Madrid,2868,21624
+4112985,2024-03-17T20:00:00+00:00,True,ES1,29,Atlético de Madrid,13,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,59876
+4112982,2024-04-01T19:00:00+00:00,True,ES1,30,Villarreal CF,1050,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,bench,La Cerámica,Villarreal,5095,2868
+4312022,2024-04-10T19:00:00+00:00,True,CL,9,Atlético de Madrid,13,Borussia Dortmund,16,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""4312026"", ""home"": 4, ""away"": 2, ""homeClubId"": ""16"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Riyadh Air Metropolitano,Madrid,2868,14226
+4113016,2024-04-13T12:00:00+00:00,True,ES1,31,Atlético de Madrid,13,Girona FC,12321,3-1,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,33636
+4312026,2024-04-16T19:00:00+00:00,True,CL,10,Borussia Dortmund,16,Atlético de Madrid,13,4-2,none,none,RegularlyTerminated,"{""gameId"": ""4312022"", ""home"": 2, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""16"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,SIGNAL IDUNA PARK,Dortmund,14226,2868
+4112929,2024-04-21T16:30:00+00:00,True,ES1,32,Deportivo Alavés,1108,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,bench,Mendizorroza,Vitoria-Gasteiz,6444,2868
+4112941,2024-04-27T19:00:00+00:00,True,ES1,33,Atlético de Madrid,13,Athletic Bilbao,621,3-1,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,1559
+4112919,2024-05-15T20:00:00+00:00,True,ES1,36,Getafe CF,3709,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,bench,Coliseum,Getafe,6440,2868
+4112901,2024-05-25T14:15:00+00:00,True,ES1,38,Real Sociedad,681,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,bench,Anoeta,San Sebastián,33333,2868
+4361558,2024-08-23T19:30:00+00:00,True,ES1,2,Sevilla FC,368,Villarreal CF,1050,1-2,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,5095
+4361566,2024-08-27T17:00:00+00:00,True,ES1,3,RCD Mallorca,237,Sevilla FC,368,0-0,none,none,RegularlyTerminated,,,True,start,Mallorca Son Moix,Palma de Mallorca,29192,23730
+4405332,2024-09-20T19:00:00+00:00,True,ES1,6,Deportivo Alavés,1108,Sevilla FC,368,2-1,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,6444,23730
+4405342,2024-09-24T17:00:00+00:00,True,ES1,7,Sevilla FC,368,Real Valladolid CF,366,2-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,50425
+4407663,2024-12-02T20:00:00+00:00,True,ES1,15,Sevilla FC,368,CA Osasuna,331,1-1,none,none,RegularlyTerminated,,,True,bench,Ramón Sánchez-Pizjuán,Sevilla,23730,19601
+4500280,2024-12-05T20:00:00+00:00,True,CDR,3,UE Olot,38456,Sevilla FC,368,1-3,none,none,RegularlyTerminated,,,True,start,Municipal d’Olot,Olot,47091,23730
+4407685,2024-12-08T20:00:00+00:00,True,ES1,16,Atlético de Madrid,13,Sevilla FC,368,4-3,none,none,RegularlyTerminated,,,True,bench,Riyadh Air Metropolitano,Madrid,2868,23730
+4407710,2024-12-14T17:30:00+00:00,True,ES1,17,Sevilla FC,368,Celta de Vigo,940,1-0,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,97955
+4506886,2025-01-04T16:30:00+00:00,True,CDR,4,UD Almería,3302,Sevilla FC,368,4-1,none,none,RegularlyTerminated,,,True,start,UD Almería Stadium,Almería,24307,23730
+4407717,2025-01-11T20:00:00+00:00,True,ES1,19,Sevilla FC,368,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,16410
+4407724,2025-01-18T13:00:00+00:00,True,ES1,20,Girona FC,12321,Sevilla FC,368,1-2,none,none,RegularlyTerminated,,,True,start,Montilivi,Girona,33636,23730
+4407753,2025-01-25T17:30:00+00:00,True,ES1,21,Sevilla FC,368,RCD Espanyol Barcelona,714,1-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,6446
+4407775,2025-02-01T13:00:00+00:00,True,ES1,22,Getafe CF,3709,Sevilla FC,368,0-0,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,23730
+4407770,2025-02-09T20:00:00+00:00,True,ES1,23,Sevilla FC,368,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,67
+4407542,2025-02-24T20:00:00+00:00,True,ES1,25,Sevilla FC,368,RCD Mallorca,237,1-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,29192
+4407737,2025-03-01T15:15:00+00:00,True,ES1,26,Rayo Vallecano,367,Sevilla FC,368,1-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,107085,23730
+4407788,2025-03-09T20:00:00+00:00,True,ES1,27,Real Sociedad,681,Sevilla FC,368,0-1,none,none,RegularlyTerminated,,,True,start,Anoeta,San Sebastián,33333,23730
+4407527,2025-03-16T15:15:00+00:00,True,ES1,28,Sevilla FC,368,Athletic Bilbao,621,0-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,23730,1559
+4407556,2025-03-30T19:00:00+00:00,True,ES1,29,Real Betis Balompié,150,Sevilla FC,368,2-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,23730
+4407549,2025-04-06T14:15:00+00:00,True,ES1,30,Sevilla FC,368,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,bench,Ramón Sánchez-Pizjuán,Sevilla,23730,2868
+4407632,2025-04-11T19:00:00+00:00,True,ES1,31,Valencia CF,1049,Sevilla FC,368,1-0,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,16410,23730
+4407642,2025-04-20T16:30:00+00:00,True,ES1,32,Sevilla FC,368,Deportivo Alavés,1108,1-1,none,none,RegularlyTerminated,,,True,bench,Ramón Sánchez-Pizjuán,Sevilla,1550,38808
+4407620,2025-04-24T17:00:00+00:00,True,ES1,33,CA Osasuna,331,Sevilla FC,368,1-0,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,19601,1550
+4407613,2025-05-04T14:15:00+00:00,True,ES1,34,Sevilla FC,368,CD Leganés,1244,2-2,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,1550,43500
+4407597,2025-05-10T14:15:00+00:00,True,ES1,35,Celta de Vigo,940,Sevilla FC,368,3-2,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,97955,1550
+4407582,2025-05-13T19:30:00+00:00,True,ES1,36,Sevilla FC,368,UD Las Palmas,472,1-0,none,none,RegularlyTerminated,,,True,bench,Ramón Sánchez-Pizjuán,Sevilla,1550,25435
+4624192,2025-08-01T00:30:00+00:00,True,BRC,5,CR Flamengo,614,Clube Atlético Mineiro,330,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""4624197"", ""home"": 4, ""away"": 3, ""homeClubId"": ""330"", ""awayClubId"": ""614"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,4732
+4582299,2025-08-03T21:30:00+00:00,True,BRA1,18,Ceará Sporting Club,2029,CR Flamengo,614,1-1,none,none,RegularlyTerminated,,,True,bench,Estádio Governador Plácido Castelo,"Fortaleza, Ceará",14262,128436
+4624197,2025-08-06T22:00:00+00:00,True,BRC,6,Clube Atlético Mineiro,330,CR Flamengo,614,4-3,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""4624192"", ""home"": 0, ""away"": 1, ""homeClubId"": ""614"", ""awayClubId"": ""330"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Arena MRV,Belo Horizonte ,4732,128436
+4582312,2025-08-17T21:30:00+00:00,True,BRA1,20,Sport Club Internacional,6600,CR Flamengo,614,1-3,none,none,RegularlyTerminated,,,True,start,Estádio Beira-Rio,"Porto Alegre, Rio Grande do Sul",32869,128436
+4618781,2025-08-21T00:30:00+00:00,True,CLI,14,Sport Club Internacional,6600,CR Flamengo,614,0-2,none,none,RegularlyTerminated,"{""gameId"": ""4618773"", ""home"": 1, ""away"": 0, ""homeClubId"": ""614"", ""awayClubId"": ""6600"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Beira-Rio,"Porto Alegre, Rio Grande do Sul",32869,128436
+4582040,2025-08-26T00:00:00+00:00,True,BRA1,21,CR Flamengo,614,Esporte Clube Vitória,2125,8-0,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,47350
+4582265,2025-08-31T19:00:00+00:00,True,BRA1,22,CR Flamengo,614,Grêmio Foot-Ball Porto Alegrense,210,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,4734
+4582199,2025-09-14T19:00:00+00:00,True,BRA1,23,Esporte Clube Juventude,10492,CR Flamengo,614,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Alfredo Jaconi ,Caxias do Sul (RS),72121,128436
+4733822,2025-09-19T00:30:00+00:00,True,CLI,15,CR Flamengo,614,Club Estudiantes de La Plata,288,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""4733823"", ""home"": 3, ""away"": 4, ""homeClubId"": ""288"", ""awayClubId"": ""614"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,42453
+4582274,2025-09-21T20:30:00+00:00,True,BRA1,24,CR Flamengo,614,Clube de Regatas Vasco da Gama,978,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,41120
+4733823,2025-09-26T00:30:00+00:00,True,CLI,16,Club Estudiantes de La Plata,288,CR Flamengo,614,3-4,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""4733822"", ""home"": 2, ""away"": 1, ""homeClubId"": ""614"", ""awayClubId"": ""288"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Jorge Luis Hirschi,La Plata,42453,128436
+4582242,2025-09-28T23:30:00+00:00,True,BRA1,25,Sport Club Corinthians Paulista,199,CR Flamengo,614,1-2,none,none,RegularlyTerminated,,,True,start,Neo Química Arena ,São Paulo,4724,128436
+4582250,2025-10-02T23:30:00+00:00,True,BRA1,26,CR Flamengo,614,Cruzeiro Esporte Clube,609,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,10682
+4582263,2025-10-19T19:00:00+00:00,True,BRA1,29,CR Flamengo,614,Sociedade Esportiva Palmeiras,1023,3-2,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,23009
+4582319,2025-10-25T22:30:00+00:00,True,BRA1,30,Fortaleza Esporte Clube,10870,CR Flamengo,614,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Governador Plácido Castelo,"Fortaleza, Ceará",26842,128436
+4715810,2025-10-30T00:30:00+00:00,True,CLI,18,Racing Club,1444,CR Flamengo,614,0-0,none,none,RegularlyTerminated,"{""gameId"": ""4715808"", ""home"": 1, ""away"": 0, ""homeClubId"": ""614"", ""awayClubId"": ""1444"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Presidente Perón,Avellaneda,4876,128436
+4582230,2025-11-02T00:00:00+00:00,True,BRA1,31,CR Flamengo,614,Sport Club do Recife,8718,3-0,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,64150
+4582330,2025-11-06T00:30:00+00:00,True,BRA1,32,São Paulo Futebol Clube,585,CR Flamengo,614,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,35676,128436
+4726113,2025-11-09T21:30:00+00:00,True,BRA1,33,CR Flamengo,614,Santos FC,221,3-2,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,45679
+4582119,2025-11-15T21:30:00+00:00,True,BRA1,12,Sport Club do Recife,8718,CR Flamengo,614,1-5,none,none,RegularlyTerminated,,,True,start,Itaipava Arena Pernambuco,Recife,64150,128436
+4726123,2025-11-20T00:30:00+00:00,True,BRA1,34,Fluminense Football Club,2462,CR Flamengo,614,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,6890,128436
+4726153,2025-12-04T00:30:00+00:00,True,BRA1,37,CR Flamengo,614,Ceará Sporting Club,2029,1-0,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,128436,82979
+4732488,2025-12-10T17:00:00+00:00,True,FIC1,2,CD Cruz Azul,3711,CR Flamengo,614,1-2,none,none,RegularlyTerminated,,,True,bench,Ahmed bin Ali Stadium,Al Rayyan,44623,128436
+4785105,2025-12-17T17:00:00+00:00,True,FIC1,4,Paris Saint-Germain,583,CR Flamengo,614,3-2,n.E.,after_shootout,RegularlyTerminated,,,True,bench,Ahmed bin Ali Stadium,Al Rayyan,6499,128436
+4810927,2026-04-19T22:30:00+00:00,True,BRA1,12,CR Flamengo,614,Esporte Clube Bahia,10010,2-0,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,50290
+4867981,2026-04-23T00:30:00+00:00,True,BRC,5,CR Flamengo,614,Esporte Clube Vitória,2125,2-1,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,22198
+4810922,2026-04-26T23:30:00+00:00,True,BRA1,13,Clube Atlético Mineiro,330,CR Flamengo,614,0-4,none,none,RegularlyTerminated,,,True,bench,Arena MRV,Belo Horizonte ,42453,10682
+4861551,2026-04-30T00:30:00+00:00,True,CLI,9,Club Estudiantes de La Plata,288,CR Flamengo,614,1-1,none,none,RegularlyTerminated,,,True,bench,Jorge Luis Hirschi,La Plata,47797,10682
+4810907,2026-05-03T19:00:00+00:00,True,BRA1,14,CR Flamengo,614,Clube de Regatas Vasco da Gama,978,2-2,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,4728
+4810904,2026-05-17T22:30:00+00:00,True,BRA1,16,Club Athletico Paranaense,679,CR Flamengo,614,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,41640,10682
+4810887,2026-05-24T00:00:00+00:00,True,BRA1,17,CR Flamengo,614,Sociedade Esportiva Palmeiras,1023,0-3,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,23009
+4878480,2026-05-27T00:30:00+00:00,True,CLI,12,CR Flamengo,614,Cusco FC,28999,3-0,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,58917
+4810882,2026-05-30T19:00:00+00:00,True,BRA1,18,CR Flamengo,614,Coritiba Foot Ball Club,776,3-0,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,110764
+4811007,2026-09-02T22:30:00+00:00,True,BRA1,4,CR Flamengo,614,Mirassol Futebol Clube (SP),3876,2-0,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,65455
+4810806,2026-09-06T19:00:00+00:00,True,BRA1,26,Clube do Remo (PA),10997,CR Flamengo,614,0-1,none,none,RegularlyTerminated,,,True,bench,Estádio Estadual Jornalista Edgar Augusto Proença,Belém,14262,10682
+5024666,2026-09-18T00:30:00+00:00,True,CLI,16,CR Flamengo,614,Independiente del Valle,19309,1-1,none,none,RegularlyTerminated,"{""gameId"": ""5024655"", ""home"": 0, ""away"": 2, ""homeClubId"": ""19309"", ""awayClubId"": ""614"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,112209
+4810777,2026-09-20T21:30:00+00:00,True,BRA1,28,CR Flamengo,614,Red Bull Bragantino,8793,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,5667
+4810769,2026-10-08T22:30:00+00:00,True,BRA1,29,Santos FC,221,CR Flamengo,614,2-2,none,none,RegularlyTerminated,,,True,bench,Estádio Urbano Caldeira,Santos,4732,10682
+4810757,2026-10-11T20:30:00+00:00,True,BRA1,30,CR Flamengo,614,Fluminense Football Club,2462,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,38610
+5024683,2026-10-16T00:30:00+00:00,True,CLI,17,Club Estudiantes de La Plata,288,CR Flamengo,614,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""5024685"", ""home"": 2, ""away"": 3, ""homeClubId"": ""614"", ""awayClubId"": ""288"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Jorge Luis Hirschi,La Plata,47797,10682
+4810717,2026-11-04T22:30:00+00:00,True,BRA1,34,CR Flamengo,614,Grêmio Foot-Ball Porto Alegrense,210,3-1,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,4728
+4810677,2026-11-18T23:30:00+00:00,True,BRA1,35,CR Flamengo,614,Club Athletico Paranaense,679,2-1,none,none,RegularlyTerminated,,,True,bench,Estádio Jornalista Mário Filho ,Rio de Janeiro,10682,41640
+4810710,2026-11-21T19:30:00+00:00,True,BRA1,36,Sociedade Esportiva Palmeiras,1023,CR Flamengo,614,1-1,none,none,RegularlyTerminated,,,True,bench,Nubank Parque,São Paulo,23009,10682

@@ -1,0 +1,17 @@
+{"preset":"moutinho","name":"주앙 무티뉴","prefix":"JMO",
+ "clubs":[
+  {"key":"spojmo","name":"스포르팅 CP","short":"스포르팅","years":"2005~2010","until":"2010-07-01"},
+  {"key":"porjmo","name":"FC 포르투","short":"포르투","years":"2010~2013","until":"2013-07-01"},
+  {"key":"monjmo","name":"AS 모나코","short":"모나코","years":"2013~2018","until":"2018-07-01"},
+  {"key":"woljmo","name":"울버햄프턴 원더러스","short":"울버햄프턴","years":"2018~2023","until":"2023-07-01"},
+  {"key":"brajmo","name":"SC 브라가","short":"브라가","years":"2023~","until":null}],
+ "season":{"calendar":[],"jul10":["spojmo","porjmo","monjmo","brajmo"],"jul1":[]},
+ "pos":"CM","pos_sub":["AM","DM"],"flag":"PT","retired":false,
+ "colors":{"spojmo":["#008057","#FFFFFF"],"porjmo":["#0122EB","#FFFFFF"],"monjmo":["#E11A22","#FFFFFF"],"woljmo":["#FDB913","#231F20"],"brajmo":["#FF0000","#FFFFFF"]},
+ "hon":{"t":{"LG":["16/17 모나코","12/13 포르투","11/12 포르투","10/11 포르투"],
+             "UEL":["10/11 포르투"],
+             "DC":["10/11 포르투","07/08 스포르팅","06/07 스포르팅"],
+             "LC":["23/24 브라가"],
+             "SC":["12/13 포르투","11/12 포르투","10/11 포르투","08/09 스포르팅","07/08 스포르팅"]},
+        "o":[],
+        "a":{"FOY":["18/19 울버햄프턴 (서포터 선정)","12/13 포르투"]}}}

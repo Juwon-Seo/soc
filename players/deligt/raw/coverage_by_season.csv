@@ -1,0 +1,13 @@
+club,season,wiki_en_apps,wiki_en_goals,tm_games,tm_goals,tm_assists,tm_minutes,tm_by_comp,games_with_lineup_level_second_source,games_without,match_level_additions,note
+Ajax,2016-17,23,3,23,3,0,1615,EL:9 NL1:11 NLP:3,23,0,0,"1군 데뷔 2016-09-21 KNVB컵 빌럼 II 원정(골). 같은 시즌 용 아약스(에이르스터 디비시) 17경기 1골은 2군 — 범위 밖(TM clubId 8817 NL2 17경기, tm_games_all.csv에만). 2016-08 챔스 예선(CLQ) PAOK in squad·로스토프 not in squad로 미출전, 2016-08~09 1군 경기 다수는 TM played for a different team(용 아약스 출전)"
+Ajax,2017-18,39,3,39,3,3,3467,CLQ:2 ELQ:2 NL1:33 NLP:2,39,0,0,2017-07-26·08-02 챔스 예선 3라운드 니스 2경기는 7월 경기 — en.wiki 표는 2017-18에 넣음(이 표도 7월 경기를 새 시즌으로 셈). 2017-18 에레디비시 경기는 ESPN 해설 없음(명단만)
+Ajax,2018-19,55,7,55,7,4,4848,CL:11 CLQ:6 NL1:33 NLP:5,54,1,0,2018-09-02 비테서 원정: ESPN 명단 비어 있음 → afc-ajax.info 경기 페이지 선발 확인(web_checks.csv) | 두 번째 명단 출처 없음: 2018-09-02 NL1 Vitesse Arnhem
+Juventus,2019-20,39,4,39,4,1,3349,CIT:4 CL:6 IT1:29,39,0,0,"2020-06-17 코파 이탈리아 결승: 연장 없이 바로 승부차기(TM 90분, web_checks.csv). 2020-08 챔스 16강 2차전 리옹(2020-08-07)은 2019-20"
+Juventus,2020-21,36,1,36,1,1,2986,CIT:4 CL:5 IT1:27,36,0,0,
+Juventus,2021-22,42,3,42,3,1,3691,CIT:4 CL:7 IT1:31,42,0,0,
+Bayern Munich,2022-23,43,3,43,3,1,3390,CL:7 DFB:4 DFL:1 L1:31,43,0,0,"DFL 슈퍼컵 2022-07-30 라이프치히(12분) — 7월 경기, en.wiki는 2022-23 Other"
+Bayern Munich,2023-24,30,2,30,2,1,1924,CL:6 DFB:1 DFL:1 L1:22,30,0,0,DFL 슈퍼컵 2023-08-12 라이프치히(45분)
+Manchester United,2024-25,42,2,42,2,0,3116,CGB:2 EL:9 FAC:2 GB1:29,42,0,0,
+Manchester United,2025-26,14,1,14,1,0,1215,CGB:1 GB1:13,14,0,0,
+Manchester United,2026-27,6,0,6,0,0,428,CL:3 GB1:3,6,0,0,"진행 중 시즌: TM 2026-12-08 챔스 라이프치히까지 출전 6경기(리그 3·챔스 3). 이후 2026-12-13·12-20 리그 not in squad. en.wiki 표 ""match played 8 December 2026"""
+"Jong Ajax (범위 밖, 2군)",2016-17,17,1,17,,,,NL2:17 (TM clubId 8817),,,0,"에이르스터 디비시(2부) 2군 — 프롬프트대로 범위 밖, 표시만"

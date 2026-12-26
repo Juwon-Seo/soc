@@ -1,0 +1,67 @@
+{
+ "preset": "mctominay",
+ "name": "스콧 맥토미니",
+ "prefix": "SMT",
+ "clubs": [
+  {
+   "key": "munsm",
+   "name": "맨체스터 유나이티드",
+   "short": "맨유",
+   "years": "2017~2024",
+   "until": "2024-08-30"
+  },
+  {
+   "key": "napsm",
+   "name": "나폴리",
+   "short": "나폴리",
+   "years": "2024~",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CM",
+ "flag": "SCO",
+ "retired": false,
+ "hon": {
+  "t": {
+   "LG": [
+    "24/25 나폴리"
+   ],
+   "DC": [
+    "2024 맨유"
+   ],
+   "LC": [
+    "2023 맨유"
+   ],
+   "SC": [
+    "25/26 나폴리"
+   ]
+  },
+  "o": [],
+  "a": {
+   "POY": [
+    "24/25 세리에A · 사무국",
+    "24/25 세리에A · AIC(선수협회)"
+   ],
+   "XI": [
+    "25/26 세리에A · AIC(선수협회)",
+    "24/25 세리에A · AIC(선수협회)"
+   ]
+  }
+ },
+ "colors": {
+  "munsm": [
+   "#DA020E",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "napsm": [
+   "#1E8EC9",
+   "#FFFFFF"
+  ]
+ }
+}

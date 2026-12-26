@@ -1,0 +1,17 @@
+{
+ "preset": "aurier", "name": "세르주 오리에", "prefix": "AUR",
+ "clubs": [
+  {"key": "lenaur", "name": "RC 랑스", "short": "랑스", "years": "2009~2012", "until": "2012-01-25"},
+  {"key": "tfcaur", "name": "툴루즈", "short": "툴루즈", "years": "2012~2014", "until": "2014-07-15"},
+  {"key": "psgaur", "name": "파리 생제르맹", "short": "PSG", "years": "2014~2017", "until": "2017-08-31"},
+  {"key": "totaur", "name": "토트넘 홋스퍼", "short": "토트넘", "years": "2017~2021", "until": "2021-09-01"},
+  {"key": "vilaur", "name": "비야레알", "short": "비야레알", "years": "2021~2022", "until": "2022-08-01"},
+  {"key": "nfoaur", "name": "노팅엄 포리스트", "short": "포리스트", "years": "2022~2024", "until": "2024-02-01"},
+  {"key": "galaur", "name": "갈라타사라이", "short": "갈라타사라이", "years": "2024", "until": "2024-08-01"},
+  {"key": "peraur", "name": "페르세폴리스", "short": "페르세폴리스", "years": "2025", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["lenaur"], "jul1": []},
+ "pos": "RB", "pos_sub": ["RM", "CB"], "flag": "CI", "retired": true,
+ "colors": {"lenaur": ["#FF0000", "#FFD700"], "tfcaur": ["#3C0082", "#FFFFFF"], "psgaur": ["#003665", "#D32A31", "#FFFFFF"], "totaur": ["#FFFFFF", "#132257"], "vilaur": ["#FFE114", "#005187"], "nfoaur": ["#DD0000", "#FFFFFF"], "galaur": ["#A32638", "#FFB300"], "peraur": ["#E50000", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["23/24 갈라타사라이", "15/16 PSG", "14/15 PSG"], "DC": ["16/17 PSG", "15/16 PSG"], "LC": ["16/17 PSG", "15/16 PSG", "14/15 PSG"], "SC": ["16/17 PSG", "15/16 PSG"]}, "o": [], "a": {"XI": ["15/16 리그1 · UNFP(선수협회)", "13/14 리그1 · UNFP(선수협회)"]}}
+}

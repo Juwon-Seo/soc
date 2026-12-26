@@ -1,0 +1,79 @@
+kind,team,teamId,start,end,season,tournament,leagueId,apps,goals,assists,uncertain
+senior_team,Hellas Verona,9876,2013-07-05T00:00:00,2016-06-30T00:00:00,,,,100,51,9,False
+senior_team,Fiorentina,8535,2012-08-31T00:00:00,2013-06-30T00:00:00,,,,28,8,2,False
+senior_team,Al-Nasr SC,102123,2012-01-30T00:00:00,2012-06-30T00:00:00,,,,13,5,1,False
+senior_team,Juventus,9885,2011-01-07T00:00:00,2012-01-30T00:00:00,,,,15,2,2,False
+senior_team,Genoa,10233,2010-08-01T00:00:00,2011-01-07T00:00:00,,,,18,7,3,False
+senior_team,Bayern München,9823,2010-07-01T00:00:00,2010-07-31T00:00:00,,,,,,,False
+senior_team,Roma,8686,2010-01-01T00:00:00,2010-07-01T00:00:00,,,,17,5,1,False
+senior_team,Bayern München,9823,2007-07-01T00:00:00,2009-12-31T00:00:00,,,,72,50,9,False
+senior_team,Bayern München II,8264,2009-09-01T00:00:00,2009-09-30T00:00:00,,,,2,0,0,False
+senior_team,Fiorentina,8535,2005-07-01T00:00:00,2007-06-30T00:00:00,,,,67*,47*,0*,True
+senior_team,Palermo,8540,2003-07-01T00:00:00,2005-06-30T00:00:00,,,,,,,False
+senior_team,Brescia,9858,2001-07-01T00:00:00,2003-06-30T00:00:00,,,,,,,False
+senior_team,Vicenza,9877,2000-08-01T00:00:00,2001-06-01T00:00:00,,,,,,,False
+senior_team,Treviso,9871,1999-07-01T00:00:00,2000-06-30T00:00:00,,,,,,,False
+senior_team,Empoli,8534,1996-08-01T00:00:00,1997-06-01T00:00:00,,,,,,,False
+senior_team,Modena,9887,1994-08-01T00:00:00,1996-06-01T00:00:00,,,,,,,False
+senior_season,Hellas Verona,9876,,,2015/2016,TOTAL,,25,7,0,
+senior_season_tournament,Hellas Verona,9876,,,2015/2016,Serie A,55,23,6,0,
+senior_season_tournament,Hellas Verona,9876,,,2015/2016,Coppa Italia,141,2,1,0,
+senior_season,Hellas Verona,9876,,,2014/2015,TOTAL,,39,23,2,
+senior_season_tournament,Hellas Verona,9876,,,2014/2015,Serie A,55,38,22,2,
+senior_season_tournament,Hellas Verona,9876,,,2014/2015,Coppa Italia,141,1,1,0,
+senior_season,Hellas Verona,9876,,,2013/2014,TOTAL,,36,21,7,
+senior_season_tournament,Hellas Verona,9876,,,2013/2014,Serie A,55,34,20,7,
+senior_season_tournament,Hellas Verona,9876,,,2013/2014,Coppa Italia,141,2,1,0,
+senior_season,Fiorentina,8535,,,2012/2013,TOTAL,,28,8,2,
+senior_season_tournament,Fiorentina,8535,,,2012/2013,Serie A,55,27,8,2,
+senior_season_tournament,Fiorentina,8535,,,2012/2013,Coppa Italia,141,1,0,0,
+senior_season,Al-Nasr SC,102123,,,2012,TOTAL,,3,0,1,
+senior_season_tournament,Al-Nasr SC,102123,,,2012,AFC Champions League Elite,525,3,0,1,
+senior_season,Al-Nasr SC,102123,,,2011/2012,TOTAL,,10,5,0,
+senior_season_tournament,Al-Nasr SC,102123,,,2011/2012,Pro League,538,8,3,undefined,
+senior_season_tournament,Al-Nasr SC,102123,,,2011/2012,League Cup,11027,2,2,undefined,
+senior_season,Juventus,9885,,,2010/2011,TOTAL,,15,2,2,
+senior_season_tournament,Juventus,9885,,,2010/2011,Serie A,55,14,2,2,
+senior_season_tournament,Juventus,9885,,,2010/2011,Coppa Italia,141,1,0,undefined,
+senior_season,Genoa,10233,,,2010/2011,TOTAL,,18,7,3,
+senior_season_tournament,Genoa,10233,,,2010/2011,Serie A,55,16,3,3,
+senior_season_tournament,Genoa,10233,,,2010/2011,Coppa Italia,141,2,4,undefined,
+senior_season,Roma,8686,,,2009/2010,TOTAL,,17,5,1,
+senior_season_tournament,Roma,8686,,,2009/2010,Serie A,55,15,5,1,
+senior_season_tournament,Roma,8686,,,2009/2010,Coppa Italia,141,2,0,undefined,
+senior_season,Bayern München,9823,,,2009/2010,TOTAL,,8,1,0,
+senior_season_tournament,Bayern München,9823,,,2009/2010,Bundesliga,54,4,0,0,
+senior_season_tournament,Bayern München,9823,,,2009/2010,DFB Pokal,209,2,1,undefined,
+senior_season_tournament,Bayern München,9823,,,2009/2010,Champions League,42,2,0,0,
+senior_season,Bayern München,9823,,,2008/2009,TOTAL,,33,17,9,
+senior_season_tournament,Bayern München,9823,,,2008/2009,Bundesliga,54,25,14,6,
+senior_season_tournament,Bayern München,9823,,,2008/2009,Champions League,42,8,3,3,
+senior_season,Bayern München,9823,,,2007/2008,TOTAL,,31,32,0,
+senior_season_tournament,Bayern München,9823,,,2007/2008,Bundesliga,54,31,24,undefined,
+senior_season_tournament,Bayern München,9823,,,2007/2008,Europa League,73,,8,,
+senior_season,Bayern München II,8264,,,2009/2010,TOTAL,,2,0,0,
+senior_season_tournament,Bayern München II,8264,,,2009/2010,3. Liga,208,2,0,undefined,
+senior_season,Fiorentina,8535,,,2006/2007,TOTAL,,29,16,0,
+senior_season_tournament,Fiorentina,8535,,,2006/2007,Serie A,55,29,16,undefined,
+senior_season,Fiorentina,8535,,,2005/2006,TOTAL,,38,31,0,
+senior_season_tournament,Fiorentina,8535,,,2005/2006,Serie A,55,38,31,undefined,
+national team_team,Italy,8204,2004-01-01T00:00:00,2009-12-30T00:00:00,,,,47*,15*,0*,True
+national team_season,Italy,8204,,,2010,TOTAL,,3,0,0,
+national team_season_tournament,Italy,8204,,,2010,World Cup Qualification UEFA,10195,3,0,undefined,
+national team_season,Italy,8204,,,2009,TOTAL,,5,0,0,
+national team_season_tournament,Italy,8204,,,2009,Confederations Cup,43,3,0,undefined,
+national team_season_tournament,Italy,8204,,,2009,Friendlies,114,2,0,undefined,
+national team_season,Italy,8204,,,2008,TOTAL,,14,7,0,
+national team_season_tournament,Italy,8204,,,2008,EURO,50,4,0,undefined,
+national team_season_tournament,Italy,8204,,,2008,EURO Qualification,10607,6,5,undefined,
+national team_season_tournament,Italy,8204,,,2008,Friendlies,114,4,2,undefined,
+national team_season,Italy,8204,,,2007,TOTAL,,1,0,0,
+national team_season_tournament,Italy,8204,,,2007,Friendlies,114,1,0,undefined,
+national team_season,Italy,8204,,,2006,TOTAL,,17,7,0,
+national team_season_tournament,Italy,8204,,,2006,World Cup Qualification UEFA,10195,8,4,undefined,
+national team_season_tournament,Italy,8204,,,2006,World Cup,77,6,2,0,
+national team_season_tournament,Italy,8204,,,2006,Friendlies,114,3,1,undefined,
+national team_season,Italy,8204,,,2005,TOTAL,,5,1,0,
+national team_season_tournament,Italy,8204,,,2005,Friendlies,114,5,1,undefined,
+national team_season,Italy,8204,,,2004,TOTAL,,2,0,0,
+national team_season_tournament,Italy,8204,,,2004,Friendlies,114,2,0,undefined,

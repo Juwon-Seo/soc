@@ -1,0 +1,15 @@
+{
+ "preset": "mazraoui", "name": "누사이르 마즈라위", "prefix": "NMZ",
+ "clubs": [
+  {"key": "ajxnmz", "name": "아약스", "short": "아약스", "years": "2018~2022", "until": "2022-07-01"},
+  {"key": "baynmz", "name": "바이에른 뮌헨", "short": "바이에른", "years": "2022~2024", "until": "2024-08-13"},
+  {"key": "munnmz", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2024~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["ajxnmz", "baynmz"], "jul1": []},
+ "pos": "RB", "pos_sub": ["CB", "RM"], "flag": "MA", "retired": false,
+ "colors": {"ajxnmz": ["#FFFFFF", "#D2122E"], "baynmz": ["#DC052D", "#FFFFFF", "#0066B2"], "munnmz": ["#DA020E", "#FFFFFF", "#000000"]},
+ "hon": {
+  "t": {"LG": ["22/23 바이에른", "21/22 아약스", "20/21 아약스", "18/19 아약스"], "DC": ["20/21 아약스", "18/19 아약스"], "SC": ["22/23 바이에른"]},
+  "o": [], "a": {}
+ }
+}

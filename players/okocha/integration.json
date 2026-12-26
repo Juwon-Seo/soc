@@ -1,0 +1,14 @@
+{"preset":"okocha","name":"제이제이 오코차","prefix":"OKO",
+ "clubs":[
+  {"key":"ffmok","name":"아인트라흐트 프랑크푸르트","short":"프랑크푸르트","years":"1992~1996","until":"1996-07-01"},
+  {"key":"fenok","name":"페네르바체","short":"페네르바체","years":"1996~1998","until":"1998-07-01"},
+  {"key":"psgok","name":"파리 생제르맹","short":"PSG","years":"1998~2002","until":"2002-07-01"},
+  {"key":"bolok","name":"볼턴 원더러스","short":"볼턴","years":"2002~2006","until":"2007-07-01"},
+  {"key":"hulok","name":"헐 시티","short":"헐 시티","years":"2007~2008","until":null}],
+ "season":{"calendar":[],"jul10":[],"jul1":["ffmok","psgok"]},
+ "pos":"AM","pos_sub":["SS","RW"],"flag":"NG","retired":true,
+ "colors":{"ffmok":["#000000","#E1000F","#FFFFFF"],"fenok":["#FFED00","#163962"],"psgok":["#003665","#D32A31","#FFFFFF"],
+           "bolok":["#FFFFFF","#263C7E","#CE1126"],"hulok":["#F5A12D","#000000"]},
+ "hon":{"t":{"SC":["98/99 PSG"]},
+        "o":[["UEFA 인터토토컵","01/02 PSG"]],
+        "a":{"FOY":["02/03 볼턴"]}}}

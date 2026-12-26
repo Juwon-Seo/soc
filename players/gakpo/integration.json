@@ -1,0 +1,30 @@
+{
+ "preset": "gakpo",
+ "name": "코디 학포",
+ "prefix": "CGK",
+ "clubs": [
+  {"key": "psvcgk", "name": "PSV 에인트호번", "short": "PSV", "years": "2018~2022", "until": "2023-01-01"},
+  {"key": "livcgk", "name": "리버풀", "short": "리버풀", "years": "2023~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["psvcgk", "livcgk"], "jul1": []},
+ "pos": "LW",
+ "flag": "NL",
+ "retired": false,
+ "hon": {
+  "t": {
+   "LG": ["24/25 리버풀", "17/18 PSV"],
+   "DC": ["21/22 PSV"],
+   "LC": ["2024 리버풀"],
+   "SC": ["22/23 PSV", "21/22 PSV"]
+  },
+  "o": [],
+  "a": {
+   "FOY": ["2022 PSV"],
+   "TOP": ["24/25 리그컵 5골"]
+  }
+ },
+ "colors": {
+  "psvcgk": ["#ED1C24", "#FFFFFF"],
+  "livcgk": ["#C8102E", "#FFFFFF"]
+ }
+}

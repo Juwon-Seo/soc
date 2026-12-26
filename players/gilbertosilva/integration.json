@@ -1,0 +1,18 @@
+{"preset":"gilbertosilva","name":"질베르투 실바","prefix":"GSV",
+ "clubs":[
+  {"key":"amegsv","name":"아메리카 미네이루","short":"아메리카-MG","years":"1997~1999","until":"2000-01-01"},
+  {"key":"atmgsv","name":"아틀레치쿠 미네이루","short":"아틀레치쿠-MG","years":"2000~2002, 2013","until":"2002-07-01"},
+  {"key":"arsgsv","name":"아스널","short":"아스널","years":"2002~2008","until":"2008-07-01"},
+  {"key":"paogsv","name":"파나티나이코스","short":"파나티나이코스","years":"2008~2011","until":"2011-07-01"},
+  {"key":"gregsv","name":"그레미우","short":"그레미우","years":"2011~2012","until":"2013-01-01"},
+  {"key":"atmgsv","name":"아틀레치쿠 미네이루","short":"아틀레치쿠-MG","years":"2000~2002, 2013","until":null}],
+ "season":{"calendar":["amegsv","atmgsv","gregsv"],"jul10":["paogsv"],"jul1":[]},
+ "pos":"DM","pos_sub":["CB","CM"],"flag":"BR","retired":true,
+ "colors":{"amegsv":["#007A33","#FFFFFF","#000000"],"atmgsv":["#000000","#FFFFFF"],"arsgsv":["#EF0107","#FFFFFF"],
+           "paogsv":["#007A33","#FFFFFF"],"gregsv":["#0D80BF","#000000","#FFFFFF"]},
+ "hon":{"t":{"LG":["09/10 파나티나이코스","03/04 아스널"],
+             "DC":["09/10 파나티나이코스","04/05 아스널","02/03 아스널"],
+             "SC":["04/05 아스널","02/03 아스널"]},
+        "o":[["코파 리베르타도레스","2013 아틀레치쿠 미네이루"],["캄페오나투 미네이루","2013 아틀레치쿠 미네이루"],["캄페오나투 미네이루","2000 아틀레치쿠 미네이루"],
+             ["브라질 2부 우승","1997 아메리카 미네이루"]],
+        "a":{}}}

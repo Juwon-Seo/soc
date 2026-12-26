@@ -1,0 +1,15 @@
+{
+ "preset": "tagliafico", "name": "니콜라스 타글리아피코", "prefix": "NTG",
+ "clubs": [
+  {"key": "banntg", "name": "반필드", "short": "반필드", "years": "2011~2012, 2013~2014", "until": "2012-08-01"},
+  {"key": "murntg", "name": "레알 무르시아 (임대)", "short": "무르시아", "years": "2012~2013", "until": "2013-07-01"},
+  {"key": "banntg", "name": "반필드", "short": "반필드", "years": "2011~2012, 2013~2014", "until": "2015-01-01"},
+  {"key": "indntg", "name": "인데펜디엔테", "short": "인데펜디엔테", "years": "2015~2017", "until": "2018-01-01"},
+  {"key": "ajxntg", "name": "아약스", "short": "아약스", "years": "2018~2022", "until": "2022-07-01"},
+  {"key": "lyontg", "name": "올랭피크 리옹", "short": "리옹", "years": "2022~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["ajxntg"], "jul1": []},
+ "pos": "LB", "pos_sub": ["CB", "LM"], "flag": "AR", "retired": false,
+ "colors": {"banntg": ["#006633", "#FFFFFF"], "murntg": ["#EF0000", "#FFFFFF"], "indntg": ["#E2001A", "#FFFFFF"], "ajxntg": ["#FFFFFF", "#D2122E"], "lyontg": ["#FFFFFF", "#CA0000", "#1112AB"]},
+ "hon": {"t": {"LG": ["21/22 아약스", "20/21 아약스", "18/19 아약스"], "DC": ["20/21 아약스", "18/19 아약스"]}, "o": [["코파 수다메리카나", "2017 인데펜디엔테"], ["아르헨티나 2부 우승", "13/14 반필드"]], "a": {"XI": ["18/19 에레디비시 · 사무국"]}}
+}

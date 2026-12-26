@@ -1,0 +1,43 @@
+{
+ "preset": "coentrao",
+ "name": "파비우 코엔트랑",
+ "prefix": "FBC",
+ "clubs": [
+  {"key": "rioco", "name": "히우 아브", "short": "히우 아브", "years": "2005~2007", "until": "2007-07-01"},
+  {"key": "bnfco", "name": "벤피카", "short": "벤피카", "years": "2007", "until": "2008-01-01"},
+  {"key": "nacco", "name": "나시오날", "short": "나시오날", "years": "2008", "until": "2008-07-01"},
+  {"key": "rioco", "name": "히우 아브", "short": "히우 아브", "years": "2009", "until": "2009-07-01"},
+  {"key": "bnfco", "name": "벤피카", "short": "벤피카", "years": "2009~2011", "until": "2011-07-01"},
+  {"key": "rmaco", "name": "레알 마드리드", "short": "레알", "years": "2011~2015", "until": "2015-09-01"},
+  {"key": "moncy", "name": "AS 모나코", "short": "모나코", "years": "2015~2016", "until": "2016-07-01"},
+  {"key": "rmaco", "name": "레알 마드리드", "short": "레알", "years": "2016~2017", "until": "2017-07-01"},
+  {"key": "scpco", "name": "스포르팅 CP", "short": "스포르팅", "years": "2017~2018", "until": "2018-07-01"},
+  {"key": "rioco", "name": "히우 아브", "short": "히우 아브", "years": "2018~2019, 2020~2021", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "LB",
+ "pos_sub": ["LM", "RM"],
+ "flag": "PT",
+ "retired": true,
+ "colors": {
+  "rioco": ["#FFFFFF", "#007711"],
+  "bnfco": ["#FE0000", "#FFFFFF"],
+  "nacco": ["#FFFFFF", "#0C3B6F", "#DC0329"],
+  "rmaco": ["#FFFFFF", "#FEBE10", "#00529F"],
+  "moncy": ["#E11A22", "#FFFFFF"],
+  "scpco": ["#008057", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "UCL": ["16/17 레알 마드리드", "13/14 레알 마드리드"],
+   "USC": ["14/15 레알 마드리드"],
+   "CWC": ["14/15 레알 마드리드"],
+   "LG": ["16/17 레알 마드리드", "11/12 레알 마드리드", "09/10 벤피카"],
+   "DC": ["13/14 레알 마드리드"],
+   "LC": ["17/18 스포르팅", "10/11 벤피카", "09/10 벤피카"],
+   "SC": ["12/13 레알 마드리드"]
+  },
+  "o": [],
+  "a": {"FOY": ["2011 벤피카 (코스메 다미앙 상)"]}
+ }
+}

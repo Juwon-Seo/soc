@@ -1,0 +1,661 @@
+gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,other_leg,other_leg_id,other_leg_score,isGameReport,lineup_mascherano
+3769293,2003-08-03T18:00:00+00:00,True,ARG1,,1,CA River Plate,209,CA Nueva Chicago,10534,2-1,none,none,RegularlyTerminated,,,,True,1
+3769480,2003-08-10T20:00:00+00:00,True,ARG1,,2,Club Estudiantes de La Plata,288,CA River Plate,209,3-0,none,none,RegularlyTerminated,,,,True,1
+3774907,2003-08-24T18:00:00+00:00,True,ARG1,,4,CA Independiente,1234,CA River Plate,209,2-2,none,none,RegularlyTerminated,,,,True,1
+3774919,2003-08-31T20:00:00+00:00,True,ARG1,,5,CA Banfield,830,CA River Plate,209,0-0,none,none,RegularlyTerminated,,,,True,1
+3298984,2003-09-18T00:30:00+00:00,True,CS,Second Round 1st leg,6,CA Independiente,1234,CA River Plate,209,1-4,none,none,RegularlyTerminated,,,,True,1
+3774929,2003-09-28T20:20:00+00:00,True,ARG1,,6,CA River Plate,209,Quilmes AC,1826,2-2,none,none,RegularlyTerminated,,,,True,1
+3774943,2003-10-01T21:30:00+00:00,True,ARG1,,7,Arsenal FC,4673,CA River Plate,209,1-0,none,none,RegularlyTerminated,,,,True,1
+3774954,2003-10-05T18:00:00+00:00,True,ARG1,,8,CA River Plate,209,Club Olimpo,7468,3-0,none,none,RegularlyTerminated,,,,True,1
+3774977,2003-10-19T20:30:00+00:00,True,ARG1,,10,CA River Plate,209,CA San Lorenzo de Almagro,1775,1-2,none,none,RegularlyTerminated,,,,True,1
+3299004,2003-10-23T12:00:00+00:00,False,CS,Quarter-Finals 1st Leg,8,CA River Plate,209,Club Libertad Asunción,9875,2-0,none,none,RegularlyTerminated,2nd,3299005,1-0,True,1
+3775546,2003-10-26T21:30:00+00:00,True,ARG1,,11,Club de Gimnasia y Esgrima La Plata,1106,CA River Plate,209,0-2,none,none,RegularlyTerminated,,,,True,1
+3775550,2003-10-29T19:00:00+00:00,True,ARG1,,12,CA River Plate,209,CA Rosario Central,1418,2-1,none,none,RegularlyTerminated,,,,True,1
+3299005,2003-11-05T13:00:00+00:00,False,CS,Quarter-Finals 2nd Leg,9,Club Libertad Asunción,9875,CA River Plate,209,1-0,none,none,RegularlyTerminated,1st,3299004,2-0,True,1
+3775594,2003-11-09T19:00:00+00:00,True,ARG1,,14,CA River Plate,209,CA Boca Juniors,189,0-2,none,none,RegularlyTerminated,,,,True,1
+3299010,2003-12-10T20:00:00+00:00,True,CS,Final 1st Leg,12,CA River Plate,209,Club Cienciano,2729,3-3,none,none,RegularlyTerminated,2nd,3299011,1-0,True,0
+3299011,2003-12-19T22:00:00+00:00,True,CS,Final 2nd Leg,13,Club Cienciano,2729,CA River Plate,209,1-0,none,none,RegularlyTerminated,1st,3299010,3-3,True,1
+3297658,2004-02-11T13:00:00+00:00,False,CLI,Group 6,1,Deportivo Táchira,13297,CA River Plate,209,0-0,none,none,RegularlyTerminated,,,,True,1
+3297660,2004-02-25T13:00:00+00:00,False,CLI,Group 6,2,CA River Plate,209,Club Libertad Asunción,9875,4-1,none,none,RegularlyTerminated,,,,True,1
+3768780,2004-03-07T19:10:00+00:00,True,ARGC,,4,CA River Plate,209,CA Independiente,1234,4-1,none,none,RegularlyTerminated,,,,True,1
+3297662,2004-03-11T13:00:00+00:00,False,CLI,Group 6,3,Deportes Tolima,10503,CA River Plate,209,2-3,none,none,RegularlyTerminated,,,,True,1
+3297664,2004-03-18T13:00:00+00:00,False,CLI,Group 6,4,CA River Plate,209,Deportes Tolima,10503,1-0,none,none,RegularlyTerminated,,,,True,1
+3768820,2004-03-27T20:10:00+00:00,True,ARGC,,7,CA River Plate,209,Arsenal FC,4673,5-0,none,none,RegularlyTerminated,,,,True,1
+3768833,2004-04-04T20:30:00+00:00,True,ARGC,,8,Club Olimpo,7468,CA River Plate,209,1-3,none,none,RegularlyTerminated,,,,True,1
+3768842,2004-04-11T18:10:00+00:00,True,ARGC,,9,CA River Plate,209,CA Colón,1070,4-1,none,none,RegularlyTerminated,,,,True,1
+3768889,2004-04-18T18:10:00+00:00,True,ARGC,,10,CA San Lorenzo de Almagro,1775,CA River Plate,209,1-2,none,none,RegularlyTerminated,,,,True,1
+3769450,2004-04-25T18:00:00+00:00,True,ARGC,,11,CA River Plate,209,Club de Gimnasia y Esgrima La Plata,1106,1-1,none,none,RegularlyTerminated,,,,True,1
+3769183,2004-04-30T21:00:00+00:00,True,ARGC,,12,CA Rosario Central,1418,CA River Plate,209,1-2,none,none,RegularlyTerminated,,,,True,1
+3297717,2004-05-04T12:00:00+00:00,False,CLI,Last 16 1st Leg,8,Santos Laguna,1403,CA River Plate,209,0-1,none,none,RegularlyTerminated,2nd,3297718,5-4,True,1
+3297718,2004-05-11T12:00:00+00:00,False,CLI,Last 16 2nd Leg,9,CA River Plate,209,Santos Laguna,1403,5-4,n.E.,after_shootout,RegularlyTerminated,1st,3297717,0-1,True,1
+3769229,2004-05-16T17:00:00+00:00,True,ARGC,,14,CA Boca Juniors,189,CA River Plate,209,0-1,none,none,RegularlyTerminated,,,,True,1
+3297727,2004-05-20T12:00:00+00:00,False,CLI,Quarter-Finals 1st Leg,10,CA River Plate,209,Deportivo Cali,9961,1-0,none,none,RegularlyTerminated,2nd,3297728,1-3,True,1
+3297728,2004-05-26T12:00:00+00:00,False,CLI,Quarter-Finals 2nd Leg,11,Deportivo Cali,9961,CA River Plate,209,1-3,none,none,RegularlyTerminated,1st,3297727,1-0,True,1
+3297733,2004-06-10T23:00:00+00:00,True,CLI,Semi-Finals 1st Leg,12,CA Boca Juniors,189,CA River Plate,209,1-0,none,none,RegularlyTerminated,2nd,3297734,4-5,True,1
+3297734,2004-06-17T23:00:00+00:00,True,CLI,Semi-Finals 2nd Leg,13,CA River Plate,209,CA Boca Juniors,189,4-5,n.E.,after_shootout,RegularlyTerminated,1st,3297733,1-0,True,1
+3769274,2004-06-20T20:00:00+00:00,True,ARGC,,18,CA Talleres,3938,CA River Plate,209,3-2,none,none,RegularlyTerminated,,,,True,1
+3769283,2004-06-27T18:00:00+00:00,True,ARGC,,19,CA River Plate,209,AMSD Atlético de Rafaela,10233,1-1,none,none,RegularlyTerminated,,,,True,1
+3299092,2004-09-07T12:00:00+00:00,False,CS,Last 16 1st Leg,5,Arsenal FC,4673,CA River Plate,209,2-1,none,none,RegularlyTerminated,2nd,3299093,0-0,True,0
+3767008,2004-09-12T18:00:00+00:00,True,ARG1,,5,Racing Club,1444,CA River Plate,209,1-2,none,none,RegularlyTerminated,,,,True,1
+3767019,2004-09-19T20:30:00+00:00,True,ARG1,,6,CA River Plate,209,Club Estudiantes de La Plata,288,1-1,none,none,RegularlyTerminated,,,,True,1
+3768670,2004-09-26T17:30:00+00:00,True,ARG1,,8,CA River Plate,209,CA Newell's Old Boys,1286,2-2,none,none,RegularlyTerminated,,,,True,1
+3299093,2004-09-30T12:00:00+00:00,False,CS,Last 16 2nd Leg,6,CA River Plate,209,Arsenal FC,4673,0-0,none,none,RegularlyTerminated,1st,3299092,2-1,True,1
+3768704,2004-10-03T20:30:00+00:00,True,ARG1,,9,Quilmes AC,1826,CA River Plate,209,2-2,none,none,RegularlyTerminated,,,,True,1
+3768721,2004-10-17T18:10:00+00:00,True,ARG1,,10,CA River Plate,209,Club Almagro,14977,0-2,none,none,RegularlyTerminated,,,,True,1
+3768741,2004-10-24T18:10:00+00:00,True,ARG1,,12,CA River Plate,209,CA San Lorenzo de Almagro,1775,1-2,none,none,RegularlyTerminated,,,,True,1
+3766740,2004-10-31T23:30:00+00:00,True,ARG1,,13,Club Olimpo,7468,CA River Plate,209,2-3,none,none,RegularlyTerminated,,,,True,1
+3765438,2004-11-07T19:00:00+00:00,True,ARG1,,14,CA River Plate,209,CA Boca Juniors,189,2-0,none,none,RegularlyTerminated,,,,True,1
+3766643,2004-11-14T00:30:00+00:00,True,ARG1,,15,Club de Gimnasia y Esgrima La Plata,1106,CA River Plate,209,0-0,none,none,RegularlyTerminated,,,,True,1
+3765636,2004-11-21T19:00:00+00:00,True,ARG1,,16,CA River Plate,209,CA Independiente,1234,3-0,none,none,RegularlyTerminated,,,,True,1
+3766862,2004-11-28T21:30:00+00:00,True,ARG1,,17,CA Vélez Sarsfield,1029,CA River Plate,209,1-0,none,none,RegularlyTerminated,,,,True,1
+3766870,2004-12-05T19:00:00+00:00,True,ARG1,,18,CA River Plate,209,CA Rosario Central,1418,2-0,none,none,RegularlyTerminated,,,,True,1
+3766881,2004-12-12T22:30:00+00:00,True,ARG1,,19,CA Huracán (Tres Arroyos),14400,CA River Plate,209,0-0,none,none,RegularlyTerminated,,,,True,1
+3764513,2005-02-20T22:30:00+00:00,True,ARGC,,2,CA River Plate,209,CA Banfield,830,1-0,none,none,RegularlyTerminated,,,,True,1
+3298147,2005-02-23T13:00:00+00:00,False,CLI,Group 5,7,CD Olmedo,9854,CA River Plate,209,2-3,none,none,RegularlyTerminated,,,,True,1
+3298149,2005-03-03T13:00:00+00:00,False,CLI,Group 5,7,CA River Plate,209,Club Nacional,866,1-0,none,none,RegularlyTerminated,,,,True,1
+3764533,2005-03-06T21:15:00+00:00,True,ARGC,,4,CA River Plate,209,Instituto ACC,1829,3-1,none,none,RegularlyTerminated,,,,True,1
+3764546,2005-03-13T19:00:00+00:00,True,ARGC,,5,CA River Plate,209,Racing Club,1444,1-0,none,none,RegularlyTerminated,,,,True,1
+3298151,2005-03-17T13:00:00+00:00,False,CLI,Group 5,7,Junior FC,11854,CA River Plate,209,0-2,none,none,RegularlyTerminated,,,,True,1
+3764574,2005-03-20T21:30:00+00:00,True,ARGC,,6,Club Estudiantes de La Plata,288,CA River Plate,209,2-1,none,none,RegularlyTerminated,,,,True,1
+3764693,2005-04-03T20:20:00+00:00,True,ARGC,,7,CA River Plate,209,Arsenal FC,4673,2-0,none,none,RegularlyTerminated,,,,True,1
+3298152,2005-04-08T00:00:00+00:00,True,CLI,Group 5,7,CA River Plate,209,Junior FC,11854,2-1,none,none,RegularlyTerminated,,,,True,1
+3764702,2005-04-10T18:00:00+00:00,True,ARGC,,8,CA Newell's Old Boys,1286,CA River Plate,209,4-2,none,none,RegularlyTerminated,,,,True,1
+3764712,2005-04-17T18:00:00+00:00,True,ARGC,,9,CA River Plate,209,Quilmes AC,1826,4-0,none,none,RegularlyTerminated,,,,True,1
+3764725,2005-04-24T20:30:00+00:00,True,ARGC,,10,Club Almagro,14977,CA River Plate,209,2-5,none,none,RegularlyTerminated,,,,True,1
+3764737,2005-04-30T18:00:00+00:00,True,ARGC,,11,CA River Plate,209,CA Lanús,333,1-1,none,none,RegularlyTerminated,,,,True,1
+3298157,2005-05-03T22:30:00+00:00,True,CLI,Group 5,7,CA River Plate,209,CD Olmedo,9854,1-1,none,none,RegularlyTerminated,,,,True,1
+3764760,2005-05-08T18:00:00+00:00,True,ARGC,,12,CA San Lorenzo de Almagro,1775,CA River Plate,209,3-1,none,none,RegularlyTerminated,,,,True,1
+3298195,2005-05-17T12:00:00+00:00,False,CLI,Last 16 1st Leg,11,LDU Quito,9855,CA River Plate,209,2-1,none,none,RegularlyTerminated,2nd,3298196,4-2,True,1
+3765190,2005-05-22T17:00:00+00:00,True,ARGC,,14,CA Boca Juniors,189,CA River Plate,209,2-1,none,none,RegularlyTerminated,,,,True,1
+3298196,2005-05-26T12:00:00+00:00,False,CLI,Last 16 2nd Leg,12,CA River Plate,209,LDU Quito,9855,4-2,none,none,RegularlyTerminated,1st,3298195,2-1,True,1
+3298211,2005-06-02T12:00:00+00:00,False,CLI,Quarter-Finals 1st Leg,13,CA Banfield,830,CA River Plate,209,1-1,none,none,RegularlyTerminated,2nd,3298212,3-2,True,1
+3298212,2005-06-16T12:00:00+00:00,False,CLI,Quarter-Finals 2nd Leg,14,CA River Plate,209,CA Banfield,830,3-2,none,none,RegularlyTerminated,1st,3298211,1-1,True,1
+3298219,2005-06-22T21:45:00+00:00,True,CLI,Semi-Finals 1st Leg,15,São Paulo Futebol Clube,585,CA River Plate,209,2-0,none,none,RegularlyTerminated,2nd,3298220,2-3,True,1
+3298220,2005-06-30T01:45:00+00:00,True,CLI,Semi-Finals 2nd Leg,16,CA River Plate,209,São Paulo Futebol Clube,585,2-3,none,none,RegularlyTerminated,1st,3298219,2-0,True,1
+3765302,2005-07-03T17:30:00+00:00,True,ARGC,,19,CA River Plate,209,CA Huracán (Tres Arroyos),14400,1-0,none,none,RegularlyTerminated,,,,True,1
+3476517,2005-07-10T19:00:00+00:00,True,BRA1,,11,Sport Club Corinthians Paulista,199,Sociedade Esportiva Palmeiras,1023,3-1,none,none,RegularlyTerminated,,,,True,1
+3476527,2005-07-16T21:10:00+00:00,True,BRA1,,12,Paraná Clube,309,Sport Club Corinthians Paulista,199,2-3,none,none,RegularlyTerminated,,,,True,1
+3476544,2005-07-21T23:30:00+00:00,True,BRA1,,13,Sport Club Corinthians Paulista,199,Paysandu SC,6347,3-2,none,none,RegularlyTerminated,,,,True,1
+3476559,2005-07-27T23:30:00+00:00,True,BRA1,,15,Sport Club Corinthians Paulista,199,Cruzeiro Esporte Clube,609,4-3,none,none,RegularlyTerminated,,,,True,1
+3476580,2005-08-03T23:30:00+00:00,True,BRA1,,17,Sport Club Corinthians Paulista,199,Coritiba Foot Ball Club,776,3-0,none,none,RegularlyTerminated,,,,True,1
+3476590,2005-08-06T19:00:00+00:00,True,BRA1,,18,Sport Club Corinthians Paulista,199,AD São Caetano (SP),291,0-2,none,none,RegularlyTerminated,,,,True,1
+3476605,2005-08-11T00:45:00+00:00,True,BRA1,,19,Sport Club Internacional,6600,Sport Club Corinthians Paulista,199,0-0,none,none,RegularlyTerminated,,,,True,1
+4890615,2006-03-05T13:00:00+00:00,False,BCP1,,13,Sport Club Corinthians Paulista,199,Marília AC (SP),3334,1-1,none,none,RegularlyTerminated,,,,True,1
+3298277,2006-03-09T13:00:00+00:00,False,CLI,Group 4,6,Tigres UANL,7055,Sport Club Corinthians Paulista,199,2-0,none,none,RegularlyTerminated,,,,True,1
+4890619,2006-03-12T13:00:00+00:00,False,BCP1,,14,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,,True,1
+3298279,2006-03-22T13:00:00+00:00,False,CLI,Group 4,6,Sport Club Corinthians Paulista,199,Tigres UANL,7055,1-0,none,none,RegularlyTerminated,,,,True,1
+4892026,2006-03-26T12:00:00+00:00,False,BCP1,,16,Sociedade Esportiva Palmeiras,1023,Sport Club Corinthians Paulista,199,1-1,none,none,RegularlyTerminated,,,,True,1
+3298281,2006-04-07T01:30:00+00:00,True,CLI,Group 4,6,CD Universidad Católica,3277,Sport Club Corinthians Paulista,199,2-3,none,none,RegularlyTerminated,,,,True,1
+2530296,2006-04-16T17:00:00+00:00,True,BRA1,,1,Grêmio Foot-Ball Porto Alegrense,210,Sport Club Corinthians Paulista,199,2-0,none,none,RegularlyTerminated,,,,True,1
+3298283,2006-04-19T12:00:00+00:00,False,CLI,Group 4,6,Sport Club Corinthians Paulista,199,Deportivo Cali,9961,3-0,none,none,RegularlyTerminated,,,,True,1
+2530304,2006-04-22T17:00:00+00:00,True,BRA1,,2,Sport Club Corinthians Paulista,199,AD São Caetano (SP),291,3-0,none,none,RegularlyTerminated,,,,True,1
+3298345,2006-04-26T12:00:00+00:00,False,CLI,Last 16 1st Leg,11,CA River Plate,209,Sport Club Corinthians Paulista,199,3-2,none,none,RegularlyTerminated,2nd,3298346,1-3,True,1
+2530320,2006-04-30T17:00:00+00:00,True,BRA1,,3,Associação Atlética Ponte Preta,1134,Sport Club Corinthians Paulista,199,3-2,none,none,RegularlyTerminated,,,,True,1
+3298346,2006-05-04T12:00:00+00:00,False,CLI,Last 16 2nd Leg,12,Sport Club Corinthians Paulista,199,CA River Plate,209,1-3,none,none,RegularlyTerminated,1st,3298345,3-2,True,0
+2530327,2006-05-07T17:00:00+00:00,True,BRA1,,4,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,1-3,none,none,RegularlyTerminated,,,,True,1
+2530513,2006-07-16T17:00:00+00:00,True,BRA1,,12,Sociedade Esportiva Palmeiras,1023,Sport Club Corinthians Paulista,199,1-0,none,none,RegularlyTerminated,,,,True,1
+2530588,2006-07-30T17:00:00+00:00,True,BRA1,,14,Santa Cruz FC (PE),1785,Sport Club Corinthians Paulista,199,1-0,none,none,RegularlyTerminated,,,,True,1
+2530909,2006-08-15T23:00:00+00:00,True,BRA1,,17,Fluminense Football Club,2462,Sport Club Corinthians Paulista,199,1-2,none,none,RegularlyTerminated,,,,True,1
+2530923,2006-08-20T19:10:00+00:00,True,BRA1,,18,Sport Club Corinthians Paulista,199,Botafogo de Futebol e Regatas,537,1-0,none,none,RegularlyTerminated,,,,True,1
+2530930,2006-08-22T23:00:00+00:00,True,BRA1,,19,Esporte Clube Juventude,10492,Sport Club Corinthians Paulista,199,0-0,none,none,RegularlyTerminated,,,,True,1
+2530939,2006-08-27T17:00:00+00:00,True,BRA1,,20,Sport Club Corinthians Paulista,199,Grêmio Foot-Ball Porto Alegrense,210,0-2,none,none,RegularlyTerminated,,,,True,1
+66051,2006-09-14T19:00:00+00:00,True,UEFA,First Round 1st leg,1,West Ham United,379,Palermo FC,458,0-1,none,none,RegularlyTerminated,,,,True,1
+55483,2006-09-17T14:00:00+00:00,True,GB1,,5,West Ham United,379,Newcastle United,762,0-2,none,none,RegularlyTerminated,,,,True,1
+55490,2006-09-23T14:00:00+00:00,True,GB1,,6,Manchester City,281,West Ham United,379,2-0,none,none,RegularlyTerminated,,,,True,1
+66091,2006-09-28T18:45:00+00:00,True,UEFA,First Round 2nd leg,2,Palermo FC,458,West Ham United,379,3-0,none,none,RegularlyTerminated,,,,True,1
+55512,2006-10-14T14:00:00+00:00,True,GB1,,8,Portsmouth FC,1020,West Ham United,379,2-0,none,none,RegularlyTerminated,,,,True,1
+55522,2006-10-22T14:00:00+00:00,True,GB1,,9,Tottenham Hotspur,148,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+55585,2006-12-03T17:00:00+00:00,True,GB1,,15,Everton FC,29,West Ham United,379,2-0,none,none,RegularlyTerminated,,,,True,1
+55710,2007-02-24T15:00:00+00:00,True,GB1,,28,Liverpool FC,31,Sheffield United,350,4-0,none,none,RegularlyTerminated,,,,True,1
+55726,2007-03-18T13:35:00+00:00,True,GB1,,30,Aston Villa,405,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+55740,2007-03-31T11:45:00+00:00,True,GB1,,31,Liverpool FC,31,Arsenal FC,11,4-1,none,none,RegularlyTerminated,,,,True,1
+67386,2007-04-03T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,PSV Eindhoven,383,Liverpool FC,31,0-3,none,none,RegularlyTerminated,2nd,67390,1-0,True,1
+55753,2007-04-07T14:00:00+00:00,True,GB1,,32,Reading FC,1032,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+67390,2007-04-11T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Liverpool FC,31,PSV Eindhoven,383,1-0,none,none,RegularlyTerminated,1st,67386,0-3,True,1
+55770,2007-04-14T14:00:00+00:00,True,GB1,,34,Manchester City,281,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+55760,2007-04-18T19:00:00+00:00,True,GB1,,33,Liverpool FC,31,Middlesbrough FC,641,2-0,none,none,RegularlyTerminated,,,,True,1
+68027,2007-04-25T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,11,Chelsea FC,631,Liverpool FC,31,1-0,none,none,RegularlyTerminated,2nd,68029,5-1,True,1
+68029,2007-05-01T18:45:00+00:00,True,CL,Semi-Finals 2nd Leg,12,Liverpool FC,31,Chelsea FC,631,5-1,n.E.,after_shootout,RegularlyTerminated,1st,68027,1-0,True,1
+55809,2007-05-13T14:00:00+00:00,True,GB1,,38,Liverpool FC,31,Charlton Athletic,358,2-2,none,none,RegularlyTerminated,,,,True,1
+68267,2007-05-23T18:45:00+00:00,True,CL,Final,13,Liverpool FC,31,AC Milan,5,1-2,none,none,RegularlyTerminated,,,,True,1
+81159,2007-08-15T14:30:00+00:00,True,CLQ,3rd round 1st leg,5,FC Toulouse,415,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+81175,2007-08-28T19:05:00+00:00,True,CLQ,3rd round 2nd leg,6,Liverpool FC,31,FC Toulouse,415,4-0,none,none,RegularlyTerminated,,,,True,1
+81524,2007-09-01T14:00:00+00:00,True,GB1,,5,Liverpool FC,31,Derby County,22,6-0,none,none,RegularlyTerminated,,,,True,1
+83327,2007-09-18T17:45:00+00:00,True,CL,Group A,1,FC Porto,720,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+81543,2007-09-22T14:00:00+00:00,True,GB1,,7,Liverpool FC,31,Birmingham City,337,0-0,none,none,RegularlyTerminated,,,,True,1
+81558,2007-09-29T14:00:00+00:00,True,GB1,,8,Wigan Athletic,1071,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+81566,2007-10-07T13:00:00+00:00,True,GB1,,9,Liverpool FC,31,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,,True,1
+81574,2007-10-20T11:45:00+00:00,True,GB1,,10,Everton FC,29,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+83356,2007-10-24T17:45:00+00:00,True,CL,Group A,3,Beşiktaş JK,114,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+81585,2007-10-28T17:00:00+00:00,True,GB1,,11,Liverpool FC,31,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,,True,1
+947047,2007-10-31T20:00:00+00:00,True,CGB,Round of 16,4,Liverpool FC,31,Cardiff City,603,2-1,none,none,RegularlyTerminated,,,,True,1
+81600,2007-11-03T17:15:00+00:00,True,GB1,,12,Blackburn Rovers,164,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+83364,2007-11-06T19:45:00+00:00,True,CL,Group A,4,Liverpool FC,31,Beşiktaş JK,114,8-0,none,none,RegularlyTerminated,,,,True,1
+81605,2007-11-10T17:15:00+00:00,True,GB1,,13,Liverpool FC,31,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+83385,2007-11-28T19:45:00+00:00,True,CL,Group A,5,Liverpool FC,31,FC Porto,720,4-1,none,none,RegularlyTerminated,,,,True,1
+81649,2007-12-08T17:15:00+00:00,True,GB1,,16,Reading FC,1032,Liverpool FC,31,3-1,none,none,RegularlyTerminated,,,,True,1
+83398,2007-12-11T19:45:00+00:00,True,CL,Group A,6,Olympique Marseille,244,Liverpool FC,31,0-4,none,none,RegularlyTerminated,,,,True,1
+81635,2007-12-16T13:30:00+00:00,True,GB1,,17,Liverpool FC,31,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+81656,2007-12-22T15:00:00+00:00,True,GB1,,18,Liverpool FC,31,Portsmouth FC,1020,4-1,none,none,RegularlyTerminated,,,,True,1
+81675,2007-12-30T16:00:00+00:00,True,GB1,,20,Manchester City,281,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+81686,2008-01-02T20:00:00+00:00,True,GB1,,21,Liverpool FC,31,Wigan Athletic,1071,1-1,none,none,RegularlyTerminated,,,,True,1
+88439,2008-01-06T16:00:00+00:00,True,FAC,Third Round,5,Luton Town,1031,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+81698,2008-01-12T15:00:00+00:00,True,GB1,,22,Middlesbrough FC,641,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+81704,2008-01-21T20:00:00+00:00,True,GB1,,23,Liverpool FC,31,Aston Villa,405,2-2,none,none,RegularlyTerminated,,,,True,1
+88664,2008-01-26T15:00:00+00:00,True,FAC,Fourth Round,7,Liverpool FC,31,Havant & Waterlooville FC,2794,5-2,none,none,RegularlyTerminated,,,,True,1
+81724,2008-02-02T17:15:00+00:00,True,GB1,,25,Liverpool FC,31,Sunderland AFC,289,3-0,none,none,RegularlyTerminated,,,,True,1
+81734,2008-02-10T16:00:00+00:00,True,GB1,,26,Chelsea FC,631,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+88389,2008-02-19T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Liverpool FC,31,Inter Milan,46,2-0,none,none,RegularlyTerminated,2nd,88397,0-1,True,1
+81744,2008-02-23T15:00:00+00:00,True,GB1,,27,Liverpool FC,31,Middlesbrough FC,641,3-2,none,none,RegularlyTerminated,,,,True,1
+81753,2008-03-02T13:30:00+00:00,True,GB1,,28,Bolton Wanderers,355,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+81497,2008-03-05T20:00:00+00:00,True,GB1,,2,Liverpool FC,31,West Ham United,379,4-0,none,none,RegularlyTerminated,,,,True,1
+88397,2008-03-11T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,Inter Milan,46,Liverpool FC,31,0-1,none,none,RegularlyTerminated,1st,88389,2-0,True,1
+81765,2008-03-15T15:00:00+00:00,True,GB1,,29,Liverpool FC,31,Reading FC,1032,2-1,none,none,RegularlyTerminated,,,,True,1
+81786,2008-03-23T13:30:00+00:00,True,GB1,,31,Manchester United,985,Liverpool FC,31,3-0,none,none,RegularlyTerminated,,,,True,1
+90146,2008-04-02T17:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,Arsenal FC,11,Liverpool FC,31,1-1,none,none,RegularlyTerminated,2nd,90150,4-2,True,1
+90150,2008-04-08T17:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Liverpool FC,31,Arsenal FC,11,4-2,none,none,RegularlyTerminated,1st,90146,1-1,True,1
+81825,2008-04-19T13:00:00+00:00,True,GB1,,35,Fulham FC,931,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+90902,2008-04-22T17:45:00+00:00,True,CL,Semi-Finals 1st Leg,11,Liverpool FC,31,Chelsea FC,631,1-1,none,none,RegularlyTerminated,2nd,90883,3-2,True,1
+90883,2008-04-30T17:45:00+00:00,True,CL,Semi-Finals 2nd Leg,12,Chelsea FC,631,Liverpool FC,31,3-2,n.V.,after_extra_time,RegularlyTerminated,1st,90902,1-1,True,1
+81850,2008-05-04T14:00:00+00:00,True,GB1,,37,Liverpool FC,31,Manchester City,281,1-0,none,none,RegularlyTerminated,,,,True,1
+81858,2008-05-11T13:00:00+00:00,True,GB1,,38,Tottenham Hotspur,148,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+923125,2008-08-31T15:00:00+00:00,True,GB1,,3,Aston Villa,405,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+923130,2008-09-13T11:45:00+00:00,True,GB1,,4,Liverpool FC,31,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+923736,2008-09-16T18:45:00+00:00,True,CL,Group D,1,Olympique Marseille,244,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+923967,2008-10-05T14:00:00+00:00,True,GB1,,7,Manchester City,281,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+923879,2008-10-22T18:45:00+00:00,True,CL,Group D,3,Atlético de Madrid,13,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+926259,2008-10-26T13:30:00+00:00,True,GB1,,9,Chelsea FC,631,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+926288,2008-11-01T17:30:00+00:00,True,GB1,,11,Tottenham Hotspur,148,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+923886,2008-11-04T19:45:00+00:00,True,CL,Group D,4,Liverpool FC,31,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,,True,1
+928539,2008-11-08T17:30:00+00:00,True,GB1,,12,Liverpool FC,31,West Bromwich Albion,984,3-0,none,none,RegularlyTerminated,,,,True,1
+928549,2008-11-15T12:45:00+00:00,True,GB1,,13,Bolton Wanderers,355,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+928559,2008-11-22T15:00:00+00:00,True,GB1,,14,Liverpool FC,31,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+923910,2008-11-26T19:45:00+00:00,True,CL,Group D,5,Liverpool FC,31,Olympique Marseille,244,1-0,none,none,RegularlyTerminated,,,,True,1
+930690,2008-12-06T15:00:00+00:00,True,GB1,,16,Blackburn Rovers,164,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+923918,2008-12-09T19:45:00+00:00,True,CL,Group D,6,PSV Eindhoven,383,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+930700,2008-12-13T15:00:00+00:00,True,GB1,,17,Liverpool FC,31,Hull City,3008,2-2,none,none,RegularlyTerminated,,,,True,1
+930734,2008-12-28T12:00:00+00:00,True,GB1,,20,Newcastle United,762,Liverpool FC,31,1-5,none,none,RegularlyTerminated,,,,True,1
+933459,2009-01-03T17:25:00+00:00,True,FAC,Third Round,5,Preston North End,466,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+933609,2009-01-10T15:00:00+00:00,True,GB1,,21,Stoke City,512,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+934694,2009-01-25T16:00:00+00:00,True,FAC,Fourth Round,7,Liverpool FC,31,Everton FC,29,1-1,none,none,RegularlyTerminated,,,,True,1
+934250,2009-01-28T19:45:00+00:00,True,GB1,,23,Wigan Athletic,1071,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+934258,2009-02-01T16:00:00+00:00,True,GB1,,24,Liverpool FC,31,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,,True,1
+935050,2009-02-04T20:00:00+00:00,True,FAC,4th round deciders,8,Everton FC,29,Liverpool FC,31,1-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+934265,2009-02-07T17:30:00+00:00,True,GB1,,25,Portsmouth FC,1020,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+936007,2009-02-22T15:00:00+00:00,True,GB1,,26,Liverpool FC,31,Manchester City,281,1-1,none,none,RegularlyTerminated,,,,True,1
+933245,2009-02-25T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Real Madrid,418,Liverpool FC,31,0-1,none,none,RegularlyTerminated,2nd,933253,4-0,True,1
+936014,2009-02-28T15:00:00+00:00,True,GB1,,27,Middlesbrough FC,641,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+936020,2009-03-03T20:00:00+00:00,True,GB1,,28,Liverpool FC,31,Sunderland AFC,289,2-0,none,none,RegularlyTerminated,,,,True,1
+933253,2009-03-10T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,Liverpool FC,31,Real Madrid,418,4-0,none,none,RegularlyTerminated,1st,933245,0-1,True,1
+936034,2009-03-14T12:45:00+00:00,True,GB1,,29,Manchester United,985,Liverpool FC,31,1-4,none,none,RegularlyTerminated,,,,True,1
+936048,2009-03-22T16:00:00+00:00,True,GB1,,30,Liverpool FC,31,Aston Villa,405,5-0,none,none,RegularlyTerminated,,,,True,1
+940382,2009-04-08T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,Liverpool FC,31,Chelsea FC,631,1-3,none,none,RegularlyTerminated,2nd,940386,4-4,True,0
+940343,2009-04-11T11:45:00+00:00,True,GB1,,32,Liverpool FC,31,Blackburn Rovers,164,4-0,none,none,RegularlyTerminated,,,,True,1
+940386,2009-04-14T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Chelsea FC,631,Liverpool FC,31,4-4,none,none,RegularlyTerminated,1st,940382,1-3,True,1
+940362,2009-04-21T19:00:00+00:00,True,GB1,,33,Liverpool FC,31,Arsenal FC,11,4-4,none,none,RegularlyTerminated,,,,True,1
+940367,2009-04-25T14:00:00+00:00,True,GB1,,34,Hull City,3008,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+943630,2009-05-03T12:30:00+00:00,True,GB1,,35,Liverpool FC,31,Newcastle United,762,3-0,none,none,RegularlyTerminated,,,,True,1
+943639,2009-05-09T16:30:00+00:00,True,GB1,,36,West Ham United,379,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+943650,2009-05-17T12:30:00+00:00,True,GB1,,37,West Bromwich Albion,984,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+943658,2009-05-24T15:00:00+00:00,True,GB1,,38,Liverpool FC,31,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,,True,1
+954260,2009-08-16T15:00:00+00:00,True,GB1,,1,Tottenham Hotspur,148,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+954268,2009-08-19T19:00:00+00:00,True,GB1,,2,Liverpool FC,31,Stoke City,512,4-0,none,none,RegularlyTerminated,,,,True,1
+954273,2009-08-24T19:00:00+00:00,True,GB1,,3,Liverpool FC,31,Aston Villa,405,1-3,none,none,RegularlyTerminated,,,,True,1
+954281,2009-08-29T14:00:00+00:00,True,GB1,,4,Bolton Wanderers,355,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+971906,2009-09-16T18:45:00+00:00,True,CL,Group E,1,Liverpool FC,31,Debreceni VSC,84,1-0,none,none,RegularlyTerminated,,,,True,1
+954522,2009-09-19T16:30:00+00:00,True,GB1,,6,West Ham United,379,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+971270,2009-09-22T18:45:00+00:00,True,CGB,Third Round,3,Leeds United,399,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+954527,2009-09-26T14:00:00+00:00,True,GB1,,7,Liverpool FC,31,Hull City,3008,6-1,none,none,RegularlyTerminated,,,,True,1
+954538,2009-10-04T15:00:00+00:00,True,GB1,,8,Chelsea FC,631,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+954552,2009-10-17T14:00:00+00:00,True,GB1,,9,Sunderland AFC,289,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+971911,2009-10-20T18:45:00+00:00,True,CL,Group E,3,Liverpool FC,31,Olympique Lyon,1041,1-2,none,none,RegularlyTerminated,,,,True,1
+954559,2009-10-25T14:00:00+00:00,True,GB1,,10,Liverpool FC,31,Manchester United,985,2-0,none,none,RegularlyTerminated,,,,True,1
+960958,2009-10-31T15:00:00+00:00,True,GB1,,11,Fulham FC,931,Liverpool FC,31,3-1,none,none,RegularlyTerminated,,,,True,1
+971913,2009-11-04T19:45:00+00:00,True,CL,Group E,4,Olympique Lyon,1041,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+960973,2009-11-09T20:00:00+00:00,True,GB1,,12,Liverpool FC,31,Birmingham City,337,2-2,none,none,RegularlyTerminated,,,,True,1
+960974,2009-11-21T12:45:00+00:00,True,GB1,,13,Liverpool FC,31,Manchester City,281,2-2,none,none,RegularlyTerminated,,,,True,1
+971914,2009-11-24T19:45:00+00:00,True,CL,Group E,5,Debreceni VSC,84,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+960993,2009-11-29T13:30:00+00:00,True,GB1,,14,Everton FC,29,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+960997,2009-12-05T15:00:00+00:00,True,GB1,,15,Blackburn Rovers,164,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+971916,2009-12-09T19:45:00+00:00,True,CL,Group E,6,Liverpool FC,31,ACF Fiorentina,430,1-2,none,none,RegularlyTerminated,,,,True,1
+961010,2009-12-13T16:00:00+00:00,True,GB1,,16,Liverpool FC,31,Arsenal FC,11,1-2,none,none,RegularlyTerminated,,,,True,1
+961024,2009-12-16T20:00:00+00:00,True,GB1,,17,Liverpool FC,31,Wigan Athletic,1071,2-1,none,none,RegularlyTerminated,,,,True,1
+961031,2009-12-19T12:45:00+00:00,True,GB1,,18,Portsmouth FC,1020,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+961072,2010-01-16T12:45:00+00:00,True,GB1,,22,Stoke City,512,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+961060,2010-01-20T20:00:00+00:00,True,GB1,,21,Liverpool FC,31,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+961079,2010-01-26T19:45:00+00:00,True,GB1,,23,Wolverhampton Wanderers,543,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+961090,2010-01-30T15:00:00+00:00,True,GB1,,24,Liverpool FC,31,Bolton Wanderers,355,2-0,none,none,RegularlyTerminated,,,,True,1
+961100,2010-02-06T12:45:00+00:00,True,GB1,,25,Liverpool FC,31,Everton FC,29,1-0,none,none,RegularlyTerminated,,,,True,1
+961105,2010-02-10T19:45:00+00:00,True,GB1,,26,Arsenal FC,11,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+988830,2010-02-18T20:05:00+00:00,True,EL,Second Round 1st leg,7,Liverpool FC,31,Unirea Urziceni ( - 2011),10442,1-0,none,none,RegularlyTerminated,,,,True,1
+961120,2010-02-21T15:00:00+00:00,True,GB1,,27,Manchester City,281,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+988841,2010-02-25T18:00:00+00:00,True,EL,Second Round 2nd leg,8,Unirea Urziceni ( - 2011),10442,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+961130,2010-02-28T15:00:00+00:00,True,GB1,,28,Liverpool FC,31,Blackburn Rovers,164,2-1,none,none,RegularlyTerminated,,,,True,1
+961142,2010-03-08T20:00:00+00:00,True,GB1,,29,Wigan Athletic,1071,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+1000557,2010-03-11T18:00:00+00:00,True,EL,Last 16 1st Leg,9,LOSC Lille,1082,Liverpool FC,31,1-0,none,none,RegularlyTerminated,2nd,1000565,3-0,True,1
+961150,2010-03-15T20:00:00+00:00,True,GB1,,30,Liverpool FC,31,Portsmouth FC,1020,4-1,none,none,RegularlyTerminated,,,,True,1
+1000565,2010-03-18T20:05:00+00:00,True,EL,Last 16 2nd Leg,10,Liverpool FC,31,LOSC Lille,1082,3-0,none,none,RegularlyTerminated,1st,1000557,1-0,True,1
+961159,2010-03-21T13:30:00+00:00,True,GB1,,31,Manchester United,985,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+961170,2010-03-28T15:00:00+00:00,True,GB1,,32,Liverpool FC,31,Sunderland AFC,289,3-0,none,none,RegularlyTerminated,,,,True,1
+1003674,2010-04-01T19:05:00+00:00,True,EL,Quarter-Finals 1st Leg,11,SL Benfica,294,Liverpool FC,31,2-1,none,none,RegularlyTerminated,2nd,1003678,4-1,True,1
+1003678,2010-04-08T19:05:00+00:00,True,EL,Quarter-Finals 2nd Leg,12,Liverpool FC,31,SL Benfica,294,4-1,none,none,RegularlyTerminated,1st,1003674,2-1,True,1
+961194,2010-04-11T14:00:00+00:00,True,GB1,,34,Liverpool FC,31,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+961198,2010-04-19T19:00:00+00:00,True,GB1,,35,Liverpool FC,31,West Ham United,379,3-0,none,none,RegularlyTerminated,,,,True,1
+1005241,2010-04-22T19:05:00+00:00,True,EL,Semi-Finals 1st Leg,13,Atlético de Madrid,13,Liverpool FC,31,1-0,none,none,RegularlyTerminated,2nd,1005243,2-1,True,1
+961207,2010-04-25T14:00:00+00:00,True,GB1,,36,Burnley FC,1132,Liverpool FC,31,0-4,none,none,RegularlyTerminated,,,,True,1
+1005243,2010-04-29T19:05:00+00:00,True,EL,Semi-Finals 2nd Leg,14,Liverpool FC,31,Atlético de Madrid,13,2-1,n.V.,after_extra_time,RegularlyTerminated,1st,1005241,1-0,True,1
+961218,2010-05-02T12:30:00+00:00,True,GB1,,37,Liverpool FC,31,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,,True,1
+961231,2010-05-09T15:00:00+00:00,True,GB1,,38,Hull City,3008,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+1028914,2010-08-15T15:00:00+00:00,True,GB1,,1,Liverpool FC,31,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,,True,1
+1036079,2010-09-11T16:00:00+00:00,True,ES1,,2,FC Barcelona,131,Hércules CF,7971,0-2,none,none,RegularlyTerminated,,,,True,1
+1050074,2010-09-14T18:45:00+00:00,True,CL,Group D,1,FC Barcelona,131,Panathinaikos,265,5-1,none,none,RegularlyTerminated,,,,True,1
+1036083,2010-09-19T17:00:00+00:00,True,ES1,,3,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+1036095,2010-09-22T18:00:00+00:00,True,ES1,,4,FC Barcelona,131,Sporting Gijón,2448,1-0,none,none,RegularlyTerminated,,,,True,1
+1050098,2010-09-29T16:30:00+00:00,True,CL,Group D,2,Rubin Kazan,2698,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+1036112,2010-10-03T17:00:00+00:00,True,ES1,,6,FC Barcelona,131,RCD Mallorca,237,1-1,none,none,RegularlyTerminated,,,,True,1
+1036132,2010-10-16T18:00:00+00:00,True,ES1,,7,FC Barcelona,131,Valencia CF,1049,2-1,none,none,RegularlyTerminated,,,,True,1
+1050114,2010-10-20T18:45:00+00:00,True,CL,Group D,3,FC Barcelona,131,FC Copenhagen,190,2-0,none,none,RegularlyTerminated,,,,True,1
+1036143,2010-10-23T16:00:00+00:00,True,ES1,,8,Real Zaragoza,142,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+1055148,2010-10-26T20:00:00+00:00,True,CDR,4th round 1st leg,4,AD Ceuta FC,8568,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+1036153,2010-10-30T20:00:00+00:00,True,ES1,,9,FC Barcelona,131,Sevilla FC,368,5-0,none,none,RegularlyTerminated,,,,True,1
+1036164,2010-11-07T18:00:00+00:00,True,ES1,,10,Getafe CF,3709,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+1055164,2010-11-10T21:00:00+00:00,True,CDR,4th round 2nd leg,5,FC Barcelona,131,AD Ceuta FC,8568,5-1,none,none,RegularlyTerminated,,,,True,1
+1036173,2010-11-13T21:00:00+00:00,True,ES1,,11,FC Barcelona,131,Villarreal CF,1050,3-1,none,none,RegularlyTerminated,,,,True,1
+1036185,2010-11-20T19:00:00+00:00,True,ES1,,12,UD Almería,3302,FC Barcelona,131,0-8,none,none,RegularlyTerminated,,,,True,1
+1050147,2010-11-24T19:45:00+00:00,True,CL,Group D,5,Panathinaikos,265,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,1
+1050156,2010-12-07T19:45:00+00:00,True,CL,Group D,6,FC Barcelona,131,Rubin Kazan,2698,2-0,none,none,RegularlyTerminated,,,,True,1
+1036214,2010-12-12T20:00:00+00:00,True,ES1,,15,FC Barcelona,131,Real Sociedad,681,5-0,none,none,RegularlyTerminated,,,,True,1
+1036227,2010-12-18T19:00:00+00:00,True,ES1,,16,RCD Espanyol Barcelona,714,FC Barcelona,131,1-5,none,none,RegularlyTerminated,,,,True,1
+1064188,2010-12-21T19:00:00+00:00,True,CDR,Last 16 1st Leg,6,FC Barcelona,131,Athletic Bilbao,621,0-0,none,none,RegularlyTerminated,2nd,1064204,1-1,True,1
+1036237,2011-01-02T17:00:00+00:00,True,ES1,,17,FC Barcelona,131,Levante UD,3368,2-1,none,none,RegularlyTerminated,,,,True,1
+1064204,2011-01-05T21:00:00+00:00,True,CDR,Last 16 2nd Leg,7,Athletic Bilbao,621,FC Barcelona,131,1-1,none,none,RegularlyTerminated,1st,1064188,0-0,True,1
+1036248,2011-01-08T21:00:00+00:00,True,ES1,,18,Deportivo A Coruña,897,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+1072026,2011-01-12T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,FC Barcelona,131,Real Betis Balompié,150,5-0,none,none,RegularlyTerminated,2nd,1072030,3-1,True,1
+1072030,2011-01-19T21:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,9,Real Betis Balompié,150,FC Barcelona,131,3-1,none,none,RegularlyTerminated,1st,1072026,5-0,True,1
+1074400,2011-01-26T21:00:00+00:00,True,CDR,Semi-Finals 1st Leg,10,FC Barcelona,131,UD Almería,3302,5-0,none,none,RegularlyTerminated,2nd,1074402,0-3,True,1
+1074402,2011-02-02T19:00:00+00:00,True,CDR,Semi-Finals 2nd Leg,11,UD Almería,3302,FC Barcelona,131,0-3,none,none,RegularlyTerminated,1st,1074400,5-0,True,1
+1036295,2011-02-12T19:00:00+00:00,True,ES1,,23,Sporting Gijón,2448,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+1069436,2011-02-16T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Arsenal FC,11,FC Barcelona,131,2-1,none,none,RegularlyTerminated,2nd,1083668,3-1,True,1
+1036310,2011-02-20T20:00:00+00:00,True,ES1,,24,FC Barcelona,131,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,,True,1
+1036322,2011-03-02T21:00:00+00:00,True,ES1,,26,Valencia CF,1049,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+1036333,2011-03-05T19:00:00+00:00,True,ES1,,27,FC Barcelona,131,Real Zaragoza,142,1-0,none,none,RegularlyTerminated,,,,True,1
+1083668,2011-03-08T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,FC Barcelona,131,Arsenal FC,11,3-1,none,none,RegularlyTerminated,1st,1069436,2-1,True,1
+1036354,2011-03-19T19:00:00+00:00,True,ES1,,29,FC Barcelona,131,Getafe CF,3709,2-1,none,none,RegularlyTerminated,,,,True,1
+1036363,2011-04-02T20:00:00+00:00,True,ES1,,30,Villarreal CF,1050,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+1088512,2011-04-06T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,FC Barcelona,131,Shakhtar Donetsk,660,5-1,none,none,RegularlyTerminated,2nd,1088516,0-1,True,1
+1036375,2011-04-09T18:00:00+00:00,True,ES1,,31,FC Barcelona,131,UD Almería,3302,3-1,none,none,RegularlyTerminated,,,,True,1
+1088516,2011-04-12T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Shakhtar Donetsk,660,FC Barcelona,131,0-1,none,none,RegularlyTerminated,1st,1088512,5-1,True,1
+1076632,2011-04-20T19:30:00+00:00,True,CDR,Final,12,FC Barcelona,131,Real Madrid,418,0-1,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+1036396,2011-04-23T18:00:00+00:00,True,ES1,,33,FC Barcelona,131,CA Osasuna,331,2-0,none,none,RegularlyTerminated,,,,True,1
+1093389,2011-04-27T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,11,Real Madrid,418,FC Barcelona,131,0-2,none,none,RegularlyTerminated,2nd,1093390,1-1,True,1
+1036404,2011-04-30T18:00:00+00:00,True,ES1,,34,Real Sociedad,681,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,1
+1093390,2011-05-03T18:45:00+00:00,True,CL,Semi-Finals 2nd Leg,12,FC Barcelona,131,Real Madrid,418,1-1,none,none,RegularlyTerminated,1st,1093389,0-2,True,1
+1036417,2011-05-08T17:00:00+00:00,True,ES1,,35,FC Barcelona,131,RCD Espanyol Barcelona,714,2-0,none,none,RegularlyTerminated,,,,True,1
+1036427,2011-05-11T18:00:00+00:00,True,ES1,,36,Levante UD,3368,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+1036438,2011-05-15T19:00:00+00:00,True,ES1,,37,FC Barcelona,131,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,,True,1
+1036450,2011-05-21T16:00:00+00:00,True,ES1,,38,Málaga CF,1084,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+1102390,2011-05-28T18:45:00+00:00,True,CL,Final,13,FC Barcelona,131,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+1122444,2011-08-14T20:00:00+00:00,True,SUC,Final 1st Leg,1,Real Madrid,418,FC Barcelona,131,2-2,none,none,RegularlyTerminated,2nd,1122445,3-2,True,1
+1122445,2011-08-17T21:00:00+00:00,True,SUC,Final 2nd Leg,2,FC Barcelona,131,Real Madrid,418,3-2,none,none,RegularlyTerminated,1st,1122444,2-2,True,1
+1142349,2011-08-26T18:45:00+00:00,True,USC,Final,1,FC Barcelona,131,FC Porto,720,2-0,none,none,RegularlyTerminated,,,,True,1
+1125235,2011-08-29T19:00:00+00:00,True,ES1,,2,FC Barcelona,131,Villarreal CF,1050,5-0,none,none,RegularlyTerminated,,,,True,1
+1141846,2011-09-13T18:45:00+00:00,True,CL,Group H,1,FC Barcelona,131,AC Milan,5,2-2,none,none,RegularlyTerminated,,,,True,1
+1125254,2011-09-17T18:00:00+00:00,True,ES1,,4,FC Barcelona,131,CA Osasuna,331,8-0,none,none,RegularlyTerminated,,,,True,1
+1125263,2011-09-21T20:00:00+00:00,True,ES1,,5,Valencia CF,1049,FC Barcelona,131,2-2,none,none,RegularlyTerminated,,,,True,1
+1125273,2011-09-24T20:00:00+00:00,True,ES1,,6,FC Barcelona,131,Atlético de Madrid,13,5-0,none,none,RegularlyTerminated,,,,True,1
+1141870,2011-09-28T18:45:00+00:00,True,CL,Group H,2,BATE Borisov,713,FC Barcelona,131,0-5,none,none,RegularlyTerminated,,,,True,1
+1125282,2011-10-02T18:00:00+00:00,True,ES1,,7,Sporting Gijón,2448,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+1141887,2011-10-19T18:45:00+00:00,True,CL,Group H,3,FC Barcelona,131,FC Viktoria Plzen,941,2-0,none,none,RegularlyTerminated,,,,True,1
+1125302,2011-10-22T20:00:00+00:00,True,ES1,,9,FC Barcelona,131,Sevilla FC,368,0-0,none,none,RegularlyTerminated,,,,True,1
+1125313,2011-10-25T18:00:00+00:00,True,ES1,,10,Granada CF,16795,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+1125323,2011-10-29T18:00:00+00:00,True,ES1,,11,FC Barcelona,131,RCD Mallorca,237,5-0,none,none,RegularlyTerminated,,,,True,1
+1125334,2011-11-06T19:00:00+00:00,True,ES1,,12,Athletic Bilbao,621,FC Barcelona,131,2-2,none,none,RegularlyTerminated,,,,True,1
+1141924,2011-11-23T19:45:00+00:00,True,CL,Group H,5,AC Milan,5,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,,True,1
+1169025,2011-11-29T20:00:00+00:00,True,ES1,,17,FC Barcelona,131,Rayo Vallecano,367,4-0,none,none,RegularlyTerminated,,,,True,1
+1125365,2011-12-03T19:00:00+00:00,True,ES1,,15,FC Barcelona,131,Levante UD,3368,5-0,none,none,RegularlyTerminated,,,,True,1
+1173592,2011-12-15T10:30:00+00:00,True,KLUB,Semi-Finals,3,Al-Sadd SC,656,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+1174208,2011-12-18T10:30:00+00:00,True,KLUB,Final,6,Santos FC,221,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+1176708,2012-01-04T21:00:00+00:00,True,CDR,Last 16 1st Leg,6,FC Barcelona,131,CA Osasuna,331,4-0,none,none,RegularlyTerminated,2nd,1176716,1-2,True,1
+1176716,2012-01-12T21:00:00+00:00,True,CDR,Last 16 2nd Leg,7,CA Osasuna,331,FC Barcelona,131,1-2,none,none,RegularlyTerminated,1st,1176708,4-0,True,1
+1125407,2012-01-15T20:30:00+00:00,True,ES1,,19,FC Barcelona,131,Real Betis Balompié,150,4-2,none,none,RegularlyTerminated,,,,True,1
+1178301,2012-01-18T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,Real Madrid,418,FC Barcelona,131,1-2,none,none,RegularlyTerminated,2nd,1178297,2-2,True,1
+1125063,2012-01-22T17:00:00+00:00,True,ES1,,1,Málaga CF,1084,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,1
+1178297,2012-01-25T21:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,9,FC Barcelona,131,Real Madrid,418,2-2,none,none,RegularlyTerminated,1st,1178301,1-2,True,1
+1125425,2012-01-28T21:00:00+00:00,True,ES1,,21,Villarreal CF,1050,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,1
+1182748,2012-02-01T20:00:00+00:00,True,CDR,Semi-Finals 1st Leg,10,Valencia CF,1049,FC Barcelona,131,1-1,none,none,RegularlyTerminated,2nd,1182750,2-0,True,1
+1125434,2012-02-04T21:00:00+00:00,True,ES1,,22,FC Barcelona,131,Real Sociedad,681,2-1,none,none,RegularlyTerminated,,,,True,1
+1182750,2012-02-08T20:00:00+00:00,True,CDR,Semi-Finals 2nd Leg,11,FC Barcelona,131,Valencia CF,1049,2-0,none,none,RegularlyTerminated,1st,1182748,1-1,True,1
+1125444,2012-02-11T19:00:00+00:00,True,ES1,,23,CA Osasuna,331,FC Barcelona,131,3-2,none,none,RegularlyTerminated,,,,True,1
+1174224,2012-02-14T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Bayer 04 Leverkusen,15,FC Barcelona,131,1-3,none,none,RegularlyTerminated,2nd,1174225,7-1,True,1
+1125463,2012-02-26T20:30:00+00:00,True,ES1,,25,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+1125472,2012-03-03T19:00:00+00:00,True,ES1,,26,FC Barcelona,131,Sporting Gijón,2448,3-1,none,none,RegularlyTerminated,,,,True,1
+1174225,2012-03-07T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,FC Barcelona,131,Bayer 04 Leverkusen,15,7-1,none,none,RegularlyTerminated,1st,1174224,1-3,True,1
+1125485,2012-03-11T17:00:00+00:00,True,ES1,,27,Racing Santander,630,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+1125492,2012-03-17T19:00:00+00:00,True,ES1,,28,Sevilla FC,368,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+1125503,2012-03-20T20:00:00+00:00,True,ES1,,29,FC Barcelona,131,Granada CF,16795,5-3,none,none,RegularlyTerminated,,,,True,1
+1125543,2012-03-24T17:00:00+00:00,True,ES1,,30,RCD Mallorca,237,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+1193022,2012-03-28T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,AC Milan,5,FC Barcelona,131,0-0,none,none,RegularlyTerminated,2nd,1193025,3-1,True,1
+1134009,2012-03-31T20:00:00+00:00,True,ES1,,31,FC Barcelona,131,Athletic Bilbao,621,2-0,none,none,RegularlyTerminated,,,,True,1
+1193025,2012-04-03T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,FC Barcelona,131,AC Milan,5,3-1,none,none,RegularlyTerminated,1st,1193022,0-0,True,1
+1125524,2012-04-07T18:00:00+00:00,True,ES1,,32,Real Zaragoza,142,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,1
+1125535,2012-04-10T19:00:00+00:00,True,ES1,,33,FC Barcelona,131,Getafe CF,3709,4-0,none,none,RegularlyTerminated,,,,True,1
+1125555,2012-04-14T20:00:00+00:00,True,ES1,,34,Levante UD,3368,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2194738,2012-04-18T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,11,Chelsea FC,631,FC Barcelona,131,1-0,none,none,RegularlyTerminated,2nd,2194739,2-2,True,1
+1125566,2012-04-21T18:00:00+00:00,True,ES1,,35,FC Barcelona,131,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,,True,1
+2194739,2012-04-24T18:45:00+00:00,True,CL,Semi-Finals 2nd Leg,12,FC Barcelona,131,Chelsea FC,631,2-2,none,none,RegularlyTerminated,1st,2194738,1-0,True,1
+1125576,2012-04-29T19:30:00+00:00,True,ES1,,36,Rayo Vallecano,367,FC Barcelona,131,0-7,none,none,RegularlyTerminated,,,,True,1
+1125414,2012-05-02T18:00:00+00:00,True,ES1,,20,FC Barcelona,131,Málaga CF,1084,4-1,none,none,RegularlyTerminated,,,,True,1
+1125587,2012-05-05T19:00:00+00:00,True,ES1,,37,FC Barcelona,131,RCD Espanyol Barcelona,714,4-0,none,none,RegularlyTerminated,,,,True,1
+1125597,2012-05-12T20:00:00+00:00,True,ES1,,38,Real Betis Balompié,150,FC Barcelona,131,2-2,none,none,RegularlyTerminated,,,,True,1
+1184511,2012-05-24T22:00:00+00:00,True,CDR,Final,12,FC Barcelona,131,Athletic Bilbao,621,3-0,none,none,RegularlyTerminated,,,,True,1
+2244378,2012-08-19T19:00:00+00:00,True,ES1,,1,FC Barcelona,131,Real Sociedad,681,5-1,none,none,RegularlyTerminated,,,,True,1
+2244388,2012-08-22T22:00:00+00:00,True,SUC,Final 1st Leg,1,FC Barcelona,131,Real Madrid,418,3-2,none,none,RegularlyTerminated,2nd,2244389,2-1,True,1
+2244389,2012-08-29T20:30:00+00:00,True,SUC,Final 2nd Leg,2,Real Madrid,418,FC Barcelona,131,2-1,none,none,RegularlyTerminated,1st,2244388,3-2,True,1
+2242881,2012-09-02T19:30:00+00:00,True,ES1,,3,FC Barcelona,131,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,,True,1
+2242910,2012-09-15T18:00:00+00:00,True,ES1,,4,Getafe CF,3709,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,1
+2262160,2012-09-19T18:45:00+00:00,True,CL,Group G,1,FC Barcelona,131,Spartak Moscow,232,3-2,none,none,RegularlyTerminated,,,,True,1
+2242904,2012-09-22T20:00:00+00:00,True,ES1,,5,FC Barcelona,131,Granada CF,16795,2-0,none,none,RegularlyTerminated,,,,True,1
+2242837,2012-09-29T20:00:00+00:00,True,ES1,,6,Sevilla FC,368,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,,True,1
+2262168,2012-10-02T18:45:00+00:00,True,CL,Group G,2,SL Benfica,294,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2242853,2012-10-07T17:50:00+00:00,True,ES1,,7,FC Barcelona,131,Real Madrid,418,2-2,none,none,RegularlyTerminated,,,,True,1
+2242855,2012-10-20T20:00:00+00:00,True,ES1,,8,Deportivo A Coruña,897,FC Barcelona,131,4-5,none,none,RegularlyTerminated,,,,True,1
+2262184,2012-10-23T18:45:00+00:00,True,CL,Group G,3,FC Barcelona,131,Celtic FC,371,2-1,none,none,RegularlyTerminated,,,,True,1
+2269535,2012-10-30T21:00:00+00:00,True,CDR,4th round 1st leg,4,Deportivo Alavés,1108,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,1
+2242884,2012-11-03T17:00:00+00:00,True,ES1,,10,FC Barcelona,131,Celta de Vigo,940,3-1,none,none,RegularlyTerminated,,,,True,1
+2262207,2012-11-07T19:45:00+00:00,True,CL,Group G,4,Celtic FC,371,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,1
+2242908,2012-11-11T16:50:00+00:00,True,ES1,,11,RCD Mallorca,237,FC Barcelona,131,2-4,none,none,RegularlyTerminated,,,,True,1
+2262211,2012-11-20T17:00:00+00:00,True,CL,Group G,5,Spartak Moscow,232,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,1
+2269550,2012-11-28T20:30:00+00:00,True,CDR,4th round 2nd leg,5,FC Barcelona,131,Deportivo Alavés,1108,3-1,none,none,RegularlyTerminated,,,,True,1
+2243006,2012-12-01T19:00:00+00:00,True,ES1,,14,FC Barcelona,131,Athletic Bilbao,621,5-1,none,none,RegularlyTerminated,,,,True,1
+2243019,2012-12-09T20:00:00+00:00,True,ES1,,15,Real Betis Balompié,150,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2282712,2012-12-12T19:00:00+00:00,True,CDR,Last 16 1st Leg,6,Córdoba CF,993,FC Barcelona,131,0-2,none,none,RegularlyTerminated,2nd,2282721,5-0,True,1
+2243072,2012-12-22T17:00:00+00:00,True,ES1,,17,Real Valladolid CF,366,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+2282721,2013-01-10T20:30:00+00:00,True,CDR,Last 16 2nd Leg,7,FC Barcelona,131,Córdoba CF,993,5-0,none,none,RegularlyTerminated,1st,2282712,0-2,True,1
+2243064,2013-01-13T20:00:00+00:00,True,ES1,,19,Málaga CF,1084,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+2286541,2013-01-16T20:30:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,FC Barcelona,131,Málaga CF,1084,2-2,none,none,RegularlyTerminated,2nd,2286546,2-4,True,1
+2243079,2013-01-19T17:00:00+00:00,True,ES1,,20,Real Sociedad,681,FC Barcelona,131,3-2,none,none,RegularlyTerminated,,,,True,1
+2286546,2013-01-24T21:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,9,Málaga CF,1084,FC Barcelona,131,2-4,none,none,RegularlyTerminated,1st,2286541,2-2,True,1
+2243102,2013-01-27T18:00:00+00:00,True,ES1,,21,FC Barcelona,131,CA Osasuna,331,5-1,none,none,RegularlyTerminated,,,,True,1
+2243099,2013-02-03T18:00:00+00:00,True,ES1,,22,Valencia CF,1049,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+2243114,2013-02-10T11:00:00+00:00,True,ES1,,23,FC Barcelona,131,Getafe CF,3709,6-1,none,none,RegularlyTerminated,,,,True,1
+2243130,2013-02-16T19:00:00+00:00,True,ES1,,24,Granada CF,16795,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2284448,2013-02-20T19:45:00+00:00,True,CL,Last 16 1st Leg,7,AC Milan,5,FC Barcelona,131,2-0,none,none,RegularlyTerminated,2nd,2284449,4-0,True,1
+2243138,2013-02-23T21:00:00+00:00,True,ES1,,25,FC Barcelona,131,Sevilla FC,368,2-1,none,none,RegularlyTerminated,,,,True,1
+2243144,2013-03-02T15:00:00+00:00,True,ES1,,26,Real Madrid,418,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,1
+2243163,2013-03-09T19:00:00+00:00,True,ES1,,27,FC Barcelona,131,Deportivo A Coruña,897,2-0,none,none,RegularlyTerminated,,,,True,1
+2284449,2013-03-12T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,FC Barcelona,131,AC Milan,5,4-0,none,none,RegularlyTerminated,1st,2284448,2-0,True,1
+2243157,2013-03-17T20:00:00+00:00,True,ES1,,28,FC Barcelona,131,Rayo Vallecano,367,3-1,none,none,RegularlyTerminated,,,,True,1
+2301899,2013-04-02T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,Paris Saint-Germain,583,FC Barcelona,131,2-2,none,none,RegularlyTerminated,2nd,2301903,1-1,True,1
+2301903,2013-04-10T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,FC Barcelona,131,Paris Saint-Germain,583,1-1,none,none,RegularlyTerminated,1st,2301899,2-2,True,0
+2242978,2013-05-19T19:00:00+00:00,True,ES1,,36,FC Barcelona,131,Real Valladolid CF,366,2-1,none,none,RegularlyTerminated,,,,True,1
+2242967,2013-05-26T18:00:00+00:00,True,ES1,,37,RCD Espanyol Barcelona,714,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2243026,2013-06-01T17:00:00+00:00,True,ES1,,38,FC Barcelona,131,Málaga CF,1084,4-1,none,none,RegularlyTerminated,,,,True,1
+2346404,2013-08-18T17:00:00+00:00,True,ES1,,1,FC Barcelona,131,Levante UD,3368,7-0,none,none,RegularlyTerminated,,,,True,1
+2348142,2013-08-21T21:00:00+00:00,True,SUC,Final 1st Leg,1,Atlético de Madrid,13,FC Barcelona,131,1-1,none,none,RegularlyTerminated,2nd,2348143,0-0,True,1
+2341075,2013-08-25T19:00:00+00:00,True,ES1,,2,Málaga CF,1084,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+2348143,2013-08-28T21:00:00+00:00,True,SUC,Final 2nd Leg,2,FC Barcelona,131,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,1st,2348142,1-1,True,1
+2341067,2013-09-01T19:00:00+00:00,True,ES1,,3,Valencia CF,1049,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,,True,1
+2341085,2013-09-14T18:00:00+00:00,True,ES1,,4,FC Barcelona,131,Sevilla FC,368,3-2,none,none,RegularlyTerminated,,,,True,1
+2367099,2013-09-18T18:45:00+00:00,True,CL,Group H,1,FC Barcelona,131,Ajax Amsterdam,610,4-0,none,none,RegularlyTerminated,,,,True,1
+2341178,2013-09-21T18:00:00+00:00,True,ES1,,5,Rayo Vallecano,367,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+2341202,2013-09-24T18:00:00+00:00,True,ES1,,6,FC Barcelona,131,Real Sociedad,681,4-1,none,none,RegularlyTerminated,,,,True,1
+2368437,2013-10-22T18:45:00+00:00,True,CL,Group H,3,AC Milan,5,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+2341135,2013-10-26T16:00:00+00:00,True,ES1,,10,FC Barcelona,131,Real Madrid,418,2-1,none,none,RegularlyTerminated,,,,True,1
+2341284,2013-11-01T20:00:00+00:00,True,ES1,,12,FC Barcelona,131,RCD Espanyol Barcelona,714,1-0,none,none,RegularlyTerminated,,,,True,1
+2368459,2013-11-06T19:45:00+00:00,True,CL,Group H,4,FC Barcelona,131,AC Milan,5,3-1,none,none,RegularlyTerminated,,,,True,1
+2368467,2013-11-26T19:45:00+00:00,True,CL,Group H,5,Ajax Amsterdam,610,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,1
+2341240,2013-12-01T20:00:00+00:00,True,ES1,,15,Athletic Bilbao,621,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,1
+2368490,2013-12-11T19:45:00+00:00,True,CL,Group H,6,FC Barcelona,131,Celtic FC,371,6-1,none,none,RegularlyTerminated,,,,True,1
+2382255,2013-12-17T21:00:00+00:00,True,CDR,4th round 2nd leg,5,FC Barcelona,131,FC Cartagena,7077,3-0,none,none,RegularlyTerminated,,,,True,1
+2341209,2013-12-22T16:00:00+00:00,True,ES1,,17,Getafe CF,3709,FC Barcelona,131,2-5,none,none,RegularlyTerminated,,,,True,1
+2388764,2014-01-08T21:00:00+00:00,True,CDR,Last 16 1st Leg,6,FC Barcelona,131,Getafe CF,3709,4-0,none,none,RegularlyTerminated,2nd,2396431,0-2,True,1
+2341051,2014-01-11T19:00:00+00:00,True,ES1,,19,Atlético de Madrid,13,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,1
+2396431,2014-01-16T21:00:00+00:00,True,CDR,Last 16 2nd Leg,7,Getafe CF,3709,FC Barcelona,131,0-2,none,none,RegularlyTerminated,1st,2388764,4-0,True,1
+2341042,2014-01-19T18:00:00+00:00,True,ES1,,20,Levante UD,3368,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+2421862,2014-01-22T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,Levante UD,3368,FC Barcelona,131,1-4,none,none,RegularlyTerminated,2nd,2421870,5-1,True,1
+2341020,2014-01-26T20:00:00+00:00,True,ES1,,21,FC Barcelona,131,Málaga CF,1084,3-0,none,none,RegularlyTerminated,,,,True,1
+2421870,2014-01-29T21:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,8,FC Barcelona,131,Levante UD,3368,5-1,none,none,RegularlyTerminated,1st,2421862,1-4,True,1
+2341025,2014-02-01T15:00:00+00:00,True,ES1,,22,FC Barcelona,131,Valencia CF,1049,2-3,none,none,RegularlyTerminated,,,,True,1
+2423572,2014-02-05T21:00:00+00:00,True,CDR,Semi-Finals 1st Leg,9,FC Barcelona,131,Real Sociedad,681,2-0,none,none,RegularlyTerminated,2nd,2423574,1-1,True,1
+2423574,2014-02-12T21:00:00+00:00,True,CDR,Semi-Finals 2nd Leg,9,Real Sociedad,681,FC Barcelona,131,1-1,none,none,RegularlyTerminated,1st,2423572,2-0,True,1
+2341117,2014-02-15T19:00:00+00:00,True,ES1,,24,FC Barcelona,131,Rayo Vallecano,367,6-0,none,none,RegularlyTerminated,,,,True,1
+2385037,2014-02-18T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Manchester City,281,FC Barcelona,131,0-2,none,none,RegularlyTerminated,2nd,2385045,2-1,True,1
+2341119,2014-03-02T20:00:00+00:00,True,ES1,,26,FC Barcelona,131,UD Almería,3302,4-1,none,none,RegularlyTerminated,,,,True,1
+2341107,2014-03-08T15:00:00+00:00,True,ES1,,27,Real Valladolid CF,366,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,1
+2385045,2014-03-12T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,FC Barcelona,131,Manchester City,281,2-1,none,none,RegularlyTerminated,1st,2385037,0-2,True,1
+2341342,2014-03-16T16:00:00+00:00,True,ES1,,28,FC Barcelona,131,CA Osasuna,331,7-0,none,none,RegularlyTerminated,,,,True,1
+2341314,2014-03-23T20:00:00+00:00,True,ES1,,29,Real Madrid,418,FC Barcelona,131,3-4,none,none,RegularlyTerminated,,,,True,1
+2341270,2014-03-26T19:00:00+00:00,True,ES1,,30,FC Barcelona,131,Celta de Vigo,940,3-0,none,none,RegularlyTerminated,,,,True,1
+2341330,2014-03-29T15:00:00+00:00,True,ES1,,31,RCD Espanyol Barcelona,714,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+2449278,2014-04-01T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,2nd,2449282,1-0,True,1
+2341281,2014-04-05T16:00:00+00:00,True,ES1,,32,FC Barcelona,131,Real Betis Balompié,150,3-1,none,none,RegularlyTerminated,,,,True,1
+2449282,2014-04-09T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Atlético de Madrid,13,FC Barcelona,131,1-0,none,none,RegularlyTerminated,1st,2449278,1-1,True,1
+2341332,2014-04-12T18:00:00+00:00,True,ES1,,33,Granada CF,16795,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,1
+2425890,2014-04-16T19:30:00+00:00,True,CDR,Final,10,FC Barcelona,131,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,,True,1
+2341368,2014-04-20T19:00:00+00:00,True,ES1,,34,FC Barcelona,131,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,,True,1
+2341360,2014-04-27T19:00:00+00:00,True,ES1,,35,Villarreal CF,1050,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,,True,1
+2341370,2014-05-03T14:00:00+00:00,True,ES1,,36,FC Barcelona,131,Getafe CF,3709,2-2,none,none,RegularlyTerminated,,,,True,1
+2341365,2014-05-11T17:00:00+00:00,True,ES1,,37,Elche CF,1531,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,1
+2341258,2014-05-17T16:00:00+00:00,True,ES1,,38,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,,True,1
+2475184,2014-08-24T19:00:00+00:00,True,ES1,,1,FC Barcelona,131,Elche CF,1531,3-0,none,none,RegularlyTerminated,,,,True,1
+2475208,2014-09-13T14:00:00+00:00,True,ES1,,3,FC Barcelona,131,Athletic Bilbao,621,2-0,none,none,RegularlyTerminated,,,,True,1
+2475219,2014-09-21T19:00:00+00:00,True,ES1,,4,Levante UD,3368,FC Barcelona,131,0-5,none,none,RegularlyTerminated,,,,True,1
+2475239,2014-09-27T16:00:00+00:00,True,ES1,,6,FC Barcelona,131,Granada CF,16795,6-0,none,none,RegularlyTerminated,,,,True,1
+2495296,2014-09-30T18:45:00+00:00,True,CL,Group F,2,Paris Saint-Germain,583,FC Barcelona,131,3-2,none,none,RegularlyTerminated,,,,True,1
+2475258,2014-10-18T18:00:00+00:00,True,ES1,,8,FC Barcelona,131,SD Eibar,1533,3-0,none,none,RegularlyTerminated,,,,True,1
+2495313,2014-10-21T18:45:00+00:00,True,CL,Group F,3,FC Barcelona,131,Ajax Amsterdam,610,3-1,none,none,RegularlyTerminated,,,,True,1
+2475267,2014-10-25T16:00:00+00:00,True,ES1,,9,Real Madrid,418,FC Barcelona,131,3-1,none,none,RegularlyTerminated,,,,True,1
+2475277,2014-11-01T19:00:00+00:00,True,ES1,,10,FC Barcelona,131,Celta de Vigo,940,0-1,none,none,RegularlyTerminated,,,,True,1
+2495336,2014-11-05T19:45:00+00:00,True,CL,Group F,4,Ajax Amsterdam,610,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2475286,2014-11-08T15:00:00+00:00,True,ES1,,11,UD Almería,3302,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2495345,2014-11-25T19:45:00+00:00,True,CL,Group F,5,APOEL Nicosia,2784,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+2475305,2014-11-30T20:00:00+00:00,True,ES1,,13,Valencia CF,1049,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+2475315,2014-12-07T16:00:00+00:00,True,ES1,,14,FC Barcelona,131,RCD Espanyol Barcelona,714,5-1,none,none,RegularlyTerminated,,,,True,1
+2495368,2014-12-10T19:45:00+00:00,True,CL,Group F,6,FC Barcelona,131,Paris Saint-Germain,583,3-1,none,none,RegularlyTerminated,,,,True,1
+2505205,2014-12-16T21:00:00+00:00,True,CDR,4th round 2nd leg,5,FC Barcelona,131,SD Huesca,5358,8-1,none,none,RegularlyTerminated,,,,True,1
+2475334,2014-12-20T15:00:00+00:00,True,ES1,,16,FC Barcelona,131,Córdoba CF,993,5-0,none,none,RegularlyTerminated,,,,True,1
+2475343,2015-01-04T20:00:00+00:00,True,ES1,,17,Real Sociedad,681,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,1
+2518529,2015-01-08T21:00:00+00:00,True,CDR,Last 16 1st Leg,6,FC Barcelona,131,Elche CF,1531,5-0,none,none,RegularlyTerminated,2nd,2518537,0-4,True,1
+2475353,2015-01-11T20:00:00+00:00,True,ES1,,18,FC Barcelona,131,Atlético de Madrid,13,3-1,none,none,RegularlyTerminated,,,,True,1
+2518537,2015-01-15T21:00:00+00:00,True,CDR,Last 16 2nd Leg,7,Elche CF,1531,FC Barcelona,131,0-4,none,none,RegularlyTerminated,1st,2518529,5-0,True,0
+2475362,2015-01-18T18:00:00+00:00,True,ES1,,19,Deportivo A Coruña,897,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+2528139,2015-01-21T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,FC Barcelona,131,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,2nd,2528140,2-3,True,1
+2475374,2015-01-24T17:00:00+00:00,True,ES1,,20,Elche CF,1531,FC Barcelona,131,0-6,none,none,RegularlyTerminated,,,,True,1
+2528140,2015-01-28T20:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,9,Atlético de Madrid,13,FC Barcelona,131,2-3,none,none,RegularlyTerminated,1st,2528139,1-0,True,1
+2475388,2015-02-01T20:00:00+00:00,True,ES1,,21,FC Barcelona,131,Villarreal CF,1050,3-2,none,none,RegularlyTerminated,,,,True,1
+2532386,2015-02-11T19:00:00+00:00,True,CDR,Semi-Finals 1st Leg,10,FC Barcelona,131,Villarreal CF,1050,3-1,none,none,RegularlyTerminated,2nd,2532388,1-3,True,1
+2475409,2015-02-15T16:00:00+00:00,True,ES1,,23,FC Barcelona,131,Levante UD,3368,5-0,none,none,RegularlyTerminated,,,,True,1
+2475419,2015-02-21T15:00:00+00:00,True,ES1,,24,FC Barcelona,131,Málaga CF,1084,0-1,none,none,RegularlyTerminated,,,,True,1
+2517513,2015-02-24T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Manchester City,281,FC Barcelona,131,1-2,none,none,RegularlyTerminated,2nd,2517521,1-0,True,1
+2475429,2015-02-28T15:00:00+00:00,True,ES1,,25,Granada CF,16795,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+2532388,2015-03-04T19:00:00+00:00,True,CDR,Semi-Finals 2nd Leg,11,Villarreal CF,1050,FC Barcelona,131,1-3,none,none,RegularlyTerminated,1st,2532386,3-1,True,1
+2475438,2015-03-08T11:00:00+00:00,True,ES1,,26,FC Barcelona,131,Rayo Vallecano,367,6-1,none,none,RegularlyTerminated,,,,True,1
+2517521,2015-03-18T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,FC Barcelona,131,Manchester City,281,1-0,none,none,RegularlyTerminated,1st,2517513,1-2,True,1
+2475457,2015-03-22T20:00:00+00:00,True,ES1,,28,FC Barcelona,131,Real Madrid,418,2-1,none,none,RegularlyTerminated,,,,True,1
+2475476,2015-04-08T18:00:00+00:00,True,ES1,,30,FC Barcelona,131,UD Almería,3302,4-0,none,none,RegularlyTerminated,,,,True,1
+2547349,2015-04-15T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,Paris Saint-Germain,583,FC Barcelona,131,1-3,none,none,RegularlyTerminated,2nd,2547383,2-0,True,1
+2475495,2015-04-18T14:00:00+00:00,True,ES1,,32,FC Barcelona,131,Valencia CF,1049,2-0,none,none,RegularlyTerminated,,,,True,1
+2547383,2015-04-21T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,FC Barcelona,131,Paris Saint-Germain,583,2-0,none,none,RegularlyTerminated,1st,2547349,1-3,True,1
+2475505,2015-04-25T14:00:00+00:00,True,ES1,,33,RCD Espanyol Barcelona,714,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2475524,2015-05-02T14:00:00+00:00,True,ES1,,35,Córdoba CF,993,FC Barcelona,131,0-8,none,none,RegularlyTerminated,,,,True,1
+2560716,2015-05-06T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,11,FC Barcelona,131,FC Bayern Munich,27,3-0,none,none,RegularlyTerminated,2nd,2560717,3-2,True,1
+2475533,2015-05-09T16:00:00+00:00,True,ES1,,36,FC Barcelona,131,Real Sociedad,681,2-0,none,none,RegularlyTerminated,,,,True,1
+2560717,2015-05-12T18:45:00+00:00,True,CL,Semi-Finals 2nd Leg,12,FC Bayern Munich,27,FC Barcelona,131,3-2,none,none,RegularlyTerminated,1st,2560716,3-0,True,1
+2475543,2015-05-17T17:00:00+00:00,True,ES1,,37,Atlético de Madrid,13,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+2475552,2015-05-23T16:30:00+00:00,True,ES1,,38,FC Barcelona,131,Deportivo A Coruña,897,2-2,none,none,RegularlyTerminated,,,,True,1
+2543981,2015-05-30T19:30:00+00:00,True,CDR,Final,12,Athletic Bilbao,621,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+2567502,2015-06-06T18:45:00+00:00,True,CL,Final,13,Juventus FC,506,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+2611042,2015-08-11T18:45:00+00:00,True,USC,Final,1,FC Barcelona,131,Sevilla FC,368,5-4,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2613602,2015-08-14T20:00:00+00:00,True,SUC,Final 1st Leg,1,Athletic Bilbao,621,FC Barcelona,131,4-0,none,none,RegularlyTerminated,2nd,2613603,1-1,True,1
+2613603,2015-08-17T20:00:00+00:00,True,SUC,Final 2nd Leg,2,FC Barcelona,131,Athletic Bilbao,621,1-1,none,none,RegularlyTerminated,1st,2613602,4-0,True,1
+2594471,2015-08-23T16:30:00+00:00,True,ES1,,1,Athletic Bilbao,621,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+2594484,2015-08-29T18:30:00+00:00,True,ES1,,2,FC Barcelona,131,Málaga CF,1084,1-0,none,none,RegularlyTerminated,,,,True,1
+2594493,2015-09-12T18:30:00+00:00,True,ES1,,3,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2618544,2015-09-16T18:45:00+00:00,True,CL,Group E,1,AS Roma,12,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+2594503,2015-09-20T18:30:00+00:00,True,ES1,,4,FC Barcelona,131,Levante UD,3368,4-1,none,none,RegularlyTerminated,,,,True,1
+2594512,2015-09-23T18:00:00+00:00,True,ES1,,5,Celta de Vigo,940,FC Barcelona,131,4-1,none,none,RegularlyTerminated,,,,True,1
+2594522,2015-09-26T14:00:00+00:00,True,ES1,,6,FC Barcelona,131,UD Las Palmas,472,2-1,none,none,RegularlyTerminated,,,,True,1
+2618556,2015-09-29T18:45:00+00:00,True,CL,Group E,2,FC Barcelona,131,Bayer 04 Leverkusen,15,2-1,none,none,RegularlyTerminated,,,,True,1
+2594531,2015-10-03T14:00:00+00:00,True,ES1,,7,Sevilla FC,368,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,1
+2618578,2015-10-20T18:45:00+00:00,True,CL,Group E,3,BATE Borisov,713,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2594551,2015-10-25T17:15:00+00:00,True,ES1,,9,FC Barcelona,131,SD Eibar,1533,3-1,none,none,RegularlyTerminated,,,,True,1
+2618602,2015-11-04T19:45:00+00:00,True,CL,Group E,4,FC Barcelona,131,BATE Borisov,713,3-0,none,none,RegularlyTerminated,,,,True,1
+2594583,2015-11-21T17:15:00+00:00,True,ES1,,12,Real Madrid,418,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+2594593,2015-11-28T15:00:00+00:00,True,ES1,,13,FC Barcelona,131,Real Sociedad,681,4-0,none,none,RegularlyTerminated,,,,True,1
+2633840,2015-12-02T19:00:00+00:00,True,CDR,4th round 2nd leg,5,FC Barcelona,131,CF Villanovense,7052,6-1,none,none,RegularlyTerminated,,,,True,1
+2594604,2015-12-05T19:30:00+00:00,True,ES1,,14,Valencia CF,1049,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+2594614,2015-12-12T15:00:00+00:00,True,ES1,,15,FC Barcelona,131,Deportivo A Coruña,897,2-2,none,none,RegularlyTerminated,,,,True,1
+2645721,2015-12-17T10:30:00+00:00,True,KLUB,Semi-Finals,3,FC Barcelona,131,Guangzhou FC (1954 - 2024),10948,3-0,none,none,RegularlyTerminated,,,,True,1
+2646884,2015-12-20T10:30:00+00:00,True,KLUB,Final,4,CA River Plate,209,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,1
+2594635,2015-12-30T19:30:00+00:00,True,ES1,,17,FC Barcelona,131,Real Betis Balompié,150,4-0,none,none,RegularlyTerminated,,,,True,1
+2594646,2016-01-02T15:00:00+00:00,True,ES1,,18,RCD Espanyol Barcelona,714,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,1
+2647652,2016-01-06T19:30:00+00:00,True,CDR,Last 16 1st Leg,6,FC Barcelona,131,RCD Espanyol Barcelona,714,4-1,none,none,RegularlyTerminated,2nd,2647663,0-2,True,1
+2647663,2016-01-13T20:00:00+00:00,True,CDR,Last 16 2nd Leg,7,RCD Espanyol Barcelona,714,FC Barcelona,131,0-2,none,none,RegularlyTerminated,1st,2647652,4-1,True,1
+2594661,2016-01-17T19:30:00+00:00,True,ES1,,20,FC Barcelona,131,Athletic Bilbao,621,6-0,none,none,RegularlyTerminated,,,,True,1
+2656743,2016-01-20T20:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,Athletic Bilbao,621,FC Barcelona,131,1-2,none,none,RegularlyTerminated,2nd,2656747,3-1,True,1
+2594674,2016-01-23T15:00:00+00:00,True,ES1,,21,Málaga CF,1084,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2656747,2016-01-27T20:30:00+00:00,True,CDR,Quarter-Finals 2nd Leg,9,FC Barcelona,131,Athletic Bilbao,621,3-1,none,none,RegularlyTerminated,1st,2656743,1-2,True,1
+2594683,2016-01-30T15:00:00+00:00,True,ES1,,22,FC Barcelona,131,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,,True,1
+2594693,2016-02-07T11:00:00+00:00,True,ES1,,23,Levante UD,3368,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2594702,2016-02-14T19:30:00+00:00,True,ES1,,24,FC Barcelona,131,Celta de Vigo,940,6-1,none,none,RegularlyTerminated,,,,True,1
+2594625,2016-02-17T17:30:00+00:00,True,ES1,,16,Sporting Gijón,2448,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,,True,1
+2594712,2016-02-20T15:00:00+00:00,True,ES1,,25,UD Las Palmas,472,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2645809,2016-02-23T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Arsenal FC,11,FC Barcelona,131,0-2,none,none,RegularlyTerminated,2nd,2645817,3-1,True,1
+2594731,2016-03-03T20:00:00+00:00,True,ES1,,27,Rayo Vallecano,367,FC Barcelona,131,1-5,none,none,RegularlyTerminated,,,,True,1
+2594741,2016-03-06T15:00:00+00:00,True,ES1,,28,SD Eibar,1533,FC Barcelona,131,0-4,none,none,RegularlyTerminated,,,,True,1
+2645817,2016-03-16T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,FC Barcelona,131,Arsenal FC,11,3-1,none,none,RegularlyTerminated,1st,2645809,0-2,True,1
+2594762,2016-03-20T15:00:00+00:00,True,ES1,,30,Villarreal CF,1050,FC Barcelona,131,2-2,none,none,RegularlyTerminated,,,,True,1
+2594773,2016-04-02T18:30:00+00:00,True,ES1,,31,FC Barcelona,131,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,,True,1
+2675295,2016-04-05T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,FC Barcelona,131,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,2nd,2675299,2-0,True,1
+2594783,2016-04-09T18:30:00+00:00,True,ES1,,32,Real Sociedad,681,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,,True,1
+2675299,2016-04-13T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Atlético de Madrid,13,FC Barcelona,131,2-0,none,none,RegularlyTerminated,1st,2675295,2-1,True,1
+2594794,2016-04-17T18:30:00+00:00,True,ES1,,33,FC Barcelona,131,Valencia CF,1049,1-2,none,none,RegularlyTerminated,,,,True,1
+2594804,2016-04-20T18:00:00+00:00,True,ES1,,34,Deportivo A Coruña,897,FC Barcelona,131,0-8,none,none,RegularlyTerminated,,,,True,1
+2594815,2016-04-23T18:30:00+00:00,True,ES1,,35,FC Barcelona,131,Sporting Gijón,2448,6-0,none,none,RegularlyTerminated,,,,True,1
+2594825,2016-04-30T18:30:00+00:00,True,ES1,,36,Real Betis Balompié,150,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2594836,2016-05-08T15:00:00+00:00,True,ES1,,37,FC Barcelona,131,RCD Espanyol Barcelona,714,5-0,none,none,RegularlyTerminated,,,,True,1
+2594846,2016-05-14T15:00:00+00:00,True,ES1,,38,Granada CF,16795,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,1
+2666000,2016-05-22T19:30:00+00:00,True,CDR,Final,12,FC Barcelona,131,Sevilla FC,368,2-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2717500,2016-08-14T20:00:00+00:00,True,SUC,Final 1st Leg,1,Sevilla FC,368,FC Barcelona,131,0-2,none,none,RegularlyTerminated,2nd,2717501,3-0,True,1
+2717501,2016-08-17T21:00:00+00:00,True,SUC,Final 2nd Leg,2,FC Barcelona,131,Sevilla FC,368,3-0,none,none,RegularlyTerminated,1st,2717500,0-2,True,1
+2718725,2016-08-28T18:15:00+00:00,True,ES1,,2,Athletic Bilbao,621,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+2718735,2016-09-10T18:30:00+00:00,True,ES1,,3,FC Barcelona,131,Deportivo Alavés,1108,1-2,none,none,RegularlyTerminated,,,,True,1
+2718746,2016-09-17T11:00:00+00:00,True,ES1,,4,CD Leganés,1244,FC Barcelona,131,1-5,none,none,RegularlyTerminated,,,,True,1
+2718756,2016-09-21T20:00:00+00:00,True,ES1,,5,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,,True,1
+2754910,2016-09-28T18:45:00+00:00,True,CL,Group C,2,Borussia Mönchengladbach,18,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2718787,2016-10-15T14:15:00+00:00,True,ES1,,8,FC Barcelona,131,Deportivo A Coruña,897,4-0,none,none,RegularlyTerminated,,,,True,1
+2754919,2016-10-19T18:45:00+00:00,True,CL,Group C,3,FC Barcelona,131,Manchester City,281,4-0,none,none,RegularlyTerminated,,,,True,1
+2718796,2016-10-22T14:15:00+00:00,True,ES1,,9,Valencia CF,1049,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,,True,1
+2718806,2016-10-29T18:45:00+00:00,True,ES1,,10,FC Barcelona,131,Granada CF,16795,1-0,none,none,RegularlyTerminated,,,,True,1
+2755694,2016-11-01T19:45:00+00:00,True,CL,Group C,4,Manchester City,281,FC Barcelona,131,3-1,none,none,RegularlyTerminated,,,,True,1
+2718815,2016-11-06T19:45:00+00:00,True,ES1,,11,Sevilla FC,368,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,,True,1
+2718825,2016-11-19T15:15:00+00:00,True,ES1,,12,FC Barcelona,131,Málaga CF,1084,0-0,none,none,RegularlyTerminated,,,,True,1
+2755717,2016-11-23T19:45:00+00:00,True,CL,Group C,5,Celtic FC,371,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,,True,1
+2718834,2016-11-27T19:45:00+00:00,True,ES1,,13,Real Sociedad,681,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+2767515,2016-11-30T21:00:00+00:00,True,CDR,intermediate stage 1st leg,4,Hércules CF,7971,FC Barcelona,131,1-1,none,none,RegularlyTerminated,2nd,2767530,7-0,True,0
+2718844,2016-12-03T15:15:00+00:00,True,ES1,,14,FC Barcelona,131,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,,True,1
+2755732,2016-12-06T19:45:00+00:00,True,CL,Group C,6,FC Barcelona,131,Borussia Mönchengladbach,18,4-0,none,none,RegularlyTerminated,,,,True,1
+2718863,2016-12-18T19:45:00+00:00,True,ES1,,16,FC Barcelona,131,RCD Espanyol Barcelona,714,4-1,none,none,RegularlyTerminated,,,,True,1
+2767530,2016-12-21T21:00:00+00:00,True,CDR,intermediate stage 2nd leg,5,FC Barcelona,131,Hércules CF,7971,7-0,none,none,RegularlyTerminated,1st,2767515,1-1,True,1
+2718872,2017-01-08T19:45:00+00:00,True,ES1,,17,Villarreal CF,1050,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,,True,1
+2718882,2017-01-14T15:15:00+00:00,True,ES1,,18,FC Barcelona,131,UD Las Palmas,472,5-0,none,none,RegularlyTerminated,,,,True,1
+2814838,2017-01-19T20:15:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,Real Sociedad,681,FC Barcelona,131,0-1,none,none,RegularlyTerminated,2nd,2814842,5-2,True,1
+2814842,2017-01-26T20:15:00+00:00,True,CDR,Quarter-Finals 2nd Leg,9,FC Barcelona,131,Real Sociedad,681,5-2,none,none,RegularlyTerminated,1st,2814838,0-1,True,1
+2818307,2017-02-01T20:00:00+00:00,True,CDR,Semi-Finals 1st Leg,10,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,2nd,2818309,1-1,True,1
+2718915,2017-02-04T15:15:00+00:00,True,ES1,,21,FC Barcelona,131,Athletic Bilbao,621,3-0,none,none,RegularlyTerminated,,,,True,1
+2818309,2017-02-07T20:00:00+00:00,True,CDR,Semi-Finals 2nd Leg,11,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,1st,2818307,1-2,True,1
+2805643,2017-02-14T19:45:00+00:00,True,CL,Last 16 1st Leg,7,Paris Saint-Germain,583,FC Barcelona,131,4-0,none,none,RegularlyTerminated,2nd,2805651,6-1,True,0
+2718957,2017-03-01T18:30:00+00:00,True,ES1,,25,FC Barcelona,131,Sporting Gijón,2448,6-1,none,none,RegularlyTerminated,,,,True,1
+2718967,2017-03-04T19:45:00+00:00,True,ES1,,26,FC Barcelona,131,Celta de Vigo,940,5-0,none,none,RegularlyTerminated,,,,True,1
+2805651,2017-03-08T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,FC Barcelona,131,Paris Saint-Germain,583,6-1,none,none,RegularlyTerminated,1st,2805643,4-0,True,1
+2718977,2017-03-12T15:15:00+00:00,True,ES1,,27,Deportivo A Coruña,897,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,,True,1
+2718986,2017-03-19T19:45:00+00:00,True,ES1,,28,FC Barcelona,131,Valencia CF,1049,4-2,none,none,RegularlyTerminated,,,,True,1
+2718996,2017-04-02T18:45:00+00:00,True,ES1,,29,Granada CF,16795,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,,True,1
+2719005,2017-04-05T17:30:00+00:00,True,ES1,,30,FC Barcelona,131,Sevilla FC,368,3-0,none,none,RegularlyTerminated,,,,True,1
+2719015,2017-04-08T18:45:00+00:00,True,ES1,,31,Málaga CF,1084,FC Barcelona,131,2-0,none,none,RegularlyTerminated,,,,True,1
+2840938,2017-04-11T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,Juventus FC,506,FC Barcelona,131,3-0,none,none,RegularlyTerminated,2nd,2840942,0-0,True,1
+2840942,2017-04-19T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,FC Barcelona,131,Juventus FC,506,0-0,none,none,RegularlyTerminated,1st,2840938,3-0,True,1
+2719043,2017-04-26T17:30:00+00:00,True,ES1,,34,FC Barcelona,131,CA Osasuna,331,7-1,none,none,RegularlyTerminated,,,,True,1
+2719053,2017-04-29T18:45:00+00:00,True,ES1,,35,RCD Espanyol Barcelona,714,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,1
+2719062,2017-05-06T16:30:00+00:00,True,ES1,,36,FC Barcelona,131,Villarreal CF,1050,4-1,none,none,RegularlyTerminated,,,,True,1
+2823374,2017-05-27T19:30:00+00:00,True,CDR,Final,12,FC Barcelona,131,Deportivo Alavés,1108,3-1,none,none,RegularlyTerminated,,,,True,1
+2878318,2017-08-13T20:00:00+00:00,True,SUC,Final 1st Leg,1,FC Barcelona,131,Real Madrid,418,1-3,none,none,RegularlyTerminated,2nd,2878317,2-0,True,1
+2878317,2017-08-16T21:00:00+00:00,True,SUC,Final 2nd Leg,2,Real Madrid,418,FC Barcelona,131,2-0,none,none,RegularlyTerminated,1st,2878318,1-3,True,1
+2899566,2017-08-20T18:15:00+00:00,True,ES1,,1,FC Barcelona,131,Real Betis Balompié,150,2-0,none,none,RegularlyTerminated,,,,True,1
+2899594,2017-09-19T20:00:00+00:00,True,ES1,,5,FC Barcelona,131,SD Eibar,1533,6-1,none,none,RegularlyTerminated,,,,True,1
+2899605,2017-09-23T18:45:00+00:00,True,ES1,,6,Girona FC,12321,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,,True,1
+2899620,2017-10-01T14:15:00+00:00,True,ES1,,7,FC Barcelona,131,UD Las Palmas,472,3-0,none,none,RegularlyTerminated,,,,True,1
+2917396,2017-10-18T18:45:00+00:00,True,CL,Group D,3,FC Barcelona,131,Olympiacos Piraeus,683,3-1,none,none,RegularlyTerminated,,,,True,1
+2899630,2017-10-21T18:45:00+00:00,True,ES1,,9,FC Barcelona,131,Málaga CF,1084,2-0,none,none,RegularlyTerminated,,,,True,1
+2929830,2017-10-24T19:30:00+00:00,True,CDR,intermediate stage 1st leg,4,Real Murcia CF,171,FC Barcelona,131,0-3,none,none,RegularlyTerminated,2nd,2929842,5-0,True,1
+2917412,2017-10-31T19:45:00+00:00,True,CL,Group D,4,Olympiacos Piraeus,683,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,,True,1
+2899665,2017-11-04T19:45:00+00:00,True,ES1,,11,FC Barcelona,131,Sevilla FC,368,2-1,none,none,RegularlyTerminated,,,,True,1
+2929842,2017-11-29T18:30:00+00:00,True,CDR,intermediate stage 2nd leg,5,FC Barcelona,131,Real Murcia CF,171,5-0,none,none,RegularlyTerminated,1st,2929830,0-3,True,0
+2982129,2018-01-04T18:00:00+00:00,True,CDR,Last 16 1st Leg,6,Celta de Vigo,940,FC Barcelona,131,1-1,none,none,RegularlyTerminated,2nd,2978841,5-0,True,1
+2899719,2018-01-07T15:15:00+00:00,True,ES1,,18,FC Barcelona,131,Levante UD,3368,3-0,none,none,RegularlyTerminated,,,,True,1
+2978841,2018-01-11T20:30:00+00:00,True,CDR,Last 16 2nd Leg,7,FC Barcelona,131,Celta de Vigo,940,5-0,none,none,RegularlyTerminated,1st,2982129,1-1,True,1
+3003715,2018-03-03T11:35:00+00:00,True,CSL,,1,Tianjin Jinmen Tiger,3187,Hebei FC (2010-2023),36630,1-1,none,none,RegularlyTerminated,,,,True,1
+3003721,2018-03-11T07:30:00+00:00,True,CSL,,2,Guizhou FC,36628,Hebei FC (2010-2023),36630,2-3,none,none,RegularlyTerminated,,,,True,1
+3003731,2018-03-17T07:30:00+00:00,True,CSL,,3,Hebei FC (2010-2023),36630,Shandong Taishan,3182,1-2,none,none,RegularlyTerminated,,,,True,1
+3003739,2018-03-31T11:35:00+00:00,True,CSL,,4,Shanghai Shenhua,3183,Hebei FC (2010-2023),36630,4-2,none,none,RegularlyTerminated,,,,True,1
+3003747,2018-04-07T11:35:00+00:00,True,CSL,,5,Hebei FC (2010-2023),36630,Changchun Yatai,4768,2-1,none,none,RegularlyTerminated,,,,True,1
+3003758,2018-04-13T12:00:00+00:00,True,CSL,,6,Shanghai Port,27190,Hebei FC (2010-2023),36630,2-0,none,none,RegularlyTerminated,,,,True,1
+3003762,2018-04-21T07:30:00+00:00,True,CSL,,7,Hebei FC (2010-2023),36630,Beijing Chengfeng (1995 - 2020),17250,0-0,none,none,RegularlyTerminated,,,,True,1
+3003774,2018-04-28T11:35:00+00:00,True,CSL,,8,Tianjin Tianhai (-2019),33714,Hebei FC (2010-2023),36630,0-3,none,none,RegularlyTerminated,,,,True,1
+3038447,2018-05-02T08:00:00+00:00,True,CHFA,Round of 16,9,Hebei FC (2010-2023),36630,Shandong Taishan,3182,2-3,none,none,RegularlyTerminated,,,,True,1
+3003778,2018-05-05T11:35:00+00:00,True,CSL,,9,Hebei FC (2010-2023),36630,Henan FC,9982,0-1,none,none,RegularlyTerminated,,,,True,1
+3003790,2018-05-12T11:35:00+00:00,True,CSL,,10,Guangzhou FC (1954 - 2024),10948,Hebei FC (2010-2023),36630,2-2,none,none,RegularlyTerminated,,,,True,1
+3003819,2018-07-28T11:35:00+00:00,True,CSL,,14,Hebei FC (2010-2023),36630,Guangzhou City (1995-2023),18916,2-2,none,none,RegularlyTerminated,,,,True,1
+3003830,2018-08-02T11:35:00+00:00,True,CSL,,15,Beijing Guoan,3176,Hebei FC (2010-2023),36630,6-3,none,none,RegularlyTerminated,,,,True,1
+3003835,2018-08-05T11:35:00+00:00,True,CSL,,16,Hebei FC (2010-2023),36630,Tianjin Jinmen Tiger,3187,1-2,none,none,RegularlyTerminated,,,,True,1
+3003841,2018-08-11T11:35:00+00:00,True,CSL,,17,Hebei FC (2010-2023),36630,Guizhou FC,36628,1-0,none,none,RegularlyTerminated,,,,True,1
+3003851,2018-08-15T11:35:00+00:00,True,CSL,,18,Shandong Taishan,3182,Hebei FC (2010-2023),36630,3-1,none,none,RegularlyTerminated,,,,True,1
+3003859,2018-08-19T11:35:00+00:00,True,CSL,,19,Hebei FC (2010-2023),36630,Shanghai Shenhua,3183,4-1,none,none,RegularlyTerminated,,,,True,1
+3003867,2018-08-26T10:00:00+00:00,True,CSL,,20,Changchun Yatai,4768,Hebei FC (2010-2023),36630,2-2,none,none,RegularlyTerminated,,,,True,1
+3003878,2018-09-01T11:35:00+00:00,True,CSL,,21,Hebei FC (2010-2023),36630,Shanghai Port,27190,1-1,none,none,RegularlyTerminated,,,,True,1
+3003882,2018-09-16T11:35:00+00:00,True,CSL,,22,Beijing Chengfeng (1995 - 2020),17250,Hebei FC (2010-2023),36630,0-2,none,none,RegularlyTerminated,,,,True,1
+3003894,2018-09-22T11:35:00+00:00,True,CSL,,23,Hebei FC (2010-2023),36630,Tianjin Tianhai (-2019),33714,2-0,none,none,RegularlyTerminated,,,,True,1
+3003898,2018-09-29T11:35:00+00:00,True,CSL,,24,Henan FC,9982,Hebei FC (2010-2023),36630,2-0,none,none,RegularlyTerminated,,,,True,1
+3003910,2018-10-06T11:35:00+00:00,True,CSL,,25,Hebei FC (2010-2023),36630,Guangzhou FC (1954 - 2024),10948,0-3,none,none,RegularlyTerminated,,,,True,1
+3003914,2018-10-20T11:35:00+00:00,True,CSL,,26,Chongqing Liangjiang Athletic,1326,Hebei FC (2010-2023),36630,4-4,none,none,RegularlyTerminated,,,,True,1
+3003919,2018-10-27T11:35:00+00:00,True,CSL,,27,Hebei FC (2010-2023),36630,Dalian Professional (2009-2024),33304,3-2,none,none,RegularlyTerminated,,,,True,1
+3003928,2018-11-03T11:35:00+00:00,True,CSL,,28,Jiangsu FC (1994 - 2021),22219,Hebei FC (2010-2023),36630,3-1,none,none,RegularlyTerminated,,,,True,1
+3003950,2018-11-11T07:00:00+00:00,True,CSL,,30,Hebei FC (2010-2023),36630,Beijing Guoan,3176,2-1,none,none,RegularlyTerminated,,,,True,1
+3156352,2019-03-02T12:00:00+00:00,True,CSL,,1,Shenzhen FC (1994-2024),1320,Hebei FC (2010-2023),36630,3-1,none,none,RegularlyTerminated,,,,True,1
+3156362,2019-03-10T11:35:00+00:00,True,CSL,,2,Shanghai Shenhua,3183,Hebei FC (2010-2023),36630,1-2,none,none,RegularlyTerminated,,,,True,1
+3156366,2019-03-30T11:35:00+00:00,True,CSL,,3,Hebei FC (2010-2023),36630,Shanghai Port,27190,1-2,none,none,RegularlyTerminated,,,,True,1
+3156374,2019-04-06T07:30:00+00:00,True,CSL,,4,Tianjin Tianhai (-2019),33714,Hebei FC (2010-2023),36630,0-0,none,none,RegularlyTerminated,,,,True,1
+3156380,2019-04-13T07:30:00+00:00,True,CSL,,5,Chongqing Liangjiang Athletic,1326,Hebei FC (2010-2023),36630,2-1,none,none,RegularlyTerminated,,,,True,1
+3156391,2019-04-20T11:35:00+00:00,True,CSL,,6,Hebei FC (2010-2023),36630,Beijing Guoan,3176,0-1,none,none,RegularlyTerminated,,,,True,1
+3156396,2019-04-27T07:30:00+00:00,True,CSL,,7,Hebei FC (2010-2023),36630,Beijing Chengfeng (1995 - 2020),17250,1-1,none,none,RegularlyTerminated,,,,True,1
+3156406,2019-05-04T11:35:00+00:00,True,CSL,,8,Shandong Taishan,3182,Hebei FC (2010-2023),36630,2-0,none,none,RegularlyTerminated,,,,True,1
+3156413,2019-05-11T11:35:00+00:00,True,CSL,,9,Hebei FC (2010-2023),36630,Henan FC,9982,2-3,none,none,RegularlyTerminated,,,,True,1
+3156425,2019-05-19T07:30:00+00:00,True,CSL,,10,Tianjin Jinmen Tiger,3187,Hebei FC (2010-2023),36630,2-0,none,none,RegularlyTerminated,,,,True,1
+3156430,2019-05-25T11:35:00+00:00,True,CSL,,11,Hebei FC (2010-2023),36630,Jiangsu FC (1994 - 2021),22219,3-2,none,none,RegularlyTerminated,,,,True,1
+3156436,2019-06-01T11:35:00+00:00,True,CSL,,12,Guangzhou City (1995-2023),18916,Hebei FC (2010-2023),36630,2-2,none,none,RegularlyTerminated,,,,True,1
+3156454,2019-06-22T11:35:00+00:00,True,CSL,,14,Guangzhou FC (1954 - 2024),10948,Hebei FC (2010-2023),36630,2-1,none,none,RegularlyTerminated,,,,True,1
+3156462,2019-06-29T11:35:00+00:00,True,CSL,,15,Hebei FC (2010-2023),36630,Wuhan Yangtze (2009 - 2023),6450,0-2,none,none,RegularlyTerminated,,,,True,1
+3156474,2019-07-07T11:35:00+00:00,True,CSL,,16,Hebei FC (2010-2023),36630,Shenzhen FC (1994-2024),1320,1-1,none,none,RegularlyTerminated,,,,True,1
+3156478,2019-07-12T11:35:00+00:00,True,CSL,,17,Hebei FC (2010-2023),36630,Shanghai Shenhua,3183,2-1,none,none,RegularlyTerminated,,,,True,1
+3156486,2019-07-17T11:35:00+00:00,True,CSL,,18,Shanghai Port,27190,Hebei FC (2010-2023),36630,3-0,none,none,RegularlyTerminated,,,,True,1
+3156495,2019-07-21T11:35:00+00:00,True,CSL,,19,Hebei FC (2010-2023),36630,Tianjin Tianhai (-2019),33714,2-2,none,none,RegularlyTerminated,,,,True,1
+3156499,2019-07-27T09:30:00+00:00,True,CSL,,20,Hebei FC (2010-2023),36630,Chongqing Liangjiang Athletic,1326,3-0,none,none,RegularlyTerminated,,,,True,1
+3156507,2019-08-02T12:00:00+00:00,True,CSL,,21,Beijing Guoan,3176,Hebei FC (2010-2023),36630,2-0,none,none,RegularlyTerminated,,,,True,1
+3156523,2019-08-10T11:35:00+00:00,True,CSL,,23,Hebei FC (2010-2023),36630,Shandong Taishan,3182,0-3,none,none,RegularlyTerminated,,,,True,1
+3156517,2019-08-13T22:00:00+00:00,True,CSL,,22,Beijing Chengfeng (1995 - 2020),17250,Hebei FC (2010-2023),36630,1-2,none,none,RegularlyTerminated,,,,True,1
+3156535,2019-09-14T11:35:00+00:00,True,CSL,,24,Henan FC,9982,Hebei FC (2010-2023),36630,4-1,none,none,RegularlyTerminated,,,,True,1
+3156542,2019-09-21T11:35:00+00:00,True,CSL,,25,Hebei FC (2010-2023),36630,Tianjin Jinmen Tiger,3187,2-1,none,none,RegularlyTerminated,,,,True,1
+3156556,2019-10-26T07:30:00+00:00,True,CSL,,27,Hebei FC (2010-2023),36630,Guangzhou City (1995-2023),18916,2-1,none,none,RegularlyTerminated,,,,True,1
+3156566,2019-11-23T07:30:00+00:00,True,CSL,,28,Dalian Professional (2009-2024),33304,Hebei FC (2010-2023),36630,3-3,none,none,RegularlyTerminated,,,,True,1
+3156573,2019-11-27T11:35:00+00:00,True,CSL,,29,Hebei FC (2010-2023),36630,Guangzhou FC (1954 - 2024),10948,1-3,none,none,RegularlyTerminated,,,,True,1
+3303240,2020-01-25T22:40:00+00:00,True,AR1N,,17,CA San Lorenzo de Almagro,1775,Club Estudiantes de La Plata,288,1-1,none,none,RegularlyTerminated,,,,True,1
+3303251,2020-02-01T22:40:00+00:00,True,AR1N,,18,Club Estudiantes de La Plata,288,CA Unión (Santa Fe),7097,3-1,none,none,RegularlyTerminated,,,,True,1
+3303685,2020-02-08T22:40:00+00:00,True,AR1N,,19,CA Newell's Old Boys,1286,Club Estudiantes de La Plata,288,0-0,none,none,RegularlyTerminated,,,,True,1
+3303695,2020-02-17T22:00:00+00:00,True,AR1N,,20,Club Estudiantes de La Plata,288,Defensa y Justicia,2402,1-2,none,none,RegularlyTerminated,,,,True,1
+3325570,2020-02-24T00:45:00+00:00,True,AR1N,,21,Club Estudiantes de La Plata,288,CA River Plate,209,0-2,none,none,RegularlyTerminated,,,,True,1
+3325581,2020-03-01T22:40:00+00:00,True,AR1N,,22,CA Lanús,333,Club Estudiantes de La Plata,288,1-1,none,none,RegularlyTerminated,,,,True,1
+3316635,2020-03-04T22:00:00+00:00,True,ARCA,First Round,3,Club Estudiantes de La Plata,288,CSC Deportivo Laferrere,19636,5-6,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3325590,2020-03-10T00:10:00+00:00,True,AR1N,,23,Club Estudiantes de La Plata,288,Racing Club,1444,1-2,none,none,RegularlyTerminated,,,,True,1
+3473066,2020-10-31T17:00:00+00:00,True,CDLP,Group 5,1,CA Aldosivi,12301,Club Estudiantes de La Plata,288,0-0,none,none,RegularlyTerminated,,,,True,1
+3476020,2020-11-07T21:30:00+00:00,True,CDLP,Group 5,2,CA San Lorenzo de Almagro,1775,Club Estudiantes de La Plata,288,2-0,none,none,RegularlyTerminated,,,,True,1
+3481621,2020-11-15T19:15:00+00:00,True,CDLP,Group 5,3,Club Estudiantes de La Plata,288,AA Argentinos Juniors,1030,0-1,none,none,RegularlyTerminated,,,,True,1

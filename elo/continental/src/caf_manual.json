@@ -1,0 +1,337 @@
+{
+ "_comment": "Decisions for ties/group games whose RSSSF footnotes mention abandonment, awards, disqualification, replays or alternative scores. drop: legs not used ('1','2','po','single'); round_suffix '-forfeit' = played game of a tie later decided by disqualification/forfeit (score as played); '-annulled' = played group game annulled after a disqualification; date: {leg:[m,d(,y)]} replay dates. Awarded scores (awd / w/o / o/w) never become rows.",
+ "afcup00.txt:7": {
+  "why": "draw note only"
+ },
+ "afcup00.txt:15": {
+  "why": "draw note only"
+ },
+ "afcup00.txt:16": {
+  "why": "draw note only"
+ },
+ "afcup00.txt:12": {
+  "round_suffix": "-forfeit",
+  "why": "played; Vacoas disqualified afterwards"
+ },
+ "afcup00.txt:135": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; no show for 2nd"
+ },
+ "afcup00.txt:144": {
+  "round_suffix": "-forfeit",
+  "why": "played; USMA disqualified afterwards"
+ },
+ "afcup00.txt:147": {
+  "why": "1st leg played; 2nd abandoned (no score row)"
+ },
+ "afcup00.txt:212": {
+  "why": "alternative 2nd-leg score in other sources; RSSSF main score kept"
+ },
+ "afcup01.txt:23": {
+  "why": "1st leg played; 2nd abandoned (no score row)"
+ },
+ "afcup01.txt:175": {
+  "date": {
+   "1": [
+    4,
+    3
+   ]
+  },
+  "why": "1st leg abandoned Apr 1, played Apr 3"
+ },
+ "afcup01.txt:196": {
+  "date": {
+   "2": [
+    5,
+    29
+   ]
+  },
+  "why": "2nd leg replayed May 29 (score is the replay)"
+ },
+ "afcup02.txt:143": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; Chiefs no show for 2nd"
+ },
+ "afcup02.txt:167": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; no show for 2nd"
+ },
+ "afcup04.txt:378": {
+  "why": "1st leg played; 2nd leg abandoned/never completed"
+ },
+ "afcup06.txt:79": {
+  "why": "played"
+ },
+ "afcup06.txt:114": {
+  "why": "1st leg played; 2nd abandoned (no score row)"
+ },
+ "afcup06.txt:121": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; CAPS disqualified afterwards"
+ },
+ "afcup06.txt:123": {
+  "why": "played"
+ },
+ "afcup06.txt:221": {
+  "date": {
+   "2": [
+    3,
+    7
+   ]
+  },
+  "why": "2nd leg replayed Mar 7"
+ },
+ "afcup07.txt:19": {
+  "round_suffix": "-forfeit",
+  "why": "played; tie awarded to Stade Malien"
+ },
+ "afcup07.txt:60": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; 2nd abandoned, tie awarded"
+ },
+ "afcup07.txt:169": {
+  "why": "1st leg played; 2nd not played"
+ },
+ "afcup07.txt:231": {
+  "round_suffix": "-forfeit",
+  "why": "played; tie awarded to Astres"
+ },
+ "afcup08.txt:20": {
+  "why": "2nd leg postponed to Mar 4"
+ },
+ "afcup08.txt:226": {
+  "why": "draw note only"
+ },
+ "afcup09.txt:44": {
+  "why": "admission note only"
+ },
+ "afcup09.txt:202": {
+  "why": "admission note only"
+ },
+ "afcup2011.txt:43": {
+  "drop": [
+   "2"
+  ],
+  "why": "2nd leg (Cairo) abandoned after pitch invasion -> dropped"
+ },
+ "afcup2011.txt:69": {
+  "why": "played; Mazembe disqualified later"
+ },
+ "afcup2012.txt:45": {
+  "why": "1st leg played; no show for 2nd"
+ },
+ "afcup2012.txt:77": {
+  "round_suffix": "-annulled",
+  "why": "played, annulled after Etoile disqualification"
+ },
+ "afcup2012.txt:80": {
+  "round_suffix": "-annulled",
+  "why": "played, annulled after Etoile disqualification"
+ },
+ "afcup2012.txt:82": {
+  "round_suffix": "-annulled",
+  "why": "played, annulled after Etoile disqualification"
+ },
+ "afcup2012.txt:84": {
+  "drop": true,
+  "why": "abandoned at 0-2"
+ },
+ "afcup2013.txt:129": {
+  "date": {
+   "1": [
+    10,
+    6
+   ]
+  },
+  "why": "1st leg replayed Oct 6"
+ },
+ "afcup2013.txt:179": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; Heartland disqualified"
+ },
+ "afcup2013.txt:219": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg kept; 2nd leg (0-0 played) shown as awarded -> no row"
+ },
+ "afcup2015.txt:252": {
+  "why": "abandoned Aug 9, completed Aug 10"
+ },
+ "afcup2016.txt:26": {
+  "why": "1st leg played; no show for 2nd"
+ },
+ "afcup2016.txt:82": {
+  "why": "played; Vita disqualified later"
+ },
+ "afcup2016.txt:116": {
+  "drop": true,
+  "why": "abandoned (crowd trouble)"
+ },
+ "afcup2016.txt:166": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg kept; 2nd leg (0-0 played) shown as awarded 3-0 -> no row"
+ },
+ "afcup64.txt:34": {
+  "date": {
+   "2": [
+    11,
+    15,
+    1964
+   ]
+  },
+  "why": "2nd leg Nov 15, 1964 (original Jul 28 abandoned before kickoff)"
+ },
+ "afcup67.txt:13": {
+  "why": "alternative 1st-leg score; RSSSF main kept"
+ },
+ "afcup67.txt:42": {
+  "why": "final; replay never played; 2nd leg in Kinshasa (venue line), Yaoundé was the unplayed replay",
+  "venue": {
+   "2": "COD"
+  }
+ },
+ "afcup68.txt:13": {
+  "round_suffix": "-forfeit",
+  "why": "played; Africa Sports disqualified"
+ },
+ "afcup68.txt:16": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; Barolle disqualified"
+ },
+ "afcup68.txt:29": {
+  "drop": [
+   "1"
+  ],
+  "why": "1st leg abandoned at 3-0 (result stood) -> dropped"
+ },
+ "afcup68.txt:30": {
+  "why": "play-off in Dakar"
+ },
+ "afcup70.txt:30": {
+  "why": "1st leg played; 2nd abandoned (no score row)"
+ },
+ "afcup72.txt:49": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; 2nd awarded"
+ },
+ "afcup74.txt:26": {
+  "why": "1st leg played; 2nd abandoned and awarded (no row)"
+ },
+ "afcup75.txt:5": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup75.txt:74": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup77.txt:100": {
+  "date": {
+   "2": [
+    12,
+    14
+   ]
+  },
+  "why": "2nd leg replayed Dec 14"
+ },
+ "afcup79.txt:43": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup80.txt:72": {
+  "drop": [
+   "2"
+  ],
+  "why": "2nd leg abandoned (score at abandonment) -> dropped"
+ },
+ "afcup84.txt:41": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup84.txt:76": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup85.txt:21": {
+  "round_suffix": "-forfeit",
+  "why": "played; Invincible Eleven disqualified"
+ },
+ "afcup85.txt:62": {
+  "round_suffix": "-forfeit",
+  "why": "played; Waxool disqualified"
+ },
+ "afcup86.txt:76": {
+  "drop": [
+   "1"
+  ],
+  "why": "1st leg abandoned -> dropped"
+ },
+ "afcup87.txt:29": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; Police disqualified"
+ },
+ "afcup88.txt:93": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup91.txt:89": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; Ports Authority disqualified"
+ },
+ "afcup93.txt:93": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; Liverpool disqualified"
+ },
+ "afcup93.txt:98": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup94.txt:156": {
+  "round_suffix": "-forfeit",
+  "why": "played; Unisport disqualified"
+ },
+ "afcup95.txt:29": {
+  "why": "1st leg played; 2nd abandoned (no row)"
+ },
+ "afcup96.txt:91": {
+  "why": "2nd leg replayed after earlier abandonment"
+ },
+ "afcup97.txt:29": {
+  "why": "alternative score note; RSSSF main kept"
+ },
+ "afcup97.txt:39": {
+  "why": "alternative score note; RSSSF main kept"
+ },
+ "afcup98.txt:201": {
+  "date": {
+   "2": [
+    4,
+    4
+   ]
+  },
+  "why": "2nd leg replayed Apr 4"
+ },
+ "afcup99.txt:5": {
+  "why": "1st leg played; 2nd awarded (no row)"
+ },
+ "afcup99.txt:12": {
+  "why": "note only"
+ },
+ "afcup99.txt:33": {
+  "round_suffix": "-forfeit",
+  "why": "1st leg played; Costa do Sol disqualified"
+ },
+ "afcup99.txt:53": {
+  "why": "1st leg played; 2nd abandoned/awarded (no row)"
+ },
+ "afcup99.txt:134": {
+  "why": "alternative score note; RSSSF main kept"
+ },
+ "afcup08.txt:280": {
+  "why": "2nd leg replayed May 12",
+  "date": {
+   "2": [
+    5,
+    12
+   ]
+  }
+ },
+ "afcup03.txt:329": {
+  "why": "footnote y ('2nd leg in Abeokuta') belongs to the Mehalla-Julius Berger tie; APR played the 2nd leg at home",
+  "venue": {
+   "2": "RWA"
+  }
+ }
+}

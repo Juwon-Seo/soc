@@ -1,0 +1,18 @@
+date_local,tm_gameId,comp,opponent,tm_minutes,tm_actions,other_sources,candidate_minutes,note
+1995-03-04,1112511,GB1,Ipswich Town (9-0),15,out 15,"mufcinfo: ""Sharpe, Lee 23 ON for Keane 46'""; StatMuse 45 min; Keane goal 16' (wiki/mufcinfo), TM goal 15'",45,TM sub-off minute 15 conflicts with 2 sources (46)
+1995-04-09,2301891,FAC,"Crystal Palace (SF, 2-2 aet)",90,,"mufcinfo: A.E.T., Keane in XI with no substitution; goals 92', 97' in ET",120,TM caps at 90 for an extra-time match
+1995-10-28,1112748,GB1,Middlesbrough (2-0),30,TM red 30 (actionId 303),StatMuse 87 min; Irish Times: sent off for striking Fjortoft (no minute); mufcinfo shows no minute,30 or 87 (unresolved),red-card minute needs match report
+1997-05-08,1113374,GB1,Newcastle (0-0),10,out 10,"soccerbase replaced 10; mufcinfo ""McClair ON for Keane 10'""; StatMuse 80 (looks inverted)",10,TM agrees with 2 sources
+1998-12-26,1149783,GB1,Nottingham Forest (3-0),90,,"mufcinfo ""Greening ON for Keane 66'""; soccerbase replaced 66; StatMuse 70",66,TM missing substitution
+1999-10-16,1113828,GB1,Watford (4-1),26,in 64,"mufcinfo ""ON for Stam 55'"" (35 min); StatMuse 36; soccerbase sub 64",35 or 26,sub-on minute differs 55 vs 64
+2001-09-15,1000790,GB1,Newcastle (3-4),90,TM red 90,ESPN roster 90' (rc); StatMuse 87,87-90,late red card
+2002-08-31,997851,GB1,Sunderland (1-1),90,TM red 90,ESPN 90'+2' (rc); StatMuse 87,87-92,late red card
+2003-08-10,2319843,GBCS,"Arsenal (1-1, pens)",120,,"wiki: ""1–1 draw in 90 minutes"" then penalties; ESPN 90",90,Community Shield: no extra time
+2005-04-02,28587,GB1,Blackburn (0-0),84,in 6,soccerbase sub 6; mufcinfo sub 84 min; ESPN in 6'; StatMuse 0 (bad),84,StatMuse row wrong
+2005-08-28,35830,GB1,Newcastle (2-0),90,,"mufcinfo ""Park, Ji-Sung 24 ON for Keane 85'""; StatMuse 90; soccerbase start not replaced",85 or 90,1 source vs 2
+2006-03-19,4249326,SCP,Dunfermline (LC final 3-0),52,out 52,wiki 2006 Scottish League Cup final line-up {{suboff|61}}; soccerbase replaced 61,61,TM 52 vs 2 sources 61
+2006-04-23,53436,SC1,Rangers (0-0),61,"start, out 61","soccerbase start replaced 61; ESPN roster ""in 61'(sub)""; wiki season Efs 10 league apps (no sub apps)",61 as starter,ESPN start/sub likely inverted
+1992-03-01,3310267,CGB,Tottenham (LC SF 2nd leg 2-1 aet),120,,TM Keane goal 101' (header from Crosby corner); wiki 1992 LC final article: 2–1 AET,120,ok
+1991-05-18,2636009,FAC,Tottenham (FA Cup final 1-2 aet),120,,wiki line-up Keane no.6; soccerbase start 90 (no ET minutes),120,ok
+1999-04-14,2301411,FAC,Arsenal (SF replay 2-1 aet),74,TM red 74,"mufcinfo: ""Roy Keane 74' is sent off""; Irish Times two bookable offences",74,ok
+Forest 1990-92,,EFD1/FAC/CGB,all Forest games,90 each,TM gives isStarting=1 and 90 min for every Forest game (no substitutions recorded),wiki 1991-92 squad stats Keane 35+4 league apps (4 as sub); soccerbase has almost no Forest lineups; StatMuse 1992-93 PL all Start,?,sub appearances/minutes 1990-92 unverified; 4 league sub apps in 1991-92 cannot be identified from sources found

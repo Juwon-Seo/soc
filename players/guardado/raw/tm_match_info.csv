@@ -1,0 +1,643 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_guardado,stadium,city,home_coach,away_coach
+3343996,2005-08-19T22:00:00+00:00,True,MEXA,4,Atlas Guadalajara,8590,CF Pachuca,4035,3-2,none,none,RegularlyTerminated,,,True,bench,Estadio Jalisco,"Guadalajara, Jalisco",5097,5245
+3344006,2005-08-23T22:00:00+00:00,True,MEXA,5,Club Atlético Morelia,5623,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,True,bench,Estadio Generalísimo José María Morelos y Pavón,Morelia,5092,5097
+3368154,2005-09-09T22:00:00+00:00,True,MEXA,7,Atlas Guadalajara,8590,Tecos FC,4565,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,11441
+3368159,2005-09-16T22:00:00+00:00,True,MEXA,8,Deportivo Toluca,1804,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Nemesio Díez Riega,Toluca de Lerdo,5094,5097
+3368171,2005-09-23T22:00:00+00:00,True,MEXA,9,Atlas Guadalajara,8590,Jaguares FC,4774,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,3718
+3368176,2005-09-27T22:00:00+00:00,True,MEXA,10,UNAM Pumas,7633,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Olímpico Universitario,Mexico City,2669,5097
+3378014,2005-09-30T22:00:00+00:00,True,MEXA,11,Atlas Guadalajara,8590,CF Atlante,6709,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,5515
+3378021,2005-10-14T22:00:00+00:00,True,MEXA,12,Tigres UANL,7055,Atlas Guadalajara,8590,1-2,none,none,RegularlyTerminated,,,True,start,Estadio Universitario,"San Nicolás de los Garza, Nuevo León",85951,5097
+3378031,2005-10-21T22:00:00+00:00,True,MEXA,13,Atlas Guadalajara,8590,Dorados de Sinaloa,10091,1-2,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,6259
+3378043,2005-10-29T22:00:00+00:00,True,MEXA,14,Santos Laguna,1403,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,True,start,Estadio Corona,"Torreón, Coahuila",13940,5097
+3378049,2005-11-04T23:00:00+00:00,True,MEXA,15,Atlas Guadalajara,8590,Deportivo Guadalajara,6711,2-2,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,7155
+3378058,2005-11-18T23:00:00+00:00,True,MEXA,16,Club Necaxa,1146,Atlas Guadalajara,8590,3-5,none,none,RegularlyTerminated,,,True,start,Estadio Rafael Hernández Ochoa,Coatzacoalcos,16145,5097
+3378066,2005-11-25T23:00:00+00:00,True,MEXA,17,Atlas Guadalajara,8590,San Luis FC,11693,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,5090
+3378077,2006-01-20T23:00:00+00:00,True,MEX1,1,Atlas Guadalajara,8590,Tiburones Rojos de Veracruz,5138,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,21472
+3378082,2006-01-27T23:00:00+00:00,True,MEX1,2,CD Cruz Azul,3711,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Ciudad de los Deportes,Mexico City,5581,5097
+3378636,2006-01-31T23:00:00+00:00,True,MEX1,3,Atlas Guadalajara,8590,CF Monterrey,2407,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,5957
+3378648,2006-02-04T23:00:00+00:00,True,MEX1,4,CF Pachuca,4035,Atlas Guadalajara,8590,3-0,none,none,RegularlyTerminated,,,True,start,Estadio Hidalgo,Pachuca de Soto,5245,5097
+3378655,2006-02-10T23:00:00+00:00,True,MEX1,5,Atlas Guadalajara,8590,Club Atlético Morelia,5623,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,5093
+3378667,2006-02-18T23:00:00+00:00,True,MEX1,6,CF América,3631,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Azteca,Mexico City,,5097
+3378672,2006-02-24T23:00:00+00:00,True,MEX1,7,Tecos FC,4565,Atlas Guadalajara,8590,0-4,none,none,RegularlyTerminated,,,True,start,Estadio 3 de Marzo,Zapopan,11441,5097
+3378682,2006-03-03T23:00:00+00:00,True,MEX1,8,Atlas Guadalajara,8590,Deportivo Toluca,1804,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,5094
+3378686,2006-03-10T23:00:00+00:00,True,MEX1,9,Jaguares FC,4774,Atlas Guadalajara,8590,2-2,none,none,RegularlyTerminated,,,True,start,Estadio Víctor Manuel Reyna,"Tuxtla Gutiérrez, Chiapas",3718,5097
+3378702,2006-03-14T23:00:00+00:00,True,MEX1,10,Atlas Guadalajara,8590,UNAM Pumas,7633,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,86054
+3378706,2006-03-17T23:00:00+00:00,True,MEX1,11,CF Atlante,6709,Atlas Guadalajara,8590,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Azteca,Mexico City,5431,5097
+3378718,2006-03-24T23:00:00+00:00,True,MEX1,12,Atlas Guadalajara,8590,Tigres UANL,7055,0-2,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5097,5092
+3378722,2006-03-31T22:00:00+00:00,True,MEX1,13,Dorados de Sinaloa,10091,Atlas Guadalajara,8590,3-1,none,none,RegularlyTerminated,,,True,start,Estadio Dorados,Culiacán Rosales,6259,5097
+1067388,2006-08-06T01:45:00+00:00,True,MEXA,1,Atlas Guadalajara,8590,UNAM Pumas,7633,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5092
+1067400,2006-08-13T21:00:00+00:00,True,MEXA,2,Tecos FC,4565,Atlas Guadalajara,8590,1-6,none,none,RegularlyTerminated,,,True,start,Estadio 3 de Marzo,Zapopan,11505,5102
+1067407,2006-08-20T01:45:00+00:00,True,MEXA,3,Atlas Guadalajara,8590,CF América,3631,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,3718
+1067413,2006-08-27T00:00:00+00:00,True,MEXA,4,Club Atlético Morelia,5623,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Generalísimo José María Morelos y Pavón,Morelia,15200,5102
+1067426,2006-08-31T01:45:00+00:00,True,MEXA,5,Atlas Guadalajara,8590,San Luis FC,11693,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5090
+1067432,2006-09-03T00:00:00+00:00,True,MEXA,6,Tigres UANL,7055,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Universitario,"San Nicolás de los Garza, Nuevo León",5245,5102
+1067438,2006-09-09T22:00:00+00:00,True,MEXA,7,CF Atlante,6709,Atlas Guadalajara,8590,0-2,none,none,RegularlyTerminated,,,True,start,Estadio Azteca,Mexico City,5431,5102
+1067452,2006-09-14T01:45:00+00:00,True,MEXA,8,Atlas Guadalajara,8590,Tiburones Rojos de Veracruz,5138,3-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,13939
+1067455,2006-09-16T20:00:00+00:00,True,MEXA,9,Jaguares FC,4774,Atlas Guadalajara,8590,4-0,none,none,RegularlyTerminated,,,True,start,Estadio Víctor Manuel Reyna,"Tuxtla Gutiérrez, Chiapas",13940,5102
+1067469,2006-09-24T01:45:00+00:00,True,MEXA,10,Atlas Guadalajara,8590,Deportivo Toluca,1804,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5094
+1067481,2006-10-01T21:00:00+00:00,True,MEXA,11,Santos Laguna,1403,Atlas Guadalajara,8590,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Corona,"Torreón, Coahuila",5097,5102
+1067488,2006-10-08T00:00:00+00:00,True,MEXA,12,Atlas Guadalajara,8590,CF Pachuca,4035,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5101
+1067492,2006-10-14T22:00:00+00:00,True,MEXA,13,CD Cruz Azul,3711,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Ciudad de los Deportes,Mexico City,5581,5102
+1067505,2006-10-22T01:45:00+00:00,True,MEXA,14,Atlas Guadalajara,8590,CF Monterrey,2407,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5957
+1067512,2006-10-29T01:00:00+00:00,True,MEXA,15,Deportivo Guadalajara,6711,Atlas Guadalajara,8590,3-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5108,5102
+1067524,2006-11-05T02:45:00+00:00,True,MEXA,16,Atlas Guadalajara,8590,Club Necaxa,1146,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,2669
+2677858,2006-11-24T03:00:00+00:00,True,POMX,1,Atlas Guadalajara,8590,CF América,3631,1-3,none,none,RegularlyTerminated,,"{""gameId"": ""2677863"", ""home"": 3, ""away"": 3, ""homeClubId"": ""3631"", ""awayClubId"": ""8590"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,3718
+2677863,2006-11-26T22:00:00+00:00,True,POMX,2,CF América,3631,Atlas Guadalajara,8590,3-3,none,none,RegularlyTerminated,"{""gameId"": ""2677858"", ""home"": 1, ""away"": 3, ""homeClubId"": ""8590"", ""awayClubId"": ""3631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estadio Azteca,Mexico City,3718,5102
+1021004,2007-01-21T18:00:00+00:00,True,MEX1,1,UNAM Pumas,7633,Atlas Guadalajara,8590,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Olímpico Universitario,Mexico City,5092,5102
+1021012,2007-01-28T02:45:00+00:00,True,MEX1,2,Atlas Guadalajara,8590,Tecos FC,4565,4-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5093
+1021022,2007-02-04T21:00:00+00:00,True,MEX1,3,CF América,3631,Atlas Guadalajara,8590,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Azteca,Mexico City,3718,5102
+1021030,2007-02-11T02:45:00+00:00,True,MEX1,4,Atlas Guadalajara,8590,Club Atlético Morelia,5623,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,10832
+1021037,2007-02-15T02:30:00+00:00,True,MEX1,5,San Luis FC,11693,Atlas Guadalajara,8590,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Alfonso Lastras Ramírez,,5090,5102
+1021048,2007-02-18T02:45:00+00:00,True,MEX1,6,Atlas Guadalajara,8590,Tigres UANL,7055,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,7690
+1021056,2007-02-25T02:45:00+00:00,True,MEX1,7,Atlas Guadalajara,8590,CF Atlante,6709,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5091
+1021064,2007-03-03T23:00:00+00:00,True,MEX1,8,Tiburones Rojos de Veracruz,5138,Atlas Guadalajara,8590,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Luis Pirata Fuente,"Boca del Río, Veracruz",13938,5102
+1021075,2007-03-11T02:45:00+00:00,True,MEX1,9,Atlas Guadalajara,8590,Jaguares FC,4774,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5106
+1021091,2007-03-18T02:45:00+00:00,True,MEX1,11,Atlas Guadalajara,8590,Santos Laguna,1403,3-3,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5097
+1021110,2007-04-01T01:45:00+00:00,True,MEX1,13,Atlas Guadalajara,8590,CD Cruz Azul,3711,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5581
+1021085,2007-04-05T01:00:00+00:00,True,MEX1,10,Deportivo Toluca,1804,Atlas Guadalajara,8590,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Nemesio Díez Riega,Toluca de Lerdo,5094,5102
+1021117,2007-04-07T22:00:00+00:00,True,MEX1,14,CF Monterrey,2407,Atlas Guadalajara,8590,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Tecnológico,Monterrey,5957,5102
+1021128,2007-04-15T01:45:00+00:00,True,MEX1,15,Atlas Guadalajara,8590,Deportivo Guadalajara,6711,0-2,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5108
+1021137,2007-04-22T01:30:00+00:00,True,MEX1,16,Club Necaxa,1146,Atlas Guadalajara,8590,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Victoria,Aguascalientes,5245,5102
+1021148,2007-04-29T21:00:00+00:00,True,MEX1,17,Atlas Guadalajara,8590,Querétaro FC,4961,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,5909
+947634,2007-05-11T01:45:00+00:00,True,POME,1,Atlas Guadalajara,8590,CF América,3631,3-3,none,none,RegularlyTerminated,,"{""gameId"": ""947637"", ""home"": 4, ""away"": 1, ""homeClubId"": ""3631"", ""awayClubId"": ""8590"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estadio Jalisco,"Guadalajara, Jalisco",5102,3718
+947637,2007-05-13T22:00:00+00:00,True,POME,2,CF América,3631,Atlas Guadalajara,8590,4-1,none,none,RegularlyTerminated,"{""gameId"": ""947634"", ""home"": 3, ""away"": 3, ""homeClubId"": ""8590"", ""awayClubId"": ""3631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estadio Azteca,Mexico City,3718,5102
+78785,2007-08-26T17:00:00+00:00,True,ES1,1,Deportivo A Coruña,897,UD Almería,3302,0-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5075
+78801,2007-09-02T16:00:00+00:00,True,ES1,2,Real Valladolid CF,366,Deportivo A Coruña,897,2-2,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,2662,630
+78805,2007-09-16T15:00:00+00:00,True,ES1,3,Deportivo A Coruña,897,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,526
+78818,2007-09-23T15:00:00+00:00,True,ES1,4,Getafe CF,3709,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,554,630
+78826,2007-09-26T18:00:00+00:00,True,ES1,5,Deportivo A Coruña,897,Recreativo Huelva,2867,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5082
+78837,2007-09-30T15:00:00+00:00,True,ES1,6,RCD Espanyol Barcelona,714,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,Olímpic Lluís Companys,Barcelona,1559,630
+78851,2007-10-07T15:00:00+00:00,True,ES1,7,Sevilla FC,368,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5113,630
+78857,2007-10-20T18:00:00+00:00,True,ES1,8,Deportivo A Coruña,897,Valencia CF,1049,2-4,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1553
+78870,2007-10-28T16:00:00+00:00,True,ES1,9,Real Madrid,418,Deportivo A Coruña,897,3-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,555,630
+78877,2007-10-31T19:00:00+00:00,True,ES1,10,Deportivo A Coruña,897,RCD Mallorca,237,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,623
+78889,2007-11-04T16:00:00+00:00,True,ES1,11,Real Murcia CF,171,Deportivo A Coruña,897,0-2,none,none,RegularlyTerminated,,,True,start,Enrique Roca de Murcia,Murcia,1549,630
+78896,2007-11-11T16:00:00+00:00,True,ES1,12,Deportivo A Coruña,897,Racing Santander,630,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5095
+78905,2007-11-25T16:00:00+00:00,True,ES1,13,Athletic Bilbao,621,Deportivo A Coruña,897,2-2,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1550,630
+78916,2007-12-02T16:00:00+00:00,True,ES1,14,Deportivo A Coruña,897,CA Osasuna,331,1-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,3270
+78927,2007-12-09T20:00:00+00:00,True,ES1,15,FC Barcelona,131,Deportivo A Coruña,897,2-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,630
+78935,2007-12-16T16:00:00+00:00,True,ES1,16,Deportivo A Coruña,897,Real Zaragoza,142,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,641
+78948,2007-12-23T16:00:00+00:00,True,ES1,17,Levante UD,3368,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,529,630
+87624,2008-01-02T20:00:00+00:00,True,CDR,5,Deportivo A Coruña,897,RCD Espanyol Barcelona,714,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,630,1559
+78954,2008-01-06T16:00:00+00:00,True,ES1,18,Deportivo A Coruña,897,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1548
+78972,2008-01-13T16:00:00+00:00,True,ES1,19,Villarreal CF,1050,Deportivo A Coruña,897,4-3,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,1558,630
+78974,2008-01-20T16:00:00+00:00,True,ES1,20,UD Almería,3302,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,UD Almería Stadium,Almería,5075,630
+78985,2008-01-27T16:00:00+00:00,True,ES1,21,Deportivo A Coruña,897,Real Valladolid CF,366,3-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2662
+78997,2008-02-02T21:00:00+00:00,True,ES1,22,Real Betis Balompié,150,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,,,5278,630
+79057,2008-03-15T19:00:00+00:00,True,ES1,28,Deportivo A Coruña,897,Real Madrid,418,1-0,none,none,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,630,555
+79067,2008-03-22T19:00:00+00:00,True,ES1,29,RCD Mallorca,237,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,bench,Mallorca Son Moix,Palma de Mallorca,623,630
+79076,2008-03-30T17:00:00+00:00,True,ES1,30,Deportivo A Coruña,897,Real Murcia CF,171,3-1,none,none,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,630,2661
+79154,2008-05-18T19:00:00+00:00,True,ES1,38,Deportivo A Coruña,897,Villarreal CF,1050,0-2,none,none,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,630,1558
+923024,2008-08-14T19:00:00+00:00,True,UEQ,3,Deportivo A Coruña,897,HNK Hajduk Split,447,0-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2914
+923617,2008-08-28T18:45:00+00:00,True,UEQ,4,HNK Hajduk Split,447,Deportivo A Coruña,897,0-2,none,none,RegularlyTerminated,,,True,start,Poljud,Split,2914,630
+920346,2008-08-31T19:00:00+00:00,True,ES1,1,Deportivo A Coruña,897,Real Madrid,418,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,555
+923779,2008-09-18T17:00:00+00:00,True,UEFA,1,SK Brann,1100,Deportivo A Coruña,897,2-0,none,none,RegularlyTerminated,,,True,start,Brann Stadion,Bergen,1760,630
+920365,2008-09-21T15:00:00+00:00,True,ES1,3,Deportivo A Coruña,897,RCD Mallorca,237,0-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,623
+920376,2008-09-24T18:00:00+00:00,True,ES1,4,CA Osasuna,331,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,3270,630
+920386,2008-09-28T17:00:00+00:00,True,ES1,5,Valencia CF,1049,Deportivo A Coruña,897,4-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,5075,630
+926383,2008-10-02T19:00:00+00:00,True,UEFA,2,Deportivo A Coruña,897,SK Brann,1100,5-2,n.E.,after_shootout,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,630,1760
+920396,2008-10-05T15:00:00+00:00,True,ES1,6,Deportivo A Coruña,897,CD Numancia,2296,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5051
+926771,2008-10-23T16:00:00+00:00,True,UEFA,3,CSKA Moscow,2410,Deportivo A Coruña,897,3-0,none,none,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moscow,1581,630
+920415,2008-10-26T17:00:00+00:00,True,ES1,8,Deportivo A Coruña,897,Sporting Gijón,2448,0-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2567
+926963,2008-10-29T20:00:00+00:00,True,CDR,4,Elche CF,1531,Deportivo A Coruña,897,0-2,none,none,RegularlyTerminated,,,True,start,Manuel Martínez Valero,Elche,5285,630
+920424,2008-11-02T21:00:00+00:00,True,ES1,9,Real Betis Balompié,150,Deportivo A Coruña,897,0-3,none,none,RegularlyTerminated,,,True,start,,,5278,630
+920434,2008-11-09T17:00:00+00:00,True,ES1,10,Deportivo A Coruña,897,RCD Espanyol Barcelona,714,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5365
+920443,2008-11-16T16:00:00+00:00,True,ES1,11,Atlético de Madrid,13,Deportivo A Coruña,897,4-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,1548,630
+920453,2008-11-23T20:00:00+00:00,True,ES1,12,Deportivo A Coruña,897,Athletic Bilbao,621,3-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1550
+927315,2008-11-27T20:00:00+00:00,True,UEFA,5,Deportivo A Coruña,897,Feyenoord Rotterdam,234,3-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1288
+920462,2008-11-30T16:00:00+00:00,True,ES1,13,UD Almería,3302,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,UD Almería Stadium,Almería,5172,630
+927331,2008-12-04T19:45:00+00:00,True,UEFA,6,Lech Poznań,238,Deportivo A Coruña,897,1-1,none,none,RegularlyTerminated,,,True,start,Enea Poznań,Poznań,2476,630
+920472,2008-12-07T16:00:00+00:00,True,ES1,14,Deportivo A Coruña,897,Málaga CF,1084,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2572
+920481,2008-12-14T16:00:00+00:00,True,ES1,15,Real Valladolid CF,366,Deportivo A Coruña,897,3-0,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,2662,630
+927346,2008-12-17T19:45:00+00:00,True,UEFA,7,Deportivo A Coruña,897,AS Nancy-Lorraine,1159,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1531
+920491,2008-12-21T16:00:00+00:00,True,ES1,16,Deportivo A Coruña,897,Recreativo Huelva,2867,4-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1549
+920503,2009-01-04T20:00:00+00:00,True,ES1,17,Getafe CF,3709,Deportivo A Coruña,897,1-2,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,5082,630
+920510,2009-01-10T19:00:00+00:00,True,ES1,18,Deportivo A Coruña,897,Sevilla FC,368,1-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5113
+920519,2009-01-17T19:00:00+00:00,True,ES1,19,FC Barcelona,131,Deportivo A Coruña,897,5-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5672,630
+920605,2009-03-15T16:00:00+00:00,True,ES1,27,Sporting Gijón,2448,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,True,start,El Molinón - Enrique Castro 'Quini',Gijón,2567,630
+920614,2009-03-22T16:00:00+00:00,True,ES1,28,Deportivo A Coruña,897,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5278
+920624,2009-04-05T15:00:00+00:00,True,ES1,29,RCD Espanyol Barcelona,714,Deportivo A Coruña,897,3-1,none,none,RegularlyTerminated,,,True,start,Olímpic Lluís Companys,Barcelona,9044,630
+920633,2009-04-12T19:00:00+00:00,True,ES1,30,Deportivo A Coruña,897,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5085
+920643,2009-04-18T18:00:00+00:00,True,ES1,31,Athletic Bilbao,621,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1550,630
+920652,2009-04-22T18:00:00+00:00,True,ES1,32,Deportivo A Coruña,897,UD Almería,3302,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2669
+920662,2009-04-25T18:00:00+00:00,True,ES1,33,Málaga CF,1084,Deportivo A Coruña,897,1-1,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,2572,630
+920671,2009-05-03T15:00:00+00:00,True,ES1,34,Deportivo A Coruña,897,Real Valladolid CF,366,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2662
+920681,2009-05-10T15:00:00+00:00,True,ES1,35,Recreativo Huelva,2867,Deportivo A Coruña,897,1-2,none,none,RegularlyTerminated,,,True,start,Nuevo Colombino,Huelva,1549,630
+920690,2009-05-16T18:00:00+00:00,True,ES1,36,Deportivo A Coruña,897,Getafe CF,3709,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,9897
+920700,2009-05-23T19:00:00+00:00,True,ES1,37,Sevilla FC,368,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5113,630
+920709,2009-05-30T19:00:00+00:00,True,ES1,38,Deportivo A Coruña,897,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5672
+955779,2009-08-29T18:00:00+00:00,True,ES1,1,Real Madrid,418,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,1558,630
+955800,2009-09-13T15:00:00+00:00,True,ES1,2,Deportivo A Coruña,897,Málaga CF,1084,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5177
+955809,2009-09-19T16:00:00+00:00,True,ES1,3,Deportivo A Coruña,897,RCD Espanyol Barcelona,714,2-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,9044
+955829,2009-09-23T18:00:00+00:00,True,ES1,4,Xerez CD,134,Deportivo A Coruña,897,0-3,none,none,RegularlyTerminated,,,True,start,Chapín,Jerez de la Frontera,3270,630
+955857,2009-09-27T19:00:00+00:00,True,ES1,5,Deportivo A Coruña,897,Villarreal CF,1050,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1559
+955868,2009-10-03T16:00:00+00:00,True,ES1,6,CD Tenerife,648,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,Heliodoro Rodríguez López,Santa Cruz de Tenerife,5180,630
+955878,2009-10-17T16:00:00+00:00,True,ES1,7,Deportivo A Coruña,897,Sevilla FC,368,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5113
+955887,2009-10-25T16:00:00+00:00,True,ES1,8,Real Valladolid CF,366,Deportivo A Coruña,897,4-0,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,2662,630
+955901,2009-11-01T20:00:00+00:00,True,ES1,9,Deportivo A Coruña,897,Sporting Gijón,2448,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2567
+955913,2009-11-07T17:00:00+00:00,True,ES1,10,Getafe CF,3709,Deportivo A Coruña,897,0-2,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,9897,630
+957249,2009-11-21T17:00:00+00:00,True,ES1,11,Deportivo A Coruña,897,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1553
+957260,2009-11-29T16:00:00+00:00,True,ES1,12,Racing Santander,630,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,bench,El Sardinero,Santander,3314,630
+957306,2009-12-05T21:00:00+00:00,True,ES1,13,Deportivo A Coruña,897,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5672
+957327,2009-12-20T20:00:00+00:00,True,ES1,15,Deportivo A Coruña,897,Valencia CF,1049,0-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5075
+957338,2010-01-03T16:00:00+00:00,True,ES1,16,Real Zaragoza,142,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,La Romareda,Zaragoza,6531,630
+986478,2010-01-06T19:00:00+00:00,True,CDR,6,Valencia CF,1049,Deportivo A Coruña,897,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""986486"", ""home"": 2, ""away"": 2, ""homeClubId"": ""897"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Mestalla,Valencia,5075,630
+957348,2010-01-10T16:00:00+00:00,True,ES1,17,Deportivo A Coruña,897,CA Osasuna,331,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,780
+957391,2010-02-14T16:00:00+00:00,True,ES1,22,RCD Espanyol Barcelona,714,Deportivo A Coruña,897,2-0,none,none,RegularlyTerminated,,,True,bench,RCDE Stadium,Cornellà de Llobregat,9044,630
+957402,2010-02-20T17:00:00+00:00,True,ES1,23,Deportivo A Coruña,897,Xerez CD,134,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,3264
+957412,2010-02-28T16:00:00+00:00,True,ES1,24,Villarreal CF,1050,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,6445,630
+957430,2010-03-06T17:00:00+00:00,True,ES1,25,Deportivo A Coruña,897,CD Tenerife,648,3-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5180
+957440,2010-03-13T21:00:00+00:00,True,ES1,26,Sevilla FC,368,Deportivo A Coruña,897,1-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5113,630
+957504,2010-03-28T15:00:00+00:00,True,ES1,29,Deportivo A Coruña,897,Getafe CF,3709,1-3,none,none,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,630,9897
+957595,2010-04-04T19:00:00+00:00,True,ES1,30,Atlético de Madrid,13,Deportivo A Coruña,897,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,1553,630
+957611,2010-04-11T15:00:00+00:00,True,ES1,31,Deportivo A Coruña,897,Racing Santander,630,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,3314
+957627,2010-04-14T20:00:00+00:00,True,ES1,32,FC Barcelona,131,Deportivo A Coruña,897,3-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5672,630
+957645,2010-04-18T15:00:00+00:00,True,ES1,33,Deportivo A Coruña,897,UD Almería,3302,0-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,6259
+1036046,2010-08-29T15:00:00+00:00,True,ES1,1,Deportivo A Coruña,897,Real Zaragoza,142,0-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,6531
+1036072,2010-09-12T19:00:00+00:00,True,ES1,2,Sevilla FC,368,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5368,630
+1036087,2010-09-20T19:00:00+00:00,True,ES1,3,Deportivo A Coruña,897,Getafe CF,3709,2-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,9897
+1036100,2010-09-23T18:00:00+00:00,True,ES1,4,Villarreal CF,1050,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,bench,La Cerámica,Villarreal,6445,630
+1036106,2010-09-26T15:00:00+00:00,True,ES1,5,Deportivo A Coruña,897,UD Almería,3302,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,6259
+1036120,2010-10-03T19:00:00+00:00,True,ES1,6,Real Madrid,418,Deportivo A Coruña,897,6-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,781,630
+1036229,2010-12-18T17:00:00+00:00,True,ES1,16,Deportivo A Coruña,897,Sporting Gijón,2448,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,2567
+1036320,2011-02-26T21:00:00+00:00,True,ES1,25,Deportivo A Coruña,897,Real Madrid,418,0-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,781
+1036329,2011-03-02T19:00:00+00:00,True,ES1,26,CA Osasuna,331,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,2662,630
+1036340,2011-03-07T20:00:00+00:00,True,ES1,27,Deportivo A Coruña,897,Real Sociedad,681,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,10302
+1036361,2011-03-20T16:00:00+00:00,True,ES1,29,Deportivo A Coruña,897,Levante UD,3368,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,6444
+1036370,2011-04-03T15:00:00+00:00,True,ES1,30,Deportivo A Coruña,897,RCD Mallorca,237,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,554
+1036381,2011-04-10T15:00:00+00:00,True,ES1,31,Málaga CF,1084,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,1558,630
+1036390,2011-04-17T15:00:00+00:00,True,ES1,32,Deportivo A Coruña,897,Racing Santander,630,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5095
+1036400,2011-04-24T15:00:00+00:00,True,ES1,33,Hércules CF,7971,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,José Rico Pérez,Alicante,3778,630
+1036407,2011-04-30T20:00:00+00:00,True,ES1,34,Deportivo A Coruña,897,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1553
+1036419,2011-05-07T16:00:00+00:00,True,ES1,35,Sporting Gijón,2448,Deportivo A Coruña,897,2-2,none,none,RegularlyTerminated,,,True,start,El Molinón - Enrique Castro 'Quini',Gijón,2567,630
+1036428,2011-05-10T18:00:00+00:00,True,ES1,36,Deportivo A Coruña,897,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,1550
+1036438,2011-05-15T19:00:00+00:00,True,ES1,37,FC Barcelona,131,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,bench,Spotify Camp Nou,Barcelona,5672,630
+1036449,2011-05-21T20:00:00+00:00,True,ES1,38,Deportivo A Coruña,897,Valencia CF,1049,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,630,5075
+1125779,2011-08-27T16:00:00+00:00,True,ES2,2,Deportivo A Coruña,897,Recreativo Huelva,2867,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,15103
+1135384,2011-09-07T18:00:00+00:00,True,CDR,2,Deportivo A Coruña,897,Girona FC,12321,5-1,none,none,RegularlyTerminated,,,True,bench,Abanca Riazor,A Coruña,5180,6438
+1125884,2011-09-11T18:00:00+00:00,True,ES2,4,FC Barcelona Atlètic,2464,Deportivo A Coruña,897,2-3,none,none,RegularlyTerminated,,,True,start,Mini Estadi,Barcelona,818,5180
+1125895,2011-09-17T16:00:00+00:00,True,ES2,5,Deportivo A Coruña,897,CE Sabadell FC,11422,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,19429
+1125907,2011-09-24T16:00:00+00:00,True,ES2,6,AD Alcorcón,11596,Deportivo A Coruña,897,4-0,none,none,RegularlyTerminated,,,True,start,Santo Domingo,Alcorcón,6526,5180
+1125921,2011-10-01T14:00:00+00:00,True,ES2,7,Deportivo A Coruña,897,CD Guadalajara,16576,4-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,6472
+1125941,2011-10-15T14:00:00+00:00,True,ES2,9,Deportivo A Coruña,897,Gimnàstic de Tarragona,5648,2-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,2922
+1125953,2011-10-22T16:00:00+00:00,True,ES2,10,Córdoba CF,993,Deportivo A Coruña,897,0-2,none,none,RegularlyTerminated,,,True,start,Bahrain Victorious Nuevo Arcángel,Córdoba,5174,5180
+1125080,2011-10-27T18:00:00+00:00,True,ES2,1,FC Cartagena,7077,Deportivo A Coruña,897,2-1,none,none,RegularlyTerminated,,,True,start,Cartagonova,Cartagena,5219,5180
+1125998,2011-10-30T19:00:00+00:00,True,ES2,11,Deportivo A Coruña,897,Girona FC,12321,3-2,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,6438
+1126009,2011-11-07T20:00:00+00:00,True,ES2,12,Real Murcia CF,171,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,Enrique Roca de Murcia,Murcia,8282,5180
+1126032,2011-11-20T11:00:00+00:00,True,ES2,14,Elche CF,1531,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,True,start,Manuel Martínez Valero,Elche,6440,5180
+1126043,2011-11-25T20:00:00+00:00,True,ES2,15,Deportivo A Coruña,897,UD Almería,3302,3-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,1549
+1126055,2011-12-04T19:30:00+00:00,True,ES2,16,Real Valladolid CF,366,Deportivo A Coruña,897,0-0,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,3778,5180
+1126066,2011-12-10T17:00:00+00:00,True,ES2,17,Deportivo A Coruña,897,CD Numancia,2296,3-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,6386
+1126078,2011-12-18T11:00:00+00:00,True,ES2,18,UD Las Palmas,472,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,Estadio de Gran Canaria,Las Palmas de Gran Canari,18096,5180
+1126948,2012-01-07T17:00:00+00:00,True,ES2,19,Deportivo A Coruña,897,Xerez CD,134,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,19601
+1126963,2012-01-15T11:00:00+00:00,True,ES2,20,SD Huesca,5358,Deportivo A Coruña,897,0-2,none,none,RegularlyTerminated,,,True,start,El Alcoraz,Huesca,5173,5180
+1126980,2012-01-21T15:00:00+00:00,True,ES2,21,Deportivo A Coruña,897,Villarreal CF B,11972,1-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,17326
+1126987,2012-01-29T15:00:00+00:00,True,ES2,22,Deportivo A Coruña,897,FC Cartagena,7077,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,9229
+1126997,2012-02-04T15:00:00+00:00,True,ES2,23,Recreativo Huelva,2867,Deportivo A Coruña,897,0-1,none,none,RegularlyTerminated,,,True,start,Nuevo Colombino,Huelva,15103,5180
+1127004,2012-02-12T11:00:00+00:00,True,ES2,24,Hércules CF,7971,Deportivo A Coruña,897,1-4,none,none,RegularlyTerminated,,,True,start,José Rico Pérez,Alicante,5208,5180
+1127016,2012-02-18T17:00:00+00:00,True,ES2,25,Deportivo A Coruña,897,FC Barcelona Atlètic,2464,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,818
+1127027,2012-02-25T17:00:00+00:00,True,ES2,26,CE Sabadell FC,11422,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,Nova Creu Alta,Sabadell,19429,5180
+1127053,2012-03-10T17:00:00+00:00,True,ES2,28,CD Guadalajara,16576,Deportivo A Coruña,897,1-2,none,none,RegularlyTerminated,,,True,start,Pedro Escartín,Guadalajara,6472,5180
+1127062,2012-03-17T15:00:00+00:00,True,ES2,29,Deportivo A Coruña,897,CD Alcoyano,11259,3-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,19728
+1127085,2012-03-25T18:30:00+00:00,True,ES2,31,Deportivo A Coruña,897,Córdoba CF,993,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,5174
+1127097,2012-03-31T14:00:00+00:00,True,ES2,32,Girona FC,12321,Deportivo A Coruña,897,1-0,none,none,RegularlyTerminated,,,True,start,Montilivi,Girona,10176,5180
+1127108,2012-04-08T10:00:00+00:00,True,ES2,33,Deportivo A Coruña,897,Real Murcia CF,171,3-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,8282
+1127119,2012-04-15T10:00:00+00:00,True,ES2,34,Celta de Vigo,940,Deportivo A Coruña,897,2-3,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,7282,5180
+1127131,2012-04-22T10:00:00+00:00,True,ES2,35,Deportivo A Coruña,897,Elche CF,1531,4-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,1551
+1127154,2012-05-06T18:00:00+00:00,True,ES2,37,Deportivo A Coruña,897,Real Valladolid CF,366,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,3778
+1127165,2012-05-12T16:00:00+00:00,True,ES2,38,CD Numancia,2296,Deportivo A Coruña,897,0-3,none,none,RegularlyTerminated,,,True,start,Los Pajaritos,Soria,6386,5180
+1127177,2012-05-16T18:00:00+00:00,True,ES2,39,Deportivo A Coruña,897,UD Las Palmas,472,3-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,18096
+1127185,2012-05-20T18:00:00+00:00,True,ES2,40,Xerez CD,134,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,True,start,Chapín,Jerez de la Frontera,19601,5180
+1127073,2012-05-23T20:00:00+00:00,True,ES2,30,Gimnàstic de Tarragona,5648,Deportivo A Coruña,897,1-2,none,none,RegularlyTerminated,,,True,start,Nou Estadi Costa Daurada,Tarragona,13569,5180
+1127200,2012-05-27T18:00:00+00:00,True,ES2,41,Deportivo A Coruña,897,SD Huesca,5358,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,5180,5173
+2244382,2012-08-19T17:00:00+00:00,True,ES1,1,Real Madrid,418,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,781,7827
+2242833,2012-08-26T21:00:00+00:00,True,ES1,2,Valencia CF,1049,Deportivo A Coruña,897,3-3,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,7827,5180
+2242881,2012-09-02T19:30:00+00:00,True,ES1,3,FC Barcelona,131,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5685,7827
+2262157,2012-09-19T18:45:00+00:00,True,CL,1,FC Bayern Munich,27,Valencia CF,1049,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,90,7827
+2242902,2012-09-23T10:00:00+00:00,True,ES1,5,RCD Mallorca,237,Valencia CF,1049,2-0,none,none,RegularlyTerminated,,,True,bench,Mallorca Son Moix,Palma de Mallorca,1550,7827
+2242850,2012-09-29T14:00:00+00:00,True,ES1,6,Valencia CF,1049,Real Zaragoza,142,2-0,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,7827,5113
+2262167,2012-10-02T18:45:00+00:00,True,CL,2,Valencia CF,1049,LOSC Lille,1082,2-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,7827,1537
+2242846,2012-10-07T10:00:00+00:00,True,ES1,7,Levante UD,3368,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,7827
+2242859,2012-10-20T18:00:00+00:00,True,ES1,8,Valencia CF,1049,Athletic Bilbao,621,3-2,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,7827,2553
+2262183,2012-10-23T18:45:00+00:00,True,CL,3,BATE Borisov,713,Valencia CF,1049,0-3,none,none,RegularlyTerminated,,,True,start,Dinamo-Stadion,Minsk,7484,7827
+2242858,2012-10-27T16:00:00+00:00,True,ES1,9,Real Betis Balompié,150,Valencia CF,1049,1-0,none,none,RegularlyTerminated,,,True,bench,La Cartuja,Sevilla,6722,7827
+2269533,2012-10-30T19:00:00+00:00,True,CDR,4,UE Costa Brava (- 2022),26132,Valencia CF,1049,0-2,none,none,RegularlyTerminated,,,True,start,,,23788,7827
+2242880,2012-11-03T21:00:00+00:00,True,ES1,10,Valencia CF,1049,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,7827,2868
+2262243,2012-11-07T19:45:00+00:00,True,CL,4,Valencia CF,1049,BATE Borisov,713,4-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,7827,7484
+2242920,2012-11-11T11:00:00+00:00,True,ES1,11,Real Valladolid CF,366,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,3778,7827
+2242982,2012-11-17T17:00:00+00:00,True,ES1,12,Valencia CF,1049,RCD Espanyol Barcelona,714,2-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,7827,9044
+2262214,2012-11-20T19:45:00+00:00,True,CL,5,Valencia CF,1049,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,7827,90
+2242999,2012-11-24T19:00:00+00:00,True,ES1,13,Málaga CF,1084,Valencia CF,1049,4-0,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,1558,7827
+2243023,2012-12-01T17:00:00+00:00,True,ES1,14,Valencia CF,1049,Real Sociedad,681,2-5,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,7827,5065
+2262237,2012-12-05T19:45:00+00:00,True,CL,6,LOSC Lille,1082,Valencia CF,1049,0-1,none,none,RegularlyTerminated,,,True,start,Decathlon Arena-Stade Pierre-Mauroy,Villeneuve-d'Ascq,1537,6372
+2243013,2012-12-08T21:00:00+00:00,True,ES1,15,CA Osasuna,331,Valencia CF,1049,0-1,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,2662,1559
+2282710,2012-12-11T19:00:00+00:00,True,CDR,6,CA Osasuna,331,Valencia CF,1049,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""2282719"", ""home"": 2, ""away"": 1, ""homeClubId"": ""1049"", ""awayClubId"": ""331"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,El Sadar,Pamplona,2662,1559
+2243033,2012-12-16T16:00:00+00:00,True,ES1,16,Valencia CF,1049,Rayo Vallecano,367,0-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,5174
+2243070,2012-12-21T19:00:00+00:00,True,ES1,17,Valencia CF,1049,Getafe CF,3709,4-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,6444
+2243057,2013-01-05T17:00:00+00:00,True,ES1,18,Granada CF,16795,Valencia CF,1049,1-2,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,6526,1559
+2282719,2013-01-08T20:30:00+00:00,True,CDR,7,Valencia CF,1049,CA Osasuna,331,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2282710"", ""home"": 0, ""away"": 2, ""homeClubId"": ""331"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Mestalla,Valencia,1559,2662
+2243063,2013-01-12T21:00:00+00:00,True,ES1,19,Valencia CF,1049,Sevilla FC,368,2-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,9897
+2286539,2013-01-15T20:00:00+00:00,True,CDR,8,Real Madrid,418,Valencia CF,1049,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""2286544"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1049"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,781,1559
+2243082,2013-01-20T20:00:00+00:00,True,ES1,20,Valencia CF,1049,Real Madrid,418,0-5,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,781
+2286544,2013-01-23T20:30:00+00:00,True,CDR,9,Valencia CF,1049,Real Madrid,418,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2286539"", ""home"": 2, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Mestalla,Valencia,1559,781
+2243103,2013-01-26T21:00:00+00:00,True,ES1,21,Deportivo A Coruña,897,Valencia CF,1049,2-3,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,3259,1559
+2243099,2013-02-03T18:00:00+00:00,True,ES1,22,Valencia CF,1049,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,16402
+2284452,2013-02-12T19:45:00+00:00,True,CL,7,Valencia CF,1049,Paris Saint-Germain,583,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""2284453"", ""home"": 1, ""away"": 1, ""homeClubId"": ""583"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Mestalla,Valencia,1559,523
+2243121,2013-02-17T16:00:00+00:00,True,ES1,24,Valencia CF,1049,RCD Mallorca,237,2-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,623
+2243150,2013-03-02T21:00:00+00:00,True,ES1,26,Valencia CF,1049,Levante UD,3368,2-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,5178
+2243165,2013-03-16T21:00:00+00:00,True,ES1,28,Valencia CF,1049,Real Betis Balompié,150,3-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,6722
+2243170,2013-03-31T19:00:00+00:00,True,ES1,29,Atlético de Madrid,13,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1559
+2243187,2013-04-07T19:00:00+00:00,True,ES1,30,Valencia CF,1049,Real Valladolid CF,366,2-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,3778
+2243186,2013-04-13T18:00:00+00:00,True,ES1,31,RCD Espanyol Barcelona,714,Valencia CF,1049,3-3,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,1548,1559
+2242956,2013-04-28T19:00:00+00:00,True,ES1,33,Real Sociedad,681,Valencia CF,1049,4-2,none,none,RegularlyTerminated,,,True,bench,Anoeta,Donostia - San Sebastián,5065,1559
+2242935,2013-05-04T14:00:00+00:00,True,ES1,34,Valencia CF,1049,CA Osasuna,331,4-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,2662
+2242984,2013-05-12T10:00:00+00:00,True,ES1,35,Rayo Vallecano,367,Valencia CF,1049,0-4,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,1559
+2242987,2013-05-18T16:00:00+00:00,True,ES1,36,Getafe CF,3709,Valencia CF,1049,0-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6444,1559
+2242969,2013-05-26T18:00:00+00:00,True,ES1,37,Valencia CF,1049,Granada CF,16795,1-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1559,1549
+2346405,2013-08-17T21:00:00+00:00,True,ES1,1,Valencia CF,1049,Málaga CF,1084,1-0,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,3778,555
+2341116,2013-08-24T19:00:00+00:00,True,ES1,2,RCD Espanyol Barcelona,714,Valencia CF,1049,3-1,none,none,RegularlyTerminated,,,True,bench,RCDE Stadium,Cornellà de Llobregat,1548,3778
+2341067,2013-09-01T19:00:00+00:00,True,ES1,3,Valencia CF,1049,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,3778,5616
+2367207,2013-09-19T17:00:00+00:00,True,EL,3,Valencia CF,1049,Swansea City,2288,0-3,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,3778,554
+2341181,2013-09-22T19:00:00+00:00,True,ES1,5,Valencia CF,1049,Sevilla FC,368,3-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,3778,5075
+2341179,2013-09-25T18:00:00+00:00,True,ES1,6,Granada CF,16795,Valencia CF,1049,0-1,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,1549,3778
+2367251,2013-10-03T16:00:00+00:00,True,EL,4,Kuban Krasnodar (-2018),2439,Valencia CF,1049,0-2,none,none,RegularlyTerminated,,,True,start,Kuban Stadium,Krasnodar,2371,3778
+2341162,2013-10-06T19:00:00+00:00,True,ES1,8,Athletic Bilbao,621,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,3778
+2341159,2013-10-19T16:00:00+00:00,True,ES1,9,Valencia CF,1049,Real Sociedad,681,1-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,3778,29192
+2341150,2013-10-30T19:00:00+00:00,True,ES1,11,Valencia CF,1049,UD Almería,3302,1-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,3778,28876
+2341233,2013-11-24T18:00:00+00:00,True,ES1,14,Elche CF,1531,Valencia CF,1049,2-1,none,none,RegularlyTerminated,,,True,start,Manuel Martínez Valero,Elche,2562,3778
+2367311,2013-11-28T20:05:00+00:00,True,EL,7,Swansea City,2288,Valencia CF,1049,0-1,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,554,3778
+2341221,2013-12-01T18:00:00+00:00,True,ES1,15,Valencia CF,1049,CA Osasuna,331,3-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,3778,10254
+2382248,2013-12-08T16:00:00+00:00,True,CDR,4,Gimnàstic de Tarragona,5648,Valencia CF,1049,0-0,none,none,RegularlyTerminated,,,True,start,Nou Estadi Costa Daurada,Tarragona,19601,10838
+2341222,2013-12-15T20:00:00+00:00,True,ES1,16,Atlético de Madrid,13,Valencia CF,1049,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,3778
+2382263,2013-12-19T18:30:00+00:00,True,CDR,5,Valencia CF,1049,Gimnàstic de Tarragona,5648,1-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,23840,19601
+2341211,2013-12-22T20:00:00+00:00,True,ES1,17,Valencia CF,1049,Real Madrid,418,2-3,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,23840,523
+2341200,2014-01-04T19:00:00+00:00,True,ES1,18,Valencia CF,1049,Levante UD,3368,2-0,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,10838,1550
+2388760,2014-01-07T21:00:00+00:00,True,CDR,6,Valencia CF,1049,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2396425"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Mestalla,Valencia,10838,2868
+2341058,2014-01-11T17:00:00+00:00,True,ES1,19,Celta de Vigo,940,Valencia CF,1049,2-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,6499,10838
+2341038,2014-01-17T20:00:00+00:00,True,ES1,20,Málaga CF,1084,Valencia CF,1049,0-0,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,555,10838
+2341033,2014-01-25T19:00:00+00:00,True,ES1,21,Valencia CF,1049,RCD Espanyol Barcelona,714,2-2,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,10838,1548
+2384437,2014-02-12T18:00:00+00:00,True,DFB,4,Bayer 04 Leverkusen,15,1.FC Kaiserslautern,2,0-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,BayArena,Leverkusen,21049,1982
+2385040,2014-02-18T19:45:00+00:00,True,CL,7,Bayer 04 Leverkusen,15,Paris Saint-Germain,583,0-4,none,none,RegularlyTerminated,,"{""gameId"": ""2385048"", ""home"": 2, ""away"": 1, ""homeClubId"": ""583"", ""awayClubId"": ""15"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,BayArena,Leverkusen,21049,4589
+2385048,2014-03-12T19:45:00+00:00,True,CL,8,Paris Saint-Germain,583,Bayer 04 Leverkusen,15,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2385040"", ""home"": 0, ""away"": 4, ""homeClubId"": ""15"", ""awayClubId"": ""583"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Parc des Princes,Paris,4589,21049
+2321282,2014-03-23T16:30:00+00:00,True,L1,26,Bayer 04 Leverkusen,15,TSG 1899 Hoffenheim,533,2-3,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,21049,4849
+2321293,2014-03-26T19:00:00+00:00,True,L1,27,FC Augsburg,167,Bayer 04 Leverkusen,15,1-3,none,none,RegularlyTerminated,,,True,start,WWK ARENA,Augsburg,8513,21049
+2321301,2014-03-29T14:30:00+00:00,True,L1,28,Bayer 04 Leverkusen,15,Eintracht Braunschweig,23,1-1,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,21049,5236
+2321351,2014-05-03T13:30:00+00:00,True,L1,33,Eintracht Frankfurt,24,Bayer 04 Leverkusen,15,0-2,none,none,RegularlyTerminated,,,True,bench,Deutsche Bank Park,Frankfurt am Main,269,858
+2459618,2014-08-31T10:30:00+00:00,True,NL1,4,PSV Eindhoven,383,Vitesse Arnhem,499,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,1269
+2459626,2014-09-13T18:45:00+00:00,True,NL1,5,PEC Zwolle,1269,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,MAC³PARK stadion,Zwolle,512,6405
+2459654,2014-10-05T10:30:00+00:00,True,NL1,8,PSV Eindhoven,383,Excelsior Rotterdam,798,3-0,none,none,RegularlyTerminated,,,True,bench,Philips Stadion,Eindhoven,6405,25155
+2459659,2014-10-18T16:30:00+00:00,True,NL1,9,PSV Eindhoven,383,AZ Alkmaar,1090,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,1886
+2492412,2014-10-23T19:05:00+00:00,True,EL,5,PSV Eindhoven,383,Panathinaikos,265,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,7073
+2459672,2014-10-26T13:30:00+00:00,True,NL1,10,FC Utrecht,200,PSV Eindhoven,383,1-5,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,20372,6405
+2459680,2014-11-01T19:45:00+00:00,True,NL1,11,PSV Eindhoven,383,ADO Den Haag,1268,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,17353
+2492415,2014-11-06T18:00:00+00:00,True,EL,6,Panathinaikos,265,PSV Eindhoven,383,2-3,none,none,RegularlyTerminated,,,True,start,Apostolos Nikolaidis,Athen,7073,6405
+2459693,2014-11-09T15:45:00+00:00,True,NL1,12,Heracles Almelo,1304,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,10972,6405
+2459699,2014-11-23T11:30:00+00:00,True,NL1,13,FC Groningen,202,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,12458,6405
+2492417,2014-11-27T20:05:00+00:00,True,EL,7,GD Estoril Praia,1465,PSV Eindhoven,383,3-3,none,none,RegularlyTerminated,,,True,start,Estádio António Coimbra da Mota,Estoril,1589,6405
+2492419,2014-12-11T18:00:00+00:00,True,EL,8,PSV Eindhoven,383,Dynamo Moscow,121,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,2073
+2459727,2014-12-14T13:30:00+00:00,True,NL1,16,PSV Eindhoven,383,FC Twente Enschede,317,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,10267
+2459711,2014-12-17T19:45:00+00:00,True,NL1,14,PSV Eindhoven,383,Feyenoord Rotterdam,234,4-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,1883
+2459733,2014-12-20T18:45:00+00:00,True,NL1,17,PSV Eindhoven,383,Go Ahead Eagles,1435,5-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,510
+2459743,2015-01-17T19:45:00+00:00,True,NL1,18,Vitesse Arnhem,499,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,1269,6405
+2509864,2015-01-20T19:00:00+00:00,True,NLP,4,Roda JC Kerkrade,192,PSV Eindhoven,383,3-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,2045,6405
+2459749,2015-01-24T17:30:00+00:00,True,NL1,19,SC Cambuur Leeuwarden,133,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Cambuurstadion,,3797,6405
+2459758,2015-01-31T17:30:00+00:00,True,NL1,20,PSV Eindhoven,383,Willem II Tilburg,403,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,7032
+2459767,2015-02-03T19:45:00+00:00,True,NL1,21,NAC Breda,132,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,505,6405
+2459779,2015-02-07T19:45:00+00:00,True,NL1,22,PSV Eindhoven,383,FC Utrecht,200,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,20372
+2459784,2015-02-13T19:00:00+00:00,True,NL1,23,AZ Alkmaar,1090,PSV Eindhoven,383,2-4,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Alkmaar,1886,6405
+2517540,2015-02-19T18:00:00+00:00,True,EL,9,PSV Eindhoven,383,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""2531140"", ""home"": 3, ""away"": 0, ""homeClubId"": ""964"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Philips Stadion,Eindhoven,6405,1696
+2459796,2015-02-22T13:30:00+00:00,True,NL1,24,PSV Eindhoven,383,FC Dordrecht,1455,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,28536
+2531140,2015-02-26T17:00:00+00:00,True,EL,10,Zenit St. Petersburg,964,PSV Eindhoven,383,3-0,none,none,RegularlyTerminated,"{""gameId"": ""2517540"", ""home"": 0, ""away"": 1, ""homeClubId"": ""383"", ""awayClubId"": ""964"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Petrovsky,Saint Petersburg,1696,6405
+2459810,2015-03-01T15:45:00+00:00,True,NL1,25,PSV Eindhoven,383,Ajax Amsterdam,610,1-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,8371
+2459812,2015-03-07T17:30:00+00:00,True,NL1,26,Go Ahead Eagles,1435,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,De Adelaarshorst,Deventer,510,6405
+2459821,2015-03-15T13:30:00+00:00,True,NL1,27,PSV Eindhoven,383,FC Groningen,202,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,12458
+2459835,2015-03-22T13:30:00+00:00,True,NL1,28,Feyenoord Rotterdam,234,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,1883,6405
+2459842,2015-04-04T18:45:00+00:00,True,NL1,29,FC Twente Enschede,317,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,10267,6405
+2459847,2015-04-10T18:00:00+00:00,True,NL1,30,PSV Eindhoven,383,PEC Zwolle,1269,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,512
+2459858,2015-04-18T17:45:00+00:00,True,NL1,31,PSV Eindhoven,383,SC Heerenveen,306,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,9102
+2459869,2015-04-25T18:45:00+00:00,True,NL1,32,Excelsior Rotterdam,798,PSV Eindhoven,383,2-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""Woudestein""",Rotterdam,25155,6405
+2459880,2015-05-10T12:30:00+00:00,True,NL1,33,PSV Eindhoven,383,Heracles Almelo,1304,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,10972
+2459891,2015-05-17T12:30:00+00:00,True,NL1,34,ADO Den Haag,1268,PSV Eindhoven,383,2-3,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,17353,6405
+2594063,2015-08-02T16:00:00+00:00,True,NLSC,1,FC Groningen,202,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,bench,Johan Cruijff Arena,Amsterdam Zuid-Oost,12458,6405
+2588894,2015-08-11T16:30:00+00:00,True,NL1,1,ADO Den Haag,1268,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,17353,6405
+2588905,2015-08-16T10:30:00+00:00,True,NL1,2,PSV Eindhoven,383,FC Groningen,202,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,12458
+2588911,2015-08-22T17:45:00+00:00,True,NL1,3,SC Heerenveen,306,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,9102,6405
+2588926,2015-08-30T14:45:00+00:00,True,NL1,4,PSV Eindhoven,383,Feyenoord Rotterdam,234,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,20014
+2588930,2015-09-12T18:45:00+00:00,True,NL1,5,SC Cambuur Leeuwarden,133,PSV Eindhoven,383,0-6,none,none,RegularlyTerminated,,,True,start,Cambuurstadion,,3797,6405
+2618538,2015-09-15T18:45:00+00:00,True,CL,1,PSV Eindhoven,383,Manchester United,985,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,2029
+2588960,2015-10-04T12:30:00+00:00,True,NL1,8,Ajax Amsterdam,610,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,6405
+2588967,2015-10-17T18:45:00+00:00,True,NL1,9,PSV Eindhoven,383,Excelsior Rotterdam,798,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,2234
+2618589,2015-10-21T18:45:00+00:00,True,CL,3,VfL Wolfsburg,82,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,306,6405
+2588975,2015-10-24T17:45:00+00:00,True,NL1,10,FC Twente Enschede,317,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,16339,6405
+2588985,2015-10-31T19:45:00+00:00,True,NL1,11,De Graafschap Doetinchem,642,PSV Eindhoven,383,3-6,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,3864,6405
+2618597,2015-11-03T19:45:00+00:00,True,CL,4,PSV Eindhoven,383,VfL Wolfsburg,82,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,306
+2588995,2015-11-08T11:30:00+00:00,True,NL1,12,PSV Eindhoven,383,FC Utrecht,200,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,3816
+2589002,2015-11-21T19:45:00+00:00,True,NL1,13,Willem II Tilburg,403,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,7032,6405
+2618613,2015-11-25T19:45:00+00:00,True,CL,5,Manchester United,985,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,2029,6405
+2589016,2015-11-29T15:45:00+00:00,True,NL1,14,PSV Eindhoven,383,AZ Alkmaar,1090,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,1886
+2589020,2015-12-05T18:45:00+00:00,True,NL1,15,Vitesse Arnhem,499,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,1269,6405
+2618629,2015-12-08T19:45:00+00:00,True,CL,6,PSV Eindhoven,383,CSKA Moscow,2410,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,2763
+2589029,2015-12-12T18:45:00+00:00,True,NL1,16,PSV Eindhoven,383,Roda JC Kerkrade,192,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,9382
+2642407,2015-12-16T19:45:00+00:00,True,NLP,4,Heracles Almelo,1304,PSV Eindhoven,383,2-3,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,10972,6405
+2589037,2015-12-19T18:45:00+00:00,True,NL1,17,PSV Eindhoven,383,PEC Zwolle,1269,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,512
+2589050,2016-01-17T13:30:00+00:00,True,NL1,18,Feyenoord Rotterdam,234,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,20014,6405
+2589060,2016-01-24T13:30:00+00:00,True,NL1,19,PSV Eindhoven,383,FC Twente Enschede,317,4-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,16339
+2589067,2016-01-27T19:45:00+00:00,True,NL1,20,Excelsior Rotterdam,798,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""Woudestein""",Rotterdam,2234,6405
+2589074,2016-01-30T18:45:00+00:00,True,NL1,21,PSV Eindhoven,383,De Graafschap Doetinchem,642,4-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,3864
+2645811,2016-02-24T19:45:00+00:00,True,CL,7,PSV Eindhoven,383,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""2645819"", ""home"": 8, ""away"": 7, ""homeClubId"": ""13"", ""awayClubId"": ""383"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Philips Stadion,Eindhoven,6405,2868
+2589110,2016-02-27T18:45:00+00:00,True,NL1,25,PSV Eindhoven,383,ADO Den Haag,1268,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,17353
+2589119,2016-03-05T18:45:00+00:00,True,NL1,26,FC Groningen,202,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,12458,6405
+2589128,2016-03-12T18:45:00+00:00,True,NL1,27,PSV Eindhoven,383,SC Heerenveen,306,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,498
+2645819,2016-03-15T19:45:00+00:00,True,CL,8,Atlético de Madrid,13,PSV Eindhoven,383,8-7,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""2645811"", ""home"": 0, ""away"": 0, ""homeClubId"": ""383"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,6405
+2589142,2016-03-20T15:45:00+00:00,True,NL1,28,PSV Eindhoven,383,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,8371
+2589183,2016-05-01T12:30:00+00:00,True,NL1,33,PSV Eindhoven,383,SC Cambuur Leeuwarden,133,6-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,23940
+2589191,2016-05-08T12:30:00+00:00,True,NL1,34,PEC Zwolle,1269,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,MAC³PARK stadion,Zwolle,512,6405
+2697911,2016-07-31T16:00:00+00:00,True,NLSC,1,Feyenoord Rotterdam,234,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,20014,6405
+2700628,2016-08-06T17:45:00+00:00,True,NL1,1,FC Utrecht,200,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,3816,6405
+2700643,2016-08-14T14:45:00+00:00,True,NL1,2,PSV Eindhoven,383,AZ Alkmaar,1090,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,1886
+2700647,2016-08-20T17:45:00+00:00,True,NL1,3,PEC Zwolle,1269,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,MAC³PARK stadion,Zwolle,512,6405
+2700658,2016-08-28T10:30:00+00:00,True,NL1,4,PSV Eindhoven,383,FC Groningen,202,0-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,2289
+2754184,2016-09-13T18:45:00+00:00,True,CL,1,PSV Eindhoven,383,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,2868
+2700678,2016-09-18T12:30:00+00:00,True,NL1,6,PSV Eindhoven,383,Feyenoord Rotterdam,234,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,20014
+2700684,2016-09-24T18:45:00+00:00,True,NL1,7,Excelsior Rotterdam,798,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""Woudestein""",Rotterdam,11774,6405
+2754913,2016-09-28T18:45:00+00:00,True,CL,2,FC Rostov,1083,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Olimp - 2,Rostov,32335,6405
+2700691,2016-10-01T17:45:00+00:00,True,NL1,8,SC Heerenveen,306,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,7032,6405
+2754921,2016-10-19T18:45:00+00:00,True,CL,3,FC Bayern Munich,27,PSV Eindhoven,383,4-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,523,6405
+2700709,2016-10-22T17:45:00+00:00,True,NL1,10,PSV Eindhoven,383,Sparta Rotterdam,468,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,3801
+2763351,2016-10-25T18:45:00+00:00,True,NLP,4,Sparta Rotterdam,468,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,Spartastadion Het Kasteel,Rotterdam,3801,6405
+2700719,2016-10-29T17:45:00+00:00,True,NL1,11,Vitesse Arnhem,499,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,17353,6405
+2755696,2016-11-01T19:45:00+00:00,True,CL,4,PSV Eindhoven,383,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,523
+2700727,2016-11-05T18:45:00+00:00,True,NL1,12,PSV Eindhoven,383,FC Twente Enschede,317,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,16339
+2700778,2016-12-18T15:45:00+00:00,True,NL1,17,Ajax Amsterdam,610,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,1269,6405
+2700782,2017-01-14T18:45:00+00:00,True,NL1,18,PSV Eindhoven,383,Excelsior Rotterdam,798,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,11774
+2700796,2017-01-22T15:45:00+00:00,True,NL1,19,PSV Eindhoven,383,SC Heerenveen,306,4-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,7032
+2700799,2017-01-28T18:45:00+00:00,True,NL1,20,Heracles Almelo,1304,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,10972,6405
+2700808,2017-02-04T18:45:00+00:00,True,NL1,21,AZ Alkmaar,1090,PSV Eindhoven,383,2-4,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Alkmaar,1886,6405
+2700823,2017-02-12T15:45:00+00:00,True,NL1,22,PSV Eindhoven,383,FC Utrecht,200,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,3816
+2700827,2017-02-18T18:45:00+00:00,True,NL1,23,PSV Eindhoven,383,NEC Nijmegen,467,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,4853
+2700839,2017-02-26T13:30:00+00:00,True,NL1,24,Feyenoord Rotterdam,234,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,20014,6405
+2700844,2017-03-04T18:45:00+00:00,True,NL1,25,PSV Eindhoven,383,Roda JC Kerkrade,192,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,7073
+2700853,2017-03-11T18:45:00+00:00,True,NL1,26,Go Ahead Eagles,1435,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,De Adelaarshorst,Deventer,2312,6405
+2700863,2017-03-18T18:45:00+00:00,True,NL1,27,PSV Eindhoven,383,Vitesse Arnhem,499,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,17353
+2700886,2017-04-06T18:45:00+00:00,True,NL1,29,FC Twente Enschede,317,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,16339,6405
+2700895,2017-04-09T14:45:00+00:00,True,NL1,30,PSV Eindhoven,383,Willem II Tilburg,403,5-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,12458
+2700898,2017-04-15T17:45:00+00:00,True,NL1,31,ADO Den Haag,1268,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,2234,6405
+2700913,2017-04-23T14:45:00+00:00,True,NL1,32,PSV Eindhoven,383,Ajax Amsterdam,610,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,1269
+2700916,2017-05-07T12:30:00+00:00,True,NL1,33,FC Groningen,202,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,2289,6405
+2700930,2017-05-14T12:30:00+00:00,True,NL1,34,PSV Eindhoven,383,PEC Zwolle,1269,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,6405,512
+2899566,2017-08-20T18:15:00+00:00,True,ES1,1,FC Barcelona,131,Real Betis Balompié,150,2-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,1559,12440
+2899938,2017-08-25T20:00:00+00:00,True,ES1,2,Real Betis Balompié,150,Celta de Vigo,940,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,822
+2899577,2017-09-10T18:45:00+00:00,True,ES1,3,Villarreal CF,1050,Real Betis Balompié,150,3-1,none,none,RegularlyTerminated,,,True,bench,La Cerámica,Villarreal,2562,12440
+2899587,2017-09-16T16:30:00+00:00,True,ES1,4,Real Betis Balompié,150,Deportivo A Coruña,897,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,6722
+2899591,2017-09-20T20:00:00+00:00,True,ES1,5,Real Madrid,418,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,bench,Santiago Bernabéu,Madrid,21284,12440
+2899603,2017-09-25T19:00:00+00:00,True,ES1,6,Real Betis Balompié,150,Levante UD,3368,4-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,5177
+2899615,2017-10-01T10:00:00+00:00,True,ES1,7,Real Sociedad,681,Real Betis Balompié,150,4-4,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,818,12440
+2899626,2017-10-15T18:45:00+00:00,True,ES1,8,Real Betis Balompié,150,Valencia CF,1049,3-6,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,5095
+2899632,2017-10-21T14:15:00+00:00,True,ES1,9,Real Betis Balompié,150,Deportivo Alavés,1108,2-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,529
+2899641,2017-10-30T20:00:00+00:00,True,ES1,10,RCD Espanyol Barcelona,714,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,1553,12440
+2899645,2017-11-03T20:00:00+00:00,True,ES1,11,Real Betis Balompié,150,Getafe CF,3709,2-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,6440
+2899662,2017-11-20T20:00:00+00:00,True,ES1,12,SD Eibar,1533,Real Betis Balompié,150,5-0,none,none,RegularlyTerminated,,,True,bench,Ipurua,Eibar,2662,12440
+2899675,2017-11-25T17:30:00+00:00,True,ES1,13,Real Betis Balompié,150,Girona FC,12321,2-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,6386
+2929837,2017-11-30T20:30:00+00:00,True,CDR,5,Real Betis Balompié,150,Cádiz CF,2687,3-5,none,none,RegularlyTerminated,"{""gameId"": ""2929822"", ""home"": 1, ""away"": 2, ""homeClubId"": ""2687"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Benito Villamarín,Sevilla,12440,15103
+2899679,2017-12-03T19:45:00+00:00,True,ES1,14,UD Las Palmas,472,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Estadio de Gran Canaria,Las Palmas de Gran Canari,57762,12440
+2899686,2017-12-10T15:15:00+00:00,True,ES1,15,Real Betis Balompié,150,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,2868
+2899721,2018-01-06T19:45:00+00:00,True,ES1,18,Sevilla FC,368,Real Betis Balompié,150,3-5,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,11795,12440
+2899739,2018-01-15T20:00:00+00:00,True,ES1,19,Real Betis Balompié,150,CD Leganés,1244,3-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,7921
+2899738,2018-01-21T19:45:00+00:00,True,ES1,20,Real Betis Balompié,150,FC Barcelona,131,0-5,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,1559
+2899750,2018-01-29T20:00:00+00:00,True,ES1,21,Celta de Vigo,940,Real Betis Balompié,150,3-2,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,822,12440
+2899761,2018-02-03T15:15:00+00:00,True,ES1,22,Real Betis Balompié,150,Villarreal CF,1050,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,42706
+2899778,2018-02-12T20:00:00+00:00,True,ES1,23,Deportivo A Coruña,897,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,32998,12440
+2899768,2018-02-18T19:45:00+00:00,True,ES1,24,Real Betis Balompié,150,Real Madrid,418,3-5,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,21284
+2899821,2018-03-17T19:45:00+00:00,True,ES1,29,Real Betis Balompié,150,RCD Espanyol Barcelona,714,3-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,1553
+2899847,2018-04-02T19:00:00+00:00,True,ES1,30,Getafe CF,3709,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,12440
+2899849,2018-04-07T16:30:00+00:00,True,ES1,31,Real Betis Balompié,150,SD Eibar,1533,2-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,2662
+2899856,2018-04-13T19:00:00+00:00,True,ES1,32,Girona FC,12321,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Montilivi,Girona,6386,12440
+2899848,2018-04-19T19:30:00+00:00,True,ES1,33,Real Betis Balompié,150,UD Las Palmas,472,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,5174
+2899886,2018-04-30T19:00:00+00:00,True,ES1,35,Real Betis Balompié,150,Málaga CF,1084,2-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,12440,1555
+2899918,2018-05-12T16:30:00+00:00,True,ES1,37,Real Betis Balompié,150,Sevilla FC,368,2-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,1550
+3079304,2018-08-17T20:15:00+00:00,True,ES1,1,Real Betis Balompié,150,Levante UD,3368,0-3,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,8115
+3079313,2018-08-25T16:15:00+00:00,True,ES1,2,Deportivo Alavés,1108,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,6809,12440
+3079325,2018-09-02T18:45:00+00:00,True,ES1,3,Real Betis Balompié,150,Sevilla FC,368,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,6386
+3079377,2018-09-15T16:30:00+00:00,True,ES1,4,Valencia CF,1049,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,5095,12440
+3098670,2018-09-20T19:00:00+00:00,True,EL,1,Olympiacos Piraeus,683,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,Stadio Georgios Karaiskakis,Piraeus,16027,12440
+3079386,2018-09-23T18:00:00+00:00,True,ES1,5,Real Betis Balompié,150,Athletic Bilbao,621,2-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,22079
+3079394,2018-09-27T20:00:00+00:00,True,ES1,6,Girona FC,12321,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Montilivi,Girona,818,12440
+3098695,2018-10-04T16:55:00+00:00,True,EL,2,Real Betis Balompié,150,F91 Dudelange,853,3-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,14861
+3079412,2018-10-07T14:15:00+00:00,True,ES1,8,Atlético de Madrid,13,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,12440
+3118587,2018-11-01T19:45:00+00:00,True,CDR,4,Racing Santander,630,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""3118603"", ""home"": 4, ""away"": 0, ""homeClubId"": ""150"", ""awayClubId"": ""630"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,El Sardinero,Santander,47512,12440
+3079441,2018-11-04T19:45:00+00:00,True,ES1,11,Real Betis Balompié,150,Celta de Vigo,940,3-3,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,4882
+3098743,2018-11-08T20:00:00+00:00,True,EL,4,Real Betis Balompié,150,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,12440,27803
+3079452,2018-11-11T15:15:00+00:00,True,ES1,12,FC Barcelona,131,Real Betis Balompié,150,3-4,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,1559,12440
+3079468,2018-11-25T19:45:00+00:00,True,ES1,13,Villarreal CF,1050,Real Betis Balompié,150,2-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,42706,12440
+3079473,2018-12-02T11:00:00+00:00,True,ES1,14,Real Betis Balompié,150,Real Sociedad,681,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,7921
+3079522,2019-01-05T19:45:00+00:00,True,ES1,18,SD Huesca,5358,Real Betis Balompié,150,2-1,none,none,RegularlyTerminated,,,True,bench,El Alcoraz,Huesca,28876,12440
+3142950,2019-01-10T19:30:00+00:00,True,CDR,6,Real Betis Balompié,150,Real Sociedad,681,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""3142973"", ""home"": 2, ""away"": 2, ""homeClubId"": ""681"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Benito Villamarín,Sevilla,12440,33333
+3079528,2019-01-13T19:45:00+00:00,True,ES1,19,Real Betis Balompié,150,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,30782
+3080763,2019-01-20T11:00:00+00:00,True,ES1,20,Real Betis Balompié,150,Girona FC,12321,3-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,818
+3148382,2019-01-24T18:30:00+00:00,True,CDR,8,RCD Espanyol Barcelona,714,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""3148384"", ""home"": 3, ""away"": 1, ""homeClubId"": ""150"", ""awayClubId"": ""714"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,RCDE Stadium,Cornellà de Llobregat,24307,12440
+3080773,2019-01-27T17:30:00+00:00,True,ES1,21,Athletic Bilbao,621,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,bench,San Mamés,Bilbao,10781,12440
+3148384,2019-01-30T18:30:00+00:00,True,CDR,9,Real Betis Balompié,150,RCD Espanyol Barcelona,714,3-1,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""3148382"", ""home"": 1, ""away"": 1, ""homeClubId"": ""714"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Benito Villamarín,Sevilla,12440,24307
+3080788,2019-02-03T15:15:00+00:00,True,ES1,22,Real Betis Balompié,150,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,2868
+3153157,2019-02-07T20:00:00+00:00,True,CDR,10,Real Betis Balompié,150,Valencia CF,1049,2-2,none,none,RegularlyTerminated,,"{""gameId"": ""3153159"", ""home"": 1, ""away"": 0, ""homeClubId"": ""1049"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Benito Villamarín,Sevilla,12440,5095
+3080798,2019-02-10T11:00:00+00:00,True,ES1,23,CD Leganés,1244,Real Betis Balompié,150,3-0,none,none,RegularlyTerminated,,,True,bench,Ontime Butarque,Leganés,7827,12440
+3135844,2019-02-14T17:55:00+00:00,True,EL,7,Stade Rennais FC,273,Real Betis Balompié,150,3-3,none,none,RegularlyTerminated,,"{""gameId"": ""3135870"", ""home"": 1, ""away"": 3, ""homeClubId"": ""150"", ""awayClubId"": ""273"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Roazhon Park,Rennes,61003,12440
+3080805,2019-02-17T19:45:00+00:00,True,ES1,24,Real Betis Balompié,150,Deportivo Alavés,1108,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,6809
+3135870,2019-02-21T20:00:00+00:00,True,EL,8,Real Betis Balompié,150,Stade Rennais FC,273,1-3,none,none,RegularlyTerminated,"{""gameId"": ""3135844"", ""home"": 3, ""away"": 3, ""homeClubId"": ""273"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Benito Villamarín,Sevilla,12440,61003
+3080821,2019-02-24T17:30:00+00:00,True,ES1,25,Real Valladolid CF,366,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,bench,José Zorrilla,Valladolid,33241,12440
+3153159,2019-02-28T20:00:00+00:00,True,CDR,11,Valencia CF,1049,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,"{""gameId"": ""3153157"", ""home"": 2, ""away"": 2, ""homeClubId"": ""150"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Mestalla,Valencia,5095,12440
+3080822,2019-03-03T15:15:00+00:00,True,ES1,26,Real Betis Balompié,150,Getafe CF,3709,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,6440
+3080839,2019-03-10T11:00:00+00:00,True,ES1,27,Celta de Vigo,940,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,2562,12440
+3080846,2019-03-17T19:45:00+00:00,True,ES1,28,Real Betis Balompié,150,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,1559
+3080869,2019-04-04T19:30:00+00:00,True,ES1,30,Real Sociedad,681,Real Betis Balompié,150,2-1,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,33333,12440
+3080873,2019-04-07T18:45:00+00:00,True,ES1,31,Real Betis Balompié,150,Villarreal CF,1050,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,42706
+3080888,2019-04-13T18:45:00+00:00,True,ES1,32,Sevilla FC,368,Real Betis Balompié,150,3-2,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,1550,12440
+3080894,2019-04-21T18:45:00+00:00,True,ES1,33,Real Betis Balompié,150,Valencia CF,1049,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,5095
+3081086,2019-04-24T19:30:00+00:00,True,ES1,34,Levante UD,3368,Real Betis Balompié,150,4-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,8115,12440
+3081093,2019-04-29T19:00:00+00:00,True,ES1,35,Real Betis Balompié,150,RCD Espanyol Barcelona,714,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,24307
+3081109,2019-05-05T12:00:00+00:00,True,ES1,36,SD Eibar,1533,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,2662,12440
+3081114,2019-05-12T16:30:00+00:00,True,ES1,37,Real Betis Balompié,150,SD Huesca,5358,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,12440,28876
+3081129,2019-05-19T10:00:00+00:00,True,ES1,38,Real Madrid,418,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,21284,12440
+3208640,2019-08-25T19:00:00+00:00,True,ES1,2,FC Barcelona,131,Real Betis Balompié,150,5-2,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,1559,24307
+3208651,2019-08-31T19:00:00+00:00,True,ES1,3,Real Betis Balompié,150,CD Leganés,1244,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,7827
+3208675,2019-09-20T19:00:00+00:00,True,ES1,5,CA Osasuna,331,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,29192,24307
+3208680,2019-09-24T18:00:00+00:00,True,ES1,6,Real Betis Balompié,150,Levante UD,3368,3-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,8115
+3208704,2019-10-04T19:00:00+00:00,True,ES1,8,Real Betis Balompié,150,SD Eibar,1533,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,2662
+3208721,2019-10-20T12:00:00+00:00,True,ES1,9,Real Sociedad,681,Real Betis Balompié,150,3-1,none,none,RegularlyTerminated,,,True,bench,Anoeta,San Sebastián,33333,24307
+3208726,2019-10-27T13:00:00+00:00,True,ES1,10,Granada CF,16795,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,25435,24307
+3208745,2019-10-30T20:00:00+00:00,True,ES1,11,Real Betis Balompié,150,Celta de Vigo,940,2-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,24307,2562
+3208758,2019-11-02T20:00:00+00:00,True,ES1,12,Real Madrid,418,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,21284,24307
+3208766,2019-11-10T20:00:00+00:00,True,ES1,13,Real Betis Balompié,150,Sevilla FC,368,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,6615
+3208772,2019-11-23T15:00:00+00:00,True,ES1,14,Real Betis Balompié,150,Valencia CF,1049,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,34279
+3208788,2019-11-30T17:30:00+00:00,True,ES1,15,RCD Mallorca,237,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,start,Mallorca Son Moix,Palma de Mallorca,19601,24307
+3208793,2019-12-08T13:00:00+00:00,True,ES1,16,Real Betis Balompié,150,Athletic Bilbao,621,3-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,10781
+3208813,2019-12-22T15:00:00+00:00,True,ES1,18,Real Betis Balompié,150,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,2868
+3208822,2020-01-05T15:00:00+00:00,True,ES1,19,Deportivo Alavés,1108,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,7921,24307
+3294621,2020-01-11T15:00:00+00:00,True,CDR,3,Club Portugalete,18691,Real Betis Balompié,150,0-3,none,none,RegularlyTerminated,,,True,bench,La Florida,Portugalete,41024,24307
+3208834,2020-01-19T13:00:00+00:00,True,ES1,20,Real Betis Balompié,150,Real Sociedad,681,3-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,33333
+3307687,2020-01-23T20:00:00+00:00,True,CDR,4,Rayo Vallecano,367,Real Betis Balompié,150,6-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,24307
+3208846,2020-01-26T15:00:00+00:00,True,ES1,21,Getafe CF,3709,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,24307
+3209971,2020-02-21T20:00:00+00:00,True,ES1,25,Real Betis Balompié,150,RCD Mallorca,237,3-3,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,19601
+3209987,2020-02-29T15:00:00+00:00,True,ES1,26,Valencia CF,1049,Real Betis Balompié,150,2-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,34279,24307
+3210000,2020-03-08T20:00:00+00:00,True,ES1,27,Real Betis Balompié,150,Real Madrid,418,2-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,21284
+3210037,2020-06-15T20:00:00+00:00,True,ES1,29,Real Betis Balompié,150,Granada CF,16795,2-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,24307,25435
+3210054,2020-06-20T15:00:00+00:00,True,ES1,30,Athletic Bilbao,621,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,10781,24307
+3210075,2020-06-25T20:00:00+00:00,True,ES1,31,Real Betis Balompié,150,RCD Espanyol Barcelona,714,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,81196,6809
+3210089,2020-06-28T12:00:00+00:00,True,ES1,32,Levante UD,3368,Real Betis Balompié,150,4-2,none,none,RegularlyTerminated,,,True,bench,Ciudad Deportiva de Buñol,Buñol,8115,81196
+3210095,2020-07-01T20:00:00+00:00,True,ES1,33,Real Betis Balompié,150,Villarreal CF,1050,0-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,81196,42706
+3210105,2020-07-04T15:00:00+00:00,True,ES1,34,Celta de Vigo,940,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,16362,81196
+3210115,2020-07-08T18:30:00+00:00,True,ES1,35,Real Betis Balompié,150,CA Osasuna,331,3-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,81196,29192
+3210124,2020-07-11T20:00:00+00:00,True,ES1,36,Atlético de Madrid,13,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,81196
+3441595,2020-10-03T19:00:00+00:00,True,ES1,5,Valencia CF,1049,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,10254,1558
+3451001,2020-11-23T20:00:00+00:00,True,ES1,10,Athletic Bilbao,621,Real Betis Balompié,150,4-0,none,none,RegularlyTerminated,,,True,bench,San Mamés,Bilbao,10781,1558
+3451015,2020-11-30T20:00:00+00:00,True,ES1,11,Real Betis Balompié,150,SD Eibar,1533,0-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,2662
+3451027,2020-12-06T15:15:00+00:00,True,ES1,12,CA Osasuna,331,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,29192,1558
+3451035,2020-12-13T15:15:00+00:00,True,ES1,13,Real Betis Balompié,150,Villarreal CF,1050,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,5075
+3487498,2020-12-17T18:30:00+00:00,True,CDR,2,UCAM Murcia CF,34148,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,start,BeSoccer La Condomina,Murcia,5503,1558
+3451054,2020-12-23T21:00:00+00:00,True,ES1,15,Real Betis Balompié,150,Cádiz CF,2687,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,15103
+3451067,2020-12-29T20:30:00+00:00,True,ES1,16,Levante UD,3368,Real Betis Balompié,150,4-3,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,8115,1558
+3503939,2021-01-17T15:00:00+00:00,True,CDR,4,Sporting Gijón,2448,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,bench,El Molinón - Enrique Castro 'Quini',Gijón,47220,1558
+3451095,2021-01-20T20:00:00+00:00,True,ES1,19,Real Betis Balompié,150,Celta de Vigo,940,2-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,38808
+3451108,2021-01-23T17:30:00+00:00,True,ES1,20,Real Sociedad,681,Real Betis Balompié,150,2-2,none,none,RegularlyTerminated,,,True,start,Anoeta,San Sebastián,33333,1558
+3451115,2021-02-01T20:00:00+00:00,True,ES1,21,Real Betis Balompié,150,CA Osasuna,331,1-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,29192
+3512437,2021-02-04T20:00:00+00:00,True,CDR,6,Real Betis Balompié,150,Athletic Bilbao,621,2-5,n.E.,after_shootout,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,5095
+3451135,2021-02-07T20:00:00+00:00,True,ES1,22,Real Betis Balompié,150,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,439
+3451155,2021-02-14T20:00:00+00:00,True,ES1,23,Villarreal CF,1050,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,5075,1558
+3451162,2021-02-19T20:00:00+00:00,True,ES1,24,Real Betis Balompié,150,Getafe CF,3709,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,6440
+3451176,2021-02-28T15:15:00+00:00,True,ES1,25,Cádiz CF,2687,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,JP Financial,Cádiz,15103,1558
+3451198,2021-03-08T20:00:00+00:00,True,ES1,26,Real Betis Balompié,150,Deportivo Alavés,1108,3-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,6809
+3451213,2021-03-14T20:00:00+00:00,True,ES1,27,Sevilla FC,368,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,6615,1558
+3451378,2021-03-19T20:00:00+00:00,True,ES1,28,Real Betis Balompié,150,Levante UD,3368,2-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,8115
+3451411,2021-04-21T18:00:00+00:00,True,ES1,31,Real Betis Balompié,150,Athletic Bilbao,621,0-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,5095
+3451418,2021-04-24T19:00:00+00:00,True,ES1,32,Real Madrid,418,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Alfredo Di Stéfano,Madrid,21284,1558
+3451439,2021-05-02T12:00:00+00:00,True,ES1,34,Real Valladolid CF,366,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,33241,1558
+3451448,2021-05-10T19:00:00+00:00,True,ES1,35,Real Betis Balompié,150,Granada CF,16795,2-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,25435
+3451455,2021-05-13T18:00:00+00:00,True,ES1,36,SD Eibar,1533,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,Ipurua,Eibar,2662,1558
+3451469,2021-05-16T16:30:00+00:00,True,ES1,37,Real Betis Balompié,150,SD Huesca,5358,1-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,19446
+3451473,2021-05-22T16:00:00+00:00,True,ES1,38,Celta de Vigo,940,Real Betis Balompié,150,2-3,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,38808,1558
+3605041,2021-08-14T17:30:00+00:00,True,ES1,1,RCD Mallorca,237,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,bench,Mallorca Son Moix,Palma de Mallorca,6444,1558
+3605051,2021-08-20T19:00:00+00:00,True,ES1,2,Real Betis Balompié,150,Cádiz CF,2687,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,15103
+3605060,2021-08-28T20:00:00+00:00,True,ES1,3,Real Betis Balompié,150,Real Madrid,418,0-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,523
+3651577,2021-09-16T16:45:00+00:00,True,EL,1,Real Betis Balompié,150,Celtic FC,371,4-3,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,11929
+3605207,2021-09-19T16:30:00+00:00,True,ES1,5,Real Betis Balompié,150,RCD Espanyol Barcelona,714,2-2,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,19601
+3605220,2021-09-23T17:30:00+00:00,True,ES1,6,CA Osasuna,331,Real Betis Balompié,150,1-3,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,29192,1558
+3605278,2021-09-26T19:00:00+00:00,True,ES1,7,Real Betis Balompié,150,Getafe CF,3709,2-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,9897
+3651694,2021-09-30T19:00:00+00:00,True,EL,2,Ferencvárosi TC,279,Real Betis Balompié,150,1-3,none,none,RegularlyTerminated,,,True,start,Groupama Aréna,Budapest,1648,1558
+3605304,2021-10-18T17:00:00+00:00,True,ES1,9,Deportivo Alavés,1108,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Mendizorroza,Vitoria-Gasteiz,42706,1558
+3605325,2021-10-24T16:30:00+00:00,True,ES1,10,Real Betis Balompié,150,Rayo Vallecano,367,3-2,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,60677
+3607522,2021-10-27T18:00:00+00:00,True,ES1,11,Real Betis Balompié,150,Valencia CF,1049,4-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,6440
+3607531,2021-10-31T15:15:00+00:00,True,ES1,12,Atlético de Madrid,13,Real Betis Balompié,150,3-0,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,2868,1558
+3607543,2021-11-07T20:00:00+00:00,True,ES1,13,Real Betis Balompié,150,Sevilla FC,368,0-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,6615
+3607560,2021-11-21T17:30:00+00:00,True,ES1,14,Elche CF,1531,Real Betis Balompié,150,0-3,none,none,RegularlyTerminated,,,True,bench,Manuel Martínez Valero,Elche,2562,1558
+3683208,2021-11-25T17:45:00+00:00,True,EL,5,Real Betis Balompié,150,Ferencvárosi TC,279,2-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,1648
+3607563,2021-11-28T13:00:00+00:00,True,ES1,15,Real Betis Balompié,150,Levante UD,3368,3-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,16348
+3607572,2021-12-04T15:15:00+00:00,True,ES1,16,FC Barcelona,131,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,59876,1558
+3607591,2021-12-12T17:30:00+00:00,True,ES1,17,Real Betis Balompié,150,Real Sociedad,681,4-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,33333
+3607611,2022-01-02T17:30:00+00:00,True,ES1,19,Real Betis Balompié,150,Celta de Vigo,940,0-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,38808
+3716582,2022-01-05T19:00:00+00:00,True,CDR,4,Real Valladolid CF,366,Real Betis Balompié,150,0-3,none,none,RegularlyTerminated,,,True,bench,José Zorrilla,Valladolid,19446,1558
+3607627,2022-01-09T13:00:00+00:00,True,ES1,20,Rayo Vallecano,367,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,bench,Estadio de Vallecas,Madrid,60677,1558
+3610273,2022-01-18T19:00:00+00:00,True,ES1,21,Real Betis Balompié,150,Deportivo Alavés,1108,4-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,2662
+3610293,2022-01-21T20:00:00+00:00,True,ES1,22,RCD Espanyol Barcelona,714,Real Betis Balompié,150,1-4,none,none,RegularlyTerminated,,,True,bench,RCDE Stadium,Cornellà de Llobregat,19601,1558
+3610322,2022-02-06T17:30:00+00:00,True,ES1,23,Real Betis Balompié,150,Villarreal CF,1050,0-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,5075
+3610345,2022-02-13T15:15:00+00:00,True,ES1,24,Levante UD,3368,Real Betis Balompié,150,2-4,none,none,RegularlyTerminated,,,True,bench,Ciutat de València,València,87289,1558
+3714016,2022-02-17T17:45:00+00:00,True,EL,7,Zenit St. Petersburg,964,Real Betis Balompié,150,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""3714024"", ""home"": 0, ""away"": 0, ""homeClubId"": ""150"", ""awayClubId"": ""964"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Gazprom Arena,St. Petersburg,34354,1558
+3714024,2022-02-24T20:00:00+00:00,True,EL,8,Real Betis Balompié,150,Zenit St. Petersburg,964,0-0,none,none,RegularlyTerminated,"{""gameId"": ""3714016"", ""home"": 2, ""away"": 3, ""homeClubId"": ""964"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Benito Villamarín,Sevilla,1558,34354
+3748332,2022-03-03T20:00:00+00:00,True,CDR,8,Real Betis Balompié,150,Rayo Vallecano,367,1-1,none,none,RegularlyTerminated,"{""gameId"": ""3748330"", ""home"": 1, ""away"": 2, ""homeClubId"": ""367"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Benito Villamarín,Sevilla,1558,60677
+3610402,2022-03-06T20:00:00+00:00,True,ES1,27,Real Betis Balompié,150,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,2868
+3610571,2022-04-03T14:15:00+00:00,True,ES1,30,Real Betis Balompié,150,CA Osasuna,331,4-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,29192
+3611440,2022-04-09T12:00:00+00:00,True,ES1,31,Cádiz CF,2687,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,start,JP Financial,Cádiz,33241,1558
+3611460,2022-04-19T19:00:00+00:00,True,ES1,33,Real Betis Balompié,150,Elche CF,1531,0-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,28876
+3801696,2022-04-23T20:00:00+00:00,True,CDR,9,Real Betis Balompié,150,Valencia CF,1049,6-5,n.E.,after_shootout,RegularlyTerminated,,,True,bench,La Cartuja,Sevilla,1558,6440
+3611481,2022-05-07T19:00:00+00:00,True,ES1,35,Real Betis Balompié,150,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,59876
+3611501,2022-05-15T17:30:00+00:00,True,ES1,37,Real Betis Balompié,150,Granada CF,16795,2-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,7616
+3611513,2022-05-20T19:00:00+00:00,True,ES1,38,Real Madrid,418,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,523,1558
+3885843,2022-08-26T20:00:00+00:00,True,ES1,3,Real Betis Balompié,150,CA Osasuna,331,1-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,29192
+3885855,2022-09-03T14:15:00+00:00,True,ES1,4,Real Madrid,418,Real Betis Balompié,150,2-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,523,1558
+3912569,2022-09-08T16:45:00+00:00,True,EL,1,HJK Helsinki,1008,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,bench,Bolt Arena,Helsinki,38112,1558
+3886302,2022-09-11T19:00:00+00:00,True,ES1,5,Real Betis Balompié,150,Villarreal CF,1050,1-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,5075
+3912566,2022-09-15T19:00:00+00:00,True,EL,2,Real Betis Balompié,150,Ludogorets Razgrad,31614,3-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,20668
+3912560,2022-10-06T19:00:00+00:00,True,EL,3,AS Roma,12,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,781,1558
+3912565,2022-10-13T16:45:00+00:00,True,EL,4,Real Betis Balompié,150,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,781
+3886328,2022-10-16T19:00:00+00:00,True,ES1,9,Real Betis Balompié,150,UD Almería,3302,3-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,24307
+3886335,2022-10-19T17:00:00+00:00,True,ES1,10,Cádiz CF,2687,Real Betis Balompié,150,0-0,none,none,RegularlyTerminated,,,True,bench,JP Financial,Cádiz,33241,1558
+3886364,2022-10-23T14:15:00+00:00,True,ES1,11,Real Betis Balompié,150,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,2868
+3886390,2022-10-30T20:00:00+00:00,True,ES1,12,Real Sociedad,681,Real Betis Balompié,150,0-2,none,none,RegularlyTerminated,,,True,start,Anoeta,San Sebastián,33333,1558
+3912567,2022-11-03T20:00:00+00:00,True,EL,6,Real Betis Balompié,150,HJK Helsinki,1008,3-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,38112
+3886409,2022-11-06T20:00:00+00:00,True,ES1,13,Real Betis Balompié,150,Sevilla FC,368,1-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,10819
+3886468,2022-12-29T18:15:00+00:00,True,ES1,15,Real Betis Balompié,150,Athletic Bilbao,621,0-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,1559
+3886485,2023-01-08T15:15:00+00:00,True,ES1,16,Rayo Vallecano,367,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,60677,1558
+3998377,2023-01-12T19:00:00+00:00,True,SUC,1,Real Betis Balompié,150,FC Barcelona,131,4-6,n.E.,after_shootout,RegularlyTerminated,,,True,bench,King Fahd International Stadium,,1558,59876
+3886505,2023-01-21T15:15:00+00:00,True,ES1,18,RCD Espanyol Barcelona,714,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,25435,1558
+3886496,2023-02-01T20:00:00+00:00,True,ES1,17,Real Betis Balompié,150,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,59876
+3886523,2023-02-04T20:00:00+00:00,True,ES1,20,Real Betis Balompié,150,Celta de Vigo,940,3-4,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,1588
+3886533,2023-02-11T15:15:00+00:00,True,ES1,21,UD Almería,3302,Real Betis Balompié,150,2-3,none,none,RegularlyTerminated,,,True,start,UD Almería Stadium,Almería,24307,1558
+3886565,2023-02-24T20:00:00+00:00,True,ES1,23,Elche CF,1531,Real Betis Balompié,150,2-3,none,none,RegularlyTerminated,,,True,start,Manuel Martínez Valero,Elche,6386,1558
+3886571,2023-03-05T20:00:00+00:00,True,ES1,24,Real Betis Balompié,150,Real Madrid,418,0-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,523
+4031388,2023-03-09T20:00:00+00:00,True,EL,9,Manchester United,985,Real Betis Balompié,150,4-1,none,none,RegularlyTerminated,,"{""gameId"": ""4031396"", ""home"": 0, ""away"": 1, ""homeClubId"": ""150"", ""awayClubId"": ""985"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Old Trafford,Manchester,3816,1558
+3886586,2023-03-12T17:30:00+00:00,True,ES1,25,Villarreal CF,1050,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,12440,1558
+4031396,2023-03-16T17:45:00+00:00,True,EL,10,Real Betis Balompié,150,Manchester United,985,0-1,none,none,RegularlyTerminated,"{""gameId"": ""4031388"", ""home"": 4, ""away"": 1, ""homeClubId"": ""985"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Benito Villamarín,Sevilla,1558,3816
+3886592,2023-03-19T13:00:00+00:00,True,ES1,26,Real Betis Balompié,150,RCD Mallorca,237,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,1548
+3886621,2023-04-15T16:30:00+00:00,True,ES1,29,Real Betis Balompié,150,RCD Espanyol Barcelona,714,3-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,72702
+3886634,2023-04-22T12:00:00+00:00,True,ES1,30,CA Osasuna,331,Real Betis Balompié,150,3-2,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,29192,1558
+3886642,2023-04-25T20:00:00+00:00,True,ES1,31,Real Betis Balompié,150,Real Sociedad,681,0-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,33333
+3886660,2023-05-04T20:00:00+00:00,True,ES1,33,Athletic Bilbao,621,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,1558
+3886670,2023-05-15T19:00:00+00:00,True,ES1,34,Real Betis Balompié,150,Rayo Vallecano,367,3-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,60677
+3886690,2023-05-24T20:00:00+00:00,True,ES1,36,Real Betis Balompié,150,Getafe CF,3709,0-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,6440
+3886707,2023-05-28T12:00:00+00:00,False,ES1,37,Girona FC,12321,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,bench,Montilivi,Girona,33636,1558
+3844549,2023-06-04T19:00:00+00:00,True,ES1,38,Real Betis Balompié,150,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,19552
+4112812,2023-08-13T17:30:00+00:00,True,ES1,1,Villarreal CF,1050,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,bench,La Cerámica,Villarreal,12440,1558
+4113155,2023-08-20T19:30:00+00:00,True,ES1,2,Real Betis Balompié,150,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,2868
+4113080,2023-08-27T19:30:00+00:00,True,ES1,3,Athletic Bilbao,621,Real Betis Balompié,150,4-2,none,none,RegularlyTerminated,,,True,bench,San Mamés,Bilbao,1559,1558
+4113047,2023-09-02T19:00:00+00:00,True,ES1,4,Real Betis Balompié,150,Rayo Vallecano,367,1-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,28876
+4113126,2023-09-24T16:30:00+00:00,True,ES1,6,Real Betis Balompié,150,Cádiz CF,2687,1-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,33241
+4113070,2023-09-28T17:00:00+00:00,True,ES1,7,Granada CF,16795,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,8115,1558
+4172089,2023-10-05T16:45:00+00:00,True,EL,2,Real Betis Balompié,150,AC Sparta Praha,197,2-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,19874
+4113059,2023-10-08T16:30:00+00:00,True,ES1,9,Deportivo Alavés,1108,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,bench,Mendizorroza,Vitoria-Gasteiz,6444,1558
+4113129,2023-10-21T14:15:00+00:00,True,ES1,10,Getafe CF,3709,Real Betis Balompié,150,1-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6440,1558
+4172095,2023-10-26T16:45:00+00:00,True,EL,3,Aris Limassol,10586,Real Betis Balompié,150,0-1,none,none,RegularlyTerminated,,,True,bench,Limassol Arena,Limassol,61441,1558
+4203994,2023-11-01T19:30:00+00:00,True,CDR,2,CD Hernán Cortés,92096,Real Betis Balompié,150,1-12,none,none,RegularlyTerminated,,,True,start,Francisco de la Hera,Almendralejo,130100,1558
+4172090,2023-11-09T20:00:00+00:00,True,EL,4,Real Betis Balompié,150,Aris Limassol,10586,4-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,61441
+4113076,2023-11-26T20:00:00+00:00,True,ES1,14,Real Betis Balompié,150,UD Las Palmas,472,1-0,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,23730
+4172092,2023-11-30T17:45:00+00:00,True,EL,5,AC Sparta Praha,197,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,epet Arena,Praha,19874,1558
+4227811,2023-12-06T18:00:00+00:00,True,CDR,3,CF Villanovense,7052,Real Betis Balompié,150,1-2,none,none,RegularlyTerminated,,,True,start,Municipal Villanovense,Villanueva de la Serena,111091,1558
+4112876,2023-12-09T15:15:00+00:00,True,ES1,16,Real Betis Balompié,150,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,True,bench,Benito Villamarín,Sevilla,1558,523
+4172088,2023-12-14T20:00:00+00:00,True,EL,6,Real Betis Balompié,150,Rangers FC,124,2-3,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,26691
+4112867,2023-12-21T18:00:00+00:00,True,ES1,18,Real Betis Balompié,150,Girona FC,12321,1-1,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,33636
+4112819,2024-01-13T20:00:00+00:00,True,ES1,20,Real Betis Balompié,150,Granada CF,16795,1-0,none,none,RegularlyTerminated,,,True,start,Benito Villamarín,Sevilla,1558,47797
+4246854,2024-01-27T23:00:00+00:00,True,MEX1,3,Club León FC,4941,Santos Laguna,1403,3-2,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,93501,15809
+4249408,2024-01-31T01:00:00+00:00,True,MEX1,4,Mazatlán FC,82696,Club León FC,4941,2-2,none,none,RegularlyTerminated,,,True,bench,El Encanto,Mazatlán,48610,93501
+4249415,2024-02-03T23:00:00+00:00,True,MEX1,5,Deportivo Toluca,1804,Club León FC,4941,4-1,none,none,RegularlyTerminated,,,True,bench,Estadio Nemesio Díez Riega,Toluca de Lerdo,63611,93501
+4246850,2024-02-08T03:00:00+00:00,True,MEX1,2,CF Pachuca,4035,Club León FC,4941,3-2,none,none,RegularlyTerminated,,,True,start,Estadio Hidalgo,Pachuca de Soto,11452,93501
+4249427,2024-02-11T01:00:00+00:00,True,MEX1,6,Club León FC,4941,CF América,3631,0-1,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,93501,48597
+4249496,2024-04-06T23:00:00+00:00,True,MEX1,14,Club León FC,4941,Querétaro FC,4961,0-2,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,93501,79821
+4249510,2024-04-15T00:00:00+00:00,True,MEX1,15,UNAM Pumas,7633,Club León FC,4941,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Olímpico Universitario,Mexico City,27357,93501
+4249519,2024-04-20T23:00:00+00:00,True,MEX1,16,Club León FC,4941,CF Monterrey,2407,2-0,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,93501,53794
+4249527,2024-04-27T23:06:00+00:00,True,MEX1,17,FC Juárez,49283,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Olímpico Benito Juárez,"Ciudad Juárez, Chihuahua",58565,93501
+4365224,2024-07-22T01:05:00+00:00,True,MEXA,4,Club León FC,4941,Club Necaxa,1146,1-1,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,93501,15334
+4390809,2024-07-29T02:30:00+00:00,True,USMX,1,Club León FC,4941,Portland Timbers,4291,1-2,none,none,RegularlyTerminated,,,True,bench,Providence Park,Portland,93501,29695
+4391289,2024-08-06T01:00:00+00:00,True,USMX,3,Club León FC,4941,Colorado Rapids,1247,4-5,n.E.,after_shootout,RegularlyTerminated,,,True,bench,DICK'S Sporting Goods Park,"Commerce City, Colorado",93501,6201
+4370804,2024-08-25T01:00:00+00:00,True,MEXA,5,Club León FC,4941,Santos Laguna,1403,1-1,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,93501,12323
+4370811,2024-08-31T03:05:00+00:00,True,MEXA,6,Club Tijuana,13353,Club León FC,4941,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Caliente,Tijuana,6359,93501
+4370833,2024-09-15T02:35:00+00:00,True,MEXA,7,Club León FC,4941,CD Cruz Azul,3711,1-2,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,22079,99471
+4370840,2024-09-19T01:00:00+00:00,True,MEXA,8,Deportivo Guadalajara,6711,Club León FC,4941,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Akron,"Zapopan, Jalisco",88413,22079
+4388094,2024-09-21T23:00:00+00:00,True,MEXA,9,Club León FC,4941,Atlético de San Luis,40188,1-0,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,22079,16400
+4388103,2024-09-28T02:00:00+00:00,True,MEXA,10,Tigres UANL,7055,Club León FC,4941,2-2,none,none,RegularlyTerminated,,,True,start,Estadio Universitario,"San Nicolás de los Garza, Nuevo León",28313,22079
+4388115,2024-10-06T03:00:00+00:00,True,MEXA,11,Club León FC,4941,CF América,3631,1-1,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,22079,48597
+4388125,2024-10-20T01:06:00+00:00,True,MEXA,12,FC Juárez,49283,Club León FC,4941,2-3,none,none,RegularlyTerminated,,,True,start,Estadio Olímpico Benito Juárez,"Ciudad Juárez, Chihuahua",58565,22079
+4388135,2024-10-24T03:00:00+00:00,True,MEXA,13,Club León FC,4941,Atlas Guadalajara,8590,0-0,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,22079,28835
+4388139,2024-10-26T23:00:00+00:00,True,MEXA,14,Club León FC,4941,Querétaro FC,4961,4-0,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,22079,79821
+4388150,2024-11-02T23:00:00+00:00,True,MEXA,15,Deportivo Toluca,1804,Club León FC,4941,2-2,none,none,RegularlyTerminated,,,True,start,Estadio Nemesio Díez Riega,Toluca de Lerdo,63611,22079
+4388155,2024-11-06T01:00:00+00:00,True,MEXA,16,Club León FC,4941,Mazatlán FC,82696,0-0,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,22079,5106
+4528252,2025-01-25T23:00:00+00:00,True,MEX1,3,Club León FC,4941,FC Juárez,49283,1-0,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,22079,91432
+4528269,2025-01-29T03:00:00+00:00,True,MEX1,4,Club León FC,4941,Deportivo Guadalajara,6711,2-1,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,22079,16362
+4528258,2025-02-01T01:00:00+00:00,True,MEX1,5,Mazatlán FC,82696,Club León FC,4941,1-2,none,none,RegularlyTerminated,,,True,bench,El Encanto,Mazatlán,5106,22079
+4528221,2025-02-06T03:10:00+00:00,True,MEX1,1,CF Pachuca,4035,Club León FC,4941,1-2,none,none,RegularlyTerminated,,,True,bench,Estadio Hidalgo,Pachuca de Soto,11452,22079
+4528351,2025-02-09T01:00:00+00:00,True,MEX1,6,Club León FC,4941,Deportivo Toluca,1804,3-3,none,none,RegularlyTerminated,,,True,bench,Nou Camp,León de los Aldama,22079,4882
+4528293,2025-02-17T01:00:00+00:00,True,MEX1,7,Atlético de San Luis,40188,Club León FC,4941,1-2,none,none,,,,True,start,Estadio Alfonso Lastras Ramírez,San Luis Potosi,16400,22079
+4528242,2025-02-20T01:00:00+00:00,True,MEX1,9,CF América,3631,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,True,bench,Estadio Ciudad de los Deportes,Mexico City,48597,22079
+4528332,2025-02-23T01:00:00+00:00,True,MEX1,8,Club León FC,4941,Tigres UANL,7055,1-0,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,22079,28313
+4528232,2025-03-15T01:00:00+00:00,True,MEX1,12,Club Necaxa,1146,Club León FC,4941,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Victoria,Aguascalientes,44623,22079
+4528302,2025-03-31T01:05:00+00:00,True,MEX1,13,Club León FC,4941,UNAM Pumas,7633,1-2,none,none,RegularlyTerminated,,,True,start,Nou Camp,León de los Aldama,22079,77564
+4528222,2025-04-05T01:00:00+00:00,True,MEX1,14,Querétaro FC,4961,Club León FC,4941,1-1,none,none,RegularlyTerminated,,,True,start,Estadio La Corregidora,Santiago de Querétaro,51256,22079
+4528360,2025-04-12T23:00:00+00:00,True,MEX1,15,Club León FC,4941,Puebla FC,5662,1-0,none,none,,,,True,start,Nou Camp,León de los Aldama,22079,37179
+4605888,2025-05-09T03:10:00+00:00,True,POME,3,Club León FC,4941,CD Cruz Azul,3711,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""4605891"", ""home"": 2, ""away"": 1, ""homeClubId"": ""3711"", ""awayClubId"": ""4941"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Nou Camp,León de los Aldama,22079,102676
+4605891,2025-05-12T01:00:00+00:00,True,POME,4,CD Cruz Azul,3711,Club León FC,4941,2-1,none,none,RegularlyTerminated,"{""gameId"": ""4605888"", ""home"": 2, ""away"": 3, ""homeClubId"": ""4941"", ""awayClubId"": ""3711"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estadio Olímpico Universitario,Mexico City,102676,22079

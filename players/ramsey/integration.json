@@ -1,0 +1,19 @@
+{
+ "preset": "ramsey", "name": "애런 램지", "prefix": "RAM",
+ "clubs": [
+  {"key": "carram", "name": "카디프 시티", "short": "카디프", "years": "2007~2008", "until": "2008-07-01"},
+  {"key": "arsram", "name": "아스널", "short": "아스널", "years": "2008~2019", "until": "2010-11-25"},
+  {"key": "nforam", "name": "노팅엄 포리스트 (임대)", "short": "노팅엄", "years": "2010~2011", "until": "2011-01-15"},
+  {"key": "carram", "name": "카디프 시티", "short": "카디프", "years": "2011(임대)", "until": "2011-03-01"},
+  {"key": "arsram", "name": "아스널", "short": "아스널", "years": "2008~2019", "until": "2019-07-01"},
+  {"key": "juvram", "name": "유벤투스", "short": "유벤투스", "years": "2019~2022", "until": "2022-01-31"},
+  {"key": "ranram", "name": "레인저스 (임대)", "short": "레인저스", "years": "2022", "until": "2022-07-01"},
+  {"key": "nicram", "name": "OGC 니스", "short": "니스", "years": "2022~2023", "until": "2023-07-15"},
+  {"key": "carram", "name": "카디프 시티", "short": "카디프", "years": "2023~2025", "until": "2025-07-01"},
+  {"key": "pumram", "name": "UNAM 푸마스", "short": "푸마스", "years": "2025", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CM", "pos_sub": ["AM"], "flag": "WLS", "retired": true,
+ "colors": {"carram": ["#0000FF", "#FFFFFF"], "arsram": ["#EF0107", "#FFFFFF"], "nforam": ["#DD0000", "#FFFFFF"], "juvram": ["#000000", "#FFFFFF"], "ranram": ["#1B458F", "#FFFFFF", "#E51636"], "nicram": ["#FF0000", "#000000"], "pumram": ["#00205B", "#C69214", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["19/20 유벤투스"], "DC": ["21/22 레인저스", "20/21 유벤투스", "2017 아스널", "2015 아스널", "2014 아스널"], "SC": ["15/16 아스널", "14/15 아스널"]}, "o": [], "a": {"FOY": ["2018 아스널", "2014 아스널"]}}
+}

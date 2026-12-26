@@ -1,0 +1,15 @@
+{"preset":"zambrotta","name":"잔루카 잠브로타","prefix":"GZB",
+ "clubs":[
+  {"key":"comgz","name":"코모","short":"코모","years":"1994~1997","until":"1997-07-01"},
+  {"key":"bargz","name":"바리","short":"바리","years":"1997~1999","until":"1999-07-01"},
+  {"key":"juvgz","name":"유벤투스","short":"유벤투스","years":"1999~2006","until":"2006-07-15"},
+  {"key":"fcbgz","name":"바르셀로나","short":"바르셀로나","years":"2006~2008","until":"2008-07-01"},
+  {"key":"acmgz","name":"AC 밀란","short":"밀란","years":"2008~2012","until":"2012-07-01"},
+  {"key":"chigz","name":"키아소","short":"키아소","years":"2013","until":null}],
+ "season":{"calendar":[],"jul10":["juvgz"],"jul1":[]},
+ "pos":"RB","pos_sub":["LB","RM"],"flag":"IT","retired":true,
+ "colors":{"comgz":["#003DA5","#FFFFFF"],"bargz":["#FFFFFF","#E30613"],"juvgz":["#000000","#FFFFFF"],"fcbgz":["#A50044","#004D98","#EDBB00"],"acmgz":["#C90C0F","#000000"],"chigz":["#E30613","#003DA5"]},
+ "hon":{"t":{"LG":["10/11 밀란","02/03 유벤투스","01/02 유벤투스"],
+             "SC":["11/12 밀란","06/07 바르셀로나","03/04 유벤투스","02/03 유벤투스"]},
+        "o":[["코파 이탈리아 세리에 C","96/97 코모"],["UEFA 인터토토컵","99/00 유벤투스"]],
+        "a":{}}}

@@ -1,0 +1,32 @@
+{
+ "preset": "morita",
+ "name": "모리타 히데마사",
+ "prefix": "HDM",
+ "clubs": [
+  {"key": "kwsmt", "name": "가와사키 프론탈레", "short": "가와사키", "years": "2018~2020", "until": "2021-01-10"},
+  {"key": "sclmt", "name": "산타 클라라", "short": "산타 클라라", "years": "2021~2022", "until": "2022-07-01"},
+  {"key": "scpmt", "name": "스포르팅 CP", "short": "스포르팅", "years": "2022~2026", "until": "2026-07-10"},
+  {"key": "hulmt", "name": "헐 시티", "short": "헐 시티", "years": "2026~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["sclmt", "scpmt"], "jul1": []},
+ "pos": "CM",
+ "pos_sub": ["DM"],
+ "flag": "JP",
+ "retired": false,
+ "colors": {
+  "kwsmt": ["#23B1EA", "#000000", "#FFFFFF"],
+  "sclmt": ["#FF0000", "#FFFFFF"],
+  "scpmt": ["#008057", "#FFFFFF"],
+  "hulmt": ["#F5A12D", "#000000"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["24/25 스포르팅", "23/24 스포르팅", "2020 가와사키", "2018 가와사키"],
+   "DC": ["2025 스포르팅", "2020 가와사키"],
+   "LC": ["2019 가와사키"],
+   "SC": ["2019 가와사키"]
+  },
+  "o": [],
+  "a": {"XI": ["2020 J리그 · 사무국"]}
+ }
+}

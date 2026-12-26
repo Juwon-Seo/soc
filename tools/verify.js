@@ -10,7 +10,8 @@
  3) 한 번에         node tools/verify.js check <html> [기준.json]
     - 스냅숏을 만들고 기준(기본 tests/baseline-latest.json)과 비교.
 
- 환경변수: CHROME_PATH (크롬 실행 파일; 없으면 playwright 내장 크로미움 사용)
+ 환경변수: SNAP_PAR (동시에 띄울 브라우저 수, 기본 3)
+          CHROME_PATH (크롬 실행 파일; 없으면 playwright 내장 크로미움 사용)
 */
 const fs = require('fs');
 const path = require('path');
@@ -23,7 +24,8 @@ function loadPlaywright() {
   console.error('playwright 가 없음: npm install 을 먼저 하세요'); process.exit(2);
 }
 
-async function snap(html, out) {
+// 탭을 PAR 묶음으로 나눠 브라우저 여러 개로 동시에 찍고 순서대로 합친다(검사 내용은 한 번에 찍을 때와 같음)
+async function snapPart(html, part, par) {
   const { chromium } = loadPlaywright();
   const opt = { args: ['--no-sandbox'] };
   if (process.env.CHROME_PATH) opt.executablePath = process.env.CHROME_PATH;
@@ -44,7 +46,8 @@ async function snap(html, out) {
   }));
   const n = await p.locator('#tabStrip button').count();
   const tabs = [];
-  for (let i = 0; i < n; i++) {
+  const lo = Math.floor(n * part / par), hi = Math.floor(n * (part + 1) / par);
+  for (let i = lo; i < hi; i++) {
     await p.locator('#tabStrip button').nth(i).click();
     await p.waitForTimeout(150);
     tabs.push(await p.evaluate(() => ({
@@ -53,9 +56,17 @@ async function snap(html, out) {
       hon: document.querySelector('#honSec') ? document.querySelector('#honSec').innerText : ''
     })));
   }
+  await b.close();
+  return { stats, tabs, errs, n };
+}
+
+async function snap(html, out) {
+  const par = Math.max(1, +process.env.SNAP_PAR || 3);
+  const R = await Promise.all(Array.from({ length: par }, (_, k) => snapPart(html, k, par)));
+  const { stats, n } = R[0], tabs = R.flatMap(r => r.tabs), errs = R.flatMap(r => r.errs);
+  if (R.some(r => JSON.stringify(r.stats) !== JSON.stringify(stats)) || tabs.length !== n) throw new Error('나눠 찍은 스냅숏이 서로 맞지 않음');
   fs.writeFileSync(out, JSON.stringify({ stats, tabs, errs }));
   console.log('스냅숏', out, '선수', stats.length, '탭', n, '오류', errs.length);
-  await b.close();
   return { stats, tabs, errs };
 }
 

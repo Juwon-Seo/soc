@@ -1,0 +1,39 @@
+{
+ "preset": "bennacer",
+ "name": "이스마엘 베나세르",
+ "prefix": "IBN",
+ "clubs": [
+  {"key": "arlbn", "name": "아를아비뇽", "short": "아를", "years": "2015", "until": "2015-07-01"},
+  {"key": "arsbn", "name": "아스널", "short": "아스널", "years": "2015~2017", "until": "2017-01-31"},
+  {"key": "toubn", "name": "투르 FC (임대)", "short": "투르", "years": "2017", "until": "2017-07-01"},
+  {"key": "empbn", "name": "엠폴리", "short": "엠폴리", "years": "2017~2019", "until": "2019-08-01"},
+  {"key": "milbn", "name": "AC 밀란", "short": "밀란", "years": "2019~2025", "until": "2025-02-03"},
+  {"key": "omabn", "name": "마르세유 (임대)", "short": "마르세유", "years": "2025", "until": "2025-07-01"},
+  {"key": "dinbn", "name": "디나모 자그레브 (임대)", "short": "디나모", "years": "2025~2026", "until": "2026-07-01"},
+  {"key": "ghabn", "name": "알가라파", "short": "알가라파", "years": "2026~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CM",
+ "pos_sub": ["DM"],
+ "flag": "DZ",
+ "retired": false,
+ "colors": {
+  "arlbn": ["#2050AE", "#EEC91A"],
+  "arsbn": ["#EF0107", "#FFFFFF"],
+  "toubn": ["#5DC6ED", "#000000"],
+  "empbn": ["#0055FF", "#FFFFFF"],
+  "milbn": ["#C90C0F", "#000000"],
+  "omabn": ["#FFFFFF", "#009CDC"],
+  "dinbn": ["#1C388B", "#FFFFFF"],
+  "ghabn": ["#FFEE00", "#0000FF"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["25/26 디나모 자그레브", "21/22 AC 밀란"],
+   "DC": ["25/26 디나모 자그레브"],
+   "SC": ["24/25 AC 밀란"]
+  },
+  "o": [["세리에B 우승", "17/18 엠폴리"]],
+  "a": {}
+ }
+}

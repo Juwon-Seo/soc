@@ -1,0 +1,7 @@
+gameId,date_local,club,comp,opponent,tm_minute,score_before_club_opp,tm_scorer,tm_assist_type,tm_penalty,tm_own_goal,espn_keyevent,espn_commentary,uefa_api,repo_teammate,n_independent_second_sources,flags,note
+913274,2009-01-16,Clermont,FR2,Stade Brestois 29,9,0-0,Guillaume Loriot,,0,0,,,,,0,TM assist type blank/without,"TM 유형 공란. ESPN keyEvents 9분 득점자 Loriot만(도움자 없음), ESPN 해설 없음 — 두 번째 출처 못 찾음"
+960181,2009-12-04,Clermont,FR2,SC Bastia,43,2-0,Nicolas Haquin,,0,0,,,,,0,TM assist type blank/without,TM 유형 공란. ESPN keyEvents 43분 득점자 Haquin만 — 두 번째 출처 못 찾음
+2251302,2012-09-23,Udinese,IT1,AC Milan,40,0-0,Mathias Ranégie,Header,0,0,40' Mathias Ranégie / Medhi Benatia,,,,1,,"ESPN 해설 ""Assisted by Mehdi Benatia with a headed pass following a set piece situation"""
+2551355,2015-04-28,Bayern Munich,DFB,Borussia Dortmund,29,0-0,Robert Lewandowski,Pass,0,0,,,,,0,,"ESPN 해설: 29분 ""Lewandowski hits the left post ... Assisted by Medhi Benatia following a fast break"" 바로 뒤 29분 ""Goal! ... Lewandowski right footed shot from a difficult angle ... following a fast break"" — 베나티아 도움은 골대 맞힌 첫 슈팅에 붙어 있고 골 자체에는 도움 표기 없음(리바운드 골 가능성). ESPN keyEvents 도움자 없음, ESPN 선수 통계 도움 0. TM Pass"
+2581738,2015-11-28,Bayern Munich,L1,Hertha BSC,34,0-0,Thomas Müller,Header,0,0,34' Thomas Müller / Medhi Benatia,,,,1,,"ESPN 해설 ""Assisted by Medhi Benatia following a corner"""
+2581976,2016-04-23,Bayern Munich,L1,Hertha BSC,79,1-0,Douglas Costa,Pass,0,0,79' Douglas Costa / Medhi Benatia,,,,1,,"ESPN 해설 ""Assisted by Medhi Benatia"""

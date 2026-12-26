@@ -1,0 +1,799 @@
+gameId,dateUTC,date,season,seasonId,competitionId,gameDay,isNational,clubId,club,opponentId,opponent,venue,score_club,score_opp,gameState,gameDuration,coachId,participation,isStarting,playedMinutes,goals,goalsOfficial,assists,assistsOfficial,penGoals,penMissed,penAttempts,ownGoals,yellowNet,teamGoalsOnPitch,oppGoalsOnPitch,api_game_json
+4172329,1998-06-14T12:00:00+00:00,1998-06-14,97/98,1997,AJ,1,0,1462,FC Bayern Munich U19 ,5369,1.FSV Mainz 05 U19,home,4,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+4172333,1998-06-21T12:00:00+00:00,1998-06-21,97/98,1997,AJ,2,0,1462,FC Bayern Munich U19 ,5369,1.FSV Mainz 05 U19,away,7,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+4172335,1998-06-24T12:00:00+00:00,1998-06-24,97/98,1997,AJ,3,0,1462,FC Bayern Munich U19 ,4780,FC Augsburg U19,away,2,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+4172337,1998-06-28T12:00:00+00:00,1998-06-28,97/98,1997,AJ,4,0,1462,FC Bayern Munich U19 ,4780,FC Augsburg U19,home,4,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+4172338,1998-07-05T12:00:00+00:00,1998-07-05,97/98,1997,AJ,5,0,1462,FC Bayern Munich U19 ,1464,Borussia Dortmund U19,away,3,4,penalty_shootout,120,4657,played,True,120,0,,0,,0,0,0,0,0,2,2,0
+1086404,1999-08-04T17:30:00+00:00,1999-08-04,99/00,1999,RS,1,0,28,FC Bayern Munich II,105,SV Darmstadt 98,away,1,3,regularly_terminated,90,1666,played,False,33,0,,0,,0,0,0,0,1,0,1,1
+1086410,1999-08-08T13:00:00+00:00,1999-08-08,99/00,1999,RS,2,0,28,FC Bayern Munich II,110,SV Wacker Burghausen,home,1,1,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086419,1999-08-14T13:30:00+00:00,1999-08-14,99/00,1999,RS,3,0,28,FC Bayern Munich II,582,Karlsruher SC II,away,2,1,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1086424,1999-08-20T17:00:00+00:00,1999-08-20,99/00,1999,RS,4,0,28,FC Bayern Munich II,73,TSV 1860 München II,home,1,3,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+1086437,1999-08-28T12:30:00+00:00,1999-08-28,99/00,1999,RS,5,0,28,FC Bayern Munich II,167,FC Augsburg,away,2,0,regularly_terminated,90,1666,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+1086447,1999-08-31T17:00:00+00:00,1999-08-31,99/00,1999,RS,6,0,28,FC Bayern Munich II,597,SC Borussia Fulda,home,7,1,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,7,1,1
+1086458,1999-09-08T16:00:00+00:00,1999-09-08,99/00,1999,RS,7,0,28,FC Bayern Munich II,103,1.FC Schweinfurt 05,away,1,4,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+1086465,1999-09-12T13:00:00+00:00,1999-09-12,99/00,1999,RS,8,0,28,FC Bayern Munich II,83,VfR Aalen,home,3,2,regularly_terminated,90,1666,played,True,90,1,,0,,0,0,0,0,0,3,2,1
+1086468,1999-09-17T17:00:00+00:00,1999-09-17,99/00,1999,RS,9,0,28,FC Bayern Munich II,108,SV Wehen Wiesbaden,away,0,2,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+1086485,1999-09-27T17:00:00+00:00,1999-09-27,99/00,1999,RS,10,0,28,FC Bayern Munich II,315,SV Lohhof,home,4,2,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+1086493,1999-10-03T13:00:00+00:00,1999-10-03,99/00,1999,RS,11,0,28,FC Bayern Munich II,356,TSF Ditzingen,away,0,0,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1086498,1999-10-09T12:30:00+00:00,1999-10-09,99/00,1999,RS,12,0,28,FC Bayern Munich II,106,VfR Mannheim,home,2,2,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1086511,1999-10-17T13:00:00+00:00,1999-10-17,99/00,1999,RS,13,0,28,FC Bayern Munich II,68,SSV Reutlingen 05,home,0,3,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086519,1999-10-24T13:00:00+00:00,1999-10-24,99/00,1999,RS,14,0,28,FC Bayern Munich II,102,VfB Stuttgart II,away,0,3,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086529,1999-10-31T14:00:00+00:00,1999-10-31,99/00,1999,RS,15,0,28,FC Bayern Munich II,293,FSV Frankfurt,home,5,2,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086534,1999-11-06T13:30:00+00:00,1999-11-06,99/00,1999,RS,16,0,28,FC Bayern Munich II,545,SG Quelle Fürth,away,3,3,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086547,1999-11-14T14:00:00+00:00,1999-11-14,99/00,1999,RS,17,0,28,FC Bayern Munich II,112,SC Pfullendorf,home,1,0,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086574,1999-12-05T14:00:00+00:00,1999-12-05,99/00,1999,RS,20,0,28,FC Bayern Munich II,582,Karlsruher SC II,home,0,1,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086556,1999-12-11T13:30:00+00:00,1999-12-11,99/00,1999,RS,18,0,28,FC Bayern Munich II,105,SV Darmstadt 98,home,1,2,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086566,2000-03-01T17:00:00+00:00,2000-03-01,99/00,1999,RS,19,0,28,FC Bayern Munich II,110,SV Wacker Burghausen,away,0,2,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086583,2000-03-05T14:00:00+00:00,2000-03-05,99/00,1999,RS,21,0,28,FC Bayern Munich II,73,TSV 1860 München II,away,3,4,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086591,2000-03-12T14:00:00+00:00,2000-03-12,99/00,1999,RS,22,0,28,FC Bayern Munich II,167,FC Augsburg,home,3,0,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086595,2000-03-17T18:30:00+00:00,2000-03-17,99/00,1999,RS,23,0,28,FC Bayern Munich II,597,SC Borussia Fulda,away,0,1,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086608,2000-03-25T18:30:00+00:00,2000-03-25,99/00,1999,RS,24,0,28,FC Bayern Munich II,103,1.FC Schweinfurt 05,home,2,0,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086628,2000-04-12T16:30:00+00:00,2000-04-12,99/00,1999,RS,26,0,28,FC Bayern Munich II,108,SV Wehen Wiesbaden,home,5,0,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086636,2000-04-16T13:00:00+00:00,2000-04-16,99/00,1999,RS,27,0,28,FC Bayern Munich II,315,SV Lohhof,away,3,1,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086620,2000-04-20T17:00:00+00:00,2000-04-20,99/00,1999,RS,25,0,28,FC Bayern Munich II,83,VfR Aalen,away,0,0,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086645,2000-04-23T13:00:00+00:00,2000-04-23,99/00,1999,RS,28,0,28,FC Bayern Munich II,356,TSF Ditzingen,home,2,1,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086650,2000-04-28T17:30:00+00:00,2000-04-28,99/00,1999,RS,29,0,28,FC Bayern Munich II,106,VfR Mannheim,away,3,3,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086662,2000-05-06T13:00:00+00:00,2000-05-06,99/00,1999,RS,30,0,28,FC Bayern Munich II,68,SSV Reutlingen 05,away,1,3,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086673,2000-05-14T13:00:00+00:00,2000-05-14,99/00,1999,RS,31,0,28,FC Bayern Munich II,102,VfB Stuttgart II,home,1,6,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086679,2000-05-17T16:30:00+00:00,2000-05-17,99/00,1999,RS,32,0,28,FC Bayern Munich II,293,FSV Frankfurt,away,3,2,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086686,2000-05-21T13:00:00+00:00,2000-05-21,99/00,1999,RS,33,0,28,FC Bayern Munich II,545,SG Quelle Fürth,home,3,0,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+1086693,2000-05-27T12:30:00+00:00,2000-05-27,99/00,1999,RS,34,0,28,FC Bayern Munich II,112,SC Pfullendorf,away,1,0,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+980106,2000-07-30T13:00:00+00:00,2000-07-30,00/01,2000,RS,1,0,28,FC Bayern Munich II,106,VfR Mannheim,home,2,4,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,1,2,4,1
+956022,2000-07-30T15:30:00+00:00,2000-07-30,00/01,2000,LPO,2,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,4,1,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+943952,2000-08-01T18:30:00+00:00,2000-08-01,00/01,2000,LPO,3,0,27,FC Bayern Munich,44,Hertha BSC,away,5,1,regularly_terminated,90,92,played,False,12,0,,0,,0,0,0,0,1,1,0,1
+980115,2000-08-05T12:30:00+00:00,2000-08-05,00/01,2000,RS,2,0,28,FC Bayern Munich II,102,VfB Stuttgart II,away,1,4,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+18458,2000-08-12T18:15:00+00:00,2000-08-12,00/01,2000,L1,1,0,27,FC Bayern Munich,44,Hertha BSC,home,4,1,regularly_terminated,90,92,played,False,7,0,,0,,0,0,0,0,0,1,1,1
+980126,2000-08-13T13:00:00+00:00,2000-08-13,00/01,2000,RS,3,0,28,FC Bayern Munich II,107,Kickers Offenbach,home,3,2,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,1,3,2,1
+980131,2000-08-19T12:30:00+00:00,2000-08-19,00/01,2000,RS,4,0,28,FC Bayern Munich II,103,1.FC Schweinfurt 05,away,0,0,regularly_terminated,90,1666,played for a different team,False,,,,,,,,,,,,,0
+18466,2000-08-19T13:30:00+00:00,2000-08-19,00/01,2000,L1,2,0,27,FC Bayern Munich,80,VfL Bochum,away,3,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+980136,2000-08-25T17:00:00+00:00,2000-08-25,00/01,2000,RS,5,0,28,FC Bayern Munich II,83,VfR Aalen,home,1,1,regularly_terminated,90,1666,played for a different team,False,,,,,,,,,,,,,0
+950558,2000-08-26T13:30:00+00:00,2000-08-26,00/01,2000,DFB,1,0,27,FC Bayern Munich,546,FC Schönberg 95,away,4,0,regularly_terminated,90,92,played,False,23,0,,0,,0,0,0,0,0,1,0,1
+980147,2000-09-02T12:30:00+00:00,2000-09-02,00/01,2000,RS,6,0,28,FC Bayern Munich II,108,SV Wehen Wiesbaden,away,0,1,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+18478,2000-09-06T18:15:00+00:00,2000-09-06,00/01,2000,L1,3,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,3,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18484,2000-09-09T13:30:00+00:00,2000-09-09,00/01,2000,L1,4,0,27,FC Bayern Munich,79,VfB Stuttgart,away,1,2,regularly_terminated,90,92,played,False,20,0,,0,,0,0,0,0,0,0,0,1
+980161,2000-09-10T13:00:00+00:00,2000-09-10,00/01,2000,RS,7,0,28,FC Bayern Munich II,113,FC Carl Zeiss Jena,home,3,2,regularly_terminated,90,1666,played,True,65,1,,0,,0,0,0,0,0,3,0,1
+990062,2000-09-13T18:45:00+00:00,2000-09-13,00/01,2000,CL,1,0,27,FC Bayern Munich,699,Helsingborgs IF,away,3,1,regularly_terminated,90,92,played,False,7,0,,0,,0,0,0,0,0,0,1,1
+18493,2000-09-16T18:15:00+00:00,2000-09-16,00/01,2000,L1,5,0,27,FC Bayern Munich,66,SpVgg Unterhaching,home,3,1,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+980170,2000-09-17T15:00:00+00:00,2000-09-17,00/01,2000,RS,8,0,28,FC Bayern Munich II,63,Sportfreunde Siegen,away,0,1,regularly_terminated,90,1666,played for a different team,False,,,,,,,,,,,,,0
+990086,2000-09-18T22:00:00+00:00,2000-09-18,00/01,2000,CL,2,0,27,FC Bayern Munich,195,Rosenborg BK,home,3,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18502,2000-09-23T13:30:00+00:00,2000-09-23,00/01,2000,L1,6,0,27,FC Bayern Munich,3,1.FC Köln,away,2,1,regularly_terminated,90,92,played,True,45,0,,0,,0,0,0,0,0,1,1,1
+980187,2000-09-24T13:00:00+00:00,2000-09-24,00/01,2000,RS,9,0,28,FC Bayern Munich II,73,TSV 1860 München II,home,0,0,regularly_terminated,90,1666,played for a different team,False,,,,,,,,,,,,,0
+990109,2000-09-26T18:45:00+00:00,2000-09-26,00/01,2000,CL,3,0,27,FC Bayern Munich,583,Paris Saint-Germain,away,0,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+981676,2000-09-30T13:00:00+00:00,2000-09-30,00/01,2000,RS,10,0,28,FC Bayern Munich II,48,Karlsruher SC,away,0,3,regularly_terminated,90,1666,played for a different team,False,,,,,,,,,,,,,0
+18511,2000-09-30T13:30:00+00:00,2000-09-30,00/01,2000,L1,7,0,27,FC Bayern Munich,30,FC Hansa Rostock,home,0,1,regularly_terminated,90,92,played,False,27,0,,0,,0,0,0,0,0,0,0,1
+980204,2000-10-08T13:00:00+00:00,2000-10-08,00/01,2000,RS,11,0,28,FC Bayern Munich II,64,SV 07 Elversberg,home,1,2,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+980212,2000-10-14T13:00:00+00:00,2000-10-14,00/01,2000,RS,12,0,28,FC Bayern Munich II,105,SV Darmstadt 98,away,0,1,regularly_terminated,90,1666,played for a different team,False,,,,,,,,,,,,,0
+18520,2000-10-14T13:30:00+00:00,2000-10-14,00/01,2000,L1,8,0,27,FC Bayern Munich,25,FC Energie Cottbus,away,0,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+990123,2000-10-18T18:45:00+00:00,2000-10-18,00/01,2000,CL,4,0,27,FC Bayern Munich,583,Paris Saint-Germain,home,2,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18529,2000-10-21T13:30:00+00:00,2000-10-21,00/01,2000,L1,9,0,27,FC Bayern Munich,72,TSV 1860 Munich,home,3,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+981560,2000-10-23T13:00:00+00:00,2000-10-23,00/01,2000,RS,13,0,28,FC Bayern Munich II,110,SV Wacker Burghausen,home,3,1,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+990137,2000-10-24T18:45:00+00:00,2000-10-24,00/01,2000,CL,5,0,27,FC Bayern Munich,699,Helsingborgs IF,home,0,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+981566,2000-10-28T12:30:00+00:00,2000-10-28,00/01,2000,RS,14,0,28,FC Bayern Munich II,109,SSV Jahn Regensburg,away,1,6,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,1,6,1
+18538,2000-10-28T13:30:00+00:00,2000-10-28,00/01,2000,L1,10,0,27,FC Bayern Munich,86,SV Werder Bremen,away,1,1,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+950590,2000-11-01T19:30:00+00:00,2000-11-01,00/01,2000,DFB,2,0,27,FC Bayern Munich,187,1.FC Magdeburg,away,3,5,penalty_shootout,120,92,in squad,False,,,,,,,,,,,,,0
+18547,2000-11-04T19:15:00+00:00,2000-11-04,00/01,2000,L1,11,0,27,FC Bayern Munich,16,Borussia Dortmund,home,6,2,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+981579,2000-11-05T14:00:00+00:00,2000-11-05,00/01,2000,RS,15,0,28,FC Bayern Munich II,104,SV Eintracht Trier 05,home,1,2,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+990151,2000-11-08T19:45:00+00:00,2000-11-08,00/01,2000,CL,6,0,27,FC Bayern Munich,195,Rosenborg BK,away,1,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+981581,2000-11-11T13:00:00+00:00,2000-11-11,00/01,2000,RS,16,0,28,FC Bayern Munich II,111,Rot-Weiß Erfurt,away,5,2,regularly_terminated,90,1666,played,True,90,1,,0,,0,0,0,0,0,5,2,1
+18556,2000-11-11T14:30:00+00:00,2000-11-11,00/01,2000,L1,12,0,27,FC Bayern Munich,33,FC Schalke 04,away,2,3,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+18565,2000-11-18T14:30:00+00:00,2000-11-18,00/01,2000,L1,13,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,1,2,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+981691,2000-11-19T14:00:00+00:00,2000-11-19,00/01,2000,RS,17,0,28,FC Bayern Munich II,112,SC Pfullendorf,home,2,1,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+990169,2000-11-22T19:45:00+00:00,2000-11-22,00/01,2000,CL,7,0,27,FC Bayern Munich,1041,Olympique Lyon,home,1,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+981699,2000-11-25T14:00:00+00:00,2000-11-25,00/01,2000,RS,18,0,28,FC Bayern Munich II,106,VfR Mannheim,away,1,4,regularly_terminated,90,1666,played,True,90,1,,0,,0,0,0,0,1,1,4,1
+18574,2000-11-25T14:30:00+00:00,2000-11-25,00/01,2000,L1,14,0,27,FC Bayern Munich,60,SC Freiburg,away,1,1,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+18582,2000-12-02T19:15:00+00:00,2000-12-02,00/01,2000,L1,15,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,2,0,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+981708,2000-12-03T14:00:00+00:00,2000-12-03,00/01,2000,RS,19,0,28,FC Bayern Munich II,102,VfB Stuttgart II,home,3,0,regularly_terminated,90,1666,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+990185,2000-12-07T19:45:00+00:00,2000-12-07,00/01,2000,CL,8,0,27,FC Bayern Munich,11,Arsenal FC,away,2,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+981711,2000-12-08T18:30:00+00:00,2000-12-08,00/01,2000,RS,20,0,28,FC Bayern Munich II,107,Kickers Offenbach,away,1,1,regularly_terminated,90,1666,not in squad,False,,,,,,,,,,,,,0
+18592,2000-12-09T19:15:00+00:00,2000-12-09,00/01,2000,L1,16,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,away,0,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+18604,2000-12-13T19:15:00+00:00,2000-12-13,00/01,2000,L1,17,0,27,FC Bayern Munich,41,Hamburger SV,home,2,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18616,2000-12-17T16:30:00+00:00,2000-12-17,00/01,2000,L1,18,0,27,FC Bayern Munich,44,Hertha BSC,away,3,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18619,2001-01-27T14:30:00+00:00,2001-01-27,00/01,2000,L1,19,0,27,FC Bayern Munich,80,VfL Bochum,home,3,2,regularly_terminated,90,92,played,False,17,0,,0,,0,0,0,0,0,1,0,1
+18628,2001-02-03T14:30:00+00:00,2001-02-03,00/01,2000,L1,20,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,3,1,regularly_terminated,90,92,played,False,9,0,,0,,0,0,0,0,0,0,0,1
+18637,2001-02-10T14:30:00+00:00,2001-02-10,00/01,2000,L1,21,0,27,FC Bayern Munich,79,VfB Stuttgart,home,1,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+990201,2001-02-13T19:45:00+00:00,2001-02-13,00/01,2000,CL,9,0,27,FC Bayern Munich,232,Spartak Moscow,home,1,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+18646,2001-02-17T14:30:00+00:00,2001-02-17,00/01,2000,L1,22,0,27,FC Bayern Munich,66,SpVgg Unterhaching,away,0,1,regularly_terminated,90,92,played,True,70,0,,0,,0,0,0,0,1,0,1,1
+990208,2001-02-21T17:00:00+00:00,2001-02-21,00/01,2000,CL,10,0,27,FC Bayern Munich,232,Spartak Moscow,away,3,0,regularly_terminated,90,92,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+18655,2001-02-24T14:30:00+00:00,2001-02-24,00/01,2000,L1,23,0,27,FC Bayern Munich,3,1.FC Köln,home,1,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+981726,2001-02-25T14:00:00+00:00,2001-02-25,00/01,2000,RS,21,0,28,FC Bayern Munich II,103,1.FC Schweinfurt 05,home,0,1,regularly_terminated,90,1666,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+18664,2001-03-03T14:30:00+00:00,2001-03-03,00/01,2000,L1,24,0,27,FC Bayern Munich,30,FC Hansa Rostock,away,2,3,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+990216,2001-03-06T19:45:00+00:00,2001-03-06,00/01,2000,CL,11,0,27,FC Bayern Munich,1041,Olympique Lyon,away,0,3,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18673,2001-03-10T14:30:00+00:00,2001-03-10,00/01,2000,L1,25,0,27,FC Bayern Munich,25,FC Energie Cottbus,home,2,0,regularly_terminated,90,92,played,False,4,0,,0,,0,0,0,0,0,0,0,1
+981745,2001-03-11T14:00:00+00:00,2001-03-11,00/01,2000,RS,23,0,28,FC Bayern Munich II,108,SV Wehen Wiesbaden,home,0,1,regularly_terminated,90,1666,played,True,70,0,,0,,0,0,0,0,0,0,1,1
+990225,2001-03-14T17:55:00+00:00,2001-03-14,00/01,2000,CL,12,0,27,FC Bayern Munich,11,Arsenal FC,home,1,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+981747,2001-03-17T13:00:00+00:00,2001-03-17,00/01,2000,RS,24,0,28,FC Bayern Munich II,113,FC Carl Zeiss Jena,away,1,1,regularly_terminated,90,1666,played for a different team,False,,,,,,,,,,,,,0
+18682,2001-03-17T19:15:00+00:00,2001-03-17,00/01,2000,L1,26,0,27,FC Bayern Munich,72,TSV 1860 Munich,away,2,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18691,2001-03-31T13:30:00+00:00,2001-03-31,00/01,2000,L1,27,0,27,FC Bayern Munich,86,SV Werder Bremen,home,2,3,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+981772,2001-04-01T13:00:00+00:00,2001-04-01,00/01,2000,RS,25,0,28,FC Bayern Munich II,63,Sportfreunde Siegen,home,4,2,regularly_terminated,90,5320,played,True,45,0,,0,,0,0,0,0,0,0,2,1
+990228,2001-04-03T18:45:00+00:00,2001-04-03,00/01,2000,CL,13,0,27,FC Bayern Munich,985,Manchester United,away,1,0,regularly_terminated,90,92,played for a different team,False,,,,,,,,,,,,,0
+18705,2001-04-07T18:15:00+00:00,2001-04-07,00/01,2000,L1,28,0,27,FC Bayern Munich,16,Borussia Dortmund,away,1,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+18709,2001-04-14T13:30:00+00:00,2001-04-14,00/01,2000,L1,29,0,27,FC Bayern Munich,33,FC Schalke 04,home,1,3,regularly_terminated,90,92,played,False,21,0,,0,,0,0,0,0,0,0,1,1
+990232,2001-04-18T18:45:00+00:00,2001-04-18,00/01,2000,CL,14,0,27,FC Bayern Munich,985,Manchester United,home,2,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18718,2001-04-21T13:30:00+00:00,2001-04-21,00/01,2000,L1,30,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,2,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+18727,2001-04-28T13:30:00+00:00,2001-04-28,00/01,2000,L1,31,0,27,FC Bayern Munich,60,SC Freiburg,home,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+990236,2001-05-01T18:45:00+00:00,2001-05-01,00/01,2000,CL,15,0,27,FC Bayern Munich,418,Real Madrid,away,1,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+18736,2001-05-05T13:30:00+00:00,2001-05-05,00/01,2000,L1,32,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,1,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+990238,2001-05-09T18:45:00+00:00,2001-05-09,00/01,2000,CL,16,0,27,FC Bayern Munich,418,Real Madrid,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+18744,2001-05-12T13:30:00+00:00,2001-05-12,00/01,2000,L1,33,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,2,1,regularly_terminated,90,92,played,True,85,0,,0,,0,0,0,0,0,1,1,1
+18753,2001-05-19T13:30:00+00:00,2001-05-19,00/01,2000,L1,34,0,27,FC Bayern Munich,41,Hamburger SV,away,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+990248,2001-05-23T18:45:00+00:00,2001-05-23,00/01,2000,CL,17,0,27,FC Bayern Munich,1049,Valencia CF,home,5,4,penalty_shootout,120,92,played,True,120,0,,0,,0,0,0,0,0,1,1,1
+943954,2001-07-18T18:30:00+00:00,2001-07-18,01/02,2001,LPO,2,0,27,FC Bayern Munich,44,Hertha BSC,home,0,1,regularly_terminated,90,92,played,False,20,0,,0,,0,0,0,0,0,0,0,1
+18768,2001-07-28T13:30:00+00:00,2001-07-28,01/02,2001,L1,1,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,0,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+18771,2001-08-04T13:30:00+00:00,2001-08-04,01/02,2001,L1,2,0,27,FC Bayern Munich,33,FC Schalke 04,home,3,0,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+18785,2001-08-11T13:30:00+00:00,2001-08-11,01/02,2001,L1,3,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+1098034,2001-08-15T18:00:00+00:00,2001-08-15,01/02,2001,FS,17,1,3299,England,3379,Netherlands,home,0,2,regularly_terminated,90,1100,played,True,45,0,,0,,0,0,0,0,0,0,2,0
+18795,2001-08-18T13:30:00+00:00,2001-08-18,01/02,2001,L1,4,0,27,FC Bayern Munich,35,FC St. Pauli,home,2,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+986535,2001-08-24T18:45:00+00:00,2001-08-24,01/02,2001,USC,1,0,27,FC Bayern Munich,31,Liverpool FC,home,2,3,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,2,3,1
+938457,2001-08-27T18:30:00+00:00,2001-08-27,01/02,2001,DFB,1,0,27,FC Bayern Munich,127,SC Paderborn 07,away,5,1,regularly_terminated,90,92,played,False,36,0,,0,,0,0,0,0,0,2,1,1
+972857,2001-09-01T17:30:00+00:00,2001-09-01,00/01,2000,WMQ6,8,1,3299,England,3262,Germany,away,5,1,regularly_terminated,90,1100,played,False,12,0,,0,,0,0,0,0,0,0,0,0
+972859,2001-09-05T18:00:00+00:00,2001-09-05,00/01,2000,WMQ6,9,1,3299,England,3561,Albania,home,2,0,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+18804,2001-09-08T13:30:00+00:00,2001-09-08,01/02,2001,L1,5,0,27,FC Bayern Munich,16,Borussia Dortmund,away,2,0,regularly_terminated,90,92,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+18813,2001-09-15T13:30:00+00:00,2001-09-15,01/02,2001,L1,6,0,27,FC Bayern Munich,60,SC Freiburg,home,1,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+1023476,2001-09-18T18:45:00+00:00,2001-09-18,01/02,2001,CL,2,0,27,FC Bayern Munich,197,AC Sparta Praha,home,0,0,regularly_terminated,90,92,played,False,45,0,,0,,0,0,0,0,0,0,0,1
+18821,2001-09-22T13:30:00+00:00,2001-09-22,01/02,2001,L1,7,0,27,FC Bayern Munich,25,FC Energie Cottbus,away,3,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+1023491,2001-09-25T16:00:00+00:00,2001-09-25,01/02,2001,CL,3,0,27,FC Bayern Munich,232,Spartak Moscow,away,3,1,regularly_terminated,90,92,played,False,3,0,,0,,0,0,0,0,0,0,0,1
+18833,2001-09-30T15:30:00+00:00,2001-09-30,01/02,2001,L1,8,0,27,FC Bayern Munich,79,VfB Stuttgart,home,4,0,regularly_terminated,90,92,played,False,12,0,,0,,0,0,0,0,0,1,0,1
+972860,2001-10-05T22:00:00+00:00,2001-10-05,00/01,2000,WMQ6,10,1,3299,England,3378,Greece,home,2,2,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+1023467,2001-10-10T18:45:00+00:00,2001-10-10,01/02,2001,CL,1,0,27,FC Bayern Munich,234,Feyenoord Rotterdam,away,2,2,regularly_terminated,90,92,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+18840,2001-10-13T13:30:00+00:00,2001-10-13,01/02,2001,L1,9,0,27,FC Bayern Munich,72,TSV 1860 Munich,away,5,1,regularly_terminated,90,92,played,True,87,0,,2,,0,0,0,0,0,5,1,1
+1023515,2001-10-17T18:45:00+00:00,2001-10-17,01/02,2001,CL,4,0,27,FC Bayern Munich,232,Spartak Moscow,home,5,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+18849,2001-10-20T13:30:00+00:00,2001-10-20,01/02,2001,L1,10,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,4,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1023524,2001-10-23T18:45:00+00:00,2001-10-23,01/02,2001,CL,5,0,27,FC Bayern Munich,234,Feyenoord Rotterdam,home,3,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+18858,2001-10-27T13:30:00+00:00,2001-10-27,01/02,2001,L1,11,0,27,FC Bayern Munich,3,1.FC Köln,away,2,0,regularly_terminated,90,92,played,False,20,0,,0,,0,0,0,0,0,1,0,1
+1023547,2001-10-31T19:45:00+00:00,2001-10-31,01/02,2001,CL,6,0,27,FC Bayern Munich,197,AC Sparta Praha,away,1,0,regularly_terminated,90,92,played,True,45,0,,0,,0,0,0,0,0,1,0,1
+18867,2001-11-03T14:30:00+00:00,2001-11-03,01/02,2001,L1,12,0,27,FC Bayern Munich,41,Hamburger SV,home,3,0,regularly_terminated,90,92,played,True,70,0,,1,,0,0,0,0,0,1,0,1
+1182079,2001-11-09T23:00:00+00:00,2001-11-09,01/02,2001,FS,4,1,3299,England,3557,Sweden,home,1,1,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+18876,2001-11-17T14:30:00+00:00,2001-11-17,01/02,2001,L1,13,0,27,FC Bayern Munich,86,SV Werder Bremen,away,0,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+1023556,2001-11-20T19:45:00+00:00,2001-11-20,01/02,2001,CL,7,0,27,FC Bayern Munich,985,Manchester United,home,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+18885,2001-11-24T14:30:00+00:00,2001-11-24,01/02,2001,L1,14,0,27,FC Bayern Munich,4,1.FC Nuremberg,home,0,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1169665,2001-11-28T02:20:00+00:00,2001-11-28,2001,2000,WEPO,1,0,27,FC Bayern Munich,189,CA Boca Juniors,home,1,0,extra_time,120,92,played,True,76,0,,0,,0,0,0,0,1,0,0,1
+18896,2001-12-02T16:30:00+00:00,2001-12-02,01/02,2001,L1,15,0,27,FC Bayern Munich,44,Hertha BSC,away,1,2,regularly_terminated,90,92,played,False,17,0,,0,,0,0,0,0,0,0,1,1
+1023568,2001-12-05T19:45:00+00:00,2001-12-05,01/02,2001,CL,8,0,27,FC Bayern Munich,995,FC Nantes,away,1,0,regularly_terminated,90,92,played,True,68,0,,1,,0,0,0,0,0,1,0,1
+18903,2001-12-08T14:30:00+00:00,2001-12-08,01/02,2001,L1,16,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,3,3,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+938462,2001-12-12T19:30:00+00:00,2001-12-12,01/02,2001,DFB,2,0,27,FC Bayern Munich,81,VfL Osnabrück,away,2,0,regularly_terminated,90,92,played,False,14,0,,0,,0,0,0,0,0,0,0,1
+18912,2001-12-15T14:30:00+00:00,2001-12-15,01/02,2001,L1,17,0,27,FC Bayern Munich,30,FC Hansa Rostock,away,0,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+18919,2001-12-18T19:00:00+00:00,2001-12-18,01/02,2001,L1,18,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,0,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+938478,2002-01-23T19:15:00+00:00,2002-01-23,01/02,2001,DFB,3,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+18930,2002-01-26T14:30:00+00:00,2002-01-26,01/02,2001,L1,19,0,27,FC Bayern Munich,33,FC Schalke 04,away,1,5,regularly_terminated,90,92,played,False,8,0,,0,,0,0,0,0,0,0,1,1
+938481,2002-01-30T19:30:00+00:00,2002-01-30,01/02,2001,DFB,4,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,away,5,3,penalty_shootout,120,92,played,True,120,0,,0,,0,0,0,0,1,0,0,1
+18941,2002-02-03T16:30:00+00:00,2002-02-03,01/02,2001,L1,20,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,2,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+18949,2002-02-06T19:00:00+00:00,2002-02-06,01/02,2001,L1,21,0,27,FC Bayern Munich,35,FC St. Pauli,away,1,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+18955,2002-02-09T14:30:00+00:00,2002-02-09,01/02,2001,L1,22,0,27,FC Bayern Munich,16,Borussia Dortmund,home,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1098036,2002-02-13T19:30:00+00:00,2002-02-13,01/02,2001,FS,3,1,3299,England,3379,Netherlands,away,1,1,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+18964,2002-02-16T14:30:00+00:00,2002-02-16,01/02,2001,L1,23,0,27,FC Bayern Munich,60,SC Freiburg,away,2,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+1023577,2002-02-20T19:45:00+00:00,2002-02-20,01/02,2001,CL,9,0,27,FC Bayern Munich,2503,Boavista FC,away,0,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+18973,2002-02-23T14:30:00+00:00,2002-02-23,01/02,2001,L1,24,0,27,FC Bayern Munich,25,FC Energie Cottbus,home,6,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+1023579,2002-02-26T19:45:00+00:00,2002-02-26,01/02,2001,CL,10,0,27,FC Bayern Munich,2503,Boavista FC,home,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+18979,2002-03-02T14:30:00+00:00,2002-03-02,01/02,2001,L1,25,0,27,FC Bayern Munich,79,VfB Stuttgart,away,2,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+938483,2002-03-06T19:30:00+00:00,2002-03-06,01/02,2001,DFB,5,0,27,FC Bayern Munich,33,FC Schalke 04,away,0,2,extra_time,120,92,played,True,120,0,,0,,0,0,0,0,0,0,2,1
+18987,2002-03-09T14:30:00+00:00,2002-03-09,01/02,2001,L1,26,0,27,FC Bayern Munich,72,TSV 1860 Munich,home,2,1,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+1023591,2002-03-13T19:45:00+00:00,2002-03-13,01/02,2001,CL,11,0,27,FC Bayern Munich,985,Manchester United,away,0,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+18996,2002-03-16T14:30:00+00:00,2002-03-16,01/02,2001,L1,27,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,away,0,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1023595,2002-03-19T19:45:00+00:00,2002-03-19,01/02,2001,CL,12,0,27,FC Bayern Munich,995,FC Nantes,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+19008,2002-03-23T14:30:00+00:00,2002-03-23,01/02,2001,L1,28,0,27,FC Bayern Munich,3,1.FC Köln,home,3,0,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+1182080,2002-03-26T23:00:00+00:00,2002-03-26,01/02,2001,FS,21,1,3299,England,3376,Italy,home,1,2,regularly_terminated,90,1100,played,False,45,0,,0,,0,0,0,0,0,1,2,0
+19018,2002-03-30T14:30:00+00:00,2002-03-30,01/02,2001,L1,29,0,27,FC Bayern Munich,41,Hamburger SV,away,0,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+1023604,2002-04-02T18:45:00+00:00,2002-04-02,01/02,2001,CL,13,0,27,FC Bayern Munich,418,Real Madrid,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+19027,2002-04-06T13:30:00+00:00,2002-04-06,01/02,2001,L1,30,0,27,FC Bayern Munich,86,SV Werder Bremen,home,2,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+1023610,2002-04-10T18:45:00+00:00,2002-04-10,01/02,2001,CL,14,0,27,FC Bayern Munich,418,Real Madrid,away,0,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+19036,2002-04-13T13:30:00+00:00,2002-04-13,01/02,2001,L1,31,0,27,FC Bayern Munich,4,1.FC Nuremberg,away,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+1182081,2002-04-16T22:00:00+00:00,2002-04-16,01/02,2001,FS,6,1,3299,England,3581,Paraguay,home,4,0,regularly_terminated,90,1100,played,False,45,0,,0,,0,0,0,0,0,3,0,0
+19046,2002-04-20T13:30:00+00:00,2002-04-20,01/02,2001,L1,32,0,27,FC Bayern Munich,44,Hertha BSC,home,3,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+19057,2002-04-27T13:30:00+00:00,2002-04-27,01/02,2001,L1,33,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,1,0,regularly_terminated,90,92,played,True,45,0,,0,,0,0,0,0,0,1,0,1
+19067,2002-05-04T13:30:00+00:00,2002-05-04,01/02,2001,L1,34,0,27,FC Bayern Munich,30,FC Hansa Rostock,home,3,2,regularly_terminated,90,92,played,True,80,0,,0,,0,0,0,0,0,2,0,1
+1182082,2002-05-20T22:00:00+00:00,2002-05-20,01/02,2001,FS,10,1,3299,England,3589,South Korea,away,1,1,regularly_terminated,90,1100,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1182083,2002-05-25T22:00:00+00:00,2002-05-25,01/02,2001,FS,16,1,3299,England,3434,Cameroon,away,2,2,regularly_terminated,90,1100,played,True,90,0,,0,,0,0,0,0,0,2,2,0
+987525,2002-06-02T16:30:00+00:00,2002-06-02,2002,2001,FIWC,1,1,3299,England,3557,Sweden,away,1,1,regularly_terminated,90,1100,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+987542,2002-06-07T18:30:00+00:00,2002-06-07,2002,2001,FIWC,2,1,3299,England,3437,Argentina,away,1,0,regularly_terminated,90,1100,played,True,19,0,,0,,0,0,0,0,0,0,0,0
+987558,2002-06-12T13:30:00+00:00,2002-06-12,2002,2001,FIWC,3,1,3299,England,3444,Nigeria,away,0,0,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+987564,2002-06-15T18:30:00+00:00,2002-06-15,2002,2001,FIWC,4,1,3299,England,3436,Denmark,away,3,0,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+987571,2002-06-21T13:30:00+00:00,2002-06-21,2002,2001,FIWC,5,1,3299,England,3439,Brazil,away,1,2,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+943966,2002-07-25T18:30:00+00:00,2002-07-25,02/03,2002,LPO,1,0,27,FC Bayern Munich,44,Hertha BSC,home,5,6,penalty_shootout,120,92,not in squad,False,,,,,,,,,,,,,0
+19071,2002-08-10T13:30:00+00:00,2002-08-10,02/03,2002,L1,1,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,0,0,regularly_terminated,90,92,played,False,15,0,,0,,0,0,0,0,0,0,0,1
+1160230,2002-08-14T18:30:00+00:00,2002-08-14,02/03,2002,CLQ,5,0,27,FC Bayern Munich,669,FK Partizan Belgrade,away,3,0,regularly_terminated,90,92,played,True,82,0,,0,,0,0,0,0,0,3,0,1
+19078,2002-08-17T13:30:00+00:00,2002-08-17,02/03,2002,L1,2,0,27,FC Bayern Munich,10,Arminia Bielefeld,home,6,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,6,2,1
+19088,2002-08-24T13:30:00+00:00,2002-08-24,02/03,2002,L1,3,0,27,FC Bayern Munich,41,Hamburger SV,away,3,0,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+1160242,2002-08-27T18:30:00+00:00,2002-08-27,02/03,2002,CLQ,6,0,27,FC Bayern Munich,669,FK Partizan Belgrade,home,3,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+938335,2002-08-31T13:30:00+00:00,2002-08-31,02/03,2002,DFB,1,0,27,FC Bayern Munich,87,SV Werder Bremen II,away,3,0,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+1182084,2002-09-06T22:00:00+00:00,2002-09-06,02/03,2002,FS,1,1,3299,England,3300,Portugal,home,1,1,regularly_terminated,90,1100,played,False,45,0,,0,,0,0,0,0,0,0,1,0
+19097,2002-09-10T18:00:00+00:00,2002-09-10,02/03,2002,L1,4,0,27,FC Bayern Munich,72,TSV 1860 Munich,home,3,1,regularly_terminated,90,92,played,False,16,0,,0,,0,0,0,0,0,1,0,1
+19106,2002-09-14T13:30:00+00:00,2002-09-14,02/03,2002,L1,5,0,27,FC Bayern Munich,4,1.FC Nuremberg,away,2,1,regularly_terminated,90,92,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+942384,2002-09-18T18:45:00+00:00,2002-09-18,02/03,2002,CL,1,0,27,FC Bayern Munich,897,Deportivo A Coruña,home,2,3,regularly_terminated,90,92,played,False,45,0,,1,,0,0,0,0,0,2,1,1
+19113,2002-09-21T13:30:00+00:00,2002-09-21,02/03,2002,L1,6,0,27,FC Bayern Munich,25,FC Energie Cottbus,home,3,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+942385,2002-09-24T18:45:00+00:00,2002-09-24,02/03,2002,CL,2,0,27,FC Bayern Munich,826,RC Lens,away,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+19123,2002-09-28T13:30:00+00:00,2002-09-28,02/03,2002,L1,7,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,1,2,regularly_terminated,90,92,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+942386,2002-10-01T18:45:00+00:00,2002-10-01,02/03,2002,CL,3,0,27,FC Bayern Munich,5,AC Milan,home,1,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+19134,2002-10-05T13:30:00+00:00,2002-10-05,02/03,2002,L1,8,0,27,FC Bayern Munich,80,VfL Bochum,home,4,1,regularly_terminated,90,92,played,False,19,0,,1,,0,0,0,0,0,1,1,1
+2376291,2002-10-12T17:30:00+00:00,2002-10-12,02/03,2002,EMQ,2,1,3299,England,3503,Slovakia,away,2,1,regularly_terminated,90,1100,played,False,4,0,,0,,0,0,0,0,0,0,0,0
+2376292,2002-10-16T18:00:00+00:00,2002-10-16,02/03,2002,EMQ,3,1,3299,England,5148,North Macedonia,home,2,2,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+19143,2002-10-19T13:30:00+00:00,2002-10-19,02/03,2002,L1,9,0,27,FC Bayern Munich,30,FC Hansa Rostock,away,1,0,regularly_terminated,90,92,played,True,68,0,,0,,0,0,0,0,0,0,0,1
+942387,2002-10-23T18:45:00+00:00,2002-10-23,02/03,2002,CL,4,0,27,FC Bayern Munich,5,AC Milan,away,1,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19154,2002-10-26T13:30:00+00:00,2002-10-26,02/03,2002,L1,10,0,27,FC Bayern Munich,42,Hannover 96,home,3,3,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+942388,2002-10-29T19:45:00+00:00,2002-10-29,02/03,2002,CL,5,0,27,FC Bayern Munich,897,Deportivo A Coruña,away,1,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19165,2002-11-03T16:30:00+00:00,2002-11-03,02/03,2002,L1,11,0,27,FC Bayern Munich,86,SV Werder Bremen,away,0,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+938356,2002-11-06T18:00:00+00:00,2002-11-06,02/03,2002,DFB,2,0,27,FC Bayern Munich,42,Hannover 96,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+19171,2002-11-09T14:30:00+00:00,2002-11-09,02/03,2002,L1,12,0,27,FC Bayern Munich,16,Borussia Dortmund,home,2,1,regularly_terminated,90,92,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+942389,2002-11-13T19:45:00+00:00,2002-11-13,02/03,2002,CL,6,0,27,FC Bayern Munich,826,RC Lens,home,3,3,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19181,2002-11-16T14:30:00+00:00,2002-11-16,02/03,2002,L1,13,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,1,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19190,2002-11-23T14:30:00+00:00,2002-11-23,02/03,2002,L1,14,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,away,2,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19200,2002-11-30T14:30:00+00:00,2002-11-30,02/03,2002,L1,15,0,27,FC Bayern Munich,44,Hertha BSC,home,2,0,regularly_terminated,90,92,played,False,22,0,,0,,0,0,0,0,0,1,0,1
+938366,2002-12-04T19:15:00+00:00,2002-12-04,02/03,2002,DFB,3,0,27,FC Bayern Munich,33,FC Schalke 04,home,5,4,penalty_shootout,120,92,played,False,90,0,,0,,0,0,0,0,0,0,0,1
+19207,2002-12-07T14:30:00+00:00,2002-12-07,02/03,2002,L1,16,0,27,FC Bayern Munich,79,VfB Stuttgart,away,3,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+19218,2002-12-14T14:30:00+00:00,2002-12-14,02/03,2002,L1,17,0,27,FC Bayern Munich,33,FC Schalke 04,home,0,0,regularly_terminated,90,92,played,True,81,0,,0,,0,0,0,0,0,0,0,1
+19229,2003-01-26T19:00:00+00:00,2003-01-26,02/03,2002,L1,18,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,3,0,regularly_terminated,90,92,played,True,88,1,,1,,0,0,0,0,0,2,0,1
+19233,2003-02-01T14:30:00+00:00,2003-02-01,02/03,2002,L1,19,0,27,FC Bayern Munich,10,Arminia Bielefeld,away,0,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+938367,2003-02-04T19:30:00+00:00,2003-02-04,02/03,2002,DFB,4,0,27,FC Bayern Munich,3,1.FC Köln,home,8,0,regularly_terminated,90,92,played,True,90,1,,0,,0,0,0,0,0,8,0,1
+19246,2003-02-09T16:30:00+00:00,2003-02-09,02/03,2002,L1,20,0,27,FC Bayern Munich,41,Hamburger SV,home,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1182085,2003-02-11T23:00:00+00:00,2003-02-11,02/03,2002,FS,1,1,3299,England,3433,Australia,home,1,3,regularly_terminated,90,1100,played,False,45,0,,0,,0,0,0,0,0,1,1,0
+19251,2003-02-15T14:30:00+00:00,2003-02-15,02/03,2002,L1,21,0,27,FC Bayern Munich,72,TSV 1860 Munich,away,5,0,regularly_terminated,90,92,played,True,76,0,,0,,0,0,0,0,0,3,0,1
+19259,2003-02-22T14:30:00+00:00,2003-02-22,02/03,2002,L1,22,0,27,FC Bayern Munich,4,1.FC Nuremberg,home,2,0,regularly_terminated,90,92,played,True,68,0,,0,,0,0,0,0,0,2,0,1
+19266,2003-03-01T14:30:00+00:00,2003-03-01,02/03,2002,L1,23,0,27,FC Bayern Munich,25,FC Energie Cottbus,away,2,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+938369,2003-03-05T19:30:00+00:00,2003-03-05,02/03,2002,DFB,5,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,3,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19276,2003-03-08T14:30:00+00:00,2003-03-08,02/03,2002,L1,24,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,3,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19286,2003-03-15T14:30:00+00:00,2003-03-15,02/03,2002,L1,25,0,27,FC Bayern Munich,80,VfL Bochum,away,4,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+19296,2003-03-22T14:30:00+00:00,2003-03-22,02/03,2002,L1,26,0,27,FC Bayern Munich,30,FC Hansa Rostock,home,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2376294,2003-03-29T17:30:00+00:00,2003-03-29,02/03,2002,EMQ,4,1,3299,England,5673,Liechtenstein,away,2,0,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+2376297,2003-04-02T18:00:00+00:00,2003-04-02,02/03,2002,EMQ,5,1,3299,England,3381,Turkiye,home,2,0,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+19307,2003-04-05T13:30:00+00:00,2003-04-05,02/03,2002,L1,27,0,27,FC Bayern Munich,42,Hannover 96,away,2,2,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,2,2,1
+19317,2003-04-12T13:30:00+00:00,2003-04-12,02/03,2002,L1,28,0,27,FC Bayern Munich,86,SV Werder Bremen,home,0,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19326,2003-04-19T13:30:00+00:00,2003-04-19,02/03,2002,L1,29,0,27,FC Bayern Munich,16,Borussia Dortmund,away,0,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+19335,2003-04-26T13:30:00+00:00,2003-04-26,02/03,2002,L1,30,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,2,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19343,2003-05-03T13:30:00+00:00,2003-05-03,02/03,2002,L1,31,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,1,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19352,2003-05-10T13:30:00+00:00,2003-05-10,02/03,2002,L1,32,0,27,FC Bayern Munich,44,Hertha BSC,away,6,3,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+19362,2003-05-17T13:30:00+00:00,2003-05-17,02/03,2002,L1,33,0,27,FC Bayern Munich,79,VfB Stuttgart,home,2,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+1182086,2003-05-21T22:00:00+00:00,2003-05-21,02/03,2002,FS,1,1,3299,England,3806,South Africa,away,2,1,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+19371,2003-05-24T13:30:00+00:00,2003-05-24,02/03,2002,L1,34,0,27,FC Bayern Munich,33,FC Schalke 04,away,0,1,regularly_terminated,90,92,played,False,18,0,,0,,0,0,0,0,0,0,0,1
+937869,2003-05-31T17:30:00+00:00,2003-05-31,02/03,2002,DFB,6,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,3,1,regularly_terminated,90,92,played,True,90,0,,2,,0,0,0,0,0,3,1,1
+1076132,2003-06-02T22:00:00+00:00,2003-06-02,02/03,2002,FS,6,1,3299,England,23380,Serbia and Montenegro,home,2,1,regularly_terminated,90,1100,played,False,45,0,,0,,0,0,0,0,0,1,0,0
+2376300,2003-06-11T18:00:00+00:00,2003-06-11,02/03,2002,EMQ,7,1,3299,England,3503,Slovakia,home,2,1,regularly_terminated,90,1100,played,False,47,0,,0,,0,0,0,0,0,2,0,0
+956028,2003-07-22T17:45:00+00:00,2003-07-22,03/04,2003,LPO,2,0,27,FC Bayern Munich,41,Hamburger SV,home,4,7,penalty_shootout,120,92,played,True,120,0,,0,,0,0,0,0,1,3,3,1
+331,2003-08-01T18:30:00+00:00,2003-08-01,03/04,2003,L1,1,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,3,1,regularly_terminated,90,92,played,True,84,0,,0,,0,0,0,0,1,3,1,1
+559,2003-08-09T13:30:00+00:00,2003-08-09,03/04,2003,L1,2,0,27,FC Bayern Munich,42,Hannover 96,away,3,3,regularly_terminated,90,92,played,True,90,1,,0,,0,0,0,0,0,3,3,1
+778,2003-08-16T13:30:00+00:00,2003-08-16,03/04,2003,L1,3,0,27,FC Bayern Munich,80,VfL Bochum,home,2,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1182087,2003-08-19T22:00:00+00:00,2003-08-19,03/04,2003,FS,1,1,3299,England,3556,Croatia,home,3,1,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+1008,2003-08-24T15:00:00+00:00,2003-08-24,03/04,2003,L1,4,0,27,FC Bayern Munich,41,Hamburger SV,away,2,0,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+938209,2003-08-30T15:45:00+00:00,2003-08-30,03/04,2003,DFB,1,0,27,FC Bayern Munich,328,Borussia Neunkirchen,away,5,0,regularly_terminated,90,92,played,True,70,0,,0,,0,0,0,0,0,4,0,1
+2376302,2003-09-06T16:30:00+00:00,2003-09-06,02/03,2002,EMQ,8,1,3299,England,5148,North Macedonia,away,2,1,regularly_terminated,90,1100,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2376304,2003-09-10T19:00:00+00:00,2003-09-10,02/03,2002,EMQ,9,1,3299,England,5673,Liechtenstein,home,2,0,regularly_terminated,90,1100,played,False,33,0,,0,,0,0,0,0,0,0,0,0
+1230,2003-09-13T13:30:00+00:00,2003-09-13,03/04,2003,L1,5,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,2,3,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+1,2003-09-17T18:45:00+00:00,2003-09-17,03/04,2003,CL,1,0,27,FC Bayern Munich,371,Celtic FC,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1434,2003-09-20T13:30:00+00:00,2003-09-20,03/04,2003,L1,6,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,3,3,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,3,3,1
+1635,2003-09-27T13:30:00+00:00,2003-09-27,03/04,2003,L1,7,0,27,FC Bayern Munich,30,FC Hansa Rostock,away,2,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+45,2003-09-30T18:45:00+00:00,2003-09-30,03/04,2003,CL,2,0,27,FC Bayern Munich,58,RSC Anderlecht,away,1,1,regularly_terminated,90,92,played,True,63,0,,0,,0,0,0,0,0,0,1,1
+1831,2003-10-04T13:30:00+00:00,2003-10-04,03/04,2003,L1,8,0,27,FC Bayern Munich,44,Hertha BSC,home,4,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2376306,2003-10-11T17:00:00+00:00,2003-10-11,02/03,2002,EMQ,10,1,3299,England,3381,Turkiye,away,0,0,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+2045,2003-10-18T13:30:00+00:00,2003-10-18,03/04,2003,L1,9,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,0,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+46,2003-10-21T18:45:00+00:00,2003-10-21,03/04,2003,CL,3,0,27,FC Bayern Munich,1041,Olympique Lyon,away,1,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+2248,2003-10-25T13:30:00+00:00,2003-10-25,03/04,2003,L1,10,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,4,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+938228,2003-10-28T18:30:00+00:00,2003-10-28,03/04,2003,DFB,2,0,27,FC Bayern Munich,4,1.FC Nuremberg,home,8,7,penalty_shootout,120,92,not in squad,False,,,,,,,,,,,,,0
+2449,2003-11-01T14:30:00+00:00,2003-11-01,03/04,2003,L1,11,0,27,FC Bayern Munich,33,FC Schalke 04,away,0,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+49,2003-11-05T19:45:00+00:00,2003-11-05,03/04,2003,CL,4,0,27,FC Bayern Munich,1041,Olympique Lyon,home,1,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+2669,2003-11-09T16:30:00+00:00,2003-11-09,03/04,2003,L1,12,0,27,FC Bayern Munich,16,Borussia Dortmund,home,4,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+1182088,2003-11-15T23:00:00+00:00,2003-11-15,03/04,2003,FS,1,1,3299,England,3436,Denmark,home,2,3,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+2847,2003-11-22T14:30:00+00:00,2003-11-22,03/04,2003,L1,13,0,27,FC Bayern Munich,72,TSV 1860 Munich,away,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+50,2003-11-25T19:45:00+00:00,2003-11-25,03/04,2003,CL,5,0,27,FC Bayern Munich,371,Celtic FC,away,0,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+3044,2003-11-29T14:30:00+00:00,2003-11-29,03/04,2003,L1,14,0,27,FC Bayern Munich,3,1.FC Köln,home,2,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+938246,2003-12-03T19:30:00+00:00,2003-12-03,03/04,2003,DFB,3,0,27,FC Bayern Munich,41,Hamburger SV,home,3,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+3240,2003-12-06T14:30:00+00:00,2003-12-06,03/04,2003,L1,15,0,27,FC Bayern Munich,86,SV Werder Bremen,away,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+53,2003-12-10T19:45:00+00:00,2003-12-10,03/04,2003,CL,6,0,27,FC Bayern Munich,58,RSC Anderlecht,home,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3440,2003-12-13T14:30:00+00:00,2003-12-13,03/04,2003,L1,16,0,27,FC Bayern Munich,79,VfB Stuttgart,home,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3639,2003-12-16T19:00:00+00:00,2003-12-16,03/04,2003,L1,17,0,27,FC Bayern Munich,60,SC Freiburg,away,6,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+3871,2004-01-31T14:30:00+00:00,2004-01-31,03/04,2003,L1,18,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+938249,2004-02-04T19:30:00+00:00,2004-02-04,03/04,2003,DFB,4,0,27,FC Bayern Munich,8,Alemannia Aachen,away,1,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+4056,2004-02-08T16:30:00+00:00,2004-02-08,03/04,2003,L1,19,0,27,FC Bayern Munich,42,Hannover 96,home,3,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+4242,2004-02-14T14:30:00+00:00,2004-02-14,03/04,2003,L1,20,0,27,FC Bayern Munich,80,VfL Bochum,away,0,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1182089,2004-02-17T23:00:00+00:00,2004-02-17,03/04,2003,FS,1,1,3299,England,3300,Portugal,away,1,1,regularly_terminated,90,1100,played,False,4,0,,0,,0,0,0,0,0,0,0,0
+4444,2004-02-21T14:30:00+00:00,2004-02-21,03/04,2003,L1,21,0,27,FC Bayern Munich,41,Hamburger SV,home,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+272,2004-02-24T19:45:00+00:00,2004-02-24,03/04,2003,CL,7,0,27,FC Bayern Munich,418,Real Madrid,home,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+4602,2004-02-28T14:30:00+00:00,2004-02-28,03/04,2003,L1,22,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+4812,2004-03-06T14:30:00+00:00,2004-03-06,03/04,2003,L1,23,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,3,1,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,1,3,1,1
+277,2004-03-10T19:45:00+00:00,2004-03-10,03/04,2003,CL,8,0,27,FC Bayern Munich,418,Real Madrid,away,0,1,regularly_terminated,90,92,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+5014,2004-03-13T14:30:00+00:00,2004-03-13,03/04,2003,L1,24,0,27,FC Bayern Munich,30,FC Hansa Rostock,home,3,3,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+5225,2004-03-20T14:30:00+00:00,2004-03-20,03/04,2003,L1,25,0,27,FC Bayern Munich,44,Hertha BSC,away,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+5416,2004-03-27T14:30:00+00:00,2004-03-27,03/04,2003,L1,26,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,5,2,regularly_terminated,90,92,played,True,90,1,,0,,0,0,0,0,0,5,2,1
+1182090,2004-03-30T22:00:00+00:00,2004-03-30,03/04,2003,FS,1,1,3299,England,3557,Sweden,away,0,1,regularly_terminated,90,1100,played,True,60,0,,0,,0,0,0,0,0,0,1,0
+5634,2004-04-03T13:30:00+00:00,2004-04-03,03/04,2003,L1,27,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,away,2,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+5862,2004-04-10T13:30:00+00:00,2004-04-10,03/04,2003,L1,28,0,27,FC Bayern Munich,33,FC Schalke 04,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+6037,2004-04-17T13:30:00+00:00,2004-04-17,03/04,2003,L1,29,0,27,FC Bayern Munich,16,Borussia Dortmund,away,0,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+6270,2004-04-25T15:30:00+00:00,2004-04-25,03/04,2003,L1,30,0,27,FC Bayern Munich,72,TSV 1860 Munich,home,1,0,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+6454,2004-05-01T13:30:00+00:00,2004-05-01,03/04,2003,L1,31,0,27,FC Bayern Munich,3,1.FC Köln,away,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+6663,2004-05-08T13:30:00+00:00,2004-05-08,03/04,2003,L1,32,0,27,FC Bayern Munich,86,SV Werder Bremen,home,1,3,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+6861,2004-05-15T13:30:00+00:00,2004-05-15,03/04,2003,L1,33,0,27,FC Bayern Munich,79,VfB Stuttgart,away,1,3,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,1,3,1
+7074,2004-05-22T13:30:00+00:00,2004-05-22,03/04,2003,L1,34,0,27,FC Bayern Munich,60,SC Freiburg,home,2,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+1182091,2004-05-31T22:00:00+00:00,2004-05-31,03/04,2003,FS,1,1,3299,England,3435,Japan,home,1,1,regularly_terminated,90,1100,played,False,8,0,,0,,0,0,0,0,0,0,0,0
+1182092,2004-06-05T14:30:00+00:00,2004-06-05,03/04,2003,FS,1,1,3299,England,3574,Iceland,home,6,1,regularly_terminated,90,1100,played,False,45,0,,1,,0,0,0,0,0,3,0,0
+247,2004-06-13T18:45:00+00:00,2004-06-13,2004,2003,EURO,1,1,3299,England,3377,France,away,1,2,regularly_terminated,90,1100,played,False,14,0,,0,,0,0,0,0,0,0,2,0
+256,2004-06-17T16:00:00+00:00,2004-06-17,2004,2003,EURO,2,1,3299,England,3384,Switzerland,away,3,0,regularly_terminated,90,1100,played,False,20,0,,0,,0,0,0,0,0,2,0,0
+259,2004-06-21T18:45:00+00:00,2004-06-21,2004,2003,EURO,3,1,3299,England,3556,Croatia,away,4,2,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+21028,2004-06-24T18:45:00+00:00,2004-06-24,2004,2003,EURO,4,1,3299,England,3300,Portugal,away,7,8,penalty_shootout,120,1100,played,False,39,0,,0,,0,0,0,0,0,1,2,0
+980837,2004-07-28T18:30:00+00:00,2004-07-28,04/05,2004,LPO,2,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,3,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+24389,2004-08-02T16:00:00+00:00,2004-08-02,04/05,2004,LPO,3,0,27,FC Bayern Munich,86,SV Werder Bremen,home,3,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+21348,2004-08-07T13:30:00+00:00,2004-08-07,04/05,2004,L1,1,0,27,FC Bayern Munich,41,Hamburger SV,away,2,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+21352,2004-08-14T13:30:00+00:00,2004-08-14,04/05,2004,L1,2,0,27,FC Bayern Munich,44,Hertha BSC,home,1,1,regularly_terminated,90,149,played,False,11,0,,0,,0,0,0,0,0,0,0,1
+1073993,2004-08-17T22:00:00+00:00,2004-08-17,04/05,2004,FS,1,1,3299,England,3699,Ukraine,home,3,0,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+27341,2004-08-21T15:00:00+00:00,2004-08-21,04/05,2004,DFB,1,0,27,FC Bayern Munich,5671,TSV Völpke,away,6,0,regularly_terminated,90,149,played,True,90,1,,0,,0,0,0,0,0,6,0,1
+21364,2004-08-28T13:30:00+00:00,2004-08-28,04/05,2004,L1,3,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,1,4,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+944162,2004-09-04T18:30:00+00:00,2004-09-04,04/05,2004,WMQ6,1,1,3299,England,3383,Austria,away,2,2,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+944163,2004-09-08T18:30:00+00:00,2004-09-08,04/05,2004,WMQ6,2,1,3299,England,3442,Poland,away,2,1,regularly_terminated,90,1100,played,False,1,0,,0,,0,0,0,0,0,0,0,0
+21370,2004-09-11T13:30:00+00:00,2004-09-11,04/05,2004,L1,4,0,27,FC Bayern Munich,10,Arminia Bielefeld,home,1,0,regularly_terminated,90,149,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+27407,2004-09-15T18:45:00+00:00,2004-09-15,04/05,2004,CL,1,0,27,FC Bayern Munich,119,Maccabi Tel Aviv,away,1,0,regularly_terminated,90,149,played,True,82,0,,0,,0,0,0,0,0,1,0,1
+21380,2004-09-18T13:30:00+00:00,2004-09-18,04/05,2004,L1,5,0,27,FC Bayern Munich,16,Borussia Dortmund,away,2,2,regularly_terminated,90,149,played,False,17,0,,1,,0,0,0,0,0,2,0,1
+27387,2004-09-21T18:30:00+00:00,2004-09-21,04/05,2004,DFB,2,0,27,FC Bayern Munich,81,VfL Osnabrück,away,3,2,regularly_terminated,90,149,played,False,25,0,,0,,0,0,0,0,0,2,0,1
+21388,2004-09-25T13:30:00+00:00,2004-09-25,04/05,2004,L1,6,0,27,FC Bayern Munich,60,SC Freiburg,home,3,1,regularly_terminated,90,149,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+27408,2004-09-28T18:45:00+00:00,2004-09-28,04/05,2004,CL,2,0,27,FC Bayern Munich,610,Ajax Amsterdam,home,4,0,regularly_terminated,90,149,played,True,80,0,,1,,0,0,0,0,0,4,0,1
+21404,2004-10-02T13:30:00+00:00,2004-10-02,04/05,2004,L1,7,0,27,FC Bayern Munich,86,SV Werder Bremen,away,2,1,regularly_terminated,90,149,played,True,82,0,,0,,0,0,0,0,1,2,1,1
+944166,2004-10-09T14:00:00+00:00,2004-10-09,04/05,2004,WMQ6,3,1,3299,England,3864,Wales,home,2,0,regularly_terminated,90,1100,played,False,5,0,,0,,0,0,0,0,0,0,0,0
+944169,2004-10-13T16:30:00+00:00,2004-10-13,04/05,2004,WMQ6,4,1,3299,England,8605,Azerbaijan,away,1,0,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+21406,2004-10-16T13:30:00+00:00,2004-10-16,04/05,2004,L1,8,0,27,FC Bayern Munich,33,FC Schalke 04,home,0,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+27411,2004-10-19T18:45:00+00:00,2004-10-19,04/05,2004,CL,3,0,27,FC Bayern Munich,506,Juventus FC,away,0,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+21420,2004-10-23T13:30:00+00:00,2004-10-23,04/05,2004,L1,9,0,27,FC Bayern Munich,30,FC Hansa Rostock,away,2,0,regularly_terminated,90,149,played,True,55,0,,0,,0,0,0,0,1,0,0,1
+21424,2004-10-26T18:00:00+00:00,2004-10-26,04/05,2004,L1,10,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+21436,2004-10-30T13:30:00+00:00,2004-10-30,04/05,2004,L1,11,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,0,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+27412,2004-11-03T19:45:00+00:00,2004-11-03,04/05,2004,CL,4,0,27,FC Bayern Munich,506,Juventus FC,home,0,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+21442,2004-11-06T14:30:00+00:00,2004-11-06,04/05,2004,L1,12,0,27,FC Bayern Munich,42,Hannover 96,home,3,0,regularly_terminated,90,149,played,True,77,0,,0,,0,0,0,0,0,1,0,1
+27955,2004-11-10T19:30:00+00:00,2004-11-10,04/05,2004,DFB,3,0,27,FC Bayern Munich,79,VfB Stuttgart,home,3,0,regularly_terminated,90,149,played,True,90,1,,1,,0,0,0,0,0,3,0,1
+21452,2004-11-14T16:30:00+00:00,2004-11-14,04/05,2004,L1,13,0,27,FC Bayern Munich,80,VfL Bochum,away,3,1,regularly_terminated,90,149,played,True,68,0,,0,,0,0,0,0,0,0,1,1
+1182093,2004-11-16T23:00:00+00:00,2004-11-16,04/05,2004,FS,1,1,3299,England,3375,Spain,away,0,1,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+21460,2004-11-20T14:30:00+00:00,2004-11-20,04/05,2004,L1,14,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,3,1,regularly_terminated,90,149,played,True,71,0,,0,,0,0,0,0,1,3,1,1
+27414,2004-11-23T19:45:00+00:00,2004-11-23,04/05,2004,CL,5,0,27,FC Bayern Munich,119,Maccabi Tel Aviv,home,5,1,regularly_terminated,90,149,played,True,36,0,,0,,0,0,0,0,0,1,0,1
+21469,2004-11-27T14:30:00+00:00,2004-11-27,04/05,2004,L1,15,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,4,2,regularly_terminated,90,149,played,True,50,0,,0,,0,0,0,0,0,3,0,1
+21485,2004-12-04T14:30:00+00:00,2004-12-04,04/05,2004,L1,16,0,27,FC Bayern Munich,4,1.FC Nuremberg,away,2,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+27416,2004-12-08T19:45:00+00:00,2004-12-08,04/05,2004,CL,6,0,27,FC Bayern Munich,610,Ajax Amsterdam,away,2,2,regularly_terminated,90,149,played,True,74,0,,0,,0,0,0,0,0,1,2,1
+21487,2004-12-11T14:30:00+00:00,2004-12-11,04/05,2004,L1,17,0,27,FC Bayern Munich,79,VfB Stuttgart,home,2,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+21501,2005-01-21T19:30:00+00:00,2005-01-21,04/05,2004,L1,18,0,27,FC Bayern Munich,41,Hamburger SV,home,3,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+21505,2005-01-30T16:30:00+00:00,2005-01-30,04/05,2004,L1,19,0,27,FC Bayern Munich,44,Hertha BSC,away,0,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+21517,2005-02-05T14:30:00+00:00,2005-02-05,04/05,2004,L1,20,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,2,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1097823,2005-02-09T19:45:00+00:00,2005-02-09,04/05,2004,FS,3,1,3299,England,3379,Netherlands,home,0,0,regularly_terminated,90,1100,played,False,45,0,,0,,0,0,0,0,0,0,0,0
+21523,2005-02-13T16:30:00+00:00,2005-02-13,04/05,2004,L1,21,0,27,FC Bayern Munich,10,Arminia Bielefeld,away,1,3,regularly_terminated,90,149,played,True,51,0,,0,,0,0,0,0,0,0,1,1
+21533,2005-02-19T14:30:00+00:00,2005-02-19,04/05,2004,L1,22,0,27,FC Bayern Munich,16,Borussia Dortmund,home,5,0,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+30837,2005-02-22T19:45:00+00:00,2005-02-22,04/05,2004,CL,7,0,27,FC Bayern Munich,11,Arsenal FC,home,3,1,regularly_terminated,90,149,played,False,15,0,,0,,0,0,0,0,0,0,1,1
+21541,2005-02-26T14:30:00+00:00,2005-02-26,04/05,2004,L1,23,0,27,FC Bayern Munich,60,SC Freiburg,away,1,0,regularly_terminated,90,149,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+30196,2005-03-02T19:30:00+00:00,2005-03-02,04/05,2004,DFB,4,0,27,FC Bayern Munich,60,SC Freiburg,away,7,0,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+21557,2005-03-05T14:30:00+00:00,2005-03-05,04/05,2004,L1,24,0,27,FC Bayern Munich,86,SV Werder Bremen,home,1,0,regularly_terminated,90,149,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+30853,2005-03-09T19:45:00+00:00,2005-03-09,04/05,2004,CL,8,0,27,FC Bayern Munich,11,Arsenal FC,away,0,1,regularly_terminated,90,149,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+21559,2005-03-13T16:30:00+00:00,2005-03-13,04/05,2004,L1,25,0,27,FC Bayern Munich,33,FC Schalke 04,away,0,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+21573,2005-03-19T14:30:00+00:00,2005-03-19,04/05,2004,L1,26,0,27,FC Bayern Munich,30,FC Hansa Rostock,home,3,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+944172,2005-03-26T15:00:00+00:00,2005-03-26,04/05,2004,WMQ6,5,1,3299,England,5674,Northern Ireland,home,4,0,regularly_terminated,90,1100,played,False,18,0,,0,,0,0,0,0,0,0,0,0
+944177,2005-03-30T18:45:00+00:00,2005-03-30,04/05,2004,WMQ6,6,1,3299,England,8605,Azerbaijan,home,2,0,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+21577,2005-04-02T13:30:00+00:00,2005-04-02,04/05,2004,L1,27,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,3,0,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+31089,2005-04-06T18:45:00+00:00,2005-04-06,04/05,2004,CL,9,0,27,FC Bayern Munich,631,Chelsea FC,away,2,4,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+21589,2005-04-09T13:30:00+00:00,2005-04-09,04/05,2004,L1,28,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,2,1,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+31093,2005-04-12T18:45:00+00:00,2005-04-12,04/05,2004,CL,10,0,27,FC Bayern Munich,631,Chelsea FC,home,3,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+21595,2005-04-16T13:30:00+00:00,2005-04-16,04/05,2004,L1,29,0,27,FC Bayern Munich,42,Hannover 96,away,1,0,regularly_terminated,90,149,played,False,3,1,,0,,0,0,0,0,0,1,0,1
+31049,2005-04-20T18:30:00+00:00,2005-04-20,04/05,2004,DFB,5,0,27,FC Bayern Munich,10,Arminia Bielefeld,away,2,0,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+21605,2005-04-23T13:30:00+00:00,2005-04-23,04/05,2004,L1,30,0,27,FC Bayern Munich,80,VfL Bochum,home,3,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+21613,2005-04-30T13:30:00+00:00,2005-04-30,04/05,2004,L1,31,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,away,4,0,regularly_terminated,90,149,played,True,51,0,,1,,0,0,0,0,1,3,0,1
+21622,2005-05-07T13:30:00+00:00,2005-05-07,04/05,2004,L1,32,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,4,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+21638,2005-05-14T13:30:00+00:00,2005-05-14,04/05,2004,L1,33,0,27,FC Bayern Munich,4,1.FC Nuremberg,home,6,3,regularly_terminated,90,149,played,True,45,0,,0,,0,0,0,0,0,5,0,1
+21640,2005-05-21T13:30:00+00:00,2005-05-21,04/05,2004,L1,34,0,27,FC Bayern Munich,79,VfB Stuttgart,away,3,1,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+1182094,2005-05-27T22:00:00+00:00,2005-05-27,04/05,2004,FS,1,1,3299,England,3505,United States,away,2,1,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+31197,2005-05-28T18:45:00+00:00,2005-05-28,04/05,2004,DFB,6,0,27,FC Bayern Munich,33,FC Schalke 04,away,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+1182095,2005-05-30T22:00:00+00:00,2005-05-30,04/05,2004,FS,1,1,3299,England,3816,Colombia,away,3,2,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+34532,2005-07-26T13:30:00+00:00,2005-07-26,05/06,2005,LPO,2,0,27,FC Bayern Munich,79,VfB Stuttgart,home,1,2,regularly_terminated,90,149,played,True,45,0,,0,,0,0,0,0,1,1,1,1
+31204,2005-08-05T18:30:00+00:00,2005-08-05,05/06,2005,L1,1,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,3,0,regularly_terminated,90,149,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+31231,2005-08-13T13:30:00+00:00,2005-08-13,05/06,2005,L1,2,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,5,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,5,2,1
+1182096,2005-08-16T22:00:00+00:00,2005-08-16,05/06,2005,FS,1,1,3299,England,3436,Denmark,away,1,4,regularly_terminated,90,1100,played,False,26,0,,0,,0,0,0,0,0,1,2,0
+35306,2005-08-21T15:00:00+00:00,2005-08-21,05/06,2005,DFB,1,0,27,FC Bayern Munich,580,MSV 1919 Neuruppin,away,4,0,regularly_terminated,90,149,played,True,56,0,,0,,0,0,0,0,0,2,0,1
+31255,2005-08-27T13:30:00+00:00,2005-08-27,05/06,2005,L1,3,0,27,FC Bayern Munich,44,Hertha BSC,home,3,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+944192,2005-09-03T14:00:00+00:00,2005-09-03,04/05,2004,WMQ6,8,1,3299,England,3864,Wales,away,1,0,regularly_terminated,90,1100,played,False,14,0,,0,,0,0,0,0,0,0,0,0
+944197,2005-09-07T18:45:00+00:00,2005-09-07,04/05,2004,WMQ6,9,1,3299,England,5674,Northern Ireland,away,0,1,regularly_terminated,90,1100,played,False,10,0,,0,,0,0,0,0,0,0,0,0
+31263,2005-09-10T13:30:00+00:00,2005-09-10,05/06,2005,L1,4,0,27,FC Bayern Munich,4,1.FC Nuremberg,away,2,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+35575,2005-09-14T18:45:00+00:00,2005-09-14,05/06,2005,CL,1,0,27,FC Bayern Munich,170,Rapid Vienna,away,1,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+31282,2005-09-17T13:30:00+00:00,2005-09-17,05/06,2005,L1,5,0,27,FC Bayern Munich,42,Hannover 96,home,1,0,regularly_terminated,90,149,played,True,45,0,,0,,0,0,0,0,0,1,0,1
+31301,2005-09-20T18:00:00+00:00,2005-09-20,05/06,2005,L1,6,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,1,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31315,2005-09-24T13:30:00+00:00,2005-09-24,05/06,2005,L1,7,0,27,FC Bayern Munich,41,Hamburger SV,away,0,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+35592,2005-09-27T18:45:00+00:00,2005-09-27,05/06,2005,CL,2,0,27,FC Bayern Munich,2282,Club Brugge KV,home,1,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31334,2005-10-01T13:30:00+00:00,2005-10-01,05/06,2005,L1,8,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+944191,2005-10-08T15:00:00+00:00,2005-10-08,04/05,2004,WMQ6,7,1,3299,England,3383,Austria,home,1,0,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+944199,2005-10-12T18:45:00+00:00,2005-10-12,04/05,2004,WMQ6,10,1,3299,England,3442,Poland,home,2,1,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+31350,2005-10-15T13:30:00+00:00,2005-10-15,05/06,2005,L1,9,0,27,FC Bayern Munich,33,FC Schalke 04,away,1,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+35594,2005-10-18T18:45:00+00:00,2005-10-18,05/06,2005,CL,3,0,27,FC Bayern Munich,506,Juventus FC,home,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31372,2005-10-22T13:30:00+00:00,2005-10-22,05/06,2005,L1,10,0,27,FC Bayern Munich,52,MSV Duisburg,home,4,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+38131,2005-10-26T18:30:00+00:00,2005-10-26,05/06,2005,DFB,2,0,27,FC Bayern Munich,94,FC Erzgebirge Aue,away,1,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31384,2005-10-29T13:30:00+00:00,2005-10-29,05/06,2005,L1,11,0,27,FC Bayern Munich,3,1.FC Köln,away,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+35595,2005-11-02T19:45:00+00:00,2005-11-02,05/06,2005,CL,4,0,27,FC Bayern Munich,506,Juventus FC,away,1,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31406,2005-11-05T14:30:00+00:00,2005-11-05,05/06,2005,L1,12,0,27,FC Bayern Munich,86,SV Werder Bremen,home,3,1,regularly_terminated,90,149,played,False,7,0,,0,,0,0,0,0,0,0,0,1
+1059979,2005-11-10T23:00:00+00:00,2005-11-10,05/06,2005,FS,1,1,3299,England,3437,Argentina,away,3,2,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+31428,2005-11-19T14:30:00+00:00,2005-11-19,05/06,2005,L1,13,0,27,FC Bayern Munich,10,Arminia Bielefeld,away,2,1,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+35598,2005-11-22T19:45:00+00:00,2005-11-22,05/06,2005,CL,5,0,27,FC Bayern Munich,170,Rapid Vienna,home,4,0,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+31442,2005-11-26T14:30:00+00:00,2005-11-26,05/06,2005,L1,14,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,2,1,regularly_terminated,90,149,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+31460,2005-12-03T14:30:00+00:00,2005-12-03,05/06,2005,L1,15,0,27,FC Bayern Munich,79,VfB Stuttgart,away,0,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+35600,2005-12-07T19:45:00+00:00,2005-12-07,05/06,2005,CL,6,0,27,FC Bayern Munich,2282,Club Brugge KV,away,1,1,regularly_terminated,90,149,played,True,67,0,,0,,0,0,0,0,0,1,1,1
+31480,2005-12-11T16:30:00+00:00,2005-12-11,05/06,2005,L1,16,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,2,1,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+31494,2005-12-17T14:30:00+00:00,2005-12-17,05/06,2005,L1,17,0,27,FC Bayern Munich,16,Borussia Dortmund,away,2,1,regularly_terminated,90,149,played,True,63,0,,0,,0,0,0,0,0,1,0,1
+49131,2005-12-21T19:30:00+00:00,2005-12-21,05/06,2005,DFB,3,0,27,FC Bayern Munich,41,Hamburger SV,home,1,0,extra_time,120,149,played,False,34,1,,0,,0,0,0,0,0,1,0,1
+49595,2006-01-24T19:30:00+00:00,2006-01-24,05/06,2005,DFB,4,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,3,2,extra_time,120,149,played,True,46,0,,0,,0,0,0,0,0,0,1,1
+31516,2006-01-27T19:30:00+00:00,2006-01-27,05/06,2005,L1,18,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,3,1,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+31528,2006-02-04T14:30:00+00:00,2006-02-04,05/06,2005,L1,19,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,1,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31552,2006-02-07T19:00:00+00:00,2006-02-07,05/06,2005,L1,20,0,27,FC Bayern Munich,44,Hertha BSC,away,0,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31572,2006-02-12T16:30:00+00:00,2006-02-12,05/06,2005,L1,21,0,27,FC Bayern Munich,4,1.FC Nuremberg,home,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31588,2006-02-18T14:30:00+00:00,2006-02-18,05/06,2005,L1,22,0,27,FC Bayern Munich,42,Hannover 96,away,1,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+49844,2006-02-21T19:45:00+00:00,2006-02-21,05/06,2005,CL,7,0,27,FC Bayern Munich,5,AC Milan,home,1,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31596,2006-02-25T14:30:00+00:00,2006-02-25,05/06,2005,L1,23,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,5,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+1182097,2006-02-28T23:00:00+00:00,2006-02-28,05/06,2005,FS,1,1,3299,England,3449,Uruguay,home,2,1,regularly_terminated,90,1100,not in squad,False,,,,,,,,,,,,,0
+31625,2006-03-04T14:30:00+00:00,2006-03-04,05/06,2005,L1,24,0,27,FC Bayern Munich,41,Hamburger SV,home,1,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+49852,2006-03-08T19:45:00+00:00,2006-03-08,05/06,2005,CL,8,0,27,FC Bayern Munich,5,AC Milan,away,1,4,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31633,2006-03-11T14:30:00+00:00,2006-03-11,05/06,2005,L1,25,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,0,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31647,2006-03-19T16:30:00+00:00,2006-03-19,05/06,2005,L1,26,0,27,FC Bayern Munich,33,FC Schalke 04,home,3,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+31669,2006-03-25T14:30:00+00:00,2006-03-25,05/06,2005,L1,27,0,27,FC Bayern Munich,52,MSV Duisburg,away,3,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,3,1,1
+31681,2006-04-01T13:30:00+00:00,2006-04-01,05/06,2005,L1,28,0,27,FC Bayern Munich,3,1.FC Köln,home,2,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+31705,2006-04-08T13:30:00+00:00,2006-04-08,05/06,2005,L1,29,0,27,FC Bayern Munich,86,SV Werder Bremen,away,0,3,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+49841,2006-04-12T18:30:00+00:00,2006-04-12,05/06,2005,DFB,5,0,27,FC Bayern Munich,35,FC St. Pauli,away,3,0,regularly_terminated,90,149,played,True,90,1,,1,,0,0,0,0,0,3,0,1
+31723,2006-04-15T13:30:00+00:00,2006-04-15,05/06,2005,L1,30,0,27,FC Bayern Munich,10,Arminia Bielefeld,home,2,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+31741,2006-04-23T15:30:00+00:00,2006-04-23,05/06,2005,L1,31,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,2,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+53464,2006-04-29T18:00:00+00:00,2006-04-29,05/06,2005,DFB,6,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,1,0,regularly_terminated,90,149,played,True,81,0,,0,,0,0,0,0,0,1,0,1
+31766,2006-05-03T18:00:00+00:00,2006-05-03,05/06,2005,L1,32,0,27,FC Bayern Munich,79,VfB Stuttgart,home,3,1,regularly_terminated,90,149,played,True,90,0,,1,,0,0,0,0,1,3,1,1
+31802,2006-05-06T13:30:00+00:00,2006-05-06,05/06,2005,L1,33,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,away,1,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+31809,2006-05-13T13:30:00+00:00,2006-05-13,05/06,2005,L1,34,0,27,FC Bayern Munich,16,Borussia Dortmund,home,3,3,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+1182098,2006-05-29T22:00:00+00:00,2006-05-29,05/06,2005,FS,1,1,3299,England,3468,Hungary,home,3,1,regularly_terminated,90,458,played,False,45,0,,0,,0,0,0,0,0,3,1,0
+1182099,2006-06-02T22:00:00+00:00,2006-06-02,05/06,2005,FS,1,1,3299,England,3671,Jamaica,home,6,0,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+31199,2006-06-10T13:00:00+00:00,2006-06-10,2006,2005,FIWC,1,1,3299,England,3581,Paraguay,away,1,0,regularly_terminated,90,1100,played,False,7,0,,0,,0,0,0,0,0,0,0,0
+49318,2006-06-15T16:00:00+00:00,2006-06-15,2006,2005,FIWC,2,1,3299,England,7149,Trinidad and Tobago,away,2,0,regularly_terminated,90,1100,in squad,False,,,,,,,,,,,,,0
+49337,2006-06-20T19:00:00+00:00,2006-06-20,2006,2005,FIWC,3,1,3299,England,3557,Sweden,away,2,2,regularly_terminated,90,1100,played,True,90,0,,0,,0,0,0,0,1,2,2,0
+53477,2006-06-25T15:00:00+00:00,2006-06-25,2006,2005,FIWC,4,1,3299,England,5750,Ecuador,away,1,0,regularly_terminated,90,1100,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+53485,2006-07-01T15:00:00+00:00,2006-07-01,2006,2005,FIWC,5,1,3299,England,3300,Portugal,away,1,3,penalty_shootout,120,1100,played,True,120,0,,0,,0,0,0,0,1,0,0,0
+55129,2006-08-02T18:30:00+00:00,2006-08-02,06/07,2006,LPO,2,0,27,FC Bayern Munich,33,FC Schalke 04,home,4,1,penalty_shootout,120,149,played,True,120,0,,0,,0,0,0,0,0,0,0,1
+55132,2006-08-05T16:00:00+00:00,2006-08-05,06/07,2006,LPO,3,0,27,FC Bayern Munich,86,SV Werder Bremen,away,0,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+53492,2006-08-11T18:45:00+00:00,2006-08-11,06/07,2006,L1,1,0,27,FC Bayern Munich,16,Borussia Dortmund,home,2,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1061948,2006-08-15T22:00:00+00:00,2006-08-15,06/07,2006,FS,1,1,3299,England,3378,Greece,home,4,0,regularly_terminated,90,458,played,True,90,0,,0,,0,0,0,0,0,4,0,0
+53509,2006-08-20T15:00:00+00:00,2006-08-20,06/07,2006,L1,2,0,27,FC Bayern Munich,80,VfL Bochum,away,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53511,2006-08-26T13:30:00+00:00,2006-08-26,06/07,2006,L1,3,0,27,FC Bayern Munich,4,1.FC Nuremberg,home,0,0,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+64660,2006-09-02T16:00:00+00:00,2006-09-02,07/08,2007,EMQ,1,1,3299,England,10533,Andorra,home,5,0,regularly_terminated,90,458,played,True,90,0,,0,,0,0,0,0,0,5,0,0
+64682,2006-09-06T19:00:00+00:00,2006-09-06,07/08,2007,EMQ,2,1,3299,England,5148,North Macedonia,away,1,0,regularly_terminated,90,458,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+54792,2006-09-09T18:15:00+00:00,2006-09-09,06/07,2006,DFB,1,0,27,FC Bayern Munich,35,FC St. Pauli,away,2,1,extra_time,120,149,played,True,120,0,,0,,0,0,0,0,0,2,1,1
+64817,2006-09-12T18:45:00+00:00,2006-09-12,06/07,2006,CL,1,0,27,FC Bayern Munich,232,Spartak Moscow,home,4,0,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+53523,2006-09-16T13:30:00+00:00,2006-09-16,06/07,2006,L1,4,0,27,FC Bayern Munich,10,Arminia Bielefeld,away,1,2,regularly_terminated,90,149,played,True,24,0,,0,,0,0,0,0,0,1,0,1
+53529,2006-09-23T13:30:00+00:00,2006-09-23,06/07,2006,L1,5,0,27,FC Bayern Munich,8,Alemannia Aachen,home,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+64834,2006-09-27T18:45:00+00:00,2006-09-27,06/07,2006,CL,2,0,27,FC Bayern Munich,46,Inter Milan,away,2,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53544,2006-09-30T13:30:00+00:00,2006-09-30,06/07,2006,L1,6,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,0,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+64703,2006-10-07T16:00:00+00:00,2006-10-07,07/08,2007,EMQ,3,1,3299,England,5148,North Macedonia,home,0,0,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+64726,2006-10-11T17:00:00+00:00,2006-10-11,07/08,2007,EMQ,4,1,3299,England,3556,Croatia,away,0,2,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+53546,2006-10-14T13:30:00+00:00,2006-10-14,06/07,2006,L1,7,0,27,FC Bayern Munich,44,Hertha BSC,home,4,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+66328,2006-10-18T18:45:00+00:00,2006-10-18,06/07,2006,CL,3,0,27,FC Bayern Munich,336,Sporting CP,away,1,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53555,2006-10-21T13:30:00+00:00,2006-10-21,06/07,2006,L1,8,0,27,FC Bayern Munich,86,SV Werder Bremen,away,1,3,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+66102,2006-10-25T18:30:00+00:00,2006-10-25,06/07,2006,DFB,2,0,27,FC Bayern Munich,2,1.FC Kaiserslautern,home,1,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53564,2006-10-28T13:30:00+00:00,2006-10-28,06/07,2006,L1,9,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,2,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+66330,2006-10-31T20:45:00+00:00,2006-10-31,06/07,2006,CL,4,0,27,FC Bayern Munich,336,Sporting CP,home,0,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53574,2006-11-05T16:00:00+00:00,2006-11-05,06/07,2006,L1,10,0,27,FC Bayern Munich,33,FC Schalke 04,away,2,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53582,2006-11-08T19:00:00+00:00,2006-11-08,06/07,2006,L1,11,0,27,FC Bayern Munich,42,Hannover 96,home,0,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53594,2006-11-11T14:30:00+00:00,2006-11-11,06/07,2006,L1,12,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,3,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+1079255,2006-11-15T19:00:00+00:00,2006-11-15,06/07,2006,FS,2,1,3299,England,3379,Netherlands,away,1,1,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+53600,2006-11-18T14:30:00+00:00,2006-11-18,06/07,2006,L1,13,0,27,FC Bayern Munich,79,VfB Stuttgart,home,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+66331,2006-11-22T18:30:00+00:00,2006-11-22,06/07,2006,CL,5,0,27,FC Bayern Munich,232,Spartak Moscow,away,2,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53610,2006-11-25T14:30:00+00:00,2006-11-25,06/07,2006,L1,14,0,27,FC Bayern Munich,41,Hamburger SV,away,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53618,2006-12-02T14:30:00+00:00,2006-12-02,06/07,2006,L1,15,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,1,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+66334,2006-12-05T20:45:00+00:00,2006-12-05,06/07,2006,CL,6,0,27,FC Bayern Munich,46,Inter Milan,home,1,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53627,2006-12-09T14:30:00+00:00,2006-12-09,06/07,2006,L1,16,0,27,FC Bayern Munich,25,FC Energie Cottbus,home,2,1,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53640,2006-12-16T14:30:00+00:00,2006-12-16,06/07,2006,L1,17,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,4,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+66406,2006-12-20T20:30:00+00:00,2006-12-20,06/07,2006,DFB,3,0,27,FC Bayern Munich,8,Alemannia Aachen,away,2,4,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53645,2007-01-26T19:30:00+00:00,2007-01-26,06/07,2006,L1,18,0,27,FC Bayern Munich,16,Borussia Dortmund,away,2,3,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53660,2007-01-30T19:00:00+00:00,2007-01-30,06/07,2006,L1,19,0,27,FC Bayern Munich,80,VfL Bochum,home,0,0,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+53663,2007-02-02T19:30:00+00:00,2007-02-02,06/07,2006,L1,20,0,27,FC Bayern Munich,4,1.FC Nuremberg,away,0,3,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+1182100,2007-02-06T23:00:00+00:00,2007-02-06,06/07,2006,FS,1,1,3299,England,3375,Spain,home,0,1,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+53676,2007-02-11T16:00:00+00:00,2007-02-11,06/07,2006,L1,21,0,27,FC Bayern Munich,10,Arminia Bielefeld,home,1,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+53681,2007-02-17T14:30:00+00:00,2007-02-17,06/07,2006,L1,22,0,27,FC Bayern Munich,8,Alemannia Aachen,away,0,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+66500,2007-02-20T20:45:00+00:00,2007-02-20,06/07,2006,CL,7,0,27,FC Bayern Munich,418,Real Madrid,away,2,3,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,1,2,3,1
+53697,2007-02-24T14:30:00+00:00,2007-02-24,06/07,2006,L1,23,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+53699,2007-03-03T14:30:00+00:00,2007-03-03,06/07,2006,L1,24,0,27,FC Bayern Munich,44,Hertha BSC,away,3,2,regularly_terminated,90,92,played,True,66,0,,0,,0,0,0,0,0,2,1,1
+67337,2007-03-07T20:45:00+00:00,2007-03-07,06/07,2006,CL,8,0,27,FC Bayern Munich,418,Real Madrid,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+53708,2007-03-11T16:00:00+00:00,2007-03-11,06/07,2006,L1,25,0,27,FC Bayern Munich,86,SV Werder Bremen,home,1,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+53717,2007-03-17T14:30:00+00:00,2007-03-17,06/07,2006,L1,26,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,0,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+64759,2007-03-24T18:30:00+00:00,2007-03-24,07/08,2007,EMQ,7,1,3299,England,5547,Israel,away,0,0,regularly_terminated,90,458,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+64779,2007-03-28T19:00:00+00:00,2007-03-28,07/08,2007,EMQ,8,1,3299,England,10533,Andorra,away,3,0,regularly_terminated,90,458,played,True,90,0,,0,,0,0,0,0,1,3,0,0
+53727,2007-03-31T13:30:00+00:00,2007-03-31,06/07,2006,L1,27,0,27,FC Bayern Munich,33,FC Schalke 04,home,2,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+67385,2007-04-03T18:45:00+00:00,2007-04-03,06/07,2006,CL,9,0,27,FC Bayern Munich,5,AC Milan,away,2,2,regularly_terminated,90,92,played,True,90,0,,1,,0,0,0,0,0,2,2,1
+53735,2007-04-07T13:30:00+00:00,2007-04-07,06/07,2006,L1,28,0,27,FC Bayern Munich,42,Hannover 96,away,2,1,regularly_terminated,90,92,in squad,False,,,,,,,,,,,,,0
+67389,2007-04-11T18:45:00+00:00,2007-04-11,06/07,2006,CL,10,0,27,FC Bayern Munich,5,AC Milan,home,0,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+53747,2007-04-15T15:00:00+00:00,2007-04-15,06/07,2006,L1,29,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,2,1,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+53753,2007-04-21T13:30:00+00:00,2007-04-21,06/07,2006,L1,30,0,27,FC Bayern Munich,79,VfB Stuttgart,away,0,2,regularly_terminated,90,92,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+53763,2007-04-28T13:30:00+00:00,2007-04-28,06/07,2006,L1,31,0,27,FC Bayern Munich,41,Hamburger SV,home,1,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+53771,2007-05-05T13:30:00+00:00,2007-05-05,06/07,2006,L1,32,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,1,1,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+53780,2007-05-12T13:30:00+00:00,2007-05-12,06/07,2006,L1,33,0,27,FC Bayern Munich,25,FC Energie Cottbus,away,3,0,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+53793,2007-05-19T13:30:00+00:00,2007-05-19,06/07,2006,L1,34,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,5,2,regularly_terminated,90,92,not in squad,False,,,,,,,,,,,,,0
+1182101,2007-06-01T13:00:00+00:00,2007-06-01,06/07,2006,FS,1,1,3299,England,3439,Brazil,home,1,1,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+68655,2007-06-06T18:30:00+00:00,2007-06-06,07/08,2007,EMQ,9,1,3299,England,6133,Estonia,away,3,0,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+946240,2007-08-05T14:00:00+00:00,2007-08-05,07/08,2007,GBCS,1,0,985,Manchester United,631,Chelsea FC,away,4,1,penalty_shootout,120,4,not in squad,False,,,,,,,,,,,,,0
+74711,2007-08-12T15:00:00+00:00,2007-08-12,07/08,2007,GB1,1,0,985,Manchester United,1032,Reading FC,home,0,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81496,2007-08-15T17:45:00+00:00,2007-08-15,07/08,2007,GB1,2,0,985,Manchester United,1020,Portsmouth FC,away,1,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81509,2007-08-19T12:30:00+00:00,2007-08-19,07/08,2007,GB1,3,0,985,Manchester United,281,Manchester City,away,0,1,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1008562,2007-08-22T19:00:00+00:00,2007-08-22,07/08,2007,FS,1,1,3299,England,3262,Germany,home,1,2,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+81520,2007-08-26T15:00:00+00:00,2007-08-26,07/08,2007,GB1,4,0,985,Manchester United,148,Tottenham Hotspur,home,1,0,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+81528,2007-09-01T16:15:00+00:00,2007-09-01,07/08,2007,GB1,5,0,985,Manchester United,289,Sunderland AFC,home,1,0,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+84578,2007-09-08T16:00:00+00:00,2007-09-08,07/08,2007,EMQ,10,1,3299,England,5547,Israel,home,3,0,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+84620,2007-09-12T19:00:00+00:00,2007-09-12,07/08,2007,EMQ,11,1,3299,England,3448,Russia,home,3,0,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+81531,2007-09-15T11:00:00+00:00,2007-09-15,07/08,2007,GB1,6,0,985,Manchester United,29,Everton FC,away,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+83330,2007-09-19T17:45:00+00:00,2007-09-19,07/08,2007,CL,1,0,985,Manchester United,336,Sporting CP,away,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81550,2007-09-23T15:00:00+00:00,2007-09-23,07/08,2007,GB1,7,0,985,Manchester United,631,Chelsea FC,home,2,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+947039,2007-09-26T19:00:00+00:00,2007-09-26,07/08,2007,CGB,3,0,985,Manchester United,990,Coventry City,home,0,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81559,2007-09-29T16:15:00+00:00,2007-09-29,07/08,2007,GB1,8,0,985,Manchester United,337,Birmingham City,away,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+83339,2007-10-02T17:45:00+00:00,2007-10-02,07/08,2007,CL,2,0,985,Manchester United,12,AS Roma,home,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81567,2007-10-06T10:45:00+00:00,2007-10-06,07/08,2007,GB1,9,0,985,Manchester United,1071,Wigan Athletic,home,4,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+86175,2007-10-13T14:00:00+00:00,2007-10-13,07/08,2007,EMQ,12,1,3299,England,6133,Estonia,home,3,0,regularly_terminated,90,458,injured,False,,,,,,,,,,,,,0
+86202,2007-10-17T15:00:00+00:00,2007-10-17,07/08,2007,EMQ,13,1,3299,England,3448,Russia,away,1,2,regularly_terminated,90,458,injured,False,,,,,,,,,,,,,0
+81572,2007-10-20T16:15:00+00:00,2007-10-20,07/08,2007,GB1,10,0,985,Manchester United,405,Aston Villa,away,4,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+83352,2007-10-23T17:45:00+00:00,2007-10-23,07/08,2007,CL,3,0,985,Manchester United,338,Dynamo Kyiv,away,4,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+81586,2007-10-27T14:00:00+00:00,2007-10-27,07/08,2007,GB1,11,0,985,Manchester United,641,Middlesbrough FC,home,4,1,regularly_terminated,90,4,played,True,66,0,,0,,0,0,0,0,0,3,1,1
+81591,2007-11-03T12:45:00+00:00,2007-11-03,07/08,2007,GB1,12,0,985,Manchester United,11,Arsenal FC,away,2,2,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+83377,2007-11-07T19:45:00+00:00,2007-11-07,07/08,2007,CL,4,0,985,Manchester United,338,Dynamo Kyiv,home,4,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81606,2007-11-11T15:00:00+00:00,2007-11-11,07/08,2007,GB1,13,0,985,Manchester United,164,Blackburn Rovers,home,2,0,regularly_terminated,90,4,played,True,77,0,,0,,0,0,0,0,0,2,0,1
+86320,2007-11-16T20:00:00+00:00,2007-11-16,07/08,2007,FS,11,1,3299,England,3383,Austria,away,1,0,regularly_terminated,90,458,not in squad,False,,,,,,,,,,,,,0
+87039,2007-11-21T20:00:00+00:00,2007-11-21,07/08,2007,EMQ,15,1,3299,England,3556,Croatia,home,2,3,regularly_terminated,90,458,in squad,False,,,,,,,,,,,,,0
+81613,2007-11-24T15:00:00+00:00,2007-11-24,07/08,2007,GB1,14,0,985,Manchester United,355,Bolton Wanderers,away,0,1,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+83381,2007-11-27T19:45:00+00:00,2007-11-27,07/08,2007,CL,5,0,985,Manchester United,336,Sporting CP,home,2,1,regularly_terminated,90,4,played,False,11,0,,0,,0,0,0,0,0,1,0,1
+81625,2007-12-03T20:00:00+00:00,2007-12-03,07/08,2007,GB1,15,0,985,Manchester United,931,Fulham FC,home,2,0,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+81646,2007-12-08T15:00:00+00:00,2007-12-08,07/08,2007,GB1,16,0,985,Manchester United,22,Derby County,home,4,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+83405,2007-12-12T19:45:00+00:00,2007-12-12,07/08,2007,CL,6,0,985,Manchester United,12,AS Roma,away,1,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81635,2007-12-16T13:30:00+00:00,2007-12-16,07/08,2007,GB1,17,0,985,Manchester United,31,Liverpool FC,away,1,0,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+81657,2007-12-23T12:00:00+00:00,2007-12-23,07/08,2007,GB1,18,0,985,Manchester United,29,Everton FC,home,2,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81667,2007-12-26T15:00:00+00:00,2007-12-26,07/08,2007,GB1,19,0,985,Manchester United,289,Sunderland AFC,away,4,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81679,2007-12-29T15:00:00+00:00,2007-12-29,07/08,2007,GB1,20,0,985,Manchester United,379,West Ham United,away,1,2,regularly_terminated,90,4,played,True,80,0,,0,,0,0,0,0,0,1,1,1
+81687,2008-01-01T15:00:00+00:00,2008-01-01,07/08,2007,GB1,21,0,985,Manchester United,337,Birmingham City,home,1,0,regularly_terminated,90,4,played,False,15,0,,0,,0,0,0,0,0,0,0,1
+88443,2008-01-05T17:15:00+00:00,2008-01-05,07/08,2007,FAC,5,0,985,Manchester United,405,Aston Villa,away,2,0,regularly_terminated,90,4,played,False,11,0,,0,,0,0,0,0,0,2,0,1
+81697,2008-01-12T17:15:00+00:00,2008-01-12,07/08,2007,GB1,22,0,985,Manchester United,762,Newcastle United,home,6,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81708,2008-01-19T15:00:00+00:00,2008-01-19,07/08,2007,GB1,23,0,985,Manchester United,1032,Reading FC,away,2,0,regularly_terminated,90,4,played,True,70,0,,0,,0,0,0,0,0,0,0,1
+88672,2008-01-27T14:00:00+00:00,2008-01-27,07/08,2007,FAC,7,0,985,Manchester United,148,Tottenham Hotspur,home,3,1,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+81720,2008-01-30T20:00:00+00:00,2008-01-30,07/08,2007,GB1,24,0,985,Manchester United,1020,Portsmouth FC,home,2,0,regularly_terminated,90,4,played,False,17,0,,0,,0,0,0,0,0,0,0,1
+81729,2008-02-02T15:00:00+00:00,2008-02-02,07/08,2007,GB1,25,0,985,Manchester United,148,Tottenham Hotspur,away,1,1,regularly_terminated,90,4,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+1060184,2008-02-05T23:00:00+00:00,2008-02-05,07/08,2007,FS,5,1,3299,England,3384,Switzerland,home,2,1,regularly_terminated,90,518,played,False,17,0,,0,,0,0,0,0,0,0,0,0
+81737,2008-02-10T13:30:00+00:00,2008-02-10,07/08,2007,GB1,26,0,985,Manchester United,281,Manchester City,home,1,2,regularly_terminated,90,4,played,False,17,0,,0,,0,0,0,0,0,1,0,1
+88971,2008-02-16T17:15:00+00:00,2008-02-16,07/08,2007,FAC,8,0,985,Manchester United,11,Arsenal FC,home,4,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+88393,2008-02-20T19:45:00+00:00,2008-02-20,07/08,2007,CL,7,0,985,Manchester United,1041,Olympique Lyon,away,1,1,regularly_terminated,90,4,played,True,78,0,,0,,0,0,0,0,1,0,1,1
+81746,2008-02-23T17:15:00+00:00,2008-02-23,07/08,2007,GB1,27,0,985,Manchester United,762,Newcastle United,away,5,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+81756,2008-03-01T15:00:00+00:00,2008-03-01,07/08,2007,GB1,28,0,985,Manchester United,931,Fulham FC,away,3,0,regularly_terminated,90,4,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+88400,2008-03-04T19:45:00+00:00,2008-03-04,07/08,2007,CL,8,0,985,Manchester United,1041,Olympique Lyon,home,1,0,regularly_terminated,90,4,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+89820,2008-03-08T12:45:00+00:00,2008-03-08,07/08,2007,FAC,10,0,985,Manchester United,1020,Portsmouth FC,home,0,1,regularly_terminated,90,4,played,True,68,0,,0,,0,0,0,0,0,0,0,1
+81763,2008-03-15T15:00:00+00:00,2008-03-15,07/08,2007,GB1,29,0,985,Manchester United,22,Derby County,away,1,0,regularly_terminated,90,4,in squad,False,,,,,,,,,,,,,0
+81775,2008-03-19T20:00:00+00:00,2008-03-19,07/08,2007,GB1,30,0,985,Manchester United,355,Bolton Wanderers,home,2,0,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+81786,2008-03-23T13:30:00+00:00,2008-03-23,07/08,2007,GB1,31,0,985,Manchester United,31,Liverpool FC,home,3,0,regularly_terminated,90,4,in squad,False,,,,,,,,,,,,,0
+1182102,2008-03-25T23:00:00+00:00,2008-03-25,07/08,2007,FS,4,1,3299,England,3377,France,away,0,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+81796,2008-03-29T17:15:00+00:00,2008-03-29,07/08,2007,GB1,32,0,985,Manchester United,405,Aston Villa,home,4,0,regularly_terminated,90,4,played,False,30,0,,0,,0,0,0,0,0,1,0,1
+90145,2008-04-01T18:45:00+00:00,2008-04-01,07/08,2007,CL,9,0,985,Manchester United,12,AS Roma,away,2,0,regularly_terminated,90,4,played,False,35,0,,0,,0,0,0,0,0,1,0,1
+81807,2008-04-06T11:30:00+00:00,2008-04-06,07/08,2007,GB1,33,0,985,Manchester United,641,Middlesbrough FC,away,2,2,regularly_terminated,90,4,played,False,23,0,,0,,0,0,0,0,0,1,0,1
+90149,2008-04-09T18:45:00+00:00,2008-04-09,07/08,2007,CL,10,0,985,Manchester United,12,AS Roma,home,1,0,regularly_terminated,90,4,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+81816,2008-04-13T14:00:00+00:00,2008-04-13,07/08,2007,GB1,34,0,985,Manchester United,11,Arsenal FC,home,2,1,regularly_terminated,90,4,played,True,89,1,,0,,0,0,0,0,0,2,1,1
+81823,2008-04-19T15:15:00+00:00,2008-04-19,07/08,2007,GB1,35,0,985,Manchester United,164,Blackburn Rovers,away,1,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+90882,2008-04-23T17:45:00+00:00,2008-04-23,07/08,2007,CL,11,0,985,Manchester United,131,FC Barcelona,away,0,0,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+81832,2008-04-26T10:45:00+00:00,2008-04-26,07/08,2007,GB1,36,0,985,Manchester United,631,Chelsea FC,away,1,2,regularly_terminated,90,4,played,False,76,0,,0,,0,0,0,0,1,1,2,1
+90903,2008-04-29T17:45:00+00:00,2008-04-29,07/08,2007,CL,12,0,985,Manchester United,131,FC Barcelona,home,1,0,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+81852,2008-05-03T12:45:00+00:00,2008-05-03,07/08,2007,GB1,37,0,985,Manchester United,379,West Ham United,home,4,1,regularly_terminated,90,4,played,True,90,0,,1,,0,0,0,0,0,4,1,1
+81860,2008-05-11T13:00:00+00:00,2008-05-11,07/08,2007,GB1,38,0,985,Manchester United,1071,Wigan Athletic,away,2,0,regularly_terminated,90,4,played,False,23,0,,0,,0,0,0,0,0,1,0,1
+909764,2008-05-21T18:45:00+00:00,2008-05-21,07/08,2007,CL,15,0,985,Manchester United,631,Chelsea FC,home,6,5,penalty_shootout,120,4,played,True,120,0,,0,,0,0,0,0,0,1,1,1
+1182103,2008-05-27T22:00:00+00:00,2008-05-27,07/08,2007,FS,1,1,3299,England,3505,United States,home,2,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+946239,2008-08-10T14:00:00+00:00,2008-08-10,08/09,2008,GBCS,1,0,985,Manchester United,1020,Portsmouth FC,home,3,1,penalty_shootout,120,4,injured,False,,,,,,,,,,,,,0
+921447,2008-08-17T15:00:00+00:00,2008-08-17,08/09,2008,GB1,1,0,985,Manchester United,762,Newcastle United,home,1,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+921457,2008-08-25T19:00:00+00:00,2008-08-25,08/09,2008,GB1,2,0,985,Manchester United,1020,Portsmouth FC,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+948802,2008-08-29T18:45:00+00:00,2008-08-29,08/09,2008,USC,1,0,985,Manchester United,964,Zenit St. Petersburg,home,1,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923130,2008-09-13T11:45:00+00:00,2008-09-13,08/09,2008,GB1,4,0,985,Manchester United,31,Liverpool FC,away,1,2,regularly_terminated,90,4,played,False,24,0,,0,,0,0,0,0,0,0,1,1
+923737,2008-09-17T18:45:00+00:00,2008-09-17,08/09,2008,CL,1,0,985,Manchester United,1050,Villarreal CF,home,0,0,regularly_terminated,90,4,played,True,62,0,,0,,0,0,0,0,0,0,0,1
+923950,2008-09-21T13:00:00+00:00,2008-09-21,08/09,2008,GB1,5,0,985,Manchester United,631,Chelsea FC,away,1,1,regularly_terminated,90,4,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+929554,2008-09-23T19:00:00+00:00,2008-09-23,08/09,2008,CGB,3,0,985,Manchester United,641,Middlesbrough FC,home,3,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923959,2008-09-27T14:00:00+00:00,2008-09-27,08/09,2008,GB1,6,0,985,Manchester United,355,Bolton Wanderers,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923849,2008-09-30T18:45:00+00:00,2008-09-30,08/09,2008,CL,2,0,985,Manchester United,1053,Aalborg BK,away,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923965,2008-10-04T16:30:00+00:00,2008-10-04,08/09,2008,GB1,7,0,985,Manchester United,164,Blackburn Rovers,away,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+926248,2008-10-18T16:30:00+00:00,2008-10-18,08/09,2008,GB1,8,0,985,Manchester United,984,West Bromwich Albion,home,4,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923864,2008-10-21T18:45:00+00:00,2008-10-21,08/09,2008,CL,3,0,985,Manchester United,371,Celtic FC,home,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+926252,2008-10-25T11:00:00+00:00,2008-10-25,08/09,2008,GB1,9,0,985,Manchester United,29,Everton FC,away,1,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+926271,2008-10-29T20:00:00+00:00,2008-10-29,08/09,2008,GB1,10,0,985,Manchester United,379,West Ham United,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+926283,2008-11-01T15:00:00+00:00,2008-11-01,08/09,2008,GB1,11,0,985,Manchester United,3008,Hull City,home,4,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923888,2008-11-05T19:45:00+00:00,2008-11-05,08/09,2008,CL,4,0,985,Manchester United,371,Celtic FC,away,1,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+928537,2008-11-08T12:45:00+00:00,2008-11-08,08/09,2008,GB1,12,0,985,Manchester United,11,Arsenal FC,away,1,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+929559,2008-11-11T20:00:00+00:00,2008-11-11,08/09,2008,CGB,4,0,985,Manchester United,1039,Queens Park Rangers,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+928551,2008-11-15T15:00:00+00:00,2008-11-15,08/09,2008,GB1,13,0,985,Manchester United,512,Stoke City,home,5,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+928557,2008-11-22T17:30:00+00:00,2008-11-22,08/09,2008,GB1,14,0,985,Manchester United,405,Aston Villa,away,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923896,2008-11-25T19:45:00+00:00,2008-11-25,08/09,2008,CL,5,0,985,Manchester United,1050,Villarreal CF,away,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+930685,2008-11-30T13:30:00+00:00,2008-11-30,08/09,2008,GB1,15,0,985,Manchester United,281,Manchester City,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+931483,2008-12-03T20:00:00+00:00,2008-12-03,08/09,2008,CGB,5,0,985,Manchester United,164,Blackburn Rovers,home,5,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+930694,2008-12-06T17:30:00+00:00,2008-12-06,08/09,2008,GB1,16,0,985,Manchester United,289,Sunderland AFC,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923920,2008-12-10T19:45:00+00:00,2008-12-10,08/09,2008,CL,6,0,985,Manchester United,1053,Aalborg BK,home,2,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+930705,2008-12-13T17:30:00+00:00,2008-12-13,08/09,2008,GB1,17,0,985,Manchester United,148,Tottenham Hotspur,away,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+986420,2008-12-17T23:00:00+00:00,2008-12-17,08/09,2008,KLUB,3,0,985,Manchester United,596,Gamba Osaka,away,5,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+986423,2008-12-20T23:00:00+00:00,2008-12-20,08/09,2008,KLUB,5,0,985,Manchester United,9855,LDU Quito,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+930725,2008-12-26T12:45:00+00:00,2008-12-26,08/09,2008,GB1,19,0,985,Manchester United,512,Stoke City,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+930737,2008-12-29T20:00:00+00:00,2008-12-29,08/09,2008,GB1,20,0,985,Manchester United,641,Middlesbrough FC,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+933468,2009-01-04T16:00:00+00:00,2009-01-04,08/09,2008,FAC,5,0,985,Manchester United,180,Southampton FC,away,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+933809,2009-01-07T19:45:00+00:00,2009-01-07,08/09,2008,CGB,6,0,985,Manchester United,22,Derby County,away,0,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+933611,2009-01-11T16:00:00+00:00,2009-01-11,08/09,2008,GB1,21,0,985,Manchester United,631,Chelsea FC,home,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+930713,2009-01-14T20:00:00+00:00,2009-01-14,08/09,2008,GB1,18,0,985,Manchester United,1071,Wigan Athletic,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+933613,2009-01-17T15:00:00+00:00,2009-01-17,08/09,2008,GB1,22,0,985,Manchester United,355,Bolton Wanderers,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+933826,2009-01-20T19:45:00+00:00,2009-01-20,08/09,2008,CGB,7,0,985,Manchester United,22,Derby County,home,4,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+934692,2009-01-24T17:15:00+00:00,2009-01-24,08/09,2008,FAC,7,0,985,Manchester United,148,Tottenham Hotspur,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+934244,2009-01-27T20:15:00+00:00,2009-01-27,08/09,2008,GB1,23,0,985,Manchester United,984,West Bromwich Albion,away,5,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+934260,2009-01-31T20:00:00+00:00,2009-01-31,08/09,2008,GB1,24,0,985,Manchester United,29,Everton FC,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+934270,2009-02-08T16:00:00+00:00,2009-02-08,08/09,2008,GB1,25,0,985,Manchester United,379,West Ham United,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+936634,2009-02-15T16:30:00+00:00,2009-02-15,08/09,2008,FAC,9,0,985,Manchester United,22,Derby County,away,4,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+923122,2009-02-18T20:00:00+00:00,2009-02-18,08/09,2008,GB1,3,0,985,Manchester United,931,Fulham FC,home,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+936003,2009-02-21T17:30:00+00:00,2009-02-21,08/09,2008,GB1,26,0,985,Manchester United,164,Blackburn Rovers,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+933241,2009-02-24T19:45:00+00:00,2009-02-24,08/09,2008,CL,7,0,985,Manchester United,46,Inter Milan,away,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+934740,2009-03-01T15:00:00+00:00,2009-03-01,08/09,2008,CGB,8,0,985,Manchester United,148,Tottenham Hotspur,home,4,1,penalty_shootout,120,4,injured,False,,,,,,,,,,,,,0
+936026,2009-03-04T19:45:00+00:00,2009-03-04,08/09,2008,GB1,28,0,985,Manchester United,762,Newcastle United,away,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+938314,2009-03-07T17:15:00+00:00,2009-03-07,08/09,2008,FAC,11,0,985,Manchester United,931,Fulham FC,away,4,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+933249,2009-03-11T19:45:00+00:00,2009-03-11,08/09,2008,CL,8,0,985,Manchester United,46,Inter Milan,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+936034,2009-03-14T12:45:00+00:00,2009-03-14,08/09,2008,GB1,29,0,985,Manchester United,31,Liverpool FC,home,1,4,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+936041,2009-03-21T15:00:00+00:00,2009-03-21,08/09,2008,GB1,30,0,985,Manchester United,931,Fulham FC,away,0,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+940300,2009-04-05T15:00:00+00:00,2009-04-05,08/09,2008,GB1,31,0,985,Manchester United,405,Aston Villa,home,3,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+940381,2009-04-07T18:45:00+00:00,2009-04-07,08/09,2008,CL,9,0,985,Manchester United,720,FC Porto,home,2,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+940347,2009-04-11T14:00:00+00:00,2009-04-11,08/09,2008,GB1,32,0,985,Manchester United,289,Sunderland AFC,away,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+940385,2009-04-15T18:45:00+00:00,2009-04-15,08/09,2008,CL,10,0,985,Manchester United,720,FC Porto,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+940166,2009-04-19T15:00:00+00:00,2009-04-19,08/09,2008,FAC,12,0,985,Manchester United,29,Everton FC,home,2,4,penalty_shootout,120,4,injured,False,,,,,,,,,,,,,0
+936013,2009-04-22T19:00:00+00:00,2009-04-22,08/09,2008,GB1,27,0,985,Manchester United,1020,Portsmouth FC,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+940370,2009-04-25T16:30:00+00:00,2009-04-25,08/09,2008,GB1,34,0,985,Manchester United,148,Tottenham Hotspur,home,5,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+945555,2009-04-29T18:45:00+00:00,2009-04-29,08/09,2008,CL,11,0,985,Manchester United,11,Arsenal FC,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+943631,2009-05-02T11:45:00+00:00,2009-05-02,08/09,2008,GB1,35,0,985,Manchester United,641,Middlesbrough FC,away,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+945977,2009-05-05T18:45:00+00:00,2009-05-05,08/09,2008,CL,12,0,985,Manchester United,11,Arsenal FC,away,3,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+943640,2009-05-10T12:30:00+00:00,2009-05-10,08/09,2008,GB1,36,0,985,Manchester United,281,Manchester City,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+946596,2009-05-13T19:00:00+00:00,2009-05-13,08/09,2008,GB1,33,0,985,Manchester United,1071,Wigan Athletic,away,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+943643,2009-05-16T11:45:00+00:00,2009-05-16,08/09,2008,GB1,37,0,985,Manchester United,11,Arsenal FC,home,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+943657,2009-05-24T15:00:00+00:00,2009-05-24,08/09,2008,GB1,38,0,985,Manchester United,3008,Hull City,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+946099,2009-05-27T18:45:00+00:00,2009-05-27,08/09,2008,CL,13,0,985,Manchester United,131,FC Barcelona,away,0,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+956401,2009-08-09T14:00:00+00:00,2009-08-09,09/10,2009,GBCS,1,0,985,Manchester United,631,Chelsea FC,home,3,6,penalty_shootout,120,4,injured,False,,,,,,,,,,,,,0
+954257,2009-08-16T12:30:00+00:00,2009-08-16,09/10,2009,GB1,1,0,985,Manchester United,337,Birmingham City,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954263,2009-08-19T18:45:00+00:00,2009-08-19,09/10,2009,GB1,2,0,985,Manchester United,1132,Burnley FC,away,0,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954277,2009-08-22T14:00:00+00:00,2009-08-22,09/10,2009,GB1,3,0,985,Manchester United,1071,Wigan Athletic,away,5,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954284,2009-08-29T16:15:00+00:00,2009-08-29,09/10,2009,GB1,4,0,985,Manchester United,11,Arsenal FC,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954297,2009-09-12T16:30:00+00:00,2009-09-12,09/10,2009,GB1,5,0,985,Manchester United,148,Tottenham Hotspur,away,3,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+972454,2009-09-15T18:45:00+00:00,2009-09-15,09/10,2009,CL,1,0,985,Manchester United,114,Beşiktaş JK,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954521,2009-09-20T12:30:00+00:00,2009-09-20,09/10,2009,GB1,6,0,985,Manchester United,281,Manchester City,home,4,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+971271,2009-09-23T19:00:00+00:00,2009-09-23,09/10,2009,CGB,3,0,985,Manchester United,543,Wolverhampton Wanderers,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954530,2009-09-26T14:00:00+00:00,2009-09-26,09/10,2009,GB1,7,0,985,Manchester United,512,Stoke City,away,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+972457,2009-09-30T18:45:00+00:00,2009-09-30,09/10,2009,CL,2,0,985,Manchester United,82,VfL Wolfsburg,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954541,2009-10-03T16:30:00+00:00,2009-10-03,09/10,2009,GB1,8,0,985,Manchester United,289,Sunderland AFC,home,2,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954549,2009-10-17T14:00:00+00:00,2009-10-17,09/10,2009,GB1,9,0,985,Manchester United,355,Bolton Wanderers,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+972458,2009-10-21T18:45:00+00:00,2009-10-21,09/10,2009,CL,3,0,985,Manchester United,2410,CSKA Moscow,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+954559,2009-10-25T14:00:00+00:00,2009-10-25,09/10,2009,GB1,10,0,985,Manchester United,31,Liverpool FC,away,0,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+974564,2009-10-27T19:45:00+00:00,2009-10-27,09/10,2009,CGB,4,0,985,Manchester United,349,Barnsley FC,away,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+960962,2009-10-31T17:30:00+00:00,2009-10-31,09/10,2009,GB1,11,0,985,Manchester United,164,Blackburn Rovers,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+972460,2009-11-03T19:45:00+00:00,2009-11-03,09/10,2009,CL,4,0,985,Manchester United,2410,CSKA Moscow,home,3,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+960972,2009-11-08T16:00:00+00:00,2009-11-08,09/10,2009,GB1,12,0,985,Manchester United,631,Chelsea FC,away,0,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+960980,2009-11-21T17:30:00+00:00,2009-11-21,09/10,2009,GB1,13,0,985,Manchester United,29,Everton FC,home,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+972463,2009-11-25T19:45:00+00:00,2009-11-25,09/10,2009,CL,5,0,985,Manchester United,114,Beşiktaş JK,home,0,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+960988,2009-11-28T15:00:00+00:00,2009-11-28,09/10,2009,GB1,14,0,985,Manchester United,1020,Portsmouth FC,away,4,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+981629,2009-12-01T20:00:00+00:00,2009-12-01,09/10,2009,CGB,5,0,985,Manchester United,148,Tottenham Hotspur,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+961002,2009-12-05T15:00:00+00:00,2009-12-05,09/10,2009,GB1,15,0,985,Manchester United,379,West Ham United,away,4,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+972464,2009-12-08T19:45:00+00:00,2009-12-08,09/10,2009,CL,6,0,985,Manchester United,82,VfL Wolfsburg,away,3,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+961011,2009-12-12T17:30:00+00:00,2009-12-12,09/10,2009,GB1,16,0,985,Manchester United,405,Aston Villa,home,0,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+961018,2009-12-15T20:00:00+00:00,2009-12-15,09/10,2009,GB1,17,0,985,Manchester United,543,Wolverhampton Wanderers,home,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+961029,2009-12-19T15:00:00+00:00,2009-12-19,09/10,2009,GB1,18,0,985,Manchester United,931,Fulham FC,away,0,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+961039,2009-12-27T16:00:00+00:00,2009-12-27,09/10,2009,GB1,19,0,985,Manchester United,3008,Hull City,away,3,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+961051,2009-12-30T20:00:00+00:00,2009-12-30,09/10,2009,GB1,20,0,985,Manchester United,1071,Wigan Athletic,home,5,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+988799,2010-01-03T13:00:00+00:00,2010-01-03,09/10,2009,FAC,5,0,985,Manchester United,399,Leeds United,home,0,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961056,2010-01-09T17:30:00+00:00,2010-01-09,09/10,2009,GB1,21,0,985,Manchester United,337,Birmingham City,away,1,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961070,2010-01-16T15:00:00+00:00,2010-01-16,09/10,2009,GB1,22,0,985,Manchester United,1132,Burnley FC,home,3,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+986977,2010-01-19T20:00:00+00:00,2010-01-19,09/10,2009,CGB,6,0,985,Manchester United,281,Manchester City,away,1,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961075,2010-01-23T15:00:00+00:00,2010-01-23,09/10,2009,GB1,23,0,985,Manchester United,3008,Hull City,home,4,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+986978,2010-01-27T20:00:00+00:00,2010-01-27,09/10,2009,CGB,7,0,985,Manchester United,281,Manchester City,home,3,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961085,2010-01-31T16:00:00+00:00,2010-01-31,09/10,2009,GB1,24,0,985,Manchester United,11,Arsenal FC,away,3,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961101,2010-02-06T15:00:00+00:00,2010-02-06,09/10,2009,GB1,25,0,985,Manchester United,1020,Portsmouth FC,home,5,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961111,2010-02-10T19:45:00+00:00,2010-02-10,09/10,2009,GB1,26,0,985,Manchester United,405,Aston Villa,away,1,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+988844,2010-02-16T19:45:00+00:00,2010-02-16,09/10,2009,CL,7,0,985,Manchester United,5,AC Milan,away,3,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961118,2010-02-20T15:00:00+00:00,2010-02-20,09/10,2009,GB1,27,0,985,Manchester United,29,Everton FC,away,1,3,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961131,2010-02-23T20:00:00+00:00,2010-02-23,09/10,2009,GB1,28,0,985,Manchester United,379,West Ham United,home,3,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+995285,2010-02-28T15:00:00+00:00,2010-02-28,09/10,2009,CGB,8,0,985,Manchester United,405,Aston Villa,away,2,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961143,2010-03-06T17:30:00+00:00,2010-03-06,09/10,2009,GB1,29,0,985,Manchester United,543,Wolverhampton Wanderers,away,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+988849,2010-03-10T19:45:00+00:00,2010-03-10,09/10,2009,CL,8,0,985,Manchester United,5,AC Milan,home,4,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961151,2010-03-14T13:30:00+00:00,2010-03-14,09/10,2009,GB1,30,0,985,Manchester United,931,Fulham FC,home,3,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+965770,2010-03-18T19:00:00+00:00,2010-03-18,09/10,2009,GBRN,8,0,9251,Manchester United U21,24214,Burnley FC U21,home,2,0,regularly_terminated,90,7286,played,True,45,0,,0,,0,0,0,0,0,1,0,0
+961159,2010-03-21T13:30:00+00:00,2010-03-21,09/10,2009,GB1,31,0,985,Manchester United,31,Liverpool FC,home,2,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961166,2010-03-27T17:30:00+00:00,2010-03-27,09/10,2009,GB1,32,0,985,Manchester United,355,Bolton Wanderers,away,4,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1003664,2010-03-30T18:45:00+00:00,2010-03-30,09/10,2009,CL,9,0,985,Manchester United,27,FC Bayern Munich,away,1,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961181,2010-04-03T11:45:00+00:00,2010-04-03,09/10,2009,GB1,33,0,985,Manchester United,631,Chelsea FC,home,1,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1003668,2010-04-07T18:45:00+00:00,2010-04-07,09/10,2009,CL,10,0,985,Manchester United,27,FC Bayern Munich,home,3,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961186,2010-04-11T12:30:00+00:00,2010-04-11,09/10,2009,GB1,34,0,985,Manchester United,164,Blackburn Rovers,away,0,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961199,2010-04-17T11:45:00+00:00,2010-04-17,09/10,2009,GB1,35,0,985,Manchester United,281,Manchester City,away,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+961211,2010-04-24T11:45:00+00:00,2010-04-24,09/10,2009,GB1,36,0,985,Manchester United,148,Tottenham Hotspur,home,3,1,regularly_terminated,90,4,in squad,False,,,,,,,,,,,,,0
+961222,2010-05-02T15:00:00+00:00,2010-05-02,09/10,2009,GB1,37,0,985,Manchester United,289,Sunderland AFC,away,1,0,regularly_terminated,90,4,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+961232,2010-05-09T15:00:00+00:00,2010-05-09,09/10,2009,GB1,38,0,985,Manchester United,512,Stoke City,home,4,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1043651,2010-08-08T14:00:00+00:00,2010-08-08,10/11,2010,GBCS,1,0,985,Manchester United,631,Chelsea FC,away,3,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1028915,2010-08-16T19:00:00+00:00,2010-08-16,10/11,2010,GB1,1,0,985,Manchester United,762,Newcastle United,home,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1028931,2010-08-22T15:00:00+00:00,2010-08-22,10/11,2010,GB1,2,0,985,Manchester United,931,Fulham FC,away,2,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1028962,2010-08-28T16:30:00+00:00,2010-08-28,10/11,2010,GB1,3,0,985,Manchester United,379,West Ham United,home,3,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029365,2010-09-11T11:45:00+00:00,2010-09-11,10/11,2010,GB1,4,0,985,Manchester United,29,Everton FC,away,3,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1050073,2010-09-14T18:45:00+00:00,2010-09-14,10/11,2010,CL,1,0,985,Manchester United,124,Rangers FC,home,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029377,2010-09-19T12:30:00+00:00,2010-09-19,10/11,2010,GB1,5,0,985,Manchester United,31,Liverpool FC,home,3,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1050889,2010-09-22T18:45:00+00:00,2010-09-22,10/11,2010,CGB,3,0,985,Manchester United,2964,Scunthorpe United,away,5,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029386,2010-09-26T11:00:00+00:00,2010-09-26,10/11,2010,GB1,6,0,985,Manchester United,355,Bolton Wanderers,away,2,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1050096,2010-09-29T18:45:00+00:00,2010-09-29,10/11,2010,CL,2,0,985,Manchester United,1049,Valencia CF,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029398,2010-10-02T14:00:00+00:00,2010-10-02,10/11,2010,GB1,7,0,985,Manchester United,289,Sunderland AFC,away,0,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029410,2010-10-16T14:00:00+00:00,2010-10-16,10/11,2010,GB1,8,0,985,Manchester United,984,West Bromwich Albion,home,2,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1050113,2010-10-20T18:45:00+00:00,2010-10-20,10/11,2010,CL,3,0,985,Manchester United,20,Bursaspor,home,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029417,2010-10-24T12:30:00+00:00,2010-10-24,10/11,2010,GB1,9,0,985,Manchester United,512,Stoke City,away,2,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1055569,2010-10-26T19:00:00+00:00,2010-10-26,10/11,2010,CGB,4,0,985,Manchester United,543,Wolverhampton Wanderers,home,3,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029430,2010-10-30T16:30:00+00:00,2010-10-30,10/11,2010,GB1,10,0,985,Manchester United,148,Tottenham Hotspur,home,2,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1050121,2010-11-02T19:45:00+00:00,2010-11-02,10/11,2010,CL,4,0,985,Manchester United,20,Bursaspor,away,3,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029440,2010-11-06T15:00:00+00:00,2010-11-06,10/11,2010,GB1,11,0,985,Manchester United,543,Wolverhampton Wanderers,home,2,1,regularly_terminated,90,4,played,True,10,0,,0,,0,0,0,0,0,0,0,1
+1029450,2010-11-10T20:00:00+00:00,2010-11-10,10/11,2010,GB1,12,0,985,Manchester United,281,Manchester City,away,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029453,2010-11-13T12:45:00+00:00,2010-11-13,10/11,2010,GB1,13,0,985,Manchester United,405,Aston Villa,away,2,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029470,2010-11-20T15:00:00+00:00,2010-11-20,10/11,2010,GB1,14,0,985,Manchester United,1071,Wigan Athletic,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1050145,2010-11-24T19:45:00+00:00,2010-11-24,10/11,2010,CL,5,0,985,Manchester United,124,Rangers FC,away,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029477,2010-11-27T15:00:00+00:00,2010-11-27,10/11,2010,GB1,15,0,985,Manchester United,164,Blackburn Rovers,home,7,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1061373,2010-11-30T19:45:00+00:00,2010-11-30,10/11,2010,CGB,5,0,985,Manchester United,379,West Ham United,away,0,4,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1050153,2010-12-07T19:45:00+00:00,2010-12-07,10/11,2010,CL,6,0,985,Manchester United,1049,Valencia CF,home,1,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029512,2010-12-13T20:00:00+00:00,2010-12-13,10/11,2010,GB1,17,0,985,Manchester United,11,Arsenal FC,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029536,2010-12-26T15:00:00+00:00,2010-12-26,10/11,2010,GB1,19,0,985,Manchester United,289,Sunderland AFC,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029539,2010-12-28T20:00:00+00:00,2010-12-28,10/11,2010,GB1,20,0,985,Manchester United,337,Birmingham City,away,1,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029556,2011-01-01T12:45:00+00:00,2011-01-01,10/11,2010,GB1,21,0,985,Manchester United,984,West Bromwich Albion,away,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029563,2011-01-04T20:00:00+00:00,2011-01-04,10/11,2010,GB1,22,0,985,Manchester United,512,Stoke City,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1072073,2011-01-09T13:30:00+00:00,2011-01-09,10/11,2010,FAC,5,0,985,Manchester United,31,Liverpool FC,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029575,2011-01-16T16:10:00+00:00,2011-01-16,10/11,2010,GB1,23,0,985,Manchester United,148,Tottenham Hotspur,away,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029586,2011-01-22T15:00:00+00:00,2011-01-22,10/11,2010,GB1,24,0,985,Manchester United,337,Birmingham City,home,5,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1067564,2011-01-25T19:30:00+00:00,2011-01-25,10/11,2010,GB1,16,0,985,Manchester United,1181,Blackpool FC,away,3,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1074691,2011-01-29T17:15:00+00:00,2011-01-29,10/11,2010,FAC,7,0,985,Manchester United,180,Southampton FC,away,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029595,2011-02-01T20:00:00+00:00,2011-02-01,10/11,2010,GB1,25,0,985,Manchester United,405,Aston Villa,home,3,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029608,2011-02-05T17:30:00+00:00,2011-02-05,10/11,2010,GB1,26,0,985,Manchester United,543,Wolverhampton Wanderers,away,1,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029616,2011-02-12T12:45:00+00:00,2011-02-12,10/11,2010,GB1,27,0,985,Manchester United,281,Manchester City,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1079856,2011-02-19T17:15:00+00:00,2011-02-19,10/11,2010,FAC,9,0,985,Manchester United,3537,Crawley Town,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1069437,2011-02-23T19:45:00+00:00,2011-02-23,10/11,2010,CL,7,0,985,Manchester United,244,Olympique Marseille,away,0,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029627,2011-02-26T15:00:00+00:00,2011-02-26,10/11,2010,GB1,28,0,985,Manchester United,1071,Wigan Athletic,away,4,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029522,2011-03-01T19:45:00+00:00,2011-03-01,10/11,2010,GB1,18,0,985,Manchester United,631,Chelsea FC,away,1,2,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029634,2011-03-06T13:30:00+00:00,2011-03-06,10/11,2010,GB1,29,0,985,Manchester United,31,Liverpool FC,away,1,3,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1082898,2011-03-12T17:15:00+00:00,2011-03-12,10/11,2010,FAC,11,0,985,Manchester United,11,Arsenal FC,home,2,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1083671,2011-03-15T19:45:00+00:00,2011-03-15,10/11,2010,CL,8,0,985,Manchester United,244,Olympique Marseille,home,2,1,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029643,2011-03-19T15:00:00+00:00,2011-03-19,10/11,2010,GB1,30,0,985,Manchester United,355,Bolton Wanderers,home,1,0,regularly_terminated,90,4,injured,False,,,,,,,,,,,,,0
+1029657,2011-04-02T11:45:00+00:00,2011-04-02,10/11,2010,GB1,31,0,985,Manchester United,379,West Ham United,away,4,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1088511,2011-04-06T18:45:00+00:00,2011-04-06,10/11,2010,CL,9,0,985,Manchester United,631,Chelsea FC,away,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029665,2011-04-09T14:00:00+00:00,2011-04-09,10/11,2010,GB1,32,0,985,Manchester United,931,Fulham FC,home,2,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1088515,2011-04-12T18:45:00+00:00,2011-04-12,10/11,2010,CL,10,0,985,Manchester United,631,Chelsea FC,home,2,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1089876,2011-04-16T16:15:00+00:00,2011-04-16,10/11,2010,FAC,12,0,985,Manchester United,281,Manchester City,away,0,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029674,2011-04-19T18:45:00+00:00,2011-04-19,10/11,2010,GB1,33,0,985,Manchester United,762,Newcastle United,away,0,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029685,2011-04-23T11:45:00+00:00,2011-04-23,10/11,2010,GB1,34,0,985,Manchester United,29,Everton FC,home,1,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1093387,2011-04-26T18:45:00+00:00,2011-04-26,10/11,2010,CL,11,0,985,Manchester United,33,FC Schalke 04,away,2,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029689,2011-05-01T13:05:00+00:00,2011-05-01,10/11,2010,GB1,35,0,985,Manchester United,11,Arsenal FC,away,0,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1093388,2011-05-04T18:45:00+00:00,2011-05-04,10/11,2010,CL,12,0,985,Manchester United,33,FC Schalke 04,home,4,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029703,2011-05-08T15:00:00+00:00,2011-05-08,10/11,2010,GB1,36,0,985,Manchester United,631,Chelsea FC,home,2,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029711,2011-05-14T11:45:00+00:00,2011-05-14,10/11,2010,GB1,37,0,985,Manchester United,164,Blackburn Rovers,away,1,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1029723,2011-05-22T15:00:00+00:00,2011-05-22,10/11,2010,GB1,38,0,985,Manchester United,1181,Blackpool FC,home,4,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1102390,2011-05-28T18:45:00+00:00,2011-05-28,10/11,2010,CL,13,0,985,Manchester United,131,FC Barcelona,away,1,3,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1124329,2011-08-07T13:30:00+00:00,2011-08-07,11/12,2011,GBCS,1,0,985,Manchester United,281,Manchester City,home,3,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1131353,2011-08-14T15:00:00+00:00,2011-08-14,11/12,2011,GB1,1,0,985,Manchester United,984,West Bromwich Albion,away,2,1,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1131360,2011-08-22T19:00:00+00:00,2011-08-22,11/12,2011,GB1,2,0,985,Manchester United,148,Tottenham Hotspur,home,3,0,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1131369,2011-08-28T15:00:00+00:00,2011-08-28,11/12,2011,GB1,3,0,985,Manchester United,11,Arsenal FC,home,8,2,regularly_terminated,90,4,not in squad,False,,,,,,,,,,,,,0
+1131379,2011-09-10T14:00:00+00:00,2011-09-10,11/12,2011,GB1,4,0,281,Manchester City,1071,Wigan Athletic,home,3,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141848,2011-09-14T18:45:00+00:00,2011-09-14,11/12,2011,CL,1,0,281,Manchester City,6195,SSC Napoli,home,1,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131389,2011-09-18T14:00:00+00:00,2011-09-18,11/12,2011,GB1,5,0,281,Manchester City,931,Fulham FC,away,2,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1150074,2011-09-21T18:45:00+00:00,2011-09-21,11/12,2011,CGB,4,0,281,Manchester City,337,Birmingham City,home,2,0,regularly_terminated,90,524,played,True,57,1,,0,,0,0,0,0,0,2,0,1
+1131398,2011-09-24T11:45:00+00:00,2011-09-24,11/12,2011,GB1,6,0,281,Manchester City,29,Everton FC,home,2,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141856,2011-09-27T18:45:00+00:00,2011-09-27,11/12,2011,CL,2,0,281,Manchester City,27,FC Bayern Munich,away,0,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131407,2011-10-01T14:00:00+00:00,2011-10-01,11/12,2011,GB1,7,0,281,Manchester City,164,Blackburn Rovers,away,4,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131419,2011-10-15T14:00:00+00:00,2011-10-15,11/12,2011,GB1,8,0,281,Manchester City,405,Aston Villa,home,4,1,regularly_terminated,90,524,played,False,13,0,,0,,0,0,0,0,0,0,0,1
+1141873,2011-10-18T18:45:00+00:00,2011-10-18,11/12,2011,CL,3,0,281,Manchester City,1050,Villarreal CF,home,2,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131432,2011-10-23T12:30:00+00:00,2011-10-23,11/12,2011,GB1,9,0,281,Manchester City,985,Manchester United,away,6,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1158666,2011-10-26T18:45:00+00:00,2011-10-26,11/12,2011,CGB,5,0,281,Manchester City,543,Wolverhampton Wanderers,away,5,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131438,2011-10-29T14:00:00+00:00,2011-10-29,11/12,2011,GB1,10,0,281,Manchester City,543,Wolverhampton Wanderers,home,3,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141897,2011-11-02T19:45:00+00:00,2011-11-02,11/12,2011,CL,4,0,281,Manchester City,1050,Villarreal CF,away,3,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131454,2011-11-05T17:30:00+00:00,2011-11-05,11/12,2011,GB1,11,0,281,Manchester City,1039,Queens Park Rangers,away,3,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131458,2011-11-19T15:00:00+00:00,2011-11-19,11/12,2011,GB1,12,0,281,Manchester City,762,Newcastle United,home,3,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141910,2011-11-22T19:45:00+00:00,2011-11-22,11/12,2011,CL,5,0,281,Manchester City,6195,SSC Napoli,away,1,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131469,2011-11-27T16:00:00+00:00,2011-11-27,11/12,2011,GB1,13,0,281,Manchester City,31,Liverpool FC,away,1,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1161160,2011-11-29T20:00:00+00:00,2011-11-29,11/12,2011,CGB,6,0,281,Manchester City,11,Arsenal FC,away,1,0,regularly_terminated,90,524,played,True,79,0,,0,,0,0,0,0,1,0,0,1
+1131480,2011-12-03T15:00:00+00:00,2011-12-03,11/12,2011,GB1,14,0,281,Manchester City,1123,Norwich City,home,5,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1141934,2011-12-07T19:45:00+00:00,2011-12-07,11/12,2011,CL,6,0,281,Manchester City,27,FC Bayern Munich,home,2,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131488,2011-12-12T20:00:00+00:00,2011-12-12,11/12,2011,GB1,15,0,281,Manchester City,631,Chelsea FC,away,1,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131500,2011-12-18T16:10:00+00:00,2011-12-18,11/12,2011,GB1,16,0,281,Manchester City,11,Arsenal FC,home,1,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131513,2011-12-21T19:45:00+00:00,2011-12-21,11/12,2011,GB1,17,0,281,Manchester City,512,Stoke City,home,3,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131525,2011-12-26T15:00:00+00:00,2011-12-26,11/12,2011,GB1,18,0,281,Manchester City,984,West Bromwich Albion,away,0,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131533,2012-01-01T15:00:00+00:00,2012-01-01,11/12,2011,GB1,19,0,281,Manchester City,289,Sunderland AFC,away,0,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131540,2012-01-03T20:00:00+00:00,2012-01-03,11/12,2011,GB1,20,0,281,Manchester City,31,Liverpool FC,home,3,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1174177,2012-01-08T13:00:00+00:00,2012-01-08,11/12,2011,FAC,5,0,281,Manchester City,985,Manchester United,home,2,3,regularly_terminated,90,524,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+1168988,2012-01-11T19:45:00+00:00,2012-01-11,11/12,2011,CGB,7,0,281,Manchester City,31,Liverpool FC,home,0,1,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131555,2012-01-16T20:00:00+00:00,2012-01-16,11/12,2011,GB1,21,0,281,Manchester City,1071,Wigan Athletic,away,1,0,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131560,2012-01-22T13:30:00+00:00,2012-01-22,11/12,2011,GB1,22,0,281,Manchester City,148,Tottenham Hotspur,home,3,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1168990,2012-01-25T19:45:00+00:00,2012-01-25,11/12,2011,CGB,8,0,281,Manchester City,31,Liverpool FC,away,2,2,regularly_terminated,90,524,in squad,False,,,,,,,,,,,,,0
+1131573,2012-01-31T20:00:00+00:00,2012-01-31,11/12,2011,GB1,23,0,281,Manchester City,29,Everton FC,away,0,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131579,2012-02-04T17:30:00+00:00,2012-02-04,11/12,2011,GB1,24,0,281,Manchester City,931,Fulham FC,home,3,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131586,2012-02-12T16:00:00+00:00,2012-02-12,11/12,2011,GB1,25,0,281,Manchester City,405,Aston Villa,away,1,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1182344,2012-02-16T20:05:00+00:00,2012-02-16,11/12,2011,EL,9,0,281,Manchester City,720,FC Porto,away,2,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1182346,2012-02-22T17:00:00+00:00,2012-02-22,11/12,2011,EL,10,0,281,Manchester City,720,FC Porto,home,4,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131599,2012-02-25T17:30:00+00:00,2012-02-25,11/12,2011,GB1,26,0,281,Manchester City,164,Blackburn Rovers,home,3,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131609,2012-03-03T15:00:00+00:00,2012-03-03,11/12,2011,GB1,27,0,281,Manchester City,355,Bolton Wanderers,home,2,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1187751,2012-03-08T18:00:00+00:00,2012-03-08,11/12,2011,EL,11,0,281,Manchester City,336,Sporting CP,away,0,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131625,2012-03-11T14:00:00+00:00,2012-03-11,11/12,2011,GB1,28,0,281,Manchester City,2288,Swansea City,away,0,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1187759,2012-03-15T20:05:00+00:00,2012-03-15,11/12,2011,EL,12,0,281,Manchester City,336,Sporting CP,home,3,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131631,2012-03-21T19:45:00+00:00,2012-03-21,11/12,2011,GB1,29,0,281,Manchester City,631,Chelsea FC,home,2,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131643,2012-03-24T17:30:00+00:00,2012-03-24,11/12,2011,GB1,30,0,281,Manchester City,512,Stoke City,away,1,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131651,2012-03-31T14:00:00+00:00,2012-03-31,11/12,2011,GB1,31,0,281,Manchester City,289,Sunderland AFC,home,3,3,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131657,2012-04-08T15:00:00+00:00,2012-04-08,11/12,2011,GB1,32,0,281,Manchester City,11,Arsenal FC,away,0,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131671,2012-04-11T18:45:00+00:00,2012-04-11,11/12,2011,GB1,33,0,281,Manchester City,984,West Bromwich Albion,home,4,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131682,2012-04-14T11:45:00+00:00,2012-04-14,11/12,2011,GB1,34,0,281,Manchester City,1123,Norwich City,away,6,1,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131696,2012-04-22T15:00:00+00:00,2012-04-22,11/12,2011,GB1,35,0,281,Manchester City,543,Wolverhampton Wanderers,away,2,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131699,2012-04-30T19:00:00+00:00,2012-04-30,11/12,2011,GB1,36,0,281,Manchester City,985,Manchester United,home,1,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131714,2012-05-06T12:30:00+00:00,2012-05-06,11/12,2011,GB1,37,0,281,Manchester City,762,Newcastle United,away,2,0,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0
+1131719,2012-05-13T14:00:00+00:00,2012-05-13,11/12,2011,GB1,38,0,281,Manchester City,1039,Queens Park Rangers,home,3,2,regularly_terminated,90,524,not in squad,False,,,,,,,,,,,,,0

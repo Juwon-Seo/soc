@@ -1,0 +1,43 @@
+"# en.wikipedia (https://en.wikipedia.org/wiki/Patrick_Kluivert) club career statistics, rowspan-expanded. Columns: League(Division,Apps,Goals), National cup[a](Apps,Goals), League cup[b](Apps,Goals), Europe(Apps,Goals), Other(Apps,Goals), Total(Apps,Goals); no assists. Footnotes: a=Includes KNVB Cup, Coppa Italia, Copa del Rey, FA Cup, League Cup, Coupe de France; b=Includes Football League Cup; c=Appearances in UEFA Champions League; d=Appearance in Dutch Supercup; e(1995-96 Other 4/2)=One appearance and one goal in Dutch Supercup, two appearances and one goal in UEFA Super Cup, one appearance in Intercontinental Cup; f=Appearances in Supercopa de Espana; g(2000-01 Europe 12/5)=Four appearances and two goals in UEFA Champions League, eight appearances and three goals in UEFA Cup; h=Appearances in UEFA Cup; i=Appearances in UEFA Intertoto Cup. Fetched 2026-11-19."
+source,club,season,division,lg_apps,lg_goals,nc_apps,nc_goals,lc_apps,lc_goals,eu_apps,eu_goals,oth_apps,oth_goals,tot_apps,tot_goals
+en.wikipedia,Ajax,1994–95,Eredivisie,25,18,1,1,—,—,10,2,1,1,37,22
+en.wikipedia,Ajax,1995–96,Eredivisie,28,15,2,1,—,—,8,5,4,2,42,23
+en.wikipedia,Ajax,1996–97,Eredivisie,17,6,1,0,—,—,4,2,—,—,22,8
+en.wikipedia,Ajax,Total,Total,70,39,4,2,—,—,22,9,5,3,101,53
+en.wikipedia,AC Milan,1997–98,Serie A,27,6,6,3,—,—,—,—,—,—,33,9
+en.wikipedia,Barcelona,1998–99,La Liga,35,15,3,1,—,—,—,—,—,—,38,16
+en.wikipedia,Barcelona,1999–2000,La Liga,26,15,2,1,—,—,14,7,2,2,44,25
+en.wikipedia,Barcelona,2000–01,La Liga,31,18,5,2,—,—,12,5,—,—,48,25
+en.wikipedia,Barcelona,2001–02,La Liga,33,18,0,0,—,—,17,7,—,—,50,25
+en.wikipedia,Barcelona,2002–03,La Liga,36,16,0,0,—,—,15,5,—,—,51,21
+en.wikipedia,Barcelona,2003–04,La Liga,21,8,2,0,—,—,3,2,—,—,26,10
+en.wikipedia,Barcelona,Total,Total,182,90,12,4,—,—,61,26,2,2,257,122
+en.wikipedia,Newcastle United,2004–05,Premier League,25,6,4,2,2,0,6,5,—,—,37,13
+en.wikipedia,Valencia,2005–06,La Liga,10,1,1,0,—,—,5,1,—,—,16,2
+en.wikipedia,PSV,2006–07,Eredivisie,16,3,2,0,—,—,3,0,—,—,21,3
+en.wikipedia,Lille,2007–08,Ligue 1,13,4,1,0,0,0,—,—,—,—,14,4
+en.wikipedia,Career total,Career total,Career total,343,149,30,11,2,0,97,41,7,5,479,206
+"# nl.wikipedia (https://nl.wikipedia.org/wiki/Patrick_Kluivert) club table: Seizoen, Club, Competitie, then Competitie(Wed.=apps, Dlp.=goals, Ass.=assists), Beker(Wed,Dlp,Ass), Internationaal(Wed,Dlp,Ass), Totaal(Wed,Dlp,Ass). Club/Competitie cells rowspan-expanded. Beker = domestic cup (what it includes, e.g. super cups, not stated in the table). Fetched 2026-11-19."
+source,season,club,competition,lg_apps,lg_goals,lg_assists,cup_apps,cup_goals,cup_assists,int_apps,int_goals,int_assists,tot_apps,tot_goals,tot_assists
+nl.wikipedia,1994/95,Ajax,Eredivisie,25,18,2,2,2,1,10,2,2,37,22,5
+nl.wikipedia,1995/96,Ajax,Eredivisie,28,15,7,3,2,0,11,6,2,42,23,9
+nl.wikipedia,1996/97,Ajax,Eredivisie,17,6,2,1,0,0,4,2,0,22,8,2
+nl.wikipedia,Club totaal,Club totaal,Club totaal,70,39,11,6,4,1,25,10,4,101,53,16
+nl.wikipedia,1997/98,AC Milan,Serie A,27,6,0,6,3,0,—,—,—,33,9,0
+nl.wikipedia,Club totaal,Club totaal,Club totaal,27,6,0,6,3,0,0,0,0,33,9,0
+nl.wikipedia,1998/99,FC Barcelona,Primera División,35,15,14,3,1,0,—,—,—,38,16,14
+nl.wikipedia,1999/00,FC Barcelona,Primera División,26,15,5,4,3,0,14,7,4,44,25,9
+nl.wikipedia,2000/01,FC Barcelona,Primera División,31,18,6,5,2,0,12,5,2,48,25,8
+nl.wikipedia,2001/02,FC Barcelona,Primera División,33,18,11,0,0,0,17,7,5,50,25,16
+nl.wikipedia,2002/03,FC Barcelona,Primera División,36,16,9,0,0,0,15,5,3,51,21,12
+nl.wikipedia,2003/04,FC Barcelona,Primera División,21,8,1,2,0,0,3,2,0,26,10,1
+nl.wikipedia,Club totaal,Club totaal,Club totaal,182,90,46,14,6,0,61,26,14,257,122,60
+nl.wikipedia,2004/05,Newcastle United,Premier League,25,6,1,6,2,0,6,5,1,37,13,2
+nl.wikipedia,Club totaal,Club totaal,Club totaal,25,6,1,6,2,0,6,5,1,37,13,2
+nl.wikipedia,2005/06,Valencia CF,Primera División,10,1,1,1,0,0,5,1,1,16,2,2
+nl.wikipedia,Club totaal,Club totaal,Club totaal,10,1,1,1,0,0,5,1,1,16,2,2
+nl.wikipedia,2006/07,PSV,Eredivisie,16,3,3,2,0,0,3,0,0,21,3,3
+nl.wikipedia,Club totaal,Club totaal,Club totaal,16,3,3,2,0,0,3,0,0,21,3,3
+nl.wikipedia,2007/08,Lille OSC,Ligue 1,13,4,0,1,0,0,—,—,—,14,4,0
+nl.wikipedia,Club totaal,Club totaal,Club totaal,13,4,0,1,0,0,0,0,0,14,4,0
+nl.wikipedia,Totaal,Totaal,Totaal,343,149,62,36,15,1,100,42,20,479,206,83

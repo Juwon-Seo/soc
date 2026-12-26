@@ -1,0 +1,844 @@
+gameId,date,minute,score_home_away_after,side,scorer,scorer_id,goal_desc,assist_player,assist_id,assist_type,penalty,own_goal,cl_scorer,cl_assist_other,cl_self_assist,source,api_actionId,api_reasonId
+1013751,2007-06-03,18,1-0,home,Facundo Sava,3709,,,,,0,0,0,0,0,api,200,200
+1013751,2007-06-03,90,2-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+1014802,2007-06-16,8,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+1014802,2007-06-16,12,1-1,away,Osvaldo Miranda,30856,,,,,0,0,0,0,0,api,200,200
+1014802,2007-06-16,36,1-2,away,Ernesto Garín,75531,,,,,0,0,0,0,0,api,200,200
+1014802,2007-06-16,63,2-2,home,Facundo Sava,3709,,,,,0,0,0,0,0,api,200,200
+1014802,2007-06-16,68,3-2,home,Sebastián Romero,56042,,,,,0,0,0,0,0,api,200,200
+1014802,2007-06-16,81,4-2,home,Facundo Sava,3709,,,,,0,0,0,0,0,api,200,200
+1022407,2002-11-06,16,0-1,away,Stefano Fiore,5842,Left-footed shot,,,,0,0,0,0,0,api,201,0
+1022407,2002-11-06,33,0-2,away,Dejan Stanković,3428,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+1022407,2002-11-06,53,0-3,away,Bernardo Corradi,5851,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,api,202,203
+1022415,2002-09-15,5,1-0,home,Diego Simeone,5841,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,api,202,203
+1022415,2002-09-15,14,1-1,away,Lorenzo D'Anna,5913,Header,Salvatore Lanna,5916,Cross,0,0,0,0,0,api,203,203
+1022415,2002-09-15,49,1-2,away,Oliver Bierhoff,56,Right-footed shot,,,,0,0,0,0,0,api,202,0
+1022415,2002-09-15,64,2-2,home,Bernardo Corradi,5851,Header,Claudio López,3418,Cross,0,0,0,1,0,api,203,203
+1022415,2002-09-15,70,2-3,away,Ivano Della Morte,5926,Right-footed shot,,,,0,0,0,0,0,api,202,0
+1022430,2002-09-28,7,0-1,away,Paolo Maldini,5803,Header,Rivaldo,3372,Free kick,0,0,0,0,0,html,,
+1022430,2002-09-28,51,1-1,home,Claudio López,3418,Left-footed shot,Simone Inzaghi,5849,Pass,0,0,1,0,0,html,,
+1022449,2002-10-20,11,1-0,home,Simone Inzaghi,5849,Right-footed shot,César,5839,Cross,0,0,0,0,0,api,202,203
+1022449,2002-10-20,84,2-0,home,Enrico Chiesa,7329,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+1022449,2002-10-20,90+1,3-0,home,Enrico Chiesa,7329,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+1022464,2002-10-27,51,1-0,home,Stefano Fiore,5842,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+1022464,2002-10-27,57,1-1,away,Marco Delvecchio,5961,Left-footed shot,,,Without assist,0,0,0,0,0,html,,
+1022464,2002-10-27,66,1-2,away,Gabriel Batistuta,5959,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+1022464,2002-10-27,75,2-2,home,Dejan Stanković,3428,Header,Claudio López,3418,Cross,0,0,0,1,0,html,,
+1022490,2002-11-17,18,0-1,away,Diego Simeone,5841,Header,Sinisa Mihajlovic,5834,Corner,0,0,0,0,0,api,203,201
+1022490,2002-11-17,37,1-1,home,Nicola Corrent,21813,Left-footed shot,,,Without assist,0,0,0,0,0,api,201,211
+1022490,2002-11-17,56,1-2,away,Claudio López,3418,Left-footed shot,Diego Simeone,5841,Pass,0,0,1,0,0,api,201,202
+1022490,2002-11-17,63,1-3,away,Claudio López,3418,Left-footed shot,César,5839,Pass,0,0,1,0,0,api,201,202
+1022500,2002-11-24,25,1-0,home,Bernardo Corradi,5851,Right-footed shot,César,5839,Header,0,0,0,0,0,api,202,207
+1022500,2002-11-24,31,2-0,home,Claudio López,3418,Header,Sinisa Mihajlovic,5834,Corner,0,0,1,0,0,api,203,201
+1022500,2002-11-24,71,3-0,home,César,5839,Left-footed shot,,,,0,0,0,0,0,api,201,0
+1022500,2002-11-24,90,4-0,home,Bernardo Corradi,5851,Header,Enrico Chiesa,7329,Cross,0,0,0,0,0,api,203,203
+1022506,2002-12-01,18,1-0,home,Enzo Maresca,16651,Long distance kick,,,,0,0,0,0,0,api,209,0
+1022506,2002-12-01,27,2-0,home,Nicola Caccia,21912,,,,,0,0,0,0,0,api,200,0
+1022506,2002-12-01,42,2-1,away,Diego Simeone,5841,Header,Claudio López,3418,Corner,0,0,0,1,0,api,203,201
+1022506,2002-12-01,45+1,2-2,away,Claudio López,3418,Left-footed shot,,,,0,0,1,0,0,api,201,0
+1022506,2002-12-01,90+2,2-3,away,Bernardo Corradi,5851,Header,Dejan Stanković,3428,Cross,0,0,0,0,0,api,203,203
+1022511,2002-12-07,10,1-0,home,Claudio López,3418,Penalty,,,,1,0,1,0,0,api,204,0
+1022511,2002-12-07,31,2-0,home,Claudio López,3418,Left-footed shot,Dejan Stanković,3428,Shot on goal,0,0,1,0,0,api,201,208
+1022511,2002-12-07,37,3-0,home,Claudio López,3418,Left-footed shot,Angelo Peruzzi,5826,Goal-kick,0,0,1,0,0,api,201,210
+1022511,2002-12-07,38,3-1,away,Fernando Couto,5831,Own-goal,,,,0,1,0,0,0,api,206,0
+1022511,2002-12-07,67,3-2,away,Emre Belözoğlu,5782,Left-footed shot,,,Without assist,0,0,0,0,0,api,201,211
+1022511,2002-12-07,76,3-3,away,Emre Belözoğlu,5782,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+1022534,2002-12-22,45+2,1-0,home,Claudio López,3418,Left-footed shot,Dejan Stanković,3428,Pass,0,0,1,0,0,api,201,202
+1022534,2002-12-22,66,1-1,away,Cristian Zaccardo,5993,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+1022549,2003-01-19,27,1-0,home,Claudio López,3418,Left-footed shot,Stefano Fiore,5842,Pass,0,0,1,0,0,api,201,202
+1022549,2003-01-19,41,1-1,away,Roberto Muzzi,5900,,Alberto Valentim,5883,,0,0,0,0,0,api,200,200
+1022549,2003-01-19,45+1,2-1,home,Stefano Fiore,5842,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+1022590,2003-02-16,21,0-1,away,Dejan Stanković,3428,Tap-in,,,Without assist,0,0,0,0,0,html,,
+1022590,2003-02-16,30,0-2,away,Claudio López,3418,Penalty,Bernardo Corradi,5851,Penalty: Fouled player,1,0,1,0,0,html,,
+1022590,2003-02-16,62,1-2,home,Filippo Inzaghi,5821,Right-footed shot,Clarence Seedorf,4168,Pass,0,0,0,0,0,html,,
+1022590,2003-02-16,70,2-2,home,Rivaldo,3372,Left-footed shot,Filippo Inzaghi,5821,Pass,0,0,0,0,0,html,,
+1022626,2003-03-16,5,0-1,away,Antonio Buscè,17174,Direct free kick,,,,0,0,0,0,0,api,207,0
+1022626,2003-03-16,8,1-1,home,Claudio López,3418,Header,Massimo Oddo,5837,Header,0,0,1,0,0,api,203,207
+1022626,2003-03-16,41,2-1,home,Bernardo Corradi,5851,Header,Claudio López,3418,Cross,0,0,0,1,0,api,203,203
+1022626,2003-03-16,71,3-1,home,Diego Simeone,5841,Left-footed shot,Stefano Fiore,5842,Pass,0,0,0,0,0,api,201,202
+1022626,2003-03-16,85,4-1,home,Lucas Castromán,5847,Header,Sinisa Mihajlovic,5834,Free kick,0,0,0,0,0,api,203,204
+1022634,2003-03-23,4,1-0,home,Giuseppe Cardone,16811,Tap-in,,,,0,0,0,0,0,html,,
+1022634,2003-03-23,50,1-1,away,Dejan Stanković,3428,Header,Claudio López,3418,Free kick,0,0,0,1,0,html,,
+1022634,2003-03-23,90+2,2-1,home,Adriano,5876,Tap-in,,,,0,0,0,0,0,html,,
+1022643,2003-04-06,6,1-0,home,Stefano Fiore,5842,Right-footed shot,Giuseppe Favalli,5832,Cross,0,0,0,0,0,api,202,203
+1022643,2003-04-06,17,2-0,home,Bernardo Corradi,5851,Header,Sinisa Mihajlovic,5834,Cross,0,0,0,0,0,api,203,203
+1022643,2003-04-06,66,3-0,home,Claudio López,3418,Penalty,,,,1,0,1,0,0,api,204,0
+1022660,2003-04-19,45+1,0-1,away,Ciro De Cesare,147617,Right-footed shot,Eusebio Di Francesco,22800,Pass,0,0,0,0,0,api,202,202
+1022660,2003-04-19,60,1-1,home,Simone Inzaghi,5849,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+1022660,2003-04-19,74,2-1,home,Bernardo Corradi,5851,Header,,,,0,0,0,0,0,api,203,0
+1022687,2003-05-10,45,0-1,away,Simone Inzaghi,5849,Penalty,,,,1,0,0,0,0,api,204,0
+1022687,2003-05-10,59,0-2,away,Giuseppe Favalli,5832,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+1022697,2003-05-17,20,0-1,away,Roberto Baggio,4153,Right-footed shot,Stephen Appiah,5975,Pass,0,0,0,0,0,html,,
+1022697,2003-05-17,39,1-1,home,Sinisa Mihajlovic,5834,Penalty,,,,1,0,0,0,0,html,,
+1022697,2003-05-17,45,2-1,home,César,5839,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,html,,
+1022697,2003-05-17,81,3-1,home,Claudio López,3418,Left-footed shot,César,5839,Pass,0,0,1,0,0,html,,
+1022700,2003-05-24,67,1-0,home,David Pizarro,5896,Penalty,,,,1,0,0,0,0,api,204,0
+1022700,2003-05-24,83,2-0,home,Marek Jankulovski,3532,Left-footed shot,,,,0,0,0,0,0,api,201,0
+1022700,2003-05-24,86,2-1,away,Claudio López,3418,Penalty,,,,1,0,1,0,0,api,204,0
+1023465,2001-09-11,79,1-0,home,Ümit Karan,3378,Right-footed shot,Sergen Yalçın,6904,Pass,0,0,0,0,0,html,,
+1023490,2001-09-19,3,0-1,away,Néstor Fabbri,5446,Header,Sylvain Armand,3525,Header,0,0,0,0,0,html,,
+1023490,2001-09-19,6,1-1,home,Fernando Couto,5831,Header,Stefano Fiore,5842,Free kick,0,0,0,0,0,html,,
+1023490,2001-09-19,64,1-2,away,Sylvain Armand,3525,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+1023490,2001-09-19,86,1-3,away,Stéphane Ziani,5514,Right-footed shot,Olivier Quint,5511,Pass,0,0,0,0,0,html,,
+1023506,2001-09-26,39,1-0,home,Kevin Hofland,4307,Left-footed shot,,,,0,0,0,0,0,api,201,0
+1023513,2001-10-16,39,1-0,home,Stefano Fiore,5842,Left-footed shot,Gaizka Mendieta,7603,Pass,0,0,0,0,0,html,,
+1023513,2001-10-16,55,2-0,home,Claudio López,3418,Penalty,Simone Inzaghi,5849,Penalty: Fouled player,1,0,1,0,0,html,,
+1023513,2001-10-16,56,2-1,away,Mateja Kežman,4358,Left-footed shot,Jan Heintze,1539,Cross,0,0,0,0,0,html,,
+1023537,2001-10-24,76,1-0,home,Dejan Stanković,3428,Long distance kick,,,Without assist,0,0,0,0,0,html,,
+1023545,2001-10-30,73,1-0,home,Pierre-Yves André,3116,Header,Nicolas Laspalles,5505,Cross,0,0,0,0,0,html,,
+1028693,2009-06-24,45,1-0,home,Kheli Dube,71095,Right-footed shot,Abdoulie Mansally,59479,Pass,0,0,0,0,0,api,202,202
+1028693,2009-06-24,84,1-1,away,Darrius Barnes,107894,Own-goal,Hérculez Gómez,39465,Pass,0,1,0,0,0,api,206,202
+1028698,2009-06-28,61,0-1,away,Agustín Herrera,58561,,,,,0,0,0,0,0,api,200,200
+1028698,2009-06-28,74,0-2,away,Matías Vuoso,3812,Header,,,,0,0,0,0,0,api,203,200
+1028698,2009-06-28,80,1-2,home,Claudio López,3418,Direct free kick,,,,0,0,1,0,0,api,207,200
+1028698,2009-06-28,90,1-3,away,Juan Pablo Rodríguez,20136,,,,,0,0,0,0,0,api,200,200
+1060073,2010-10-29,23,1-0,home,Pablo Mastroeni,26967,Right-footed shot,Omar Cummings,59519,Cross,0,0,0,0,0,api,202,203
+1060078,2010-11-06,22,1-0,home,Eddie Gaven,30597,Right-footed shot,Guillermo Barros Schelotto,3414,Header,0,0,0,0,0,api,202,207
+1060078,2010-11-06,70,2-0,home,Robbie Rogers,51352,Left-footed shot,Emmanuel Ekpo,81833,Pass,0,0,0,0,0,api,201,202
+1060078,2010-11-06,84,2-1,away,Conor Casey,107,Right-footed shot,Omar Cummings,59519,Cross,0,0,0,0,0,api,202,203
+1067418,2006-08-27,12,1-0,home,Salvador Cabañas,38785,,,,,0,0,0,0,0,api,200,200
+1067418,2006-08-27,17,2-0,home,Salvador Cabañas,38785,,Matías Vuoso,3812,,0,0,0,0,0,api,200,200
+1067418,2006-08-27,37,3-0,home,Salvador Cabañas,38785,,Claudio López,3418,,0,0,0,1,0,api,200,200
+1067418,2006-08-27,39,4-0,home,Salvador Cabañas,38785,,,,,0,0,0,0,0,api,200,200
+1067418,2006-08-27,42,5-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+1067418,2006-08-27,77,5-1,away,Jaime Ruiz,44919,,,,,0,0,0,0,0,api,200,200
+1067490,2006-10-08,46,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+1067490,2006-10-08,59,2-0,home,Cuauhtémoc Blanco,28066,Penalty,,,,1,0,0,0,0,api,204,0
+1067490,2006-10-08,88,2-1,away,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+1067535,2006-11-12,6,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+1067535,2006-11-12,7,1-1,away,Luis Gabriel Rey,54862,Header,Mario Moreno,54855,,0,0,0,0,0,api,203,0
+1067535,2006-11-12,76,2-1,home,Salvador Cabañas,38785,,,,,0,0,0,0,0,api,200,0
+1124215,2001-08-26,48,1-0,home,Claudio López,3418,Left-footed shot,Angelo Peruzzi,5826,Goal-kick,0,0,1,0,0,api,201,210
+1124215,2001-08-26,61,1-1,away,Matuzalém,5974,Left-footed shot,Filippo Cristante,21784,Pass,0,0,0,0,0,api,201,202
+1133209,2002-01-30,7,0-1,away,Claudio López,3418,Left-footed shot,Stefano Fiore,5842,Pass,0,0,1,0,0,api,201,202
+1133209,2002-01-30,46,1-1,home,Massimo Marazzina,5930,Left-footed shot,Bernardo Corradi,5851,Shot on goal,0,0,0,0,0,api,201,208
+1133209,2002-01-30,78,2-1,home,Eugenio Corini,5921,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+1133209,2002-01-30,88,3-1,home,Eugenio Corini,5921,Penalty,,,,1,0,0,0,0,api,204,0
+1133210,2001-10-13,42,1-0,home,Claudio López,3418,Left-footed shot,,,,0,0,1,0,0,api,201,0
+1133210,2001-10-13,71,2-0,home,Fernando Couto,5831,Tap-in,Claudio López,3418,Pass,0,0,0,1,0,api,210,202
+1133237,2001-11-18,53,0-1,away,Hernán Crespo,3410,Right-footed shot,Simone Inzaghi,5849,Pass,0,0,0,0,0,html,,
+1133237,2001-11-18,74,0-2,away,Fabio Liverani,5846,Left-footed shot,Simone Inzaghi,5849,Pass,0,0,0,0,0,html,,
+1133237,2001-11-18,76,1-2,home,Samuel Caballero,5888,Header,,,Corner,0,0,0,0,0,html,,
+1133237,2001-11-18,86,1-3,away,Claudio López,3418,Left-footed shot,Stefano Fiore,5842,Pass,0,0,1,0,0,html,,
+1133237,2001-11-18,90,1-4,away,Hernán Crespo,3410,Header,Claudio López,3418,Cross,0,0,0,1,0,html,,
+1133270,2001-12-09,12,1-0,home,Karel Poborský,3420,Right-footed shot,Giuliano Giannichedda,5844,Pass,0,0,0,0,0,html,,
+1133270,2001-12-09,59,2-0,home,Hernán Crespo,3410,Left-footed shot,,,Without assist,0,0,0,0,0,html,,
+1133270,2001-12-09,86,3-0,home,Claudio López,3418,Left-footed shot,Paolo Negro,5835,Pass,0,0,1,0,0,html,,
+1133282,2001-12-22,19,1-0,home,Claudio López,3418,Left-footed shot,Dejan Stanković,3428,Pass,0,0,1,0,0,api,201,202
+1133282,2001-12-22,35,2-0,home,Claudio López,3418,Left-footed shot,,,Without assist,0,0,1,0,0,api,201,211
+1133282,2001-12-22,41,2-1,away,Julio Cruz,6006,Left-footed shot,Massimo Tarantino,28873,Pass,0,0,0,0,0,api,201,202
+1133282,2001-12-22,76,2-2,away,Cristian Zaccardo,5993,Header,Alessandro Gamberini,16868,Cross,0,0,0,0,0,api,203,203
+1133314,2002-01-20,9,1-0,home,Simone Inzaghi,5849,Left-footed shot,Hernán Crespo,3410,Cross,0,0,0,0,0,html,,
+1133314,2002-01-20,33,2-0,home,Claudio López,3418,Left-footed shot,,,Without assist,0,0,1,0,0,html,,
+1133314,2002-01-20,52,3-0,home,Stefano Fiore,5842,Right-footed shot,Karel Poborský,3420,Pass,0,0,0,0,0,html,,
+1133314,2002-01-20,58,4-0,home,Dejan Stanković,3428,Right-footed shot,Stefano Fiore,5842,Pass,0,0,0,0,0,html,,
+1133314,2002-01-20,64,5-0,home,Paolo Negro,5835,Left-footed shot,,,Without assist,0,0,0,0,0,html,,
+1133335,2002-02-03,20,1-0,home,Dejan Stanković,3428,Long distance kick,Claudio López,3418,Pass,0,0,0,1,0,html,,
+1133335,2002-02-03,90+2,1-1,away,Andriy Shevchenko,3522,Header,Kakhaber Kaladze,3430,Header,0,0,0,0,0,html,,
+1133539,2002-03-30,25,0-1,away,Claudio López,3418,Header,Lucas Castromán,5847,Cross,0,0,1,0,0,html,,
+1133539,2002-03-30,38,1-1,home,David Trezeguet,4146,Right-footed shot,Cristian Zenoni,6794,Cross,0,0,0,0,0,html,,
+1133566,2002-04-21,10,0-1,away,Mario Frick,21755,Left-footed shot,Mauro Camoranesi,5762,Pass,0,0,0,0,0,html,,
+1133566,2002-04-21,29,1-1,home,Jaap Stam,3557,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,html,,
+1133566,2002-04-21,32,2-1,home,Claudio López,3418,Penalty,,,,1,0,1,0,0,html,,
+1133566,2002-04-21,45,3-1,home,Dejan Stanković,3428,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,html,,
+1133566,2002-04-21,52,4-1,home,Dejan Stanković,3428,Right-footed shot,Fabio Liverani,5846,Pass,0,0,0,0,0,html,,
+1133566,2002-04-21,78,5-1,home,Hernán Crespo,3410,Header,Giuseppe Pancaro,5833,Cross,0,0,0,0,0,html,,
+1133566,2002-04-21,80,5-2,away,Leonardo Colucci,6000,Left-footed shot,Adaílton,21853,Pass,0,0,0,0,0,html,,
+1133566,2002-04-21,88,5-3,away,Michele Cossato,192717,Left-footed shot,,,Without assist,0,0,0,0,0,html,,
+1133566,2002-04-21,90+2,5-4,away,Adaílton,21853,Direct free kick,,,,0,0,0,0,0,html,,
+1160453,2001-08-08,56,0-1,away,Hernán Crespo,3410,Header,Stefano Fiore,5842,Cross,0,0,0,0,0,html,,
+1160453,2001-08-08,73,1-1,home,Jacob Laursen,4253,Penalty,,,,1,0,0,0,0,html,,
+1160453,2001-08-08,85,2-1,home,Heine Fernandez,149563,,,,,0,0,0,0,0,html,,
+1160464,2001-08-21,48,1-0,home,Hernán Crespo,3410,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,html,,
+1160464,2001-08-21,63,2-0,home,Hernán Crespo,3410,Right-footed shot,Giuseppe Favalli,5832,Cross,0,0,0,0,0,html,,
+1160464,2001-08-21,64,3-0,home,Claudio López,3418,Left-footed shot,Gaizka Mendieta,7603,Pass,0,0,1,0,0,html,,
+1160464,2001-08-21,81,3-1,away,Sibusiso Zuma,14921,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+1160464,2001-08-21,90,4-1,home,Stefano Fiore,5842,Right-footed shot,,,,0,0,0,0,0,html,,
+1160658,1999-08-11,68,0-1,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+1160658,1999-08-11,75,0-2,away,Javier Farinós,5785,,Claudio López,3418,,0,0,0,1,0,api,200,200
+1160671,1999-08-25,59,1-0,home,Juan Sánchez,7585,,Claudio López,3418,,0,0,0,1,0,api,200,0
+1160671,1999-08-25,66,2-0,home,Juan Sánchez,7585,,Claudio López,3418,,0,0,0,1,0,api,200,0
+1183652,1999-08-29,11,1-0,home,Miguel Ángel Benítez,27449,Right-footed shot,Martín Posse,26370,Header,0,0,0,0,0,api,202,207
+1183652,1999-08-29,19,2-0,home,Quique de Lucas,3172,Right-footed shot,Pablo Rotchen,184348,Pass,0,0,0,0,0,api,202,202
+1183652,1999-08-29,44,2-1,away,Gaizka Mendieta,7603,Penalty,Juan Sánchez,7585,Penalty: Fouled player,1,0,0,0,0,api,204,205
+1183652,1999-08-29,52,3-1,home,Martín Posse,26370,Right-footed shot,Miguel Ángel Benítez,27449,Header,0,0,0,0,0,api,202,207
+1183652,1999-08-29,89,3-2,away,Juan Sánchez,7585,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,api,202,203
+1183750,1999-10-03,10,0-1,away,Gaizka Mendieta,7603,Penalty,Roberto Carlos,7518,Handball by Roberto Carlos,1,0,0,0,0,html,,
+1183750,1999-10-03,23,0-2,away,Gerard López,7599,Header,Adrian Ilie,9536,Cross,0,0,0,0,0,html,,
+1183750,1999-10-03,37,0-3,away,Claudio López,3418,Left-footed shot,Andrés Palop,7563,Goal-kick,0,0,1,0,0,html,,
+1183750,1999-10-03,46,1-3,home,Fernando Morientes,7531,Tap-in,Raúl,7349,Shot on goal,0,0,0,0,0,html,,
+1183750,1999-10-03,64,2-3,home,Fernando Morientes,7531,Tap-in,Raúl,7349,Cross,0,0,0,0,0,html,,
+1183763,1999-10-13,30,1-0,home,Adrian Ilie,9536,Header,Claudio López,3418,Free kick,0,0,0,1,0,api,203,204
+1183763,1999-10-13,52,2-0,home,Adrian Ilie,9536,Left-footed shot,Gaizka Mendieta,7603,Pass,0,0,0,0,0,api,201,202
+1183763,1999-10-13,68,3-0,home,Javier Farinós,5785,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+1183763,1999-10-13,89,4-0,home,Óscar García,7897,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+1183788,1999-10-30,27,1-0,home,Edgar Pacheco,3621,,,,,0,0,0,0,0,api,200,200
+1183788,1999-10-30,67,1-1,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+1183815,1999-11-20,31,1-0,home,Claudio López,3418,Right-footed shot,Kily González,7438,Pass,0,0,1,0,0,html,,
+1183815,1999-11-20,35,2-0,home,Adrian Ilie,9536,Right-footed shot,Gaizka Mendieta,7603,Pass,0,0,0,0,0,html,,
+1183815,1999-11-20,44,2-1,away,Boudewijn Zenden,3173,Left-footed shot,Ronald de Boer,3519,Pass,0,0,0,0,0,html,,
+1183815,1999-11-20,89,3-1,home,Gerard López,7599,Right-footed shot,Jocelyn Angloma,51776,Header,0,0,0,0,0,html,,
+1183836,1999-12-04,6,1-0,home,Juan Sánchez,7585,,,,,0,0,0,0,0,api,200,200
+1183836,1999-12-04,60,2-0,home,Claudio López,3418,,Gerard López,7599,,0,0,1,0,0,api,200,200
+1183854,1999-12-12,16,0-1,away,Gaizka Mendieta,7603,Right-footed shot,Javier Farinós,5785,Cross,0,0,0,0,0,html,,
+1183854,1999-12-12,28,1-1,home,Jimmy Floyd Hasselbaink,3175,Right-footed shot,Juan Carlos Valerón,7501,Pass,0,0,0,0,0,html,,
+1183854,1999-12-12,53,1-2,away,Juan Sánchez,7585,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,html,,
+1183963,2000-02-20,35,1-0,home,Adrian Ilie,9536,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+1183963,2000-02-20,59,1-1,away,Guti,7530,Left-footed shot,Njitap Geremi,3374,Pass,0,0,0,0,0,api,201,202
+1183972,2000-02-26,4,0-1,away,Gaizka Mendieta,7603,,Claudio López,3418,,0,0,0,1,0,api,200,200
+1183972,2000-02-26,59,0-2,away,Claudio López,3418,,Juan Sánchez,7585,,0,0,1,0,0,api,200,200
+1183972,2000-02-26,77,1-2,home,Miguel Ángel Soria,160905,,,,,0,0,0,0,0,api,200,200
+1183983,2000-03-04,83,1-0,home,Óscar García,7897,,Kily González,7438,,0,0,0,0,0,api,200,200
+1183983,2000-03-04,85,2-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+1184044,2000-04-09,18,1-0,home,Claudio López,3418,,Gerard López,7599,,0,0,1,0,0,api,200,200
+1184044,2000-04-09,31,2-0,home,Frédéric Danjou,13768,Own-goal,,,,0,1,0,0,0,api,206,200
+1184044,2000-04-09,50,3-0,home,Claudio López,3418,,Kily González,7438,,0,0,1,0,0,api,200,200
+1184044,2000-04-09,57,4-0,home,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,api,200,200
+1184044,2000-04-09,60,5-0,home,Javier Farinós,5785,Penalty,,,,1,0,0,0,0,api,204,200
+1184044,2000-04-09,65,5-1,away,Viktor Onopko,15298,,,,,0,0,0,0,0,api,200,200
+1184044,2000-04-09,82,6-1,home,Óscar García,7897,,Claudio López,3418,,0,0,0,1,0,api,200,200
+1184044,2000-04-09,84,6-2,away,Roberto Pompei,55217,,,,,0,0,0,0,0,api,200,200
+1184062,2000-04-22,23,1-0,home,Claudio López,3418,,Gaizka Mendieta,7603,,0,0,1,0,0,api,200,200
+1184062,2000-04-22,89,2-0,home,Miguel Ángel Angulo,7579,,Claudio López,3418,,0,0,0,1,0,api,200,200
+1184069,2000-04-29,12,0-1,away,Javier Farinós,5785,,Gaizka Mendieta,7603,,0,0,0,0,0,api,200,200
+1184069,2000-04-29,35,0-2,away,Gaizka Mendieta,7603,,,,,0,0,0,0,0,api,200,200
+1184069,2000-04-29,82,0-3,away,Óscar García,7897,,Claudio López,3418,,0,0,0,1,0,api,200,200
+1184069,2000-04-29,86,1-3,home,Bolo,29110,,,,,0,0,0,0,0,api,200,200
+1184080,2000-05-06,17,1-0,home,Miguel Ángel Angulo,7579,Right-footed shot,Kily González,7438,Cross,0,0,0,0,0,api,202,203
+1184080,2000-05-06,50,2-0,home,Claudio López,3418,Left-footed shot,Javier Farinós,5785,Pass,0,0,1,0,0,api,201,202
+1184080,2000-05-06,78,3-0,home,Amedeo Carboni,7566,Direct free kick,,,,0,0,0,0,0,api,207,0
+1184080,2000-05-06,88,4-0,home,Gaizka Mendieta,7603,Right-footed shot,Javier Farinós,5785,Cross,0,0,0,0,0,api,202,203
+1184103,2000-05-19,5,0-1,away,Savo Milosevic,7896,Left-footed shot,Gary Sundgren,16102,Pass,0,0,0,0,0,api,201,202
+1184103,2000-05-19,59,1-1,home,Mauricio Pellegrino,7573,Left-footed shot,,,Without assist,0,0,0,0,0,api,201,211
+1184103,2000-05-19,70,2-1,home,Claudio López,3418,Right-footed shot,,,Without assist,0,0,1,0,0,api,202,211
+14,2003-09-16,37,0-1,away,Jaap Stam,3557,Header,Stefano Fiore,5842,Corner,0,0,0,0,0,api,203,201
+14,2003-09-16,77,0-2,away,Stefano Fiore,5842,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+1710,2003-10-26,82,1-0,home,Simone Inzaghi,5849,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+1710,2003-10-26,87,1-1,away,Ousmane Dabo,3904,Own-goal,,,,0,1,0,0,0,api,206,0
+1710,2003-10-26,90+2,2-1,home,Bernardo Corradi,5851,Header,Claudio López,3418,Cross,0,0,0,1,0,api,203,203
+215,2003-11-04,15,0-1,away,Hernán Crespo,3410,Tap-in,,,Without assist,0,0,0,0,0,html,,
+215,2003-11-04,70,0-2,away,Eidur Gudjohnsen,3176,Tap-in,,,Without assist,0,0,0,0,0,html,,
+215,2003-11-04,75,0-3,away,Damien Duff,3259,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+215,2003-11-04,81,0-4,away,Frank Lampard,3163,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2193531,1998-10-03,14,1-0,home,Claudio López,3418,Header,Javier Farinós,5785,Cross,0,0,1,0,0,html,,
+2193531,1998-10-03,55,1-1,away,Patrick Kluivert,4385,Left-footed shot,Phillip Cocu,5198,Header,0,0,0,0,0,html,,
+2193531,1998-10-03,72,1-2,away,Rivaldo,3372,Right-footed shot,Patrick Kluivert,4385,Pass,0,0,0,0,0,html,,
+2193531,1998-10-03,90+1,1-3,away,Sonny Anderson,3500,Right-footed shot,Boudewijn Zenden,3173,Cross,0,0,0,0,0,html,,
+2193560,1998-10-25,30,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+2193560,1998-10-25,33,1-1,away,Alexis Trujillo,253525,,,,,0,0,0,0,0,api,200,0
+2193560,1998-10-25,43,2-1,home,Adrian Ilie,9536,,Gaizka Mendieta,7603,,0,0,0,0,0,api,200,0
+2193560,1998-10-25,66,3-1,home,Stefan Schwarz,4123,,Claudio López,3418,,0,0,0,1,0,api,200,0
+2193560,1998-10-25,72,4-1,home,Claudio López,3418,,Adrian Ilie,9536,,0,0,1,0,0,api,200,0
+2193560,1998-10-25,81,5-1,home,Adrian Ilie,9536,,Claudio López,3418,,0,0,0,1,0,api,200,0
+2193577,1998-11-08,47,1-0,home,Miroslav Djukic,7569,,Adrian Ilie,9536,,0,0,0,0,0,api,200,0
+2193577,1998-11-08,49,2-0,home,Stefan Schwarz,4123,,,,,0,0,0,0,0,api,200,0
+2193577,1998-11-08,58,3-0,home,Claudio López,3418,,Miguel Ángel Angulo,7579,,0,0,1,0,0,api,200,0
+2193591,1998-11-21,35,1-0,home,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,html,,
+2193591,1998-11-21,56,1-1,away,Sávio,7976,,,,,0,0,0,0,0,html,,
+2193591,1998-11-21,62,2-1,home,Claudio López,3418,,Adrian Ilie,9536,,0,0,1,0,0,html,,
+2193591,1998-11-21,73,3-1,home,Claudio López,3418,,Gabriel Popescu,103222,,0,0,1,0,0,html,,
+2193617,1998-12-06,64,0-1,away,Claudio López,3418,,Adrian Ilie,9536,,0,0,1,0,0,api,200,0
+2193627,1998-12-13,76,1-0,home,Miguel Ángel Angulo,7579,,Claudio López,3418,,0,0,0,1,0,api,200,0
+2193644,1999-01-03,19,1-0,home,Stefan Schwarz,4123,,,,,0,0,0,0,0,api,200,0
+2193644,1999-01-03,60,2-0,home,Claudio López,3418,,Alain Roche,5372,,0,0,1,0,0,api,200,0
+2193663,1999-01-17,37,1-0,home,Claudio López,3418,Penalty,,,,1,0,1,0,0,api,204,0
+2193663,1999-01-17,68,1-1,away,Juanele,7943,Penalty,,,,1,0,0,0,0,api,204,0
+2193675,1999-01-24,49,0-1,away,Claudio López,3418,,Miguel Ángel Angulo,7579,,0,0,1,0,0,api,200,0
+2193685,1999-01-31,11,0-1,away,Claudio López,3418,,Gaizka Mendieta,7603,,0,0,1,0,0,api,200,0
+2193685,1999-01-31,17,1-1,home,José Mari,6194,,,,,0,0,0,0,0,api,200,0
+2193685,1999-01-31,26,1-2,away,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,api,200,0
+2193785,1999-02-27,4,0-1,away,Adrian Ilie,9536,,Gaizka Mendieta,7603,,0,0,0,0,0,html,,
+2193785,1999-02-27,29,1-1,home,Patrick Kluivert,4385,Right-footed shot,Phillip Cocu,5198,Pass,0,0,0,0,0,html,,
+2193785,1999-02-27,38,1-2,away,Claudio López,3418,,,,,0,0,1,0,0,html,,
+2193785,1999-02-27,77,2-2,home,Patrick Kluivert,4385,Left-footed shot,Abelardo,8036,Shot on goal,0,0,0,0,0,html,,
+2193785,1999-02-27,82,2-3,away,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,html,,
+2193785,1999-02-27,87,2-4,away,Claudio López,3418,,Miguel Ángel Angulo,7579,,0,0,1,0,0,html,,
+2193795,1999-03-07,37,0-1,away,Ismael Urzaiz,7641,,,,,0,0,0,0,0,api,200,0
+2193795,1999-03-07,53,1-1,home,Adrian Ilie,9536,,Gabriel Popescu,103222,,0,0,0,0,0,api,200,0
+2193795,1999-03-07,67,2-1,home,Jocelyn Angloma,51776,,Claudio López,3418,,0,0,0,1,0,api,200,0
+2193795,1999-03-07,71,3-1,home,Adrian Ilie,9536,Penalty,,,,1,0,0,0,0,api,204,0
+2193795,1999-03-07,85,4-1,home,Claudio López,3418,,Goran Vlaovic,9766,,0,0,1,0,0,api,200,0
+2193949,1999-05-01,18,1-0,home,Claudio López,3418,Right-footed shot,,,,0,0,1,0,0,api,202,0
+2193949,1999-05-01,33,2-0,home,Gaizka Mendieta,7603,,Goran Vlaovic,9766,,0,0,0,0,0,api,200,0
+2193949,1999-05-01,56,3-0,home,Claudio López,3418,Left-footed shot,Gaizka Mendieta,7603,,0,0,1,0,0,api,201,0
+2193949,1999-05-01,71,4-0,home,Claudio López,3418,Left-footed shot,Alain Roche,5372,Pass,0,0,1,0,0,api,201,202
+2193949,1999-05-01,81,5-0,home,Gaizka Mendieta,7603,,,,,0,0,0,0,0,api,200,0
+2193966,1999-05-09,23,0-1,away,Goran Vlaovic,9766,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,api,202,203
+2193976,1999-05-16,72,0-1,away,Raúl Tamudo,7899,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+2193976,1999-05-16,87,0-2,away,Martín Posse,26370,Left-footed shot,Raúl Tamudo,7899,Header,0,0,0,0,0,api,201,207
+2193976,1999-05-16,89,1-2,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+2193988,1999-05-29,43,1-0,home,Gaizka Mendieta,7603,Penalty,Manel Menéndez,57824,Handball (opponent),1,0,0,0,0,api,204,206
+2193988,1999-05-29,59,2-0,home,Claudio López,3418,Deflected shot on goal,,,Without assist,0,0,1,0,0,api,212,211
+2193988,1999-05-29,76,3-0,home,Claudio López,3418,Penalty,Jocelyn Angloma,51776,Penalty: Fouled player,1,0,1,0,0,api,204,205
+2194005,1999-06-13,3,0-1,away,Miguel Ángel Angulo,7579,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2194005,1999-06-13,32,1-1,home,Pier,184330,Header,Mista,15460,Cross,0,0,0,0,0,html,,
+2194005,1999-06-13,59,2-1,home,Roy Makaay,3994,Right-footed shot,Antonio Pinilla,29111,Header,0,0,0,0,0,html,,
+2194005,1999-06-13,70,3-1,home,Pier,184330,Header,Julio Llorente,214570,Cross,0,0,0,0,0,html,,
+2194005,1999-06-13,87,3-2,away,Claudio López,3418,Penalty,,,,1,0,1,0,0,html,,
+2194011,1999-06-20,12,1-0,home,Marcelino,171977,Own-goal,Jocelyn Angloma,51776,Header,0,1,0,0,0,api,206,207
+2194011,1999-06-20,51,2-0,home,Gaizka Mendieta,7603,Header,Claudio López,3418,Cross,0,0,0,1,0,api,203,203
+2194011,1999-06-20,67,3-0,home,Adrian Ilie,9536,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,api,202,203
+2208303,1997-10-15,10,1-0,home,Claudio López,3418,Header,,,Without assist,0,0,1,0,0,api,203,211
+2208303,1997-10-15,75,1-1,away,Javi González,7632,Penalty,Joseba Etxeberria,7640,Penalty: Fouled player,1,0,0,0,0,api,204,205
+2208341,1997-11-09,26,1-0,home,Jocelyn Angloma,51776,,,,,0,0,0,0,0,api,200,200
+2208341,1997-11-09,63,2-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2208341,1997-11-09,88,2-1,away,Kily González,7438,,,,,0,0,0,0,0,api,200,200
+2208400,1997-12-14,11,1-0,home,Claudio López,3418,,Luis Milla,147796,,0,0,1,0,0,api,200,200
+2208400,1997-12-14,62,2-0,home,Goran Vlaovic,9766,,Claudio López,3418,,0,0,0,1,0,api,200,200
+2208400,1997-12-14,64,3-0,home,Miguel Ángel Angulo,7579,,Javier Farinós,5785,,0,0,0,0,0,api,200,200
+2208400,1997-12-14,86,4-0,home,Ariel Ortega,4147,,Miguel Ángel Angulo,7579,,0,0,0,0,0,api,200,200
+2208400,1997-12-14,87,4-1,away,William,176031,,,,,0,0,0,0,0,api,200,200
+2208424,1997-12-21,9,0-1,away,Javier Farinós,5785,,,,,0,0,0,0,0,api,200,200
+2208424,1997-12-21,42,0-2,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2208424,1997-12-21,66,0-3,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2208456,1998-01-19,32,1-0,home,Luis Enrique,7601,Header,Sergi Barjuan,8063,Cross,0,0,0,0,0,html,,
+2208456,1998-01-19,49,2-0,home,Rivaldo,3372,Left-footed shot,Luís Figo,3446,Pass,0,0,0,0,0,html,,
+2208456,1998-01-19,54,3-0,home,Fernando Cáceres,7540,Own-goal,,,,0,1,0,0,0,html,,
+2208456,1998-01-19,69,3-1,away,Guillermo Morigi,290629,,,,,0,0,0,0,0,html,,
+2208456,1998-01-19,75,3-2,away,Claudio López,3418,,,,,0,0,1,0,0,html,,
+2208456,1998-01-19,87,3-3,away,Claudio López,3418,,,,,0,0,1,0,0,html,,
+2208456,1998-01-19,88,3-4,away,Ariel Ortega,4147,,,,,0,0,0,0,0,html,,
+2208459,1998-01-25,3,1-0,home,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,200
+2208459,1998-01-25,29,2-0,home,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,200
+2208459,1998-01-25,51,3-0,home,Jocelyn Angloma,51776,,,,,0,0,0,0,0,api,200,200
+2208459,1998-01-25,71,4-0,home,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,200
+2208459,1998-01-25,74,5-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2208459,1998-01-25,77,6-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2208459,1998-01-25,86,6-1,away,Nelson Abeijón,20725,,,,,0,0,0,0,0,api,200,200
+2208533,1998-03-15,72,0-1,away,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,200
+2208533,1998-03-15,89,0-2,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2208566,1998-04-05,46,1-0,home,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,200
+2208566,1998-04-05,68,2-0,home,Gaizka Mendieta,7603,Penalty,,,,1,0,0,0,0,api,204,200
+2208566,1998-04-05,71,3-0,home,Gaizka Mendieta,7603,Penalty,,,,1,0,0,0,0,api,204,200
+2208566,1998-04-05,73,3-1,away,Kiko Narváez,104048,,,,,0,0,0,0,0,api,200,200
+2208566,1998-04-05,75,4-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2208614,1998-05-10,26,1-0,home,Adrian Ilie,9536,,Claudio López,3418,,0,0,0,1,0,api,200,200
+2208614,1998-05-10,39,1-1,away,Miguel López,22971,,,,,0,0,0,0,0,api,200,200
+2208614,1998-05-10,41,1-2,away,David Cano,27698,,,,,0,0,0,0,0,api,200,200
+2208614,1998-05-10,70,2-2,home,Claudio López,3418,,Adrian Ilie,9536,,0,0,1,0,0,api,200,200
+2210868,2008-06-30,43,1-0,home,Santiago Fusilier,72099,Tap-in,Ryan Solle,116920,Shot on goal,0,0,0,0,0,api,210,208
+2210868,2008-06-30,57,2-0,home,Matt Watson,72109,Right-footed shot,,,,0,0,0,0,0,api,202,200
+2210868,2008-06-30,67,2-1,away,Iván Trujillo,70859,Right-footed shot,Michael Harrington,59465,Pass,0,0,0,0,0,api,202,202
+2210868,2008-06-30,81,2-2,away,Claudio López,3418,Penalty,,,,1,0,1,0,0,api,204,200
+2210868,2008-06-30,113,2-3,away,Iván Trujillo,70859,Right-footed shot,,,,0,0,0,0,0,api,202,200
+2210868,2008-06-30,120,2-4,away,Ryan Pore,39288,Penalty,,,,1,0,0,0,0,api,204,200
+2217434,2001-02-25,14,1-0,home,Karel Poborský,3420,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2217434,2001-02-25,40,2-0,home,Hernán Crespo,3410,Left-footed shot,Giuseppe Favalli,5832,Pass,0,0,0,0,0,html,,
+2217434,2001-02-25,48,2-1,away,Mauro Camoranesi,5762,Right-footed shot,Adrian Mutu,5879,Pass,0,0,0,0,0,html,,
+2217434,2001-02-25,50,3-1,home,Pavel Nedved,3603,Left-footed shot,,,,0,0,0,0,0,html,,
+2217434,2001-02-25,64,3-2,away,Alberto Gilardino,5878,Right-footed shot,Adrian Mutu,5879,Pass,0,0,0,0,0,html,,
+2217434,2001-02-25,76,4-2,home,Hernán Crespo,3410,Right-footed shot,Pavel Nedved,3603,Pass,0,0,0,0,0,html,,
+2217434,2001-02-25,84,4-3,away,Michele Cossato,192717,Header,Leonardo Colucci,6000,Free kick,0,0,0,0,0,html,,
+2217434,2001-02-25,90+1,5-3,home,Hernán Crespo,3410,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,html,,
+2217519,2001-05-06,25,1-0,home,Juan Sebastián Verón,3143,Right-footed shot,Claudio López,3418,Header,0,0,0,1,0,api,202,207
+2217519,2001-05-06,42,2-0,home,Juan Sebastián Verón,3143,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+2217555,2001-06-10,34,1-0,home,Alessandro Pierini,6067,Own-goal,,,,0,1,0,0,0,html,,
+2217555,2001-06-10,44,2-0,home,Hernán Crespo,3410,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,html,,
+2217555,2001-06-10,55,3-0,home,Paolo Negro,5835,Header,Juan Sebastián Verón,3143,Corner,0,0,0,0,0,html,,
+2233644,1998-07-29,44,0-1,away,Claudio López,3418,,Javier Farinós,5785,,0,0,1,0,0,api,200,0
+2233645,1998-08-05,40,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+2233645,1998-08-05,79,2-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+2233660,1998-07-18,11,1-0,home,Javier Farinós,5785,,Claudio López,3418,,0,0,0,1,0,api,200,0
+2233660,1998-07-18,25,2-0,home,Alain Roche,5372,,Javier Farinós,5785,,0,0,0,0,0,api,200,0
+2233660,1998-07-18,48,3-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+2233660,1998-07-18,50,3-1,away,Sergiy Serebrennikov,9631,,,,,0,0,0,0,0,api,200,0
+2233660,1998-07-18,89,4-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+2233661,1998-07-25,12,1-0,home,Sergey Yuminov,529560,,,,,0,0,0,0,0,api,200,0
+2266716,1998-09-15,12,0-1,away,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,0
+2266716,1998-09-15,24,0-2,away,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,0
+2266716,1998-09-15,29,1-2,home,Erik Lincar,1451,,,,,0,0,0,0,0,api,200,0
+2266716,1998-09-15,70,2-2,home,Laurenţiu Roşu,43968,,,,,0,0,0,0,0,api,200,0
+2266716,1998-09-15,85,2-3,away,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,api,200,0
+2266716,1998-09-15,90+3,3-3,home,Ilie Dumitrescu,102020,,,,,0,0,0,0,0,api,200,0
+2266716,1998-09-15,90+6,3-4,away,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,api,200,0
+2266717,1998-09-29,53,1-0,home,Alain Roche,5372,,,,,0,0,0,0,0,api,200,0
+2266717,1998-09-29,56,2-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+2266717,1998-09-29,86,3-0,home,Cristiano Lucarelli,21408,,,,,0,0,0,0,0,api,200,0
+2266758,1998-11-03,45+2,1-0,home,Claudio López,3418,Left-footed shot,,,Without assist,0,0,1,0,0,html,,
+2266758,1998-11-03,80,1-1,away,Steve McManaman,3980,Header,Michael Owen,1397,Cross,0,0,0,0,0,html,,
+2266758,1998-11-03,86,1-2,away,Patrik Berger,3218,Long distance kick,Jamie Redknapp,3424,Pass,0,0,0,0,0,html,,
+2266758,1998-11-03,90+7,2-2,home,David James,3646,Own-goal,Claudio López,3418,Shot on goal,0,1,0,1,0,html,,
+2266916,1996-10-15,74,0-1,away,Gabi Moya,173462,,,,,0,0,0,0,0,api,200,0
+2266944,1996-11-19,17,1-0,home,Goran Vlaovic,9766,Right-footed shot,Fernando,145534,Cross,0,0,0,0,0,api,202,203
+2266944,1996-11-19,23,2-0,home,Ali Günçar,92277,Own-goal,Enrique Romero,7494,Cross,0,1,0,0,0,api,206,203
+2266944,1996-11-19,32,2-1,away,Oktay Derelioğlu,4752,Header,Alpay Özalan,3504,Header,0,0,0,0,0,api,203,207
+2266944,1996-11-19,82,3-1,home,Patxi Ferreira,150645,Header,Goran Vlaovic,9766,Header,0,0,0,0,0,api,203,207
+2266945,1996-12-03,15,1-0,home,Serdar Topraktepe,6909,Long distance kick,,,Without assist,0,0,0,0,0,api,209,211
+2266945,1996-12-03,24,1-1,away,Claudio López,3418,Long distance kick,Goran Vlaovic,9766,Pass,0,0,1,0,0,api,209,202
+2266945,1996-12-03,43,1-2,away,Goran Vlaovic,9766,Right-footed shot,Valeriy Karpin,7472,Cross,0,0,0,0,0,api,202,203
+2266945,1996-12-03,45+1,2-2,home,Oktay Derelioğlu,4752,Penalty,Oktay Derelioğlu,4752,Penalty: Fouled player,1,0,0,0,0,api,204,205
+2290324,1997-02-15,13,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2290324,1997-02-15,81,1-1,away,Kily González,7438,,,,,0,0,0,0,0,api,200,200
+2290967,1996-10-20,37,1-0,home,Antonio Poyatos,173466,,,,,0,0,0,0,0,api,200,200
+2290967,1996-10-20,50,2-0,home,Goran Vlaovic,9766,,,,,0,0,0,0,0,api,200,200
+2290967,1996-10-20,87,2-1,away,Juan Esnáider,3856,,,,,0,0,0,0,0,api,200,200
+2290967,1996-10-20,89,3-1,home,Claudio López,3418,Long distance kick,Valeriy Karpin,7472,Pass,0,0,1,0,0,api,209,202
+2291216,1996-12-23,12,1-0,home,Goran Vlaovic,9766,,,,,0,0,0,0,0,api,200,200
+2291216,1996-12-23,44,2-0,home,Patxi Ferreira,150645,,,,,0,0,0,0,0,api,200,200
+2291216,1996-12-23,63,3-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+2422192,1999-06-26,23,0-1,away,Claudio López,3418,,Gaizka Mendieta,7603,,0,0,1,0,0,html,,
+2422192,1999-06-26,34,0-2,away,Gaizka Mendieta,7603,,Adrian Ilie,9536,,0,0,0,0,0,html,,
+2422192,1999-06-26,81,0-3,away,Claudio López,3418,,Santiago Cañizares,7562,,0,0,1,0,0,html,,
+2422194,1999-06-09,19,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,html,,
+2422194,1999-06-09,31,2-0,home,Alain Roche,5372,,Jocelyn Angloma,51776,,0,0,0,0,0,html,,
+2422194,1999-06-09,34,3-0,home,Goran Vlaovic,9766,,Claudio López,3418,,0,0,0,1,0,html,,
+2422194,1999-06-09,42,4-0,home,Alain Roche,5372,,Javier Farinós,5785,,0,0,0,0,0,html,,
+2422194,1999-06-09,54,5-0,home,Miguel Ángel Angulo,7579,,Claudio López,3418,,0,0,0,1,0,html,,
+2422194,1999-06-09,71,6-0,home,Gaizka Mendieta,7603,,Miguel Ángel Angulo,7579,,0,0,0,0,0,html,,
+2422196,1999-06-16,6,1-0,home,Fernando Morientes,7531,Header,Sávio,7976,,0,0,0,0,0,html,,
+2422196,1999-06-16,63,2-0,home,Predrag Mijatović,24481,Penalty,Sávio,7976,Penalty: Fouled player,1,0,0,0,0,html,,
+2422196,1999-06-16,89,2-1,away,Claudio López,3418,,Santiago Cañizares,7562,,0,0,1,0,0,html,,
+2422200,1999-02-23,23,1-0,home,Claudio López,3418,Left-footed shot,Gaizka Mendieta,7603,Pass,0,0,1,0,0,html,,
+2422200,1999-02-23,35,2-0,home,Claudio López,3418,Left-footed shot,Miguel Ángel Angulo,7579,Pass,0,0,1,0,0,html,,
+2422200,1999-02-23,42,3-0,home,Miguel Ángel Angulo,7579,Right-footed shot,,,,0,0,0,0,0,html,,
+2422200,1999-02-23,57,3-1,away,Rivaldo,3372,Tap-in,Luis Enrique,7601,Shot on goal,0,0,0,0,0,html,,
+2422200,1999-02-23,63,3-2,away,Óscar García,7897,Header,Ronald de Boer,3519,Cross,0,0,0,0,0,html,,
+2422200,1999-02-23,69,4-2,home,Gaizka Mendieta,7603,Penalty,Gabriel Popescu,103222,Penalty: Fouled player,1,0,0,0,0,html,,
+2422200,1999-02-23,81,4-3,away,Frank de Boer,3518,Left-footed shot,Óscar García,7897,Cross,0,0,0,0,0,html,,
+2422201,1999-02-18,47,1-0,home,Patrick Kluivert,4385,Right-footed shot,Sergi Barjuan,8063,Cross,0,0,0,0,0,html,,
+2422201,1999-02-18,51,1-1,away,Claudio López,3418,Left-footed shot,Javier Farinós,5785,,0,0,1,0,0,html,,
+2422201,1999-02-18,56,1-2,away,Claudio López,3418,Left-footed shot,Luis Milla,147796,Pass,0,0,1,0,0,html,,
+2422201,1999-02-18,60,2-2,home,Rivaldo,3372,Direct free kick,,,,0,0,0,0,0,html,,
+2422201,1999-02-18,80,2-3,away,Gaizka Mendieta,7603,Long distance kick,Adrian Ilie,9536,Corner,0,0,0,0,0,html,,
+2422261,1998-01-15,4,1-0,home,Luis Enrique,7601,Header,Sergi Barjuan,8063,Cross,0,0,0,0,0,html,,
+2422261,1998-01-15,37,1-1,away,Fernando,145534,Penalty,Adrian Ilie,9536,Penalty: Fouled player,1,0,0,0,0,html,,
+2422261,1998-01-15,66,2-1,home,Rivaldo,3372,Header,Pep Guardiola,5950,Corner,0,0,0,0,0,html,,
+2422269,1998-01-22,26,0-1,away,Rivaldo,3372,Penalty,Luis Enrique,7601,Penalty: Fouled player,1,0,0,0,0,html,,
+2422269,1998-01-22,68,1-1,home,Jocelyn Angloma,51776,Header,Amedeo Carboni,7566,Cross,0,0,0,0,0,html,,
+2422269,1998-01-22,79,1-2,away,Rivaldo,3372,Left-footed shot,,,,0,0,0,0,0,html,,
+2422269,1998-01-22,90,1-3,away,Giovanni,8014,Left-footed shot,Luis Enrique,7601,Pass,0,0,0,0,0,html,,
+2422560,1997-01-29,41,0-1,away,Leandro Machado,67907,,,,,0,0,0,0,0,html,,
+2422560,1997-01-29,66,0-2,away,Leandro Machado,67907,,,,,0,0,0,0,0,html,,
+2422567,1997-02-05,33,0-1,away,Paquito,14724,,,,,0,0,0,0,0,html,,
+2422567,1997-02-05,50,0-2,away,Orlando,184352,,,,,0,0,0,0,0,html,,
+2424037,1999-08-08,86,1-0,home,Claudio López,3418,,Miguel Ángel Angulo,7579,,0,0,1,0,0,html,,
+2424038,1999-08-15,13,1-0,home,Patrick Kluivert,4385,Header,Luís Figo,3446,Corner,0,0,0,0,0,html,,
+2424038,1999-08-15,15,1-1,away,David Albelda,7575,Left-footed shot,Claudio López,3418,Corner,0,0,0,1,0,html,,
+2424038,1999-08-15,21,2-1,home,Ronald de Boer,3519,Header,Luís Figo,3446,Corner,0,0,0,0,0,html,,
+2424038,1999-08-15,54,2-2,away,Juan Sánchez,7585,Right-footed shot,Amedeo Carboni,7566,Pass,0,0,0,0,0,html,,
+2424038,1999-08-15,62,3-2,home,Patrick Kluivert,4385,Header,Luís Figo,3446,Free kick,0,0,0,0,0,html,,
+2424038,1999-08-15,65,3-3,away,Javier Farinós,5785,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,html,,
+2426517,2000-09-08,2,0-1,away,Robbie Keane,3144,Right-footed shot,Javier Farinós,5785,Pass,0,0,0,0,0,html,,
+2426517,2000-09-08,32,1-1,home,Claudio López,3418,Left-footed shot,,,Without assist,0,0,1,0,0,html,,
+2426517,2000-09-08,38,2-1,home,Claudio López,3418,Left-footed shot,Hernán Crespo,3410,Pass,0,0,1,0,0,html,,
+2426517,2000-09-08,47,3-1,home,Sinisa Mihajlovic,5834,Penalty,Pavel Nedved,3603,Penalty: Fouled player,1,0,0,0,0,html,,
+2426517,2000-09-08,61,3-2,away,Javier Farinós,5785,Direct free kick,,,,0,0,0,0,0,html,,
+2426517,2000-09-08,74,4-2,home,Dejan Stanković,3428,Right-footed shot,Juan Sebastián Verón,3143,Pass,0,0,0,0,0,html,,
+2426517,2000-09-08,75,4-3,away,Vampeta,26542,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2427434,2003-12-03,41,0-1,away,Simone Inzaghi,5849,,Dejan Stanković,3428,Pass,0,0,0,0,0,api,200,202
+2427434,2003-12-03,64,0-2,away,Roberto Muzzi,5900,,Simone Inzaghi,5849,Pass,0,0,0,0,0,api,200,202
+2427441,2003-12-16,35,1-0,home,Fabio Liverani,5846,Left-footed shot,Sérgio Conceição,7912,Cross,0,0,0,0,0,api,201,203
+2427448,2004-01-14,36,1-0,home,Roberto Muzzi,5900,Header,Fabio Liverani,5846,Cross,0,0,0,0,0,html,,
+2427448,2004-01-14,60,2-0,home,Dejan Stanković,3428,Left-footed shot,,,Pass,0,0,0,0,0,html,,
+2427451,2004-01-20,72,0-1,away,Dejan Stanković,3428,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,html,,
+2427451,2004-01-20,82,1-1,home,Mark Bresciano,5867,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2427456,2004-02-05,1,0-1,away,Stefano Fiore,5842,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2427456,2004-02-05,35,0-2,away,Fernando Couto,5831,Deflected shot on goal,Bernardo Corradi,5851,Shot on goal,0,0,0,0,0,html,,
+2427456,2004-02-05,45+2,1-2,home,Filippo Inzaghi,5821,Right-footed shot,Rui Costa,3624,Pass,0,0,0,0,0,html,,
+2427457,2004-02-11,11,1-0,home,César,5839,Left-footed shot,Fabio Liverani,5846,Pass,0,0,0,0,0,html,,
+2427457,2004-02-11,15,2-0,home,Fabio Liverani,5846,Left-footed shot,César,5839,Pass,0,0,0,0,0,html,,
+2427457,2004-02-11,35,3-0,home,Stefano Fiore,5842,Right-footed shot,Bernardo Corradi,5851,Pass,0,0,0,0,0,html,,
+2427457,2004-02-11,41,4-0,home,Stefano Fiore,5842,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2427636,2003-01-15,41,1-0,home,Lucas Castromán,5847,Long distance kick,,,,0,0,0,0,0,api,209,0
+2427636,2003-01-15,66,1-1,away,Gaetano D'Agostino,6157,,,,,0,0,0,0,0,api,200,0
+2427636,2003-01-15,90,2-1,home,Gaetano D'Agostino,6157,Own-goal,,,,0,1,0,0,0,api,206,0
+2427642,2003-02-05,12,0-1,away,Antonio Cassano,5962,Header,Cafu,5937,Cross,0,0,0,0,0,html,,
+2427642,2003-02-05,49,0-2,away,Emerson,70,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+2427642,2003-02-05,76,1-2,home,Stefano Fiore,5842,Right-footed shot,Enrico Chiesa,7329,Pass,0,0,0,0,0,html,,
+2427645,2003-04-16,56,1-0,home,Vincenzo Montella,5960,Left-footed shot,,,Without assist,0,0,0,0,0,html,,
+2427648,2001-11-11,16,1-0,home,Hernán Crespo,3410,,,,Without assist,0,0,0,0,0,api,200,211
+2427648,2001-11-11,40,1-1,away,Ciro De Cesare,147617,,,,,0,0,0,0,0,api,200,0
+2427648,2001-11-11,45,2-1,home,Hernán Crespo,3410,Tap-in,,,,0,0,0,0,0,api,210,0
+2427658,2001-11-28,23,0-1,away,Hernán Crespo,3410,Long distance kick,,,,0,0,0,0,0,html,,
+2677858,2006-11-23,5,0-1,away,Claudio López,3418,,Juan Carlos Mosqueda,43713,,0,0,1,0,0,api,200,0
+2677858,2006-11-23,19,0-2,away,Matías Vuoso,3812,,Juan Carlos Mosqueda,43713,,0,0,0,0,0,api,200,0
+2677858,2006-11-23,72,1-2,home,Rafael Murguía,53031,,,,,0,0,0,0,0,api,200,0
+2677858,2006-11-23,72,1-3,away,Germán Villa,43721,,,,,0,0,0,0,0,api,200,0
+2677863,2006-11-26,14,0-1,away,Andrés Guardado,20506,,,,,0,0,0,0,0,api,200,0
+2677863,2006-11-26,26,0-2,away,Daniel Osorno,53034,Header,Andrés Guardado,20506,,0,0,0,0,0,api,203,0
+2677863,2006-11-26,56,0-3,away,Manuel Pérez,53038,,,,,0,0,0,0,0,api,200,0
+2677863,2006-11-26,70,1-3,home,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+2677863,2006-11-26,74,2-3,home,Salvador Cabañas,38785,,,,,0,0,0,0,0,api,200,0
+2677863,2006-11-26,81,3-3,home,Juan Pablo Santiago,28119,Own-goal,,,,0,1,0,0,0,api,206,0
+2677865,2006-11-30,53,1-0,home,Ramón Morales,29577,Penalty,,,,1,0,0,0,0,api,204,0
+2677865,2006-11-30,60,2-0,home,Omar Bravo,31425,Header,Adolfo Bautista,29572,,0,0,0,0,0,api,203,0
+2858383,1997-12-03,38,0-1,away,Amedeo Carboni,7566,,,,,0,0,0,0,0,api,200,0
+2858383,1997-12-03,59,1-1,home,José Luis Peña,462490,,,,,0,0,0,0,0,api,200,0
+2858389,1998-01-07,35,0-1,away,Jordi Vinyals,314817,,,,,0,0,0,0,0,api,200,0
+2858389,1998-01-07,55,1-1,home,Adrian Ilie,9536,,,,,0,0,0,0,0,api,200,0
+2858389,1998-01-07,116,2-1,home,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,api,200,0
+2858882,1997-10-29,57,1-0,home,Romário,7942,,,,,0,0,0,0,0,api,200,0
+3299170,2005-09-21,1,0-1,away,Gerardo Bedoya,30714,,,,,0,0,0,0,0,api,200,0
+3299170,2005-09-21,25,1-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3299170,2005-09-21,40,1-2,away,Víctor Aristizábal,102165,,,,,0,0,0,0,0,api,200,0
+3299170,2005-09-21,65,2-2,home,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3299170,2005-09-21,85,3-2,home,Christian Giménez,28085,,,,,0,0,0,0,0,api,200,0
+3299170,2005-09-21,90,3-3,away,Héctor Hurtado,82574,,,,,0,0,0,0,0,api,200,0
+3299171,2005-10-05,22,1-0,home,Marcelo Ramos,59504,,,,,0,0,0,0,0,api,200,0
+3299171,2005-10-05,59,1-1,away,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3299171,2005-10-05,70,1-2,away,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3299171,2005-10-05,77,1-3,away,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3299171,2005-10-05,83,1-4,away,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3299178,2005-10-26,5,0-1,away,Maximiliano Pellegrino,26447,,,,,0,0,0,0,0,api,200,0
+3299178,2005-10-26,54,0-2,away,Leandro Gracián,26442,,,,,0,0,0,0,0,api,200,0
+3299179,2005-11-02,65,1-0,home,Marcelo Bustamante,53470,,,,,0,0,0,0,0,api,200,0
+3299179,2005-11-02,77,2-0,home,Leandro Somoza,26452,Penalty,,,,1,0,0,0,0,api,204,0
+3343028,2005-07-30,20,0-1,away,Jaime Lozano,31382,,,,,0,0,0,0,0,api,200,0
+3343028,2005-07-30,46,1-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3343028,2005-07-30,55,2-1,home,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3343028,2005-07-30,76,3-1,home,Reinaldo Navia,21768,,,,,0,0,0,0,0,api,200,0
+3368174,2005-09-24,12,1-0,home,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3368174,2005-09-24,20,2-0,home,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3368174,2005-09-24,35,2-1,away,Alfredo Moreno,53337,,,,,0,0,0,0,0,api,200,0
+3368174,2005-09-24,51,3-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3368174,2005-09-24,83,4-1,home,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3378009,2005-09-30,13,1-0,home,Francisco Torres,53572,,,,,0,0,0,0,0,api,200,0
+3378009,2005-09-30,60,1-1,away,Alfredo González Tahuilán,53811,,,,,0,0,0,0,0,api,200,0
+3378009,2005-09-30,68,2-1,home,Reinaldo Navia,21768,,,,,0,0,0,0,0,api,200,0
+3378009,2005-09-30,89,3-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3378091,2005-11-30,39,0-1,away,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3378091,2005-11-30,61,0-2,away,Pável Pardo,29579,,,,,0,0,0,0,0,api,200,0
+3378091,2005-11-30,69,0-3,away,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3378091,2005-11-30,76,1-3,home,Júlio César,2943,,,,,0,0,0,0,0,api,200,0
+3378096,2005-12-03,17,0-1,away,Sixto Peralta,55962,,,,,0,0,0,0,0,api,200,0
+3378096,2005-12-03,21,0-2,away,Walter Gaitán,53751,,,,,0,0,0,0,0,api,200,0
+3378096,2005-12-03,34,0-3,away,Walter Gaitán,53751,,,,,0,0,0,0,0,api,200,0
+3378096,2005-12-03,53,1-3,home,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3378096,2005-12-03,88,1-4,away,Júlio César,2943,,,,,0,0,0,0,0,api,200,0
+3378487,2004-08-14,14,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3378487,2004-08-14,38,2-0,home,Reinaldo Navia,21768,,,,,0,0,0,0,0,api,200,0
+3378487,2004-08-14,57,2-1,away,Jared Borgetti,29573,,,,,0,0,0,0,0,api,200,0
+3378487,2004-08-14,79,3-1,home,Francisco Torres,53572,,,,,0,0,0,0,0,api,200,0
+3378487,2004-08-14,89,3-2,away,Héctor López,53185,,,,,0,0,0,0,0,api,200,0
+3378698,2006-03-14,50,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3378742,2006-04-14,39,1-0,home,Miguel Sabah,53189,,,,,0,0,0,0,0,api,200,0
+3378742,2006-04-14,61,1-1,away,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3378742,2006-04-14,71,1-2,away,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3378742,2006-04-14,88,1-3,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3411662,2004-09-25,21,1-0,home,Alexandre,569935,,,,,0,0,0,0,0,api,200,0
+3411662,2004-09-25,22,2-0,home,Alexandre,569935,,,,,0,0,0,0,0,api,200,0
+3411662,2004-09-25,47,3-0,home,Juan Reynoso,203945,,,,,0,0,0,0,0,api,200,0
+3411662,2004-09-25,66,3-1,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3411662,2004-09-25,90,4-1,home,Marco Capetillo,67174,,,,,0,0,0,0,0,api,200,0
+3411710,2004-10-24,51,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3411710,2004-10-24,62,1-1,away,Wálter Guglielmone,5739,,,,,0,0,0,0,0,api,200,0
+3411735,2004-11-06,77,0-1,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3503974,2005-05-12,14,0-1,away,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3503974,2005-05-12,67,0-2,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3503974,2005-05-12,72,1-2,home,Elgabry Rangel,71481,,,,,0,0,0,0,0,api,200,0
+3503974,2005-05-12,88,2-2,home,Matías Vuoso,3812,,,,,0,0,0,0,0,api,200,0
+3503976,2005-05-15,34,1-0,home,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3503976,2005-05-15,76,1-1,away,Rodrigo Ruiz,53992,,,,,0,0,0,0,0,api,200,0
+3503981,2005-05-19,2,1-0,home,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3503981,2005-05-19,56,2-0,home,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3503981,2005-05-19,71,2-1,away,Francisco Fonseca,31350,,,,,0,0,0,0,0,api,200,0
+3503981,2005-05-19,81,3-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3503983,2005-05-22,9,1-0,home,César Delgado,31427,,,,,0,0,0,0,0,api,200,0
+3503983,2005-05-22,14,1-1,away,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3503983,2005-05-22,38,1-2,away,Francisco Torres,53572,,,,,0,0,0,0,0,api,200,0
+3503983,2005-05-22,43,1-3,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3503984,2005-05-26,59,1-0,home,Diego Colotto,27453,,,,,0,0,0,0,0,api,200,0
+3503984,2005-05-26,87,1-1,away,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,2,1-0,home,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,4,2-0,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3503985,2005-05-29,21,2-1,away,Eduardo Lillingston,53932,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,37,3-1,home,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,59,3-2,away,Carlos Morales,72584,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,62,4-2,home,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,68,5-2,home,José Mendoza,54853,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,86,5-3,away,Flavio Davino,810020,,,,,0,0,0,0,0,api,200,0
+3503985,2005-05-29,89,6-3,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660619,2005-02-13,11,1-0,home,Ricardo Rojas,40432,,,,,0,0,0,0,0,api,200,0
+3660619,2005-02-13,17,1-1,away,Adrián García Arias,53810,,,,,0,0,0,0,0,api,200,0
+3660619,2005-02-13,23,2-1,home,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3660619,2005-02-13,62,3-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660619,2005-02-13,83,4-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660621,2005-02-19,18,1-0,home,Luis Pérez,31438,,,,,0,0,0,0,0,api,200,0
+3660621,2005-02-19,21,1-1,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660621,2005-02-19,49,1-2,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660621,2005-02-19,50,2-2,home,Ismael Rodríguez,43717,,,,,0,0,0,0,0,api,200,0
+3660621,2005-02-19,52,3-2,home,Luis Pérez,31438,,,,,0,0,0,0,0,api,200,0
+3660621,2005-02-19,60,4-2,home,Guillermo Franco,37558,,,,,0,0,0,0,0,api,200,0
+3660643,2005-03-05,27,1-0,home,Rafael Márquez Lugo,31436,,,,,0,0,0,0,0,api,200,0
+3660643,2005-03-05,53,1-1,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660656,2005-03-13,14,1-0,home,Pável Pardo,29579,,,,,0,0,0,0,0,api,200,0
+3660656,2005-03-13,38,2-0,home,Óscar Rojas,43718,,,,,0,0,0,0,0,api,200,0
+3660656,2005-03-13,43,2-1,away,Héctor Reynoso,50950,,,,,0,0,0,0,0,api,200,0
+3660656,2005-03-13,58,2-2,away,Francisco Palencia,39487,,,,,0,0,0,0,0,api,200,0
+3660656,2005-03-13,78,3-2,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660656,2005-03-13,87,3-3,away,Francisco Palencia,39487,,,,,0,0,0,0,0,api,200,0
+3660665,2005-03-20,13,0-1,away,Óscar Rojas,43718,,,,,0,0,0,0,0,api,200,0
+3660665,2005-03-20,51,0-2,away,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3660665,2005-03-20,64,1-2,home,Diego Alonso,7868,,,,,0,0,0,0,0,api,200,0
+3660665,2005-03-20,70,1-3,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660665,2005-03-20,74,2-3,home,Jaime Lozano,31382,,,,,0,0,0,0,0,api,200,0
+3660710,2005-04-24,74,0-1,away,Walter Gaitán,53751,,,,,0,0,0,0,0,api,200,0
+3660710,2005-04-24,75,1-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3660725,2005-05-08,17,1-0,home,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3660725,2005-05-08,28,1-1,away,Ulises Mendívil,53942,,,,,0,0,0,0,0,api,200,0
+3660725,2005-05-08,33,1-2,away,Daniel Osorno,53034,,,,,0,0,0,0,0,api,200,0
+3660725,2005-05-08,56,2-2,home,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+3660725,2005-05-08,57,3-2,home,Cuauhtémoc Blanco,28066,,,,,0,0,0,0,0,api,200,0
+3660725,2005-05-08,58,4-2,home,Aarón Padilla,53343,,,,,0,0,0,0,0,api,200,0
+3660725,2005-05-08,76,5-2,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,0
+3685,2004-01-17,24,0-1,away,Claudio López,3418,Left-footed shot,Roberto Muzzi,5900,Pass,0,0,1,0,0,api,201,202
+3685,2004-01-17,61,1-1,home,Nicola Campedelli,6044,Left-footed shot,,,,0,0,0,0,0,api,201,0
+4222,2004-02-08,40,0-1,away,Claudio López,3418,Penalty,,,,1,0,1,0,0,html,,
+4222,2004-02-08,57,0-2,away,Claudio López,3418,Left-footed shot,Bernardo Corradi,5851,Pass,0,0,1,0,0,html,,
+4222,2004-02-08,65,0-3,away,Bernardo Corradi,5851,Header,Claudio López,3418,Cross,0,0,0,1,0,html,,
+4355287,2006-03-23,65,0-1,away,Irênio,53831,,,,,0,0,0,0,0,api,200,0
+4355287,2006-03-23,67,1-1,home,Éric Scott,26850,,,,,0,0,0,0,0,api,200,0
+4355287,2006-03-23,76,1-2,away,Kléber Pereira,28109,,,,,0,0,0,0,0,api,200,0
+4355291,2006-04-19,93,0-1,away,Paulo da Silva,38800,Header,Sergio Ponce,53040,Corner,0,0,0,0,0,api,203,201
+4355291,2006-04-19,105+1,1-1,home,Kléber Pereira,28109,Deflected shot on goal,Christian Giménez,28085,Shot on goal,0,0,0,0,0,api,212,208
+4355291,2006-04-19,114,2-1,home,Duilio Davino,29563,Left-footed shot,,,,0,0,0,0,0,api,201,0
+4748692,1993-10-06,76,0-1,away,Fernando Castro,443285,,,,,0,0,0,0,0,api,200,0
+4748692,1993-10-06,83,1-1,home,Ricardo Canals,228794,Penalty,,,,1,0,0,0,0,api,204,0
+4748700,1993-10-12,38,1-0,home,Fernando Castro,443285,,,,,0,0,0,0,0,html,,
+4748700,1993-10-12,57,1-1,away,Julio Daniel Morales,1142565,,,,,0,0,0,0,0,html,,
+4748700,1993-10-12,61,1-2,away,Antonio Vidal González,735514,,,,,0,0,0,0,0,html,,
+4748700,1993-10-12,70,1-3,away,Edison Suárez,355498,,,,,0,0,0,0,0,html,,
+4748736,1994-09-15,33,0-1,away,Claudio García,486311,,,,,0,0,0,0,0,html,,
+4748736,1994-09-15,77,1-1,home,Fabinho,784408,,,,,0,0,0,0,0,html,,
+4748753,1994-09-29,46,1-0,home,Nestor De Vicente,180158,,,,,0,0,0,0,0,html,,
+4748753,1994-09-29,73,1-1,away,Fabinho,784408,,,,,0,0,0,0,0,html,,
+4748753,1994-09-29,78,1-2,away,Carlinhos,1466491,,,,,0,0,0,0,0,html,,
+4748781,1995-09-20,63,0-1,away,Claudio López,3418,Solo run,Walter Viqueira,1476035,Free kick,0,0,1,0,0,api,213,204
+4748781,1995-09-20,65,1-1,home,Adilson Batista,210033,Header,,,,0,0,0,0,0,api,203,0
+4748781,1995-09-20,67,2-1,home,Jardel,3625,Header,Alexandre Gaúcho,734024,Cross,0,0,0,0,0,api,203,203
+4748781,1995-09-20,79,3-1,home,Paulo Nunes,210032,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+4748788,1995-10-05,45,0-1,away,Jardel,3625,Header,Arílson Costa,100108,Cross,0,0,0,0,0,api,203,203
+4748788,1995-10-05,49,1-1,home,Claudio López,3418,Left-footed shot,,,,0,0,1,0,0,api,201,0
+4748788,1995-10-05,62,1-2,away,Walter Viqueira,1476035,Own-goal,,,,0,1,0,0,0,api,206,0
+4748788,1995-10-05,76,1-3,away,Jardel,3625,Left-footed shot,Paulo Nunes,210032,Cross,0,0,0,0,0,api,201,203
+4748788,1995-10-05,84,2-3,home,Marcelo Delgado,39086,Left-footed shot,Sergio Zanetti,19936,Throw-in,0,0,0,0,0,api,201,209
+4748788,1995-10-05,90,3-3,home,Silvio Carrario,103821,Right-footed shot,,,,0,0,0,0,0,api,202,0
+4825602,1993-07-25,80,1-0,home,Claudio López,3418,,,,,0,0,1,0,0,html,,
+4825614,1993-08-16,29,1-0,home,Roberto Monserrat,222759,,,,,0,0,0,0,0,html,,
+4825614,1993-08-16,77,1-1,away,Cosme Zaccanti,738991,,,,,0,0,0,0,0,html,,
+4825614,1993-08-16,90,2-1,home,Claudio Biaggio,173669,,,,,0,0,0,0,0,html,,
+4973236,1995-10-01,15,1-0,home,Diego Cagna,19950,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+4973236,1995-10-01,28,2-0,home,Jorge Burruchaga,106972,Right-footed shot,Gabriel Álvez,76480,Pass,0,0,0,0,0,api,202,202
+4973236,1995-10-01,49,2-1,away,Claudio López,3418,Right-footed shot,,,Without assist,0,0,1,0,0,api,202,211
+4973236,1995-10-01,90,2-2,away,Marcelo Delgado,39086,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+506,2003-08-31,20,1-0,home,Demetrio Albertini,3390,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+506,2003-08-31,25,2-0,home,Bernardo Corradi,5851,Left-footed shot,,,Without assist,0,0,0,0,0,api,201,211
+506,2003-08-31,35,3-0,home,Stefano Fiore,5842,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+506,2003-08-31,50,3-1,away,Axel Konan,6429,Header,Max Tonetto,6447,Cross,0,0,0,0,0,api,203,203
+506,2003-08-31,84,4-1,home,Massimo Oddo,5837,Left-footed shot,,,,0,0,0,0,0,api,201,0
+6648,2004-05-02,22,1-0,home,Claudio López,3418,Header,Sinisa Mihajlovic,5834,Cross,0,0,1,0,0,api,203,203
+6648,2004-05-02,52,1-1,away,Francesco Cozza,6071,Penalty,,,,1,0,0,0,0,api,204,0
+82223,2007-08-24,67,1-0,home,Facundo Sava,3709,Penalty,Erwin Ávalos,55905,Penalty: Fouled player,1,0,0,0,0,api,204,205
+82223,2007-08-24,90,2-0,home,Claudio López,3418,Right-footed shot,Martín Romagnoli,55943,Pass,0,0,1,0,0,api,202,202
+84538,2007-09-09,51,1-0,home,Sebastián Domínguez,26461,Header,Leandro Benítez,56065,Free kick,0,0,0,0,0,api,203,204
+84538,2007-09-09,58,2-0,home,Leandro Desábato,27454,Header,Leandro Benítez,56065,Corner,0,0,0,0,0,api,203,201
+84538,2007-09-09,67,2-1,away,Claudio López,3418,Left-footed shot,Martín Romagnoli,55943,Pass,0,0,1,0,0,api,201,202
+84547,2007-09-12,84,0-1,away,Claudio López,3418,Left-footed shot,Maximiliano Estévez,34378,Pass,0,0,1,0,0,api,201,202
+84547,2007-09-12,90,0-2,away,Santiago Malano,55926,Right-footed shot,Domingo Salcedo,55944,Cross,0,0,0,0,0,api,202,203
+85063,2007-09-23,60,0-1,away,Facundo Sava,3709,Header,Claudio López,3418,Cross,0,0,0,1,0,api,203,203
+86742,2007-11-09,23,1-0,home,Antonio Piergüidi,55885,,Germán Herrera,32710,,0,0,0,0,0,api,200,200
+86742,2007-11-09,34,1-1,away,Nicolás Cabrera,30777,,,,,0,0,0,0,0,api,200,200
+86742,2007-11-09,44,1-2,away,Claudio López,3418,Long distance kick,,,,0,0,1,0,0,api,209,200
+86742,2007-11-09,84,1-3,away,Claudio López,3418,Right-footed shot,,,,0,0,1,0,0,api,202,200
+943453,2009-03-21,33,0-1,away,Jim Brennan,11653,Left-footed shot,Dwayne de Rosario,38214,Pass,0,0,0,0,0,api,201,202
+943453,2009-03-21,53,0-2,away,Amado Guevara,30598,Right-footed shot,Carl Robinson,9210,Pass,0,0,0,0,0,api,202,202
+943453,2009-03-21,56,1-2,home,Davy Arnaud,26824,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+943453,2009-03-21,62,1-3,away,Amado Guevara,30598,Tap-in,,,,0,0,0,0,0,api,210,200
+943453,2009-03-21,76,2-3,home,Davy Arnaud,26824,Right-footed shot,Santiago Hirsig,30880,Pass,0,0,0,0,0,api,202,202
+943468,2009-04-05,28,1-0,home,Aaron Hohlbein,59467,Tap-in,,,,0,0,0,0,0,api,210,200
+943468,2009-04-05,78,2-0,home,Claudio López,3418,Left-footed shot,Hérculez Gómez,39465,Pass,0,0,1,0,0,api,201,202
+944084,2009-04-18,13,1-0,home,Brian McBride,3469,Right-footed shot,Wilman Conde,59457,Pass,0,0,0,0,0,api,202,202
+944084,2009-04-18,20,2-0,home,Brian McBride,3469,Header,Cuauhtémoc Blanco,28066,Free kick,0,0,0,0,0,api,203,204
+944084,2009-04-18,78,2-1,away,Josh Wolff,26860,Right-footed shot,Claudio López,3418,Cross,0,0,0,1,0,api,202,203
+944084,2009-04-18,89,2-2,away,Josh Wolff,26860,Header,Michael Harrington,59465,Cross,0,0,0,0,0,api,203,203
+944090,2009-04-22,3,1-0,home,Claudio López,3418,Penalty,,,,1,0,1,0,0,api,204,200
+945683,2009-05-09,38,1-0,home,Emmanuel Ekpo,81833,Right-footed shot,,,,0,0,0,0,0,api,202,200
+945683,2009-05-09,51,1-1,away,Claudio López,3418,Direct free kick,,,,0,0,1,0,0,api,207,200
+945683,2009-05-09,55,2-1,home,Guillermo Barros Schelotto,3414,Header,Frankie Hejduk,72,Cross,0,0,0,0,0,api,203,203
+945683,2009-05-09,78,3-1,home,Eddie Gaven,30597,Right-footed shot,Robbie Rogers,51352,Cross,0,0,0,0,0,api,202,203
+945683,2009-05-09,79,3-2,away,Josh Wolff,26860,Header,Jack Jewsbury,26837,Cross,0,0,0,0,0,api,203,203
+946819,2009-05-23,56,1-0,home,Claudio López,3418,Direct free kick,,,,0,0,1,0,0,api,207,200
+946819,2009-05-23,64,1-1,away,Eduardo Lillingston,53932,Right-footed shot,Sasha Victorine,39301,Pass,0,0,0,0,0,api,202,202
+949908,2009-06-13,19,1-0,home,Davy Arnaud,26824,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+949908,2009-06-13,28,1-1,away,Shalrie Joseph,39892,Header,Steve Ralston,39898,Cross,0,0,0,0,0,api,203,203
+949908,2009-06-13,36,2-1,home,Jeff Larentowicz,24902,Own-goal,,,,0,1,0,0,0,api,206,200
+949908,2009-06-13,39,3-1,home,Aaron Hohlbein,59467,Left-footed shot,Jimmy Conrad,26828,Header,0,0,0,0,0,api,201,207
+951892,2009-06-30,17,0-1,away,Michael Kraus,59472,Left-footed shot,Róger Espinoza,71096,Pass,0,0,0,0,0,api,201,202
+951892,2009-06-30,19,0-2,away,Abe Thompson,39495,Penalty,,,,1,0,0,0,0,api,204,200
+951892,2009-06-30,41,1-2,home,Ricardo Sánchez,71889,Penalty,,,,1,0,0,0,0,api,204,200
+951892,2009-06-30,84,2-2,home,Ricardo Sánchez,71889,Penalty,Duncan Tarley,44669,Penalty: Fouled player,1,0,0,0,0,api,204,205
+951892,2009-06-30,105,2-3,away,Rauwshan McKenzie,73369,Header,,,,0,0,0,0,0,api,203,200
+951892,2009-06-30,114,3-3,home,Duncan Tarley,44669,Right-footed shot,Ricardo Sánchez,71889,Pass,0,0,0,0,0,api,202,202
+955350,2009-07-07,89,1-0,home,Sébastien Le Toux,23944,Penalty,Kevin Hartman,39472,Penalty: Fouled player,1,0,0,0,0,api,204,205
+959017,2009-07-26,26,1-0,home,Claudio López,3418,Long distance kick,,,,0,0,1,0,0,html,,
+959017,2009-07-26,33,1-1,away,Landon Donovan,68,Right-footed shot,David Beckham,3139,Pass,0,0,0,0,0,html,,
+971570,2009-09-05,6,0-1,away,Claudio López,3418,Left-footed shot,,,,0,0,1,0,0,api,201,200
+971570,2009-09-05,29,0-2,away,Jay Heaps,39890,Own-goal,,,,0,1,0,0,0,api,206,200
+971570,2009-09-05,64,1-2,home,Edgaras Jankauskas,9816,Right-footed shot,,,,0,0,0,0,0,api,202,200
+971570,2009-09-05,73,1-3,away,Josh Wolff,26860,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+971570,2009-09-05,81,2-3,home,Kheli Dube,71095,Header,Sainey Nyassi,59488,Cross,0,0,0,0,0,api,203,203
+971570,2009-09-05,90+1,2-4,away,Josh Wolff,26860,Left-footed shot,Chance Myers,70858,Cross,0,0,0,0,0,api,201,203
+971584,2009-09-19,9,1-0,home,Santiago Hirsig,30880,Header,Claudio López,3418,Corner,0,0,0,1,0,api,203,201
+971584,2009-09-19,44,1-1,away,Dax McCarty,39479,Right-footed shot,,,,0,0,0,0,0,api,202,200
+971584,2009-09-19,54,1-2,away,Jeff Cunningham,15415,Tap-in,David Ferreira,53340,Pass,0,0,0,0,0,api,210,202
+971584,2009-09-19,77,2-2,home,Josh Wolff,26860,Deflected shot on goal,Zoltán Hercegfalvi,29271,Shot on goal,0,0,0,0,0,api,212,208
+971584,2009-09-19,80,3-2,home,Jimmy Conrad,26828,Header,,,,0,0,0,0,0,api,203,200
+971602,2009-10-04,26,1-0,home,Luis Ángel Landín,39869,Left-footed shot,Brian Mullan,39850,Cross,0,0,0,0,0,api,201,203
+971602,2009-10-04,73,1-1,away,Zoltán Hercegfalvi,29271,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+971617,2009-10-24,30,1-0,home,Kei Kamara,39049,Header,Matt Marquess,73368,Free kick,0,0,0,0,0,api,203,204
+971617,2009-10-24,67,1-1,away,Jaime Moreno,16739,Penalty,Fred,43133,Penalty: Fouled player,1,0,0,0,0,api,204,205
+971617,2009-10-24,82,1-2,away,Julius James,70323,Tap-in,,,,0,0,0,0,0,api,210,200
+971617,2009-10-24,90+3,2-2,home,Claudio López,3418,Penalty,Fred,43133,Handball (opponent),1,0,1,0,0,api,204,206
+974627,2008-03-28,47,1-0,home,Iván Trujillo,70859,Right-footed shot,Jack Jewsbury,26837,Pass,0,0,0,0,0,api,202,202
+974627,2008-03-28,61,2-0,home,Claudio López,3418,Left-footed shot,Ryan Pore,39288,Pass,0,0,1,0,0,api,201,202
+982926,2003-08-13,15,1-0,home,Bernardo Corradi,5851,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+982926,2003-08-13,51,2-0,home,Stefano Fiore,5842,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,html,,
+982926,2003-08-13,73,2-1,away,Simão,8019,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+982926,2003-08-13,79,3-1,home,Sinisa Mihajlovic,5834,Direct free kick,,,,0,0,0,0,0,html,,
+982933,2003-08-27,28,0-1,away,César,5839,Header,Stefano Fiore,5842,Cross,0,0,0,0,0,html,,
+983091,2002-09-19,45,1-0,home,Christian Manfredini,5850,Header,Stefano Fiore,5842,Cross,0,0,0,0,0,api,203,203
+983091,2002-09-19,52,2-0,home,Claudio López,3418,Left-footed shot,Simone Inzaghi,5849,Pass,0,0,1,0,0,api,201,202
+983091,2002-09-19,68,3-0,home,Simone Inzaghi,5849,Header,César,5839,Cross,0,0,0,0,0,api,203,203
+983091,2002-09-19,69,4-0,home,César,5839,Left-footed shot,Simone Inzaghi,5849,Pass,0,0,0,0,0,api,201,202
+983221,2002-10-31,10,1-0,home,Stefano Fiore,5842,Right-footed shot,Fabio Liverani,5846,Free kick,0,0,0,0,0,api,202,204
+983242,2002-11-14,69,1-0,home,Branko Boskovic,9090,Header,Ivan Gvozdenovic,9635,Free kick,0,0,0,0,0,api,203,204
+983242,2002-11-14,77,1-1,away,Enrico Chiesa,7329,Direct free kick,,,,0,0,0,0,0,api,207,0
+983290,2003-02-20,22,1-0,home,Nikola Lazetic,5919,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+983290,2003-02-20,39,1-1,away,Kalu Uche,6585,Left-footed shot,Marcin Kuzba,9700,Pass,0,0,0,0,0,api,201,202
+983290,2003-02-20,44,2-1,home,Mariusz Jop,14898,Own-goal,,,,0,1,0,0,0,api,206,0
+983290,2003-02-20,50,2-2,away,Maciej Zurawski,14922,Penalty,Marcin Kuzba,9700,Penalty: Fouled player,1,0,0,0,0,api,204,205
+983290,2003-02-20,63,2-3,away,Maciej Zurawski,14922,Penalty,Maciej Zurawski,14922,Penalty: Fouled player,1,0,0,0,0,api,204,205
+983290,2003-02-20,71,3-3,home,Enrico Chiesa,7329,,Claudio López,3418,Pass,0,0,0,1,0,api,200,202
+983297,2003-03-05,4,1-0,home,Marcin Kuzba,9700,Left-footed shot,Kalu Uche,6585,Pass,0,0,0,0,0,api,201,202
+983297,2003-03-05,21,1-1,away,Fernando Couto,5831,Header,Enrico Chiesa,7329,Corner,0,0,0,0,0,api,203,201
+983297,2003-03-05,55,1-2,away,Enrico Chiesa,7329,Right-footed shot,,,,0,0,0,0,0,api,202,0
+983301,2003-03-13,55,1-0,home,Simone Inzaghi,5849,Right-footed shot,Dejan Stanković,3428,Cross,0,0,0,0,0,api,202,203
+983305,2003-03-20,5,0-1,away,Stefano Fiore,5842,Direct corner,Claudio López,3418,Pass,0,0,0,1,0,api,211,202
+983305,2003-03-20,9,0-2,away,Lucas Castromán,5847,Header,Sinisa Mihajlovic,5834,Free kick,0,0,0,0,0,api,203,204
+983305,2003-03-20,82,1-2,home,Sergen Yalçın,6904,Right-footed shot,,,Pass,0,0,0,0,0,api,202,202
+983307,2003-04-10,6,0-1,away,Claudio López,3418,Left-footed shot,Giuseppe Favalli,5832,Pass,0,0,1,0,0,api,201,202
+983307,2003-04-10,10,1-1,home,Maniche,9822,Long distance kick,Costinha,9826,Pass,0,0,0,0,0,api,209,202
+983307,2003-04-10,27,2-1,home,Derlei,9809,Header,Deco,8564,Corner,0,0,0,0,0,api,203,201
+983307,2003-04-10,50,3-1,home,Derlei,9809,Tap-in,Deco,8564,Free kick,0,0,0,0,0,api,210,204
+983307,2003-04-10,56,4-1,home,Hélder Postiga,5169,Right-footed shot,Dmitriy Alenichev,9804,Pass,0,0,0,0,0,api,202,202
+984676,1999-09-15,55,1-0,home,Craig Moore,11367,Own-goal,,,,0,1,0,0,0,api,206,200
+984676,1999-09-15,76,2-0,home,Kily González,7438,,Juan Sánchez,7585,,0,0,0,0,0,api,200,200
+984681,1999-11-23,60,1-0,home,Javier Farinós,5785,,,,,0,0,0,0,0,html,,
+984681,1999-11-23,68,2-0,home,Adrian Ilie,9536,,Claudio López,3418,,0,0,0,1,0,html,,
+984681,1999-11-23,90,3-0,home,Kily González,7438,,Claudio López,3418,,0,0,0,1,0,html,,
+984689,2000-04-05,2,1-0,home,Miguel Ángel Angulo,7579,Right-footed shot,Claudio López,3418,Shot on goal,0,0,0,1,0,html,,
+984689,2000-04-05,4,2-0,home,Gerard López,7599,Right-footed shot,Juan Sánchez,7585,Pass,0,0,0,0,0,html,,
+984689,2000-04-05,28,2-1,away,Simone Inzaghi,5849,Right-footed shot,Pavel Nedved,3603,Cross,0,0,0,0,0,html,,
+984689,2000-04-05,40,3-1,home,Gerard López,7599,Header,Claudio López,3418,Free kick,0,0,0,1,0,html,,
+984689,2000-04-05,76,4-1,home,Gerard López,7599,Right-footed shot,Kily González,7438,Cross,0,0,0,0,0,html,,
+984689,2000-04-05,87,4-2,away,Marcelo Salas,3415,Left-footed shot,Alen Bokšić,3571,Cross,0,0,0,0,0,html,,
+984689,2000-04-05,90,5-2,home,Claudio López,3418,Left-footed shot,Kily González,7438,Pass,0,0,1,0,0,html,,
+984693,2000-04-18,52,1-0,home,Juan Sebastián Verón,3143,Right-footed shot,Alen Bokšić,3571,Pass,0,0,0,0,0,html,,
+984694,2000-05-02,10,1-0,home,Miguel Ángel Angulo,7579,Right-footed shot,,,,0,0,0,0,0,html,,
+984694,2000-05-02,27,1-1,away,Mauricio Pellegrino,7573,Own-goal,Boudewijn Zenden,3173,Cross,0,1,0,0,0,html,,
+984694,2000-05-02,43,2-1,home,Miguel Ángel Angulo,7579,Left-footed shot,Kily González,7438,Cross,0,0,0,0,0,html,,
+984694,2000-05-02,45,3-1,home,Gaizka Mendieta,7603,Penalty,Miguel Ángel Angulo,7579,Penalty: Fouled player,1,0,0,0,0,html,,
+984694,2000-05-02,90,4-1,home,Claudio López,3418,Left-footed shot,Amedeo Carboni,7566,Pass,0,0,1,0,0,html,,
+984696,2000-05-10,69,0-1,away,Gaizka Mendieta,7603,Left-footed shot,Claudio López,3418,Cross,0,0,0,1,0,html,,
+984696,2000-05-10,78,1-1,home,Frank de Boer,3518,Header,Luís Figo,3446,Corner,0,0,0,0,0,html,,
+984696,2000-05-10,90,2-1,home,Phillip Cocu,5198,Right-footed shot,Luís Figo,3446,Cross,0,0,0,0,0,html,,
+984698,2000-05-24,39,1-0,home,Fernando Morientes,7531,Header,Míchel Salgado,7515,Cross,0,0,0,0,0,html,,
+984698,2000-05-24,67,2-0,home,Steve McManaman,3980,Right-footed shot,,,,0,0,0,0,0,html,,
+984698,2000-05-24,75,3-0,home,Raúl,7349,Counter attack goal,Sávio,7976,Pass,0,0,0,0,0,html,,
+984920,1999-12-08,38,1-0,home,Roy Keane,3396,Right-footed shot,,,Without assist,0,0,0,0,0,html,,
+984920,1999-12-08,47,2-0,home,Ole Gunnar Solskjaer,3394,Tap-in,David Beckham,3139,Cross,0,0,0,0,0,html,,
+984920,1999-12-08,68,3-0,home,Paul Scholes,3397,Header,David Beckham,3139,Free kick,0,0,0,0,0,html,,
+984936,2000-03-01,20,1-0,home,Predrag Mijatović,24481,Penalty,,,,1,0,0,0,0,html,,
+984942,2000-03-07,35,1-0,home,Adrian Ilie,9536,,Amedeo Carboni,7566,,0,0,0,0,0,html,,
+984942,2000-03-07,90,2-0,home,Gaizka Mendieta,7603,Penalty,,,,1,0,0,0,0,html,,
+985140,1999-11-03,70,1-0,home,Claudio López,3418,Left-footed shot,,,,0,0,1,0,0,html,,
+985142,1999-10-26,35,0-1,away,Gaizka Mendieta,7603,,Amedeo Carboni,7566,,0,0,0,0,0,api,200,200
+985142,1999-10-26,45,0-2,away,Claudio López,3418,,David Albelda,7575,,0,0,1,0,0,api,200,200
+985142,1999-10-26,60,1-2,home,Craig Moore,11367,,,,,0,0,0,0,0,api,200,200
+985144,1999-10-20,11,1-0,home,Adrian Ilie,9536,Header,Claudio López,3418,,0,0,0,1,0,html,,
+985144,1999-10-20,18,1-1,away,Stefan Effenberg,197,Penalty,,,,1,0,0,0,0,html,,
+985146,1999-09-28,6,1-0,home,Giovane Élber,198,Left-footed shot,,,,0,0,0,0,0,html,,
+985146,1999-09-28,80,1-1,away,Gerard López,7599,Header,Claudio López,3418,,0,0,0,1,0,html,,
+985148,1999-09-21,4,0-1,away,Claudio López,3418,Left-footed shot,Amedeo Carboni,7566,Free kick,0,0,1,0,0,html,,
+985148,1999-09-21,72,1-1,home,Ruud van Nistelrooy,3407,Penalty,,,,1,0,0,0,0,html,,
+986528,1998-08-11,6,0-1,away,Miguel Ángel Angulo,7579,,,,,0,0,0,0,0,api,200,200
+986528,1998-08-11,44,0-2,away,Stefan Schwarz,4123,,,,,0,0,0,0,0,api,200,200
+986529,1998-08-25,18,1-0,home,Cristiano Lucarelli,21408,,Adrian Ilie,9536,,0,0,0,0,0,api,200,200
+986529,1998-08-25,36,2-0,home,Alain Roche,5372,,Amedeo Carboni,7566,,0,0,0,0,0,api,200,200
+986529,1998-08-25,84,2-1,away,Adi Hütter,17052,,,,,0,0,0,0,0,api,200,0
+988704,1996-09-10,20,1-0,home,Vicente Engonga,150748,Penalty,Gabi Moya,173462,Penalty: Fouled player,1,0,0,0,0,html,,
+988704,1996-09-10,27,2-0,home,Claudio López,3418,,Valeriy Karpin,7472,,0,0,1,0,0,html,,
+988704,1996-09-10,48,3-0,home,Gabi Moya,173462,,Valeriy Karpin,7472,,0,0,0,0,0,html,,
+988709,1996-09-24,3,1-0,home,Javi Navarro,7696,Own-goal,,,Corner,0,1,0,0,0,html,,
+988725,1997-03-04,44,1-0,home,Thomas Linke,209,Header,Olaf Thon,282,Free kick,0,0,0,0,0,api,203,204
+988725,1997-03-04,78,2-0,home,Marc Wilmots,286,Right-footed shot,Jiri Nemec,274,Pass,0,0,0,0,0,api,202,202
+988726,1997-03-18,18,0-1,away,Youri Mulder,273,,,,,0,0,0,0,0,api,200,200
+988726,1997-03-18,45,1-1,home,Antonio Poyatos,173466,,,,,0,0,0,0,0,api,200,200
+988995,2008-04-19,4,0-1,away,Jack Jewsbury,26837,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+989006,2008-05-02,4,1-0,home,Adam Moffat,36764,Header,Chad Marshall,26841,Header,0,0,0,0,0,api,203,207
+989006,2008-05-02,34,2-0,home,Robbie Rogers,51352,Left-footed shot,Alejandro Moreno,39848,Pass,0,0,0,0,0,api,201,202
+989006,2008-05-02,79,2-1,away,Claudio López,3418,Penalty,Scott Sealy,37438,Penalty: Fouled player,1,0,1,0,0,api,204,205
+989031,2008-05-24,40,0-1,away,Claudio López,3418,Left-footed shot,,,,0,0,1,0,0,html,,
+989031,2008-05-24,54,1-1,home,Landon Donovan,68,Penalty,Landon Donovan,68,Penalty: Fouled player,1,0,0,0,0,html,,
+989031,2008-05-24,74,2-1,home,Edson Buddle,26825,Left-footed shot,Landon Donovan,68,Pass,0,0,0,0,0,html,,
+989031,2008-05-24,90+4,3-1,home,David Beckham,3139,Long distance kick,,,,0,0,0,0,0,html,,
+989072,2008-07-03,39,0-1,away,Scott Sealy,37438,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,201,202
+989072,2008-07-03,90+1,1-1,home,Abe Thompson,39495,Header,Eric Ávila,71100,Cross,0,0,0,0,0,api,203,203
+989077,2008-07-09,11,1-0,home,Jimmy Conrad,26828,Header,Claudio López,3418,Corner,0,0,0,1,0,api,203,201
+989077,2008-07-09,47,2-0,home,Davy Arnaud,26824,Right-footed shot,Kurt Morsink,59482,Pass,0,0,0,0,0,api,202,202
+989077,2008-07-09,71,2-1,away,Juan Pablo Ángel,3278,Header,Dane Richards,51019,Cross,0,0,0,0,0,api,203,203
+989100,2008-08-08,22,1-0,home,Sasha Victorine,39301,Header,Claudio López,3418,Cross,0,0,0,1,0,api,203,203
+989100,2008-08-08,44,2-0,home,Claudio López,3418,Left-footed shot,Davy Arnaud,26824,Cross,0,0,1,0,0,api,201,203
+989100,2008-08-08,58,3-0,home,Davy Arnaud,26824,Header,Aaron Hohlbein,59467,Pass,0,0,0,0,0,api,203,202
+989100,2008-08-08,73,3-1,away,Carey Talley,39437,Penalty,Atiba Harris,39415,Penalty: Fouled player,1,0,0,0,0,api,204,205
+989100,2008-08-08,82,3-2,away,Justin Braun,70860,Header,Carey Talley,39437,Corner,0,0,0,0,0,api,203,201
+989172,2008-10-17,18,1-0,home,Claudio López,3418,Left-footed shot,Abe Thompson,39495,Cross,0,0,1,0,0,api,201,203
+989172,2008-10-17,20,1-1,away,Scott Sealy,37438,Header,Arturo Álvarez,39452,Cross,0,0,0,0,0,api,203,203
+989172,2008-10-17,27,2-1,home,Davy Arnaud,26824,Right-footed shot,Claudio López,3418,Pass,0,0,0,1,0,api,202,202
+989172,2008-10-17,71,2-2,away,Shea Salinas,80670,Right-footed shot,,,,0,0,0,0,0,api,202,200
+989172,2008-10-17,90+3,3-2,home,Hérculez Gómez,39465,Left-footed shot,Claudio López,3418,Corner,0,0,0,1,0,api,201,201
+989177,2008-10-24,28,0-1,away,Claudio López,3418,Penalty,Claudio López,3418,Penalty: Fouled player,1,0,1,0,1,api,204,205
+989177,2008-10-24,53,0-2,away,Davy Arnaud,26824,Left-footed shot,Róger Espinoza,71096,Header,0,0,0,0,0,api,201,207
+989177,2008-10-24,88,0-3,away,Michael Parkhurst,39897,Own-goal,,,,0,1,0,0,0,api,206,200
+989177,2008-10-24,90,1-3,home,Jeff Larentowicz,24902,Right-footed shot,,,,0,0,0,0,0,api,202,200
+989187,2008-10-31,53,1-0,home,Davy Arnaud,26824,Header,Claudio López,3418,Cross,0,0,0,1,0,api,203,203
+989187,2008-10-31,90+2,1-1,away,Steven Lenhart,38928,Right-footed shot,Alejandro Moreno,39848,Pass,0,0,0,0,0,api,202,202
+989189,2008-11-07,7,1-0,home,Brad Evans,59460,Right-footed shot,Brian Carroll,39404,Pass,0,0,0,0,0,api,202,202
+989189,2008-11-07,58,2-0,home,Robbie Rogers,51352,Left-footed shot,Alejandro Moreno,39848,Cross,0,0,0,0,0,api,201,203
+990054,2000-09-12,27,0-1,away,Claudio López,3418,Left-footed shot,Pavel Nedved,3603,Pass,0,0,1,0,0,html,,
+990054,2000-09-12,68,0-2,away,Pavel Nedved,3603,Right-footed shot,Giuseppe Favalli,5832,Pass,0,0,0,0,0,html,,
+990054,2000-09-12,78,0-3,away,Simone Inzaghi,5849,Right-footed shot,Pavel Nedved,3603,Pass,0,0,0,0,0,html,,
+990101,2000-09-27,43,1-0,home,Freddie Ljungberg,3134,Left-footed shot,Dennis Bergkamp,3187,Header,0,0,0,0,0,html,,
+990101,2000-09-27,56,2-0,home,Freddie Ljungberg,3134,Right-footed shot,Dennis Bergkamp,3187,Pass,0,0,0,0,0,html,,
+990115,2000-10-17,24,1-0,home,Pavel Nedved,3603,Left-footed shot,Simone Inzaghi,5849,Pass,0,0,0,0,0,html,,
+990115,2000-10-17,88,1-1,away,Robert Pirès,3185,Right-footed shot,Sylvain Wiltord,3188,Pass,0,0,0,0,0,html,,
+990129,2000-10-25,41,0-1,away,Andriy Vorobey,14945,Left-footed shot,Aleksey Bakharev,14926,Cross,0,0,0,0,0,html,,
+990129,2000-10-25,49,1-1,home,Claudio López,3418,Left-footed shot,Hernán Crespo,3410,Pass,0,0,1,0,0,html,,
+990129,2000-10-25,55,2-1,home,Giuseppe Favalli,5832,Left-footed shot,Claudio López,3418,Pass,0,0,0,1,0,html,,
+990129,2000-10-25,58,3-1,home,Juan Sebastián Verón,3143,Direct free kick,,,,0,0,0,0,0,html,,
+990129,2000-10-25,69,4-1,home,Claudio López,3418,Left-footed shot,Juan Sebastián Verón,3143,Pass,0,0,1,0,0,html,,
+990129,2000-10-25,90+3,5-1,home,Claudio López,3418,Left-footed shot,Hernán Crespo,3410,Pass,0,0,1,0,0,html,,
+990219,2001-03-06,40,1-0,home,Claudio López,3418,Direct corner,,,,0,0,1,0,0,api,211,0
+990219,2001-03-06,49,1-1,away,Alin Stoica,9669,Right-footed shot,,,Without assist,0,0,0,0,0,api,202,211
+990219,2001-03-06,77,2-1,home,Roberto Baronio,6089,Right-footed shot,Giuseppe Pancaro,5833,Cross,0,0,0,0,0,api,202,203
+990226,2001-03-14,21,0-1,away,Fabrizio Ravanelli,4226,Header,Pavel Nedved,3603,Cross,0,0,0,0,0,html,,
+990226,2001-03-14,27,1-1,home,Lee Bowyer,3877,Right-footed shot,Harry Kewell,3241,Header,0,0,0,0,0,html,,
+990226,2001-03-14,29,1-2,away,Sinisa Mihajlovic,5834,Penalty,Fabrizio Ravanelli,4226,Penalty: Fouled player,1,0,0,0,0,html,,
+990226,2001-03-14,43,2-2,home,Jason Wilcox,3320,Left-footed shot,Harry Kewell,3241,Corner,0,0,0,0,0,html,,
+990226,2001-03-14,62,3-2,home,Mark Viduka,3242,Header,Ian Harte,3634,Free kick,0,0,0,0,0,html,,
+990226,2001-03-14,90,3-3,away,Sinisa Mihajlovic,5834,Direct free kick,,,Without assist,0,0,0,0,0,html,,
+991212,2007-03-11,35,0-1,away,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+991212,2007-03-11,69,1-1,home,Sebastián Blanco,54576,,,,,0,0,0,0,0,api,200,200
+991212,2007-03-11,90,1-2,away,Maxi Moralez,30687,,,,,0,0,0,0,0,api,200,200
+991940,2006-12-11,79,0-1,away,Ricardo Rojas,40432,Right-footed shot,Salvador Cabañas,38785,Pass,0,0,0,0,0,api,202,202
+991942,2006-12-14,11,1-0,home,Eidur Gudjohnsen,3176,Right-footed shot,Andrés Iniesta,7600,Pass,0,0,0,0,0,html,,
+991942,2006-12-14,30,2-0,home,Rafa Márquez,2904,Header,Deco,8564,Corner,0,0,0,0,0,html,,
+991942,2006-12-14,65,3-0,home,Ronaldinho,3373,Right-footed shot,Ludovic Giuly,5299,Shot on goal,0,0,0,0,0,html,,
+991942,2006-12-14,85,4-0,home,Deco,8564,Long distance kick,Ronaldinho,3373,Pass,0,0,0,0,0,html,,
+991943,2006-12-17,42,1-0,home,Mohamed Aboutreika,38165,Direct free kick,,,,0,0,0,0,0,api,207,200
+991943,2006-12-17,59,1-1,away,Salvador Cabañas,38785,Header,,,,0,0,0,0,0,api,203,200
+991943,2006-12-17,79,2-1,home,Mohamed Aboutreika,38165,Right-footed shot,Flávio,38813,Pass,0,0,0,0,0,api,202,202
+996677,2007-03-23,25,1-0,home,Claudio López,3418,Penalty,,,,1,0,1,0,0,api,204,200
+996677,2007-03-23,60,1-1,away,Jorge Ortiz,55212,,,,,0,0,0,0,0,api,200,200
+996677,2007-03-23,66,2-1,home,Claudio López,3418,,,,,0,0,1,0,0,api,200,200
+996677,2007-03-23,86,2-2,away,Lucas Valdemarín,26454,,,,,0,0,0,0,0,api,200,200

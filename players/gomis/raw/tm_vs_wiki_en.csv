@@ -1,0 +1,93 @@
+# TM seasons: league rows by TM seasonId; non-league rows by date (Aug 1 boundary) to mimic wikipedia; Kawasaki by calendar year. wiki cells read from wiki_career.csv en rows; wiki Saint-Etienne 2007-08 etc. unchanged
+club,season,category,tm_apps,tm_goals,tm_assists,wiki_en_apps,wiki_en_goals,flag
+Al-Hilal,2018–19,continental,6,4,0,6,4,
+Al-Hilal,2018–19,league,30,21,7,30,21,
+Al-Hilal,2018–19,league_cup,0,0,0,6,5,DIFF
+Al-Hilal,2018–19,national_cup,3,7,1,3,7,
+Al-Hilal,2018–19,other,0,0,0,0,0,
+Al-Hilal,2019–20,continental,10,10,0,12,10,DIFF
+Al-Hilal,2019–20,league,29,27,4,29,27,
+Al-Hilal,2019–20,national_cup,2,0,0,4,1,DIFF
+Al-Hilal,2019–20,other,3,2,0,3,2,
+Al-Hilal,2020–21,continental,8,3,0,10,6,DIFF
+Al-Hilal,2020–21,league,30,24,4,30,24,
+Al-Hilal,2020–21,national_cup,3,1,0,1,0,DIFF
+Al-Hilal,2020–21,other,1,0,0,1,0,
+Al-Hilal,2021–22,continental,4,3,2,0,0,DIFF
+Al-Hilal,2021–22,league,17,9,0,17,9,
+Al-Hilal,2021–22,national_cup,1,0,0,1,0,
+Al-Hilal,2021–22,other,1,0,0,1,0,
+Galatasaray,2016–17,continental,2,0,0,0,0,DIFF
+Galatasaray,2017–18,continental,0,0,0,2,0,DIFF
+Galatasaray,2017–18,league,33,29,5,33,29,
+Galatasaray,2017–18,national_cup,5,3,1,5,3,
+Galatasaray,2018–19,continental,0,0,0,0,0,
+Galatasaray,2018–19,league,1,0,0,1,0,
+Galatasaray,2018–19,national_cup,0,0,0,0,0,
+Galatasaray,2018–19,other,1,0,0,1,0,
+Galatasaray,2021–22,continental,2,0,0,2,0,
+Galatasaray,2021–22,league,14,9,0,14,9,
+Galatasaray,2022–23,league,23,8,0,23,8,
+Galatasaray,2022–23,national_cup,5,2,3,5,2,
+Kawasaki Frontale,2023,continental,4,0,0,5,0,DIFF
+Kawasaki Frontale,2023,league,8,0,3,8,0,
+Kawasaki Frontale,2023,national_cup,1,0,0,1,0,
+Kawasaki Frontale,2024,continental,1,0,0,0,0,DIFF
+Kawasaki Frontale,2024,league,9,3,0,9,3,
+Kawasaki Frontale,2024,league_cup,0,0,0,0,0,
+Kawasaki Frontale,2024,national_cup,0,0,0,0,0,
+Kawasaki Frontale,2024,other,1,0,0,1,0,
+Lyon,2009–10,continental,10,4,0,10,4,
+Lyon,2009–10,league,37,10,5,37,10,
+Lyon,2009–10,league_cup,2,0,0,2,0,
+Lyon,2009–10,national_cup,2,1,1,2,1,
+Lyon,2010–11,continental,7,2,0,7,2,
+Lyon,2010–11,league,35,10,3,35,10,
+Lyon,2010–11,league_cup,1,0,0,1,0,
+Lyon,2010–11,national_cup,2,0,0,2,0,
+Lyon,2011–12,continental,9,6,1,9,6,
+Lyon,2011–12,league,36,14,2,36,14,
+Lyon,2011–12,league_cup,3,1,0,3,1,
+Lyon,2011–12,national_cup,6,4,0,6,4,
+Lyon,2011–12,other,1,1,0,0,0,DIFF
+Lyon,2012–13,continental,5,2,2,5,2,
+Lyon,2012–13,league,37,16,4,37,16,
+Lyon,2012–13,league_cup,1,1,0,1,1,
+Lyon,2012–13,national_cup,1,1,0,1,1,
+Lyon,2012–13,other,0,0,0,1,1,DIFF
+Lyon,2013–14,continental,9,3,0,9,3,
+Lyon,2013–14,league,33,14,1,33,14,
+Lyon,2013–14,league_cup,4,3,0,4,3,
+Lyon,2013–14,national_cup,3,2,2,3,2,
+Lyon II (reserve),2013–14,reserve_excluded,2,2,0,0,0,DIFF
+Marseille (loan),2016–17,league,31,20,3,32,20,DIFF
+Marseille (loan),2016–17,league_cup,2,1,1,0,0,DIFF
+Marseille (loan),2016–17,national_cup,1,0,0,2,1,DIFF
+Saint-Étienne,2003–04,league,11,2,0,11,2,
+Saint-Étienne,2003–04,league_cup,2,0,0,2,0,
+Saint-Étienne,2003–04,national_cup,1,0,0,0,0,DIFF
+Saint-Étienne,2004–05,league,6,0,0,6,0,
+Saint-Étienne,2004–05,league_cup,0,0,0,0,0,
+Saint-Étienne,2004–05,national_cup,1,0,0,1,0,
+Saint-Étienne,2005–06,league,24,2,1,24,2,
+Saint-Étienne,2005–06,league_cup,1,0,0,1,0,
+Saint-Étienne,2005–06,national_cup,1,0,0,1,0,
+Saint-Étienne,2006–07,league,30,10,2,30,10,
+Saint-Étienne,2006–07,league_cup,3,3,0,3,3,
+Saint-Étienne,2006–07,national_cup,1,0,0,1,0,
+Saint-Étienne,2007–08,league,35,16,4,35,16,
+Saint-Étienne,2007–08,league_cup,1,0,0,1,0,
+Saint-Étienne,2007–08,national_cup,1,0,0,1,0,
+Saint-Étienne,2008–09,continental,8,4,2,8,4,
+Saint-Étienne,2008–09,league,36,10,5,36,10,
+Saint-Étienne,2008–09,league_cup,1,1,0,1,1,
+Saint-Étienne,2008–09,national_cup,2,1,0,2,1,
+Swansea City,2014–15,league,31,7,0,31,7,
+Swansea City,2014–15,league_cup,3,1,0,3,1,
+Swansea City,2014–15,national_cup,2,2,2,2,2,
+Swansea City,2015–16,league,33,6,0,33,6,
+Swansea City,2015–16,league_cup,1,0,0,1,0,
+Swansea City,2015–16,national_cup,1,1,0,1,1,
+Troyes (loan),2004–05,league,13,6,0,13,6,
+Troyes (loan),2004–05,league_cup,0,0,0,0,0,
+Troyes (loan),2004–05,national_cup,0,0,0,0,0,
