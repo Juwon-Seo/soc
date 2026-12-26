@@ -3,7 +3,7 @@
 
   python3 players/maxipereira/build_maxipereira.py [--out <data 폴더>] [--debug]   # 복사본 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
 
-경기·골·도움은 raw/all_games.csv(569경기)·all_events.csv, 상대 순위는 raw/opp_ranks.csv. 상대 이름·Elo·라벨은 src/data 다른 선수 자료의 값을 그대로 쓰고,
+경기·골·도움은 raw/all_games.csv(데펜소르 뺀 543경기)·raw/defensor_games.csv(157경기)·all_events.csv, 상대 순위는 raw/opp_ranks.csv. 상대 이름·Elo·라벨은 src/data 다른 선수 자료의 값을 그대로 쓰고,
 없는 것만 man_maxipereira.py에서 정한다.
 """
 import csv, json, os, re, sys, glob, collections, unicodedata
@@ -18,7 +18,9 @@ def rd(n):
     with open(os.path.join(RAW, n), encoding="utf-8") as f:
         return list(csv.DictReader(f))
 GAMES = rd("all_games.csv"); EVENTS = rd("all_events.csv"); RANKS = {(r["date"], r["opponent"]): r for r in rd("opp_ranks.csv")}
-EVENTS = [e for e in EVENTS if e["type"] in ("goal", "assist")]; GAMES += EXTRA_GAMES
+EVENTS = [e for e in EVENTS if e["type"] in ("goal", "assist")]; GAMES = [g for g in GAMES if g["team"] != "Defensor Sporting Club"]
+for r in rd("defensor_games.csv"):   # 데펜소르는 전 경기 명단·교체 분이 있는 표를 씀
+    GAMES.append({"date": r["date"], "season": r["season"], "comp": r["comp"], "round": r["round"], "ha": "", "team": "Defensor Sporting Club", "opp": r["opp"], "min": r["min"], "goals": r["goals"], "score_real_club_opp": f'{r["gf"]}-{r["ga"]}'})
 for x in GAMES + EVENTS: x["d"] = x["date"]
 for g in GAMES: g["f"] = [int(v) for v in g["score_real_club_opp"].split("-")]
 GAMES.sort(key=lambda g: g["d"])
@@ -38,7 +40,7 @@ for p, (e, m) in OTH.items():
     for r in m: M_BY_DATE[r[0]].append((p, r))
 NAMES = collections.Counter(r[1] for e, m in OTH.values() for r in m)
 
-CLUBS = [("defmxp", "데펜소르 스포르팅", "2007-07-01"), ("benmxp", "SL 벤피카", "2015-07-01"), ("pormxp", "FC 포르투", "2020-07-01"), ("penmxp", "페냐롤", "2022-01-01"), ("rpmmxp", "리버 플레이트 (몬테비데오)", None)]
+CLUBS = [("defmxp", "데펜소르 스포르팅", "2007-08-25"), ("benmxp", "SL 벤피카", "2015-07-01"), ("pormxp", "FC 포르투", "2020-07-01"), ("penmxp", "페냐롤", "2022-01-01"), ("rpmmxp", "리버 플레이트 (몬테비데오)", None)]
 TEAM = {"defmxp": "Defensor Sporting Club", "benmxp": "SL Benfica", "pormxp": "FC Porto", "penmxp": "CA Peñarol", "rpmmxp": "CA River Plate Montevideo"}
 def club_of(d): return next(k for k, _, u in CLUBS if u is None or d < u)
 
@@ -58,7 +60,7 @@ for g in GAMES:
     SHARED += bool(cc)
     mi = MIN.get(d) or MIN_OK.get(d) or int(g["min"] or 90)
     if not 0 < mi <= 120: problems.append(("분", d, mi))
-    M.append([d, name, comp, mi] + ([1] if d in MIN or (d < "2007-07-01" and not g["min"]) else [])); META[d] = (g, name, comp)
+    M.append([d, name, comp, mi] + ([1] if d in MIN else [])); META[d] = (g, name, comp)
 if len(META) != len(M): sys.exit("같은 날짜 두 경기")
 
 def mins(s):

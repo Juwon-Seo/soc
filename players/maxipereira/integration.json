@@ -3,13 +3,14 @@
  "name": "막시 페레이라",
  "prefix": "MXP",
  "clubs": [
-  {"key": "defmxp", "name": "데펜소르 스포르팅", "short": "데펜소르", "years": "2002~2007", "until": "2007-07-01"},
+  {"key": "defmxp", "name": "데펜소르 스포르팅", "short": "데펜소르", "years": "2002~2007", "until": "2007-08-25"},
   {"key": "benmxp", "name": "SL 벤피카", "short": "벤피카", "years": "2007~2015", "until": "2015-07-01"},
   {"key": "pormxp", "name": "FC 포르투", "short": "포르투", "years": "2015~2019", "until": "2020-07-01"},
   {"key": "penmxp", "name": "페냐롤", "short": "페냐롤", "years": "2021", "until": "2022-01-01"},
   {"key": "rpmmxp", "name": "리버 플레이트 (몬테비데오)", "short": "리버 플레이트 (UY)", "years": "2022~2023", "until": null}
  ],
  "season": {"calendar": ["penmxp", "rpmmxp"], "jul10": ["benmxp"], "jul1": []},
+ "season_note": "defmxp는 2005-08-01 전 경기를 달력 연도로(1월 경기는 앞 해 시즌), 그 뒤는 기본 8월 1일 기준. add_players.py가 넣지 않으므로 seasonOf에 손으로 한 줄 추가",
  "pos": "RB",
  "pos_sub": ["RM"],
  "flag": "UY",
