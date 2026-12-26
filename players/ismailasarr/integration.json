@@ -1,0 +1,39 @@
+{
+ "preset": "ismailasarr",
+ "name": "이스마일라 사르",
+ "prefix": "ISR",
+ "clubs": [
+  {"key": "gfisr", "name": "제네라시옹 푸트", "short": "제네라시옹", "years": "2016", "until": "2016-08-01"},
+  {"key": "metisr", "name": "FC 메스", "short": "메스", "years": "2016~2017", "until": "2017-07-01"},
+  {"key": "renisr", "name": "스타드 렌", "short": "렌", "years": "2017~2019", "until": "2019-08-01"},
+  {"key": "watisr", "name": "왓퍼드", "short": "왓퍼드", "years": "2019~2023", "until": "2023-07-01"},
+  {"key": "omisr", "name": "올랭피크 마르세유", "short": "마르세유", "years": "2023~2024", "until": "2024-08-01"},
+  {"key": "cpisr", "name": "크리스털 팰리스", "short": "팰리스", "years": "2024~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "RW",
+ "pos_sub": ["LW", "AM", "CF"],
+ "flag": "SN",
+ "retired": false,
+ "colors": {
+  "gfisr": ["#930A00", "#FFFFFF"],
+  "metisr": ["#7A0F25", "#FFFFFF"],
+  "renisr": ["#FF0000", "#000000", "#FFFFFF"],
+  "watisr": ["#FBEE23", "#11210C", "#ED2127"],
+  "omisr": ["#FFFFFF", "#009CDC"],
+  "cpisr": ["#1B458F", "#C4122E", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "DC": ["24/25 크리스털 팰리스", "18/19 렌"],
+   "SC": ["25/26 크리스털 팰리스"]
+  },
+  "o": [["컨퍼런스리그 우승", "25/26 크리스털 팰리스"]],
+  "a": {
+   "POY": ["25/26 컨퍼런스리그 · 사무국"],
+   "XI": ["25/26 컨퍼런스리그 · 사무국"],
+   "FOY": ["25/26 크리스털 팰리스 (서포터 선정)", "25/26 크리스털 팰리스 (선수단 선정)", "20/21 왓퍼드 (서포터 선정)", "20/21 왓퍼드 (선수단 선정)"],
+   "TOP": ["25/26 컨퍼런스리그 9골"]
+  }
+ }
+}
