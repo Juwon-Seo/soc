@@ -1,0 +1,505 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: map은 기존 시즌에 팀 추가, new_seasons는 새 시즌",
+ "map": {
+  "쉬페르리그 2009-10": {
+   "Fenerbahce": [
+    0,
+    1
+   ]
+  },
+  "튀르키예 2부 2009-10": {
+   "Mersin Idmanyurdu": [
+    0,
+    12
+   ]
+  },
+  "튀르키예 3부 2010-11": {
+   "Akcaabat Sebatspor": [
+    0,
+    15
+   ]
+  },
+  "챔피언십 2012-13": {
+   "Leicester City": [
+    0,
+    5
+   ]
+  }
+ },
+ "new_seasons": {
+  "호주 A리그 2001-02": {
+   "src": "https://en.wikipedia.org/wiki/2001–02_National_Soccer_League",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Perth Glory",
+       24,
+       16,
+       7,
+       1,
+       52,
+       23
+      ],
+      [
+       "Newcastle United",
+       24,
+       10,
+       12,
+       2,
+       33,
+       21
+      ],
+      [
+       "Olympic Sharks",
+       24,
+       12,
+       4,
+       8,
+       37,
+       24
+      ],
+      [
+       "Brisbane Strikers",
+       24,
+       10,
+       7,
+       7,
+       40,
+       34
+      ],
+      [
+       "South Melbourne",
+       24,
+       10,
+       6,
+       8,
+       30,
+       22
+      ],
+      [
+       "Melbourne Knights",
+       24,
+       11,
+       3,
+       10,
+       41,
+       40
+      ],
+      [
+       "Parramatta Power",
+       24,
+       10,
+       4,
+       10,
+       34,
+       30
+      ],
+      [
+       "Northern Spirit",
+       24,
+       9,
+       7,
+       8,
+       36,
+       39
+      ],
+      [
+       "Marconi Stallions",
+       24,
+       8,
+       6,
+       10,
+       33,
+       36
+      ],
+      [
+       "Wollongong Wolves",
+       24,
+       6,
+       7,
+       11,
+       28,
+       43
+      ],
+      [
+       "Sydney United",
+       24,
+       6,
+       6,
+       12,
+       27,
+       37
+      ],
+      [
+       "Adelaide City Force",
+       24,
+       4,
+       8,
+       12,
+       27,
+       39
+      ],
+      [
+       "Football Kingz",
+       24,
+       3,
+       5,
+       16,
+       28,
+       58
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Adelaide City": [
+     0,
+     11
+    ]
+   },
+   "note": "RSSSF 순위표와 전 팀 일치",
+   "check": "ok",
+   "league": "AUS|1"
+  },
+  "호주 A리그 2002-03": {
+   "src": "http://www.ozfootball.net/ark/NSL/20022003/ALTable.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Olympic Sharks",
+       24,
+       16,
+       3,
+       5,
+       51,
+       28
+      ],
+      [
+       "Perth Glory",
+       24,
+       16,
+       2,
+       6,
+       48,
+       22
+      ],
+      [
+       "Parramatta Power",
+       24,
+       12,
+       4,
+       8,
+       51,
+       27
+      ],
+      [
+       "Newcastle United",
+       24,
+       10,
+       7,
+       7,
+       37,
+       25
+      ],
+      [
+       "Adelaide City Force",
+       24,
+       11,
+       4,
+       9,
+       40,
+       34
+      ],
+      [
+       "Northern Spirit",
+       24,
+       11,
+       3,
+       10,
+       37,
+       44
+      ],
+      [
+       "South Melbourne",
+       24,
+       10,
+       5,
+       9,
+       36,
+       37
+      ],
+      [
+       "Sydney United",
+       24,
+       7,
+       6,
+       11,
+       23,
+       31
+      ],
+      [
+       "Melbourne Knights",
+       24,
+       7,
+       6,
+       11,
+       38,
+       52
+      ],
+      [
+       "Brisbane Strikers",
+       24,
+       7,
+       5,
+       12,
+       38,
+       45
+      ],
+      [
+       "Football Kingz",
+       24,
+       6,
+       6,
+       12,
+       26,
+       45
+      ],
+      [
+       "Marconi Stallions",
+       24,
+       6,
+       5,
+       13,
+       25,
+       42
+      ],
+      [
+       "Wollongong Wolves",
+       24,
+       5,
+       8,
+       11,
+       25,
+       43
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Wollongong Wolves": [
+     0,
+     12
+    ],
+    "Brisbane Strikers": [
+     0,
+     9
+    ]
+   },
+   "note": "RSSSF 순위표와 전 팀 일치. 정규 라운드 24경기(상위 6팀 챔피언십 라운드 제외)",
+   "check": "ok",
+   "league": "AUS|1"
+  },
+  "호주 A리그 2007-08": {
+   "src": "https://en.wikipedia.org/wiki/2007–08_Central_Coast_Mariners_FC_season",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Central Coast Mariners",
+       21,
+       10,
+       4,
+       7,
+       30,
+       25
+      ],
+      [
+       "Newcastle Jets",
+       21,
+       9,
+       7,
+       5,
+       25,
+       21
+      ],
+      [
+       "Sydney FC",
+       21,
+       8,
+       8,
+       5,
+       28,
+       24
+      ],
+      [
+       "Queensland Roar",
+       21,
+       8,
+       7,
+       6,
+       25,
+       21
+      ],
+      [
+       "Melbourne Victory",
+       21,
+       6,
+       9,
+       6,
+       29,
+       29
+      ],
+      [
+       "Adelaide United",
+       21,
+       6,
+       8,
+       7,
+       31,
+       29
+      ],
+      [
+       "Perth Glory",
+       21,
+       4,
+       8,
+       9,
+       27,
+       34
+      ],
+      [
+       "Wellington Phoenix",
+       21,
+       5,
+       5,
+       11,
+       25,
+       37
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Sydney FC": [
+     0,
+     2
+    ],
+    "Melbourne Victory": [
+     0,
+     4
+    ]
+   },
+   "note": "RSSSF 순위표와 전 팀 일치",
+   "check": "ok",
+   "league": "AUS|1"
+  },
+  "호주 A리그 2008-09": {
+   "src": "https://en.wikipedia.org/wiki/2008–09_Central_Coast_Mariners_FC_season",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Melbourne Victory",
+       21,
+       12,
+       2,
+       7,
+       39,
+       27
+      ],
+      [
+       "Adelaide United",
+       21,
+       11,
+       5,
+       5,
+       31,
+       19
+      ],
+      [
+       "Queensland Roar",
+       21,
+       10,
+       6,
+       5,
+       36,
+       25
+      ],
+      [
+       "Central Coast Mariners",
+       21,
+       7,
+       7,
+       7,
+       35,
+       32
+      ],
+      [
+       "Sydney FC",
+       21,
+       7,
+       5,
+       9,
+       33,
+       32
+      ],
+      [
+       "Wellington Phoenix",
+       21,
+       7,
+       5,
+       9,
+       23,
+       31
+      ],
+      [
+       "Perth Glory",
+       21,
+       6,
+       4,
+       11,
+       31,
+       44
+      ],
+      [
+       "Newcastle Jets",
+       21,
+       4,
+       6,
+       11,
+       21,
+       39
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Brisbane Roar": [
+     0,
+     2
+    ],
+    "Perth Glory": [
+     0,
+     6
+    ],
+    "Adelaide United": [
+     0,
+     1
+    ],
+    "Sydney FC": [
+     0,
+     4
+    ]
+   },
+   "note": "RSSSF 순위표와 전 팀 일치",
+   "check": "ok",
+   "league": "AUS|1"
+  }
+ }
+}
