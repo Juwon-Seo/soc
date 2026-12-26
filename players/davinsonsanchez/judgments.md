@@ -10,7 +10,7 @@
 - 2026-10-26 페네르바흐체 44: 구단 "Davinson gelişine sert vurdu ve Osimhen'in dokunuşuyla", Flashscore "Osimhen glanced Sanchez's audacious attempt into the bottom corner", GSA·voetbalkrant 도움 산체스 → 넣음. 빼면 38.50·15.89.
 - 2017-04-16 헤이렌베인 24: vrijetijdamsterdam "Toen kopte Sánchez via Viergever de gelijkmaker binnen", 데이터셋, GSA → 넣음. 빼면 38.41·15.57.
 - 2016-11-20 NEC 55: 데이터셋(Pass)·GSA. 두 자료를 약 830골에서 비교하니 도움자·분이 다른 행이 많아(데이터셋만 도움 104, GSA만 7) 별개 자료로 봄. NOS 문자 중계 https://nos.nl/liveblog/2144102- 는 "Met een schijnbeweging zet hij Golla op het verkeerde been en plaatst hij de bal in de hoek"로 도움자 언급 없음. 패스 장면을 적은 글은 끝내 못 찾음 → 넣음. 빼면 38.98·15.93.
-- 2024-02-22 스파르타 프라하 16: Sporting Life https://www.sportinglife.com/football/live/181171/sparta-prague-vs-galatasaray/commentary 산체스 헤더 "is saved" 뒤 바르닥즈 골(도움 없음), 데이터셋 도움 없음, UEFA 유효 슛·선방. UEFA·FotMob(저장 자료)은 도움 산체스 → 리바운드라 뺌. 넣으면 39.97·16.56.
+- 2024-02-22 스파르타 프라하 16: Sporting Life https://www.sportinglife.com/football/live/181171/sparta-prague-vs-galatasaray/commentary 산체스 헤더 "is saved" 뒤 바르닥즈 골(도움 없음), 데이터셋 도움 없음, UEFA 유효 슛·선방. UEFA 기록과 다른 저장 자료은 도움 산체스 → 리바운드라 뺌. 넣으면 39.97·16.56.
 - 2025-04-02 페네르바흐체 10: 구단 "Çağlar sektirdi" → 상대 맞고 이어져 뺌. 넣으면 39.77·16.43.
 - 2026-08-29 괴즈테페 33: 공식 기록대로 산체스 골(빼면 37.94·15.84).
 - 2025-01-08 바샥셰히르 51: 구단 보고 첫 문단만 메르텐스, 본문·TFF·GSA·beIN은 산체스 → 산체스 골(빼면 38.40·15.56).
