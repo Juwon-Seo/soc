@@ -3,7 +3,7 @@
 
   python3 players/seri/build_seri.py [--out <data 폴더>] [--debug]   # 복사본 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
 
-경기·골·도움은 raw/all_games.csv(410경기)·all_events.csv, ASEC 7경기는 man_seri.py의 ASEC(출처 URL 포함), 상대 순위는 raw/opp_ranks.csv.
+경기·골·도움은 raw/all_games.csv(410경기)·all_events.csv, ASEC 7경기와 파수스 포르투갈컵 2경기는 man_seri.py의 ASEC·EXTRA, 상대 순위는 raw/opp_ranks.csv.
 상대 이름·Elo·라벨은 src/data 다른 선수 자료의 값을 그대로 쓰고, 없는 것만 man_seri.py에서 정한다.
 """
 import csv, json, os, re, sys, glob, collections, unicodedata
@@ -22,6 +22,8 @@ for a in ASEC:
     GAMES.append(dict(date=a["d"], team="ASEC Mimosas", comp=a["comp"], round=a["round"], opp=a["opp"], score_real_club_opp=a["score"], min="", goals=sum(e[0] == "goal" for e in a["ev"])))
     for t, m, gf, ga, sc in a["ev"]:
         EVENTS.append(dict(date=a["d"], opp=a["opp"], type=t, minute=str(m), minute_fixed="", gf_before=gf, ga_before=ga, pk_word="0", scorer=sc))
+for x in EXTRA:
+    GAMES.append(dict(date=x["d"], team=x["team"], comp=x["comp"], round=x["round"], opp=x["opp"], score_real_club_opp=x["score"], min=x["min"], goals=0))
 RAW_NOT = [e for e in EVENTS if e["type"] == "not_assist"]
 EVENTS = [e for e in EVENTS if e["type"] in ("goal", "assist")]
 for x in GAMES + EVENTS: x["d"] = x["date"]
