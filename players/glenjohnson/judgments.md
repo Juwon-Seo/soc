@@ -49,3 +49,4 @@
 - PFA 올해의 팀 2008-09: https://www.skysports.com/football/news/5244801/premier-league-team-of-the-year · https://www.skysports.com/football/news/5258645/right-back-of-the-year "The PFA voted Portsmouth's Glen Johnson as their top choice".
 - 포츠머스 올해의 선수 2008-09: Fox Sports "Glen Johnson, Portsmouth's player of the year". 구단 올해의 선수는 트리피어·토레스·더프처럼 '소속별 올해의 선수'에 넣음(자하는 안 넣은 상태).
 - BBC 올해의 골은 항목이 없어 안 넣음.
+- 통합 때 결정(사용자 승인): 2007-10-31 블랙번 카누 골 도움은 카누 자료에 맞춰 90분(90+3 → 90).
