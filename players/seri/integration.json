@@ -1,0 +1,35 @@
+{
+ "preset": "seri",
+ "name": "장 미셸 세리",
+ "prefix": "SER",
+ "clubs": [
+  {"key": "asekser", "name": "ASEC 미모사", "short": "ASEC", "years": "2011~2012", "until": "2013-01-01"},
+  {"key": "pacser", "name": "파수스 드 페헤이라", "short": "파수스", "years": "2013~2015", "until": "2015-07-01"},
+  {"key": "nicser", "name": "OGC 니스", "short": "니스", "years": "2015~2018", "until": "2018-07-01"},
+  {"key": "fulser", "name": "풀럼", "short": "풀럼", "years": "2018~2019", "until": "2019-07-25"},
+  {"key": "galser", "name": "갈라타사라이 (임대)", "short": "갈라타사라이", "years": "2019~2020", "until": "2020-08-10"},
+  {"key": "fulser", "name": "풀럼", "short": "풀럼", "years": "2020", "until": "2021-01-25"},
+  {"key": "borser", "name": "보르도 (임대)", "short": "보르도", "years": "2021", "until": "2021-07-01"},
+  {"key": "fulser", "name": "풀럼", "short": "풀럼", "years": "2021~2022", "until": "2022-07-01"},
+  {"key": "hulser", "name": "헐 시티", "short": "헐 시티", "years": "2022~2024", "until": "2024-08-20"},
+  {"key": "oroser", "name": "알오루바", "short": "알오루바", "years": "2024", "until": "2025-07-01"},
+  {"key": "marser", "name": "마리보르", "short": "마리보르", "years": "2025~", "until": null}
+ ],
+ "season": {"calendar": ["asekser"], "jul10": ["nicser", "hulser"], "jul1": []},
+ "pos": "CM",
+ "pos_sub": ["DM"],
+ "flag": "CI",
+ "retired": false,
+ "colors": {
+  "asekser": ["#FFD200", "#000000"],
+  "pacser": ["#FFD700", "#00843D"],
+  "nicser": ["#FF0000", "#000000"],
+  "fulser": ["#FFFFFF", "#000000"],
+  "galser": ["#A32638", "#FFB300"],
+  "borser": ["#101434", "#FFFFFF"],
+  "hulser": ["#F5A12D", "#000000"],
+  "oroser": ["#009933", "#FFFF66"],
+  "marser": ["#441E73", "#FAC606", "#FFFFFF"]
+ },
+ "hon": {"t": {"DC": ["2011 ASEC 미모사"], "SC": ["19/20 갈라타사라이", "2012 ASEC 미모사"]}, "o": [["챔피언십(2부) 우승", "21/22 풀럼"]], "a": {"XI": ["16/17 리그1 · UNFP(선수협회)"]}}
+}
