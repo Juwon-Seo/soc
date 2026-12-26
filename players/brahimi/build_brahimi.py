@@ -3,7 +3,7 @@
 
   python3 players/brahimi/build_brahimi.py [--out <data 폴더>] [--debug]   # 복사본 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
 
-경기·골·도움은 raw/all_games.csv(585경기)·all_events.csv, 상대 순위는 raw/opp_ranks.csv. 상대 이름·대회 코드·Elo·라벨은 src/data 다른 선수 자료의 값을
+경기·골·도움은 raw/all_games.csv(586경기)·all_events.csv, 상대 순위는 raw/opp_ranks.csv. 상대 이름·대회 코드·Elo·라벨은 src/data 다른 선수 자료의 값을
 그대로 쓰고, 없는 것만 man_brahimi.py에서 정한다.
 """
 import csv, json, os, re, sys, glob, collections, unicodedata
