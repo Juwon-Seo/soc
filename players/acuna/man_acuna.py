@@ -14,8 +14,12 @@ def comp_of(g):
     return {"KLUB": "cwc"}[c]
 # 2015년 리베르타도레스 진출 플레이오프(리기야) 세 경기: 다른 선수 자료와 같이 국내컵 비중
 COMP_D = {"2015-11-20": "dc", "2015-11-29": "dc", "2015-12-06": "dc"}
-EXTRA_EVENTS = []
-EXTRA_RANKS = {}
+# 추가 조사(2026-12-26)에서 찾은 페로 도움 두 개. 근거는 judgments.md 7절
+_xe = lambda d, opp, mi, gf, ga, sc, desc, fin, url: dict.fromkeys('date comp team opp type minute min_capped minute_fixed minute_note gf_before ga_before score_ok same_minute pk_word scorer assister description final game_id flags source1 source1_url source2 source2_url source3 source3_url'.split(), "") | {"date": d, "comp": "ARG2", "team": "Club Ferro Carril Oeste", "opp": opp, "type": "assist", "minute": mi, "minute_fixed": mi, "min_capped": "0",
+    "gf_before": gf, "ga_before": ga, "same_minute": "0", "pk_word": "0", "scorer": sc, "assister": "Marcos Acuña", "description": desc, "final": fin, "source1": "soloascenso.com.ar", "source1_url": url}
+EXTRA_EVENTS = [_xe("2011-11-21", "Sportivo Desamparados", "59", "0", "0", "Schunke", "프리킥 → 헤더", "1-0", "https://www.soloascenso.com.ar/notas/ferro-carril-oeste/esta-vez-no-lo-dejo-pasar/42725"),
+                _xe("2012-04-06", "CA Huracán", "49", "0", "1", "Miranda", "코너킥 → 헤더", "1-1", "https://www.soloascenso.com.ar/notas/huracan/se-quedo-sin-aire/46147")]
+EXTRA_RANKS = {("2011-11-21", "Sportivo Desamparados"): ("아르헨티나 2부 2011-12", "17/20"), ("2012-04-06", "CA Huracán"): ("아르헨티나 2부 2011-12", "12/20")}
 OPP_NAME = {"Chacarita Juniors": "CA Chacarita Juniors", "Tiro Federal (Rosario)": "CA Tiro Federal Argentino (Rosario)", "Gimnasia y Esgrima (Jujuy)": "Club Atlético Gimnasia y Esgrima (Jujuy)",
             "Sportivo Desamparados": "CS Desamparados (San Juan)", "Crucero del Norte": "CM Crucero del Norte", "CA Sarmiento (Junín)": "CA Sarmiento (Junin)", "CA Villa San Carlos": "Villa San Carlos",
             "CS Sportivo Belgrano": "Sportivo Belgrano (San Francisco)", "San Martín (San Juan)": "CA San Martín (San Juan)", "San Martín (Tucumán)": "Club Atlético San Martín (Tucumán)", "CA Tigre": "Club Atlético Tigre",
@@ -25,11 +29,13 @@ OPP_NAME = {"Chacarita Juniors": "CA Chacarita Juniors", "Tiro Federal (Rosario)
             "Guillermo Brown (Puerto Madryn)": "Club Social y Atlético Guillermo Brown"}
 SCORER = {"Israel Coll": "Israel Coll", "J. Correa": "Jorge Correa"}
 # 기사로 확인한 분: 2014-09-18 후반 8분 교체 투입(La Gaceta). 2011-10-28(Página 12)·2012-04-22(La Gaceta)은 교체 명단에 없어 90분 확인
-MIN = {"2014-09-18": 37}
-MIN_EST = {"2012-09-22"}   # 퇴장 48분은 검색 요약에서만 본 값
-MIN_OK = {"2014-09-18", "2011-10-28", "2012-04-22"}
+# 2012-03-02(전반 뒤 교체 투입)·2012-05-05(후반 시작 때 교체 투입)은 45분. 나머지 추가 확인 경기는 신테시스 교체 명단에 없어 90분(judgments.md 7절)
+MIN = {"2014-09-18": 37, "2012-03-02": 45, "2012-05-05": 45}
+MIN_EST = {"2012-09-22", "2013-03-30"}   # 퇴장 48분은 검색 요약에서만 본 값(기사는 후반 이른 시간이라고만). 2013-03-30은 코레아와 교체됐지만 시각 미확인
+MIN_OK = {"2014-09-18", "2011-10-28", "2012-04-22", "2011-05-22", "2011-10-08", "2011-11-25", "2012-03-02", "2012-03-10", "2012-03-31", "2012-04-06", "2012-05-05", "2012-05-20",
+          "2012-06-23", "2012-09-01", "2013-02-02", "2013-02-10", "2013-05-20"}
 MINUTE_FIX = {("2016-11-19", "39"): "38", ("2021-03-06", "91"): "90", ("2014-09-28", "91"): "90+1", ("2018-01-07", "91"): "90+1", ("2017-08-23", "59"): "60",   # 60분은 다른 선수 자료와 같은 값
-              ("2011-10-08", ""): "45"}   # 시각을 적은 자료가 없어 경기 가운데로 추정
+              ("2011-10-08", ""): "21"}   # 솔로아센소 신테시스 "Gol: 21´ Acuña"
 A_NO = {("2019-11-28", 64): "PK 유도", ("2015-09-30", 29): "골키퍼 굴절", ("2015-11-29", 37): "기사 두 곳은 로메로가 머리로 넘긴 공"}
 RANK_OK = {"2016-03-21", "2016-05-25"}   # 2016년 라파엘라는 조별 15위/15팀, 히므나시아 이 티로는 기존 자료의 15위/25팀
 KO1 = set()
@@ -40,6 +46,7 @@ FIN_X = {"2015-11-29": [0, 1, 2, 0], "2016-02-03": [0, 1, 0, 0], "2017-06-29": [
 LAB_NAME = {}
 LAB_FMT = {}
 MAN_ELO = {
+    "2012-04-06": (1475, "아르헨티나 2부 2011-12 12위/20팀 (추정)"),   # Huracán (승점 표에 CA Huracán을 이었을 때의 값)
     "2016-02-03": (1576, "리가MX 2015-16 누적 10위/18팀"),   # Puebla (기존 값)
     "2016-03-21": (1520, "아르헨티나 1부 2016 15위/15팀 (Primera División Zone 2)"),   # Rafaela (기존 값)
     "2012-09-16": (1480, "아르헨티나 2부 2012-13 11위/20팀"),   # Douglas Haig
