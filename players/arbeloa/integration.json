@@ -1,0 +1,28 @@
+{
+ "preset": "arbeloa",
+ "name": "알바로 아르벨로아",
+ "prefix": "ABL",
+ "clubs": [
+  {"key": "rmaabl", "name": "레알 마드리드", "short": "레알", "years": "2004~2005", "until": "2006-07-01"},
+  {"key": "depabl", "name": "데포르티보 라코루냐", "short": "데포르티보", "years": "2006~2007", "until": "2007-01-31"},
+  {"key": "livabl", "name": "리버풀", "short": "리버풀", "years": "2007~2009", "until": "2009-07-29"},
+  {"key": "rmaabl", "name": "레알 마드리드", "short": "레알", "years": "2009~2016", "until": "2016-08-01"},
+  {"key": "whuabl", "name": "웨스트햄 유나이티드", "short": "웨스트햄", "years": "2016", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "RB",
+ "pos_sub": ["LB"],
+ "flag": "ES",
+ "retired": true,
+ "colors": {
+  "rmaabl": ["#FFFFFF", "#FEBE10", "#00529F"],
+  "depabl": ["#094CA1", "#FFFFFF"],
+  "livabl": ["#C8102E", "#FFFFFF"],
+  "whuabl": ["#7A263A", "#1BB1E7"]
+ },
+ "hon": {
+  "t": {"UCL": ["15/16 레알", "13/14 레알"], "CWC": ["14/15 레알"], "LG": ["11/12 레알"], "DC": ["13/14 레알", "10/11 레알"], "SC": ["12/13 레알"]},
+  "o": [],
+  "a": {}
+ }
+}
