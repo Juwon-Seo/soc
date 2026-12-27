@@ -1,0 +1,18 @@
+{
+ "preset": "kalou", "name": "살로몬 칼루", "prefix": "SKL",
+ "clubs": [
+  {"key": "feyskl", "name": "페예노르트", "short": "페예노르트", "years": "2003~2006", "until": "2004-01-30"},
+  {"key": "excskl", "name": "엑셀시오르 (임대)", "short": "엑셀시오르", "years": "2004", "until": "2004-07-01"},
+  {"key": "feyskl", "name": "페예노르트", "short": "페예노르트", "years": "2003~2006", "until": "2006-07-01"},
+  {"key": "cheskl", "name": "첼시", "short": "첼시", "years": "2006~2012", "until": "2012-07-01"},
+  {"key": "lilskl", "name": "릴", "short": "릴", "years": "2012~2014", "until": "2014-09-01"},
+  {"key": "herskl", "name": "헤르타 BSC", "short": "헤르타", "years": "2014~2020", "until": "2020-07-01"},
+  {"key": "botskl", "name": "보타포구", "short": "보타포구", "years": "2020~2021", "until": "2021-07-01"},
+  {"key": "artskl", "name": "아르타 솔라르7", "short": "아르타", "years": "2023", "until": null}],
+ "season": {"calendar": ["botskl"], "jul10": ["herskl"], "jul1": []},
+ "pos": "LW", "pos_sub": ["CF", "RW"], "flag": "CI", "retired": true,
+ "colors": {
+  "feyskl": ["#E1001A", "#FFFFFF", "#000000"], "excskl": ["#FF0000", "#000000"], "cheskl": ["#034694", "#FFFFFF", "#DBA111"], "lilskl": ["#E83C34", "#24216A", "#FFFFFF"],
+  "herskl": ["#005CA9", "#FFFFFF"], "botskl": ["#000000", "#FFFFFF"]},
+ "hon": {"t": {"UCL": ["11/12 첼시"], "LG": ["09/10 첼시"], "DC": ["2012 첼시", "2010 첼시", "2009 첼시", "2007 첼시"], "LC": ["2007 첼시"], "SC": ["09/10 첼시"]}, "o": [], "a": {}}
+}
