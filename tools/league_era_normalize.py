@@ -51,6 +51,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'src', 'data', '*.js'))):
 pts = collections.defaultdict(dict)
 # v1.288: 5대 리그 중 승점·득실 표가 있는 시즌(tools/league_points.py)은 순위 곡선이 아니므로 평균·흩어짐 추정에서 빼고 목표 평균 그대로 둔다.
 PTS_SEASONS = set(json.load(open(os.path.join(ROOT, 'elo', 'league_points_big5.json'), encoding='utf-8'))['seasons'])
+PTS_SEASONS |= {k for k, e in _LP.O['seasons'].items() if k.startswith(('에레디비시 ', '포르투갈 1부 ')) and 'skip' not in e and not e.get('ongoing')}   # v1.445
 PTS_DONE = set()
 for f, (t, m, E) in data.items():
     for r in E:

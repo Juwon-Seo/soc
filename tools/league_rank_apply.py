@@ -248,6 +248,7 @@ if __name__ == '__main__':
             v = value(*p)
             if v is not None and p[1] == 1 and p[0] in BIG:   # v1.288: 5대 리그는 그 시즌 승점·득실 편차(tools/league_points.py)
                 vp = PTS.value(str(r[12]), r[1], base(p[0], 1, p[2], p[3]), sd(p[0], 1), cv)
+                if vp is None: vp = PTS.value_other(str(r[12]), r[1], p[0], p[1], base(p[0], 1, p[2], p[3]), sd(p[0], 1), cv)   # v1.445: 네덜란드·포르투갈 1부 표는 league_points_other.json
                 if vp is not None: v = vp; stat['승점 모형'] += 1
             elif v is not None:   # v1.290: 다른 리그도 순위표가 있으면 승점·득실 편차
                 vp = PTS.value_other(str(r[12]), r[1], p[0], p[1], base(p[0], p[1], p[2], p[3]), sd(p[0], p[1]), cv)
