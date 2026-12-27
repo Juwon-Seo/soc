@@ -1,0 +1,21 @@
+{
+ "preset": "lucasneill", "name": "루카스 닐", "prefix": "LNE",
+ "clubs": [
+  {"key": "millne", "name": "밀월", "short": "밀월", "years": "1996~2001", "until": "2001-09-01"},
+  {"key": "blblne", "name": "블랙번 로버스", "short": "블랙번", "years": "2001~2007", "until": "2007-01-22"},
+  {"key": "whulne", "name": "웨스트햄 유나이티드", "short": "웨스트햄", "years": "2007~2009", "until": "2009-09-01"},
+  {"key": "evelne", "name": "에버턴", "short": "에버턴", "years": "2009~2010", "until": "2010-01-15"},
+  {"key": "gallne", "name": "갈라타사라이", "short": "갈라타사라이", "years": "2010~2011", "until": "2011-08-01"},
+  {"key": "jazlne", "name": "알자지라", "short": "알자지라", "years": "2011~2012", "until": "2012-07-01"},
+  {"key": "waslne", "name": "알와슬", "short": "알와슬", "years": "2012~2013", "until": "2013-02-10"},
+  {"key": "sydlne", "name": "시드니 FC", "short": "시드니", "years": "2013", "until": "2013-07-01"},
+  {"key": "omilne", "name": "오미야 아르디자", "short": "오미야", "years": "2013", "until": "2014-01-01"},
+  {"key": "watlne", "name": "왓퍼드", "short": "왓퍼드", "years": "2014", "until": "2014-03-26"},
+  {"key": "donlne", "name": "돈캐스터 로버스 (임대)", "short": "돈캐스터", "years": "2014", "until": null}],
+ "season": {"calendar": ["omilne"], "jul10": ["gallne"], "jul1": []},
+ "pos": "RB", "pos_sub": ["CB"], "flag": "AU", "retired": true,
+ "colors": {
+  "millne": ["#002060", "#FFFFFF"], "blblne": ["#009EE0", "#FFFFFF"], "whulne": ["#7A263A", "#1BB1E7"], "evelne": ["#003399", "#FFFFFF"], "gallne": ["#A32638", "#FFB300"],
+  "jazlne": ["#FFFFFF", "#E2001A", "#000000"], "waslne": ["#FFFF00", "#000000"], "sydlne": ["#87CEEB", "#1C2A47"], "omilne": ["#FF8000", "#000040"], "watlne": ["#FBEE23", "#11210C", "#ED2127"], "donlne": ["#FF0000", "#FFFFFF"]},
+ "hon": {"t": {"DC": ["11/12 알자지라"]}, "o": [["잉글랜드 3부 우승", "00/01 밀월"]], "a": {}}
+}
