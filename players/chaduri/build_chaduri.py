@@ -46,7 +46,7 @@ for g in GAMES:
     if not NAMES[name]: problems.append(("새 이름", d, name))
     SHARED += bool(cc)
     mi = int(g["min"] or 90)
-    if not 0 < mi <= 120 or (not g["min"] and d not in MIN_EST): problems.append(("분", d, mi))
+    if not 0 < mi <= 120 or (not g["min"] and d not in MIN_EST and d not in MIN_OK): problems.append(("분", d, mi))
     if d in META: sys.exit("같은 날짜 두 경기 " + d)
     M.append([d, name, comp, mi] + ([1] if d in MIN_EST else [])); META[d] = (g, name, comp)
 

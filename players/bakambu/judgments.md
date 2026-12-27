@@ -30,7 +30,7 @@
 - 2022-10-22 파네톨리코스 50 펩 비엘: 공개 데이터셋·Global Sports Archive(한 계열)뿐, 다른 경기 기록은 하메스 도움(검색 요약만 봄), 그리스 매체는 도움자 언급 없음
 
 ## 4. 두 경기 합산
-- 2017-10-25 폰페라디나 1차전 0-1(비야레알 구단 기사 본문), 2016-12-20 톨레도 2차전 1-1(비야레알 구단 기사 제목, 검색 결과로만 봄), 2023-01-11 아트로미토스 2차전 2-2·합계 6-3(영어 위키백과, 그 라운드에 골·도움 없어 수치 영향 없음).
+- 2017-10-25 폰페라디나 1차전 0-1(비야레알 구단 기사 본문), 2016-12-20 톨레도 2차전 1-1(Lance! 경기 기사를 직접 열어 확인, 7절), 2023-01-11 아트로미토스 2차전 2-2·합계 6-3(영어 위키백과, 그 라운드에 골·도움 없어 수치 영향 없음).
 - 2020 중국 슈퍼리그 챔피언십 단계는 원정 다득점 없음(펠라이니·헐크 자료와 같게), 중국 FA컵 2018은 있음(결승 원정골 우승).
 
 ## 5. 상대 순위·라벨(영어 위키백과 표를 직접 봄)
@@ -44,3 +44,22 @@
 - 넣음: 중국 FA컵 2018, 쉬페르리그 2023-24(리그 10경기). 뺌: 갈라타사라이 2023 튀르키예 슈퍼컵(출전 없음), 컨퍼런스리그 준우승, 이달의 선수·신인상·Facebook상.
 - 득점왕: 14/15 튀르키예컵 8골, 2020 중국 슈퍼리그 14골, 22/23 그리스 슈퍼리그 18골. 베스트11: 15/16 유로파리그, 22/23 그리스 슈퍼리그. 모두 위키백과.
 - 포지션: 공개 데이터셋 출전 명단 센터포워드 316·왼쪽 윙어 27·세컨드 스트라이커 4·오른쪽 윙어 3 → CF, 보조 LW.
+
+## 7. 추가 조사(2026-12-27) — 경기·골·도움 합계 변경 없음(499·191·40)
+| 항목 | 결론 | 새 출처(직접 연 문서) |
+|---|---|---|
+| 2026-10-24 시애틀 60 골 | 뺀 채로 | 영어 위키백과 2026 샌디에이고 시즌 문서: 이 경기 "Dreyer 60'", "Bakambu 90+6' (pen.)", 리그 최다 득점 "Anders Dreyer (15)". 영어 위키백과 선수 문서 San Diego 9경기 4골. MLS 정정 발표·샌디에이고 구단 경기 보고는 못 찾음(MLS 선수 통계 페이지는 숫자가 안 나옴). 프랑스어 위키백과(8경기 5골)와 AP는 바캄부 골로 셈 |
+| 2022-10-22 파네톨리코스 50 도움 | 뺀 채로(반대 근거) | Fox Sports 경기 페이지 "50' P. Biel scored a goal, assisted by J. Rodriguez." https://www.foxsports.com/soccer/greek-super-league-panaitolikos-vs-olympiacos-oct-22-2022-game-boxscore-108507 . 장면을 적은 그리스 기사는 못 찾음 |
+| 2013-02-23 렌 21 도움 | 확인 | Sports Mole "he turned in Cedric Bakambu's cross from close range" https://sportsmole.co.uk/football/rennes/result/rennes-held-by-sochaux_70871.html |
+| 2013-11-30 툴루즈 7 도움 | 확인 | Sports Mole "Emmanuel Mayuka was found by Cedric Bakambu and finished well." https://sportsmole.co.uk/football/toulouse/result/toulouse-thrash-sochaux-from-behind_121282.html |
+| 2025-05-01 피오렌티나 6 도움 | 확인 | UEFA 전술 기사, 코리에레 델로 스포르트 문자 중계 "Bakambu va via di fisico … mette la palla al centro e Ezzalzouli colpisce" https://www.corrieredellosport.it/live/partita/r-betis-fiorentina-2512260 |
+| 2014-01-04 브레쉬르 31·37 도움 | 여전히 한 곳(2014년 8월 이전, 유지) | maxifoot 20651은 카마라 30·37분 골만, macommune.info 93314는 결과만 |
+| 2014-12-17 카라귐뤼크 80, 2015-04-14 겐츨레르 73, 2018-11-30 산둥 16 도움 | 장면 기사는 여전히 한 계열. 프랑스어 위키백과 시즌별 컵 도움 수(2014-15 2개, 2018 1개, 저장본 재확인)와 맞아 유지 | 새 장면 기사 못 찾음(신경보는 robots.txt 503이라 열지 않음) |
+| 2014-12-21 트라브존 29 도움 | 새 장면 기사 없음, 하베르튀르크 장면 + Global Sports Archive로 유지 | haberler.com은 "Ozan Tufan (dk. 28)"만, sabah 칼럼은 언급 없음 |
+| 2017-03-04 에스파뇰 80 골 | 넣은 채로 | 새로 연 문서 없음. 1절의 비야레알 구단 보고·Sky/PA 본문이 이미 바캄부 골 |
+| 2016-12-20 톨레도 2차전 | 1-1 확인 | Lance! "Villarreal 1-1 Toledo", 1차전 3-0, 파투 15·비야 11 https://www.lance.com.br/futebol-internacional/pato-marca-villarreal-fica-empate-mas-avanca-copa-rei.html |
+| 추가시간 | 분은 끝내 모름, 그대로 | 2011-10-01: maxifoot 13669 "3-0, 89e". 2014-12-14: FourFourTwo "first-half stoppage time"(몇 분인지 없음). 2023-01-08: dnews.gr 45분, efsyn.gr "전반 끝나기 직전". 2018-09-22·2015-04-25: 새 근거 없음 |
+| 2018-06-09 상강 교체 | 못 찾음, 90분 추정 유지 | 검색에 교체를 적은 문서 없음 |
+| 카르탈스포르 감점 | 사실 확인, 까닭은 못 찾음 | 튀르키예 축구협회 2014-15 화이트 그룹 순위표: "Ceza Puanı Alan Takımlar … KARTAL SPORTİF FAALİYETLERİ A.Ş. 6", 카라귐뤼크 6위 57점, 카르탈 8위 54점(16승 12무 8패) https://www.tff.org/Default.aspx?pageID=1320&grupID=1057 → penalty_add.json |
+| 부르사스포르 색 | 초록·흰색 확인(정본에 부르사스포르 색 없음) | 영어 위키백과 "the colours green and white drawn from the Bursa city flag" |
+- 접속: villarrealcf.es의 기사 API 주소가 403을 줘 그 뒤 요청하지 않음. 같은 사이트 기사 주소는 본문이 나오지 않음. statscrew는 확인 화면이 나와 열지 않음. tff.org는 robots.txt가 404.

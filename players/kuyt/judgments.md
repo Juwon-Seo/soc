@@ -127,3 +127,5 @@ Transfermarkt 4010 · ESPN 11189 · lfchistory.net 1162 · 프리셋 `kuyt` · �
 - 색: utrdk `#E3001B,#FFFFFF`(위트레흐트 빨강·흰색), feydk `#E3001B,#FFFFFF,#000000`(페예노르트 빨강·흰색 상의·검정 하의), livdk `#C8102E,#FFFFFF`(livta와 같음), fendk `#FFED00,#163962`(fenenv와 같음).
 - 새 국기 없음(NL). seasonOf 수동 패치 없음. MAXSEL 그대로.
 - 다른 판단 요청: ① 엘린크베이크 1999-00 6위/14팀은 클럽 문서 그래프 기준(원 순위표 미확인). ② penalty_seasons.json 에레디비시 2015-16에 트벤테(공식 13 → 경기장 12) 줄 추가 여부. ③ 제라드 웨스트햄 날짜.
+
+- 2026-12-27 수정: 2007-08-28 툴루즈전 49분 휘피아 골 도움을 뺌(141→140). UEFA.com, 아이리시 타임스(https://www.irishtimes.com/sport/liverpool-progress-as-rivalry-is-set-aside-1.958935), RAWK 경기 보고가 모두 베나윤 코너킥을 바로 머리로 넣은 골로 적음. lfchistory는 아르벨로아로 적어 "반대 출처 없음"이 맞지 않았음.

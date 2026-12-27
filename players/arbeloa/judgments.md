@@ -26,7 +26,7 @@
 | 2007-09-01 더비 45+1 | 바벨 | 동료 원자료·lfchistory + filgoal.com "He collected Alvaro Arbeloa's pullback" + ohyoubeauty.blogspot.com "Arbeloa, who cut in an found Babel" |
 | 2008-10-05 맨시티 55 | 토레스 | 동료 원자료 + lfchistory |
 | 2009-04-08 첼시 6 | 토레스 | 동료 원자료 + lfchistory |
-| 2009-08-29 데포르티보 60 | 라사나 디아라 | 동료 원자료 기록(패스) 한 곳. 추가 조사에서도 한 곳뿐이라 그대로 둠(2014년 8월 이전). 직접 연 기사: Trivela "Após receber passe, Lassana Diarra chutou rasteiro"(패스를 준 선수 이름 없음), centurymatch.com 경기 글 "Lass de gran disparo raso desde la frontal del área"·신문 모음, actualidadrealmadrid.blogspot.com, tdifh.blogspot.com은 도움자 언급 없음. 검색 요약만: 바이두 백과가 사비 알론소 도움이라 함(robots.txt가 막아 열지 않음) |
+| 2009-08-29 데포르티보 60 | 라사나 디아라 | **확인**. 동료 원자료 기록(패스) + 시나스포츠 경기 기사 http://sports.sina.com.cn/g/2009-08-30/02564561271.shtml "皇马第60分钟三度取得领先，阿韦罗亚传球，迪亚拉带球闪过防守队员门前22码处远射左下角入网"(아르벨로아 패스, 디아라가 수비를 제치고 약 22야드 중거리 슛). 도움자를 적지 않은 직접 연 기사: libertaddigital.com(59분), luizcore.wordpress.com, Trivela "Após receber passe, Lassana Diarra chutou rasteiro"(패스를 준 선수 이름 없음), centurymatch.com 경기 글 "Lass de gran disparo raso desde la frontal del área"·신문 모음, actualidadrealmadrid.blogspot.com, tdifh.blogspot.com은 도움자 언급 없음. 검색 요약만: 바이두 백과가 사비 알론소 도움이라 함(robots.txt가 막아 열지 않음) |
 | 2010-01-30 데포르티보 90+1 | 벤제마 | 동료 원자료 + centurymatch.com "Benzema de disparo raso tras centro hacia atrás de Arbeloa" |
 | 2011-03-12 에르쿨레스 24 | 벤제마 | laestrella.com.pa "Arbeloa, cuyo centro fue rematado dentro del área por Benzema" + colombia.com "preciso pase de la muerte" |
 | 2011-10-02 에스파뇰 65 | 이과인 | 동료 원자료 + libertaddigital.com |

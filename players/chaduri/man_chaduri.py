@@ -30,9 +30,10 @@ OPP_NAME = {
     "전남 드래곤즈": "Jeonnam Dragons", "부산 아이파크": "Busan IPark", "울산 HD": "Ulsan Hyundai", "울산 현대": "Ulsan Hyundai", "포항 스틸러스": "Pohang Steelers", "인천 Utd": "Incheon United", "상주 상무": "Sangju Sangmu", "경남FC": "Gyeongnam FC", "광주FC": "Gwangju FC"}
 OPP_D = {"2013-04-17": "Seongnam Ilhwa Chunma", "2013-07-07": "Seongnam Ilhwa Chunma"}   # 성남은 2014년부터 시민구단 성남 FC
 # 원자료(all_games.csv)에 없지만 경기 단위 출전 근거가 있어 넣는 경기: 날짜, 대회, 라운드, 홈·원정, 상대, 우리, 상대 득점, 분
-ADD_GAMES = [("2015-07-22", "FAC", "8강", "H", "포항 스틸러스", 2, 1, 90)]
+ADD_GAMES = [("2013-08-21", "ACL", "8강 1차전", "A", "Al-Ahli SC (Jeddah)", 1, 1, 90), ("2015-07-22", "FAC", "8강", "H", "포항 스틸러스", 2, 1, 90)]
 # 출전은 확인됐지만 교체 여부를 못 찾아 풀타임으로 추정한 경기
-MIN_EST = {"2013-09-18", "2013-09-25", "2013-10-02", "2014-07-16", "2014-08-13", "2015-07-22", "2015-10-14"}
+MIN_EST = {"2013-08-21", "2014-07-16", "2014-08-13", "2015-07-22", "2015-10-14"}
+MIN_OK = {"2013-09-18"}   # 원자료에 분이 비었지만 교체가 적힌 출전 명단으로 90분 확인
 MINUTE_FIX = {("2009-04-19", "90"): "90+1"}
 SCORER = {"바이얼레": "Markus Beierle", "치멘": "Daniyel Cimen", "몰리나": "Mauricio Molina", "하대성": "Dae-sung Ha", "데얀": "Dejan Damjanović", "박희성": "Hee-seong Park", "윤주태": "Ju-tae Yun", "고명진": "Myong-jin Ko", "에벨톤": "Everton Santos"}
 A_NO = {("2008-11-28", 34): "직접 이은 장면을 적은 출처 없음"}
