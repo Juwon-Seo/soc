@@ -71,3 +71,14 @@
 - 새로 연 곳(robots.txt 먼저 확인): skysports, irishexaminer, fulhamweb, everton-mad, bluecorrespondent(robots.txt 없음), sportsmole, en.wikipedia, lwarchive.londonwolves.com(robots.txt 없음), bounder.friardale(robots.txt 없음).
 - 위키백과 429가 두 번 나옴(울버햄프턴 2002-03에서 멈춤, 앞서 빌라 시즌 문서는 몇 분 뒤 다시 받음). mancity.com은 경기 보고 1건이 403이라 더 요청하지 않음.
 - 열지 않은 곳: wolvescompletehistory(봇 검사), avfchistory·news.bbc.co.uk·birminghammail·dailymail(AI 접속 금지).
+
+## 7. 추가 조사 (2026-12-27, 데이터 변경 없음)
+| 항목 | 결론 | 직접 연 새 근거 |
+|---|---|---|
+| 2016-01-12 팰리스 58, 2016-02-06 노리치 45 | 자책골 유지(골 아님). 결정문은 여전히 직접 열지 못함 | premierleague.com에는 해당 글이 검색되지 않음(열어 본 624755는 무관한 인터뷰). 검색 요약만: 프리미어리그 회람 17호(2016-02-11)가 노리치전은 클로제 자책골, 앞서 팰리스전은 헤네시 자책골로 판정. 반대 표기: StatMuse 노리치전 페이지(https://www.statmuse.com/fc/match/2-6-2016-avl-vs-nor-9227)는 레스콧 45분, 도움 카를레스 힐(기록 업체 집계). Sky 경기 페이지는 404 또는 첫 화면만 나옴 |
+| 2004-09-11 위건 15 밀러 | 여전히 한 곳 → 2014년 8월 이전이라 넣음 유지 | London Wolves 2004-05 시즌 정리(https://lwarchive.londonwolves.com/fix04-05.html)는 밀러 2골만 적음. 회보는 2004년 9월호(경기 전)와 2005년 2월호(11월 20일 경기부터)뿐이라 이 경기 보고가 없음 |
+| 2004-09-11 위건 90+1 캐머런 | 패스한 선수를 적은 곳 없음 → 뺌 유지 | 위와 같음, 신문 기사 검색에도 없음 |
+| 2011-05-01 웨스트햄 10 데용 | 반증(상대 걷어내기) → 뺌 유지 | Fox Sports "Kolarov's corner was only cleared to the edge of the area by Jonathan Spector"(https://www.foxsports.com/stories/soccer/man-city-beats-west-ham-2-1-to-stay-4th); 득점자 데용 "ball bounced off one of the West Ham players and came down to the edge of the box"(https://www.foxsports.com/stories/soccer/de-jong-delighted-to-break-duck) |
+| 2000-01~2002-03 도움 | 새 도움 없음, 0 유지 | London Wolves 회보 PDF(https://lwarchive.londonwolves.com/newslet.html) 2001년 2월(두 부분)·4월·11월, 2002년 1·3·8·12월, 2003년 3·6월호의 경기 보고를 글자 인식으로 읽어 레스콧이 나오는 문장을 모두 봄. 회보에 없는 경기가 있고 보고가 짧아 도움이 없었다는 증거는 아님. 골로 이어지지 않은 장면: 2000년 가을 레스콧·네일러·신턴의 연결로 로버트슨(로버트 테일러로 보임)의 슛 |
+- 날짜 확인(기존 선수 오류 후보): 에버턴–레딩은 2007-01-14(일). soccerbase 01-14, toffeeweb 2007-08 레딩전 보고 "on 14 January 2007", Sports Mole 01-14. toffeeweb 경기 보고 머리글은 "Sunday 13 Jan 2007"로 요일과 날짜가 맞지 않음(13일은 토요일). 위건–에버턴은 2007-01-21(일). soccerbase, toffeeweb "Sunday 21 January 2007", Sports Mole(https://www.sportsmole.co.uk/football/premier-league/wigan-athletic-vs-everton_game_13774.html) "Jan 21, 2007".
+- robots.txt가 막아 열지 않은 곳: royals.org, dailypost.co.uk.
