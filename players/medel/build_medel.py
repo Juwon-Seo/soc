@@ -18,7 +18,9 @@ def rd(n):
 GAMES = rd("all_games.csv"); RANKS = {r["date"]: r for r in rd("opp_ranks.csv")}
 GAMES = [g for g in GAMES if g["date"] not in NO_GAMES]
 EVENTS = rd("all_events.csv")
-for g in GAMES: g["date"] = DATE_FIX.get(g["date"], g["date"])
+for g in GAMES:
+    if g["date"] in MIN_FIX: g["min"] = MIN_FIX[g["date"]]
+    g["date"] = DATE_FIX.get(g["date"], g["date"])
 GAMES.sort(key=lambda g: g["date"])
 problems = []
 OTH = {}
