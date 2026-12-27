@@ -1,0 +1,447 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 표, map은 기존 시즌에 팀 추가",
+ "seasons": {
+  "칠레 1부 2007 클라우수라": {
+   "src": "https://www.rsssf.org/tablesc/chile07.html",
+   "tables": [
+    {
+     "name": "2007 Torneo Clausura — 네 조 표를 합친 정규 단계 순위",
+     "rows": [
+      [
+       "Audax Italiano",
+       20,
+       14,
+       5,
+       1,
+       47,
+       20
+      ],
+      [
+       "Club Universidad de Chile",
+       20,
+       13,
+       6,
+       1,
+       42,
+       21
+      ],
+      [
+       "Colo-Colo",
+       20,
+       11,
+       6,
+       3,
+       40,
+       21
+      ],
+      [
+       "C.D. Universidad de Concepción",
+       20,
+       9,
+       8,
+       3,
+       30,
+       19
+      ],
+      [
+       "Club Deportivo Universidad Católica",
+       20,
+       10,
+       4,
+       6,
+       33,
+       21
+      ],
+      [
+       "O'Higgins F.C.",
+       20,
+       9,
+       7,
+       4,
+       28,
+       23
+      ],
+      [
+       "Cobresal",
+       20,
+       8,
+       8,
+       4,
+       31,
+       23
+      ],
+      [
+       "Cobreloa",
+       20,
+       8,
+       7,
+       5,
+       35,
+       29
+      ],
+      [
+       "Deportes Melipilla",
+       20,
+       7,
+       6,
+       7,
+       32,
+       34
+      ],
+      [
+       "C.D. Palestino",
+       20,
+       7,
+       5,
+       8,
+       27,
+       23
+      ],
+      [
+       "Ñublense",
+       20,
+       7,
+       5,
+       8,
+       32,
+       38
+      ],
+      [
+       "Deportes Antofagasta",
+       20,
+       6,
+       7,
+       7,
+       22,
+       21
+      ],
+      [
+       "Huachipato",
+       20,
+       7,
+       4,
+       9,
+       30,
+       36
+      ],
+      [
+       "Deportes Concepción (Chile)",
+       20,
+       7,
+       4,
+       9,
+       32,
+       41
+      ],
+      [
+       "Deportes La Serena",
+       20,
+       6,
+       4,
+       10,
+       25,
+       33
+      ],
+      [
+       "Deportes Puerto Montt",
+       20,
+       5,
+       6,
+       9,
+       18,
+       22
+      ],
+      [
+       "Lota Schwager",
+       20,
+       4,
+       7,
+       9,
+       22,
+       28
+      ],
+      [
+       "Unión Española",
+       20,
+       4,
+       5,
+       11,
+       26,
+       36
+      ],
+      [
+       "Santiago Wanderers",
+       20,
+       4,
+       5,
+       11,
+       15,
+       43
+      ],
+      [
+       "Everton de Viña del Mar",
+       20,
+       3,
+       4,
+       13,
+       20,
+       36
+      ],
+      [
+       "Coquimbo Unido",
+       20,
+       4,
+       1,
+       15,
+       18,
+       37
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Deportes La Serena": [
+     0,
+     14
+    ],
+    "Club Universidad de Chile": [
+     0,
+     1
+    ],
+    "Coquimbo Unido": [
+     0,
+     20
+    ]
+   },
+   "note": "조별 표 네 개를 승점·득실차·득점 순으로 합침(공식 전체 순위 아님)",
+   "check": "rsssf_only",
+   "league": "CHI|1"
+  },
+  "칠레 1부 2008 클라우수라": {
+   "src": "https://www.rsssf.org/tablesc/chile08.html",
+   "tables": [
+    {
+     "name": "2008 Torneo Clausura — 네 조 표를 합친 정규 단계 순위",
+     "rows": [
+      [
+       "Club Universidad de Chile",
+       18,
+       12,
+       2,
+       4,
+       39,
+       21
+      ],
+      [
+       "Colo-Colo",
+       18,
+       10,
+       3,
+       5,
+       32,
+       19
+      ],
+      [
+       "C.D. Palestino",
+       18,
+       10,
+       3,
+       5,
+       29,
+       22
+      ],
+      [
+       "Rangers de Talca",
+       18,
+       9,
+       3,
+       6,
+       25,
+       25
+      ],
+      [
+       "Club Deportivo Universidad Católica",
+       18,
+       9,
+       2,
+       7,
+       37,
+       33
+      ],
+      [
+       "O'Higgins F.C.",
+       18,
+       8,
+       4,
+       6,
+       39,
+       35
+      ],
+      [
+       "Everton de Viña del Mar",
+       18,
+       9,
+       1,
+       8,
+       28,
+       25
+      ],
+      [
+       "Huachipato",
+       18,
+       8,
+       3,
+       7,
+       33,
+       25
+      ],
+      [
+       "Deportes La Serena",
+       18,
+       7,
+       6,
+       5,
+       37,
+       34
+      ],
+      [
+       "Cobreloa",
+       18,
+       8,
+       3,
+       7,
+       34,
+       32
+      ],
+      [
+       "Santiago Morning",
+       18,
+       7,
+       5,
+       6,
+       30,
+       32
+      ],
+      [
+       "Unión Española",
+       18,
+       7,
+       4,
+       7,
+       28,
+       32
+      ],
+      [
+       "Audax Italiano",
+       18,
+       6,
+       6,
+       6,
+       25,
+       25
+      ],
+      [
+       "Deportes Antofagasta",
+       18,
+       7,
+       2,
+       9,
+       20,
+       27
+      ],
+      [
+       "C.D. Universidad de Concepción",
+       18,
+       5,
+       6,
+       7,
+       32,
+       32
+      ],
+      [
+       "Cobresal",
+       18,
+       5,
+       6,
+       7,
+       24,
+       26
+      ],
+      [
+       "Ñublense",
+       18,
+       3,
+       8,
+       7,
+       21,
+       29
+      ],
+      [
+       "Deportes Melipilla",
+       18,
+       3,
+       2,
+       13,
+       19,
+       38
+      ],
+      [
+       "Provincial Osorno",
+       18,
+       3,
+       1,
+       14,
+       19,
+       39
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Deportes La Serena": [
+     0,
+     8
+    ],
+    "Provincial Osorno": [
+     0,
+     18
+    ],
+    "Deportes Melipilla": [
+     0,
+     17
+    ],
+    "Universidad de Concepción": [
+     0,
+     14
+    ],
+    "Rangers de Talca": [
+     0,
+     3
+    ]
+   },
+   "note": "조별 표 네 개를 승점·득실차·득점 순으로 합침(공식 전체 순위 아님). Ñublense는 RSSSF 표의 3승 7무 7패가 17경기뿐이라 승점 17·18경기에 맞춰 3승 8무 7패로 봄",
+   "check": "rsssf_only",
+   "league": "CHI|1"
+  }
+ },
+ "map": {
+  "칠레 1부 2008": {
+   "Club Universidad de Chile": [
+    0,
+    6
+   ]
+  },
+  "칠레 1부 2009": {
+   "Santiago Morning": [
+    0,
+    3
+   ]
+  },
+  "아르헨티나 1부 아페르투라 2009": {
+   "Club de Gimnasia y Esgrima La Plata": [
+    0,
+    17
+   ]
+  }
+ }
+}
