@@ -1,0 +1,20 @@
+{
+ "preset": "lescott", "name": "졸리언 레스콧", "prefix": "JLE",
+ "clubs": [
+  {"key": "woljle", "name": "울버햄프턴 원더러스", "short": "울버햄프턴", "years": "2000~2006", "until": "2006-07-01"},
+  {"key": "evejle", "name": "에버턴", "short": "에버턴", "years": "2006~2009", "until": "2009-08-25"},
+  {"key": "mcijle", "name": "맨체스터 시티", "short": "맨시티", "years": "2009~2014", "until": "2014-07-01"},
+  {"key": "wbajle", "name": "웨스트 브로미치 앨비언", "short": "웨스트 브롬", "years": "2014~2015", "until": "2015-09-01"},
+  {"key": "avljle", "name": "애스턴 빌라", "short": "빌라", "years": "2015~2016", "until": "2016-07-01"},
+  {"key": "aekjle", "name": "AEK 아테네", "short": "AEK", "years": "2016", "until": "2017-01-01"},
+  {"key": "sunjle", "name": "선덜랜드", "short": "선덜랜드", "years": "2017", "until": null}],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CB", "pos_sub": ["LB"], "flag": "ENG", "retired": true,
+ "colors": {
+  "woljle": ["#FDB913", "#231F20"], "evejle": ["#003399", "#FFFFFF"], "mcijle": ["#6CADDE", "#FFFFFF", "#001B40"], "wbajle": ["#122F67", "#FFFFFF"],
+  "avljle": ["#670E36", "#95BFE5"], "aekjle": ["#FFE200", "#000000"], "sunjle": ["#EB172B", "#FFFFFF", "#000000"]},
+ "hon": {"t": {"LG": ["13/14 맨시티", "11/12 맨시티"], "DC": ["10/11 맨시티"], "LC": ["13/14 맨시티"]},
+  "o": [],
+  "a": {"XI": ["05/06 챔피언십 · PFA(선수협회)", "02/03 잉글랜드 2부(퍼스트 디비전) · PFA(선수협회)", "01/02 잉글랜드 2부(퍼스트 디비전) · PFA(선수협회)"],
+   "FOY": ["07/08 에버턴 (서포터 선정)", "07/08 에버턴 (선수단 선정)", "06/07 에버턴 (선수단 선정)", "04/05 울버햄프턴 (서포터 선정)", "02/03 울버햄프턴 (서포터 선정)"]}}
+}
