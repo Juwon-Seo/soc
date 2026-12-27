@@ -2,7 +2,7 @@
 if (NG, NGo, NA) != (631, 29, 14): print(f"수 확인 {NG} {NGo} {NA}")
 _y = {"카톨리카": "2006~2009, 2025~2026", "보카": "2009~2010, 2024", "세비야": "2011~2013", "카디프": "2013~2014", "인테르": "2014~2017", "베식타스": "2017~2019", "볼로냐": "2019~2023", "바스쿠": "2023~2024"}
 NOTE_LINES = [
-    f"가리 메델(카톨리카·보카·세비야·카디프·인테르·베식타스·볼로냐·바스쿠)의 클럽 공식 경기 {NG}경기(2006.8.27 우니베르시다드 데 칠레전 ~ 2026.8.11 에스투디안테스전)에서 나온 {NGo}골 {NA}도움(PK 골 0개), 친선경기·대표팀 경기 제외. 은퇴 발표는 확인되지 않았고 2026년 12월 현재 소속 없음",
+    f"가리 메델(카톨리카·보카·세비야·카디프·인테르·베식타스·볼로냐·바스쿠)의 클럽 공식 경기 {NG}경기(2006.8.27 우니베르시다드 데 칠레전 ~ 2026.8.22 뉴블렌세전)에서 나온 {NGo}골 {NA}도움(PK 골 0개), 친선경기·대표팀 경기 제외. 은퇴 발표는 확인되지 않았고 2026년 12월 현재 소속 없음",
     "클럽별 경기·골·도움: " + ", ".join(f"{n}({_y[n]}) {a}·{b}·{c}" for n, a, b, c in ST) + f". 출전 분 합계 {MIN_TOT:,}분",
     "출처: 공개 데이터셋(transfermarkt-datasets, 2012-13~2022-23 유럽 354경기), 칠레 경기 기록 사이트 solofutbol과 Cooperativa·AlAireLibre·BioBioChile·RedGol 기사, 칠레 리그 공식 기록(campeonatochileno.cl), RSSSF, 남미 대회 기록 사이트 chilenosentorneosconmebol, Página/12·Infobae·La Nueva 기사(보카), globalsportsarchive(세비야 초기·브라질·보카 2024·카톨리카 2025~2026), UEFA.com, Libertad Digital·Público·Sports Mole·인테르 공식 문자 중계·Corriere dello Sport·Tuttosport·TuttoMercatoWeb·Sportmediaset·FcInterNews·Blitz Quotidiano 등 경기 기사, Diario de Cuyo·La Página Millonaria·El Mostrador 기사, 세비야 팬 블로그 Sin complejos의 경기 기록, 영어·스페인어 위키백과의 시즌 합계",
     "경기 수: 위키백과 시즌 합계(635경기)보다 4경기 적음 — 시즌 합계로만 추정되거나 출전 명단을 직접 확인하지 못한 경기는 넣지 않음: 2007.2.11 팔레스티노전, 2007.4.15 아우닥스전, 2008.4.12 콘셉시온대학전, 2008.5.13 콜로콜로전. 이 경기들에 메델의 골·도움 기록은 없음",
