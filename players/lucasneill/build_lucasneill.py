@@ -21,6 +21,9 @@ for d, c, rn, ha, tm, o, gf, ga, mi in ADD_GAMES:
     GAMES.append({"date": d, "comp": c, "round": rn, "ha": ha, "team": tm, "opp": o, "score_real_club_opp": f"{gf}-{ga}", "gf": gf, "ga": ga, "min": mi, "goals": 0})
 for d, o, mt, gf, ga, sc in ADD_ASSISTS:
     EVENTS.append({"date": d, "opp": o, "type": "assist", "minute": mt, "minute_fixed": mt, "gf_before": gf, "ga_before": ga, "scorer": sc})
+for d, o, mt, gf, ga in ADD_GOALS:
+    EVENTS.append({"date": d, "opp": o, "type": "goal", "minute": mt, "minute_fixed": mt, "gf_before": gf, "ga_before": ga, "scorer": "Lucas Neill", "pk_word": ""})
+    g = next(g for g in GAMES if g["date"] == d); g["goals"] = int(g["goals"]) + 1
 GAMES.sort(key=lambda g: g["date"])
 problems = []
 OTH = {}
