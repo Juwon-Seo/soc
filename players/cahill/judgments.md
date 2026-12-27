@@ -169,3 +169,5 @@ final_scores 줄: `cahill:CAH:13556`.
 3. 중국 2015 TM 단독 도움 4개 제외, 위건 2011 FotMob 단독 도움 제외.
 4. FAS 2014 순위(FotMob 단일, 아페르투라 2014 3위).
 5. 항저우·잠셰드푸르 클럽 색.
+
+- 2026-12-27 수정(v1.450, src/data에 직접 반영, raw는 그대로): 레딩전 2007-01-13→01-14, 위건 원정 2007-01-20→01-21(soccerbase·toffeeweb·Sports Mole)

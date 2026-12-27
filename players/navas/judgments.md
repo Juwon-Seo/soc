@@ -87,3 +87,5 @@ TM 업적 페이지: UEL(UEFA컵 포함) 05/06·06/07·19/20·22/23 세비야, U
 
 ## v1.260 추가 (2026-11-20)
 - 2009-11-10 Sevilla 5-1 Atlético Ciudad (Copa del Rey R32 2nd leg): Navas goal 51' at 0-1. TM lists him "not in squad"; en.wiki 2009–10 Sevilla FC season football box (RFEF acta link) and ESPN gameId 284888 both credit Navas 51'. Added as ADDED_M + an add_row(...) goal row in build_navas.py (90 min estimated, flag 1; tie [2,1,4,2,1,1]; Elo from the same team-season, 1342) and the NOTE lines in note_navas.py. The rebuilt output differs from the previous build only by this game.
+
+- 2026-12-27 수정(v1.450, src/data에 직접 반영, raw는 그대로): 2013-02-15 데포르티보전 메델 골 도움 32분→27분(Público·Sports Mole 27분, 32분은 상대 리키 골)
