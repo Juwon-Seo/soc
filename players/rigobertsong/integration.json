@@ -1,0 +1,18 @@
+{
+ "preset": "rigobertsong", "name": "리고베르 송", "prefix": "RGS",
+ "clubs": [
+  {"key": "metrgs", "name": "메스", "short": "메스", "years": "1994~1998", "until": "1998-08-01"},
+  {"key": "salrgs", "name": "살레르니타나", "short": "살레르니타나", "years": "1998~1999", "until": "1999-01-20"},
+  {"key": "livrgs", "name": "리버풀", "short": "리버풀", "years": "1999~2000", "until": "2000-11-28"},
+  {"key": "whurgs", "name": "웨스트햄 유나이티드", "short": "웨스트햄", "years": "2000~2001", "until": "2001-11-20"},
+  {"key": "kolrgs", "name": "쾰른", "short": "쾰른", "years": "2001~2002", "until": "2002-07-01"},
+  {"key": "lenrgs", "name": "랑스", "short": "랑스", "years": "2002~2004", "until": "2004-07-01"},
+  {"key": "galrgs", "name": "갈라타사라이", "short": "갈라타사라이", "years": "2004~2008", "until": "2008-07-01"},
+  {"key": "trargs", "name": "트라브존스포르", "short": "트라브존", "years": "2008~2010", "until": null}],
+ "season": {"calendar": [], "jul10": ["metrgs", "galrgs"], "jul1": []},
+ "pos": "CB", "pos_sub": ["RB"], "flag": "CM", "retired": true,
+ "colors": {
+  "metrgs": ["#7A0F25", "#FFFFFF"], "salrgs": ["#671912", "#FFFFFF"], "livrgs": ["#C8102E", "#FFFFFF"], "whurgs": ["#7A263A", "#1BB1E7"],
+  "kolrgs": ["#FFFFFF", "#ED1C24"], "lenrgs": ["#FF0000", "#FFD700"], "galrgs": ["#A32638", "#FFB300"], "trargs": ["#5A1129", "#00AEEF"]},
+ "hon": {"t": {"LG": ["07/08 갈라타사라이", "05/06 갈라타사라이"], "DC": ["09/10 트라브존스포르", "04/05 갈라타사라이"], "LC": ["95/96 메스"], "UEL": ["00/01 리버풀"]}, "o": [], "a": {}}
+}
