@@ -1,0 +1,18 @@
+{
+ "preset": "riise", "name": "욘 아르네 리세", "prefix": "JAR",
+ "clubs": [
+  {"key": "monjar", "name": "모나코", "short": "모나코", "years": "1998~2001", "until": "2001-07-01"},
+  {"key": "livjar", "name": "리버풀", "short": "리버풀", "years": "2001~2008", "until": "2008-07-01"},
+  {"key": "romjar", "name": "AS 로마", "short": "로마", "years": "2008~2011", "until": "2011-07-01"},
+  {"key": "fuljar", "name": "풀럼", "short": "풀럼", "years": "2011~2014", "until": "2014-07-01"},
+  {"key": "apojar", "name": "아포엘", "short": "아포엘", "years": "2014~2015", "until": "2015-07-01"},
+  {"key": "deljar", "name": "델리 다이너모스", "short": "델리", "years": "2015", "until": "2016-01-01"},
+  {"key": "aaljar", "name": "올레순", "short": "올레순", "years": "2016", "until": "2016-07-01"},
+  {"key": "chnjar", "name": "첸나이인", "short": "첸나이인", "years": "2016", "until": null}],
+ "season": {"calendar": ["deljar", "aaljar", "chnjar"], "jul10": ["monjar", "livjar", "romjar", "fuljar"], "jul1": []},
+ "pos": "LB", "pos_sub": ["LW"], "flag": "NO", "retired": true,
+ "colors": {
+  "monjar": ["#E11A22", "#FFFFFF"], "livjar": ["#C8102E", "#FFFFFF"], "romjar": ["#990A2C", "#FBB900"], "fuljar": ["#FFFFFF", "#000000"],
+  "apojar": ["#FFD200", "#0033A0"], "deljar": ["#F58220", "#000000"], "aaljar": ["#F58025", "#0055A4"], "chnjar": ["#1D4F9C", "#FFFFFF"]},
+ "hon": {"t": {"UCL": ["04/05 리버풀"], "USC": ["05/06 리버풀", "01/02 리버풀"], "LG": ["14/15 아포엘", "99/00 모나코"], "DC": ["14/15 아포엘", "2006 리버풀"], "LC": ["2003 리버풀"], "SC": ["06/07 리버풀", "01/02 리버풀", "00/01 모나코"]}, "o": [], "a": {}}
+}
