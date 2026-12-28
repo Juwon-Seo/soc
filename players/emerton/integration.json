@@ -1,0 +1,13 @@
+{
+ "preset": "emerton", "name": "브렛 에머턴", "prefix": "BEM",
+ "clubs": [
+  {"key": "olybem", "name": "시드니 올림픽", "short": "시드니 올림픽", "years": "1996~2000", "until": "2000-07-01"},
+  {"key": "feybem", "name": "페예노르트", "short": "페예노르트", "years": "2000~2003", "until": "2003-07-01"},
+  {"key": "blbbem", "name": "블랙번 로버스", "short": "블랙번", "years": "2003~2011", "until": "2011-09-01"},
+  {"key": "sydbem", "name": "시드니 FC", "short": "시드니 FC", "years": "2011~2014", "until": null}],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "RW", "pos_sub": ["RB"], "flag": "AU", "retired": true,
+ "colors": {
+  "olybem": ["#2447D5", "#FFFFFF"], "feybem": ["#E1001A", "#FFFFFF", "#000000"], "blbbem": ["#009EE0", "#FFFFFF"], "sydbem": ["#87CEEB", "#1C2A47"]},
+ "hon": {"t": {"UEL": ["01/02 페예노르트"]}, "o": [], "a": {"FOY": ["2002 오세아니아"]}}
+}
