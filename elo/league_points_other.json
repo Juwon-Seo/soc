@@ -22427,6 +22427,10 @@
 "Oldham Athletic": [
 0,
 19
+],
+"AFC Bournemouth": [
+0,
+7
 ]
 },
 "note": "감점 전 순위(승점 감점을 되돌린 승점 순, 동률은 골득실·다득점)로 행 순서를 다시 정렬.",
@@ -24208,6 +24212,10 @@
 "Notts County": [
 0,
 6
+],
+"Sheffield Wednesday": [
+0,
+1
 ]
 },
 "note": "",
@@ -47777,6 +47785,10 @@
 "Leeds United": [
 0,
 2
+],
+"Sheffield United": [
+0,
+1
 ]
 },
 "note": "감점 전 순위(승점 감점을 되돌린 승점 순, 동률은 골득실·다득점)로 행 순서를 다시 정렬. | 합침: 챔피언십(2부) 2018-19",
@@ -57705,6 +57717,10 @@
 "ES Segré Haut Anjou": [
 0,
 17
+],
+"GSI Pontivy": [
+0,
+8
 ]
 },
 "note": "RSSSF 표와 숫자가 다른데 대응 행을 확정하지 못한 팀(이름 표기 차이·예비팀 등, 위키 값 그대로): Paris Saint-Germain. 위키·RSSSF 두 출처만 있고 값이 다름(GSI Pontivy GA 위키 42 / RSSSF 39). 위키 표는 합계가 맞고 RSSSF 표는 합계가 맞지 않아 위키 값 유지.",
@@ -58597,12 +58613,203 @@
 49
 ]
 ]
+},
+{
+"name": "Groupe D",
+"rows": [
+[
+"Paris FC",
+34,
+19,
+8,
+7,
+42,
+23
+],
+[
+"Stade rennais FC",
+34,
+17,
+9,
+8,
+53,
+33
+],
+[
+"FC Rouen",
+34,
+13,
+16,
+5,
+47,
+33
+],
+[
+"EA Guingamp",
+34,
+13,
+15,
+6,
+46,
+30
+],
+[
+"AS Vitré",
+34,
+13,
+14,
+7,
+43,
+28
+],
+[
+"Villemomble Sports",
+34,
+12,
+13,
+9,
+49,
+38
+],
+[
+"FUSC Bois-Guillaume",
+34,
+11,
+15,
+8,
+35,
+28
+],
+[
+"Paris Saint-Germain",
+34,
+13,
+9,
+12,
+47,
+45
+],
+[
+"AS Poissy",
+34,
+9,
+19,
+6,
+44,
+30
+],
+[
+"US Sénart-Moissy",
+34,
+10,
+13,
+11,
+36,
+36
+],
+[
+"FC Dieppois",
+34,
+10,
+11,
+13,
+28,
+41
+],
+[
+"GSI Pontivy",
+34,
+11,
+8,
+15,
+39,
+51
+],
+[
+"Pacy VEF",
+34,
+9,
+14,
+11,
+31,
+45
+],
+[
+"US Quevillaise",
+34,
+9,
+12,
+13,
+35,
+43
+],
+[
+"Sainte-Geneviève Sports",
+34,
+8,
+13,
+13,
+37,
+44
+],
+[
+"Noisy-le-Sec OB93",
+34,
+6,
+16,
+12,
+22,
+29
+],
+[
+"FC Mantois",
+34,
+6,
+10,
+18,
+24,
+46
+],
+[
+"USON Mondeville",
+34,
+4,
+11,
+19,
+25,
+60
+]
+]
 }
 ],
 "map": {
 "AS Lyon-Duchère": [
 0,
 17
+],
+"USON Mondeville": [
+1,
+17
+],
+"Paris FC": [
+1,
+0
+],
+"Villemomble Sports": [
+1,
+5
+],
+"FC Dieppe": [
+1,
+10
+],
+"Olympique Noisy-le-Sec": [
+1,
+15
+],
+"US Quevilly": [
+1,
+13
 ]
 },
 "note": "위키·RSSSF 두 출처만 있고 값이 다름(ES Fréjusienne W 위키 10 / RSSSF 11; ES Fréjusienne D 위키 15 / RSSSF 14; ES Fréjusienne GA 위키 35 / RSSSF 36; FC Bourg-Péronnas GA 위키 58 / RSSSF 59; AS Lyon-Duchère GF 위키 20 / RSSSF 21). 위키 값은 표 합계(승=패·득점=실점)가 맞고 RSSSF 값으로 바꾸면 합계가 깨져 위키 값 유지.",
@@ -62890,12 +63097,165 @@
 60
 ]
 ]
+},
+{
+"name": "Groupe D",
+"rows": [
+[
+"US Saint-Georges-les-Ancizes",
+30,
+15,
+8,
+7,
+40,
+28
+],
+[
+"ASOA Valence rés.",
+30,
+13,
+11,
+6,
+40,
+29
+],
+[
+"FC Gaillard",
+30,
+13,
+10,
+7,
+47,
+37
+],
+[
+"Grenoble Foot rés.",
+30,
+13,
+10,
+7,
+44,
+27
+],
+[
+"AS Moulins",
+30,
+13,
+8,
+9,
+54,
+40
+],
+[
+"FC Gueugnon rés.",
+30,
+13,
+8,
+9,
+45,
+36
+],
+[
+"USF Le Puy",
+30,
+11,
+11,
+8,
+32,
+31
+],
+[
+"Jura Sud Foot",
+30,
+11,
+8,
+11,
+39,
+35
+],
+[
+"ÉS Montluçonnais",
+30,
+9,
+14,
+7,
+45,
+40
+],
+[
+"AS Porto Vecchio",
+30,
+9,
+10,
+11,
+35,
+41
+],
+[
+"FC Échirolles",
+30,
+8,
+11,
+11,
+30,
+32
+],
+[
+"AS Lyon-Duchère",
+30,
+9,
+8,
+13,
+35,
+42
+],
+[
+"FC Vaulx-en-Velin",
+30,
+8,
+9,
+13,
+35,
+43
+],
+[
+"FC Montceau Bourgogne",
+30,
+7,
+11,
+12,
+29,
+41
+],
+[
+"AS Yzeure",
+30,
+5,
+10,
+15,
+24,
+53
+],
+[
+"UF Mâconnais",
+30,
+4,
+11,
+15,
+31,
+50
+]
+]
 }
 ],
 "map": {
 "US Saint-Malo": [
 0,
 8
+],
+"AS Yzeure": [
+1,
+14
 ]
 },
 "note": "",
@@ -68587,6 +68947,10 @@
 "FC Carl Zeiss Jena": [
 0,
 17
+],
+"TuS Koblenz": [
+0,
+7
 ]
 },
 "note": "감점 전 순위로 정렬(승점 3·무 1, 감점 되돌림; 동률은 득실차·다득점 순): TuS Koblenz -6",
@@ -69222,6 +69586,10 @@
 "Alemannia Aachen": [
 0,
 9
+],
+"FC Ingolstadt 04": [
+0,
+13
 ]
 },
 "note": "",
@@ -92268,6 +92636,22 @@
 "Germinal Beerschot Antwerpen": [
 0,
 6
+],
+"KAA Gent": [
+0,
+3
+],
+"KSC Lokeren (-2020)": [
+0,
+15
+],
+"KRC Genk": [
+0,
+1
+],
+"Standard Liège": [
+0,
+2
 ]
 },
 "note": "합침: 벨기에 2006-07",
@@ -185561,6 +185945,26 @@
 "Apollon Limassol": [
 1,
 2
+],
+"Omonia Nicosia": [
+0,
+3
+],
+"Anorthosis Famagusta": [
+0,
+4
+],
+"Ethnikos Achna": [
+0,
+6
+],
+"AO Ayia Napa": [
+0,
+9
+],
+"Doxa Katokopia": [
+0,
+10
 ]
 },
 "note": "스플릿: 정규 단계 뒤 그룹 표를 이어 최종 순위표로 만듦 | 합침: 키프로스 2014-15",
@@ -189069,6 +189473,10 @@
 "Vitória Guimarães SC": [
 0,
 6
+],
+"FC Porto": [
+0,
+0
 ]
 },
 "note": "표 'League table': 승점 동률 팀 사이 순서를 라벨 순위에 맞춤; Académica: 위키 34경기 4승 9무 21패 30-70 → RSSSF 34경기 4승 9무 21패 30-71, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소 (현지어 위키도 RSSSF와 일치)",
@@ -219295,6 +219703,10 @@
 "Konyaspor": [
 1,
 14
+],
+"Ankaraspor": [
+0,
+15
 ]
 },
 "note": "합침: 튀르키예 1부 2017-18",
@@ -220613,6 +221025,10 @@
 "Erzurumspor FK": [
 0,
 17
+],
+"Konyaspor": [
+0,
+10
 ]
 },
 "note": "합침: 튀르키예 1부 2020-21",
@@ -238093,6 +238509,10 @@
 "Samsunspor": [
 0,
 5
+],
+"Adana Demirspor": [
+0,
+3
 ]
 },
 "note": "",
@@ -240320,12 +240740,183 @@
 65
 ]
 ]
+},
+{
+"name": "White Group",
+"rows": [
+[
+"YILPORT SAMSUNSPOR",
+28,
+23,
+4,
+1,
+64,
+11
+],
+[
+"MANİSA FUTBOL KULÜBÜ",
+28,
+19,
+6,
+3,
+79,
+31
+],
+[
+"HEKİMOĞLU TRABZON",
+28,
+17,
+4,
+7,
+51,
+34
+],
+[
+"SANCAKTEPE FUTBOL KULÜBÜ A.Ş.",
+28,
+16,
+4,
+8,
+51,
+23
+],
+[
+"İNEGÖLSPOR",
+28,
+13,
+6,
+9,
+41,
+30
+],
+[
+"AFJET AFYONSPOR",
+28,
+13,
+4,
+11,
+47,
+30
+],
+[
+"TARSUS İDMAN YURDU",
+28,
+14,
+1,
+13,
+45,
+39
+],
+[
+"PENDİKSPOR",
+28,
+11,
+7,
+10,
+40,
+39
+],
+[
+"SARIYER",
+28,
+11,
+7,
+10,
+34,
+33
+],
+[
+"ZONGULDAK KÖMÜRSPOR A.Ş.",
+28,
+9,
+9,
+10,
+35,
+37
+],
+[
+"ÇORUM FK",
+28,
+11,
+3,
+14,
+36,
+42
+],
+[
+"HACETTEPE SPOR",
+28,
+11,
+2,
+15,
+37,
+48
+],
+[
+"1922 KONYASPOR",
+28,
+9,
+6,
+13,
+38,
+45
+],
+[
+"GMG KIRKLARELİSPOR",
+28,
+8,
+9,
+11,
+25,
+41
+],
+[
+"BAŞKENT AKADEMİ FK",
+28,
+9,
+4,
+15,
+37,
+41
+],
+[
+"AMED SPORTİF FAALİYETLER",
+28,
+7,
+7,
+14,
+28,
+46
+],
+[
+"GÜMÜŞHANESPOR",
+28,
+7,
+4,
+17,
+31,
+57
+],
+[
+"ŞANLIURFASPOR",
+28,
+0,
+1,
+27,
+10,
+102
+]
+]
 }
 ],
 "map": {
 "Tuzlaspor": [
 0,
 3
+],
+"Hekimoglu Trabzon": [
+1,
+2
 ]
 },
 "note": "",
@@ -271059,6 +271650,10 @@
 "Cherno More Varna": [
 0,
 2
+],
+"Litex Lovech": [
+0,
+3
 ]
 },
 "note": "",
@@ -352769,6 +353364,10 @@
 "Club Estudiantes de La Plata": [
 0,
 14
+],
+"CA Unión (Santa Fe)": [
+0,
+19
 ]
 },
 "note": "",
@@ -414221,6 +414820,10 @@
 "Shandong Luneng Taishan": [
 0,
 2
+],
+"Chongqing Dangdai Lifan": [
+0,
+7
 ]
 },
 "note": "합침: 중국 슈퍼리그 2015",
@@ -415403,6 +416006,26 @@
 "Guangzhou FC": [
 0,
 0
+],
+"Shijiazhuang Ever Bright": [
+0,
+15
+],
+"Tianjin Teda": [
+0,
+9
+],
+"Hebei China Fortune": [
+0,
+6
+],
+"Hangzhou Greentown": [
+0,
+14
+],
+"Shandong Luneng Taishan": [
+0,
+13
 ]
 },
 "note": "",
@@ -424920,6 +425543,34 @@
 "South Melbourne FC": [
 0,
 9
+],
+"Marconi Stallions": [
+0,
+5
+],
+"Brisbane Strikers": [
+0,
+8
+],
+"Canberra Cosmos": [
+0,
+13
+],
+"Wollongong Wolves": [
+0,
+1
+],
+"Northern Spirit": [
+0,
+12
+],
+"Sydney United": [
+0,
+15
+],
+"Adelaide City": [
+0,
+3
 ]
 },
 "note": "",
@@ -425049,6 +425700,10 @@
 "Gold Coast United": [
 0,
 9
+],
+"Wellington Phoenix": [
+0,
+3
 ]
 },
 "note": "",
@@ -432338,6 +432993,1033 @@
 "note": "",
 "check": "ok",
 "league": "UZB|1"
+},
+"세르비아 1부 2014-15": {
+"src": "https://www.rsssf.org/tabless/serv2015.html",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"Partizan (Beograd)",
+30,
+21,
+8,
+1,
+67,
+22
+],
+[
+"Crvena zvezda (Beograd)",
+30,
+19,
+7,
+4,
+46,
+20
+],
+[
+"Čukarički (Beograd)",
+30,
+16,
+9,
+5,
+48,
+24
+],
+[
+"Vojvodina (Novi Sad)",
+30,
+16,
+4,
+10,
+44,
+36
+],
+[
+"Novi Pazar (Novi Pazar)",
+30,
+13,
+8,
+9,
+39,
+28
+],
+[
+"Rad (Beograd)",
+30,
+13,
+4,
+13,
+33,
+38
+],
+[
+"Mladost (Lučani)",
+30,
+11,
+7,
+12,
+41,
+47
+],
+[
+"OFK Beograd (Beograd)",
+30,
+10,
+9,
+11,
+35,
+43
+],
+[
+"Radnički (Niš)",
+30,
+9,
+10,
+11,
+25,
+31
+],
+[
+"Jagodina (Jagodina)",
+30,
+10,
+5,
+15,
+38,
+45
+],
+[
+"Spartak (Subotica)",
+30,
+9,
+7,
+14,
+23,
+33
+],
+[
+"Voždovac (Beograd)",
+30,
+9,
+7,
+14,
+24,
+37
+],
+[
+"Borac (Čačak)",
+30,
+8,
+9,
+13,
+29,
+35
+],
+[
+"Napredak (Kruševac)",
+30,
+8,
+7,
+15,
+23,
+34
+],
+[
+"Donji Srem (Pećinci)",
+30,
+6,
+8,
+16,
+25,
+42
+],
+[
+"Radnički 1923 (Kragujevac)",
+30,
+4,
+7,
+19,
+17,
+42
+]
+]
+}
+],
+"map": {
+"FK Partizan Belgrade": [
+0,
+0
+]
+},
+"note": "",
+"check": "ok",
+"league": "Serbia|1"
+},
+"튀르키예 2부 2020-21": {
+"src": "https://www.tff.org/Default.aspx?hafta=34&pageID=1530",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"ADANA DEMİRSPOR A.Ş.",
+34,
+21,
+7,
+6,
+64,
+27
+],
+[
+"GZT GİRESUNSPOR",
+34,
+21,
+7,
+6,
+54,
+25
+],
+[
+"YILPORT SAMSUNSPOR",
+34,
+20,
+10,
+4,
+58,
+30
+],
+[
+"İSTANBULSPOR A.Ş.",
+34,
+19,
+7,
+8,
+62,
+34
+],
+[
+"ALTAY",
+34,
+20,
+3,
+11,
+66,
+39
+],
+[
+"ALTINORDU",
+34,
+17,
+9,
+8,
+58,
+45
+],
+[
+"ANKARA KEÇİÖRENGÜCÜ",
+34,
+17,
+7,
+10,
+49,
+28
+],
+[
+"BEREKET SİGORTA ÜMRANİYESPOR",
+34,
+14,
+9,
+11,
+46,
+43
+],
+[
+"TUZLASPOR A.Ş.",
+34,
+14,
+5,
+15,
+46,
+53
+],
+[
+"BURSASPOR",
+34,
+14,
+4,
+16,
+56,
+57
+],
+[
+"ROYAL HASTANESİ BANDIRMASPOR",
+34,
+12,
+6,
+16,
+48,
+51
+],
+[
+"BEYPİLİÇ BOLUSPOR",
+34,
+12,
+6,
+16,
+38,
+41
+],
+[
+"AYDENİZ ET BALIKESİRSPOR",
+34,
+9,
+8,
+17,
+35,
+53
+],
+[
+"ADANASPOR A.Ş.",
+34,
+9,
+7,
+18,
+44,
+55
+],
+[
+"MENEMENSPOR A.Ş.",
+34,
+7,
+13,
+14,
+38,
+62
+],
+[
+"AKHİSARSPOR",
+34,
+8,
+6,
+20,
+36,
+59
+],
+[
+"ANKARASPOR",
+34,
+6,
+8,
+20,
+33,
+61
+],
+[
+"ESKİŞEHİRSPOR",
+34,
+1,
+8,
+25,
+23,
+91
+]
+]
+}
+],
+"map": {
+"Tuzlaspor": [
+0,
+8
+]
+},
+"note": "",
+"check": "ok",
+"league": "Turkey|2"
+},
+"튀르키예 3부 2020-21": {
+"src": "https://www.tff.org/Default.aspx?pageID=1531&grupID=1888&hafta=38",
+"tables": [
+{
+"name": "Red Group",
+"rows": [
+[
+"EYÜPSPOR",
+38,
+28,
+8,
+2,
+82,
+25
+],
+[
+"SAKARYASPOR A.Ş.",
+38,
+21,
+12,
+5,
+74,
+35
+],
+[
+"KIRŞEHİR BELEDİYE SPOR",
+38,
+21,
+9,
+8,
+57,
+32
+],
+[
+"KIRKLARELİSPOR",
+38,
+19,
+13,
+6,
+60,
+32
+],
+[
+"SİLAHTAROĞLU VAN SPOR FK",
+38,
+21,
+6,
+11,
+59,
+35
+],
+[
+"BODRUMSPOR A.Ş.",
+38,
+18,
+9,
+11,
+80,
+48
+],
+[
+"ETİMESGUT BELEDİYESPOR",
+38,
+18,
+7,
+13,
+63,
+36
+],
+[
+"KARACABEY BELEDİYE SPOR A.Ş.",
+38,
+15,
+11,
+12,
+52,
+41
+],
+[
+"TURGUTLUSPOR",
+38,
+16,
+6,
+16,
+44,
+56
+],
+[
+"SERİK BELEDİYESPOR",
+38,
+13,
+14,
+11,
+51,
+48
+],
+[
+"PENDİKSPOR",
+38,
+15,
+7,
+16,
+66,
+53
+],
+[
+"PAZARSPOR",
+38,
+15,
+5,
+18,
+60,
+64
+],
+[
+"TARSUS İDMAN YURDU",
+38,
+13,
+10,
+15,
+56,
+55
+],
+[
+"BAYBURT ÖZEL İDARE SPOR",
+38,
+14,
+6,
+18,
+52,
+61
+],
+[
+"SİVAS BELEDİYE SPOR",
+38,
+11,
+13,
+14,
+63,
+58
+],
+[
+"KARATAY TERMAL 1922 KONYASPOR",
+38,
+11,
+9,
+18,
+47,
+49
+],
+[
+"GMG KASTAMONUSPOR",
+38,
+8,
+12,
+18,
+31,
+58
+],
+[
+"TETİŞ YAPI ELAZIĞSPOR",
+38,
+10,
+6,
+22,
+61,
+90
+],
+[
+"MAMAK FK",
+38,
+6,
+6,
+26,
+32,
+121
+],
+[
+"KARDEMİR KARABÜKSPOR",
+38,
+1,
+3,
+34,
+16,
+109
+]
+]
+}
+],
+"map": {
+"Turgutluspor": [
+0,
+8
+]
+},
+"note": "",
+"check": "ok",
+"league": "Turkey|3"
+},
+"호주 A리그 1996-97": {
+"src": "https://www.rsssf.org/tablesa/aus97.html",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"Sydney United",
+26,
+17,
+5,
+4,
+67,
+33
+],
+[
+"Brisbane Strikers",
+26,
+15,
+2,
+9,
+55,
+40
+],
+[
+"South Melbourne",
+26,
+14,
+4,
+8,
+39,
+25
+],
+[
+"Adelaide City",
+26,
+11,
+10,
+5,
+32,
+22
+],
+[
+"Marconi-Fairfield",
+26,
+12,
+4,
+10,
+41,
+37
+],
+[
+"Melbourne Knights",
+26,
+11,
+6,
+9,
+36,
+32
+],
+[
+"Perth Glory",
+26,
+11,
+5,
+10,
+48,
+41
+],
+[
+"West Adelaide",
+26,
+10,
+3,
+13,
+39,
+51
+],
+[
+"UTS Olympic",
+26,
+8,
+8,
+10,
+41,
+46
+],
+[
+"Wollongong",
+26,
+8,
+8,
+10,
+42,
+48
+],
+[
+"Newcastle Breakers",
+26,
+7,
+9,
+10,
+40,
+46
+],
+[
+"Gippsland Falcons",
+26,
+8,
+6,
+12,
+33,
+41
+],
+[
+"Collingwood Warriors",
+26,
+6,
+9,
+11,
+32,
+44
+],
+[
+"Canberra Cosmos",
+26,
+2,
+5,
+19,
+30,
+69
+]
+]
+}
+],
+"map": {
+"Adelaide City": [
+0,
+3
+],
+"Melbourne Knights": [
+0,
+5
+],
+"Gippsland Falcons": [
+0,
+11
+],
+"Canberra Cosmos": [
+0,
+13
+]
+},
+"note": "National Soccer League 정규 라운드 최종 순위. 승점 감점 없음. 승·무·패·득실 합계가 맞음",
+"check": "ok",
+"league": "AUS|1"
+},
+"호주 A리그 1997-98": {
+"src": "https://www.rsssf.org/tablesa/aus98.html",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"South Melbourne",
+26,
+13,
+9,
+4,
+56,
+41
+],
+[
+"Carlton",
+26,
+12,
+9,
+5,
+44,
+24
+],
+[
+"Adelaide City",
+26,
+13,
+4,
+9,
+45,
+30
+],
+[
+"Sydney United",
+26,
+11,
+10,
+5,
+37,
+26
+],
+[
+"Marconi-Fairfield",
+26,
+12,
+7,
+7,
+33,
+25
+],
+[
+"Wollongong",
+26,
+13,
+3,
+10,
+51,
+33
+],
+[
+"Melbourne Knights",
+26,
+11,
+6,
+9,
+37,
+35
+],
+[
+"Perth Glory",
+26,
+10,
+6,
+10,
+35,
+40
+],
+[
+"UTS Olympic",
+26,
+10,
+5,
+11,
+37,
+43
+],
+[
+"Adelaide Sharks",
+26,
+10,
+4,
+12,
+32,
+38
+],
+[
+"Gippsland Falcons",
+26,
+8,
+7,
+11,
+28,
+36
+],
+[
+"Brisbane Strikers",
+26,
+6,
+5,
+15,
+23,
+40
+],
+[
+"Newcastle Breakers",
+26,
+4,
+9,
+13,
+30,
+50
+],
+[
+"Canberra Cosmos",
+26,
+3,
+8,
+15,
+29,
+56
+]
+]
+}
+],
+"map": {
+"South Melbourne FC": [
+0,
+0
+],
+"Carlton SC": [
+0,
+1
+],
+"Wollongong Wolves": [
+0,
+5
+],
+"Melbourne Knights": [
+0,
+6
+],
+"West Adelaide": [
+0,
+9
+],
+"Gippsland Falcons": [
+0,
+10
+]
+},
+"note": "National Soccer League 정규 라운드 최종 순위. 승점 감점 없음. 승·무·패·득실 합계가 맞음",
+"check": "ok",
+"league": "AUS|1"
+},
+"호주 A리그 1998-99": {
+"src": "https://www.rsssf.org/tablesa/aus99.html",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"Sydney United",
+28,
+18,
+4,
+6,
+53,
+33
+],
+[
+"South Melbourne",
+28,
+17,
+6,
+5,
+50,
+26
+],
+[
+"Perth Glory",
+28,
+16,
+5,
+7,
+62,
+37
+],
+[
+"Marconi-Fairfield",
+28,
+15,
+3,
+10,
+53,
+47
+],
+[
+"Northern Spirit",
+28,
+14,
+4,
+10,
+36,
+35
+],
+[
+"Adelaide City",
+28,
+13,
+6,
+9,
+39,
+26
+],
+[
+"Sydney Olympic",
+28,
+12,
+7,
+9,
+46,
+36
+],
+[
+"Newcastle Breakers",
+28,
+11,
+7,
+10,
+29,
+33
+],
+[
+"Brisbane Strikers",
+28,
+11,
+6,
+11,
+41,
+47
+],
+[
+"Wollongong",
+28,
+8,
+8,
+12,
+45,
+52
+],
+[
+"Carlton",
+28,
+9,
+4,
+15,
+47,
+47
+],
+[
+"Melbourne Knights",
+28,
+8,
+5,
+15,
+32,
+43
+],
+[
+"Adelaide Sharks",
+28,
+7,
+6,
+15,
+36,
+46
+],
+[
+"Gippsland Falcons",
+28,
+5,
+10,
+13,
+17,
+44
+],
+[
+"Canberra Cosmos",
+28,
+4,
+3,
+21,
+21,
+55
+]
+]
+}
+],
+"map": {
+"Marconi Stallions": [
+0,
+3
+],
+"Wollongong Wolves": [
+0,
+9
+],
+"Canberra Cosmos": [
+0,
+14
+]
+},
+"note": "National Soccer League 정규 라운드 최종 순위. 승점 감점 없음. 승·무·패·득실 합계가 맞음",
+"check": "ok",
+"league": "AUS|1"
 }
 }
 }

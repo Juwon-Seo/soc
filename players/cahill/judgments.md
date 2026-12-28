@@ -171,3 +171,5 @@ final_scores 줄: `cahill:CAH:13556`.
 5. 항저우·잠셰드푸르 클럽 색.
 
 - 2026-12-27 수정(v1.450, src/data에 직접 반영, raw는 그대로): 레딩전 2007-01-13→01-14, 위건 원정 2007-01-20→01-21(soccerbase·toffeeweb·Sports Mole)
+
+- 2026-12-28 수정(v1.451, src/data에 직접 반영): 도움 2개 추가: 2015-10-21 베이징 엔터프라이즈 28 뎀바 바, 2015-10-31 장쑤 37 뎀바 바(players/dembaba·heinze/judgments.md의 시나·소후 기사)

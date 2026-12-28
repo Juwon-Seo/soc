@@ -78,3 +78,5 @@ TM 55개(본인 PK 본인 도움 행 1개 별도 = 2019.12.14 미들즈브러 22
 - 알마르키야: al-saddclub.com ?p=7032, qsl.qa 'Al Markhiya overcome Al Sadd hurdle…'.
 - 허더즈필드: sports.yahoo.com(Telegraph live), kumb.com report 10216, sportsmole, si.com.
 - 순위: en.wikipedia 2018–19 Slovak First Football League, Template:2018–19 Süper Lig table, 2021–22/2022–23 Qatar Stars League, 2009–10 Ligue 2, 2010–11 Championnat National, 2025–26 Eredivisie (action=raw).
+
+- 2026-12-28 수정(v1.451, src/data에 직접 반영): 2010-08-21 로리앙 6 하인체 골 도움 삭제(Maxifoot: 헤더를 키퍼가 막은 뒤, players/heinze/judgments.md)
