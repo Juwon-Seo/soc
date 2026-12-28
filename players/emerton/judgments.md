@@ -25,7 +25,7 @@
 - 1996-11-03 깁슬랜드 47: australiansl.blogspot.com. 2001-10-31 스파르타크 5: vi.nl "Brett Emerton zette vanaf rechts scherp voor", soccer-europe.
 - 2012-11-16 브리즈번 42: brisbaneroar.com.au ?p=3590 "Brett Emerton-s pass found Del Piero". 2013-01-05 퍼스 63: sydneyfc.com ?p=5111, perthglory.com.au ?p=4036, aleagues.com.au ?p=184304.
 - 2013-11-23 웰링턴 35: sydneyfc.com ?p=4543 "fired a cross field pass to Garcia".
-- 남은 17개는 설명(NOTE)에 모두 적음. 2001-05-13 아약스 66은 vi.nl에 골 장면만 있고 패스한 선수 없음. 2002-09-28 RBC 29도 팬 기사에 도움자 없음.
+- 남은 15개는 설명(NOTE)에 모두 적음. 2001-05-13 아약스 66은 vi.nl에 골 장면만 있고 패스한 선수 없음.
 
 ## 4. 골·분·날짜
 - 2009-12-02 첼시 64: soccerbase·Sky·Irish Times 에머턴. 2011-12-04 브리즈번 20: 주심·리그 기록 에머턴, 영상은 테오클리토스 자책골이라는 지적.
@@ -45,3 +45,13 @@
 ## 6. 포지션·수상
 - 오른쪽 미드필더/윙어: 블랙번(GSA 표기 MF 247), 시드니 FC 57. 페예노르트는 명단 순서를 읽을 수 있는 107경기 중 72경기가 오른쪽 풀백 자리. → RW, 보조 RB.
 - UEFA컵 2001-02(6경기, 결승 결장). 오세아니아 올해의 선수 2002: RSSSF ocpoy02(63점 1위), uefa.com 2003-03-10. NSL U21 1997-98: 영어 위키백과·australiansl.blogspot.com, 표시할 항목 없음.
+
+## 추가 조사 2 (한 곳뿐인 도움·빈 곳)
+
+- 두 번째 출처 확인: 2002-09-28 RBC 29 — vi.nl/nieuws/rbc-brengt-feyenoord-nederlaag-toe "Thomas Buffel op aangeven van Brett Emerton". 2007-01-27 루턴 56 — voetbalkrant.com 2007-01-27 "Brett Emerton zette vanop rechts voor en Derbyshire kopte zijn tweede van de middag binnen".
+- 찾았지만 도움자가 없던 글: 2003-08-16 울브스 17 Sky 2273624 "heading home from a corner"(키커 이름 없음), 2001-12-19 트벤테·2002-12-15 AZ UEFA 네덜란드 소식, 2013-01-19 웰링턴 39 wellingtonphoenix.com·fourfourtwo.com(패스한 선수 없음), 2004-09-22 본머스 thestar.com.my.
+- 2007-09-26 버밍엄 90: voetbalkrant.com 기사에 골 장면 없음. 굴절이 누구에게 맞았는지 새 근거 없음 → 계속 뺌.
+- 2011-02-26 빌라 81: astonvillacentral.com "Kalinic's speculative effort taking a wicked deflection off Richard Dunne" — 굴절은 슛. 도움 유지(패스 장면 글은 없음).
+- NSL 1999-00: ozfootball 라운드 페이지에 걸린 올림픽 경기 글을 모두 대조, 에머턴이 골로 이어 준 장면 없음 → 도움 0 유지.
+- 2003-02-05 AGOVV: vi.nl 기사와 RSSSF 득점자에 에머턴 없음, 명단은 못 찾음 → 넣지 않음 유지. RSSSF 네덜란드컵 2000-01·2001-02·2002-03 페예노르트 경기 득점자에 에머턴 없음 → 위키백과 표의 컵 골은 근거 없음.
+- 시드니 올림픽 색: sydneyolympicfc.com/index.php/about/ "The Blue & White", greekcitytimes.com 2025-11-28 "blue-and-white vertical stripes".
