@@ -1,0 +1,49 @@
+date,team,comp,opp,minute,score_before_club_opp,scorer,ds_type,n_confirming_sources,source1,confirming,urls,contrary_or_missing,flags
+2008-02-26,TSG 1899 Hoffenheim,DFB,Borussia Dortmund,38,0-2,Francisco Copado,Penalty: Fouled player,1,datencenter.dfb.de(골·시각),저장 TM hummels,players/*/raw/tm_events.csv,,PK 유도(제외 대상)
+2008-08-16,TSG 1899 Hoffenheim,L1,Energie Cottbus,16,0-0,Vedad Ibišević,,1,datencenter.dfb.de(골·시각),GSA,https://globalsportsarchive.com (경기 id 57033),,"유형 불명, 장면 근거 없음"
+2008-09-21,TSG 1899 Hoffenheim,L1,Borussia Dortmund,47,2-0,Vedad Ibišević,Pass,1,datencenter.dfb.de(골·시각),GSA,https://globalsportsarchive.com (경기 id 56957),,
+2008-10-26,TSG 1899 Hoffenheim,L1,Hamburger SV,13,1-0,Vedad Ibišević,Shot on goal,1,datencenter.dfb.de(골·시각),GSA,https://globalsportsarchive.com (경기 id 57016),,"슈팅 리바운드(Shot on goal, 제외 대상)"
+2008-11-29,TSG 1899 Hoffenheim,L1,Arminia Bielefeld,88,2-0,Francisco Copado,,1,datencenter.dfb.de(골·시각),GSA,https://globalsportsarchive.com (경기 id 57185),,PK 유도(제외 대상)
+2009-01-31,TSG 1899 Hoffenheim,L1,Energie Cottbus,63,1-0,Boubacar Sanogo,,1,datencenter.dfb.de(골·시각),GSA,https://globalsportsarchive.com (경기 id 57101),,"유형 불명, 장면 근거 없음"
+2009-02-13,TSG 1899 Hoffenheim,L1,Bayer 04 Leverkusen,31,0-2,Sejad Salihović,,1,datencenter.dfb.de(골·시각),GSA,https://globalsportsarchive.com (경기 id 57175),,PK 유도(제외 대상)
+2010-09-18,TSG 1899 Hoffenheim,L1,1. FC Kaiserslautern,39,0-0,Luiz Gustavo,,1,datencenter.dfb.de(골·시각),GSA,https://globalsportsarchive.com (경기 id 57544),,"유형 불명, 장면 근거 없음"
+2010-10-17,TSG 1899 Hoffenheim,L1,Borussia Mönchengladbach,82,2-1,Sejad Salihović,,1,datencenter.dfb.de(골·시각),저장 TM mbradley,players/*/raw/tm_events.csv,,PK 유도(제외 대상)
+2010-10-31,TSG 1899 Hoffenheim,L1,Hannover 96,45,0-0,Gylfi Sigurðsson,,1,datencenter.dfb.de(골·시각),GSA(45+1),https://globalsportsarchive.com (경기 id 57584),,"유형 불명, 장면 근거 없음"
+2010-11-06,TSG 1899 Hoffenheim,L1,Hamburger SV,6,0-0,Sejad Salihović,,1,datencenter.dfb.de(골·시각),저장 TM guerrero·zeroberto,players/*/raw/tm_events.csv,,PK 유도(제외 대상)
+2011-08-28,Newcastle United,GB1,Fulham,66,1-0,Leon Best,,1,globalsportsarchive,soccerbase,https://www.soccerbase.com/matches/additional_information.sd?id_game=635652,,
+2011-11-05,Newcastle United,GB1,Everton,29,1-0,Ryan Taylor,Pass,1,저장 TM(baines/nigeldejong),저장 FotMob(cahill),players/*/raw/fotmob_events.csv,,GSA에는 도움 표시 없음
+2011-11-19,Newcastle United,GB1,Manchester City,89,0-3,Dan Gosling,,1,저장 TM(baines/nigeldejong),저장 FotMob(balotelli),players/*/raw/fotmob_events.csv,,GSA에는 도움 표시 없음
+2012-04-01,Newcastle United,GB1,Liverpool,59,1-0,Papiss Cissé,,1,globalsportsarchive,soccerbase,https://www.soccerbase.com/matches/additional_information.sd?id_game=635430,,
+2012-10-21,Newcastle United,GB1,Sunderland AFC,3,0-0,Yohan Cabaye,Shot on goal,0,transfermarkt-datasets,,,,슈팅 리바운드(제외 대상)
+2012-11-28,Newcastle United,GB1,Stoke City,47,0-0,Papiss Cissé,Shot on goal,0,transfermarkt-datasets,,,,슈팅 리바운드(제외 대상)
+2012-12-26,Newcastle United,GB1,Manchester United,4,0-0,James Perch,Shot on goal,0,transfermarkt-datasets,,,,슈팅 리바운드(제외 대상)
+2013-01-27,Chelsea,FAC,Brentford FC,83,1-2,Fernando Torres,,0,transfermarkt-datasets,,,,유형 없음. 첼시 공식 기사: 바가 경합한 공이 토레스에게(쟁점)
+2013-05-19,Chelsea,GB1,Everton FC,7,0-0,Juan Mata,Shot on goal,0,transfermarkt-datasets,,,,"슈팅 리바운드(제외 대상): 하워드가 쳐낸 공, 첼시 공식 기사"
+2013-10-06,Chelsea,GB1,Norwich City,4,0-0,Oscar,Pass,1,transfermarkt-datasets,첼시 공식 기사: 램파드 롱볼을 등지고 받아 오스카에게 내줌,저장 mychelseafc,,첼시 공식 기사: 램파드 롱볼을 받아 등지고 오스카에게 내줌(진짜 패스)
+2013-12-01,Chelsea,GB1,Southampton FC,55,0-1,Gary Cahill,Header,0,transfermarkt-datasets,,,,"슈팅 리바운드(제외 대상): 이바노비치 헤더를 바가 골대로 돌린 뒤 튄 공, 첼시 공식 기사"
+2013-12-04,Chelsea,GB1,Sunderland AFC,84,3-2,Phil Bardsley,Pass,0,transfermarkt-datasets,,,,"자책골 유도(제외 대상): 크로스, 바즐리 자책"
+2014-10-19,Beşiktaş,TR1,Sivasspor,79,2-2,Olcay Sahan,Pass,1,transfermarkt-datasets,aspor: 힐패스(şık topuk pası),https://www.aspor.com.tr/Besiktas/2014/10/19/demba-ba-kartali-ucurdu,,
+2014-10-23,Beşiktaş,EL,FK Partizan Belgrade,54,3-0,Gökhan Töre,,1,transfermarkt-datasets,yenisafak: 뒷공간 패스,https://www.yenisafak.com/spor/belgradda-parti-zamani-695304,UEFA 기사는 검색 요약만,
+2015-02-08,Beşiktaş,TR1,Caykur Rizespor,60,0-0,José Sosa,Pass,1,transfermarkt-datasets,ahaber: 오우잔 패스→바와 소사의 원투 뒤 골,https://www.ahaber.com.tr/Spor/2015/02/08/caykur-rizebesiktas,,벽 패스(GSA 59분)
+2015-02-26,Beşiktaş,EL,Liverpool FC,72,0-0,Tolgay Arslan,Pass,1,transfermarkt-datasets,uefa.com: 퇴레 패스→바 힐패스→아르슬란,https://www.uefa.com/ (news/021e-0e8f813ce723-da6860d6bdb5-1000),,
+2015-03-01,Beşiktaş,TR1,Balikesirspor,53,1-1,Daniel Opare,Pass,0,transfermarkt-datasets,,,aspor·tgrthaber·turkiyegazetesi 직접 열었으나 패스한 사람 없음. sporx·bjk.com.tr는 바의 왼쪽 패스라 하나 검색 요약만(접속 금지·403),한 곳뿐
+2015-03-15,Beşiktaş,TR1,Kayseri Erciyesspor,45,2-0,Olcay Sahan,Pass,2,transfermarkt-datasets,beinsports: 네집→바→올자이; tgrthaber: 퇴레 크로스→바 패스,https://beinsports.com.tr/haber/besiktas-sai-erciyesspor ; https://www.tgrthaber.com/spor/besiktas-liderligi-5-golle-devraldi-58131,,
+2015-03-15,Beşiktaş,TR1,Kayseri Erciyesspor,79,4-1,Ramon Motta,Pass,1,transfermarkt-datasets,"tgrthaber(80분): 바 패스, 모타 중거리 슛이 메흐메트 아퀸 맞고 굴절",https://www.tgrthaber.com/spor/besiktas-liderligi-5-golle-devraldi-58131,,"득점 슛 굴절(패스 자체는 의도한 패스); 굴절: 모타 슛이 수비(메흐메트 아퀸) 맞고 들어감, 패스는 바"
+2015-07-27,Shanghai Shenhua,CSL,Henan Jianye,49,0-0,Tim Cahill,,1,globalsportsarchive,sina 영상 설명: 바이자쥔 크로스를 바가 허벅지로 받아 케이힐 앞에 떨어뜨림(登巴巴停球变助攻),http://video.sina.com.cn/p/sports/j/v/2015-07-27/210265044497.html,,의도한 패스인지 쟁점(받아 떨어진 공)
+2016-05-15,Shanghai Shenhua,CSL,Guangzhou R&F,86,4-1,Obafemi Martins,,0,globalsportsarchive,,,163.com 목록 제목만(기사 403),한 곳뿐(GSA=저장 TM 계열 여부 불명)
+2016-06-19,Shanghai Shenhua,CSL,Hangzhou Greentown,88,3-0,Obafemi Martins,,1,globalsportsarchive,sina: 박스 안에서 밀어준 패스,http://sports.sina.com.cn/china/j/2016-06-19/doc-ifxtfrrf0641828.shtml,,
+2016-06-29,Shanghai Shenhua,CFAC,Shandong Luneng Taishan,80,0-0,Giovanni Moreno,,1,저장 TM 2691300 (Pass),sina: 걷어낸 공을 받아 모레노에게 내줌,http://sports.sina.com.cn/china/cfacup/2016-06-29/doc-ifxtsatn7771647.shtml,,
+2016-07-03,Shanghai Shenhua,CSL,Changchun Yatai,90+4,2-0,Obafemi Martins,,0,globalsportsarchive,,,sina·sohu·ifeng 검색에서 못 찾음,한 곳뿐
+2018-04-27,Göztepe,TR1,Kardemir Karabükspor,76,3-0,Nabil Ghilas,Cross,2,transfermarkt-datasets,yenisafak: 오른쪽에서 안으로 준 패스; aspor(78분),https://www.yenisafak.com/ (h-3267970) ; https://www.aspor.com.tr,,
+2018-08-15,Shanghai Shenhua,CSL,Guizhou Hengfeng,63,2-0,Óscar Romero,,0,globalsportsarchive,,,sina·sohu·ifeng 검색에서 못 찾음,한 곳뿐(GSA)
+2018-10-28,Shanghai Shenhua,CSL,Tianjin Teda,86,2-2,Zhu Jianrong,,0,globalsportsarchive,,,sina·sohu·ifeng 검색에서 못 찾음,한 곳뿐(GSA)
+2020-01-31,İstanbul Başakşehir,TR1,Gençlerbirliği Spor Kulübü,48,1-1,Edin Visca,Pass,2,transfermarkt-datasets,aspor·ahaber: 스루패스(같은 계열사),https://www.aspor.com.tr (2020/01/31),aspor와 ahaber는 같은 그룹이라 한 곳으로 셀 수 있음,
+2020-02-20,İstanbul Başakşehir,EL,Sporting CP,77,0-3,Edin Visca,Penalty: Fouled player,0,transfermarkt-datasets,,,,PK 유도 제외; PK 유도(제외 대상)
+2020-02-24,İstanbul Başakşehir,TR1,Caykur Rizespor,43,0-0,Edin Visca,Penalty: Fouled player,0,transfermarkt-datasets,,,,PK 유도 제외; PK 유도(제외 대상)
+2020-03-02,İstanbul Başakşehir,TR1,Gaziantep FK,51,0-0,Gaël Clichy,Pass,1,transfermarkt-datasets,aspor: 뒤로 내준 패스,https://www.aspor.com.tr/2020/03/02/medipol-basaksehir-3-1-gaziantep-fk-l-mac-sonucu,,
+2020-03-07,İstanbul Başakşehir,TR1,Göztepe,57,1-0,Enzo Crivelli,Pass,2,transfermarkt-datasets,aspor·yenisafak: 역습 패스,https://www.yenisafak.com/spor/goztepe-basaksehir-3528581 ; https://www.aspor.com.tr/basaksehir/2020/03/07/goztepe-0-3-medipol-basaksehir-mac-sonucu,,
+2020-03-07,İstanbul Başakşehir,TR1,Göztepe,90+3,2-0,İrfan Can Kahveci,Pass,1,transfermarkt-datasets,hispanatolia: 귀노크가 던진 공을 바가 중앙선 부근에서 받아 오른쪽으로 이르판에게 내줌,https://hispanatolia.com/?p=697,aspor·yenisafak·takvim은 패스한 사람을 적지 않음,
+2020-03-12,İstanbul Başakşehir,EL,FC Copenhagen,88,0-0,Edin Visca,Penalty: Fouled player,0,transfermarkt-datasets,,,,PK 유도 제외; PK 유도(제외 대상)
+2020-10-24,İstanbul Başakşehir,TR1,Antalyaspor,35,3-1,Enzo Crivelli,Pass,1,transfermarkt-datasets,beinsports: 뒷공간 패스,https://beinsports.com.tr/haber/medipol-basaksehir-fraport-tav-antalyaspor,,
+2020-12-02,İstanbul Başakşehir,CL,RB Leipzig,72,1-3,İrfan Can Kahveci,Pass,1,transfermarkt-datasets,beinsports: 박스 밖 오른쪽에서 받은 패스,https://beinsports.com.tr/haber/basaksehirin-konugu-leipzig-2,,
+2020-12-17,İstanbul Başakşehir,TRC,Turgutluspor,5,0-0,Danijel Aleksić,,2,aspor,aspor(kısa pas)·karar(bıraktı),https://www.karar.com/basaksehir-7-golle-turkiye-kupasinda-tur-atladi-1597727 ; https://www.aspor.com.tr/turkiye-kupasi/2020/12/17/basaksehir-turgutluspor-7-0-mac-sonucu-ozet-ziraat-turkiye-kupasi,GSA는 도움 표시 없음,"기사 2곳만, 도움 제안; GSA에는 도움 표시 없음, 기사 2곳이 장면 확인(제안)"

@@ -1,0 +1,177 @@
+{
+ "preset": "dembaba",
+ "name": "뎀바 바",
+ "prefix": "DBB",
+ "clubs": [
+  {
+   "key": "roudbb",
+   "name": "루앙",
+   "short": "루앙",
+   "years": "2005~2006",
+   "until": "2006-07-01"
+  },
+  {
+   "key": "moudbb",
+   "name": "무스크롱",
+   "short": "무스크롱",
+   "years": "2006~2007",
+   "until": "2007-08-30"
+  },
+  {
+   "key": "hofdbb",
+   "name": "TSG 호펜하임",
+   "short": "호펜하임",
+   "years": "2007~2011",
+   "until": "2011-01-14"
+  },
+  {
+   "key": "whudbb",
+   "name": "웨스트햄 유나이티드",
+   "short": "웨스트햄",
+   "years": "2011",
+   "until": "2011-06-17"
+  },
+  {
+   "key": "newdbb",
+   "name": "뉴캐슬 유나이티드",
+   "short": "뉴캐슬",
+   "years": "2011~2013",
+   "until": "2013-01-04"
+  },
+  {
+   "key": "chedbb",
+   "name": "첼시",
+   "short": "첼시",
+   "years": "2013~2014",
+   "until": "2014-07-01"
+  },
+  {
+   "key": "besdbb",
+   "name": "베식타스",
+   "short": "베식타스",
+   "years": "2014~2015, 2017",
+   "until": "2015-07-01"
+  },
+  {
+   "key": "shsdbb",
+   "name": "상하이 선화",
+   "short": "상하이 선화",
+   "years": "2015~2016, 2018",
+   "until": "2017-01-26"
+  },
+  {
+   "key": "besdbb",
+   "name": "베식타스",
+   "short": "베식타스",
+   "years": "2014~2015, 2017",
+   "until": "2017-07-01"
+  },
+  {
+   "key": "gozdbb",
+   "name": "괴즈테페",
+   "short": "괴즈테페",
+   "years": "2018",
+   "until": "2018-06-15"
+  },
+  {
+   "key": "shsdbb",
+   "name": "상하이 선화",
+   "short": "상하이 선화",
+   "years": "2015~2016, 2018",
+   "until": "2019-01-01"
+  },
+  {
+   "key": "ibbdbb",
+   "name": "이스탄불 바샥셰히르",
+   "short": "바샥셰히르",
+   "years": "2019~2021",
+   "until": "2021-07-01"
+  },
+  {
+   "key": "lugdbb",
+   "name": "루가노",
+   "short": "루가노",
+   "years": "2021",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "shsdbb"
+  ],
+  "jul10": [
+   "moudbb",
+   "besdbb",
+   "lugdbb"
+  ],
+  "jul1": []
+ },
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "SN",
+ "retired": true,
+ "colors": {
+  "roudbb": [
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "moudbb": [
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "hofdbb": [
+   "#1C63B7",
+   "#FFFFFF"
+  ],
+  "whudbb": [
+   "#7A263A",
+   "#1BB1E7"
+  ],
+  "newdbb": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "chedbb": [
+   "#034694",
+   "#FFFFFF",
+   "#DBA111"
+  ],
+  "besdbb": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "shsdbb": [
+   "#0000FF",
+   "#FFFFFF"
+  ],
+  "gozdbb": [
+   "#FFD100",
+   "#E30613"
+  ],
+  "ibbdbb": [
+   "#F26522",
+   "#002D62"
+  ],
+  "lugdbb": [
+   "#000000",
+   "#FFFFFF"
+  ]
+ },
+ "hon": {
+  "t": {
+   "LG": [
+    "19/20 바샥셰히르",
+    "16/17 베식타스"
+   ]
+  },
+  "o": [],
+  "a": {
+   "XI": [
+    "2016 중국 슈퍼리그 · 사무국"
+   ],
+   "TOP": [
+    "2015 중국 FA컵 6골"
+   ]
+  }
+ }
+}
