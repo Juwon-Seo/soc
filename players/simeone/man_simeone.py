@@ -1,5 +1,5 @@
 # 디에고 시메오네 — 손으로 정한 값. build_simeone.py가 exec로 읽음. 근거는 judgments.md
-UNCONF = {"2005-03-19", "2005-04-16", "2005-11-15"}     # 출전 근거 없음 → 뺌
+UNCONF = set()     # 라싱 2005-03-19·04-16·11-15는 파히나12 명단·교체표로 선발 90분 확인
 def comp_of(g):
     c, r = g["comp"], g["round"]
     if c in ("IT1", "IT2", "ES1", "AR1"): return "lg"
@@ -29,8 +29,8 @@ OPP_NAME = {"AFC Ajax": "Ajax Amsterdam", "Albacete": "Albacete Balompié", "Alm
  "Reggina": "Reggina Calcio|Reggina 1914", "River Plate": "CA River Plate", "Roma": "AS Roma", "Rosario Central": "CA Rosario Central", "Salernitana": "US Salernitana 1919|US Salernitana", "Sampdoria": "UC Sampdoria", "San Lorenzo": "CA San Lorenzo de Almagro", "Schalke 04": "FC Schalke 04", "Sevilla": "Sevilla FC", "Sevilla CF": "Sevilla FC", "Skonto": "Skonto Riga", "Sparta Prague": "AC Sparta Praha",
  "Sporting Gijón": "Sporting Gijón", "Sporting de Gijón": "Sporting Gijón", "Real Sporting de Gijón": "Sporting Gijón", "Strasbourg": "RC Strasbourg Alsace", "Sturm Graz": "SK Sturm Graz", "Taranto": "Taranto SS", "Tenerife": "CD Tenerife", "Tiro Federal": "CA Tiro Federal Argentino (Rosario)|CA Tiro Federal Argentino", "Torino": "Torino Calcio", "Udinese": "Udinese Calcio", "Valencia": "Valencia CF", "Venezia": "AC Venezia 1907",
  "Verona": "Hellas Verona", "Vicenza": "LR Vicenza|Vicenza Calcio", "Vélez Sarsfield": "CA Vélez Sarsfield", "Wisła Kraków": "Wisla Kraków", "Real Oviedo CF": "Real Oviedo", "Real Betis": "Real Betis Balompié", "Cremonese": "US Cremonese", "Cosenza": "Cosenza Calcio|AS Cosenza Calcio", "Mallorca": "RCD Mallorca", "Zaragoza": "Real Zaragoza"}
-MIN_EST = {"2005-02-11", "2005-05-21", "2005-09-06", "2005-12-04"}
-MIN_FIX = {"1997-09-03": 90, "1998-01-08": 90, "1998-09-09": 90, "1998-10-28": 90, "1998-11-11": 79, "1999-02-17": 90, "1999-03-09": 90, "2005-02-11": 90, "2005-09-06": 90}
+MIN_EST = {"2005-02-11", "2005-12-04"}
+MIN_FIX = {"1997-09-03": 90, "1998-01-08": 90, "1998-09-09": 90, "1998-10-28": 90, "1998-11-11": 79, "1999-02-17": 90, "1999-03-09": 90, "2005-02-11": 90, "2005-03-19": 90, "2005-04-16": 90, "2005-09-06": 59, "2005-11-15": 90}
 # 골 시각: 카세르타나 45분(추정), 팔레르모 29분(57분 교체, 0~57분의 가운데, 추정)
 MINUTE_FIX = {("1998-09-30", "90"): "90+4", ("1998-11-29", "90"): "90+5"}
 SCORE_FIX = {}
