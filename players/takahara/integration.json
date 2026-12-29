@@ -1,0 +1,20 @@
+{
+ "preset": "takahara", "name": "다카하라 나오히로", "prefix": "NTH",
+ "clubs": [
+  {"key": "jubnth", "name": "주빌로 이와타", "short": "이와타", "years": "1998~2001, 2002", "until": "2001-08-01"},
+  {"key": "bocnth", "name": "보카 주니어스 (임대)", "short": "보카", "years": "2001", "until": "2002-02-01"},
+  {"key": "jubnth", "name": "주빌로 이와타", "short": "이와타", "years": "1998~2001, 2002", "until": "2003-01-10"},
+  {"key": "hsvnth", "name": "함부르크 SV", "short": "함부르크", "years": "2003~2006", "until": "2006-07-01"},
+  {"key": "sgenth", "name": "아인트라흐트 프랑크푸르트", "short": "프랑크푸르트", "years": "2006~2008", "until": "2008-01-15"},
+  {"key": "uranth", "name": "우라와 레즈", "short": "우라와", "years": "2008~2010", "until": "2010-07-20"},
+  {"key": "suwnth", "name": "수원 삼성 블루윙즈", "short": "수원", "years": "2010", "until": "2011-01-15"},
+  {"key": "shinth", "name": "시미즈 에스펄스", "short": "시미즈", "years": "2011~2012", "until": "2013-01-15"},
+  {"key": "vernth", "name": "도쿄 베르디", "short": "도쿄 베르디", "years": "2013", "until": "2014-01-15"},
+  {"key": "sagnth", "name": "SC 사가미하라", "short": "사가미하라", "years": "2014~2015", "until": null}],
+ "season": {"calendar": ["jubnth", "uranth", "suwnth", "shinth", "vernth", "sagnth"], "jul10": [], "jul1": ["hsvnth"]},
+ "pos": "CF", "pos_sub": [], "flag": "JP", "retired": true,
+ "colors": {"jubnth": ["#6CACE4", "#FFFFFF"], "bocnth": ["#103F79", "#F3B229"], "hsvnth": ["#FFFFFF", "#E2001A", "#0A3F86"], "sgenth": ["#000000", "#E1000F", "#FFFFFF"], "uranth": ["#E6002D", "#000000", "#FFFFFF"],
+            "suwnth": ["#1C4DA1", "#E4032E", "#FFFFFF"], "shinth": ["#FF8800", "#FFFFFF"], "vernth": ["#00843D", "#FFFFFF"], "sagnth": ["#008C45", "#000000", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["2002 이와타", "1999 이와타"], "DC": ["2010 수원"], "LC": ["2003 함부르크", "1998 이와타"], "SC": ["2000 이와타"]}, "o": [],
+         "a": {"POY": ["2002 J리그 · 사무국"], "XI": ["2002 J리그 · 사무국"], "TOP": ["2002 J1리그 26골"]}}
+}
