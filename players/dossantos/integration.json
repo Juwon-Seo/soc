@@ -1,0 +1,159 @@
+{
+ "preset": "dossantos",
+ "name": "지오바니 도스산토스",
+ "prefix": "GDS",
+ "clubs": [
+  {
+   "key": "fcbgds",
+   "name": "바르셀로나",
+   "short": "바르셀로나",
+   "years": "2007~2008",
+   "until": "2008-07-01"
+  },
+  {
+   "key": "totgds",
+   "name": "토트넘 홋스퍼",
+   "short": "토트넘",
+   "years": "2008~2012",
+   "until": "2009-03-13"
+  },
+  {
+   "key": "ipsgds",
+   "name": "입스위치 타운 (임대)",
+   "short": "입스위치",
+   "years": "2009",
+   "until": "2009-07-01"
+  },
+  {
+   "key": "totgds",
+   "name": "토트넘 홋스퍼",
+   "short": "토트넘",
+   "years": "2008~2012",
+   "until": "2010-01-30"
+  },
+  {
+   "key": "galgds",
+   "name": "갈라타사라이 (임대)",
+   "short": "갈라타사라이",
+   "years": "2010",
+   "until": "2010-07-01"
+  },
+  {
+   "key": "totgds",
+   "name": "토트넘 홋스퍼",
+   "short": "토트넘",
+   "years": "2008~2012",
+   "until": "2011-01-31"
+  },
+  {
+   "key": "racgds",
+   "name": "라싱 산탄데르 (임대)",
+   "short": "라싱",
+   "years": "2011",
+   "until": "2011-07-01"
+  },
+  {
+   "key": "totgds",
+   "name": "토트넘 홋스퍼",
+   "short": "토트넘",
+   "years": "2008~2012",
+   "until": "2012-08-31"
+  },
+  {
+   "key": "mllgds",
+   "name": "마요르카",
+   "short": "마요르카",
+   "years": "2012~2013",
+   "until": "2013-07-10"
+  },
+  {
+   "key": "vilgds",
+   "name": "비야레알",
+   "short": "비야레알",
+   "years": "2013~2015",
+   "until": "2015-07-16"
+  },
+  {
+   "key": "lagds",
+   "name": "LA 갤럭시",
+   "short": "갤럭시",
+   "years": "2015~2018",
+   "until": "2019-06-01"
+  },
+  {
+   "key": "amegds",
+   "name": "클루브 아메리카",
+   "short": "아메리카",
+   "years": "2019~2021",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "lagds"
+  ],
+  "jul10": [],
+  "jul1": [
+   "amegds"
+  ]
+ },
+ "pos": "SS",
+ "pos_sub": [
+  "LW",
+  "RW"
+ ],
+ "flag": "MX",
+ "retired": true,
+ "colors": {
+  "fcbgds": [
+   "#A50044",
+   "#004D98",
+   "#EDBB00"
+  ],
+  "totgds": [
+   "#FFFFFF",
+   "#132257"
+  ],
+  "ipsgds": [
+   "#0333A0",
+   "#FFFFFF"
+  ],
+  "galgds": [
+   "#A32638",
+   "#FFB300"
+  ],
+  "racgds": [
+   "#008B45",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "mllgds": [
+   "#FF0000",
+   "#000000"
+  ],
+  "vilgds": [
+   "#FFE114",
+   "#005187"
+  ],
+  "lagds": [
+   "#FFFFFF",
+   "#15284B",
+   "#FFCE00"
+  ],
+  "amegds": [
+   "#FFE600",
+   "#002D72"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {},
+  "o": [],
+  "a": {
+   "XI": [
+    "2016 MLS · 사무국"
+   ]
+  }
+ }
+}
