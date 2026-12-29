@@ -1,0 +1,28 @@
+date,team,comp,opp,minute,score_before_club_opp,scorer,ds_type,n_confirming_sources,source1,confirming,urls,contrary_or_missing,flags
+1996-06-06,Universidad de Chile,LIB,River Plate,24,0-1,Esteban Valencia,assist,1,저장소 저장본(다른 선수 raw: crespo),,players/crespo/raw,"Pass, Right-footed shot",
+1997-10-25,River Plate,AR1,Boca Juniors,40,0-0,Sergio Berti,assist,1,저장소 저장본(다른 선수 raw: aimar),,players/aimar/raw,"Header, Left-footed shot",
+1998-02-20,River Plate,AR1,Rosario Central,42,0-0,Pablo Aimar,assist,1,저장소 src/data/aim.js,,,패스(아이마르 자료의 장면 묘사),한 곳
+1998-03-01,River Plate,AR1,Deportivo Español,13,1-0,Juan Pablo Ángel,assist,1,저장소 저장본(다른 선수 raw: aimar),,players/aimar/raw,"Pass, Right-footed shot",
+1998-09-17,Lazio,CWC,Lausanne,37,0-0,Pavel Nedved,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki(크로스),"players/nedved/raw https://www.laziowiki.org/wiki/Gioved%C3%AC_17_settembre_1998_-_Roma,_stadio_Olimpico_-_Lazio-FC_Lausanne_1-1","Cross, Header",
+1998-09-23,Lazio,CIT,Cosenza,86,1-0,Dejan Stanković,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki,"players/nedved/raw https://www.laziowiki.org/wiki/Mercoled%C3%AC_23_settembre_1998_-_Cosenza,_stadio_Comunale_-_Cosenza-Lazio_0-2",Pass,
+1998-10-04,Lazio,IT1,Cagliari,69,1-0,Dejan Stanković,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki,"players/nedved/raw https://www.laziowiki.org/wiki/Domenica_4_ottobre_1998_-_Roma,_stadio_Olimpico_-_Lazio-Cagliari_2-0","Pass, Right-footed shot",
+1999-01-10,Lazio,IT1,Fiorentina,66,0-0,Christian Vieri,assist,2,저장소 저장본(다른 선수 raw: vieri),laziowiki(뒤꿈치),"players/vieri/raw https://www.laziowiki.org/wiki/Domenica_10_gennaio_1999_-_Roma,_stadio_Olimpico_-_Lazio-Fiorentina_2-0","Pass, Left-footed shot",
+1999-01-24,Lazio,IT1,Piacenza,81,3-1,Roberto Mancini,assist,2,저장소 저장본(다른 선수 raw: vieri),"laziowiki(프리킥 헤더, 비에리가 놓친 뒤 만치니)","players/vieri/raw https://www.laziowiki.org/wiki/Domenica_24_gennaio_1999_-_Roma,_stadio_Olimpico_-_Lazio-Piacenza_4-1","살라스가 프리킥을 머리로 연결, 비에리가 놓친 공을 만치니가 넣음 [Header, Left-footed shot]",
+1999-01-31,Lazio,IT1,Bari,38,1-0,Christian Vieri,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki,"players/nedved/raw https://www.laziowiki.org/wiki/Domenica_31_gennaio_1999_-_Bari,_stadio_San_Nicola_-_Bari-Lazio_1-3","Pass, Left-footed shot",
+1999-03-04,Lazio,CWC,Panionios,63,3-0,Pavel Nedved,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki,"players/nedved/raw https://www.laziowiki.org/wiki/Gioved%C3%AC_4_marzo_1999_-_N%C3%A9a_Sm%C3%BDrni_(Athinai),_Nea_Smirnis_-_Panionios_NFC-Lazio_0-4","Pass, Right-footed shot",
+1999-09-19,Lazio,IT1,Torino,45,1-0,Simone Inzaghi,assist_candidate,1,저장소 저장본(다른 선수 raw: veron),,"players/veron/raw https://www.laziowiki.org/wiki/Domenica_19_settembre_1999_-_Roma,_stadio_Olimpico_-_Lazio-Torino_3-0","laziowiki: 살라스 본인 슛의 리바운드를 S.인자기가 넣음(다른 글은 베론 롱패스) / 저장본은 패스 [Pass, Left-footed shot]","제외 유형 가능(슛 리바운드), 출처 엇갈림"
+1999-11-24,Lazio,CL,Marseille,77,1-0,Sérgio Conceição,assist,2,저장소 저장본(다른 선수 raw: veron),laziowiki,"players/veron/raw https://www.laziowiki.org/wiki/Mercoled%C3%AC_24_novembre_1999_-_Marseille,_Stade_V%C3%A9lodrome_-_Olympique_de_Marseille-Lazio_0-2",Pass,
+1999-12-15,Lazio,CIT,Ravenna,51,1-0,Simone Inzaghi,assist_candidate,1,laziowiki.org 12/15 경기 페이지,,,살라스 스루패스,한 곳
+2000-11-04,Lazio,IT1,Bologna,10,0-0,Pavel Nedved,assist,1,저장소 저장본(다른 선수 raw: veron),,players/veron/raw,"laziowiki 묘사는 간접적 [Pass, Right-footed shot]",한 곳 뚜렷·한 곳 간접
+2000-12-02,Lazio,IT1,Reggina,57,1-0,Hernán Crespo,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki(힐),"players/nedved/raw https://www.laziowiki.org/wiki/Sabato_2_dicembre_2000_-_Roma,_stadio_Olimpico_-_Lazio-Reggina_2-0","Pass, Right-footed shot",
+2001-01-20,Lazio,IT1,Inter,5,0-0,Hernán Crespo,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki(헤더),"players/nedved/raw https://www.laziowiki.org/wiki/Sabato_20_gennaio_2001_-_Roma,_stadio_Olimpico_-_Lazio-Inter_2-0","Header, Right-footed shot",
+2001-01-28,Lazio,IT1,Fiorentina,34,0-0,Pavel Nedved,assist,2,저장소 저장본(다른 선수 raw: nedved),laziowiki,"players/nedved/raw https://www.laziowiki.org/wiki/Domenica_28_gennaio_2001_-_Firenze,_stadio_Artemio_Franchi_-_Fiorentina-Lazio_1-4","Pass, Right-footed shot",
+2001-08-26,Juventus,IT1,Venezia,81,3-0,Alessandro Del Piero,assist,1,저장소 저장본(다른 선수 raw: nedved),,players/nedved/raw,"Cross, Header",
+2001-09-18,Juventus,CL,Celtic,43,0-0,David Trezeguet,assist,1,저장소 저장본(다른 선수 raw: lthuram),,players/lthuram/raw,"Pass, Left-footed shot",
+2002-08-25,Juventus,SUC,Parma,39,0-0,Alessandro Del Piero,assist,2,저장소 저장본(다른 선수 raw: nedved),juventus.com,players/nedved/raw,"Pass, Left-footed shot",
+2004-03-27,River Plate,AR1,Arsenal de Sarandí,12,1-0,Marcelo Gallardo,assist,1,저장소 저장본(다른 선수 raw: mascherano),,players/mascherano/raw,"Pass, Right-footed shot",
+2005-05-26,River Plate,LIB,LDU Quito,60,3-1,Lucho González,assist,1,저장소 저장본(mascherano),,,크로스,한 곳
+2005-12-14,Universidad de Chile,CHI1,Cobresal,77,2-1,Waldo Ponce,excluded_assist,1,cooperativa.cl,,,살라스가 얻은 프리킥을 폰세가 직접 넣음(파울 유도),파울 유도
+2006-04-09,Universidad de Chile,CHI1,Colo-Colo,45,0-2,Hugo Droguett,assist_candidate,1,cooperativa.cl Marcador Virtual,,https://www.cooperativa.cl/noticias/deportes/marcador-virtual-universidad-de-chile-vs-colo-colo/2006-04-09/105318.html,"""Salas le pone un gran pase a Droguett"" 침투한 드로게트가 골키퍼 나오는데 밀어 넣음",한 곳(장면 뚜렷)
+2006-05-14,Universidad de Chile,CHI1,Universidad Católica,74,1-0,Luis Pedro Figueroa,assist_candidate,1,cooperativa.cl 2006-05-14/173542,,,"""tras nueva asistencia del Matador""",한 곳
+2006-09-09,Universidad de Chile,CHI1,Cobresal,5,0-0,Rodrigo Astudillo,assist_candidate,1,cooperativa.cl,,,"""gran habilitación de Marcelo Salas""",한 곳
