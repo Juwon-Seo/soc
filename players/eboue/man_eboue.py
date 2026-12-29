@@ -22,13 +22,15 @@ OPP_NAME = {"KVV Bocholt": "Bocholt VV", "KFC Verbroedering Hamme": "KFC VW Hamm
  "MKE ANKARAGÜCÜ": "MKE Ankaragücü", "Mersin Talimyurdu SK": "Mersin Idmanyurdu", "Akhisarspor": "Akhisar Belediyespor", "Steaua Bucharest": "FCSB"}
 NAME_D = {"2011-09-11": "Büyüksehir Belediyespor", "2012-01-03": "Büyüksehir Belediyespor", "2012-11-02": "Istanbul Büyüksehir Belediyespor", "2013-03-30": "Istanbul Büyüksehir Belediyespor"}
 # 데뷔전(베베런 선수 기록 누리집: 리그 첫 경기 2002.10.19 헹크 원정). 선발·교체 여부는 모름
-ADD_GAMES = [("2002-10-19", "BE1", "9라운드", "A", "KSK Beveren", "KRC Genk", 1, 4, 90)]
+ADD_GAMES = [("2002-10-19", "BE1", "9라운드", "A", "KSK Beveren", "KRC Genk", 1, 4, 90),
+    # voetbalkrant.com 경기 글: 59분께 샤를레가 에부에를 밀어 퇴장(출전 확인, 교체 여부 모름)
+    ("2004-09-12", "BE1", "5라운드", "A", "KSK Beveren", "Excelsior Mouscron", 0, 1, 90)]
 ADD_GOALS = []
 # 2005-12-21 리그컵 8강 돈캐스터전(아스널 구단 경기 글 · 아이리시이그재미너) / 2012-04-28 트라브존전(갈라타사라이 구단 글 · 블룸버그HT)
 ADD_ASSISTS = [("2005-12-21", "Doncaster Rovers", "120", 1, 2, "Gilberto Silva"), ("2012-04-28", "Trabzonspor", "41", 2, 0, "Necati Ateş")]
 # 분을 모르는 경기: 90분 추정. 2004-10-03은 60분 페널티킥 조금 뒤 퇴장이라 65분, 2004-05-15는 85분께 교체
 MIN_FIX = {"2004-10-03": 65}
-MIN_EST = {"2002-10-19", "2002-11-16", "2003-02-09", "2003-04-05", "2003-04-12", "2003-12-07", "2004-05-15", "2004-08-15", "2004-08-29", "2004-10-03", "2004-10-24", "2004-10-30"}
+MIN_EST = {"2002-10-19", "2002-11-16", "2003-02-09", "2003-04-05", "2003-04-12", "2003-12-07", "2004-05-15", "2004-08-15", "2004-08-29", "2004-09-12", "2004-10-03", "2004-10-24", "2004-10-30"}
 MINUTE_FIX = {}
 FIN_FIX = {"2005-12-21": [2, 2, 1]}   # 승부차기 승
 A_NO = {("2007-12-01", 23): "에부에의 크로스를 로시츠키가 건드린 뒤 플라미니가 넣음(아스널 구단 글), StatMuse도 로시츠키 도움"}
