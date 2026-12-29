@@ -152,7 +152,7 @@ for r in E:
                 if q[14:] != r[14:] or q[7] != r[7]: problems.append(("합산·단판 다름", p, q, r))
 NG, NGo, NA = len(M), sum(r[0] == "g" for r in E), sum(r[0] == "a" for r in E)
 MIN_TOT, NEST = sum(m[3] for m in M), sum(len(m) > 4 for m in M)
-PER = [("ucmsl", "우니베르시다드 데 칠레", "1994~1996, 2005~2008"), ("rivmsl", "리버 플레이트", "1996~1998, 2003~2005"), ("lazmsl", "라치오", "1998~2001"), ("juvmsl", "유벤투스", "2001~2003")]
+PER = [("ucmsl", "우니베르시다드 데 칠레", "1993~1996, 2005~2008"), ("rivmsl", "리버 플레이트", "1996~1998, 2003~2005"), ("lazmsl", "라치오", "1998~2001"), ("juvmsl", "유벤투스", "2001~2003")]
 ST = [(n, y, sum(club_of(m[0])[0] == k for m in M), sum(r[0] == "g" and club_of(r[9])[0] == k for r in E), sum(r[0] == "a" and club_of(r[9])[0] == k for r in E)) for k, n, y in PER]
 for g in GAMES:
     if sum(r[0] == "g" and r[9] == g["date"] for r in E) != int(g["goals"]): problems.append(("골 수", g["date"], g["goals"]))

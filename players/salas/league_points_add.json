@@ -957,7 +957,7 @@
    "league": "CHI|1"
   },
   "우루과이 1부 1996 연간": {
-   "src": "https://en.wikipedia.org/wiki/1996_Campeonato_Uruguayo_Primera_División",
+   "src": "https://www.rsssf.org/tablesa/allfirst96.html",
    "tables": [
     {
      "name": "1996 — Overall",
@@ -968,7 +968,7 @@
        14,
        4,
        4,
-       48,
+       50,
        23
       ],
       [
@@ -995,7 +995,7 @@
        10,
        6,
        6,
-       29,
+       31,
        26
       ],
       [
@@ -1004,7 +1004,7 @@
        9,
        9,
        4,
-       21,
+       23,
        17
       ],
       [
@@ -1013,7 +1013,7 @@
        7,
        11,
        4,
-       18,
+       20,
        15
       ],
       [
@@ -1022,7 +1022,7 @@
        6,
        6,
        10,
-       15,
+       17,
        31
       ],
       [
@@ -1031,7 +1031,7 @@
        5,
        9,
        8,
-       25,
+       27,
        26
       ],
       [
@@ -1040,7 +1040,7 @@
        4,
        10,
        8,
-       17,
+       19,
        27
       ],
       [
@@ -1058,7 +1058,7 @@
        4,
        8,
        10,
-       16,
+       18,
        24
       ],
       [
@@ -1068,7 +1068,7 @@
        5,
        16,
        5,
-       26
+       42
       ]
      ]
     }
@@ -1079,12 +1079,12 @@
      1
     ]
    },
-   "note": "",
-   "check": "wiki_only",
+   "note": "아페르투라·클라우수라 표 합산(수드 아메리카 기권 경기는 0-2 몰수 득점 포함)",
+   "check": "rsssf",
    "league": "URU|1"
   },
   "에콰도르 1부 1996": {
-   "src": "https://en.wikipedia.org/wiki/1996_Campeonato_Ecuatoriano_de_Fútbol_Serie_A",
+   "src": "https://www.rsssf.org/tablesa/allfirst96.html",
    "tables": [
     {
      "name": "1996 — First stage",
@@ -1207,11 +1207,11 @@
     ]
    },
    "note": "",
-   "check": "wiki_only",
+   "check": "rsssf",
    "league": "ECU|1"
   },
   "콜롬비아 1부 1996-97": {
-   "src": "https://en.wikipedia.org/wiki/1996–97_Categoría_Primera_A_season",
+   "src": "https://www.rsssf.org/tablesc/col97.html",
    "tables": [
     {
      "name": "1996–97 — Aggregate table",
@@ -1370,7 +1370,7 @@
     ]
    },
    "note": "",
-   "check": "wiki_only",
+   "check": "rsssf",
    "league": "COL|1"
   },
   "아르헨티나 1부 아페르투라 1997": {
@@ -1810,6 +1810,12 @@
    "CD Cobreloa": [
     0,
     9
+   ]
+  },
+  "칠레 1부 1993": {
+   "CD Cobreloa": [
+    0,
+    1
    ]
   }
  }
