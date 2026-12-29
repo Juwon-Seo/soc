@@ -38,7 +38,7 @@ ADD_GAMES = [
     ("2011-10-08", "EC", "2회전", "H", _Z, "FC Gifu Second", 2, 0, 18), ("2011-12-17", "EC", "4회전", "H", _Z, "JEF United Chiba", 2, 0, 90), ("2011-12-24", "EC", "8강", "A", _Z, "Cerezo Osaka", 2, 2, 120)]
 # 날짜, 상대, 분, 골 전 우리, 상대, PK
 ADD_GOALS = [("2010-09-04", "Gangwon FC", "74", 1, 0, "0"), ("2010-09-26", "Gwangju Sangmu Phoenix", "42", 0, 0, "1")]
-ADD_ASSISTS = [("2000-03-04", "Nagoya Grampus", "73", 0, 1, "Takashi Fukunishi"), ("2008-04-29", "Consadole Sapporo", "86", 3, 2, "Edmilson"), ("2009-07-11", "Sanfrecce Hiroshima", "68", 0, 1, "Edmilson"),
+ADD_ASSISTS = [("2000-03-04", "Nagoya Grampus", "73", 0, 1, "Takashi Fukunishi"), ("2008-04-29", "Consadole Sapporo", "86", 3, 2, "Edmilson"),
                ("2013-06-01", "Ehime FC", "60", 1, 0, "Satoshi Tokiwa"), ("2014-07-27", "Fujieda MYFC", "16", 0, 0, "Yuki Matsumoto"), ("2015-09-27", "Kataller Toyama", "23", 1, 0, "Taira Inoue")]
 PK_FIX = {("2014-04-06", "86")}   # 원자료에 PK로 적히지 않은 PK 골
 # 출전은 확인되지만 분을 모르는 경기
