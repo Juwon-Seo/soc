@@ -25850,6 +25850,10 @@
 "Peterborough United": [
 0,
 8
+],
+"Milton Keynes Dons": [
+0,
+22
 ]
 },
 "note": "",
@@ -47789,6 +47793,10 @@
 "Sheffield United": [
 0,
 1
+],
+"Queens Park Rangers": [
+0,
+18
 ]
 },
 "note": "감점 전 순위(승점 감점을 되돌린 승점 순, 동률은 골득실·다득점)로 행 순서를 다시 정렬. | 합침: 챔피언십(2부) 2018-19",
@@ -68099,6 +68107,10 @@
 "VfL Osnabrück": [
 0,
 17
+],
+"SpVgg Unterhaching": [
+0,
+12
 ]
 },
 "note": "",
@@ -77781,6 +77793,10 @@
 "Rot-Weiss Essen": [
 0,
 11
+],
+"1.FC Union Berlin": [
+0,
+3
 ]
 },
 "note": "",
@@ -214721,6 +214737,14 @@
 "Akcaabat Sebatspor": [
 1,
 17
+],
+"Gaziantepspor": [
+1,
+8
+],
+"Denizlispor": [
+1,
+5
 ]
 },
 "note": "합침: 튀르키예 1부 2004-05",
@@ -239662,6 +239686,10 @@
 "Erzurumspor FK": [
 0,
 0
+],
+"Ankara Keçiörengücü": [
+0,
+6
 ]
 },
 "note": "",
@@ -323328,6 +323356,14 @@
 "Cruzeiro Esporte Clube": [
 0,
 19
+],
+"Sport Club Internacional": [
+0,
+2
+],
+"Grêmio Foot-Ball Porto Alegrense": [
+0,
+13
 ]
 },
 "note": "순위 차이(동률 순서·출처 차이 가능): Atlético Paranaense: 라벨 13위, 표 18위; Coritiba Foot Ball Club: 라벨 16위, 표 15위 / 표0 팀별 경기 수가 다름 / 최종 순위표(Final standings/Classificação geral): 경기 수·승무패·득실은 결승 토너먼트·후속 단계 경기까지 포함한 대회 전체 합계, 순서는 단계 진출을 우선한 공식 최종 순위",
@@ -324226,6 +324262,10 @@
 "Guarani Futebol Clube (SP)": [
 0,
 18
+],
+"São Paulo Futebol Clube": [
+0,
+6
 ]
 },
 "note": "표0: 위키 표 내부 점검 실패(sumGF1104!=sumGA1106) → pt:Campeonato Brasileiro de Futebol de 2001 값으로 고치면 내부 점검 통과: Palmeiras: 위키 12-2-13 39:48 → pt:Campeonato 12-2-13 40:47 / 표0 팀별 경기 수가 다름 / 최종 순위표(Final standings/Classificação geral): 경기 수·승무패·득실은 결승 토너먼트·후속 단계 경기까지 포함한 대회 전체 합계, 순서는 단계 진출을 우선한 공식 최종 순위",
@@ -434020,6 +434060,115 @@
 "note": "National Soccer League 정규 라운드 최종 순위. 승점 감점 없음. 승·무·패·득실 합계가 맞음",
 "check": "ok",
 "league": "AUS|1"
+},
+"페로 제도 1부 2008": {
+"src": "https://www.rsssf.org/tablesf/far08.html",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"EB/Streymur",
+27,
+17,
+4,
+6,
+54,
+33
+],
+[
+"HB",
+27,
+14,
+7,
+6,
+57,
+22
+],
+[
+"B36",
+27,
+14,
+6,
+7,
+34,
+25
+],
+[
+"NSÍ Runavík",
+27,
+14,
+5,
+8,
+41,
+33
+],
+[
+"Víkingur",
+27,
+12,
+6,
+9,
+43,
+33
+],
+[
+"B68 Toftir",
+27,
+11,
+3,
+13,
+24,
+38
+],
+[
+"ÍF",
+27,
+9,
+4,
+14,
+32,
+46
+],
+[
+"KÍ",
+27,
+7,
+7,
+13,
+31,
+39
+],
+[
+"B71 Sandur",
+27,
+6,
+5,
+16,
+26,
+47
+],
+[
+"Skála IF",
+27,
+4,
+7,
+16,
+22,
+48
+]
+]
+}
+],
+"map": {
+"EB/Streymur": [
+0,
+0
+]
+},
+"note": "Formuladeildin 최종 순위. 승점 감점 없음. 승·무·패·득실 합계가 맞음",
+"check": "ok",
+"league": "Faroe Islands|1"
 }
 }
 }
