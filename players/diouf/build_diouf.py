@@ -20,7 +20,7 @@ for g in GAMES: g["date"] = DATE_FIX.get(g["date"], g["date"])
 RANKS = {r["date"]: r for r in rd("opp_ranks.csv")}
 EVENTS = [e for e in rd("all_events.csv") if e["type"] in ("goal", "assist", "assist_candidate") and e["comp"] != "MY2"]
 for d, c, rn, ha, tm, o, gf, ga, mi in ADD_GAMES:
-    GAMES.append({"date": d, "comp": c, "round": rn, "ha": ha, "team": tm, "opp": o, "score_real_club_opp": f"{gf}-{ga}", "gf": gf, "ga": ga, "min": mi, "goals": 0})
+    GAMES.append({"date": d, "comp": c, "round": rn, "ha": ha, "team": tm, "opp": o, "score_real_club_opp": f"{gf}-{ga}", "gf": gf, "ga": ga, "min": mi, "goals": 0, "sub_in": "", "sub_out": ""})
 for d, o, mt, gf, ga, sc in ADD_ASSISTS:
     EVENTS.append({"date": d, "opp": o, "type": "assist", "minute": mt, "minute_fixed": mt, "gf_before": gf, "ga_before": ga, "scorer": sc})
 for d, o, mt, gf, ga in ADD_GOALS:
