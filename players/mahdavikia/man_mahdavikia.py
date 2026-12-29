@@ -27,7 +27,8 @@ MINUTE_FIX = {}
 A_NO = {("2000-02-13", 61): "통신 기사와 경기 글은 프레거의 크로스를 상대 수비가 이어 준 골(집계 한 곳만 마흐다비키아)", ("2000-09-13", 72): "PK 유도", ("2000-09-23", 82): "경기 보고들이 푸칼의 크로스로 적음",
         ("2002-11-16", 26): "마흐다비키아의 슛이 막힌 뒤 리바운드", ("2007-02-10", 11): "PK 유도", ("2007-12-08", 82): "띄운 패스가 상대 수비 발끝에 닿아 굴절"}
 # 원자료에 없던 도움(날짜, 상대, 분, 골 전 우리·상대, 득점자)
-ADD_ASSISTS = [("1999-11-21", "Arminia Bielefeld", "74", 3, 0, "Tony Yeboah"), ("2003-12-16", "Eintracht Frankfurt", "52", 1, 0, "Naohiro Takahara"), ("2005-10-23", "Borussia Dortmund", "74", 0, 1, "Piotr Trochowski")]
+ADD_ASSISTS = [("1999-11-21", "Arminia Bielefeld", "74", 3, 0, "Tony Yeboah"), ("2003-12-16", "Eintracht Frankfurt", "52", 1, 0, "Naohiro Takahara"), ("2005-10-23", "Borussia Dortmund", "74", 0, 1, "Piotr Trochowski"),
+               ("2006-05-02", "1. FC Köln", "3", 0, 0, "Sergej Barbarez"), ("2006-12-16", "Alemannia Aachen", "67", 1, 1, "Collin Benjamin")]
 ADD_GOALS = []
 SCORER = {}
 LAB_D = {"1999-08-04": "쉬페르리그 1998-99 4위/18팀 (Süper Lig, 1999-00 개막 전 경기라 직전 시즌 순위)", "2000-08-27": "독일 3부 2000-01 7위/19팀 (Regionalliga Nord, 리그 수준 추정)",
