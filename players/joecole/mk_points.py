@@ -9,7 +9,7 @@ E18=[(n,34,w,t,l,gf,ga) for n,w,l,t,p,gf,ga in E18]
 for T in (N16,E17):
     for r in T: assert r[1]==r[2]+r[3]+r[4],r
 print("NASL 합", sum(r[2] for r in N16)-sum(r[4] for r in N16), sum(r[5]-r[6] for r in N16), sum(r[3] for r in N16)%2)
-def S(src,rows,mp,note): return {"src":src,"tables":[{"name":"","rows":[list(r) for r in rows]}],"map":{k:[0,[r[0] for r in rows].index(v)] for k,v in mp.items()},"note":note,"check":"rsssf_none","league":"USA|2"}
+def S(src,rows,mp,note): return {"src":src,"tables":[{"name":"","rows":[list(r) for r in rows]}],"map":{k:[0,[r[0] for r in rows].index(v)] for k,v in mp.items()},"note":note+". globalsportsarchive.com 표와 모든 팀의 승·무·패·득·실이 같음(RSSSF에는 표 없음).","check":"ok","league":"USA|2"}
 C="콘퍼런스 표(다른 콘퍼런스와의 경기 포함이라 표 안 승·패·득실 합이 맞지 않을 수 있음)"
 out={"설명":"elo/league_points_other.json에 더할 것: seasons는 새 시즌 표, map은 기존 시즌에 팀 추가","seasons":{
  "NASL(미국 2부) 2016 합산":S("https://en.wikipedia.org/wiki/2016_NASL_season",N16,{"Minnesota United FC (NASL)":"Minnesota United","Ottawa Fury FC":"Ottawa Fury","Jacksonville Armada FC":"Jacksonville Armada","Puerto Rico FC":"Puerto Rico FC","New York Cosmos":"New York Cosmos","Fort Lauderdale Strikers":"Fort Lauderdale Strikers","Rayo OKC":"Rayo OKC","Indy Eleven":"Indy Eleven","Miami FC":"Miami FC"},"봄·가을 합산표. 표 안 승패·득실 합이 맞음. 푸에르토리코는 가을만 참가(22경기)"),
