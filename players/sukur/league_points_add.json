@@ -1,0 +1,934 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, map은 기존 시즌에 팀 추가",
+ "seasons": {
+  "쉬페르리그 1991-92": {
+   "src": "https://www.rsssf.org/tablest/tur92.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Beşiktaş",
+       30,
+       23,
+       7,
+       0,
+       58,
+       20
+      ],
+      [
+       "Fenerbahçe",
+       30,
+       23,
+       2,
+       5,
+       81,
+       35
+      ],
+      [
+       "Galatasaray",
+       30,
+       19,
+       3,
+       8,
+       54,
+       35
+      ],
+      [
+       "Trabzonspor",
+       30,
+       16,
+       7,
+       7,
+       56,
+       31
+      ],
+      [
+       "Aydınspor",
+       30,
+       13,
+       5,
+       12,
+       38,
+       39
+      ],
+      [
+       "Bursaspor",
+       30,
+       10,
+       10,
+       10,
+       44,
+       43
+      ],
+      [
+       "Sarıyer",
+       30,
+       11,
+       5,
+       14,
+       34,
+       44
+      ],
+      [
+       "MKE Ankaragücü",
+       30,
+       9,
+       10,
+       11,
+       42,
+       44
+      ],
+      [
+       "Altay",
+       30,
+       10,
+       6,
+       14,
+       34,
+       46
+      ],
+      [
+       "Gençlerbirliği",
+       30,
+       7,
+       13,
+       10,
+       40,
+       46
+      ],
+      [
+       "Bakırköyspor",
+       30,
+       8,
+       9,
+       13,
+       42,
+       46
+      ],
+      [
+       "Konyaspor",
+       30,
+       8,
+       8,
+       14,
+       28,
+       34
+      ],
+      [
+       "Gaziantepspor",
+       30,
+       7,
+       11,
+       12,
+       34,
+       53
+      ],
+      [
+       "Boluspor",
+       30,
+       8,
+       7,
+       15,
+       29,
+       38
+      ],
+      [
+       "Adana Demirspor",
+       30,
+       5,
+       9,
+       16,
+       27,
+       61
+      ],
+      [
+       "Samsunspor",
+       30,
+       4,
+       6,
+       20,
+       36,
+       62
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Fenerbahce": [
+     0,
+     1
+    ],
+    "Adana Demirspor": [
+     0,
+     14
+    ],
+    "Altay SK": [
+     0,
+     8
+    ],
+    "Trabzonspor": [
+     0,
+     3
+    ],
+    "Genclerbirligi Ankara": [
+     0,
+     9
+    ],
+    "MKE Ankaragücü": [
+     0,
+     7
+    ]
+   },
+   "note": "영어 위키백과 1991–92 1.Lig 표와 순위·승무패·득실이 모두 같음",
+   "check": "ok",
+   "league": "Turkey|1"
+  },
+  "쉬페르리그 1992-93": {
+   "src": "https://www.rsssf.org/tablest/tur93.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Galatasaray",
+       30,
+       20,
+       6,
+       4,
+       74,
+       21
+      ],
+      [
+       "Beşiktaş",
+       30,
+       19,
+       9,
+       2,
+       68,
+       23
+      ],
+      [
+       "Trabzonspor",
+       30,
+       17,
+       9,
+       4,
+       57,
+       27
+      ],
+      [
+       "Kocaelispor",
+       30,
+       17,
+       8,
+       5,
+       56,
+       30
+      ],
+      [
+       "Fenerbahçe",
+       30,
+       18,
+       4,
+       8,
+       75,
+       41
+      ],
+      [
+       "Bursaspor",
+       30,
+       12,
+       6,
+       12,
+       42,
+       42
+      ],
+      [
+       "Altay",
+       30,
+       11,
+       4,
+       15,
+       34,
+       40
+      ],
+      [
+       "MKE Ankaragücü",
+       30,
+       11,
+       4,
+       15,
+       40,
+       59
+      ],
+      [
+       "Sarıyer",
+       30,
+       10,
+       5,
+       15,
+       39,
+       45
+      ],
+      [
+       "Gençlerbirliği",
+       30,
+       9,
+       8,
+       13,
+       41,
+       56
+      ],
+      [
+       "Gaziantepspor",
+       30,
+       10,
+       5,
+       15,
+       40,
+       56
+      ],
+      [
+       "Kayserispor",
+       30,
+       7,
+       11,
+       12,
+       26,
+       39
+      ],
+      [
+       "Karşıyaka",
+       30,
+       7,
+       9,
+       14,
+       36,
+       54
+      ],
+      [
+       "Bakırköyspor",
+       30,
+       8,
+       5,
+       17,
+       36,
+       48
+      ],
+      [
+       "Aydınspor",
+       30,
+       6,
+       9,
+       15,
+       23,
+       50
+      ],
+      [
+       "Konyaspor",
+       30,
+       2,
+       10,
+       18,
+       29,
+       85
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Kayserispor": [
+     0,
+     11
+    ],
+    "Trabzonspor": [
+     0,
+     2
+    ],
+    "Bursaspor": [
+     0,
+     5
+    ],
+    "Gaziantepspor": [
+     0,
+     10
+    ],
+    "Beşiktaş JK": [
+     0,
+     1
+    ],
+    "Genclerbirligi Ankara": [
+     0,
+     9
+    ],
+    "Karsiyaka": [
+     0,
+     12
+    ],
+    "Aydinspor": [
+     0,
+     14
+    ],
+    "Bakirköyspor": [
+     0,
+     13
+    ],
+    "Fenerbahce": [
+     0,
+     4
+    ],
+    "Sariyer": [
+     0,
+     8
+    ],
+    "Konyaspor": [
+     0,
+     15
+    ],
+    "MKE Ankaragücü": [
+     0,
+     7
+    ]
+   },
+   "note": "영어 위키백과 1992–93 1.Lig 표와 순위·승무패·득실이 모두 같음",
+   "check": "ok",
+   "league": "Turkey|1"
+  },
+  "튀르키예 2부 2004-05": {
+   "src": "https://www.rsssf.org/tablest/tur05.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Sivasspor K",
+       34,
+       23,
+       5,
+       6,
+       58,
+       24
+      ],
+      [
+       "Vestel Manisaspor K",
+       34,
+       20,
+       9,
+       5,
+       55,
+       26
+      ],
+      [
+       "Kayseri Erciyesspor K",
+       34,
+       21,
+       5,
+       8,
+       64,
+       46
+      ],
+      [
+       "Bursaspor K",
+       34,
+       18,
+       9,
+       7,
+       61,
+       26
+      ],
+      [
+       "Kocaelispor K Izmit",
+       34,
+       17,
+       11,
+       6,
+       49,
+       28
+      ],
+      [
+       "Elazigspor K",
+       34,
+       17,
+       6,
+       11,
+       53,
+       45
+      ],
+      [
+       "Mersin Idman Yurdu SK",
+       34,
+       15,
+       8,
+       11,
+       49,
+       53
+      ],
+      [
+       "Türk Telekom GSK Ankara",
+       34,
+       13,
+       10,
+       11,
+       44,
+       42
+      ],
+      [
+       "Istanbul BB SK",
+       34,
+       12,
+       10,
+       12,
+       34,
+       35
+      ],
+      [
+       "Mardinspor K",
+       34,
+       12,
+       9,
+       13,
+       33,
+       34
+      ],
+      [
+       "Altay GK Izmir",
+       34,
+       11,
+       7,
+       16,
+       41,
+       49
+      ],
+      [
+       "Dardanel SFAS Çanakkale",
+       34,
+       11,
+       6,
+       17,
+       54,
+       57
+      ],
+      [
+       "Karşiyaka SK Izmir",
+       34,
+       11,
+       5,
+       18,
+       41,
+       50
+      ],
+      [
+       "Antalyaspor AS",
+       34,
+       9,
+       10,
+       15,
+       42,
+       45
+      ],
+      [
+       "YIMPAS Yozgatspor K",
+       34,
+       8,
+       9,
+       17,
+       48,
+       64
+      ],
+      [
+       "Sariyer GK Istanbul",
+       34,
+       7,
+       6,
+       21,
+       32,
+       56
+      ],
+      [
+       "Adanaspor SFAS",
+       34,
+       7,
+       6,
+       21,
+       38,
+       70
+      ],
+      [
+       "Karagümrük-KYOTO SK Istanb.",
+       34,
+       6,
+       5,
+       23,
+       31,
+       77
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Bursaspor": [
+     0,
+     3
+    ]
+   },
+   "note": "영어 위키백과 2004–05 2. Lig A와 부르사스포르 행이 같음(4위, 18승 9무 7패 61-26)",
+   "check": "ok",
+   "league": "Turkey|2"
+  }
+ },
+ "map": {
+  "쉬페르리그 1993-94": {
+   "Zeytinburnuspor": [
+    0,
+    12
+   ],
+   "Samsunspor": [
+    0,
+    4
+   ],
+   "MKE Ankaragücü": [
+    0,
+    10
+   ],
+   "Kocaelispor": [
+    0,
+    5
+   ],
+   "Genclerbirligi Ankara": [
+    0,
+    6
+   ],
+   "Gaziantepspor": [
+    0,
+    7
+   ],
+   "Karsiyaka": [
+    0,
+    14
+   ],
+   "Fenerbahce": [
+    0,
+    1
+   ],
+   "Bursaspor": [
+    0,
+    8
+   ]
+  },
+  "쉬페르리그 1994-95": {
+   "Altay SK": [
+    0,
+    9
+   ],
+   "Antalyaspor": [
+    0,
+    12
+   ],
+   "Gaziantepspor": [
+    0,
+    6
+   ],
+   "Vanspor": [
+    0,
+    11
+   ],
+   "Adana Demirspor": [
+    0,
+    17
+   ],
+   "Trabzonspor": [
+    0,
+    1
+   ],
+   "Zeytinburnuspor": [
+    0,
+    15
+   ],
+   "Beşiktaş JK": [
+    0,
+    0
+   ],
+   "Kocaelispor": [
+    0,
+    8
+   ]
+  },
+  "쉬페르리그 1995-96": {
+   "Eskisehirspor": [
+    0,
+    16
+   ],
+   "MKE Ankaragücü": [
+    0,
+    10
+   ],
+   "Bursaspor": [
+    0,
+    8
+   ],
+   "Denizlispor": [
+    0,
+    14
+   ],
+   "Vanspor": [
+    0,
+    13
+   ],
+   "Altay SK": [
+    0,
+    11
+   ],
+   "Kayserispor": [
+    0,
+    15
+   ],
+   "Samsunspor": [
+    0,
+    7
+   ],
+   "Istanbulspor": [
+    0,
+    12
+   ],
+   "Fenerbahce": [
+    0,
+    0
+   ],
+   "Karsiyaka": [
+    0,
+    17
+   ],
+   "Beşiktaş JK": [
+    0,
+    2
+   ]
+  },
+  "쉬페르리그 1996-97": {
+   "Genclerbirligi Ankara": [
+    0,
+    10
+   ],
+   "Denizlispor": [
+    0,
+    16
+   ],
+   "Istanbulspor": [
+    0,
+    5
+   ],
+   "Kocaelispor": [
+    0,
+    6
+   ]
+  },
+  "쉬페르리그 1997-98": {
+   "Fenerbahce": [
+    0,
+    1
+   ],
+   "Genclerbirligi Ankara": [
+    0,
+    13
+   ],
+   "Samsunspor": [
+    0,
+    4
+   ],
+   "Kayserispor": [
+    0,
+    15
+   ],
+   "Kardemir Karabükspor": [
+    0,
+    8
+   ],
+   "MKE Ankaragücü": [
+    0,
+    12
+   ],
+   "Sekerspor": [
+    0,
+    16
+   ],
+   "Gaziantepspor": [
+    0,
+    14
+   ]
+  },
+  "쉬페르리그 1998-99": {
+   "Bursaspor": [
+    0,
+    11
+   ],
+   "Istanbulspor": [
+    0,
+    8
+   ],
+   "Erzurumspor": [
+    0,
+    12
+   ],
+   "Canakkale Dardanel SK": [
+    0,
+    16
+   ],
+   "Gaziantepspor": [
+    0,
+    6
+   ],
+   "MKE Ankaragücü": [
+    0,
+    13
+   ],
+   "Adanaspor": [
+    0,
+    14
+   ],
+   "Kocaelispor": [
+    0,
+    4
+   ],
+   "Sakaryaspor": [
+    0,
+    15
+   ]
+  },
+  "쉬페르리그 1999-00": {
+   "Adanaspor": [
+    0,
+    8
+   ],
+   "Göztepe": [
+    0,
+    16
+   ],
+   "Erzurumspor": [
+    0,
+    13
+   ],
+   "Genclerbirligi Ankara": [
+    0,
+    4
+   ],
+   "Gaziantepspor": [
+    0,
+    2
+   ],
+   "Trabzonspor": [
+    0,
+    5
+   ],
+   "Samsunspor": [
+    0,
+    6
+   ],
+   "Antalyaspor": [
+    0,
+    10
+   ],
+   "Bursaspor": [
+    0,
+    9
+   ],
+   "Kocaelispor": [
+    0,
+    11
+   ]
+  },
+  "쉬페르리그 2003-04": {
+   "Diyarbakirspor": [
+    0,
+    11
+   ],
+   "Fenerbahce": [
+    0,
+    0
+   ],
+   "Caykur Rizespor": [
+    0,
+    13
+   ],
+   "Samsunspor": [
+    0,
+    6
+   ],
+   "Istanbulspor": [
+    0,
+    14
+   ],
+   "Adanaspor": [
+    0,
+    16
+   ],
+   "Akcaabat Sebatspor": [
+    0,
+    12
+   ]
+  },
+  "불가리아 1부 2003-04": {
+   "CSKA Sofia": [
+    0,
+    2
+   ]
+  },
+  "쉬페르리그 2004-05": {
+   "Sakaryaspor": [
+    0,
+    15
+   ],
+   "Samsunspor": [
+    0,
+    11
+   ],
+   "Genclerbirligi Ankara": [
+    0,
+    4
+   ],
+   "Caykur Rizespor": [
+    0,
+    9
+   ],
+   "Ankaraspor": [
+    0,
+    6
+   ]
+  },
+  "노르웨이 1부 2005": {
+   "Tromsø IL": [
+    0,
+    7
+   ]
+  },
+  "쉬페르리그 2005-06": {
+   "Trabzonspor": [
+    0,
+    3
+   ],
+   "Gaziantepspor": [
+    0,
+    10
+   ],
+   "Diyarbakirspor": [
+    0,
+    17
+   ],
+   "Caykur Rizespor": [
+    0,
+    8
+   ]
+  },
+  "쉬페르리그 2006-07": {
+   "Genclerbirligi Ankara": [
+    0,
+    5
+   ]
+  },
+  "쉬페르리그 2007-08": {
+   "Konyaspor": [
+    0,
+    13
+   ]
+  }
+ }
+}
