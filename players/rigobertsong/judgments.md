@@ -40,3 +40,12 @@
 - 투란 2009-03-15 트라브존: 협회 득점표·globalsportsarchive 바로시 12·투란 60. 협회 경기 글은 19·67. 9분에 조명이 꺼져 7분 멈췄으므로 19는 멈춘 시간을 더한 시각으로 설명됨. 투란 67↔60은 설명 안 됨(같은 글의 콜만 84는 득점표 85와 거의 같음).
 - 투란 2007-08-12 리제: 협회·globalsportsarchive 76·84, 구단 중계 77·84, 저장본 77·83. 84분 골을 구단 글은 골문 앞 혼전으로 묘사하고 투란을 적지 않음.
 - 피레스 1997-01-25 낭시: globalsportsarchive 13(0-1, 스테판 아당 도움)과 90 블랑샤르 골의 도움 피레스. 저장본 31, 도움 칸 빈칸.
+
+## 7. 추가 조사 (2026-12-29) — 수치 변화 없음, 설명 문구만 고침
+- 1999-12-05 셰필드 웬즈데이 69 제라드: 확인. statmuse.com/fc/match/12-5-1999-liv-vs-shw-3071 "69' Steven Gerrard Assist: Rigobert Song" + lfchistory + rushthekop 기사. 리버풀 에코(lfchistory.net/articles/1563)는 "side-stepped, danced and dribbled past three defenders"만 적고 패스한 사람은 없음.
+- 1999-10-27 웨스트햄 43 카마라: 확인. irishtimes.com/sport/camara-does-just-enough-1.243968 "Thompson and Song worked the ball along the right, and when Song crossed there was a horrible absence of West Ham defenders allowing Camara to score" + Daily Post. StatMuse의 시즌 집계(1999-00 도움 1)와 lfchistory는 이 도움을 세지 않지만 두 신문의 장면이 같음.
+- 골 두 번째 출처: 1995-05-12 리옹 5분, 1995-05-31 모나코 6분, 1998-03-06 마르세유 71분, 1998-09-12 로마 41분 모두 StatMuse 경기 페이지(met-vs-lyo-88873, met-vs-mon-88874, met-vs-mar-89978, rom-vs-sal-77686)와 시각까지 같음. 1996-09-24 티롤 42분은 uefa.com + 저장본(새 출처 없음).
+- 도움 공백: 새 도움 없음. 2010-05-05 페네르바흐체(dizivesarki.wordpress.com 중계): 66 우무트는 콜만 프리킥, 90+3 콜만은 우무트 패스, 80 엔긴은 장면 없음. 2007 슬라벤 2경기(uefa.com 기사): 아이한은 막힌 슛, 볼칸은 프리킥, 위미트는 링콘 패스, 하칸 37은 발리만 적힘. 나머지 트라브존 7경기와 쾰른·갈라타사라이 2004-06은 찾지 못함. arsiv.mackolik.com은 robots가 막아 열지 않음.
+- 은퇴 발표일: 여전히 미확인. trthaber.com 기사는 트라브존스포르 뒤 은퇴라고만 적음. istiklal.com.tr은 robots 금지, journalducameroun 글은 첫 화면으로 넘어감.
+- 투란 2009-03-15: galatasaray.org/haber/futbol/super-lig/trabzonspor-2-galatasaray-2/4480 골 목록 "Dk. 19 Baros, Dk. 67 Arda", 중계 "Arda'nın orta sahadan nefis ara pasıyla … Baros". 60분 이삭 교체와 62분 장면 뒤에 67분 골 → 지금 값(19·67) 유지가 맞음.
+- 피레스 1997-01-25 낭시: StatMuse(nan-vs-met-89761)와 footballstats.fr 모두 31분 → 지금 값 유지. 90분 블랑샤르 골의 도움은 여전히 globalsportsarchive 한 곳.
