@@ -1,0 +1,1816 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, map은 기존 시즌에 팀 추가",
+ "seasons": {
+  "칠레 1부 1994": {
+   "src": "https://www.rsssf.org/tablesc/chile94.html",
+   "tables": [
+    {
+     "name": "Chile 1994 Final Table",
+     "rows": [
+      [
+       "UNIV.DE CHILE",
+       30,
+       21,
+       7,
+       2,
+       71,
+       28
+      ],
+      [
+       "Univ. Catolica",
+       30,
+       21,
+       6,
+       3,
+       84,
+       26
+      ],
+      [
+       "O'higgins",
+       30,
+       13,
+       13,
+       4,
+       45,
+       38
+      ],
+      [
+       "Colo Colo",
+       30,
+       12,
+       12,
+       6,
+       52,
+       34
+      ],
+      [
+       "Cobreloa",
+       30,
+       10,
+       13,
+       7,
+       61,
+       48
+      ],
+      [
+       "Regional Atacama",
+       30,
+       13,
+       5,
+       12,
+       51,
+       41
+      ],
+      [
+       "Union Española",
+       30,
+       14,
+       3,
+       13,
+       55,
+       49
+      ],
+      [
+       "Deportes Temuco",
+       30,
+       10,
+       11,
+       9,
+       44,
+       38
+      ],
+      [
+       "Antofagasta",
+       30,
+       11,
+       6,
+       13,
+       36,
+       45
+      ],
+      [
+       "Everton",
+       30,
+       11,
+       6,
+       13,
+       36,
+       55
+      ],
+      [
+       "Palestino",
+       30,
+       10,
+       5,
+       15,
+       41,
+       55
+      ],
+      [
+       "Deportes La Serena",
+       30,
+       7,
+       11,
+       12,
+       32,
+       47
+      ],
+      [
+       "Coquimbo Unido",
+       30,
+       8,
+       9,
+       13,
+       30,
+       45
+      ],
+      [
+       "Provincial Osorno",
+       30,
+       6,
+       9,
+       15,
+       30,
+       57
+      ],
+      [
+       "Cobresal",
+       30,
+       3,
+       9,
+       18,
+       32,
+       52
+      ],
+      [
+       "Rangers",
+       30,
+       2,
+       11,
+       17,
+       27,
+       69
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Provincial Osorno": [
+     0,
+     13
+    ],
+    "CSD Colo-Colo": [
+     0,
+     3
+    ],
+    "Unión Española": [
+     0,
+     6
+    ],
+    "Deportes La Serena": [
+     0,
+     11
+    ],
+    "Deportes Antofagasta": [
+     0,
+     8
+    ],
+    "CD Palestino": [
+     0,
+     10
+    ],
+    "Deportes Temuco": [
+     0,
+     7
+    ],
+    "CD Cobreloa": [
+     0,
+     4
+    ],
+    "CD Universidad Católica": [
+     0,
+     1
+    ],
+    "Coquimbo Unido": [
+     0,
+     12
+    ],
+    "CD O'Higgins": [
+     0,
+     2
+    ],
+    "CD Cobresal": [
+     0,
+     14
+    ],
+    "Regional Atacama": [
+     0,
+     5
+    ]
+   },
+   "note": "",
+   "check": "rsssf_only",
+   "league": "CHI|1"
+  },
+  "칠레 1부 1995": {
+   "src": "https://www.rsssf.org/tablesc/chile95.html",
+   "tables": [
+    {
+     "name": "Chile 1995 Final Table",
+     "rows": [
+      [
+       "UNIV.DE CHILE",
+       30,
+       18,
+       8,
+       4,
+       64,
+       30
+      ],
+      [
+       "Univ. Catolica",
+       30,
+       17,
+       9,
+       4,
+       50,
+       22
+      ],
+      [
+       "Colo Colo",
+       30,
+       15,
+       7,
+       8,
+       61,
+       35
+      ],
+      [
+       "Deportes Temuco",
+       30,
+       12,
+       9,
+       9,
+       49,
+       34
+      ],
+      [
+       "Cobreloa",
+       30,
+       11,
+       11,
+       8,
+       49,
+       40
+      ],
+      [
+       "O'higgins",
+       30,
+       10,
+       12,
+       8,
+       52,
+       41
+      ],
+      [
+       "Coquimbo Unido",
+       30,
+       11,
+       9,
+       10,
+       47,
+       40
+      ],
+      [
+       "Antofagasta",
+       30,
+       12,
+       6,
+       12,
+       44,
+       49
+      ],
+      [
+       "Union Española",
+       30,
+       11,
+       7,
+       12,
+       45,
+       47
+      ],
+      [
+       "Palestino",
+       30,
+       11,
+       5,
+       14,
+       45,
+       49
+      ],
+      [
+       "Provincial Osorno",
+       30,
+       9,
+       11,
+       10,
+       34,
+       49
+      ],
+      [
+       "Dep.Concepcion",
+       30,
+       8,
+       10,
+       12,
+       38,
+       44
+      ],
+      [
+       "Regional Atacama",
+       30,
+       7,
+       9,
+       14,
+       35,
+       65
+      ],
+      [
+       "Huachipato",
+       30,
+       6,
+       11,
+       13,
+       40,
+       55
+      ],
+      [
+       "Deportes La Serena",
+       30,
+       7,
+       8,
+       15,
+       35,
+       60
+      ],
+      [
+       "Everton",
+       30,
+       7,
+       4,
+       19,
+       30,
+       58
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Provincial Osorno": [
+     0,
+     10
+    ],
+    "CSD Colo-Colo": [
+     0,
+     2
+    ],
+    "Unión Española": [
+     0,
+     8
+    ],
+    "Deportes Antofagasta": [
+     0,
+     7
+    ],
+    "CD Palestino": [
+     0,
+     9
+    ],
+    "CD Cobreloa": [
+     0,
+     4
+    ],
+    "CD Universidad Católica": [
+     0,
+     1
+    ],
+    "CD Everton": [
+     0,
+     15
+    ],
+    "Huachipato FC": [
+     0,
+     13
+    ]
+   },
+   "note": "",
+   "check": "rsssf_only",
+   "league": "CHI|1"
+  },
+  "칠레 1부 1996": {
+   "src": "https://www.rsssf.org/tablesc/chile96.html",
+   "tables": [
+    {
+     "name": "Chile 1996 Table",
+     "rows": [
+      [
+       "Colo Colo",
+       30,
+       19,
+       6,
+       5,
+       62,
+       24
+      ],
+      [
+       "Universidad Católica",
+       30,
+       17,
+       8,
+       5,
+       70,
+       40
+      ],
+      [
+       "Cobreloa",
+       30,
+       15,
+       6,
+       9,
+       58,
+       44
+      ],
+      [
+       "Audax Italiano",
+       30,
+       14,
+       9,
+       7,
+       51,
+       38
+      ],
+      [
+       "Universidad de Chile",
+       30,
+       13,
+       8,
+       9,
+       49,
+       42
+      ],
+      [
+       "Provincial Osorno",
+       30,
+       11,
+       10,
+       9,
+       54,
+       40
+      ],
+      [
+       "Antofagasta",
+       30,
+       12,
+       7,
+       11,
+       47,
+       46
+      ],
+      [
+       "Unión Española",
+       30,
+       11,
+       7,
+       12,
+       43,
+       47
+      ],
+      [
+       "Coquimbo Unido",
+       30,
+       12,
+       4,
+       14,
+       46,
+       53
+      ],
+      [
+       "Deportivo Concepción",
+       30,
+       8,
+       15,
+       7,
+       44,
+       53
+      ],
+      [
+       "Santiago Wanderers",
+       30,
+       10,
+       7,
+       13,
+       49,
+       57
+      ],
+      [
+       "Huachipato",
+       30,
+       8,
+       11,
+       11,
+       42,
+       46
+      ],
+      [
+       "Palestino",
+       30,
+       8,
+       9,
+       13,
+       40,
+       53
+      ],
+      [
+       "Deportivo Temuco",
+       30,
+       8,
+       4,
+       18,
+       35,
+       55
+      ],
+      [
+       "Regional Atacama",
+       30,
+       7,
+       6,
+       17,
+       38,
+       70
+      ],
+      [
+       "O'higgins",
+       30,
+       5,
+       7,
+       18,
+       41,
+       61
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "CD Universidad Católica": [
+     0,
+     1
+    ],
+    "Huachipato FC": [
+     0,
+     11
+    ],
+    "Regional Atacama": [
+     0,
+     14
+    ]
+   },
+   "note": "",
+   "check": "rsssf_only",
+   "league": "CHI|1"
+  },
+  "칠레 2부 1994": {
+   "src": "https://www.rsssf.org/tablesc/chile94.html",
+   "tables": [
+    {
+     "name": "Second Level (Primera B) 1994",
+     "rows": [
+      [
+       "D. CONCEPCION",
+       30,
+       17,
+       8,
+       5,
+       46,
+       20
+      ],
+      [
+       "Huachipato",
+       30,
+       15,
+       9,
+       6,
+       42,
+       26
+      ],
+      [
+       "Fernandez Vial",
+       30,
+       11,
+       14,
+       5,
+       48,
+       38
+      ],
+      [
+       "Deportes Colchagua",
+       30,
+       14,
+       8,
+       8,
+       38,
+       28
+      ],
+      [
+       "Deportes Ovalle",
+       30,
+       13,
+       9,
+       8,
+       34,
+       24
+      ],
+      [
+       "Union Santa Cruz",
+       30,
+       12,
+       7,
+       11,
+       37,
+       33
+      ],
+      [
+       "Audax Italiano",
+       30,
+       11,
+       8,
+       11,
+       48,
+       54
+      ],
+      [
+       "Deportes Iquique",
+       30,
+       11,
+       7,
+       12,
+       50,
+       45
+      ],
+      [
+       "Deportes Arica",
+       30,
+       10,
+       9,
+       11,
+       37,
+       43
+      ],
+      [
+       "Santiago Wanderers",
+       30,
+       9,
+       10,
+       11,
+       48,
+       43
+      ],
+      [
+       "Ñublense",
+       30,
+       10,
+       8,
+       12,
+       36,
+       39
+      ],
+      [
+       "Puerto Montt",
+       30,
+       8,
+       11,
+       11,
+       38,
+       42
+      ],
+      [
+       "Deportes Melipilla",
+       30,
+       9,
+       8,
+       13,
+       31,
+       44
+      ],
+      [
+       "Union San Felipe",
+       30,
+       7,
+       9,
+       14,
+       30,
+       47
+      ],
+      [
+       "Union La Calera",
+       30,
+       6,
+       9,
+       15,
+       24,
+       39
+      ],
+      [
+       "Lota Schwager",
+       30,
+       6,
+       8,
+       16,
+       23,
+       45
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Santiago Wanderers": [
+     0,
+     9
+    ],
+    "Unión San Felipe": [
+     0,
+     13
+    ],
+    "Fernández Vial": [
+     0,
+     2
+    ]
+   },
+   "note": "",
+   "check": "rsssf_only",
+   "league": "CHI|2"
+  },
+  "칠레 1부 2005 클라우수라": {
+   "src": "https://www.rsssf.org/tablesc/chile05.html",
+   "tables": [
+    {
+     "name": "2005 Torneo Clausura — 네 조 표를 합친 정규 단계 순위",
+     "rows": [
+      [
+       "Universidad Católica",
+       19,
+       15,
+       4,
+       0,
+       33,
+       3
+      ],
+      [
+       "Colo Colo",
+       19,
+       13,
+       5,
+       1,
+       47,
+       17
+      ],
+      [
+       "Universidad de Chile",
+       19,
+       11,
+       5,
+       3,
+       34,
+       24
+      ],
+      [
+       "Huachipato",
+       19,
+       10,
+       4,
+       5,
+       31,
+       20
+      ],
+      [
+       "Deportes Concepción",
+       19,
+       9,
+       6,
+       4,
+       28,
+       24
+      ],
+      [
+       "Cobresal",
+       19,
+       8,
+       4,
+       7,
+       30,
+       24
+      ],
+      [
+       "Universidad de Concepción",
+       19,
+       8,
+       3,
+       8,
+       27,
+       28
+      ],
+      [
+       "Deportes La Serena",
+       19,
+       6,
+       6,
+       7,
+       24,
+       24
+      ],
+      [
+       "Unión Española",
+       19,
+       6,
+       6,
+       7,
+       30,
+       34
+      ],
+      [
+       "Cobreloa",
+       19,
+       6,
+       5,
+       8,
+       23,
+       21
+      ],
+      [
+       "Everton",
+       19,
+       5,
+       8,
+       6,
+       23,
+       22
+      ],
+      [
+       "Santiago Wanderers",
+       19,
+       6,
+       5,
+       8,
+       17,
+       23
+      ],
+      [
+       "Unión San Felipe",
+       19,
+       6,
+       5,
+       8,
+       24,
+       33
+      ],
+      [
+       "Palestino",
+       19,
+       4,
+       8,
+       7,
+       24,
+       28
+      ],
+      [
+       "Deportes Melipilla",
+       19,
+       6,
+       2,
+       11,
+       17,
+       23
+      ],
+      [
+       "Deportes Temuco",
+       19,
+       6,
+       1,
+       12,
+       17,
+       39
+      ],
+      [
+       "Audax Italiano",
+       19,
+       4,
+       6,
+       9,
+       24,
+       32
+      ],
+      [
+       "Rangers",
+       19,
+       4,
+       6,
+       9,
+       24,
+       32
+      ],
+      [
+       "Puerto Montt",
+       19,
+       5,
+       3,
+       11,
+       17,
+       31
+      ],
+      [
+       "Coquimbo Unido",
+       19,
+       3,
+       6,
+       10,
+       18,
+       30
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Unión Española": [
+     0,
+     8
+    ],
+    "CD Cobresal": [
+     0,
+     5
+    ],
+    "CD Universidad Católica": [
+     0,
+     0
+    ]
+   },
+   "note": "조별 표 네 개를 승점·득실차·득점 순으로 합침(공식 전체 순위 아님)",
+   "check": "rsssf_only",
+   "league": "CHI|1"
+  },
+  "우루과이 1부 1996 연간": {
+   "src": "https://en.wikipedia.org/wiki/1996_Campeonato_Uruguayo_Primera_División",
+   "tables": [
+    {
+     "name": "1996 — Overall",
+     "rows": [
+      [
+       "Nacional",
+       22,
+       14,
+       4,
+       4,
+       48,
+       23
+      ],
+      [
+       "Defensor Sporting",
+       22,
+       10,
+       9,
+       3,
+       30,
+       17
+      ],
+      [
+       "Peñarol",
+       22,
+       11,
+       5,
+       6,
+       43,
+       28
+      ],
+      [
+       "Danubio",
+       22,
+       10,
+       6,
+       6,
+       29,
+       26
+      ],
+      [
+       "Huracán Buceo",
+       22,
+       9,
+       9,
+       4,
+       21,
+       17
+      ],
+      [
+       "Rampla Juniors",
+       22,
+       7,
+       11,
+       4,
+       18,
+       15
+      ],
+      [
+       "Montevideo Wanderers",
+       22,
+       6,
+       6,
+       10,
+       15,
+       31
+      ],
+      [
+       "River Plate",
+       22,
+       5,
+       9,
+       8,
+       25,
+       26
+      ],
+      [
+       "Liverpool",
+       22,
+       4,
+       10,
+       8,
+       17,
+       27
+      ],
+      [
+       "Cerro",
+       22,
+       5,
+       10,
+       7,
+       24,
+       31
+      ],
+      [
+       "Central Español",
+       22,
+       4,
+       8,
+       10,
+       16,
+       24
+      ],
+      [
+       "Sud América",
+       22,
+       1,
+       5,
+       16,
+       5,
+       26
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Defensor Sporting Club": [
+     0,
+     1
+    ]
+   },
+   "note": "",
+   "check": "wiki_only",
+   "league": "URU|1"
+  },
+  "에콰도르 1부 1996": {
+   "src": "https://en.wikipedia.org/wiki/1996_Campeonato_Ecuatoriano_de_Fútbol_Serie_A",
+   "tables": [
+    {
+     "name": "1996 — First stage",
+     "rows": [
+      [
+       "El Nacional",
+       22,
+       15,
+       5,
+       2,
+       42,
+       16
+      ],
+      [
+       "Emelec",
+       22,
+       14,
+       4,
+       4,
+       50,
+       19
+      ],
+      [
+       "Barcelona",
+       22,
+       13,
+       3,
+       6,
+       36,
+       16
+      ],
+      [
+       "Deportivo Quito",
+       22,
+       9,
+       8,
+       5,
+       39,
+       26
+      ],
+      [
+       "Deportivo Cuenca",
+       22,
+       9,
+       7,
+       6,
+       25,
+       20
+      ],
+      [
+       "Olmedo",
+       22,
+       9,
+       4,
+       9,
+       22,
+       27
+      ],
+      [
+       "ESPOLI",
+       22,
+       7,
+       8,
+       7,
+       23,
+       26
+      ],
+      [
+       "LDU Quito",
+       22,
+       7,
+       4,
+       11,
+       30,
+       32
+      ],
+      [
+       "Tecnico Universitario",
+       22,
+       7,
+       4,
+       11,
+       25,
+       42
+      ],
+      [
+       "Green Cross",
+       22,
+       6,
+       2,
+       14,
+       18,
+       41
+      ],
+      [
+       "Aucas",
+       22,
+       3,
+       6,
+       13,
+       16,
+       29
+      ],
+      [
+       "LDU Portoviejo",
+       22,
+       4,
+       3,
+       15,
+       21,
+       53
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Barcelona SC Guayaquil": [
+     0,
+     2
+    ]
+   },
+   "note": "",
+   "check": "wiki_only",
+   "league": "ECU|1"
+  },
+  "콜롬비아 1부 1996-97": {
+   "src": "https://en.wikipedia.org/wiki/1996–97_Categoría_Primera_A_season",
+   "tables": [
+    {
+     "name": "1996–97 — Aggregate table",
+     "rows": [
+      [
+       "América de Cali",
+       46,
+       29,
+       10,
+       7,
+       70,
+       37
+      ],
+      [
+       "Atlético Nacional",
+       46,
+       24,
+       14,
+       8,
+       73,
+       37
+      ],
+      [
+       "Deportivo Cali",
+       46,
+       23,
+       13,
+       10,
+       77,
+       54
+      ],
+      [
+       "Deportes Tolima",
+       46,
+       18,
+       16,
+       12,
+       61,
+       54
+      ],
+      [
+       "Independiente Medellín",
+       46,
+       18,
+       16,
+       12,
+       49,
+       44
+      ],
+      [
+       "Unión Magdalena",
+       46,
+       20,
+       9,
+       17,
+       55,
+       61
+      ],
+      [
+       "Junior",
+       46,
+       18,
+       11,
+       17,
+       65,
+       58
+      ],
+      [
+       "Atlético Bucaramanga",
+       46,
+       17,
+       13,
+       16,
+       59,
+       59
+      ],
+      [
+       "Cortuluá",
+       46,
+       15,
+       18,
+       13,
+       50,
+       49
+      ],
+      [
+       "Once Caldas",
+       46,
+       15,
+       15,
+       16,
+       63,
+       48
+      ],
+      [
+       "Santa Fe",
+       46,
+       14,
+       14,
+       18,
+       47,
+       52
+      ],
+      [
+       "Envigado",
+       46,
+       13,
+       15,
+       18,
+       55,
+       55
+      ],
+      [
+       "Deportes Quindío",
+       46,
+       11,
+       15,
+       20,
+       57,
+       85
+      ],
+      [
+       "Deportivo Pereira",
+       46,
+       8,
+       16,
+       22,
+       58,
+       82
+      ],
+      [
+       "Millonarios",
+       46,
+       8,
+       13,
+       25,
+       45,
+       65
+      ],
+      [
+       "Cúcuta Deportivo",
+       46,
+       5,
+       16,
+       25,
+       36,
+       80
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Atlético Nacional": [
+     0,
+     1
+    ]
+   },
+   "note": "",
+   "check": "wiki_only",
+   "league": "COL|1"
+  },
+  "아르헨티나 1부 아페르투라 1997": {
+   "src": "https://www.rsssf.org/tablesa/arg98.html",
+   "tables": [
+    {
+     "name": "1997/98 Apertura",
+     "rows": [
+      [
+       "River Plate",
+       19,
+       14,
+       3,
+       2,
+       43,
+       17
+      ],
+      [
+       "Boca Juniors",
+       19,
+       13,
+       5,
+       1,
+       35,
+       12
+      ],
+      [
+       "Rosario Central",
+       19,
+       10,
+       5,
+       4,
+       35,
+       20
+      ],
+      [
+       "Vélez Sarsfield",
+       19,
+       8,
+       8,
+       3,
+       42,
+       23
+      ],
+      [
+       "San Lorenzo",
+       19,
+       9,
+       5,
+       5,
+       42,
+       32
+      ],
+      [
+       "Gimnasia y Esgrima (LP)",
+       19,
+       9,
+       5,
+       5,
+       33,
+       27
+      ],
+      [
+       "Independiente",
+       19,
+       9,
+       3,
+       7,
+       29,
+       31
+      ],
+      [
+       "Argentinos Juniors",
+       19,
+       9,
+       2,
+       8,
+       24,
+       25
+      ],
+      [
+       "Platense",
+       19,
+       7,
+       7,
+       5,
+       25,
+       26
+      ],
+      [
+       "Estudiantes LP",
+       19,
+       7,
+       5,
+       7,
+       25,
+       24
+      ],
+      [
+       "Lanús",
+       19,
+       7,
+       4,
+       8,
+       29,
+       30
+      ],
+      [
+       "Ferro Carril Oeste",
+       19,
+       6,
+       6,
+       7,
+       33,
+       32
+      ],
+      [
+       "Rácing Club",
+       19,
+       5,
+       6,
+       8,
+       24,
+       28
+      ],
+      [
+       "Gimnasia y Esgrima (J)",
+       19,
+       5,
+       5,
+       9,
+       25,
+       28
+      ],
+      [
+       "Colón",
+       19,
+       5,
+       5,
+       9,
+       23,
+       33
+      ],
+      [
+       "Unión (SF)",
+       19,
+       5,
+       5,
+       9,
+       25,
+       43
+      ],
+      [
+       "Deportivo Español",
+       19,
+       4,
+       5,
+       10,
+       26,
+       43
+      ],
+      [
+       "Newell's Old Boys",
+       19,
+       3,
+       5,
+       11,
+       22,
+       38
+      ],
+      [
+       "Huracán (BA)",
+       19,
+       3,
+       3,
+       13,
+       20,
+       32
+      ],
+      [
+       "Gimnasia y Tiro (Salta)",
+       19,
+       2,
+       6,
+       11,
+       14,
+       30
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "CA Rosario Central": [
+     0,
+     2
+    ],
+    "Club Ferro Carril Oeste": [
+     0,
+     11
+    ],
+    "Club Deportivo Español": [
+     0,
+     16
+    ],
+    "Club de Gimnasia y Esgrima La Plata": [
+     0,
+     5
+    ],
+    "Club de Gimnasia y Tiro": [
+     0,
+     19
+    ],
+    "CA Newell's Old Boys": [
+     0,
+     17
+    ],
+    "CA Independiente": [
+     0,
+     6
+    ],
+    "Club Atlético Gimnasia y Esgrima (Jujuy)": [
+     0,
+     13
+    ],
+    "CA Colón": [
+     0,
+     14
+    ],
+    "AA Argentinos Juniors": [
+     0,
+     7
+    ],
+    "CA Boca Juniors": [
+     0,
+     1
+    ]
+   },
+   "note": "승 140·패 142로 어긋나는 것은 산로렌소-우라칸전(22분 중단)이 두 팀 모두 패배로 처리됐기 때문",
+   "check": "rsssf_only",
+   "league": "ARG|1"
+  }
+ },
+ "map": {
+  "아르헨티나 1부 아페르투라 1996": {
+   "Club Atlético Platense": [
+    0,
+    14
+   ],
+   "CA San Lorenzo de Almagro": [
+    0,
+    6
+   ],
+   "Club Ferro Carril Oeste": [
+    0,
+    13
+   ],
+   "CA Vélez Sarsfield": [
+    0,
+    12
+   ],
+   "CA Boca Juniors": [
+    0,
+    9
+   ]
+  },
+  "아르헨티나 1부 클라우수라 1997": {
+   "CA San Lorenzo de Almagro": [
+    0,
+    5
+   ],
+   "Racing Club": [
+    0,
+    6
+   ],
+   "Club Ferro Carril Oeste": [
+    0,
+    9
+   ]
+  },
+  "아르헨티나 1부 클라우수라 1998": {
+   "Club Ferro Carril Oeste": [
+    0,
+    9
+   ]
+  },
+  "브라질 세리에 A 1997": {
+   "Santos FC": [
+    0,
+    6
+   ],
+   "Clube de Regatas Vasco da Gama": [
+    0,
+    0
+   ]
+  },
+  "콜롬비아 1부 1995-96": {
+   "Millonarios FC": [
+    0,
+    4
+   ]
+  },
+  "우루과이 1부 1994 연간": {
+   "CA Peñarol": [
+    0,
+    0
+   ]
+  },
+  "세리에B 1998-99": {
+   "Cosenza Calcio": [
+    0,
+    15
+   ]
+  },
+  "세리에B 2000-01": {
+   "UC Sampdoria": [
+    0,
+    5
+   ]
+  },
+  "아르헨티나 1부 아페르투라 2003": {
+   "CA Independiente": [
+    0,
+    13
+   ]
+  },
+  "아르헨티나 1부 클라우수라 2004": {
+   "CA Newell's Old Boys": [
+    0,
+    13
+   ],
+   "CA Independiente": [
+    0,
+    14
+   ],
+   "Arsenal FC": [
+    0,
+    6
+   ]
+  },
+  "아르헨티나 1부 아페르투라 2004": {
+   "Quilmes AC": [
+    0,
+    13
+   ]
+  },
+  "칠레 1부 2006 연간 합산": {
+   "Unión Española": [
+    0,
+    12
+   ],
+   "Rangers de Talca": [
+    0,
+    16
+   ],
+   "CSD Colo-Colo": [
+    0,
+    0
+   ],
+   "CD Everton": [
+    0,
+    13
+   ],
+   "Santiago Wanderers": [
+    0,
+    10
+   ],
+   "Deportes Antofagasta": [
+    0,
+    11
+   ]
+  },
+  "칠레 1부 2007 클라우수라": {
+   "Universidad de Concepción": [
+    0,
+    3
+   ],
+   "Deportes Concepción": [
+    0,
+    13
+   ],
+   "CD Universidad Católica": [
+    0,
+    4
+   ],
+   "Deportes Melipilla": [
+    0,
+    8
+   ],
+   "CD O'Higgins": [
+    0,
+    5
+   ],
+   "CD Everton": [
+    0,
+    19
+   ],
+   "CD Cobresal": [
+    0,
+    6
+   ]
+  },
+  "칠레 1부 2008": {
+   "Deportes La Serena": [
+    0,
+    10
+   ],
+   "Universidad de Concepción": [
+    0,
+    15
+   ],
+   "Huachipato FC": [
+    0,
+    9
+   ],
+   "Deportes Antofagasta": [
+    0,
+    16
+   ],
+   "CD Everton": [
+    0,
+    4
+   ]
+  },
+  "칠레 1부 2008 클라우수라": {
+   "CD Ñublense": [
+    0,
+    16
+   ],
+   "Unión Española": [
+    0,
+    11
+   ],
+   "Huachipato FC": [
+    0,
+    7
+   ],
+   "CD Cobreloa": [
+    0,
+    9
+   ]
+  }
+ }
+}
