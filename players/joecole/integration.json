@@ -1,0 +1,19 @@
+{
+ "preset": "joecole", "name": "조 콜", "prefix": "JOC",
+ "clubs": [
+  {"key": "whujoc", "name": "웨스트햄 유나이티드", "short": "웨스트햄", "years": "1998~2003, 2013~2014", "until": "2003-08-06"},
+  {"key": "chejoc", "name": "첼시", "short": "첼시", "years": "2003~2010", "until": "2010-07-01"},
+  {"key": "livjoc", "name": "리버풀", "short": "리버풀", "years": "2010~2011, 2012~2013", "until": "2011-08-31"},
+  {"key": "liljoc", "name": "릴(임대)", "short": "릴", "years": "2011~2012", "until": "2012-07-01"},
+  {"key": "livjoc", "name": "리버풀", "short": "리버풀", "years": "2010~2011, 2012~2013", "until": "2013-01-04"},
+  {"key": "whujoc", "name": "웨스트햄 유나이티드", "short": "웨스트햄", "years": "1998~2003, 2013~2014", "until": "2014-07-01"},
+  {"key": "avljoc", "name": "애스턴 빌라", "short": "빌라", "years": "2014~2015", "until": "2015-10-16"},
+  {"key": "covjoc", "name": "코번트리 시티", "short": "코번트리", "years": "2015~2016", "until": "2016-05-12"},
+  {"key": "tbrjoc", "name": "탬파베이 라우디스", "short": "라우디스", "years": "2016~2018", "until": null}],
+ "season": {"calendar": ["tbrjoc"], "jul10": ["whujoc"], "jul1": []},
+ "pos": "AM", "pos_sub": ["RW", "LW"], "flag": "ENG", "retired": true,
+ "colors": {"whujoc": ["#7A263A", "#1BB1E7"], "chejoc": ["#034694", "#FFFFFF", "#DBA111"], "livjoc": ["#C8102E", "#FFFFFF"], "liljoc": ["#E83C34", "#24216A", "#FFFFFF"], "avljoc": ["#670E36", "#95BFE5"], "covjoc": ["#59CBE8", "#FFFFFF"], "tbrjoc": ["#006B54", "#FFC72C"]},
+ "hon": {"t": {"LG": ["09/10 첼시", "05/06 첼시", "04/05 첼시"], "DC": ["2010 첼시", "2007 첼시"], "LC": ["2007 첼시", "2005 첼시"], "SC": ["05/06 첼시"]},
+         "o": [["UEFA 인터토토컵", "99/00 웨스트햄"]],
+         "a": {"XI": ["2016 NASL · 사무국", "05/06 프리미어리그 · PFA(선수협회)"], "FOY": ["07/08 첼시", "02/03 웨스트햄"]}}
+}
