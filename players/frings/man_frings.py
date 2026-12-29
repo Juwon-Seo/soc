@@ -42,7 +42,13 @@ MINUTE_FIX = {}
 SCORE_FIX = {}
 A_NO = {("2007-03-08", 84): "UEFA 사건표만 프링스. UEFA 경기 기사는 보메의 크로스를 우고 알메이다가 머리로 넣었다고 적고, 저장된 경기 기록도 보메",
         ("2009-04-19", 43): "저장된 경기 기록 한 곳만 프링스의 코너킥 도움. 경기 글은 헤르타 수비 두 명이 코너킥을 걷어내지 못해 나온 혼전 중 골로 적고, globalsportsarchive와 StatMuse 시즌 합계(3개)에는 이 도움이 없음"}
-ADD_ASSISTS, ADD_GOALS = [], []
+# schwatzgelb.de 경기 글에서 찾은 도르트문트 시절 도움(분은 DFB 기록)
+ADD_ASSISTS = [
+    ("2004-02-15", "TSV 1860 München", "59", 1, 0, "Ewerthon"), ("2004-02-22", "1. FC Köln", "26", 0, 0, "Ewerthon"),
+    ("2004-03-13", "SC Freiburg", "45", 0, 1, "Dédé"), ("2004-04-04", "VfL Bochum", "9", 0, 0, "Jan Koller"),
+    ("2004-04-04", "VfL Bochum", "30", 1, 1, "Salvatore Gambino"), ("2004-05-01", "Hansa Rostock", "11", 0, 0, "Ahmed Madouni"),
+    ("2004-05-01", "Hansa Rostock", "75", 3, 1, "David Odonkor"), ("2004-05-15", "Borussia Mönchengladbach", "83", 2, 1, "Jan Koller")]
+ADD_GOALS = []
 SCORER = {}
 LAB_D = {"1998-07-05": "리투아니아 1부 1998-99 5위/13팀 (A Lyga)", "1998-07-25": "벨기에 1부 1998-99 16위/18팀", "1998-08-25": "세르비아 1부 1998-99 4위/18팀 (First League of FR Yugoslavia)",
          "1998-08-29": "독일 3부 1998-99 9위/17팀 (Regionalliga West/Südwest, 리그 수준 추정)", "1998-10-28": "2. 분데스리가 1998-99 18위/18팀",
