@@ -20,7 +20,6 @@ for t in filter(None, os.environ.get("SET", "").split(",")):
     for x in k or [(t[1:].split(":")[0], int(t.split(":")[1]))]:
         if t[0] == "+": A_NO.pop(x, None)
         else: A_YES.discard(x); A_NO[x] = "시험"
-if os.environ.get("G91"): FROM = "1990-07-01"      # 1990-91 시즌을 경기만 넣어 재어 볼 때
 GAMES = [g for g in rd("all_games.csv") if g["date"] >= FROM and g["date"] not in UNCONF]
 for d, team, opp, comp, rnd, ha, gf, ga, mi in ADD_GAMES:
     GAMES.append({"date": d, "team": team, "opp": opp, "comp": comp, "round": rnd, "ha": ha, "gf": gf, "ga": ga, "min": mi, "sub_in": "", "sub_out": "", "goals": "0", "score_real_club_opp": f"{gf}-{ga}"})
@@ -101,7 +100,7 @@ for ev in EVENTS:
     else:
         elo, lab, src = MAN_ELO.get(d, 1500), rl, "순위표 + 순위 도구"
         if d not in MAN_ELO: NOLAB[d] = (name, rl)
-    if re.match("라리가|세리에A|리그1|쉬페르리그", lab): lab = re.match(RX, lab).group(0)
+    if re.match("라리가|세리에A|리그1|쉬페르리그", lab) and "1990-91" not in lab: lab = re.match(RX, lab).group(0)
     ko = ko_of(g, comp)
     row = ["g" if goal else "a", name, elo, comp, mi, gf, ga, ko, int(goal and ev["pk_word"] == "1" and d not in PK_NO), d, 0, dm, lab, 0 if goal else SCORER.get(ev["scorer"], ev["scorer"])] + ([TIE[d]] if d in TIE else [])
     if why: EXCL.append(row + [why]); continue
