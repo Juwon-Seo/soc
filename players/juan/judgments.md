@@ -1,8 +1,8 @@
 # 후안 (Juan Silveira dos Santos) 판정 기록
 
 - 선수 id 1599(공개 데이터셋에 없음) · 프리셋 `juan` · 접두어 `JSS`(jss.js) · 클럽 키 flajss(두 기간)·levjss·romjss·intjss · CB(보조 없음)
-- 결과: 668경기 61골(PK 0) 10도움 55,308분(추정 37경기). SOC 76.06, 3-peak 7.23 · 5-peak 6.83 · 10-peak 5.73 · CAR 19.80
-- 플라멩구 257·26·3(1기 178·23·1, 2기 79·3·2), 레버쿠젠 176·16·4, 로마 148·11·1, 인테르나시오나우 87·8·2. 첫 경기 1996-08-08, 마지막 2019-04-27
+- 결과: 668경기 61골(PK 0) 9도움 55,308분(추정 36경기). SOC 75.83, 3-peak 7.16 · 5-peak 6.78 · 10-peak 5.71 · CAR 19.66
+- 플라멩구 257·26·3(1기 178·23·1, 2기 79·3·2), 레버쿠젠 176·16·4, 로마 148·11·1, 인테르나시오나우 87·8·1. 첫 경기 1996-08-08, 마지막 2019-04-27
 
 ## 1. 원자료(666·59·12)와 다른 점
 - 더한 경기·골 2001-07-11 상파울루 2-3(코파 두스 캄페옹이스 결승 2차전): trivela.com.br "aos dois minutos, numa falta que Petkovic cobrou para a área e Juan definiu de cabeça" + livroanacao 블로그 cc01. 47분, 0-1에서.
@@ -14,6 +14,7 @@
 
 ## 2. 날짜
 - 1999 메르코수르: 10-20→11-02, 10-27→11-05, 11-18→11-25, 12-07→12-09 (RSSSF mercosur99, 블로그 me99b). 10-20 팔메이라스 리그전은 유지.
+- 2001-11-21→11-22, 11-28→11-29 그레미우(메르코수르 준결승): RSSSF mercosur01, gremiodados 블로그 두 글.
 - 2000-11-01→10-31 리버, 2000-09-01→09-02 아틀레치쿠 미네이루, 2001-07-29→07-28 산로렌소 (RSSSF·다른 선수 자료).
 
 ## 3. 출전 분·시각 추정
@@ -32,3 +33,19 @@
 
 ## 6. 못 찾은 것
 - 플라멩구 1기 골 7개(란시 2017-11 통산 33골 → 1기 30골, 확인 23골), 인테르나시오나우 2012년 3경기, 플라멩구 2016년 4경기.
+
+## 7. 한 곳뿐이던 골·도움 재조사(두 번째 출처)
+- 확인된 골 8개
+  - 1997-10-07 그레미우 83: gremiodados.blogspot.com/2012/08/07101997-campeonato-brasileiro-19.html "aos 38 minutos, quando Lúcio cruzou da esquerda e Juan marcou de cabeça: 3 a 2"
+  - 2000-05-28 바스쿠 5: www.netvasco.com.br/futebol/estadual2000/37vasfla.html "Juan 5' do 1º"
+  - 2001-09-27 산로렌소 23, 2001-11-22 그레미우 4: www.rsssf.org/sacups/mercosur01.html "[Juan 23, …]", "[Juan 4, Beto 19; …]". 그레미우전은 gremiodados 2012/04/22112001-copa-mercosul-flamengo-2x2.html(페트코비치 프리킥, 헤더)도
+  - 2001-12-02 팔메이라스 33: www.rsssf.org/tablesb/braz01.html "[Juan 33', Roma 48']"
+  - 2013-08-11 아틀레치쿠-PR 14: jornaldebrasilia.com.br/futebol/inter-busca-empate-duas-vezes-contra-o-atletico-pr-em-novo-hamburgo/ "Aos 14 … Juan apanhou a sobra livre e empatou"
+  - 2013-09-07 폰치 프레타: eldiariony.com/2013/09/08/internacional-escala-al-quinto-puesto-en-brasil/ (EFE) 득점 확인, 29분은 테하 한 곳
+  - 2017-03-11 포르투게자(RJ) 51: dol.com.br/esporte/mundo/noticia-397777-reservas-do-flamengo-vao-bem-e-goleiam-a-portuguesa-rj.html "Aos 6 … Juan subiu mais que a zaga"
+- 뺀 도움 2013-04-03 히우브랑쿠 63 카이우: 아크리 축구협회 잡지 2013(ffac.com.br/storage/revista/a27f3832bf5e13785c78243546f8bb04-REVISTA_FFAC_2013.pdf, 18~19쪽) "Forlán bateu falta para a área, Fabrício desviou de cabeça e Caio surgiu como uma flecha para desviar para o gol". 저장 기록은 후안의 헤더 도움으로 적지만 장면을 쓴 기사와 어긋나고 출처가 하나라 뺌. 같은 기사의 명단으로 선발·교체 없음(90분) 확인.
+- 넣지 않은 도움 후보 2017-03-11 포르투게자(RJ) 19 레안드루 다미앙: DOL 기사 "a bola sobrou para Juan tocar de calcanhar para a pequena área. Damião dominou, girou e mandou". 2014년 8월 이후라 두 곳이 필요한데 한 곳뿐.
+- 두 번째 출처를 못 찾은 골: 1997-11-26, 2000-02-12, 2000-07-30, 2002-02-09, 2002-03-03, 2002-03-17, 2002-04-17(2골), 2002-04-21, 2012-08-19. RSSSF rio02와 bolanaarea.com(estaduais_rj_2002)은 카리오카 2002의 날짜·스코어만 맞음(득점자 없음). gremiodados·netvasco·lance·dgabc(검색)에서도 없음.
+- 두 번째 출처를 못 찾은 도움: 2000-06-17(netvasco estadual2000/42vasfla.html은 투타 골만), 2005-09-10·2005-12-10·2006-05-06·2007-05-19(foot-direct·voetbalkrant·statmuse는 골만, 반대 내용 없음), 2014-07-20. 2004-08-15 보훔 87은 uefa.com 기사에 장면이 없어 제외 유지.
+- 열지 못한 곳: 접속 거부 gremiopedia·플라멩구 공식 영문·meutimao, robots.txt가 막음 flaestatistica·istoe·sportschau·tagesspiegel·soccerpunter·sul21. 폴랴 등 신문 보관소는 조사 못 함.
+- 결장 확인: 1996-07-12·1997-05-20·05-22·06-24 그레미우전은 플라멩구 명단에 후안 없음(이미 저장된 그레미우 자료). 1999-04-21·04-29 코파 두 브라질 그레미우전도 명단에 없음(gremiodados).

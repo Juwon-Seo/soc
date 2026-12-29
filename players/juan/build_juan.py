@@ -50,7 +50,7 @@ for g in GAMES:
     if cc and cc != {comp}: problems.append(("대회 코드", d, name, comp, cc))
     if not NAMES[name] or NAMES[name] < 5: problems.append(("새 이름", d, name))
     SHARED += bool(cc)
-    est = not g["min"] or d in MIN_EST_ADD
+    est = (not g["min"] or d in MIN_EST_ADD) and d not in MIN_SURE
     mi = MIN_FIX.get(d) or (int(g["min"]) if g["min"] else MIN_SUB if g["lineup"] == "substitutes" else MIN_OUT if "교체 아웃" in g["note"] else 0)
     if not 0 < mi <= 120: problems.append(("분", d, mi))
     if est: ESTS.append((d, name, mi))
