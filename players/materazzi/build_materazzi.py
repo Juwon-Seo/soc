@@ -3,7 +3,7 @@
 
   python3 players/materazzi/build_materazzi.py [--out <data 폴더>] [--debug]   # 복사본 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
 
-경기·골·도움은 raw/all_games.csv(421경기에서 카르피 1경기를 뺀 420경기, --carpi 를 주면 넣어 봄)·all_events.csv, 상대 순위는 raw/opp_ranks.csv. 상대 이름·Elo·라벨은 src/data 다른 선수 자료의 값을 그대로 쓰고,
+경기·골·도움은 raw/all_games.csv·all_events.csv + raw/lower_league_candidates.csv(카르피·트라파니, --no-lower 를 주면 뺀 판), 상대 순위는 raw/opp_ranks.csv. 상대 이름·Elo·라벨은 src/data 다른 선수 자료의 값을 그대로 쓰고,
 없는 것만 man_materazzi.py에서 정한다.
 """
 import csv, json, os, re, sys, glob, collections
@@ -13,13 +13,13 @@ RAW = os.path.join(HERE, "raw")
 ROOT = os.environ.get("SOC_ROOT") or os.path.dirname(os.path.dirname(HERE))
 OUT_DIR = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else HERE
 exec(open(os.path.join(HERE, "man_materazzi.py"), encoding="utf-8").read())
-CARPI = "--carpi" in sys.argv   # 넣었을 때 값 비교용(기본은 뺌)
+LOWER = "--no-lower" not in sys.argv   # 카르피 1996-97·트라파니 1994-95 넣기(기본). --no-lower 를 주면 뺀 판
 def rd(n):
     with open(os.path.join(RAW, n), encoding="utf-8") as f: return list(csv.DictReader(f))
-GAMES = [g for g in rd("all_games.csv") if CARPI or g["team"] != "AC Carpi"]
+GAMES = [g for g in rd("all_games.csv") if LOWER or g["team"] != "AC Carpi"]
 for g in GAMES: g["date"] = DATE_FIX.get(g["date"], g["date"])
 RANKS = {r["date"]: r for r in rd("opp_ranks.csv")}
-EVENTS = [e for e in rd("all_events.csv") if e["type"] in ("goal", "assist", "assist_candidate") and e["minute"] and (CARPI or e["team"] != "AC Carpi")]
+EVENTS = [e for e in rd("all_events.csv") if e["type"] in ("goal", "assist", "assist_candidate") and e["minute"] and (LOWER or e["team"] != "AC Carpi")]
 for d, c, rn, ha, tm, o, gf, ga, mi in ADD_GAMES:
     GAMES.append({"date": d, "comp": c, "round": rn, "ha": ha, "team": tm, "opp": o, "score_real_club_opp": f"{gf}-{ga}", "gf": gf, "ga": ga, "min": mi, "goals": 0})
 for d, o, mt, gf, ga, sc in ADD_ASSISTS:
@@ -27,6 +27,17 @@ for d, o, mt, gf, ga, sc in ADD_ASSISTS:
 for d, o, mt, gf, ga in ADD_GOALS:
     EVENTS.append({"date": d, "opp": o, "type": "goal", "minute": mt, "minute_fixed": mt, "gf_before": gf, "ga_before": ga, "scorer": "Junichi Inamoto", "pk_word": ""})
     g = next(g for g in GAMES if g["date"] == d); g["goals"] = int(g["goals"]) + 1
+for x in rd("lower_league_candidates.csv") if LOWER else []:
+    d, tm = x["date"], x["team"]; rk, tot = x["opp_rank"].split("/") if x["opp_rank"] else ("", "")
+    if tm in LOWER_LS and rk:
+        LAB_D[d] = f"{LOWER_LS[tm][0]} {rk}위/{tot}팀 ({LOWER_LS[tm][1]})"
+        RANKS[d] = {"rank": x["opp_rank"], "league_season": LOWER_LS[tm][0], "penalty_season": ""}
+    if any(g["date"] == d for g in GAMES): continue   # 1996-12-29 코모전은 all_games.csv·all_events.csv
+    gs = re.findall(r"(\d+)( PK)? \((\d+)-(\d+)\)", x["goals(분·골 전 스코어·PK)"]); gf, ga = x["score_club_opp"].split("-")
+    if not x["min"]: MIN_EST.add(d)
+    GAMES.append({"date": d, "comp": x["comp"], "round": "", "ha": x["ha"], "team": tm, "opp": x["opp"], "score_real_club_opp": x["score_club_opp"], "gf": gf, "ga": ga, "min": x["min"], "goals": len(gs)})
+    for m, pk, a, b in gs:
+        EVENTS.append({"date": d, "opp": x["opp"], "type": "goal", "minute": m, "minute_fixed": m, "gf_before": a, "ga_before": b, "scorer": "Marco Materazzi", "pk_word": "1" if pk else ""})
 GAMES.sort(key=lambda g: g["date"])
 problems = []
 OTH = {}
@@ -38,8 +49,9 @@ M_BY_DATE = collections.defaultdict(list)
 for p, (e, m) in OTH.items():
     for r in m: M_BY_DATE[r[0]].append((p, r))
 NAMES = collections.Counter(r[1] for e, m in OTH.values() for r in m)
-CLUBS = [("permmz", "페루자", "1996-08-15", ("AC Perugia",))] + ([("crpmmz", "카르피", "1997-01-15", ("AC Carpi",))] if CARPI else []) + [("permmz", "페루자", "1998-07-01", ("AC Perugia",)),
-         ("evemmz", "에버턴", "1999-07-01", ("Everton FC",)), ("permmz", "페루자", "2001-07-01", ("AC Perugia",)), ("intmmz", "인테르", "2012-01-01", ("Inter Milan",)), ("chnmmz", "첸나이인", None, ("Chennaiyin FC",))]
+PER = ("AC Perugia",)
+CLUBS = ([("trpmmz", "트라파니", "1995-07-01", ("Trapani",))] if LOWER else []) + [("permmz", "페루자", "1996-08-15", PER)] + ([("crpmmz", "카르피", "1997-01-28", ("AC Carpi",))] if LOWER else []) + [("permmz", "페루자", "1998-07-01", PER),
+         ("evemmz", "에버턴", "1999-07-01", ("Everton FC",)), ("permmz", "페루자", "2001-07-01", PER), ("intmmz", "인테르", "2012-01-01", ("Inter Milan",)), ("chnmmz", "첸나이인", None, ("Chennaiyin FC",))]
 def club_of(d): return next(c for c in CLUBS if c[2] is None or d < c[2])
 
 M, META, SHARED = [], {}, 0
