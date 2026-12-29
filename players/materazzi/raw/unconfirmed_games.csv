@@ -1,12 +1,10 @@
 date,club,comp,opponent,score_club_opp,evidence,status
-1993-94 시즌,Marsala,4부(CND 또는 C2),,,경기 단위 자료 없음,"검색 1회, RSSSF에 이 단계 경기 기록 없음"
-1994-95 시즌,Trapani,C1 B조,,,경기 단위 자료 없음(플레이오프 포함),검색 1회
+1993-94 시즌,Marsala,4부(CND 또는 C2),,,경기 단위 자료 없음. 시즌 합계 25경기 4골,"dbscalcio·RSSSF에 없음, 시칠리아 포럼은 robots 금지"
+1994-95 시즌,Trapani,C1 B조,,,전 경기 확인(lower_league_candidates.csv),"확인됨, 데이터에는 안 넣음"
 1995-08~,AC Perugia,CIT,,,코파 이탈리아 1995-96 명단 근거 없음,출전 여부 모름
-1996-09~1997-01,AC Carpi,C1 A조·C컵,,,"18경기 7골로 알려짐, 1996-12-29 코모전만 확인",17경기 6골 근거 없음
-1996-08,AC Perugia,CIT,,,코파 이탈리아 1996-97 명단 근거 없음,출전 여부 모름
-1997-98 1회전 1차전,AC Perugia,CIT,Savoia,"0-0 (원정, RSSSF)",명단 근거 없음,출전 여부 모름
-1997-98 1회전 2차전,AC Perugia,CIT,Savoia,"3-1 (홈, RSSSF)",명단·득점자 근거 없음,출전·득점 여부 모름
-1997-98 2회전 1차전,AC Perugia,CIT,SSC Napoli,"3-2 (홈, RSSSF)",명단·득점자 근거 없음,출전·득점 여부 모름
-1997-98 2회전 2차전,AC Perugia,CIT,SSC Napoli,"1-2 (원정, RSSSF)",명단·득점자 근거 없음,출전·득점 여부 모름
-2000-08-26,AC Perugia,CIT,US Salernitana 1919,0-1,명단 근거 없음(득점자에 마테라치 없음),출전 여부 모름
-2000-09-06,AC Perugia,CIT,US Salernitana 1919,2-1,명단 근거 없음(득점자에 마테라치 없음),출전 여부 모름
+1996-09~1997-01,AC Carpi,C1 A조·C컵,,,전 경기 확인(lower_league_candidates.csv),"확인됨, 데이터에는 안 넣음"
+1996-08,AC Perugia,CIT,,,it.wikipedia 선수 문서 코파 0경기,출전 없음으로 봄
+1997-98 1회전 1차전,AC Perugia,CIT,Savoia,"0-0 (원정, RSSSF)",득점자에 마테라치 없음(it.wikipedia 페루자 1997-98). 시즌 코파 2경기 출전 집계,어느 두 경기인지 모름
+1997-98 1회전 2차전,AC Perugia,CIT,Savoia,"3-1 (홈, RSSSF)",득점자에 마테라치 없음(it.wikipedia 페루자 1997-98). 시즌 코파 2경기 출전 집계,어느 두 경기인지 모름
+1997-98 2회전 1차전,AC Perugia,CIT,SSC Napoli,"3-2 (홈, RSSSF)",득점자에 마테라치 없음(it.wikipedia 페루자 1997-98). 시즌 코파 2경기 출전 집계,어느 두 경기인지 모름
+1997-98 2회전 2차전,AC Perugia,CIT,SSC Napoli,"1-2 (원정, RSSSF)",득점자에 마테라치 없음(it.wikipedia 페루자 1997-98). 시즌 코파 2경기 출전 집계,어느 두 경기인지 모름
