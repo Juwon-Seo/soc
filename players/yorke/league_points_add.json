@@ -1,0 +1,166 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌 표(위키백과 2005–06 Sydney FC season 순위표와 RSSSF 표가 전 팀 일치), map은 기존 시즌에 팀 추가",
+ "seasons": {
+  "호주 A리그 2005-06": {
+   "src": "https://www.rsssf.org/tablesa/aus06.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Adelaide United",
+       21,
+       13,
+       4,
+       4,
+       33,
+       25
+      ],
+      [
+       "Sydney FC",
+       21,
+       10,
+       6,
+       5,
+       35,
+       28
+      ],
+      [
+       "Central Coast Mariners",
+       21,
+       8,
+       8,
+       5,
+       35,
+       28
+      ],
+      [
+       "Newcastle Jets",
+       21,
+       9,
+       4,
+       8,
+       27,
+       29
+      ],
+      [
+       "Perth Glory",
+       21,
+       8,
+       5,
+       8,
+       34,
+       29
+      ],
+      [
+       "Queensland Roar",
+       21,
+       7,
+       7,
+       7,
+       27,
+       22
+      ],
+      [
+       "Melbourne Victory",
+       21,
+       7,
+       5,
+       9,
+       26,
+       24
+      ],
+      [
+       "New Zealand Knights",
+       21,
+       1,
+       3,
+       17,
+       15,
+       47
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Adelaide United": [
+     0,
+     0
+    ],
+    "Central Coast Mariners": [
+     0,
+     2
+    ],
+    "Newcastle United Jets": [
+     0,
+     3
+    ],
+    "Perth Glory": [
+     0,
+     4
+    ],
+    "Melbourne Victory": [
+     0,
+     6
+    ],
+    "New Zealand Knights": [
+     0,
+     7
+    ]
+   },
+   "note": "위키백과 순위표와 전 팀 일치",
+   "check": "ok",
+   "league": "AUS|1"
+  }
+ },
+ "map": {
+  "챔피언십 1991-92": {
+   "Derby County": [
+    0,
+    2
+   ],
+   "Swindon Town": [
+    0,
+    7
+   ]
+  },
+  "챔피언십 1993-94": {
+   "Grimsby Town": [
+    0,
+    15
+   ]
+  },
+  "챔피언십 1994-95": {
+   "Barnsley FC": [
+    0,
+    5
+   ]
+  },
+  "챔피언십 1995-96": {
+   "Sheffield United": [
+    0,
+    8
+   ],
+   "Ipswich Town": [
+    0,
+    6
+   ]
+  },
+  "챔피언십 1997-98": {
+   "West Bromwich Albion": [
+    0,
+    9
+   ]
+  },
+  "잉글랜드 3부 1995-96": {
+   "Peterborough United": [
+    0,
+    18
+   ],
+   "Stockport County": [
+    0,
+    8
+   ]
+  }
+ }
+}
