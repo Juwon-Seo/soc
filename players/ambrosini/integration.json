@@ -1,0 +1,35 @@
+{
+ "preset": "ambrosini",
+ "name": "마시모 암브로시니",
+ "prefix": "AMB",
+ "clubs": [
+  {"key": "cesamb", "name": "체세나", "short": "체세나", "years": "1994~1995", "until": "1995-07-01"},
+  {"key": "milamb", "name": "AC 밀란", "short": "밀란", "years": "1995~1997, 1998~2013", "until": "1997-07-01"},
+  {"key": "vicamb", "name": "비첸차 (임대)", "short": "비첸차", "years": "1997~1998", "until": "1998-07-01"},
+  {"key": "milamb", "name": "AC 밀란", "short": "밀란", "years": "1995~1997, 1998~2013", "until": "2013-07-01"},
+  {"key": "fioamb", "name": "피오렌티나", "short": "피오렌티나", "years": "2013~2014", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CM",
+ "pos_sub": ["DM"],
+ "flag": "IT",
+ "retired": true,
+ "colors": {
+  "cesamb": ["#FFFFFF", "#000000"],
+  "milamb": ["#C90C0F", "#000000"],
+  "vicamb": ["#E2001A", "#FFFFFF"],
+  "fioamb": ["#552A79", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "UCL": ["06/07 AC 밀란", "02/03 AC 밀란"],
+   "USC": ["07/08 AC 밀란", "03/04 AC 밀란"],
+   "CWC": ["07/08 AC 밀란"],
+   "LG": ["10/11 AC 밀란", "03/04 AC 밀란", "98/99 AC 밀란", "95/96 AC 밀란"],
+   "DC": ["02/03 AC 밀란"],
+   "SC": ["11/12 AC 밀란", "04/05 AC 밀란"]
+  },
+  "o": [],
+  "a": {}
+ }
+}
