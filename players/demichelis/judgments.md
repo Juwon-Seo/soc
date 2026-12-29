@@ -36,3 +36,22 @@
 ## 6. 다른 선수 자료의 오류 후보(고치지 않음)
 - caz.js 2011-09-17 마요르카 39분 도움(득점자 Martín Demichelis): 자책골이면 도움이 아님. 빼면 카소를라 SOC 248.47→247.11, CAR 66.34→65.47(254→260위), 도움 129→128.
 - cmb.js 2002-02-28·2002-03-13 상대 'CF América': 콜롬비아 América de Cali가 맞음(출전 행만 있어 SOC 영향 없음).
+
+## 7. 한 곳뿐인 도움 추가 조사 (2026-12-29)
+결론: 열 개 모두 **여전히 한 곳**(반대 근거 없음, 2014년 8월 이전이라 그대로 넣음). 데이터 행 변화 없음.
+| 날짜·상대·분 | 찾아본 것 |
+|---|---|
+| 2006-01-24 마인츠 포칼 115 피사로 | DFB 문서(득점자만, 도움 표기 없음), bremer24.de("traf Claudio Pizarro zum Sieg"만), fcbayern.com은 403 |
+| 2005-05-07 마인츠 42 발라크 | svenskafans.com/fotboll/79871 검색 요약에 데미첼리스 도움 표기. 열지 않을 곳이라 열지 않음(출처로 세지 않음) |
+| 2003-11-29 쾰른 42 피사로 | 독일어·영어·스페인어 검색에서 경기 글 못 찾음 |
+| 2005-08-13 레버쿠젠 35 카리미 | uefa.com 라운드 글: "Adel Karimi restored Bayern's two-goal cushion"만. 이 경기 해트트릭은 마카이 |
+| 2007-05-19 마인츠 33 숄 | 열 수 있는 글 못 찾음(eurosport.com 지역 차단) |
+| 2006-10-25 카이저슬라우테른 포칼 49 오틀 | svenskafans.com/fotboll/140520 검색 요약에 "마카이의 코너를 데미첼리스가 이어 주고 오틀이 헤더". 열지 않음(출처로 세지 않음). 영어 위키백과 시즌 문서는 득점자만 |
+| 2006-10-14 헤르타 53 피사로 | 독일어 위키뉴스 7라운드: "konnte Pizarro auf 3:0 erhöhen"만 |
+| 2003-10-04 헤르타 88 살리하미지치 | uefa.com에서 이 라운드 글 못 찾음 |
+| 2008-10-21 피오렌티나 90 제호베르투 | 이탈리아 매체는 검색 요약으로만 봄(감아차기만, 도움자 없음) |
+| 2005-08-05 묀헨글라트바흐 89 마카이 | fr.uefa.com 경기 글: "deux buts supplémentaires signés Makaay dans les six dernières minutes"만 |
+
+2012-04-15 레알 소시에다드 19 이스코: 더 분명한 글은 없음. actualidad-malaga.blogspot.com은 "el juego combinativo de Cazorla con Rondón e Isco hizo que este último probara fortuna desde fuera del área"로 적어 데미첼리스를 말하지 않음(마지막 패스한 사람은 밝히지 않음). 수록된 카소를라 자료에 이 골 도움은 없음. fichajes.com 검색 요약에 데미첼리스 도움 표기(열지 않음). 저장된 경기 기록과 스포츠몰을 근거로 유지하되, 스포츠몰 문구가 간접적임을 설명에 밝힘.
+
+막힌 곳은 players/kpboateng/judgments.md 8절과 같음.

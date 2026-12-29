@@ -46,3 +46,22 @@ PK 유도: 2009-04-25 함부르크 90, 2011-12-17 시에나 64, 2012-05-06 인�
 ## 7. 우승·수상
 - 올해의 팀(AIC) 2010-11: 영어 위키백과 선수 문서 + Serie A Team of the Year 문서.
 - CAF 올해의 팀 2010·2011: CAF Team of the Year 문서로 명단 확인. 대륙 베스트 11은 저장소에 선례가 없어 넣지 않음. 유소년상·이달의 골도 넣지 않음.
+
+## 8. 한 곳뿐인 도움 추가 조사 (2026-12-29)
+결론: 다섯 개 모두 **여전히 한 곳**(반대 근거 없음, 2014년 8월 이전이라 그대로 넣음). 데이터 행 변화 없음.
+| 날짜·상대·분 | 결론 | 찾아본 것 |
+|---|---|---|
+| 2006-08-27 함부르크 64 히메네스 | 한 곳 | DFB(득점자만), 헤르타 구단 글 없음, fcupdate.nl은 봇 확인 화면이라 끝 |
+| 2006-04-01 슈투트가르트 46 마르셀리뉴 | 한 곳 | svenskafans.com/fotboll/121079 검색 요약에 "보아텡이 마르셀리뉴를 풀어 줬다"가 있으나 열지 않을 곳이라 열지 않음(출처로 세지 않음) |
+| 2007-05-12 레버쿠젠 51 히메네스 | 한 곳 | bayer04.de 시즌 문서는 검색 요약으로만 봄(득점자·교체만) |
+| 2006-10-14 바이에른 73 판텔리치 | 한 곳 | 독일어 위키뉴스 7라운드: "durch Treffer von Fathi und Pantelic"만, 도움자 없음 |
+| 2006-03-04 쾰른 56 판텔리치 | 한 곳 | hb98.de 경기 글: 골 장면 없음 |
+
+도움 자료 공백(헤르타 2005~07): 새 도움은 없음. 골 장면을 적은 글로 보아텡 도움이 없음을 확인한 경기
+- 2006-03-11 브레멘: herthabsc.com "Marcelinho vollendete nach Chaheds Querpass (76.)", 83분은 "Außenristpass von Fathi" → 바스튀르크. 보아텡 골은 마르셀리뉴의 프리킥(구단 글은 54분, 데이터는 DFB의 53분 그대로).
+- 2006-11-25 아헨: alemannia-aachen.de 41분은 질베르투 코너 → 라키치 헤더가 골대 → 판텔리치, 62분은 파티의 크로스 → 데자가.
+- 2006-12-16 프랑크푸르트: eintracht-archiv.de 63분은 다르다이 크로스 → 판텔리치 헤더 → 히메네스.
+- 2005-08-13 프랑크푸르트: eintracht-archiv.de 2-0(전반 0-0), 보아텡은 하프타임에 교체되어 도움이 있을 수 없음(도움자는 모름).
+따라서 도움자를 아는 경기는 12 → 15경기, 도움자를 모르는 골은 약 40 → 약 35개.
+
+막힌 곳(새로 확인): rp-online, n-tv, DW, tagesspiegel, handelsblatt, der-betze-brennt.de(robots.txt가 ClaudeBot 금지), stern·welt·spiegel·faz·sueddeutsche·abendblatt·morgenpost·bz-berlin·focus·ksta·express(검색 도구가 접근 불가로 답함), fcbayern.com(robots 403), fcupdate.nl(봇 확인), eurosport.com(지역 차단), jamejamonline.ir(연결 끊김). 독일어 위키뉴스는 세 번째 본문 요청에서 429(6라운드) → 끝냄. 5·6·9·10라운드 글은 조사 못 함.
