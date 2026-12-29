@@ -1,0 +1,713 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌 표, map은 이미 있는 표의 map에 더할 팀",
+ "seasons": {
+  "벨기에 1부 1998-99": {
+   "src": "https://www.rsssf.org/tablesb/belg99.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Genk",
+       34,
+       22,
+       7,
+       5,
+       74,
+       38
+      ],
+      [
+       "Brugge",
+       34,
+       22,
+       5,
+       7,
+       65,
+       38
+      ],
+      [
+       "Anderlecht",
+       34,
+       21,
+       7,
+       6,
+       76,
+       39
+      ],
+      [
+       "Mouscron",
+       34,
+       19,
+       9,
+       6,
+       76,
+       47
+      ],
+      [
+       "Lokeren",
+       34,
+       17,
+       6,
+       11,
+       69,
+       61
+      ],
+      [
+       "Standard",
+       34,
+       17,
+       3,
+       14,
+       55,
+       47
+      ],
+      [
+       "Lierse",
+       34,
+       16,
+       6,
+       12,
+       72,
+       47
+      ],
+      [
+       "Gent",
+       34,
+       14,
+       10,
+       10,
+       55,
+       59
+      ],
+      [
+       "Sint-Truiden",
+       34,
+       14,
+       9,
+       11,
+       52,
+       46
+      ],
+      [
+       "Germinal Ekeren",
+       34,
+       14,
+       7,
+       13,
+       48,
+       46
+      ],
+      [
+       "Harelbeke",
+       34,
+       10,
+       11,
+       13,
+       44,
+       46
+      ],
+      [
+       "Westerlo",
+       34,
+       11,
+       7,
+       16,
+       56,
+       62
+      ],
+      [
+       "Aalst",
+       34,
+       9,
+       8,
+       17,
+       48,
+       66
+      ],
+      [
+       "Charleroi",
+       34,
+       7,
+       11,
+       16,
+       40,
+       54
+      ],
+      [
+       "Beveren",
+       34,
+       8,
+       6,
+       20,
+       33,
+       60
+      ],
+      [
+       "Lommel",
+       34,
+       7,
+       7,
+       20,
+       33,
+       56
+      ],
+      [
+       "Kortrijk",
+       34,
+       6,
+       7,
+       21,
+       49,
+       81
+      ],
+      [
+       "Oostende",
+       34,
+       4,
+       10,
+       20,
+       27,
+       79
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "KFC Lommel SK": [
+     0,
+     15
+    ]
+   },
+   "note": "RSSSF 최종표 한 곳",
+   "check": "ok",
+   "league": "Belgium|1"
+  },
+  "리투아니아 1부 1998-99": {
+   "src": "https://www.rsssf.org/tablesl/lito99.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Zalgiris Vilnius",
+       23,
+       18,
+       5,
+       0,
+       68,
+       8
+      ],
+      [
+       "Kareda",
+       23,
+       18,
+       4,
+       1,
+       67,
+       11
+      ],
+      [
+       "FBK Kaunas",
+       23,
+       18,
+       3,
+       2,
+       57,
+       14
+      ],
+      [
+       "Ekranas",
+       23,
+       12,
+       5,
+       6,
+       45,
+       20
+      ],
+      [
+       "Inkaras",
+       23,
+       11,
+       4,
+       8,
+       34,
+       27
+      ],
+      [
+       "Atlantas",
+       23,
+       8,
+       4,
+       11,
+       34,
+       33
+      ],
+      [
+       "Banga",
+       23,
+       7,
+       5,
+       11,
+       18,
+       30
+      ],
+      [
+       "Nevezis",
+       23,
+       7,
+       4,
+       12,
+       17,
+       36
+      ],
+      [
+       "Dainava",
+       23,
+       8,
+       1,
+       14,
+       24,
+       53
+      ],
+      [
+       "Zalgiris-2",
+       23,
+       6,
+       3,
+       14,
+       25,
+       60
+      ],
+      [
+       "Kauno Jegeriai",
+       23,
+       6,
+       2,
+       15,
+       22,
+       48
+      ],
+      [
+       "Lokomotyvas",
+       23,
+       4,
+       0,
+       19,
+       12,
+       47
+      ],
+      [
+       "Mastis",
+       12,
+       1,
+       0,
+       11,
+       4,
+       40
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "FK Inkaras Kaunas": [
+     0,
+     4
+    ]
+   },
+   "note": "RSSSF 최종표 한 곳. 마스티스는 12경기 뒤 기권",
+   "check": "ok",
+   "league": "Lithuania|1"
+  },
+  "2. 분데스리가 1998-99": {
+   "src": "https://www.rsssf.org/tablesd/duit99.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "DSC Arminia Bielefeld",
+       34,
+       20,
+       7,
+       7,
+       62,
+       32
+      ],
+      [
+       "SpVgg Unterhaching",
+       34,
+       19,
+       6,
+       9,
+       47,
+       30
+      ],
+      [
+       "SSV Ulm 1846",
+       34,
+       15,
+       13,
+       6,
+       63,
+       51
+      ],
+      [
+       "Hannoverscher SV 96",
+       34,
+       16,
+       9,
+       9,
+       52,
+       36
+      ],
+      [
+       "Karlsruher SC",
+       34,
+       17,
+       5,
+       12,
+       54,
+       43
+      ],
+      [
+       "Tennis-Borussia Berlin",
+       34,
+       15,
+       9,
+       10,
+       47,
+       39
+      ],
+      [
+       "1.FSV Mainz 05",
+       34,
+       14,
+       8,
+       12,
+       48,
+       44
+      ],
+      [
+       "SpVgg Greuter Fürth",
+       34,
+       13,
+       10,
+       11,
+       40,
+       31
+      ],
+      [
+       "FC Sankt Pauli",
+       34,
+       12,
+       9,
+       13,
+       49,
+       46
+      ],
+      [
+       "1.FC Köln",
+       34,
+       12,
+       9,
+       13,
+       46,
+       53
+      ],
+      [
+       "FC Energie Cottbus",
+       34,
+       10,
+       11,
+       13,
+       48,
+       42
+      ],
+      [
+       "SC Rot-Weiß Oberhausen",
+       34,
+       9,
+       14,
+       11,
+       40,
+       47
+      ],
+      [
+       "SV Stuttgarter Kickers",
+       34,
+       11,
+       8,
+       15,
+       38,
+       53
+      ],
+      [
+       "SC Fortuna Köln",
+       34,
+       9,
+       13,
+       12,
+       49,
+       55
+      ],
+      [
+       "FC Gütersloh",
+       34,
+       10,
+       7,
+       17,
+       39,
+       58
+      ],
+      [
+       "KFC Uerdingen 05",
+       34,
+       7,
+       10,
+       17,
+       34,
+       57
+      ],
+      [
+       "SG Wattenscheid 09",
+       34,
+       7,
+       9,
+       18,
+       31,
+       46
+      ],
+      [
+       "TSV Fortuna Düsseldorf",
+       34,
+       5,
+       13,
+       16,
+       35,
+       59
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Fortuna Düsseldorf": [
+     0,
+     17
+    ]
+   },
+   "note": "RSSSF 최종표 한 곳(저장본)",
+   "check": "ok",
+   "league": "Germany|2"
+  },
+  "독일 3부 1998-99": {
+   "src": "https://www.rsssf.org/tablesd/duit99.html",
+   "tables": [
+    {
+     "name": "Regionalliga West/Südwest",
+     "rows": [
+      [
+       "Aachener TSV Alemannia",
+       32,
+       20,
+       4,
+       8,
+       56,
+       38
+      ],
+      [
+       "SV Eintracht Trier",
+       32,
+       18,
+       6,
+       8,
+       62,
+       37
+      ],
+      [
+       "Sportfreunde Siegen",
+       32,
+       15,
+       9,
+       8,
+       48,
+       24
+      ],
+      [
+       "SC Preußen Münster",
+       32,
+       14,
+       11,
+       7,
+       60,
+       36
+      ],
+      [
+       "1.FC Saarbrücken",
+       32,
+       15,
+       8,
+       9,
+       53,
+       38
+      ],
+      [
+       "LR Ahlen",
+       32,
+       15,
+       8,
+       9,
+       55,
+       41
+      ],
+      [
+       "SC Paderborn",
+       32,
+       15,
+       8,
+       9,
+       50,
+       39
+      ],
+      [
+       "Wuppertaler SV",
+       32,
+       16,
+       5,
+       11,
+       62,
+       54
+      ],
+      [
+       "TSV Bayer Leverkusen [Amateure]",
+       32,
+       13,
+       10,
+       9,
+       58,
+       46
+      ],
+      [
+       "SC Verl",
+       32,
+       13,
+       8,
+       11,
+       55,
+       56
+      ],
+      [
+       "1.FC Kaiserslautern [Amateure]",
+       32,
+       11,
+       12,
+       9,
+       62,
+       48
+      ],
+      [
+       "SpVgg Elversberg",
+       32,
+       9,
+       12,
+       11,
+       35,
+       40
+      ],
+      [
+       "FC Homburg/Saar",
+       32,
+       8,
+       12,
+       12,
+       29,
+       49
+      ],
+      [
+       "BV Borussia Dortmund [Amateure]",
+       32,
+       8,
+       9,
+       15,
+       46,
+       57
+      ],
+      [
+       "FSV Salmrohr",
+       32,
+       8,
+       5,
+       19,
+       38,
+       59
+      ],
+      [
+       "SpVgg. Erkenschwick",
+       32,
+       2,
+       9,
+       21,
+       30,
+       77
+      ],
+      [
+       "FC Remscheid",
+       32,
+       2,
+       4,
+       26,
+       23,
+       83
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Bayer 04 Leverkusen II": [
+     0,
+     8
+    ]
+   },
+   "note": "RSSSF 최종표 한 곳(저장본). 레버쿠젠 아마추어 실점은 46 또는 47로 RSSSF가 의문 표시, 파더보른 득점도 50 또는 51",
+   "check": "ok",
+   "league": "Germany|3"
+  }
+ },
+ "map": {
+  "쉬페르리그 1998-99": {
+   "Samsunspor": [
+    0,
+    9
+   ]
+  },
+  "세르비아 1부 1998-99": {
+   "FK Vojvodina Novi Sad": [
+    0,
+    3
+   ]
+  },
+  "2. 분데스리가 1999-00": {
+   "Stuttgarter Kickers": [
+    0,
+    13
+   ]
+  },
+  "MLS 2011": {
+   "Columbus Crew": [
+    0,
+    8
+   ]
+  },
+  "MLS 2012": {
+   "New York Red Bulls": [
+    0,
+    3
+   ]
+  },
+  "엘살바도르 1부 2012-13": {
+   "CD Águila": [
+    0,
+    6
+   ]
+  }
+ }
+}
