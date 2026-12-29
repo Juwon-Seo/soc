@@ -34,16 +34,15 @@ OPP_NAME = {"Alianza Lima": "Club Alianza Lima", "Almagro": "Club Almagro", "And
  "O'Higgins": "CD O'Higgins", "Olimpo": "Club Olimpo", "Olmedo": "CD Olmedo", "Oriente Petrolero": "Club Deportivo Oriente Petrolero", "Palestino": "CD Palestino", "Panionios": "Panionios FC", "Parma": "AC Parma|Parma Calcio 1913", "Partizan": "FK Partizan Belgrade", "Peñarol": "CA Peñarol", "Perugia": "AC Perugia|AC Perugia Calcio", "Piacenza": "Piacenza FC|Piacenza Calcio 1919", "Platense": "Club Atlético Platense",
  "Porto": "FC Porto", "Puerto Montt": "CD Puerto Montt", "Quilmes": "Quilmes AC", "Racing": "Racing Club", "Rangers": "Rangers de Talca", "Ravenna": "US Ravenna", "Reggina": "Reggina Calcio|Reggina 1914", "River Plate": "CA River Plate", "Roma": "AS Roma", "Rosario Central": "CA Rosario Central", "Rosenborg": "Rosenborg BK", "Salernitana": "US Salernitana 1919|US Salernitana", "Sampdoria": "UC Sampdoria", "San Felipe": "Unión San Felipe",
  "San Lorenzo": "CA San Lorenzo de Almagro", "Santos": "Santos FC", "Sparta Prague": "AC Sparta Praha", "São Paulo": "São Paulo Futebol Clube", "Talleres": "CA Talleres", "Torino": "Torino Calcio", "Udinese": "Udinese Calcio", "Unión": "CA Unión (Santa Fe)", "Universidad Católica": "CD Universidad Católica", "Valencia": "Valencia CF", "Vasco da Gama": "Clube de Regatas Vasco da Gama", "Venezia": "AC Venezia 1907|SSC Venezia", "Verona": "Hellas Verona", "Vicenza": "LR Vicenza|Vicenza Calcio", "Vélez Sarsfield": "CA Vélez Sarsfield", "Ñublense": "CD Ñublense"}
-MIN_FIX = {"1994-09-16": 90, "1994-11-09": 34, "1994-11-22": 45, "1994-12-04": 81, "1995-02-10": 90, "1995-03-24": 90, "1995-09-10": 18, "1996-06-29": 78, "2002-12-18": 45, "2003-01-15": 90, "2003-01-23": 90}
-MIN_SURE = {"1994-12-04", "1994-11-09", "1995-02-10", "1995-03-24", "1995-09-10", "1996-06-29", "2002-12-18", "2003-01-15", "2003-01-23"}   # 분을 몰랐다가 확인한 경기(나머지는 90분 추정)
-# 우리 팀 득점자 순서(solofutbol.cl·chuncho.com) — 시각을 모르는 리그 골을 고르게 나눌 때 씀. S=살라스
-ORDER = {"1994-05-07": "SSxxx", "1994-05-15": "xSS", "1994-05-29": "xSxxx", "1994-06-05": "S", "1994-06-11": "SSS", "1994-07-31": "Sx", "1994-09-07": "S", "1994-09-11": "xS", "1994-09-24": "xSSSx", "1994-10-12": "xSSxx", "1994-10-29": "xxxSx", "1994-11-13": "Sxx", "1994-11-19": "SSx", "1994-11-26": "SSSx", "1994-12-14": "xSS",
- "1995-04-02": "xxSSx", "1995-04-16": "Sxxx", "1995-05-06": "xSx", "1995-06-03": "xxSSS", "1995-08-06": "xS", "1995-08-13": "xxS", "1995-08-26": "S", "1995-09-03": "SSS", "1995-09-30": "xSx", "1995-10-08": "xS", "1995-10-22": "xS", "1996-03-30": "S", "1996-06-23": "xxSx", "1996-08-10": "SSx"}
-# (날짜, 순서) 대신 직접 정한 추정: 1994-12-04 '경기 막판' 골인데 81분에 두 번째 경고로 퇴장, 1995-09-10 18분 퇴장 전, 1996-06-29 77분 골키퍼 퇴장 뒤 PK·78분 살라스 퇴장
-EST_FIX = {"1994-12-04": ("78", 0, 0), "1995-09-10": ("9", 0, 0), "1996-06-29": ("77", 2, 0)}
+MIN_FIX = {"1994-09-16": 90, "1994-11-22": 45, "2002-12-18": 45, "2003-01-15": 90, "2003-01-23": 90}
+MIN_SURE = {"2002-12-18", "2003-01-15", "2003-01-23"}   # 분을 몰랐다가 확인한 경기(나머지는 90분 추정)
+# 우리 팀 득점자 순서(solofutbol.cl) — 시각을 모르는 리그 골을 고르게 나눌 때 씀. S=살라스
+ORDER = {"1994-05-07": "SSxxx", "1994-05-15": "xSS", "1994-05-29": "xSxxx", "1994-06-05": "S", "1994-06-11": "SSS", "1994-07-31": "Sx", "1994-09-07": "S", "1994-09-11": "xS", "1994-09-24": "xSSSx", "1994-10-12": "xSSxx", "1994-10-29": "xxxSx", "1994-11-13": "Sxx", "1994-11-19": "SSx", "1994-11-26": "SSSx", "1994-12-04": "S", "1994-12-14": "xSS",
+ "1995-04-02": "xxSSx", "1995-04-16": "Sxxx", "1995-05-06": "xSx", "1995-06-03": "xxSSS", "1995-08-06": "xS", "1995-08-13": "xxS", "1995-08-26": "S", "1995-09-03": "SSS", "1995-09-10": "S", "1995-09-30": "xSx", "1995-10-08": "xS", "1995-10-22": "xS", "1996-03-30": "S", "1996-06-23": "xxSx", "1996-06-29": "xxS", "1996-08-10": "SSx"}
+EST_FIX = {}   # 순서 대신 직접 정한 추정(없음)
 SCORE_FIX = {("1994-11-09", 81): (3, 0), ("1998-02-20", 42): (1, 0)}
 MINUTE_FIX = {}
-PK_YES = {("2006-06-22", 34), ("1995-04-02", 60)}
+PK_YES = {("2006-06-22", 34)}
 A_NO = {("1999-09-19", 45): "살라스가 찔러 준 공을 S. 인자기가 슛했고 부치가 막은 공을 S. 인자기가 다시 넣음(본인 슛 리바운드)",
         ("2005-12-14", 77): "살라스가 얻은 프리킥을 폰세가 직접 넣음(파울 유도)"}
 A_YES = {("1999-12-15", 51), ("2006-04-09", 45), ("2006-05-14", 74), ("2006-09-09", 5)}

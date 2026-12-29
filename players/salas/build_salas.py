@@ -29,7 +29,7 @@ for t in SET:
     else: A_NO.pop(k); A_YES.add(k)
 def in_pan(d): return not (PAN == "B" and d < "1998-07-01") and not (PAN == "C" and "1996-09-01" <= d < "1998-07-01")
 
-# 경기: 수집 표 + 리버 1기(라 이스토리아 리버) + 연감에서 확인한 U칠레 경기
+# 경기: 수집 표 + 리버 1기(라 이스토리아 리버)
 G = {}
 for g in rd("all_games.csv"):
     d = "1997-09-04" if g["date"] == "1997-09-03" else g["date"]
@@ -44,9 +44,6 @@ for r in RIV:
     G[r["date"]] = {"date": r["date"], "comp": r["comp"], "round": rnd, "ha": r["ha"], "team": "River Plate", "opp": r["opp"], "gf": r["gf"], "ga": r["ga"], "min": r["min"], "sub_in": "", "sub_out": "", "goals": len(n), "est": 0}
     for x in n:
         m, s = x.split(":"); EVENTS.append({"date": r["date"], "opp": r["opp"], "type": "goal", "minute": m, "minute_fixed": m, "gf_before": s.split("-")[0], "ga_before": s.split("-")[1], "pk_word": "1" if (r["date"], m) == ("1998-03-01", "49") else "0", "scorer": "Marcelo Salas"})
-for r in rd("uchile_added_chuncho.csv"):
-    if r["date"] in G: sys.exit("이미 있는 경기 " + r["date"])
-    G[r["date"]] = dict(r, team="Universidad de Chile", min=r["min"] or "90", sub_in="", sub_out="", goals=0, est=int(r["est"]))
 for d, ty, m, a, b, s in EV_ADD:
     EVENTS.append({"date": d, "opp": G[d]["opp"], "type": ty, "minute": m, "minute_fixed": m, "gf_before": a, "ga_before": b, "pk_word": "0", "scorer": s})
     if ty == "goal": G[d]["goals"] = int(G[d]["goals"]) + 1
