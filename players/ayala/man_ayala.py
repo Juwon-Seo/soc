@@ -32,12 +32,12 @@ OPP_NAME = {
     "Spartak de Moscú": "Spartak Moscow", "Sturm Graz": "SK Sturm Graz", "Tenerife": "CD Tenerife", "Tigre": "Club Atlético Tigre", "Torino": "Torino FC", "Udinese": "Udinese Calcio", "Verona": "Hellas Verona",
     "Vicenza": "Vicenza Calcio", "Vélez Sarsfield": "CA Vélez Sarsfield", "Xerez": "Xerez CD",
 }
-# 원자료에 없던 경기(판정 단계에서 찾음): 코파 이탈리아 결승 두 경기(calcionapoli24 명단), 2009-03-14 알라베스전(시즌 출전 28경기 2,445분 + 다음 경기 출장 정지)
+# 원자료에 없던 경기(판정 단계에서 찾음): 코파 이탈리아 결승 두 경기(calcionapoli24 명단), 2009-03-14 알라베스전(miguelangelsanz.blogia.com 명단·교체)
 ADD_GAMES = [("1997-05-08", "CIT", "결승 1차", "H", "SSC Napoli", "Vicenza", 1, 0, 90), ("1997-05-29", "CIT", "결승 2차", "A", "SSC Napoli", "Vicenza", 0, 3, 120),
              ("2009-03-14", "ES2", "28", "A", "Real Zaragoza", "Deportivo Alavés", 2, 2, 90)]
-# 90분 추정: 코파 이탈리아 3경기(시즌 합계로 출전만 확인), 알라베스전
-MIN_EST = {"1995-08-31", "1997-09-03", "1997-09-24", "2009-03-14"}
-MIN_FIX = {"1999-10-20": 45, "2000-01-12": 45, "1996-03-10": 1, "2000-01-06": 1, "2010-11-14": 1}   # 하프타임 투입 45분, 추가시간 투입 1분
+# 90분 추정: 코파 이탈리아 페루자전 2경기(시즌 합계로 출전만 확인)
+MIN_EST = {"1997-09-03", "1997-09-24"}
+MIN_FIX = {"1995-08-31": 90, "1999-10-20": 45, "2000-01-12": 45, "1996-03-10": 1, "2000-01-06": 1, "2010-11-14": 1}   # 하프타임 투입 45분, 추가시간 투입 1분, 레체전은 wlecce.it 명단·교체로 선발 90분
 MINUTE_FIX = {}
 A_NO = {("2007-09-01", 74): "아얄라의 헤더를 상대 가라이가 걷어낸 공을 올리베이라가 넣음"}
 ADD_ASSISTS, ADD_GOALS = [], []

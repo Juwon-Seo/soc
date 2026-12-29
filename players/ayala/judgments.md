@@ -9,10 +9,10 @@
 
 ## 2. 원자료에 더한 경기 3개
 - 1997-05-08 비첸차(H 1-0) 90분, 05-29 비첸차(A 0-3 연장) 120분, 코파 이탈리아 결승: calcionapoli24.it 명단, 교체 없음.
-- 2009-03-14 알라베스(A 2-2): adnzaragocista.com 시즌표 28경기 28선발 2,445분, 나머지 27경기 2,356분 → 한 경기 차이. modestino.blogspot(03-21) 다음 경기 출장 정지. 영어 위키백과도 28경기. 명단 실물은 못 봄(검색 요약만) → 90분 추정.
+- 2009-03-14 알라베스(A 2-2): adnzaragocista.com 시즌표 28경기 28선발 2,445분, 나머지 27경기 2,356분 → 한 경기 차이. modestino.blogspot(03-21) 다음 경기 출장 정지. 영어 위키백과도 28경기. **추가 조사에서 명단 확인**(10절): 선발, 교체 세 번에 없음 → 90분(추정 표시 뺌).
 
-## 3. 추정으로 넣은 코파 이탈리아 3경기(골·도움 없음)
-- 1995-08-31 레체, 1997-09-03·09-24 페루자. 시즌 합계와 팀이 치른 경기 수로 유일하게 정해짐. 페루자전 날짜는 it.wikipedia 대회 문서·todor66(3일·24일), 나폴리 시즌 문서는 2일·23일.
+## 3. 추정으로 넣은 코파 이탈리아 2경기(골·도움 없음)
+- 1997-09-03·09-24 페루자. 시즌 합계와 팀이 치른 경기 수로 유일하게 정해짐(1995-08-31 레체는 명단 확인, 10절). 페루자전 날짜는 it.wikipedia 대회 문서·todor66(3일·24일), 나폴리 시즌 문서는 2일·23일.
 - 1996-97은 위키백과 6경기 중 4경기 확인. 남은 2경기는 몬차·페스카라·인테르 두 경기 중 어느 것인지 몰라 넣지 않음.
 
 ## 4. 도움
@@ -22,8 +22,8 @@
 ## 5. 골
 - 2001-04-04 아스널: 41분(영어 위키백과 녹아웃 문서, 다른 선수의 저장 자료), ciberche만 31분.
 - 2006-10-31 샤흐타르 68: 도움자는 모레티/모리엔테스로 갈림(점수 영향 없음).
-- 2008-11-22 에이바르 71: 득점 3곳(aupazaragoza, modestino.blogspot, adnzaragocista), 시각은 한 곳(73분이라는 것은 검색 요약만).
-- 2009-02-28 무르시아 54: 득점 2곳(aupazaragoza, adnzaragocista 득점자 목록), 시각은 한 곳.
+- 2008-11-22 에이바르 71: 득점 3곳(aupazaragoza, modestino.blogspot, adnzaragocista), 시각도 확인(10절, 73분이라는 것은 검색 요약만).
+- 2009-02-28 무르시아 54: 득점 3곳, 시각은 aupazaragoza의 경기 글과 상대 전적표(10절).
 - 2009-04-18 힘나스틱: 79분(저장 자료 78분).
 - 자책골 3개(1998-03-22, 2005-10-27, 2008-02-23)는 골 아님.
 
@@ -42,3 +42,20 @@
 
 ## 9. 검증(복사본)
 - 기존 605명의 SOC·경기·골·도움·분·3/5-peak·CAR 모두 같음, 추가 ayala. 순위 도구 다섯 개 이동 0(ayala 3행 확정 뒤), 통합표 충돌 0, 페이지 오류 0. 전체 스냅숏(탭 글자)은 돌리지 않음.
+
+## 10. 추가 조사(2026-12-29, 경기·골·도움·분·점수 모두 그대로, 추정 표시 2경기만 뺌)
+- 2009-11-01 알메리아 36 풀리도: 세 번째 출처 rz1932historia.webnode.es(알메리아 전적) "Pulido remata en el punto de penalti tras un cabezazo de Ayala el 2-0". miguelangelsanz.blogia.com 글은 "Botó el balón Jorge López desde un córner y se tocó por enésima vez el esférico por arriba, hasta que llegó a los dominios de Pulido"(이름 없음, 반대 아님) → 확인.
+- 2008-11-22 에이바르 71: miguelangelsanz.blogia.com 13ª jornada "Ayala, en un córner en el minuto 71, lo sentenció en un cabezazo", 득점란 "3-0. min.71. Ayala" → 시각 확인. aupazaragoza 상대 전적표도 71'.
+- 2009-02-28 무르시아 54: aupazaragoza 상대 전적표 "Ayala 54'"(같은 사이트지만 경기 글과 다른 표, 무르시아 골 시각이 44분/45+1분으로 다름). miguelangelsanz.blogia.com 26ª jornada는 장면 확인("se propulsó hacia el cielo en un lanzamiento de córner abierto por Caffa"), 시각은 없음 → 다른 사이트의 시각은 못 찾음, 54분 유지.
+- 2009-04-18 힘나스틱 79: aupazaragoza 79분 유지(miguelangelsanz 글에도 골 장면, 도움자 이름 없음. 검색 요약에 78·79·81분).
+- 2009-03-14 알라베스: miguelangelsanz.blogia.com 28ª jornada 명단에 Ayala(5) 선발·경고, 교체는 58 에레라/호르헤 로페스, 58 송고오/추스 에레로, 81 파레데스/피뇰. "Pulido, Ayala y Paredes cerraron atrás" → 90분 확인.
+- **넣지 않은 도움 후보: 2009-03-14 알라베스 88 아리스멘디(1-2 → 2-2)**. "아얄라가 머리로 넘긴 공을 아리스멘디가 밀어 넣음"은 svenskafans.com 글의 검색 요약에만 있음(열지 않을 곳이라 열지 않음). 직접 연 글은 "dos remates … nacidos en sendos balones parados"까지만. 반대 근거도 없음. 넣으려면 열 수 있는 글이나 영상(유튜브 ETB1 골 모음)으로 확인해야 함.
+- 1995-08-31 레체: wlecce.it 경기표(id_partita=1141) 명단 "Taglialatela, Ayala, Tarantino, Pari, Cruz, Bordin …", 나폴리 교체는 61 디 나폴리/보고시안뿐 → 선발 90분 확인.
+- 1997-09-03·24 페루자, 1996-97 코파 이탈리아 나머지 2경기(몬차·페스카라·인테르 두 경기): 검색 네 번, 명단 못 찾음 → 그대로.
+- 나폴리(1995~98)·밀란(1998~2000) 도움: tuttofotosport.it 경기 글(출전 중 도움자를 모르는 골이 있는 세리에A 경기)에서 아얄라 도움 없음. 다른 사람으로 나온 것: 1996-04-10 토리노(보고시안, 프리킥 헤더), 1997-05-11 로마(카차, 크라손의 크로스), 1997-05-25 인테르 32분은 아얄라 헤더 뒤 혼전에서 인스 자책골(도움 아님), 1999-09-25 볼로냐 8분은 아얄라 → 비어호프 → 웨아(도움은 비어호프). 1995-96과 1996-97 글은 장면 묘사가 없는 것이 많아 '없음 확인'이 아니라 '자료 없음'이 섞여 있음. 밀란 코파 아탈란타 2경기(14 셰브첸코, 65 굴리)의 도움자는 못 찾음.
+- 1997-05-15 라치오 10: tuttofotosport는 에스포시토의 프리킥(저장 자료는 페키아) — 아얄라 골의 도움자 차이, 점수 영향 없음.
+- 발렌시아: ciberche의 아얄라 도움 목록(전 시즌)이 2003-10-29·12-11 두 개뿐. 저장소 동료 자료(tm_events)를 날짜로 다시 훑어도 아얄라 도움은 셀타전 하나. 검색에서도 새 장면 없음.
+- 사라고사: miguelangelsanz.blogia.com 경기 글 약 35개(2008-09 대부분, 2007-08·2009-10은 일부 득점 경기)에서 새 도움 없음. 2007-09-01 라싱 산탄데르 골은 같은 묘사(가라이가 걷어낸 공) → 제외 유지.
+- 2001-04-04 아스널 41분, 2006-10-31 샤흐타르 도움자: 새로 연 출처 없음(arseweb 404) → 유지.
+- 라싱 951분/862분: infobae 목록에도 도중 교체가 없음. racinghoy.blogspot.com의 2010-12-03 "28분 유이로 교체"는 필루드 이야기(파히나12 교체란 "73m Lluy por Pillud") → 90분 유지. 도움 자료는 새로 못 찾음.
+- 막힌 곳·열지 않은 곳: presentesporelescudo.es·inter-calcio.it(봇 확인 화면), statshub.sportradar(403), football-napoli.net(403), obiettivo-milan.it(ClaudeBot 금지), areanapoli.it(robots로 자동 접속을 넓게 막음), stevenaxe.altervista(열지 않음), raffydave.altervista(503).
