@@ -1,0 +1,20 @@
+{
+ "preset": "diouf", "name": "엘하지 디우프", "prefix": "EHD",
+ "clubs": [
+  {"key": "socehd", "name": "소쇼", "short": "소쇼", "years": "1998~1999", "until": "1999-07-01"},
+  {"key": "renehd", "name": "스타드 렌", "short": "렌", "years": "1999~2000", "until": "2000-07-01"},
+  {"key": "lenehd", "name": "RC 랑스", "short": "랑스", "years": "2000~2002", "until": "2002-07-01"},
+  {"key": "livehd", "name": "리버풀", "short": "리버풀", "years": "2002~2004", "until": "2004-08-01"},
+  {"key": "bolehd", "name": "볼턴 원더러스", "short": "볼턴", "years": "2004~2008", "until": "2008-07-01"},
+  {"key": "sunehd", "name": "선덜랜드", "short": "선덜랜드", "years": "2008~2009", "until": "2009-01-29"},
+  {"key": "blbehd", "name": "블랙번 로버스", "short": "블랙번", "years": "2009~2011", "until": "2011-01-31"},
+  {"key": "ranehd", "name": "레인저스", "short": "레인저스", "years": "2011", "until": "2011-07-01"},
+  {"key": "donehd", "name": "돈캐스터 로버스", "short": "돈캐스터", "years": "2011~2012", "until": "2012-07-01"},
+  {"key": "leeehd", "name": "리즈 유나이티드", "short": "리즈", "years": "2012~2014", "until": null}],
+ "season": {"calendar": [], "jul10": ["renehd", "lenehd"], "jul1": []},
+ "pos": "RW", "pos_sub": ["LW", "CF"], "flag": "SN", "retired": true,
+ "colors": {
+  "socehd": ["#F1C419", "#004998"], "renehd": ["#FF0000", "#000000", "#FFFFFF"], "lenehd": ["#FF0000", "#FFD700"], "livehd": ["#C8102E", "#FFFFFF"], "bolehd": ["#FFFFFF", "#263C7E", "#CE1126"],
+  "sunehd": ["#EB172B", "#FFFFFF", "#000000"], "blbehd": ["#009EE0", "#FFFFFF"], "ranehd": ["#1B458F", "#FFFFFF", "#E51636"], "donehd": ["#FF0000", "#FFFFFF"], "leeehd": ["#FFFFFF", "#1D428A", "#FFCD00"]},
+ "hon": {"t": {"LG": ["10/11 레인저스"], "LC": ["2011 레인저스", "2003 리버풀"]}, "o": [], "a": {"AFR": ["2002 리버풀", "2001 랑스"]}}
+}
