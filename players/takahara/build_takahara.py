@@ -79,7 +79,7 @@ for ev in EVENTS:
         elo, lab, src = MAN_ELO.get(d, 1500), rl, "순위표 + 순위 도구"
         if d not in MAN_ELO: NOLAB[d] = (name, rl)
     ko = ko_of(g, comp)
-    row = ["g" if goal else "a", name, elo, comp, mi, gf, ga, ko, int(goal and ev.get("pk_word") == "1"), d, et, dm, lab, 0 if goal else SCORER.get(ev["scorer"], ev["scorer"])] + ([TIE[d]] if d in TIE else [])
+    row = ["g" if goal else "a", name, elo, comp, mi, gf, ga, ko, int(goal and (ev.get("pk_word") == "1" or (d, mt) in PK_FIX)), d, et, dm, lab, 0 if goal else SCORER.get(ev["scorer"], ev["scorer"])] + ([TIE[d]] if d in TIE else [])
     if why: EXCL.append(row + [why]); continue
     E.append(row); ELO_SRC.append((d, name, elo, lab, src))
     f = [int(v) for v in g["score_real_club_opp"].split("-")]
