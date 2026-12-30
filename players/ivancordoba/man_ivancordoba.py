@@ -9,7 +9,7 @@ def comp_of(g):
 # 인테르 경기 가운데 같은 날짜 동료 자료가 없는 경기의 대회 코드
 COMP_D = {"2000-09-17": "dc", "2001-09-20": "elq", "2001-09-27": "elq"}
 # 날짜: 원자료 -> 기존 동료 자료의 날짜(현지 날짜와 다른 것으로 보이는 것은 judgments.md에 보고)
-DATE_FIX = {"2000-09-17": "2000-09-18", "2000-11-23": "2000-11-21", "2000-12-13": "2000-12-14"}
+DATE_FIX = {"2000-11-23": "2000-11-21", "2000-12-13": "2000-12-14"}
 OPP_NAME = {"Argentinos Juniors": "AA Argentinos Juniors", "Belgrano": "Club Atlético Belgrano", "Boca Juniors": "CA Boca Juniors", "Chacarita Juniors": "CA Chacarita Juniors", "Colo-Colo": "CSD Colo-Colo", "Colón": "CA Colón", "Corinthians": "Sport Club Corinthians Paulista", "Cruzeiro": "Cruzeiro Esporte Clube",
  "Estudiantes": "Club Estudiantes de La Plata", "Ferro Carril Oeste": "Club Ferro Carril Oeste", "Gimnasia Jujuy": "Club Atlético Gimnasia y Esgrima (Jujuy)", "Gimnasia La Plata": "Club de Gimnasia y Esgrima La Plata", "Gimnasia y Tiro": "Club de Gimnasia y Tiro", "Huracán": "CA Huracán", "Independiente": "CA Independiente", "Instituto": "Instituto ACC",
  "Lanús": "CA Lanús", "Newell's Old Boys": "CA Newell's Old Boys", "Palmeiras": "Sociedade Esportiva Palmeiras", "Platense": "Club Atlético Platense", "Racing Club": "Racing Club", "River Plate": "CA River Plate", "Rosario Central": "CA Rosario Central", "São Paulo": "São Paulo Futebol Clube", "Talleres": "CA Talleres", "Unión": "CA Unión (Santa Fe)",

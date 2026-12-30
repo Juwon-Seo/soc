@@ -23,7 +23,7 @@ build_ivancordoba.py의 `PAN=A|B|C`로 판, `SET=`으로 쟁점을 바꿔 잴 �
 - 산로렌소에서 뛰지 않은 5경기: 1998-04-15, 08-23, 09-06, 10-11, 1999-10-31.
 
 ## 골
-- 9번째 골 = 1998-09-27 로사리오 센트랄 83분(3-1에서 4-1). estadisticascasla 한 곳, 스코어 4-1은 RSSSF도 같음.
+- 9번째 골 = 1998-09-27 로사리오 센트랄 83분(3-1에서 4-1). 두 곳: estadisticascasla(83분)와 historiayfutbol(http://josecarluccio.blogspot.com/2012/11/argentina-1ra-division-afa-torneo.html) "27/09/1998 en Flores: San Lorenzo 4 (Alberto F. Acosta, Néstor R. Gorosito, Raúl E. Estévez e Iván R. Córdoba Sepúlveda), Rosario Central 1". 분은 앞의 한 곳.
 - 1998-10-18 우니온은 박물관 61(후반 16분), estadisticascasla 60 → 61.
 - PK 3개: 1999-08-13·11-14는 박물관과 RSSSF, 11-18은 박물관과 estadisticascasla("Penal convertido"). 1999-12-07 파우메이라스전 16분 PK는 막힘.
 - 2006-01-21 팔레르모 76: 헤더가 테를리치에게 맞고 들어감. 저장본·inter.it 모두 득점자 코르도바(피구 도움 행이 이미 수록됨) → 골.
@@ -34,8 +34,8 @@ build_ivancordoba.py의 `PAN=A|B|C`로 판, `SET=`으로 쟁점을 바꿔 잴 �
 |---|---|---|---|---|
 | 2000-02-09 | 칼리아리 | 90 | 비에리 | 저장본(패스) 한 곳. inter.it 2933 "Grande azione solitaria di Vieri che salta Zebina, si accentra" |
 | 2000-09-14 | 루흐 호주프 | 71 | 로비 킨 | 저장본 + inter.it 3073(머리로 떨굼) |
-| 2001-02-25 | 우디네세 | 90 | 페란테 | 저장본(머리) 한 곳. inter.it 2608 "Gran gol di rapina"(도운 사람 없음) |
-| 2002-03-30 | 피오렌티나 | 62 | 비에리 | 저장본(머리) 한 곳. inter.it 3320·StatMuse는 도움을 적지 않음 |
+| 2001-02-25 | 우디네세 | 90 | 페란테 | 저장본(머리) + goal.com "rimessa laterale di Brocchi per la spizzata aerea di Cordoba che pesca Ferrante, lesto ad insaccare" (https://www.goal.com/it/notizie/ferrante-inter-cinque-mesi-un-goal-ritorno-torino/1l3vmtkjbt2mi1de8ucq3umw8q) |
+| 2002-03-30 | 피오렌티나 | 62 | 비에리 | 저장본(머리) + tuttofotosport.it "Recoba disegna una traiettoria precisa dalla bandierina, Cordoba anticipa tutti di testa e il pallone arriva nell'area piccola, dove Christian Vieri è il più rapido"(https://www.tuttofotosport.it/2026/12/21/fiorentina-inter-2001-2002-0-1/), sempreinter.com "latched on to a stray header from Cordoba following a Recoba corner-kick"(2021-09-21 글) |
 | 2003-02-09 | 레지나 | 10 | 비에리 | 저장본 + inter.it 3362(왼쪽 크로스) |
 | 2004-04-04 | 유벤투스 | 47 | 스탄코비치 | 저장본 + inter.it 3431(플릭 헤더) |
 | 2005-03-20 | 피오렌티나 | 53 | 베론 | 저장본 + inter.it 3486(내준 공) |
@@ -44,10 +44,10 @@ build_ivancordoba.py의 `PAN=A|B|C`로 판, `SET=`으로 쟁점을 바꿔 잴 �
 | 2008-10-19 | 로마 | 5 | 이브라히모비치 | 저장본 + inter.it 3722(긴 패스) |
 - 칼리아리: 단독 돌파는 그 앞의 패스와 모순되지 않고 다른 도움자를 적은 곳도 없어 관례대로 넣음. 반대 근거로 보면 SOC 40.22.
 - 머리로 떨군 공은 상대·골대에 맞지 않고 동료에게 바로 간 것이라 도움(마테라치 때 정한 기준과 같음).
-- 한 곳뿐 3개와 레체전은 WebSearch로 이탈리아 경기 글을 더 찾았으나 도움자를 적은 글을 못 찾음.
+- 추가 조사(2026-12-30): 우디네세·피오렌티나는 두 곳으로 확인. 한 곳뿐은 칼리아리 하나(이탈리아어·영어 다섯 번 검색, 도움자를 적은 글 없음. archiviorossoblu.it은 스크립트로만 그려져 내용을 못 봄).
 
 ## 쉬퀴르 도움 후보(고치지 않음)
-- 2000-09-24 레체전 67분 코르도바 골(0-1): inter.it 2926 "il passaggio è teso e rasoterra. Dopo una sponda di Sukur Cordoba si avventa sulla traiettoria e fulmina Chimenti". 준 장면이 분명한 한 곳, 저장본은 도움 없음. 다른 글은 못 찾음. 넣으면 쉬퀴르 SOC 302.78 → 303.36, 10-peak 24.10 → 24.15, CAR 87.51 → 87.57.
+- 2000-09-24 레체전 67분 코르도바 골(0-1): inter.it 2926 "il passaggio è teso e rasoterra. Dopo una sponda di Sukur Cordoba si avventa sulla traiettoria e fulmina Chimenti". 준 장면이 분명한 한 곳, 저장본은 도움 없음. 추가 조사: wlecce.it(partita 1165)은 "su punizione di Recoba il cileno in mischia si ritrova la palla sui piedi e batte Chimenti"로 쉬퀴르를 적지 않음(혼전 중 공을 받음. 도움을 확인하지도 다른 도움자를 대지도 않음). 쉬퀴르는 선발로 74분까지 뛰어(wlecce.it·inter.it) 66분에 경기장에 있었음. 튀르키예어 검색 세 번에는 경기 글 없음. 넣으면 쉬퀴르 SOC 302.78 → 303.36, 10-peak 24.10 → 24.15, CAR 87.51 → 87.57.
 
 ## 날짜
 - 동료 기존 행에 맞춤: 레체 2000-09-18(원자료·inter.it 2925 "17 Settembre 2000 20:30" → 기존 세도르프·로비 킨 행이 틀린 것으로 보임), 헤르타 2000-11-21, 파르마 2000-12-14.

@@ -1,21 +1,22 @@
 # 모하메드 시소코(Mohamed Sissoko) 판정 기록
 
-프리셋 `sissoko`, 접두어 SSK, 선수 id 6119. 결과: 408경기 16골(PK 0) 10도움 27,317분. 복사본 SOC 27.21(621명 중 608위), 최고 3/5/10시즌 3.73/3.58/2.62, 커리어 점수 9.92(611위).
+프리셋 `sissoko`, 접두어 SSK, 선수 id 6119. 결과: 408경기 16골(PK 0) 11도움 27,317분. 복사본 SOC 27.59(621명 중 607위), 최고 3/5/10시즌 3.85/3.65/2.66, 커리어 점수 10.16(611위).
 첫 경기 2003-08-30 바야돌리드(ciberche.net), 마지막 2019-05-17 그르노블(globalsportsarchive.com, 89분 교체), 은퇴 발표 indiansuperleague.com 2020-01-16 기사.
 
-## 1. 쟁점 (넣은 값 27.21 기준)
+## 1. 쟁점 (넣은 값 27.59 기준)
 | 날짜·상대·분 | 내용 | 판정 | 근거 | 반대로 하면 SOC / 커리어 |
 |---|---|---|---|---|
-| 2010-10-30 밀란 65 델 피에로 | 도움 | 넣음 | uefa.com "pounced … after Mohamed Sissoko had mis-hit a shot", 저장된 경기 기록 Pass. 슛이 동료에게 곧바로 이어진 것은 도움(v1.311 관례) | 26.57 / 9.73 |
-| 2010-12-12 라치오 90+3 크라시치 | 도움 | 넣음 | vnexpress.net "Sissoko chuyền dài lên cho Krasic", 저장된 경기 기록 Pass. 크라시치의 공이 골키퍼 손에 맞고 들어감(공식 득점자 크라시치) | 24.72 / 9.44 |
-| 2008-09-14 우디네세 67 아마우리 | 도움 | 뺌 | 저장된 경기 기록 한 곳(유형 빈칸). juvefanclub.blogspot.com에 옮겨진 문자 중계 "sandwiched but the ball squirts loose to Amauri" | 28.70 / 10.86 |
-| 2017-10-07 페르세그레스 51 셉티안 다비드 | 도움 | 뺌 | globalsportsarchive 한 곳. 인도네시아 글 검색 2회, 장면 글 없음 | 27.59 / 10.16 |
-| 2010-09-30 맨시티 10 이아퀸타 | 도움 | 뺌 | 쓸 수 있는 근거 없음. UEFA 경기 자료는 마르키시오 | 28.41 / 10.50 |
-| 2009-12-05 인테르 58 마르키시오 | 슛 리바운드 | 뺌 | 규칙 | 28.80 / 10.08 |
-| 2015-10-31 장쑤 24 뎀바 바 | PK 유도 | 뺌 | 규칙 | 27.72 / 9.92 |
-| 2017-06-15 페르세그레스 25 | 골 | 넣음 | globalsportsarchive, medcom.id(25분 헤더), bola.com(24분) | 26.81 / 9.72 |
-| 2018-01-26 아틀란테 66 | 골 | 넣음 | globalsportsarchive, futboltotal.futbol | 26.92 / 9.92 |
+| 2010-10-30 밀란 65 델 피에로 | 도움 | 넣음 | uefa.com "pounced … after Mohamed Sissoko had mis-hit a shot", 저장된 경기 기록 Pass. 슛이 동료에게 곧바로 이어진 것은 도움(v1.311 관례) | 26.95 / 9.97 |
+| 2010-12-12 라치오 90+3 크라시치 | 도움 | 넣음 | vnexpress.net "Sissoko chuyền dài lên cho Krasic", 저장된 경기 기록 Pass. 크라시치의 공이 골키퍼 손에 맞고 들어감(공식 득점자 크라시치) | 25.10 / 9.68 |
+| 2008-09-14 우디네세 67 아마우리 | 도움 | 뺌 | 저장된 경기 기록 한 곳(유형 빈칸). juvefanclub.blogspot.com에 옮겨진 문자 중계 "Sissoko pushes forward and is sandwiched but the ball squirts loose to Amauri"(두 수비수 사이에 끼어 흘러나온 공, 준 패스가 아님). 추가 조사: 이탈리아어·러시아어·프랑스어·영어 검색 7회, 장면을 적은 다른 글 없음(sport.ua는 봇 확인 화면, gazeta.ru는 본문이 비어 나옴, tuttojuve.com 회고 글에는 장면 없음). 여전히 한 곳 | 29.08 / 11.11 |
+| 2017-10-07 페르세그레스 51 셉티안 다비드 | 도움 | 넣음(두 곳) | globalsportsarchive, liputan6.com/bola/read/3120923 "Mitra Kukar menyamakan kedudukan setelah umpan matang Mohamed Sissoko dituntaskan Septian David Maulana" | 27.21 / 9.92 |
+| 2010-09-30 맨시티 10 이아퀸타 | 도움 | 뺌 | 쓸 수 있는 근거 없음. UEFA 경기 자료는 마르키시오 | 28.79 / 10.75 |
+| 2009-12-05 인테르 58 마르키시오 | 슛 리바운드 | 뺌 | 규칙 | 29.18 / 10.32 |
+| 2015-10-31 장쑤 24 뎀바 바 | PK 유도 | 뺌 | 규칙 | 28.10 / 10.16 |
+| 2017-06-15 페르세그레스 25 | 골 | 넣음 | globalsportsarchive, medcom.id(25분 헤더), bola.com(24분) | 27.19 / 9.91 |
+| 2018-01-26 아틀란테 66 | 골 | 넣음 | globalsportsarchive, futboltotal.futbol | 27.30 / 10.16 |
 | 2016-10-17 케랄라 68 | 굴절 골 | 넣음 | 대회 공식 기록 | - |
+| 2006-04-26 웨스트햄 19 시세 | 도움 | 넣음 | lfchistory.net과 저장된 경기 기록 두 곳. 영어·프랑스어 검색 2회, 열 수 있는 장면 글은 못 찾음 | 재지 않음 |
 
 ## 2. 출전
 | 경기 | 판정 | 근거 |

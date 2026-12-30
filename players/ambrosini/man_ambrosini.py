@@ -28,7 +28,8 @@ def name_of(g):
     if o.startswith("Torino"): return "Torino Calcio" if d < "2005-07-01" else "Torino FC"
     if "Pescara" in o: return "Pescara Calcio" if d < "2009-07-01" else "Delfino Pescara 1936"
     return OPP_NAME.get(o, o)
-ADD_GAMES, ADD_GOALS, ADD_ASSISTS = [], [], []
+ADD_GAMES, ADD_GOALS = [], []
+ADD_ASSISTS = [("2009-05-10", "Juventus FC", "57", "0", "0", "Clarence Seedorf")]   # 헛맞힌 공이 세도르프에게 곧바로 이어진 골
 MIN_FIX = {"2012-01-18": 120, "2005-04-12": 90}   # 연장까지 뜀(교체 없음) · 중단 경기는 수록된 밀란·인테르 선수와 같게
 MIN_EST = {"1994-08-31"}
 MINUTE_FIX = {}

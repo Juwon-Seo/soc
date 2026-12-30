@@ -10,8 +10,11 @@
 - 2017-05-21 에버턴 8 베예린: 데이터셋 + StatMuse 통산 합계(32)는 이 골을 넣어야 맞음. 포포투 "contrived to send the ball away from goal from three yards … fell perfectly for Bellerin". 상대·키퍼·골대를 거치지 않음 → 같은 규칙(사용자 확정), 알데르베이럴트 2023-12-17·2024-01-21 선례와 같게 넣음.
 그대로 둔 쟁점
 - 2010-11-09 토트넘 67 기안: 두 번째 출처 확보. foxsports.com "Confusion … between William Gallas and Younes Kaboul allowed Danny Welbeck's pass through to Gyan".
-- 2012-10-20 스토크 65 루니: 데이터셋 + StatMuse. 스포츠몰은 코너를 수비가 처리하지 못했다고만 적음(웰벡 언급 없음, 다른 도움자도 없음). stretford-end.com에는 장면 없음.
-- 2012-03-15 빌바오 80 루니(저장 기록), 2013-08-11 실드 59 판페르시(데이터셋 계열): 한 곳뿐, 2014년 8월 이전 선례대로 넣음. the42.ie 중계는 루니가 가운데서 공을 잡아 감아 찼다고만 적음.
+- 2012-10-20 스토크 65 루니: 데이터셋 + StatMuse. 스포츠몰은 코너를 수비가 처리하지 못했다고만 적음(웰벡 언급 없음, 다른 도움자도 없음). stretford-end.com에는 장면 없음. 추가 조사: 아이리시이그재미너 "Van Persie's low cross bobbed about in the six-yard area before rolling to the far post"(웰벡 언급 없음). 구단 글 전재(ryangiggs.cc)는 검색 결과에 코너가 쇼크로스를 스치고 웰벡에게 맞아 루니에게 갔다고 나오나 서버 오류(500)로 본문을 못 열어 근거로 세지 않음. 뒤집는 근거 없음 → 유지.
+- 2012-03-15 빌바오 80 루니(저장 기록): 한 곳뿐, 2014년 8월 이전 선례대로 넣음. the42.ie·periodistadigital.com·스포츠몰·UEFA·스카이 글은 루니의 슛만 적음(웰벡 언급 없음, 다른 도움자도 없음). 웰벡 68분 교체 투입.
+- 2013-08-11 실드 59 판페르시: 추가 조사로 확인. 웸블리 스타디움 공식 글 "played the ball neatly from left to right, through Evra, Cleverley and Welbeck until it reached Van Persie just inside the area" + 데이터셋.
+- 2013-01-01 위건 88 판페르시: 데이터셋 + StatMuse + 올드트래퍼드페이스풀 "Danny Welbeck – Assisted Robin's second goal".
+- 2013-03-02 노리치 90 루니: 데이터셋 + StatMuse + 스포츠몰 중계 "Welbeck feeds Rooney about 25 yards from goal"(중계 시각 89분).
 - 2018-10-07 풀럼 49 라카제트: 데이터셋(헤더) + 스카이스포츠 경기 단위 1도움. 나머지 골 도움자 몬레알·오바메양·베예린·램지 → 이 골로 좁혀짐.
 - 2022-05-22 웨스트햄 80 그로스: 데이터셋 + 90min 1골 1도움. 나머지 골 도움자 마치·그로스 → 이 골로 좁혀짐.
 - 2024-11-02 리버풀 14 카디올루: 데이터셋 + 스포츠몰, 웰벡이 살짝 닿은 공 → 같은 팀 선수가 닿은 연결이라 넣음.
