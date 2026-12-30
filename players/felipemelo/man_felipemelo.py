@@ -59,10 +59,12 @@ OPP_NAME = {"AA Ponte Preta": "Associação Atlética Ponte Preta", "Ponte Preta
 NAME_D = {}
 ADD_GAMES, ADD_GOALS = [], []
 # 더할 도움: (날짜, 원자료 상대 이름, 시각, 우리·상대 골 전 득점, 득점자)
-ADD_ASSISTS = []
+ADD_ASSISTS = [("2001-11-15", "São Paulo", "33", 0, 1, "Anderson Alves"), ("2005-10-30", "Valencia CF", "29", 0, 1, "David Aganzo"), ("2005-12-11", "Getafe CF", "19", 0, 0, "Antoñito"),
+ ("2006-02-26", "Deportivo Alavés", "72", 1, 2, "Wilfried Dalmat"), ("2006-04-23", "Getafe CF", "38", 0, 1, "Antoñito"), ("2006-05-04", "Real Madrid CF", "75", 0, 3, "Sergio Matabuena"),
+ ("2008-12-07", "Torino FC", "43", 1, 0, "Alberto Gilardino")]
 # 시각을 모르는 골: 날짜 -> (추정 시각, 우리·상대 골 전 득점)
 GOAL_EST = {"2002-04-28": ("45", 2, 1)}
-MIN_FIX, MIN_EST = {"2004-10-16": 23, "2018-08-30": 3}, {"2004-10-16"}
+MIN_FIX, MIN_EST = {"2004-10-16": 23, "2018-08-30": 3, "2001-11-15": 75}, {"2004-10-16"}
 MINUTE_FIX = {}
 # 최종 스코어(결승골·동점골 표시용): 단판 승부차기는 셋째 칸, 두 경기 합산 1차전은 [1차전, 승부차기, 2차전, 승부차기]
 FIN_FIX = {"2015-04-30": [4, 1, 0, 1, 2, 0], "2019-07-23": [2, 2, 0, 4, 0, 0], "2020-10-29": [3, 1, 0, 1, 0, 0], "2023-04-12": [3, 0, 0, 3, 0, 0], "2021-04-11": [2, 2, -1]}
