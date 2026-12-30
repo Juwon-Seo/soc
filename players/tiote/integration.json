@@ -1,0 +1,94 @@
+{
+ "preset": "tiote",
+ "name": "셰이크 티오테",
+ "prefix": "CTT",
+ "clubs": [
+  {
+   "key": "andctt",
+   "name": "RSC 안데를레흐트",
+   "short": "안데를레흐트",
+   "years": "2005~2007",
+   "until": "2007-07-01"
+  },
+  {
+   "key": "rodctt",
+   "name": "로다 JC (임대)",
+   "short": "로다",
+   "years": "2007~2008",
+   "until": "2008-07-01"
+  },
+  {
+   "key": "twectt",
+   "name": "FC 트벤테",
+   "short": "트벤테",
+   "years": "2008~2010",
+   "until": "2010-08-26"
+  },
+  {
+   "key": "newctt",
+   "name": "뉴캐슬 유나이티드",
+   "short": "뉴캐슬",
+   "years": "2010~2017",
+   "until": "2017-02-01"
+  },
+  {
+   "key": "bjectt",
+   "name": "베이징 엔터프라이즈",
+   "short": "베이징 엔터프라이즈",
+   "years": "2017",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "bjectt"
+  ],
+  "jul10": [
+   "twectt"
+  ],
+  "jul1": []
+ },
+ "pos": "DM",
+ "pos_sub": [],
+ "flag": "CI",
+ "retired": true,
+ "colors": {
+  "andctt": [
+   "#5C2195",
+   "#FFFFFF"
+  ],
+  "rodctt": [
+   "#FFDD00",
+   "#000000"
+  ],
+  "twectt": [
+   "#FF0000",
+   "#FFFFFF"
+  ],
+  "newctt": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "bjectt": [
+   "#0000FF",
+   "#FFFFFF"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": [
+    "09/10 트벤테",
+    "16/17 뉴캐슬(잉글랜드 2부)",
+    "06/07 안데를레흐트",
+    "05/06 안데를레흐트"
+   ],
+   "SC": [
+    "2010 트벤테"
+   ]
+  },
+  "o": [],
+  "a": {}
+ }
+}
