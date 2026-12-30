@@ -18,8 +18,8 @@ def ko_of(g, comp): return int(g["date"] in SINGLE)
 TIE = {"1999-01-23": [2, 1, 2, 0, 1, 1], "2000-03-16": [1, 0, 0, 0, 1, 1], "2001-12-06": [2, 1, 0, 1, 1, 1], "2005-02-16": [2, 1, 1, 0, 1, 1], "2006-07-22": [2, 0, 1, 1, 1, 1], "2006-08-10": [1, 0, 0, 0, 1, 1],
        "2006-09-28": [2, 1, 1, 0, 1, 1], "2008-08-06": [2, 0, 2, 0, 1, 1], "2009-07-30": [1, 1, 0, 0, 1, 1], "2010-02-25": [2, 1, 1, 2, 1, 1], "2010-07-28": [1, 0, 0, 0, 1, 1], "2010-08-26": [2, 1, 0, 1, 1, 1],
        "2016-08-18": [1, 1, 0, 0, 1, 1], "2017-05-17": [2, 0, 2, 2, 1, 1]}
-OPP_NAME = {"Dardanelspor": "Canakkale Dardanel SK", "Parma Calcio 1913": "Parma FC"}
-NAME_D = {}
+OPP_NAME = {"Dardanelspor": "Canakkale Dardanel SK", "Parma Calcio 1913": "Parma FC", "Erzurumspor FK": "Erzurumspor|Erzurumspor FK|Büyüksehir Belediye Erzurumspor", "Basaksehir FK": "Basaksehir FK|Büyüksehir Belediyespor|Istanbul Büyüksehir Belediyespor", "Akhisar Belediyespor": "Akhisar Belediyespor|Akhisarspor", "Osmanlispor FK": "Osmanlispor FK|Ankaraspor"}
+NAME_D = {"1999-12-15": "Ankaraspor"}
 ADD_GAMES, ADD_GOALS = [], []
 # 더할 도움: (날짜, 원자료 상대 이름, 시각, 우리·상대 골 전 득점, 득점자)
 ADD_ASSISTS = [("2004-09-22", "Atalanta BC", "80", 1, 1, "Álvaro Recoba"), ("2016-01-17", "Antalyaspor", "8", 0, 0, "Edin Višća")]
@@ -33,4 +33,4 @@ _one = "2014년 8월 이후인데 한 곳뿐"
 A_NO = {("2014-12-06", 40): _one, ("2016-04-17", 14): _one, ("2017-02-26", 7): _one, ("2017-03-12", 15): _one, ("2017-09-09", 93): _one, ("2018-01-29", 7): _one, ("2018-01-29", 38): _one}
 SCORER = {}
 LAB_D = {"2000-11-29": "튀르키예 2부 2000-01 6위/10팀 (2.Lig 5조 1단계, 경기 날짜에 진행 중이던 단계)"}
-MAN_ELO = {}
+MAN_ELO = {"1998-12-16": 1776, "2000-01-15": 1471, "2000-11-18": 1298, "2000-11-29": 1199, "2000-12-01": 1589, "2001-01-31": 1617, "2001-02-07": 1757, "2001-03-10": 1510, "2001-04-22": 1528, "2006-07-22": 1496, "2006-08-10": 1517, "2012-10-04": 1581}

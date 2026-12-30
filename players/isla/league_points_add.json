@@ -1,0 +1,232 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, map은 기존 시즌에 팀 추가 [표 번호, 행 번호]",
+ "seasons": {
+  "칠레 1부 2023": {
+   "src": "https://en.wikipedia.org/wiki/2023_Chilean_Primera_División",
+   "tables": [
+    {
+     "name": "2023 Campeonato Nacional Primera División — Standings",
+     "rows": [
+      [
+       "Huachipato",
+       30,
+       17,
+       6,
+       7,
+       48,
+       30
+      ],
+      [
+       "Cobresal",
+       30,
+       16,
+       8,
+       6,
+       56,
+       39
+      ],
+      [
+       "Colo-Colo",
+       30,
+       15,
+       9,
+       6,
+       45,
+       29
+      ],
+      [
+       "Palestino",
+       30,
+       14,
+       7,
+       9,
+       46,
+       40
+      ],
+      [
+       "Coquimbo Unido",
+       30,
+       14,
+       5,
+       11,
+       43,
+       42
+      ],
+      [
+       "Everton",
+       30,
+       13,
+       6,
+       11,
+       42,
+       39
+      ],
+      [
+       "Universidad Católica",
+       30,
+       11,
+       9,
+       10,
+       48,
+       43
+      ],
+      [
+       "Unión La Calera",
+       30,
+       10,
+       11,
+       9,
+       42,
+       41
+      ],
+      [
+       "Universidad de Chile",
+       30,
+       11,
+       7,
+       12,
+       40,
+       42
+      ],
+      [
+       "Unión Española",
+       30,
+       10,
+       9,
+       11,
+       40,
+       36
+      ],
+      [
+       "O'Higgins",
+       30,
+       9,
+       8,
+       13,
+       37,
+       39
+      ],
+      [
+       "Ñublense",
+       30,
+       9,
+       8,
+       13,
+       33,
+       39
+      ],
+      [
+       "Audax Italiano",
+       30,
+       10,
+       5,
+       15,
+       36,
+       43
+      ],
+      [
+       "Deportes Copiapó",
+       30,
+       8,
+       10,
+       12,
+       32,
+       45
+      ],
+      [
+       "Magallanes",
+       30,
+       8,
+       5,
+       17,
+       36,
+       49
+      ],
+      [
+       "Curicó Unido",
+       30,
+       6,
+       5,
+       19,
+       30,
+       58
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Curicó Unido": [
+     0,
+     15
+    ],
+    "Coquimbo Unido": [
+     0,
+     4
+    ],
+    "CD Palestino": [
+     0,
+     3
+    ]
+   },
+   "note": "콜로콜로 승점 3 감점(급여 서류 미제출)은 되돌려도 3위라 순위에 영향 없음. 코킴보-코브레살은 부정 선수로 0-3 처리(원래 2-1)",
+   "check": "wiki=rsssf",
+   "league": "CHI|1"
+  }
+ },
+ "map": {
+  "브라질 세리에 A 2020": {
+   "Grêmio Foot-Ball Porto Alegrense": [
+    0,
+    5
+   ]
+  },
+  "브라질 세리에 A 2022": {
+   "São Paulo Futebol Clube": [
+    0,
+    8
+   ]
+  },
+  "아르헨티나 1부 2022": {
+   "CA Talleres": [
+    0,
+    12
+   ]
+  },
+  "페루 1부 2022": {
+   "Club Sporting Cristal": [
+    1,
+    2
+   ]
+  },
+  "칠레 1부 2022": {
+   "Curicó Unido": [
+    0,
+    2
+   ],
+   "CD O'Higgins": [
+    0,
+    7
+   ],
+   "Club Universidad de Chile": [
+    0,
+    12
+   ]
+  },
+  "아르헨티나 리가 컵 2024 조": {
+   "Instituto ACC": [
+    0,
+    6
+   ],
+   "Club Atlético Tucumán": [
+    0,
+    12
+   ]
+  },
+  "콜롬비아 1부 2025 아페르투라": {
+   "Atlético Bucaramanga": [
+    0,
+    8
+   ]
+  }
+ }
+}
