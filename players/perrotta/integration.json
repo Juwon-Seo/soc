@@ -1,0 +1,97 @@
+{
+ "preset": "perrotta",
+ "name": "시모네 페로타",
+ "prefix": "SPR",
+ "clubs": [
+  {
+   "key": "regspr",
+   "name": "레지나",
+   "short": "레지나",
+   "years": "1995~1998",
+   "until": "1998-07-01"
+  },
+  {
+   "key": "juvspr",
+   "name": "유벤투스",
+   "short": "유벤투스",
+   "years": "1998~1999",
+   "until": "1999-07-25"
+  },
+  {
+   "key": "barspr",
+   "name": "바리",
+   "short": "바리",
+   "years": "1999~2001",
+   "until": "2001-07-01"
+  },
+  {
+   "key": "chispr",
+   "name": "키에보",
+   "short": "키에보",
+   "years": "2001~2004",
+   "until": "2004-07-01"
+  },
+  {
+   "key": "romspr",
+   "name": "AS 로마",
+   "short": "로마",
+   "years": "2004~2013",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [
+   "juvspr"
+  ],
+  "jul1": []
+ },
+ "pos": "CM",
+ "pos_sub": [
+  "AM"
+ ],
+ "flag": "IT",
+ "retired": true,
+ "colors": {
+  "regspr": [
+   "#8D0000",
+   "#FFFFFF"
+  ],
+  "juvspr": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "barspr": [
+   "#FFFFFF",
+   "#E2001A"
+  ],
+  "chispr": [
+   "#FFE500",
+   "#0B2DB8"
+  ],
+  "romspr": [
+   "#990A2C",
+   "#FBB900"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "DC": [
+    "07/08 로마",
+    "06/07 로마"
+   ],
+   "SC": [
+    "07/08 로마"
+   ]
+  },
+  "o": [
+   [
+    "UEFA 인터토토컵",
+    "99/00 유벤투스"
+   ]
+  ],
+  "a": {}
+ }
+}

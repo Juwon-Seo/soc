@@ -1,0 +1,271 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: map은 기존 시즌에 팀 추가 [표 번호, 행 번호], append_tables는 기존 시즌에 표 하나 더하기, penalty_seasons_changes는 elo/penalty_seasons.json의 changes에 더할 줄",
+ "seasons": {},
+ "append_tables": {
+  "독일 3부 2002-03": {
+   "table": {
+    "name": "Regionalliga Süd / Final table (감점 전 순위)",
+    "rows": [
+     [
+      "SpVgg Unterhaching",
+      36,
+      22,
+      7,
+      7,
+      75,
+      34
+     ],
+     [
+      "Jahn Regensburg",
+      36,
+      22,
+      7,
+      7,
+      66,
+      25
+     ],
+     [
+      "FC Augsburg",
+      36,
+      17,
+      8,
+      11,
+      55,
+      39
+     ],
+     [
+      "Bayern Munich Amateure",
+      36,
+      16,
+      9,
+      11,
+      51,
+      35
+     ],
+     [
+      "1. FC Saarbrücken",
+      36,
+      15,
+      12,
+      9,
+      43,
+      38
+     ],
+     [
+      "TSG Hoffenheim",
+      36,
+      15,
+      10,
+      11,
+      60,
+      44
+     ],
+     [
+      "SV Wehen",
+      36,
+      13,
+      11,
+      12,
+      52,
+      47
+     ],
+     [
+      "Kickers Offenbach",
+      36,
+      11,
+      17,
+      8,
+      42,
+      38
+     ],
+     [
+      "Rot-Weiß Erfurt",
+      36,
+      12,
+      14,
+      10,
+      44,
+      44
+     ],
+     [
+      "VfR Aalen",
+      36,
+      14,
+      6,
+      16,
+      48,
+      55
+     ],
+     [
+      "SC Pfullendorf",
+      36,
+      13,
+      8,
+      15,
+      51,
+      61
+     ],
+     [
+      "1. FC Schweinfurt 05",
+      36,
+      13,
+      6,
+      17,
+      56,
+      54
+     ],
+     [
+      "1. FC Kaiserslautern Amateure",
+      36,
+      11,
+      12,
+      13,
+      43,
+      47
+     ],
+     [
+      "SV Elversberg",
+      36,
+      13,
+      6,
+      17,
+      38,
+      51
+     ],
+     [
+      "Stuttgarter Kickers",
+      36,
+      11,
+      12,
+      13,
+      40,
+      54
+     ],
+     [
+      "Sportfreunde Siegen",
+      36,
+      11,
+      10,
+      15,
+      47,
+      55
+     ],
+     [
+      "SV Darmstadt 98",
+      36,
+      11,
+      9,
+      16,
+      42,
+      53
+     ],
+     [
+      "Eintracht Frankfurt",
+      36,
+      7,
+      11,
+      18,
+      36,
+      64
+     ],
+     [
+      "Borussia Neunkirchen",
+      36,
+      3,
+      9,
+      24,
+      23,
+      74
+     ]
+    ]
+   },
+   "src": "https://en.wikipedia.org/wiki/2002–03_Regionalliga",
+   "note": "1. FC Saarbrücken 4점·VfR Aalen 1점 감점은 되돌린 승점 순. 영어 위키백과의 세 값(Elversberg 11-12-13, Schweinfurt 실점 64, Stuttgarter Kickers 실점 43)은 합계가 맞지 않아 RSSSF 값(13-6-17, 54, 54)으로 고침 — 고친 뒤 승·패 합계 250·250, 득점·실점 합계 912·912",
+   "check": "fixed"
+  }
+ },
+ "map": {
+  "2. 분데스리가 2001-02": {
+   "SSV Reutlingen 05": [
+    0,
+    9
+   ],
+   "1.FC Schweinfurt 05": [
+    0,
+    16
+   ],
+   "SpVgg Unterhaching": [
+    0,
+    14
+   ],
+   "Rot-Weiß Oberhausen": [
+    0,
+    11
+   ]
+  },
+  "2. 분데스리가 2002-03": {
+   "SpVgg Greuther Fürth": [
+    0,
+    4
+   ],
+   "SV Eintracht Trier 05": [
+    0,
+    6
+   ],
+   "VfB Lübeck": [
+    0,
+    10
+   ],
+   "SSV Reutlingen 05": [
+    0,
+    15
+   ]
+  },
+  "독일 3부 2001-02": {
+   "SV Werder Bremen II": [
+    0,
+    9
+   ]
+  },
+  "독일 3부 2002-03": {
+   "Rot-Weiß Erfurt": [
+    1,
+    8
+   ]
+  }
+ },
+ "penalty_seasons_changes": [
+  {
+   "line": "2. 분데스리가 2002-03 [18팀]",
+   "team": "SSV Reutlingen",
+   "official": 16,
+   "onfield": 13,
+   "reason": "SSV 로이틀링겐 승점 6 감점(라이선스 규정 위반, 감점 전 39점). 동률은 골득실",
+   "source": "https://en.wikipedia.org/wiki/2002–03_2._Bundesliga ; https://de-academic.com/dic.nsf/dewiki/6449"
+  },
+  {
+   "line": "2. 분데스리가 2002-03 [18팀]",
+   "team": "Karlsruher SC",
+   "official": 13,
+   "onfield": 14,
+   "reason": "SSV 로이틀링겐 승점 6 감점(라이선스 규정 위반, 감점 전 39점). 동률은 골득실",
+   "source": "https://en.wikipedia.org/wiki/2002–03_2._Bundesliga ; https://de-academic.com/dic.nsf/dewiki/6449"
+  },
+  {
+   "line": "2. 분데스리가 2002-03 [18팀]",
+   "team": "Rot-Weiß Oberhausen",
+   "official": 14,
+   "onfield": 15,
+   "reason": "SSV 로이틀링겐 승점 6 감점(라이선스 규정 위반, 감점 전 39점). 동률은 골득실",
+   "source": "https://en.wikipedia.org/wiki/2002–03_2._Bundesliga ; https://de-academic.com/dic.nsf/dewiki/6449"
+  },
+  {
+   "line": "2. 분데스리가 2002-03 [18팀]",
+   "team": "Eintracht Braunschweig",
+   "official": 15,
+   "onfield": 16,
+   "reason": "SSV 로이틀링겐 승점 6 감점(라이선스 규정 위반, 감점 전 39점). 동률은 골득실",
+   "source": "https://en.wikipedia.org/wiki/2002–03_2._Bundesliga ; https://de-academic.com/dic.nsf/dewiki/6449"
+  }
+ ]
+}

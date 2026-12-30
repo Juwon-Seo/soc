@@ -1,0 +1,19 @@
+{
+ "preset": "jermainejones", "name": "저메인 존스", "prefix": "JMJ",
+ "clubs": [
+  {"key": "sgejmj", "name": "아인트라흐트 프랑크푸르트", "short": "프랑크푸르트", "years": "2001~2004, 2005~2007", "until": "2004-07-01"},
+  {"key": "levjmj", "name": "바이어 레버쿠젠", "short": "레버쿠젠", "years": "2004", "until": "2005-01-01"},
+  {"key": "sgejmj", "name": "아인트라흐트 프랑크푸르트", "short": "프랑크푸르트", "years": "2001~2004, 2005~2007", "until": "2007-07-01"},
+  {"key": "s04jmj", "name": "샬케 04", "short": "샬케", "years": "2007~2011, 2011~2014", "until": "2011-01-15"},
+  {"key": "blbjmj", "name": "블랙번 로버스", "short": "블랙번", "years": "2011", "until": "2011-07-01"},
+  {"key": "s04jmj", "name": "샬케 04", "short": "샬케", "years": "2007~2011, 2011~2014", "until": "2014-01-30"},
+  {"key": "besjmj", "name": "베식타시", "short": "베식타시", "years": "2014", "until": "2014-07-01"},
+  {"key": "nerjmj", "name": "뉴잉글랜드 레볼루션", "short": "뉴잉글랜드", "years": "2014~2015", "until": "2016-01-15"},
+  {"key": "coljmj", "name": "콜로라도 래피즈", "short": "콜로라도", "years": "2016", "until": "2017-01-01"},
+  {"key": "lagjmj", "name": "LA 갤럭시", "short": "LA 갤럭시", "years": "2017", "until": null}],
+ "season": {"calendar": ["nerjmj", "coljmj", "lagjmj"], "jul10": ["sgejmj", "s04jmj"], "jul1": []},
+ "pos": "DM", "pos_sub": [], "flag": "US", "retired": true,
+ "colors": {"sgejmj": ["#000000", "#E1000F", "#FFFFFF"], "levjmj": ["#E32221", "#000000"], "s04jmj": ["#004D9D", "#FFFFFF"], "blbjmj": ["#009EE0", "#FFFFFF"], "besjmj": ["#000000", "#FFFFFF"], "nerjmj": ["#0A2240", "#CE0E2D", "#FFFFFF"], "coljmj": ["#862633", "#8BB8E8", "#A2AAAD"], "lagjmj": ["#FFFFFF", "#15284B", "#FFCE00"]},
+ "color_light": "", "color_dark": "",
+ "hon": {"t": {"DC": ["10/11 샬케"]}, "o": [], "a": {}}
+}
