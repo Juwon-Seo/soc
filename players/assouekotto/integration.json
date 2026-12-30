@@ -1,0 +1,27 @@
+{
+ "preset": "assouekotto",
+ "name": "브누아 아수에코토",
+ "prefix": "BAE",
+ "clubs": [
+  {"key": "lenbae", "name": "RC 랑스", "short": "랑스", "years": "2004~2006", "until": "2006-07-01"},
+  {"key": "totbae", "name": "토트넘", "short": "토트넘", "years": "2006~2013", "until": "2013-07-01"},
+  {"key": "qprbae", "name": "퀸스 파크 레인저스 (임대)", "short": "QPR", "years": "2013~2014", "until": "2014-07-01"},
+  {"key": "stebae", "name": "AS 생테티엔", "short": "생테티엔", "years": "2015~2016", "until": "2016-07-01"},
+  {"key": "metbae", "name": "FC 메스", "short": "메스", "years": "2016~2018", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["stebae"], "jul1": ["lenbae"]},
+ "pos": "LB",
+ "pos_sub": [],
+ "flag": "CM",
+ "retired": true,
+ "colors": {
+  "lenbae": ["#FF0000", "#FFD700"],
+  "totbae": ["#FFFFFF", "#132257"],
+  "qprbae": ["#1D5BA4", "#FFFFFF"],
+  "stebae": ["#139A5A", "#FFFFFF"],
+  "metbae": ["#7D1A30", "#FFFFFF"]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {"t": {}, "o": [["UEFA 인터토토컵", "05/06 랑스"]], "a": {}}
+}
