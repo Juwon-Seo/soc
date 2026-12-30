@@ -1,0 +1,15 @@
+{
+ "preset": "farfan", "name": "예페르손 파르판", "prefix": "JFR",
+ "clubs": [
+  {"key": "alijfr", "name": "알리안사 리마", "short": "알리안사", "years": "2001~2004, 2021~2022", "until": "2004-07-15"},
+  {"key": "psvjfr", "name": "PSV", "short": "PSV", "years": "2004~2008", "until": "2008-07-01"},
+  {"key": "schjfr", "name": "샬케 04", "short": "샬케", "years": "2008~2015", "until": "2015-07-15"},
+  {"key": "jazjfr", "name": "알자지라", "short": "알자지라", "years": "2015~2016", "until": "2017-01-15"},
+  {"key": "lokjfr", "name": "로코모티프 모스크바", "short": "로코모티프", "years": "2017~2020", "until": "2020-12-31"},
+  {"key": "alijfr", "name": "알리안사 리마", "short": "알리안사", "years": "2001~2004, 2021~2022", "until": null}],
+ "season": {"calendar": ["alijfr"], "jul10": ["lokjfr"], "jul1": []},
+ "pos": "RW", "pos_sub": ["CF"], "flag": "PE", "retired": true,
+ "colors": {"alijfr": ["#071241", "#FFFFFF"], "psvjfr": ["#ED1C24", "#FFFFFF"], "schjfr": ["#004D9D", "#FFFFFF"], "jazjfr": ["#FFFFFF", "#E2001A", "#000000"], "lokjfr": ["#E30613", "#00873E", "#FFFFFF"]},
+ "color_light": "", "color_dark": "",
+ "hon": {"t": {"LG": ["2022 알리안사 리마", "2021 알리안사 리마", "17/18 로코모티프", "07/08 PSV", "06/07 PSV", "05/06 PSV", "04/05 PSV", "2004 알리안사 리마", "2003 알리안사 리마", "2001 알리안사 리마"], "DC": ["18/19 로코모티프", "16/17 로코모티프", "10/11 샬케", "04/05 PSV"]}, "o": [], "a": {}}
+}
