@@ -1,0 +1,11 @@
+{
+ "preset": "fletcher", "name": "대런 플레처", "prefix": "DFT",
+ "clubs": [
+  {"key": "mundft", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2003~2015", "until": "2015-02-02"},
+  {"key": "wbadft", "name": "웨스트 브로미치 앨비언", "short": "웨스트 브롬", "years": "2015~2017", "until": "2017-07-01"},
+  {"key": "stkdft", "name": "스토크 시티", "short": "스토크", "years": "2017~2019", "until": null}],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CM", "pos_sub": ["DM"], "flag": "SCO", "retired": true,
+ "colors": {"mundft": ["#DA020E", "#FFFFFF", "#000000"], "wbadft": ["#122F67", "#FFFFFF"], "stkdft": ["#E03A3E", "#FFFFFF"]},
+ "hon": {"t": {"UCL": ["07/08 맨유"], "CWC": ["08/09 맨유"], "LG": ["12/13 맨유", "10/11 맨유", "08/09 맨유", "07/08 맨유", "06/07 맨유"], "DC": ["2004 맨유"], "LC": ["2010 맨유", "2009 맨유", "2006 맨유"], "SC": ["10/11 맨유", "08/09 맨유", "07/08 맨유"]}, "o": [], "a": {"XI": ["09/10 프리미어리그 · PFA(선수협회)"], "FOY": ["15/16 웨스트 브롬"]}}
+}
