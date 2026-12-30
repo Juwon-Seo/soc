@@ -1,0 +1,154 @@
+{
+ "preset": "bony",
+ "name": "윌프리드 보니",
+ "prefix": "WBN",
+ "clubs": [
+  {
+   "key": "spawbn",
+   "name": "스파르타 프라하",
+   "short": "스파르타",
+   "years": "2008~2010",
+   "until": "2011-01-31"
+  },
+  {
+   "key": "vitwbn",
+   "name": "비테서",
+   "short": "비테서",
+   "years": "2011~2013",
+   "until": "2013-07-11"
+  },
+  {
+   "key": "swawbn",
+   "name": "스완지 시티",
+   "short": "스완지",
+   "years": "2013~2015, 2017~2018",
+   "until": "2015-01-14"
+  },
+  {
+   "key": "mciwbn",
+   "name": "맨체스터 시티",
+   "short": "맨시티",
+   "years": "2015~2016",
+   "until": "2016-08-31"
+  },
+  {
+   "key": "stowbn",
+   "name": "스토크 시티 (임대)",
+   "short": "스토크",
+   "years": "2016",
+   "until": "2017-08-31"
+  },
+  {
+   "key": "swawbn",
+   "name": "스완지 시티",
+   "short": "스완지",
+   "years": "2013~2015, 2017~2018",
+   "until": "2019-01-31"
+  },
+  {
+   "key": "arawbn",
+   "name": "알아라비 (임대)",
+   "short": "알아라비",
+   "years": "2019",
+   "until": "2020-01-28"
+  },
+  {
+   "key": "ittwbn",
+   "name": "알이티하드",
+   "short": "알이티하드",
+   "years": "2020",
+   "until": "2022-01-01"
+  },
+  {
+   "key": "necwbn",
+   "name": "NEC 네이메헌",
+   "short": "NEC",
+   "years": "2022",
+   "until": "2023-01-01"
+  },
+  {
+   "key": "alrwbn",
+   "name": "올웨이스 레디",
+   "short": "올웨이스 레디",
+   "years": "2023",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "alrwbn"
+  ],
+  "jul10": [
+   "spawbn",
+   "vitwbn"
+  ],
+  "jul1": []
+ },
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "CI",
+ "retired": true,
+ "colors": {
+  "spawbn": [
+   "#A50034",
+   "#FFFFFF",
+   "#00205B"
+  ],
+  "vitwbn": [
+   "#FFDD00",
+   "#000000"
+  ],
+  "swawbn": [
+   "#FFFFFF",
+   "#000000"
+  ],
+  "mciwbn": [
+   "#6CADDE",
+   "#FFFFFF",
+   "#001B40"
+  ],
+  "stowbn": [
+   "#E03A3E",
+   "#FFFFFF"
+  ],
+  "arawbn": [
+   "#D50032",
+   "#FFFFFF"
+  ],
+  "ittwbn": [
+   "#FFDD00",
+   "#000000"
+  ],
+  "necwbn": [
+   "#E2001A",
+   "#009540",
+   "#000000"
+  ],
+  "alrwbn": [
+   "#E30613",
+   "#FFFFFF"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": [
+    "09/10 스파르타 프라하"
+   ],
+   "LC": [
+    "2016 맨시티"
+   ]
+  },
+  "o": [],
+  "a": {
+   "FOY": [
+    "2014 스완지",
+    "2013 네덜란드 (올해의 선수, 비테서)"
+   ],
+   "TOP": [
+    "12/13 에레디비시 31골"
+   ]
+  }
+ }
+}
