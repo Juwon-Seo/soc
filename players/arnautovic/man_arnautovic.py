@@ -21,7 +21,7 @@ TIE = {"2009-02-19": [1, 0, 0, 0, 1, 1], "2016-01-26": [2, 0, 0, 1, 1, 1], "2024
 FIN_FIX = {"2009-02-19": [1, 0, 0, 0, 1, -1], "2016-01-26": [1, 0, -1], "2024-02-20": [1, 0, 0, 1, 2, -1], "2013-10-29": [4, 4, 1], "2026-05-13": [2, 2, 1]}
 SKIP_GAMES = {"2020-09-19"}   # 충칭과의 중국 FA컵: 아르나우토비치의 출전을 직접 적은 글이 없음
 OPP_NAME = {"ChievoVerona": "Chievo Verona", "Società Sportiva Lazio S.p.A.": "SS Lazio", "Associazione Sportiva Roma": "AS Roma", "Bologna Football Club 1909": "Bologna FC 1909",
-    "Lech Poznan": "Lech Poznań", "Sportklub Puntigamer Sturm Graz": "SK Sturm Graz", "Malmö Fotbollförening": "Malmö FF"}
+    "Tianjin Quanjian": "Tianjin Tianhai", "Lech Poznan": "Lech Poznań", "Sportklub Puntigamer Sturm Graz": "SK Sturm Graz", "Malmö Fotbollförening": "Malmö FF", "Bayern Munich": "FC Bayern Munich"}
 MIN_FIX = {"2011-10-02": 78, "2015-02-14": 45, "2019-07-24": 34, "2019-08-20": 90}
 MIN_EST = {"2019-08-20"}   # 선발 확인, 교체 여부 자료 없음
 MINUTE_FIX = {("2022-09-04", "7"): "6", ("2026-10-28", "67"): "68"}
@@ -38,4 +38,18 @@ SCORER = {}
 LAB_D = {
     "2015-01-04": "잉글랜드 5부 2014-15 11위/24팀 (Football Conference, 리그 수준 추정)", "2015-01-26": "잉글랜드 3부 2014-15 8위/24팀 (Football League One, 리그 수준 추정)",
 }
-MAN_ELO = {}
+MAN_ELO = {('Wrexham AFC', '2014-15'): 1077, ('Rochdale AFC', '2014-15'): 1324, ('FK Novi Pazar', '2025-26'): 1381, ('FK Zeleznicar Pancevo', '2025-26'): 1411, ('Celtic FC', '2025-26'): 1604,
+    ('FK Radnicki 1923 Kragujevac', '2025-26'): 1370, ('FK IMT Belgrade', '2025-26'): 1375, ('Malmö FF', '2025-26'): 1478, ('FK Partizan Belgrade', '2025-26'): 1452, ('FK Napredak Krusevac', '2025-26'): 1279,
+    ('FK Vojvodina Novi Sad', '2025-26'): 1461, ('Larne FC', '2026-27'): 1379, ('FK Radnicki Nis', '2026-27'): 1341, ('FK Radnicki 1923 Kragujevac', '2026-27'): 1408, ('FK Mladost Lucani', '2026-27'): 1368,
+    ('FK Jedinstvo Ub', '2026-27'): 1259, ('FK Novi Pazar', '2026-27'): 1382}   # 순위 도구가 정한 값
+_S25 = {"FK Novi Pazar": 5, "FK Zeleznicar Pancevo": 4, "FK Radnicki 1923 Kragujevac": 12, "FK IMT Belgrade": 9, "FK Partizan Belgrade": 3, "FK Napredak Krusevac": 16, "FK Vojvodina Novi Sad": 2}
+_S26 = {"FK Radnicki Nis": 12, "FK Radnicki 1923 Kragujevac": 6, "FK Mladost Lucani": 10, "FK Novi Pazar": 8}
+for _d, _t in [("2025-08-31", "FK Novi Pazar"), ("2025-09-14", "FK Zeleznicar Pancevo"), ("2025-09-28", "FK Radnicki 1923 Kragujevac"), ("2025-10-19", "FK IMT Belgrade"), ("2026-02-14", "FK Zeleznicar Pancevo"),
+               ("2026-02-22", "FK Partizan Belgrade"), ("2026-03-08", "FK Napredak Krusevac"), ("2026-03-15", "FK IMT Belgrade"), ("2026-04-18", "FK Vojvodina Novi Sad"), ("2026-05-09", "FK Novi Pazar"), ("2026-05-13", "FK Vojvodina Novi Sad")]:
+    LAB_D[_d] = f"세르비아 1부 2025-26 {_S25[_t]}위/16팀 (Serbian SuperLiga, 플레이오프·스플릿 뒤 최종 순위)"
+for _d, _t in [("2026-09-20", "FK Radnicki Nis"), ("2026-10-10", "FK Radnicki 1923 Kragujevac"), ("2026-10-18", "FK Mladost Lucani"), ("2026-11-29", "FK Novi Pazar")]:
+    LAB_D[_d] = f"세르비아 1부 2026-27 {_S26[_t]}위/14팀 (Serbian SuperLiga, 2026년 12월 10일 현재 순위)"
+LAB_D.update({"2025-09-24": "스코틀랜드 1부 2025-26 1위/12팀 (Scottish Premiership, 플레이오프·스플릿 뒤 최종 순위)", "2026-01-22": "스웨덴 1부 2025 6위/16팀 (Allsvenskan)",
+    "2026-07-29": "북아일랜드 1부 2026-27 3위/12팀 (NIFL Premiership, 2026년 12월 26일 현재 순위, 리그 수준 추정)",
+    "2026-10-28": "세르비아 2부 2026-27 12위/16팀 (Serbian First League, 2026년 12월 16일 현재 순위, 리그 수준 추정)"})
+NAME_D = {"2021-04-22": "Tianjin Jinmen Tiger"}

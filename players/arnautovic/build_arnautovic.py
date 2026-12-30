@@ -36,7 +36,7 @@ def club_of(d): return next(c for c in CLUBS if c[2] is None or d < c[2])
 
 M, META, SHARED = [], {}, 0
 for g in GAMES:
-    d = g["date"]; name = OPP_NAME.get(g["opp"], g["opp"])
+    d = g["date"]; name = NAME_D.get(d) or OPP_NAME.get(g["opp"], g["opp"])
     if g["team"] not in club_of(d)[3]: problems.append(("클럽 구간", d, g["team"]))
     comp = comp_of(g); cc = {r[2] for p, r in M_BY_DATE[d] if r[1] == name}
     if cc and cc != {comp}: problems.append(("대회 코드", d, name, comp, cc))
