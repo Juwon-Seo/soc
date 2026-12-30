@@ -72,3 +72,31 @@
 - 수록 동료와 다른 점: 로텐 자료에 2004-08-14 캉전 56분과 2006-05-06 아작시오전 30분 예페스 골의 도움이 없음(psg.fr 보고문은 로텐의 코너킥·프리킥). 카사노(2011-10-23)와 로텐의 다른 두 도움은 같음.
 - 우승: 이탈리아 슈퍼컵 2011은 명단에 없어 뺌. 쿠프 드 라 리그 2007-08은 결승에 안 뛰었지만 그 대회에 출전해 넣음.
 - 보조 포지션: 근거가 없어 비움.
+
+## 7. 추가 조사(2026-12-30, 부족한 기록)
+넣거나 뺀 것 없음. 512경기 35골 9도움, SOC·커리어 점수 그대로(설명 문장만 보탬).
+
+### 키에보 도움 3개 — 모두 유지, 아직 한 곳뿐
+- 리고니(2009-02-01, 72): 이탈리아어·스페인어 검색 각 1회. footmercato 경기표(https://www.footmercato.net/live/414980921452306782-chievo-vs-sampdoria)는 도움 칸이 빔. StatMuse 경기 페이지는 "L. Rigoni 72'"만.
+- 보그다니(2009-10-18, 82): 이탈리아어·알바니아어 각 1회. footmercato(https://www.footmercato.net/live/2133979327005361220-chievo-vs-bari) "82' … E. Bogdani (PD M. Yepes)".
+- 만토바니(2009-11-22, 80): 이탈리아어·스페인어 각 1회. foot-direct(https://www.foot-direct.com/live/9075989641642646098-sampdoria-vs-chievo) "81' A. Mantovani (P.D M. Yepes)".
+- foot-direct·footmercato는 판정 지침에서 경기 기록 저장본과 같은 계열로 세므로 두 번째 출처가 아님. 반증은 없음. StatMuse 시즌 도움 질의는 결과 없음.
+
+### 한 곳뿐인 골 6개 — 모두 유지, 새 출처 없음
+- 칼리 1997년 하반기 소속: 스페인어 위키백과(https://es.wikipedia.org/wiki/Mario_Alberto_Yepes) "En 1997 pasó a la primera división con el club Deportivo Cali", 연도별 표 칼리 1997 32경기 4골·1998 48경기 6골·1999 리그 13경기 1골, 국제 대회 12경기 0골. 1997년에 칼리에서 골을 넣은 것과 맞음(경기별 근거는 아님, 표의 출처가 Soccerway·Transfermarkt로 적혀 있음).
+- RSSSF에서 'Yepez'는 칼리 득점자로만 4번 나오고(1996/97 문서 2, 1998 문서 2) 다른 팀 득점자로는 없음. 같은 시기 콜롬비아 1부의 다른 예페스는 검색에 나오지 않음(칼리 전체 명단은 확인 못 함).
+- El Tiempo·El Heraldo는 robots.txt가 자동 수집을 막아 열지 않음. vlex.com.co의 "a comienzos de 1997" 글은 El Tiempo 전재라 근거로 쓰지 않음.
+- 1998-11-22 나시오날: RSSSF는 "Nacional 2-2 Cali [4-3 pen]"만 있고 득점자 없음. 2003-07-26 빌: RSSSF 인터토토컵 2003에 득점자 없음, 프랑스어·독일어 검색에서 더 없음.
+
+### 코르툴루아·칼리 빠진 경기
+- RSSSF 콜롬비아 1995(col95)·1995/96(col96)·1999(col99): 득점자 표기 자체가 없고 Yepez/Yepes 0건. 1996/97(col97)은 1997-07 이후 대회만 득점자가 있고 코르툴루아 쪽 예페스 없음 → 넣을 골 없음.
+- 스페인어 위키백과 코르툴루아: 1994 4·0, 1995 15·0, 1995-96 40·4, 1996-97 17·3.
+- 리베르타도레스 1999의 빠진 5경기: 명단을 찾지 못함(RSSSF·elpais.com.co 회고 기사는 결과와 득점자만, Página 12 1999-04-09·10판에 경기 기사 없음). 위키백과 합계 12경기면 5경기 가운데 3경기를 뛴 셈이지만 어느 경기인지 알 수 없어 넣지 않음.
+
+### 낭트 9경기 — 모두 넣지 않음
+- 명단을 찾지 못함. 검색: 브레스트·렌·갱강 각 1회와 stade-rennais-online 1회(경기표 모음은 2004-05시즌부터). 랭스·로리앙·메스·보졸레는 따로 검색하지 못함(앞 조사 결과 그대로).
+- 2003-07-19 빌·08-06 페루자: 영어 위키백과의 2003-04 대륙 대회 합계 2경기가 이미 넣은 07-26·07-30과 같고, 07-30 퇴장 뒤 경기가 08-06이라 뛰지 않은 것으로 보임.
+
+### 로텐 도움 2개(기존 선수)
+- 2004-08-14 캉 56: psg.fr 보고문(histoiredupsg 전재) "sur un corner de Rothen, Yepes redonne l'avantage au PSG (2-1, 56e)". uefa.com "put PSG back in front with a 56th-minute header"(https://www.uefa.com/news-media/news/01a0-0e6b049074fd-81218a573ade-1000--subborn-caen-peg-back-psg, 로텐 이름 없음). 중간에 다른 선수가 건드렸다는 글 없음.
+- 2006-05-06 아작시오 30: psg.fr 보고문 "Sur un coup-franc de Rothen, Yepes enchaîne contrôle et frappe (1-1, 30e)". 받아서 바로 찬 것이라 곧바로 이어짐. 저장된 경기 기록은 도움 칸이 빔. 두 번째 출처 없음.
