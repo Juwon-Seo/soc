@@ -1,0 +1,127 @@
+{
+ "preset": "yerrymina",
+ "name": "예리 미나",
+ "prefix": "YMN",
+ "clubs": [
+  {
+   "key": "pasymn",
+   "name": "데포르티보 파스토",
+   "short": "파스토",
+   "years": "2013",
+   "until": "2014-01-01"
+  },
+  {
+   "key": "sfeymn",
+   "name": "산타페",
+   "short": "산타페",
+   "years": "2014~2016",
+   "until": "2016-07-01"
+  },
+  {
+   "key": "palymn",
+   "name": "팔메이라스",
+   "short": "팔메이라스",
+   "years": "2016~2017",
+   "until": "2018-01-01"
+  },
+  {
+   "key": "fcbymn",
+   "name": "바르셀로나",
+   "short": "바르셀로나",
+   "years": "2018",
+   "until": "2018-08-09"
+  },
+  {
+   "key": "eveymn",
+   "name": "에버턴",
+   "short": "에버턴",
+   "years": "2018~2023",
+   "until": "2023-07-01"
+  },
+  {
+   "key": "fioymn",
+   "name": "피오렌티나",
+   "short": "피오렌티나",
+   "years": "2023~2024",
+   "until": "2024-02-01"
+  },
+  {
+   "key": "cagymn",
+   "name": "칼리아리",
+   "short": "칼리아리",
+   "years": "2024~",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "pasymn",
+   "sfeymn",
+   "palymn"
+  ],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CB",
+ "pos_sub": [],
+ "flag": "CO",
+ "retired": false,
+ "colors": {
+  "pasymn": [
+   "#E30613",
+   "#003DA5",
+   "#FFD100"
+  ],
+  "sfeymn": [
+   "#E30613",
+   "#FFFFFF"
+  ],
+  "palymn": [
+   "#035F30",
+   "#FFFFFF"
+  ],
+  "fcbymn": [
+   "#A50044",
+   "#004D98",
+   "#EDBB00"
+  ],
+  "eveymn": [
+   "#003399",
+   "#FFFFFF"
+  ],
+  "fioymn": [
+   "#552A79",
+   "#FFFFFF"
+  ],
+  "cagymn": [
+   "#B1212E",
+   "#022249"
+  ]
+ },
+ "hon": {
+  "t": {
+   "LG": [
+    "17/18 바르셀로나",
+    "2016 팔메이라스",
+    "2014 산타페(피날리사시온)"
+   ],
+   "DC": [
+    "17/18 바르셀로나"
+   ],
+   "SC": [
+    "2015 산타페"
+   ]
+  },
+  "o": [
+   [
+    "코파 수다메리카나",
+    "2015 산타페"
+   ]
+  ],
+  "a": {
+   "XI": [
+    "2016 브라질 세리에A · 사무국"
+   ]
+  }
+ }
+}
