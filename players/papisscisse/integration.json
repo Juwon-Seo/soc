@@ -1,0 +1,158 @@
+{
+ "preset": "papisscisse",
+ "name": "파피스 시세",
+ "prefix": "PCS",
+ "clubs": [
+  {
+   "key": "metpcs",
+   "name": "FC 메스",
+   "short": "메스",
+   "years": "2005, 2006~2007, 2008~2009",
+   "until": "2005-09-01"
+  },
+  {
+   "key": "chepcs",
+   "name": "AS 셰르부르 (임대)",
+   "short": "셰르부르",
+   "years": "2005~2006",
+   "until": "2006-07-01"
+  },
+  {
+   "key": "metpcs",
+   "name": "FC 메스",
+   "short": "메스",
+   "years": "2005, 2006~2007, 2008~2009",
+   "until": "2008-01-01"
+  },
+  {
+   "key": "chtpcs",
+   "name": "LB 샤토루 (임대)",
+   "short": "샤토루",
+   "years": "2008",
+   "until": "2008-07-01"
+  },
+  {
+   "key": "metpcs",
+   "name": "FC 메스",
+   "short": "메스",
+   "years": "2005, 2006~2007, 2008~2009",
+   "until": "2010-01-01"
+  },
+  {
+   "key": "scfpcs",
+   "name": "SC 프라이부르크",
+   "short": "프라이부르크",
+   "years": "2010~2011",
+   "until": "2012-01-31"
+  },
+  {
+   "key": "newpcs",
+   "name": "뉴캐슬 유나이티드",
+   "short": "뉴캐슬",
+   "years": "2012~2016",
+   "until": "2016-07-01"
+  },
+  {
+   "key": "sdtpcs",
+   "name": "산둥 타이산",
+   "short": "산둥",
+   "years": "2016~2018",
+   "until": "2018-08-15"
+  },
+  {
+   "key": "alapcs",
+   "name": "알라니아스포르",
+   "short": "알라니아스포르",
+   "years": "2018~2020",
+   "until": "2020-09-15"
+  },
+  {
+   "key": "fenpcs",
+   "name": "페네르바흐체",
+   "short": "페네르바흐체",
+   "years": "2020~2021",
+   "until": "2022-02-01"
+  },
+  {
+   "key": "rizpcs",
+   "name": "리제스포르",
+   "short": "리제스포르",
+   "years": "2022",
+   "until": "2022-07-10"
+  },
+  {
+   "key": "amipcs",
+   "name": "아미앵 SC",
+   "short": "아미앵",
+   "years": "2022~2023",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "sdtpcs"
+  ],
+  "jul10": [
+   "metpcs"
+  ],
+  "jul1": []
+ },
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "SN",
+ "retired": false,
+ "colors": {
+  "metpcs": [
+   "#7A0F25",
+   "#FFFFFF"
+  ],
+  "chepcs": [
+   "#1D4F91",
+   "#FFFFFF"
+  ],
+  "chtpcs": [
+   "#00428E",
+   "#E2001A"
+  ],
+  "scfpcs": [
+   "#FE0000",
+   "#FFFFFF"
+  ],
+  "newpcs": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "sdtpcs": [
+   "#F36C21",
+   "#FFFFFF"
+  ],
+  "alapcs": [
+   "#F76916",
+   "#1F8237"
+  ],
+  "fenpcs": [
+   "#FFED00",
+   "#163962"
+  ],
+  "rizpcs": [
+   "#0055A4",
+   "#009640",
+   "#FFFFFF"
+  ],
+  "amipcs": [
+   "#FFFFFF",
+   "#000000"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": [
+    "06/07 메스(프랑스 2부)"
+   ]
+  },
+  "o": [],
+  "a": {}
+ }
+}
