@@ -1,0 +1,20 @@
+{
+ "preset": "benteke", "name": "크리스티안 벤테케", "prefix": "CTB",
+ "clubs": [
+  {"key": "gnkctb", "name": "헹크", "short": "헹크", "years": "2008~2012", "until": "2009-01-31"},
+  {"key": "stdctb", "name": "스탕다르 리에주", "short": "스탕다르", "years": "2009~2011", "until": "2009-08-29"},
+  {"key": "korctb", "name": "코르트레이크 (임대)", "short": "코르트레이크", "years": "2009~2010", "until": "2010-07-01"},
+  {"key": "stdctb", "name": "스탕다르 리에주", "short": "스탕다르", "years": "2009~2011", "until": "2010-08-31"},
+  {"key": "mecctb", "name": "메헬렌 (임대)", "short": "메헬렌", "years": "2010~2011", "until": "2011-07-01"},
+  {"key": "stdctb", "name": "스탕다르 리에주", "short": "스탕다르", "years": "2009~2011", "until": "2011-08-31"},
+  {"key": "gnkctb", "name": "헹크", "short": "헹크", "years": "2008~2012", "until": "2012-08-31"},
+  {"key": "avlctb", "name": "애스턴 빌라", "short": "빌라", "years": "2012~2015", "until": "2015-07-22"},
+  {"key": "livctb", "name": "리버풀", "short": "리버풀", "years": "2015~2016", "until": "2016-08-20"},
+  {"key": "cpctb", "name": "크리스털 팰리스", "short": "팰리스", "years": "2016~2022", "until": "2022-08-05"},
+  {"key": "dcctb", "name": "D.C. 유나이티드", "short": "DC", "years": "2022~2025", "until": "2026-01-01"},
+  {"key": "wahctb", "name": "알와흐다", "short": "알와흐다", "years": "2026~", "until": null}],
+ "season": {"calendar": ["dcctb"], "jul10": ["gnkctb", "stdctb"], "jul1": []},
+ "pos": "CF", "pos_sub": [], "flag": "BE", "retired": false,
+ "colors": {"gnkctb": ["#007AFF", "#FFFFFF"], "stdctb": ["#E2001A", "#FFFFFF"], "korctb": ["#D50032", "#FFFFFF"], "mecctb": ["#FFD700", "#E30613"], "avlctb": ["#670E36", "#95BFE5"], "livctb": ["#C8102E", "#FFFFFF"], "cpctb": ["#1B458F", "#C4122E", "#FFFFFF"], "dcctb": ["#000000", "#E4002B", "#FFFFFF"], "wahctb": ["#7B1E3A", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["08/09 스탕다르"], "LC": ["25/26 알와흐다"]}, "o": [], "a": {"TOP": ["2024 MLS 23골"], "XI": ["2024 MLS · 사무국"]}}
+}
