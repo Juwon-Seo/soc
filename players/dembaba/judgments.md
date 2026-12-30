@@ -21,7 +21,7 @@
 - 2013-01-27 브렌트퍼드 83 토레스: Sports Mole "following a hooked pass from substitute Demba Ba" + 데이터셋. Sky는 경합한 공이 떨어졌다고 적음.
 - 2015-07-27 허난 49 케이힐: 시나 영상 설명 "登巴巴停球变助攻", globalsportsarchive. 의도한 트래핑이라 '몸에 맞은 공'과 다르게 봄.
 - 2015-02-08 리제 60 소사(원투), 2015-03-15 에르지예스 79 모타(슛 굴절은 도움 유지), 2020-03-07 괴즈테페 90+3, 2020-12-17 투르굿루 5 알렉시치(A스포르·Karar, 데이터 기록에는 없음).
-- 2009-01-31 코트부스 63 사노고: globalsportsarchive + 블로그 joga-bonito-renegade-style "Ba's back heel to Sanogo". 2011-08-28 풀럼 66: nufc.com "pinging a low centre across the box". 2012-04-01 리버풀 59: nufc.com·Irish Times 등(바의 패스).
+- 2009-01-31 코트부스 63 사노고: globalsportsarchive + 블로그 joga-bonito-renegade-style "Ba's back heel to Sanogo". 2011-08-28 풀럼 66: nufc.com "pinging a low centre across the box". 2012-04-01 리버풀 59(2026-12-30 사용자 결정으로 뺌): 바가 건넨 공을 벤 아르파가 이어 줘 벤 아르파의 도움(nufc.com, Sky).
 - 2014년 8월 이전 한 곳뿐이라 넣음: 2008-08-16 코트부스 16, 2010-09-18 카이저슬라우테른 39, 2010-10-31 하노버 45.
 - 2013-02-17 브렌트퍼드 54 마타: 도움으로 적은 곳이 없어 넣지 않음.
 

@@ -25,7 +25,7 @@ ADD_GAMES = [("2008-01-23", "CIT", "8강 1차전", "H", "Udinese Calcio", "Catan
              ("2010-02-04", "CIT", "준결승 1차전", "A", "Udinese Calcio", "Roma", 0, 2, 90),
              ("2010-04-21", "CIT", "준결승 2차전", "H", "Udinese Calcio", "Roma", 1, 0, 90)]
 ADD_GOALS = []
-ADD_ASSISTS = [("2011-01-09", "Milan", "53", 1, 1, "Alexis Sánchez"), ("2016-08-15", "SPAL", "44", 2, 0, "Marco Borriello")]
+ADD_ASSISTS = [("2016-08-15", "SPAL", "44", 2, 0, "Marco Borriello")]
 GOAL_EST = {}
 MIN_FIX, MIN_EST = {"2011-01-19": 43}, set()   # 77분 교체 투입, 연장까지
 MINUTE_FIX = {("2021-04-05", "45+2"): "44"}
