@@ -1,0 +1,70 @@
+date,team,comp,opp,minute,score_before_club_opp,scorer,type,scene,n_confirming_sources,confirming,urls,flags
+2003-10-25,Racing Club,ARG1,Atlético de Rafaela,20,1-0,Diego Milito,,"Right-footed shot, Cross",1,데이터셋 계열(TM 저장본)+RSSSF,https://www.rsssf.org/tablesa/arg04.html,한 곳뿐
+2003-10-25,Racing Club,ARG1,Atlético de Rafaela,52,2-1,Andrés Orozco,,"Left-footed shot, Pass",1,데이터셋 계열(TM 저장본)+RSSSF,https://www.rsssf.org/tablesa/arg04.html,한 곳뿐
+2003-10-28,Racing Club,ARG1,Nueva Chicago,78,3-0,Diego Milito,,"Header, Cross",1,데이터셋 계열(TM 저장본)+RSSSF,https://www.rsssf.org/tablesa/arg04.html,한 곳뿐
+2003-11-01,Racing Club,ARG1,Estudiantes LP,89,0-0,Sebastián Romero,,,1,Página/12+RSSSF,https://www.pagina12.com.ar/diario/deportes/8-27620-2003-11-02.html,한 곳뿐
+2004-05-23,Racing Club,ARG1,CA Independiente,,0-1,G. Fernández,,,1,Página/12+RSSSF,https://www.pagina12.com.ar/diario/suplementos/libero/10-1481-2004-05-24.html,한 곳뿐; 시각 없음
+2005-03-06,Racing Club,ARG1,Boca Juniors,28,0-0,Marcelo Guerrero,,,1,La Nueva·infobae 저장본+RSSSF,https://www.rsssf.org/tablesa/arg05.html,한 곳뿐
+2005-12-22,FC Porto,PO1,Vitória SC,59,1-0,Jorginho,,"Tap-in, Pass",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2006-09-22,FC Porto,PO1,SC Beira-Mar,90+1,2-0,Tarik Sektioui,,,1,데이터셋 계열(TM 저장본),,한 곳뿐
+2006-11-21,FC Porto,CL,CSKA Moscow,2,0-0,Ricardo Quaresma,,"Left-footed shot, Pass | 콰레스마 골",2,데이터셋 계열(TM 저장본) · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/84819/events?filter=ALL&offset=0&limit=300,
+2006-11-21,FC Porto,CL,CSKA Moscow,61,1-0,Lucho González,,"Right-footed shot, Pass | 루초 골",2,데이터셋 계열(TM 저장본) · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/84819/events?filter=ALL&offset=0&limit=300,
+2007-02-25,FC Porto,PO1,SC Beira-Mar,70,1-0,Lucho González,,"Tap-in, Pass",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2007-10-24,FC Porto,CL,Olympique de Marseille,79,0-1,Lucho González,제외 후보,"Penalty, Penalty: Fouled player",1,match.uefa.com(명단·사건),,도움 아님(PK 유도)
+2007-12-11,FC Porto,CL,Beşiktaş,62,1-0,Ricardo Quaresma,,"Right-footed shot, Pass | 콰레스마 골",2,match.uefa.com(명단·사건) · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/301248/events?filter=ALL&offset=0&limit=300,
+2008-04-05,FC Porto,PO1,CF Estrela da Amadora,8,0-0,Lucho González,,Pass,1,globalsportsarchive + 데이터셋 계열(TM 사건),,데이터셋 계열은 9분; 한 곳뿐
+2008-08-24,FC Porto,PO1,CF Os Belenenses,14,0-0,Mariano González,제외 후보,"Tap-in, Shot on goal",1,globalsportsarchive + 데이터셋 계열(TM 사건),,데이터셋 계열은 15분; 도움 아님 후보(막힌 슛 리바운드)
+2008-09-26,FC Porto,PO1,FC Paços de Ferreira,13,0-0,Raul Meireles,,"Left-footed shot, Cross | ""Licha … serve na perfeição Meireles, num cruzamento atrasado para a entrada da área""",2,globalsportsarchive + 데이터셋 계열(TM 사건) · Bibó Porto 블로그(경기 글),https://bibo-porto-carago.blogspot.com/2008/09/fc-porto-x-fc-paos-de-ferreira.html,데이터셋 계열은 14분
+2008-11-05,FC Porto,CL,FK Dynamo Kyiv,90+2,1-1,Lucho González,,"Right-footed shot, Cross | 루초 90+2 역전골",2,globalsportsarchive + 데이터셋 계열(TM 사건) · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/302742/events?filter=ALL&offset=0&limit=300,
+2008-12-17,FC Porto,PO1,CF Estrela da Amadora,63,2-2,Hulk,,"Long distance kick, Pass",1,globalsportsarchive + 데이터셋 계열(TM 사건),,"Bibó Porto 글은 ""rematar em arco na entrada da área""로만 적음(도움자 없음); 한 곳뿐"
+2009-01-04,FC Porto,PO1,CD Nacional,51,0-1,Hulk,제외 후보,"Left-footed shot, Shot on goal",1,globalsportsarchive + 데이터셋 계열(TM 사건),,도움 아님 후보(막힌 슛 리바운드)
+2009-01-04,FC Porto,PO1,CD Nacional,90+3,3-2,Hulk,,"Left-footed shot, Pass | ""Hulk a bisar na partida depois de lançado por Lisandro""(글은 92분)",2,globalsportsarchive + 데이터셋 계열(TM 사건) · Bibó Porto 블로그(경기 글),https://bibo-porto-carago.blogspot.com/2009/01/nacional-x-fc-porto.html,
+2009-02-01,FC Porto,PO1,CF Os Belenenses,86,2-1,Lucho González,,"Right-footed shot, Pass | ""serviu na primeira oportunidade o companheiro predilecto. Lucho … Entrou na área""",2,globalsportsarchive + 데이터셋 계열(TM 사건) · Bibó Porto 블로그(경기 글),https://bibo-porto-carago.blogspot.com/2009/02/belenenses-x-fc-porto.html,
+2009-02-08,FC Porto,PO1,Sport Lisboa e Benfica,72,0-1,Lucho González,제외 후보,"Penalty, Penalty: Fouled player",1,데이터셋 계열(TM 저장본),,도움 아님(PK 유도)
+2009-02-15,FC Porto,PO1,Rio Ave FC,90,2-1,Ernesto Farías,,"Left-footed shot, Pass",1,globalsportsarchive + 데이터셋 계열(TM 사건),,데이터셋 계열은 89분; Bibó Porto 글은 도움자 없음(골 89분); 한 곳뿐; 추가시간 표기 없음
+2009-04-07,FC Porto,CL,Manchester United FC,89,1-2,Mariano González,,"Right-footed shot, Cross | 마리아노 골",2,데이터셋 계열(TM 저장본) · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/302802/events?filter=ALL&offset=0&limit=300,
+2009-04-22,FC Porto,POPO,Estrela da Amadora,4,0-0,Ernesto Farías,,"Cross | ""Lisandro … endossa a bola para Farias""",2,Bibó Porto 블로그(guarin 저장본) · Bibó Porto 블로그(guarin 저장본),,
+2009-05-24,FC Porto,PO1,SC Braga,42,0-0,Ernesto Farías,,"Tap-in, Cross | ""Jogada de insistência de Lisandro, no lado esquerdo, culminada com um cruzamento a que acorreu Farías""(공이 파리아스 몸에 맞고 들어감)",2,globalsportsarchive + 데이터셋 계열(TM 사건) · Bibó Porto 블로그(경기 글),https://bibo-porto-carago.blogspot.com/2009/05/fc-porto-x-sc-braga.html,데이터셋 계열은 41분
+2009-08-08,Olympique Lyonnais,FR1,Le Mans FC,28,0-1,Mathieu Bodmer,,"Right-footed shot, Pass | ""un but et une passe décisive""(팀 골 2개 중 1개가 본인 골이라 이 골로 좁혀짐)",2,데이터셋 계열(TM 저장본) · 위키백과 프랑스어 2009-10 시즌 문서,(players/pjanic 저장본: Saison 2009-2010 de l Olympique lyonnais),
+2009-08-19,Olympique Lyonnais,CL,RSC Anderlecht,42,3-0,Bafétimbi Gomis,,"Right-footed shot, Pass | 고미스 골",2,데이터셋 계열(TM 저장본) · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/2000349/events?filter=ALL&offset=0&limit=300,
+2009-09-20,Olympique Lyonnais,FR1,Paris Saint-Germain FC,85,0-1,Bafétimbi Gomis,,"Right-footed shot, Header",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2010-01-31,Olympique Lyonnais,FR1,Paris Saint-Germain FC,81,1-1,Cris,,"Header, Header",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2010-02-13,Olympique Lyonnais,FR1,Racing Club de Lens,78,0-0,César Delgado,,"Right-footed shot, Pass",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2010-03-10,Olympique Lyonnais,CL,Real Madrid CF,75,0-1,Miralem Pjanić,,"Left-footed shot, Pass | 피아니치 동점골",2,"데이터셋 계열(TM 저장본) · UEFA 경기 자료(ASSIST 표기, 다른 선수 저장본)",,
+2010-05-08,Olympique Lyonnais,FR1,Valenciennes FC,90+2,1-2,Bobo Baldé,제외 후보,"Own-goal, Shot on goal",1,데이터셋 계열(TM 저장본),,도움 아님(자책골); 도움 아님 후보(막힌 슛 리바운드)
+2010-05-15,Olympique Lyonnais,FR1,Le Mans FC,68,1-0,Miralem Pjanić,,"Right-footed shot, Pass",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2010-12-07,Olympique Lyonnais,CL,MH Hapoel Tel Aviv,88,1-2,Alexandre Lacazette,,Right-footed shot | 라카제트 골,2,데이터셋 계열(TM 저장본) · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/2002907/events?filter=ALL&offset=0&limit=300,
+2010-12-12,Olympique Lyonnais,FR1,Toulouse FC,35,1-0,Bafétimbi Gomis,,"Left-footed shot, Pass",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2011-01-29,Olympique Lyonnais,FR1,Valenciennes FC,70,0-2,Bastos,,"Left-footed shot, Pass | 바스토스 골",2,StatMuse(분·골·도움 수) + 위키백과 프랑스어·영어 시즌 문서(골 시각) + 데이터셋 계열(TM 사건) · StatMuse 경기 도움 1(리옹 골이 1개뿐이라 이 골로 좁혀짐),"(StatMuse 질의 결과, 원문은 _bulk)",
+2011-03-06,Olympique Lyonnais,FR1,AC Arles-Avignon,18,1-0,Miralem Pjanić,,"Right-footed shot, Pass | ""trois fois par Lisandro López, également auteur d'une passe décisive""",2,데이터셋 계열(TM 저장본) · 위키백과 프랑스어 2010-11 시즌 문서,(players/pjanic 저장본: Saison 2010-2011 de l Olympique lyonnais),
+2011-03-19,Olympique Lyonnais,FR1,Stade Rennais FC 1901,36,0-0,Bafétimbi Gomis,,"Right-footed shot, Pass",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2011-04-27,Olympique Lyonnais,FR1,Montpellier HSC,90,2-2,Gourcuff,,"Left-footed shot, Header",1,StatMuse(분·골·도움 수) + 위키백과 프랑스어·영어 시즌 문서(골 시각) + 데이터셋 계열(TM 사건),,한 곳뿐; 추가시간 표기 없음
+2011-05-08,Olympique Lyonnais,FR1,Olympique de Marseille,69,1-0,César Delgado,,"Left-footed shot, Pass",1,데이터셋 계열(TM 저장본),,한 곳뿐
+2011-12-04,Olympique Lyonnais,FR1,Toulouse FC,52,1-0,Ederson,,에데르송 골,1,globalsportsarchive + globalsportsarchive(라인업·52분 도움) · StatMuse 경기 도움 1(팀 골 3이라 좁혀지지 않음),"(StatMuse 질의 결과, 원문은 _bulk)",
+2011-12-07,Olympique Lyonnais,CL,GNK Dinamo Zagreb,76,6-1,Jimmy Briand,,"Right-footed shot, Pass",1,데이터셋 계열(TM 저장본),,"출처 충돌: UEFA는 게이다 포파나 도움, 데이터셋 계열은 리산드로"
+2012-10-04,Olympique Lyonnais,EL,Ironi Kiryat Shmona,17,0-1,Gueïda Fofana,,"Right-footed shot, 1. Tournament Goal Assist: , Pass, 1. Tournament Assist",1,데이터셋,,한 곳뿐
+2012-12-22,Olympique Lyonnais,FR1,OGC Nice,56,1-0,Anthony Réveillère,,"Right-footed shot, 1. Goal of the Season Assist: , Pass, 1. Assist of the Season",1,데이터셋,,한 곳뿐
+2013-01-06,Olympique Lyonnais,FRC,SAS Épinal,15,0-2,Bafétimbi Gomis,,,1,위키백과 프랑스어·영어 시즌 문서,https://fr.wikipedia.org/wiki/Saison_2012-2013_de_l%27Olympique_lyonnais,한 곳뿐
+2013-02-24,Olympique Lyonnais,FR1,FC Lorient,50,1-1,Rachid Ghezzal,,"Tap-in, 1. Goal of the Season Assist: , Header, 2. Assist of the Season",1,데이터셋,,한 곳뿐
+2013-03-03,Olympique Lyonnais,FR1,Stade Brestois 29,53,0-1,Tripy Makonda,제외 후보,"Own-goal Assist: , Pass, 3. Assist of the Season",1,데이터셋,,도움 아님 후보(자책골); 한 곳뿐
+2013-04-28,Olympique Lyonnais,FR1,AS Saint-Étienne,54,0-1,Yoann Gourcuff,,"Deflected shot on goal, 2. Goal of the Season Assist: , Pass, 4. Assist of the Season",1,데이터셋,,한 곳뿐
+2013-08-06,Olympique Lyonnais,CLQ,Grasshopper Club Zurich,82,0-0,Clément Grenier,,"1. Tournament Goal Assist: , 1. Tournament Assist",2,데이터셋 · UEFA 경기 자료(ASSIST 표기),https://match.uefa.com/v5/matches/2011738/events?filter=ALL&offset=0&limit=300,
+2015-05-13,SC Internacional,CLI,CA Mineiro,21,0-0,Valdívia,,,1,globalsportsarchive,,한 곳뿐
+2015-07-08,SC Internacional,BRA1,CR Flamengo,90+3,0-2,Ernando,,"Left-footed shot, Pass",1,globalsportsarchive + 데이터셋 계열(TM 사건),,한 곳뿐
+2015-12-06,SC Internacional,BRA1,Cruzeiro EC,62,1-0,Vitinho,,,1,globalsportsarchive,,한 곳뿐
+2016-02-24,Racing Club,CLI,Club Bolívar,33,2-0,Rodrigo De Paul,,"Right-footed shot, Pass | 데파울 골",2,데이터셋 계열(TM 저장본) · Página/12 + Diario de Cuyo 저장본,https://www.pagina12.com.ar/diario/deportes/8-293214-2016-02-25.html,
+2016-02-24,Racing Club,CLI,Club Bolívar,83,3-0,Marcos Acuña,,"Left-footed shot, Pass | ""López, quien esperó la llegada de Acuña""",2,데이터셋 계열(TM 저장본) · Página/12,https://www.pagina12.com.ar/diario/deportes/8-293214-2016-02-25.html,
+2016-03-11,Racing Club,ARG1,CA Lanús,80,1-1,Diego Milito,,"Right-footed shot, Pass | 공을 빼앗아 밀리토에게 패스",2,데이터셋 계열(TM 저장본) · Página/12,https://www.pagina12.com.ar/diario/deportes/8-294409-2016-03-12.html,GSA는 82분
+2016-08-23,Racing Club,ARCA,Club Olimpo,40,1-0,Emiliano Insúa,,"""centro de Romero y un cabezazo de López""",1,Página/12,https://www.pagina12.com.ar/diario/deportes/8-307663-2016-08-24.html,GSA에는 도움 표기 없음; 한 곳뿐
+2016-09-24,Racing Club,ARG1,CA Vélez Sarsfield,13,0-0,Marcos Acuña,,"""impecable pase de Lisandro López""",2,globalsportsarchive · infobae,https://www.infobae.com/deportes-2/2016/09/24/racing-va-por-otro-triunfo-ante-velez-para-prenderse-en-el-campeonato/,
+2016-11-27,Racing Club,ARG1,CA Independiente,48,1-0,Gustavo Bou,,"""López le robó el balón para habilitar sobre la izquierda a Bou"" / ""o veterano serviu Gustavo Bou""",2,globalsportsarchive · La Capital(마르델플라타) + Trivela,https://www.lacapitalmdp.com/goleada-de-racing-en-el-clasico/ | https://trivela.com.br/america-do-sul/argentina/o-cilindro-viveu-uma-erupcao-em-azul-e-branco-na-vitoria-do-racing-no-classico-de-avellaneda/,
+2017-07-27,Racing Club,CSA,Independiente Medellín,90+1,2-2,Braian Mansilla,,,1,globalsportsarchive,,"Elonce는 ""Mansilla finalizó una contra""로만 적음(도움자 없음); 한 곳뿐"
+2018-04-19,Racing Club,CLI,CR Vasco da Gama,33,0-0,Ricardo Centurión,,,1,globalsportsarchive,,"출처 충돌: La Capital·442 Perfil은 사라초 도움, GSA는 리산드로"
+2018-04-19,Racing Club,CLI,CR Vasco da Gama,39,1-0,Lautaro Martínez,,라우타로 골,2,globalsportsarchive · La Capital(마르델플라타),https://www.lacapitalmdp.com/racing-goleo-a-vasco-y-se-encamina/,
+2019-02-23,Racing Club,ARG1,CA Independiente,90+4,2-1,Matías Zaracho,,"""hizo toda la jugada previa para servirle el gol a Matías Zaracho"" / ""dejar a Zaracho solo frente al arco""",2,globalsportsarchive · 442 Perfil + Diario Jornada,https://442.perfil.com/noticias/futbol/2019-02-24-663682-el-tercero-de-racing-con-el-relato-del-pity-martinez.phtml | https://diariojornada.com.ar/229974/deportes/racing_se_impuso_a_independiente_y_es_mas_puntero_que_nunca,
+2019-11-24,Racing Club,ARG1,CA Talleres,84,2-3,Jonathan Cristaldo,,"""la bajó Lisandro López de cabeza, no pudo Komar, le quedó a Cristaldo en el área""",2,globalsportsarchive · Elonce,https://www.elonce.com/deportes/superliga-talleres-y-racing-igualaron-en-un-partidazo-en-cnrdoba.htm,
+2020-10-21,Racing Club,CLI,Estudiantes de Mérida FC,60,0-0,Lorenzo Melgarejo,,,1,globalsportsarchive,,"montevideo.com.uy는 골을 59분 ""gol de jugada""로만 적음(도움자 없음), 리산드로는 56분 투입; 한 곳뿐"
+2021-01-09,Racing Club,ARCM,CA Newell's Old Boys,42,1-1,Héctor Fértoli,,"""metió la pelota al medio para que, otra vez en soledad, Fértoli diera vuelta el resultado""",2,globalsportsarchive · Diario Jornada,https://www.diariojornada.com.ar/291898/deportes/racing_vencio_a_newells_y_lo_dejo_sin_final,
+2021-10-23,Racing Club,ARG1,CA Rosario Central,66,0-1,Enzo Copetti,,"""Copetti, de cabeza, … tras un preciso centro desde la izquierda de Licha López""",2,globalsportsarchive · Elonce,https://www.elonce.com/deportes/central-le-gann-a-racing-que-tuvo-el-estreno-de-gago-como-dt-en-la-liga-profesional.htm,
+2022-02-17,CA Sarmiento,ARCL,CA Banfield,67,0-1,Julián Brea,,"""sacó rápido un lateral desde la izquierda"" → 브레아가 잡아 마무리",2,globalsportsarchive · Elonce,https://www.elonce.com/deportes/sarmiento-y-banfield-igualaron-en-junnn-en-un-emocionante-desenlace.htm,
+2022-04-02,CA Sarmiento,ARCL,Racing Club,32,0-0,Julián Brea,,,1,globalsportsarchive,,"출처 충돌: cadena3는 ""Gonzalo Bettini centró y Brea, tras controlar de pecho…""(베티니 크로스), Elonce는 패스 언급 없음"

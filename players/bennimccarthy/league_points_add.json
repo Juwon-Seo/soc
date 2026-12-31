@@ -1,0 +1,218 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것. seasons = 새 시즌 표(그대로 추가), map = 기존 시즌 map에 더할 팀 [표 번호, 행 번호]. 함께 tools/league_rank_apply.py의 XCONT에 'South Africa': 'RSA'를 추가",
+ "seasons": {
+  "남아프리카공화국 1부 2011-12": {
+   "src": "https://www.rsssf.org/tablesz/zaf2012.html",
+   "tables": [
+    {
+     "name": "Final Table",
+     "rows": [
+      [
+       "Orlando Pirates",
+       30,
+       17,
+       7,
+       6,
+       40,
+       26
+      ],
+      [
+       "Moroka Swallows",
+       30,
+       15,
+       11,
+       4,
+       48,
+       34
+      ],
+      [
+       "SuperSport United",
+       30,
+       15,
+       9,
+       6,
+       39,
+       23
+      ],
+      [
+       "Mamelodi Sundowns",
+       30,
+       14,
+       10,
+       6,
+       44,
+       23
+      ],
+      [
+       "Kaizer Chiefs",
+       30,
+       14,
+       8,
+       8,
+       35,
+       23
+      ],
+      [
+       "Free State Stars",
+       30,
+       14,
+       6,
+       10,
+       38,
+       31
+      ],
+      [
+       "AmaZulu",
+       30,
+       10,
+       11,
+       9,
+       32,
+       24
+      ],
+      [
+       "Bloemfontein Celtic",
+       30,
+       11,
+       8,
+       11,
+       36,
+       33
+      ],
+      [
+       "Ajax Cape Town",
+       30,
+       11,
+       7,
+       12,
+       42,
+       49
+      ],
+      [
+       "Platinum Stars",
+       30,
+       10,
+       6,
+       14,
+       37,
+       39
+      ],
+      [
+       "Maritzburg United",
+       30,
+       7,
+       13,
+       10,
+       26,
+       38
+      ],
+      [
+       "Bidvest Wits University",
+       30,
+       7,
+       12,
+       11,
+       31,
+       38
+      ],
+      [
+       "Lamontville Golden Arrows",
+       30,
+       9,
+       5,
+       16,
+       40,
+       49
+      ],
+      [
+       "Black Leopards",
+       30,
+       7,
+       8,
+       15,
+       36,
+       58
+      ],
+      [
+       "Santos",
+       30,
+       7,
+       6,
+       17,
+       34,
+       48
+      ],
+      [
+       "Jomo Cosmos",
+       30,
+       2,
+       13,
+       15,
+       24,
+       46
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Black Leopards": [
+     0,
+     13
+    ],
+    "Moroka Swallows": [
+     0,
+     1
+    ],
+    "Kaizer Chiefs": [
+     0,
+     4
+    ],
+    "Lamontville Golden Arrows": [
+     0,
+     12
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "league": "South Africa|1"
+  }
+ },
+ "map": {
+  "스위스 1부 1999-00": {
+   "FC Lausanne-Sport": [
+    0,
+    1
+   ]
+  },
+  "세군다 1999-00": {
+   "Sporting Gijón": [
+    0,
+    8
+   ]
+  },
+  "북마케도니아 1부 2000-01": {
+   "FK Pelister Bitola": [
+    0,
+    7
+   ]
+  },
+  "러시아 1부 2000": {
+   "Zenit St. Petersburg": [
+    0,
+    6
+   ]
+  },
+  "포르투갈 1부 2004-05": {
+   "FC Penafiel": [
+    0,
+    10
+   ]
+  },
+  "챔피언십 2009-10": {
+   "Nottingham Forest": [
+    0,
+    2
+   ]
+  }
+ }
+}

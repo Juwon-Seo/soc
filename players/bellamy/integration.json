@@ -1,0 +1,164 @@
+{
+ "preset": "bellamy",
+ "name": "크레이그 벨라미",
+ "prefix": "CBL",
+ "clubs": [
+  {
+   "key": "norcbl",
+   "name": "노리치 시티",
+   "short": "노리치",
+   "years": "1997~2000",
+   "until": "2000-08-15"
+  },
+  {
+   "key": "covcbl",
+   "name": "코번트리 시티",
+   "short": "코번트리",
+   "years": "2000~2001",
+   "until": "2001-07-01"
+  },
+  {
+   "key": "newcbl",
+   "name": "뉴캐슬 유나이티드",
+   "short": "뉴캐슬",
+   "years": "2001~2005",
+   "until": "2005-01-31"
+  },
+  {
+   "key": "celcbl",
+   "name": "셀틱 (임대)",
+   "short": "셀틱",
+   "years": "2005",
+   "until": "2005-07-01"
+  },
+  {
+   "key": "blbcbl",
+   "name": "블랙번 로버스",
+   "short": "블랙번",
+   "years": "2005~2006",
+   "until": "2006-07-01"
+  },
+  {
+   "key": "livcbl",
+   "name": "리버풀",
+   "short": "리버풀",
+   "years": "2006~2007, 2011~2012",
+   "until": "2007-07-10"
+  },
+  {
+   "key": "whucbl",
+   "name": "웨스트햄 유나이티드",
+   "short": "웨스트햄",
+   "years": "2007~2009",
+   "until": "2009-01-19"
+  },
+  {
+   "key": "mcicbl",
+   "name": "맨체스터 시티",
+   "short": "맨시티",
+   "years": "2009~2010",
+   "until": "2010-08-17"
+  },
+  {
+   "key": "carcbl",
+   "name": "카디프 시티",
+   "short": "카디프",
+   "years": "2010~2011, 2012~2014",
+   "until": "2011-08-31"
+  },
+  {
+   "key": "livcbl",
+   "name": "리버풀",
+   "short": "리버풀",
+   "years": "2006~2007, 2011~2012",
+   "until": "2012-08-10"
+  },
+  {
+   "key": "carcbl",
+   "name": "카디프 시티",
+   "short": "카디프",
+   "years": "2010~2011, 2012~2014",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [
+   "newcbl",
+   "livcbl"
+  ],
+  "jul1": []
+ },
+ "pos": "CF",
+ "pos_sub": [
+  "LW"
+ ],
+ "flag": "WLS",
+ "retired": true,
+ "colors": {
+  "norcbl": [
+   "#FFF200",
+   "#009A40"
+  ],
+  "covcbl": [
+   "#59CBE8",
+   "#FFFFFF"
+  ],
+  "newcbl": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "celcbl": [
+   "#018749",
+   "#FFFFFF"
+  ],
+  "blbcbl": [
+   "#009EE0",
+   "#FFFFFF"
+  ],
+  "livcbl": [
+   "#C8102E",
+   "#FFFFFF"
+  ],
+  "whucbl": [
+   "#7A263A",
+   "#1BB1E7"
+  ],
+  "mcicbl": [
+   "#6CADDE",
+   "#FFFFFF",
+   "#001B40"
+  ],
+  "carcbl": [
+   "#0000FF",
+   "#FFFFFF"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "DC": [
+    "2005 셀틱"
+   ],
+   "LC": [
+    "2012 리버풀"
+   ],
+   "SC": [
+    "06/07 리버풀"
+   ]
+  },
+  "o": [
+   [
+    "챔피언십(2부) 우승",
+    "12/13 카디프"
+   ]
+  ],
+  "a": {
+   "FOY": [
+    "2007 웨일스 (웨일스축구협회, 웨스트햄)",
+    "05/06 블랙번"
+   ]
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "preset": "bennimccarthy",
+ "name": "베니 매카시",
+ "prefix": "BMC",
+ "clubs": [
+  {"key": "ajxbmc", "name": "아약스", "short": "아약스", "years": "1997~1999", "until": "1999-07-01"},
+  {"key": "celbmc", "name": "셀타 비고", "short": "셀타", "years": "1999~2003", "until": "2001-12-20"},
+  {"key": "porbmc", "name": "포르투", "short": "포르투", "years": "2001~2002, 2003~2006", "until": "2002-07-01"},
+  {"key": "celbmc", "name": "셀타 비고", "short": "셀타", "years": "1999~2003", "until": "2003-07-01"},
+  {"key": "porbmc", "name": "포르투", "short": "포르투", "years": "2001~2002, 2003~2006", "until": "2006-07-15"},
+  {"key": "blkbmc", "name": "블랙번 로버스", "short": "블랙번", "years": "2006~2010", "until": "2010-02-01"},
+  {"key": "whubmc", "name": "웨스트햄 유나이티드", "short": "웨스트햄", "years": "2010~2011", "until": "2011-07-01"},
+  {"key": "orpbmc", "name": "올랜도 파이리츠", "short": "파이리츠", "years": "2011~2012", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["celbmc", "blkbmc"], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "ZA",
+ "retired": true,
+ "colors": {
+  "ajxbmc": ["#FFFFFF", "#D2122E"], "celbmc": ["#8AC3EE", "#FFFFFF"], "porbmc": ["#0122EB", "#FFFFFF"],
+  "blkbmc": ["#009EE0", "#FFFFFF"], "whubmc": ["#7A263A", "#1BB1E7"], "orpbmc": ["#000000", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "UCL": ["03/04 포르투"],
+   "CWC": ["04/05 포르투 인터콘티넨털컵"],
+   "LG": ["11/12 파이리츠", "05/06 포르투", "03/04 포르투", "97/98 아약스"],
+   "DC": ["05/06 포르투", "98/99 아약스", "97/98 아약스"],
+   "LC": ["2011 파이리츠(텔콤 녹아웃)"],
+   "SC": ["04/05 포르투", "03/04 포르투"]
+  },
+  "o": [["UEFA 인터토토컵", "00/01 셀타"]],
+  "a": {"TOP": ["05/06 포르투갈컵", "03/04 프리메이라 리가 20골"]}
+ }
+}
