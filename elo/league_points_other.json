@@ -3951,6 +3951,10 @@
 "LB Châteauroux": [
 1,
 10
+],
+"Clermont Foot 63": [
+0,
+13
 ]
 },
 "note": "Troyes: RSSSF 13-13-12 44:48와 다르나 다수결로 위키 값 유지 (GF: 43(위키(영)/위키(fr)/위키(de)/위키 경기 결과표), 44(RSSSF)) Créteil: RSSSF 10-15-13 41:48와 다르나 다수결로 위키 값 유지 (GA: 47(위키(영)/위키(fr)/위키(de)/위키 경기 결과표), 48(RSSSF)) Gueugnon: RSSSF 10-15-13 40:43와 다르나 다수결로 위키 값 유지 (W: 9(위키(영)/위키(fr)/위키(de)/위키 경기 결과표), 10(RSSSF); L: 14(위키(영)/위키(fr)/위키(de)/위키 경기 결과표), 13(RSSSF)) | 합침: 리그2(프랑스 2부) 2003-04",
@@ -46026,6 +46030,18 @@
 "Fulham FC": [
 0,
 16
+],
+"Brentford FC": [
+0,
+4
+],
+"Huddersfield Town": [
+0,
+15
+],
+"Charlton Athletic": [
+0,
+11
 ]
 },
 "note": "합침: 챔피언십(2부) 2014-15",
@@ -46345,6 +46361,10 @@
 "Charlton Athletic": [
 0,
 21
+],
+"Nottingham Forest": [
+0,
+15
 ]
 },
 "note": "",
@@ -58824,12 +58844,183 @@
 88
 ]
 ]
+},
+{
+"name": "Groupe D",
+"rows": [
+[
+"RC France",
+34,
+18,
+9,
+7,
+56,
+28
+],
+[
+"SO Châtelleraudais",
+34,
+18,
+9,
+7,
+49,
+31
+],
+[
+"Stade rennais FC (rés.)",
+34,
+17,
+9,
+8,
+69,
+37
+],
+[
+"FC Nantes (rés.)",
+34,
+15,
+11,
+8,
+51,
+31
+],
+[
+"Fontenay VF",
+34,
+15,
+9,
+10,
+61,
+50
+],
+[
+"Vannes OC",
+34,
+14,
+12,
+8,
+48,
+36
+],
+[
+"Girondins de Bordeaux (rés.)",
+34,
+14,
+11,
+9,
+35,
+29
+],
+[
+"Stade Poitevin PEPP",
+34,
+13,
+11,
+10,
+41,
+38
+],
+[
+"GSI Pontivy",
+34,
+11,
+15,
+8,
+35,
+32
+],
+[
+"FC Bourges",
+34,
+12,
+7,
+15,
+44,
+45
+],
+[
+"Paris FC",
+34,
+11,
+8,
+15,
+31,
+40
+],
+[
+"EA Guingamp (rés.)",
+34,
+10,
+9,
+15,
+42,
+53
+],
+[
+"ÉSA Briviste",
+34,
+9,
+12,
+13,
+40,
+52
+],
+[
+"Stade briochin",
+34,
+11,
+5,
+18,
+31,
+55
+],
+[
+"Trélissac FC",
+34,
+9,
+10,
+15,
+33,
+48
+],
+[
+"La Roche VF",
+34,
+8,
+10,
+16,
+36,
+47
+],
+[
+"FC Marmande",
+34,
+9,
+8,
+17,
+28,
+53
+],
+[
+"US Concarneau",
+34,
+4,
+11,
+19,
+31,
+56
+]
+]
 }
 ],
 "map": {
 "Aviron Bayonnais": [
 0,
 1
+],
+"Vendée Fontenay Foot": [
+1,
+4
 ]
 },
 "note": "감점 전 순위(승점 감점을 되돌린 승점 순, 동률은 골득실·다득점)로 행 순서를 다시 정렬.  RSSSF 표와 숫자가 다른데 대응 행을 확정하지 못한 팀(이름 표기 차이·예비팀 등, 위키 값 그대로): AS Monaco, Toulouse FC.",
@@ -68108,6 +68299,22 @@
 "SV Waldhof Mannheim": [
 0,
 8
+],
+"SSV Reutlingen 05": [
+0,
+9
+],
+"1.FC Schweinfurt 05": [
+0,
+16
+],
+"SpVgg Unterhaching": [
+0,
+14
+],
+"Rot-Weiß Oberhausen": [
+0,
+11
 ]
 },
 "note": "",
@@ -68297,6 +68504,22 @@
 "SV Waldhof Mannheim": [
 0,
 17
+],
+"SpVgg Greuther Fürth": [
+0,
+4
+],
+"SV Eintracht Trier 05": [
+0,
+6
+],
+"VfB Lübeck": [
+0,
+10
+],
+"SSV Reutlingen 05": [
+0,
+15
 ]
 },
 "note": "SpVgg Greuther Fürth: 위키 15-12-7 52:48 → 15-12-7 55:35 (세 번째 출처도 RSSSF와 같음)",
@@ -76561,6 +76784,10 @@
 "SC Paderborn 07": [
 0,
 13
+],
+"SV Werder Bremen II": [
+0,
+9
 ]
 },
 "note": "",
@@ -76736,6 +76963,182 @@
 58
 ]
 ]
+},
+{
+"name": "Regionalliga Süd / Final table (감점 전 순위)",
+"rows": [
+[
+"SpVgg Unterhaching",
+36,
+22,
+7,
+7,
+75,
+34
+],
+[
+"Jahn Regensburg",
+36,
+22,
+7,
+7,
+66,
+25
+],
+[
+"FC Augsburg",
+36,
+17,
+8,
+11,
+55,
+39
+],
+[
+"Bayern Munich Amateure",
+36,
+16,
+9,
+11,
+51,
+35
+],
+[
+"1. FC Saarbrücken",
+36,
+15,
+12,
+9,
+43,
+38
+],
+[
+"TSG Hoffenheim",
+36,
+15,
+10,
+11,
+60,
+44
+],
+[
+"SV Wehen",
+36,
+13,
+11,
+12,
+52,
+47
+],
+[
+"Kickers Offenbach",
+36,
+11,
+17,
+8,
+42,
+38
+],
+[
+"Rot-Weiß Erfurt",
+36,
+12,
+14,
+10,
+44,
+44
+],
+[
+"VfR Aalen",
+36,
+14,
+6,
+16,
+48,
+55
+],
+[
+"SC Pfullendorf",
+36,
+13,
+8,
+15,
+51,
+61
+],
+[
+"1. FC Schweinfurt 05",
+36,
+13,
+6,
+17,
+56,
+54
+],
+[
+"1. FC Kaiserslautern Amateure",
+36,
+11,
+12,
+13,
+43,
+47
+],
+[
+"SV Elversberg",
+36,
+13,
+6,
+17,
+38,
+51
+],
+[
+"Stuttgarter Kickers",
+36,
+11,
+12,
+13,
+40,
+54
+],
+[
+"Sportfreunde Siegen",
+36,
+11,
+10,
+15,
+47,
+55
+],
+[
+"SV Darmstadt 98",
+36,
+11,
+9,
+16,
+42,
+53
+],
+[
+"Eintracht Frankfurt",
+36,
+7,
+11,
+18,
+36,
+64
+],
+[
+"Borussia Neunkirchen",
+36,
+3,
+9,
+24,
+23,
+74
+]
+]
 }
 ],
 "map": {
@@ -76746,6 +77149,10 @@
 "Rot-Weiss Essen": [
 0,
 2
+],
+"Rot-Weiß Erfurt": [
+1,
+8
 ]
 },
 "note": "",
@@ -139898,6 +140305,22 @@
 "UD Salamanca": [
 1,
 18
+],
+"Real Valladolid CF": [
+0,
+6
+],
+"CD Tenerife": [
+0,
+19
+],
+"SD Huesca": [
+0,
+13
+],
+"Elche CF": [
+0,
+3
 ]
 },
 "note": "합침: 세군다(2부) 2010-11",
@@ -149518,6 +149941,10 @@
 "AC Reggiana": [
 0,
 10
+],
+"Ancona Calcio": [
+0,
+17
 ]
 },
 "note": "Perugia: 위키 38경기 15승 17무 6패 52-35 → RSSSF 38경기 16승 14무 8패 46-37, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소 (현지어 위키도 RSSSF와 일치)",
@@ -162871,6 +163298,34 @@
 "UD Marbella": [
 2,
 18
+],
+"Jerez Industrial CF": [
+2,
+17
+],
+"Real Murcia Imperial": [
+2,
+12
+],
+"Unión Estepona": [
+2,
+8
+],
+"Sangonera Atlético": [
+2,
+11
+],
+"UD Melilla": [
+2,
+1
+],
+"CD Roquetas": [
+2,
+15
+],
+"Caravaca CF": [
+2,
+9
 ]
 },
 "note": "Villanovense: 위키 38경기 9승 11무 18패 45-54 → 현지어 위키 38경기 10승 11무 17패 45-54, 근거 위키 내부 합계 불일치가 현지어 위키(es:Segunda División B de España 2009-10) 값으로 해소, RSSSF 표 없음; Lemona: 위키 38경기 13승 14무 11패 51-32 → 현지어 위키 38경기 13승 14무 11패 51-42, 근거 위키 내부 합계 불일치가 현지어 위키(es:Segunda División B de España 2009-10) 값으로 해소, RSSSF 표 없음",
@@ -245164,6 +245619,18 @@
 "SK Brann": [
 0,
 0
+],
+"Viking FK": [
+0,
+2
+],
+"Vålerenga Fotball Elite": [
+0,
+6
+],
+"IK Start": [
+0,
+12
 ]
 },
 "note": "RSSSF는 비킹 13-6-7, 릴레스트룀 13-7-6으로 다르나 영문·노르웨이어 위키(승점 47·44)가 일치해 위키 값 유지",
@@ -245313,6 +245780,22 @@
 "SK Brann": [
 0,
 7
+],
+"FK Bodø/Glimt": [
+0,
+3
+],
+"Hamarkameratene": [
+0,
+13
+],
+"Vålerenga Fotball Elite": [
+0,
+9
+],
+"Strømsgodset IF": [
+0,
+10
 ]
 },
 "note": "",
@@ -362539,6 +363022,10 @@
 "CD Cobreloa": [
 0,
 4
+],
+"Club Universidad de Chile": [
+0,
+2
 ]
 },
 "note": "",
@@ -403455,6 +403942,10 @@
 "Jeddah SC": [
 0,
 11
+],
+"Al-Orobah FC": [
+0,
+1
 ]
 },
 "note": "",
@@ -403636,6 +404127,10 @@
 "Al Hazem": [
 0,
 2
+],
+"Al-Faisaly FC": [
+0,
+13
 ]
 },
 "note": "",
@@ -404815,6 +405310,10 @@
 "Damac FC": [
 0,
 4
+],
+"Al-Ittihad Club": [
+0,
+1
 ]
 },
 "note": "",
@@ -405034,6 +405533,26 @@
 "Al-Fateh SC": [
 0,
 5
+],
+"Al-Fayha FC": [
+0,
+10
+],
+"Al-Tai FC": [
+0,
+8
+],
+"Al-Nassr FC": [
+0,
+1
+],
+"Al-Ittihad Club": [
+0,
+0
+],
+"Al-Taawoun FC": [
+0,
+4
 ]
 },
 "note": "",
@@ -433278,6 +433797,10 @@
 "Sharjah FC": [
 0,
 1
+],
+"Al-Jazira Club": [
+0,
+3
 ]
 },
 "note": "",
@@ -442215,6 +442738,634 @@
 "note": "",
 "check": "",
 "league": "Moldova|1"
+},
+"콜롬비아 1부 1997": {
+"src": "https://rsssf.org/tablesc/col97.html",
+"tables": [
+{
+"name": "Torneo Adecuación 1997 — 준결승 조까지 22경기 합산",
+"rows": [
+[
+"Deportivo Cali",
+22,
+12,
+5,
+5,
+39,
+26
+],
+[
+"Millonarios",
+22,
+11,
+6,
+5,
+34,
+22
+],
+[
+"Atlético Nacional",
+22,
+11,
+4,
+7,
+37,
+29
+],
+[
+"Atlético Bucaramanga",
+22,
+10,
+6,
+6,
+35,
+28
+],
+[
+"Junior",
+22,
+10,
+5,
+7,
+32,
+26
+],
+[
+"Once Caldas",
+22,
+6,
+12,
+4,
+31,
+29
+],
+[
+"Cortuluá",
+22,
+7,
+9,
+6,
+25,
+25
+],
+[
+"Deportes Quindío",
+22,
+9,
+6,
+7,
+29,
+27
+],
+[
+"América de Cali",
+22,
+8,
+7,
+7,
+31,
+28
+],
+[
+"Unión Magdalena",
+22,
+9,
+4,
+9,
+33,
+31
+],
+[
+"Deportes Tolima",
+22,
+5,
+10,
+7,
+18,
+25
+],
+[
+"Independiente Santa Fe",
+22,
+6,
+9,
+7,
+27,
+31
+],
+[
+"Envigado",
+22,
+5,
+9,
+8,
+18,
+24
+],
+[
+"Deportivo Pereira",
+22,
+5,
+6,
+11,
+25,
+35
+],
+[
+"Unicosta",
+22,
+4,
+6,
+12,
+24,
+39
+],
+[
+"Independiente Medellín",
+22,
+3,
+6,
+13,
+26,
+39
+]
+]
+}
+],
+"map": {
+"Envigado FC": [
+0,
+12
+],
+"Independiente Medellín": [
+0,
+15
+]
+},
+"note": "무승부 뒤 승부차기 승·패는 무승부로 합침, 보너스 점수 뺌. 밀리오나리오스 패는 원문 4이나 경기 수 22에 맞춰 5. 순위는 승점(승 3·승부차기 승 2·승부차기 패 1), 골득실 순",
+"check": "rsssf_only",
+"league": "COL|1"
+},
+"콜롬비아 1부 1998": {
+"src": "https://en.wikipedia.org/wiki/1998_Categoría_Primera_A_season",
+"tables": [
+{
+"name": "1998 — Aggregate table",
+"rows": [
+[
+"Once Caldas",
+50,
+29,
+15,
+6,
+94,
+46
+],
+[
+"Atlético Nacional",
+50,
+25,
+16,
+9,
+93,
+52
+],
+[
+"Independiente Medellín",
+50,
+23,
+17,
+10,
+80,
+45
+],
+[
+"Deportivo Cali",
+50,
+21,
+15,
+14,
+77,
+61
+],
+[
+"Santa Fe",
+50,
+19,
+16,
+15,
+56,
+49
+],
+[
+"América de Cali",
+50,
+16,
+19,
+15,
+70,
+59
+],
+[
+"Deportes Quindío",
+50,
+17,
+17,
+16,
+68,
+65
+],
+[
+"Millonarios",
+50,
+16,
+19,
+15,
+57,
+59
+],
+[
+"Atlético Huila",
+50,
+17,
+14,
+19,
+74,
+68
+],
+[
+"Deportes Tolima",
+50,
+12,
+20,
+18,
+57,
+70
+],
+[
+"Envigado",
+50,
+16,
+14,
+20,
+55,
+64
+],
+[
+"Cortuluá",
+50,
+14,
+19,
+17,
+64,
+79
+],
+[
+"Atlético Bucaramanga",
+50,
+14,
+18,
+18,
+59,
+75
+],
+[
+"Junior",
+50,
+12,
+19,
+19,
+72,
+88
+],
+[
+"Unión Magdalena",
+50,
+11,
+12,
+27,
+58,
+96
+],
+[
+"Unicosta",
+50,
+10,
+6,
+34,
+57,
+115
+]
+]
+}
+],
+"map": {
+"Atlético Nacional": [
+0,
+1
+],
+"Envigado FC": [
+0,
+10
+],
+"Unión Magdalena": [
+0,
+14
+]
+},
+"note": "RSSSF col98 합산표와 같음",
+"check": "rsssf",
+"league": "COL|1"
+},
+"스위스 1부 2003-04": {
+"src": "https://en.wikipedia.org/wiki/2003–04_Swiss_Super_League",
+"tables": [
+{
+"name": "2003–04 Swiss Super League",
+"rows": [
+[
+"Basel",
+36,
+26,
+7,
+3,
+86,
+32
+],
+[
+"Young Boys",
+36,
+22,
+6,
+8,
+75,
+48
+],
+[
+"Servette",
+36,
+15,
+7,
+14,
+61,
+62
+],
+[
+"Zürich",
+36,
+14,
+8,
+14,
+58,
+52
+],
+[
+"St. Gallen",
+36,
+14,
+8,
+14,
+54,
+57
+],
+[
+"Thun",
+36,
+13,
+10,
+13,
+51,
+57
+],
+[
+"Grasshopper",
+36,
+12,
+5,
+19,
+62,
+74
+],
+[
+"Aarau",
+36,
+9,
+11,
+16,
+57,
+69
+],
+[
+"Neuchâtel Xamax",
+36,
+10,
+6,
+20,
+46,
+63
+],
+[
+"Wil",
+36,
+7,
+8,
+21,
+37,
+73
+]
+]
+}
+],
+"map": {
+"FC Wil 1900": [
+0,
+9
+]
+},
+"note": "",
+"check": "ok",
+"league": "Switzerland|1"
+},
+"루마니아 1부 1999-00": {
+"src": "https://en.wikipedia.org/wiki/1999%E2%80%932000_Divizia_A",
+"tables": [
+{
+"name": "League table",
+"rows": [
+[
+"Dinamo București",
+34,
+27,
+3,
+4,
+93,
+40
+],
+[
+"Rapid București",
+34,
+22,
+6,
+6,
+65,
+38
+],
+[
+"Steaua București",
+34,
+18,
+3,
+13,
+62,
+56
+],
+[
+"Ceahlăul Piatra Neamț",
+34,
+17,
+6,
+11,
+56,
+48
+],
+[
+"Argeș Pitești",
+34,
+16,
+6,
+12,
+45,
+35
+],
+[
+"Gloria Bistrița",
+34,
+17,
+2,
+15,
+54,
+49
+],
+[
+"Bacău",
+34,
+15,
+6,
+13,
+40,
+39
+],
+[
+"Oțelul Galați",
+34,
+15,
+4,
+15,
+59,
+55
+],
+[
+"Național București",
+34,
+15,
+4,
+15,
+61,
+44
+],
+[
+"Astra Ploiești",
+34,
+13,
+8,
+13,
+43,
+41
+],
+[
+"Petrolul Ploiești",
+34,
+14,
+5,
+15,
+48,
+55
+],
+[
+"Rocar București",
+34,
+15,
+2,
+17,
+52,
+52
+],
+[
+"Universitatea Craiova",
+34,
+13,
+7,
+14,
+45,
+41
+],
+[
+"Brașov",
+34,
+14,
+4,
+16,
+53,
+43
+],
+[
+"Farul Constanța",
+34,
+12,
+8,
+14,
+38,
+45
+],
+[
+"FC Onești",
+34,
+9,
+3,
+22,
+37,
+92
+],
+[
+"CSM Reșița",
+34,
+5,
+8,
+21,
+35,
+73
+],
+[
+"Extensiv Craiova",
+34,
+4,
+5,
+25,
+26,
+66
+]
+]
+}
+],
+"map": {
+"CSM Ceahlaul Piatra Neamt": [
+0,
+3
+]
+},
+"note": "",
+"check": "wiki_only",
+"league": "Romania|1"
 }
 }
 }

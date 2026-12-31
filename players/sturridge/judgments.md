@@ -6,7 +6,8 @@ raw의 328경기 113골 33도움에서 골 −1(2014-05-05 자책골), 도움은
 ## 2008-10-26 스토크 46분 호비뉴 → 스터리지 도움으로 넣음
 - Sky 4400243(PA): "a thrilling run at the Stoke defence, at the end of which he had the calmness to slip a pass to Robinho, who duly did the rest with a first-time finish". 72분 골은 같은 글 "after Sturridge had again provided the final pass"(다른 골). Irish Times 1.1304169도 같은 PA 글이라 한 곳으로 셈.
 - StatMuse 경기별 표(https://www.statmuse.com/fc/ask/daniel-sturridge-assists-by-game-premier-league-2008-09): 10/26/2008 도움 2, 12/28/2008 도움 1. 42분 교체 투입이라 14분 골은 해당 없음 → 46분과 72분.
-- 라이트필립스로 적은 곳: Transfermarkt 저장본(호비뉴·라이트필립스 폴더) 한 계열. StatMuse의 라이트필립스 2008-09 리그 도움은 4개로 우리 자료(포츠머스·스토크·아스널·헐)와 같은 수라, 스토크를 빼면 3개가 됨. StatMuse가 4개로 세는 경기는 확인 못 함(경기별 표가 안 열림).
+- 라이트필립스로 적은 곳: Transfermarkt 저장본(호비뉴·라이트필립스 폴더) 한 계열. 추가 조사: StatMuse 상대별 조회에서 라이트필립스는 이 시즌 스토크 상대 0개, 포츠머스 상대 2개(statmuse.com/fc/ask/shaun-wright-phillips-assists-vs-stoke-city-in-the-premier-league-in-2008-09, …-vs-portsmouth-…). 시즌 4개 = 포츠머스 2(8.17·9.21) + 아스널·헐로 우리 자료에서 스토크를 뺀 것과 개수가 맞음(아스널·헐은 따로 조회하지 않음). 앞서 우리 자료를 4개로 센 것은 9.21 포츠머스전 78분을 빠뜨린 것(실제 5개).
+- 추가 글: footy-boots.com/football-boots-robinho-5232/ "two minutes after the restart when Robinho slotted home … after fine work from substitute Danny Sturridge".
 - mancity.com 경기 글은 403.
 - swp.js에서 지울 행: ["a","Stoke City",1813,"lg",46,1,0,0,0,"2008-10-26",0,0,"프리미어리그 2008-09 12위","Robinho"]
 
@@ -20,7 +21,7 @@ raw의 328경기 113골 33도움에서 골 −1(2014-05-05 자책골), 도움은
 - 2011-10-02 볼턴 15 램파드, 2011-12-12 맨시티 34 메이렐레스: TM 저장본 + StatMuse 시즌 합계 3(볼턴·맨시티·빌라와 정확히 맞음).
 - 2012-08-12 버트런드 80: Sports Mole "Pantilimon spills a Sturridge shot and Bertrand slots home from close range"(39936). 골키퍼 리바운드 확인 → 뺌.
 - 2008-01-27 셰필드 유나이티드 48분 골: Sky 3082663 "duly smashed in a 48th minute half-volley" → 2곳.
-- 2008-01-30 더비 골: Sky 3094780 "delivering a pinpoint cross for Sturridge to steal in" → 골은 2곳, 63분은 soccerbase만.
+- 2008-01-30 더비 골: Sky 3094780 "delivering a pinpoint cross for Sturridge to steal in" → 골은 2곳, 63분은 soccerbase만(mychelseafc 결과표는 전반 0-0만 적음, 분이 적힌 허용된 글 못 찾음).
 
 ## 빗맞은 슛·몸에 맞은 공(넣음)
 - 2014-03-16 맨유 84: Sports Mole "A mis-hit strike from Sturridge rolls into his path and having controlled it…". lfchistory·StatMuse도 도움.
@@ -41,3 +42,7 @@ raw의 328경기 113골 33도움에서 골 −1(2014-05-05 자책골), 도움은
 - 골·도움 상대는 모두 이미 있는 값과 이름을 씀. 승점 표에 더할 이름 없음(league_points_add.json 비어 있음). 순위 도구 이동 0, 통합표 충돌 0.
 - 2011-12-03은 kew.js와 같은 경기가 아님(뉴캐슬 제츠, 호주 A리그).
 - 결승에 안 나온 우승(FA컵 2012, 챔스 2012·2019)은 그 시즌 출전이 있어 넣음. 이달의 선수·이달의 골과 준우승은 넣지 않음.
+
+## 추가 조사: 트라브존스포르 골 시각
+- 2019-10-28 바샥셰히르 61(PK): beinsports.com.tr/haber/medipol-basaksehir-trabzonspor-4 "Dk. 61 Sturridge (Penaltıdan)".
+- 2019-12-28 카이세리스포르 47·66(PK): beinsports.com.tr/haber/trabzonspor-istikbal-mobilya-kayserispor-2 "Dk. 47 ve 66 (penaltıdan) Sturridge".
