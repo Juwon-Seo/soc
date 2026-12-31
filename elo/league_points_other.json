@@ -30684,6 +30684,10 @@
 "Crawley Town": [
 0,
 2
+],
+"Gillingham FC": [
+0,
+7
 ]
 },
 "note": "",
@@ -76414,12 +76418,196 @@
 83
 ]
 ]
+},
+{
+"name": "West/Südwest / Abschlusstabelle",
+"rows": [
+[
+"1. FC Saarbrücken",
+36,
+23,
+8,
+5,
+69,
+22
+],
+[
+"LR Ahlen",
+36,
+21,
+8,
+7,
+82,
+32
+],
+[
+"Sportfreunde Siegen",
+36,
+20,
+7,
+9,
+61,
+42
+],
+[
+"SG Wattenscheid 09",
+36,
+18,
+9,
+9,
+72,
+42
+],
+[
+"Eintracht Trier",
+36,
+17,
+9,
+10,
+54,
+47
+],
+[
+"Fortuna Düsseldorf",
+36,
+13,
+14,
+9,
+53,
+35
+],
+[
+"Rot-Weiss Essen",
+36,
+14,
+10,
+12,
+55,
+46
+],
+[
+"Preußen Münster",
+36,
+14,
+8,
+14,
+50,
+54
+],
+[
+"SC Verl",
+36,
+12,
+13,
+11,
+49,
+44
+],
+[
+"Borussia Dortmund Amateure",
+36,
+12,
+13,
+11,
+42,
+40
+],
+[
+"KFC Uerdingen 05",
+36,
+13,
+9,
+14,
+52,
+52
+],
+[
+"SV Elversberg",
+36,
+13,
+9,
+14,
+49,
+49
+],
+[
+"SC Paderborn 07",
+36,
+13,
+9,
+14,
+47,
+47
+],
+[
+"1. FC Kaiserslautern Amateure",
+36,
+13,
+9,
+14,
+49,
+55
+],
+[
+"VfL Bochum Amateure",
+36,
+11,
+7,
+18,
+57,
+69
+],
+[
+"Bayer 04 Leverkusen Amateure",
+36,
+8,
+14,
+14,
+45,
+52
+],
+[
+"FK Pirmasens",
+36,
+9,
+6,
+21,
+38,
+75
+],
+[
+"SC 07 Idar-Oberstein",
+36,
+8,
+7,
+21,
+25,
+78
+],
+[
+"FSV Salmrohr",
+36,
+5,
+1,
+30,
+19,
+87
+]
+]
 }
 ],
 "map": {
 "SV Meppen": [
 0,
 10
+],
+"Fortuna Düsseldorf": [
+1,
+5
+],
+"Bayer 04 Leverkusen II": [
+1,
+15
 ]
 },
 "note": "",
@@ -143290,6 +143478,10 @@
 "Málaga CF": [
 0,
 17
+],
+"CF Fuenlabrada": [
+0,
+20
 ]
 },
 "note": "합침: 세군다(2부) 2021-22",
@@ -147108,6 +147300,10 @@
 "Villarreal CF B": [
 0,
 21
+],
+"AD Alcorcón": [
+0,
+19
 ]
 },
 "note": "",
@@ -163915,6 +164111,10 @@
 "UD Logroñés": [
 2,
 5
+],
+"Real Unión Club": [
+2,
+3
 ]
 },
 "note": "Alcalá: 위키 38경기 11승 7무 20패 30-51 → RSSSF 38경기 11승 7무 20패 30-52, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소 (현지어 위키도 RSSSF와 일치); Mirandés: 위키 38경기 20승 11무 7패 51-24 → RSSSF 38경기 20승 12무 6패 52-24, 근거 현지어 위키(es:Segunda División B de España 2010-11) 일치; Gimnástica Torrelavega: 위키 38경기 14승 12무 12패 34-40 → RSSSF 38경기 13승 13무 12패 34-41, 근거 현지어 위키(es:Segunda División B de España 2010-11) 일치",
@@ -169157,6 +169357,10 @@
 "CF Intercity": [
 0,
 11
+],
+"Real Unión Club": [
+0,
+12
 ]
 },
 "note": "",
@@ -190029,6 +190233,22 @@
 "Boavista FC": [
 0,
 6
+],
+"SC Espinho": [
+0,
+15
+],
+"SC Farense": [
+0,
+10
+],
+"Rio Ave FC": [
+0,
+14
+],
+"GD Chaves": [
+0,
+9
 ]
 },
 "note": "",
@@ -190234,6 +190454,38 @@
 "Académica Coimbra": [
 0,
 14
+],
+"CF Estrela Amadora": [
+0,
+6
+],
+"Leça FC": [
+0,
+11
+],
+"SC Campomaiorense": [
+0,
+10
+],
+"Vitória Setúbal FC": [
+0,
+12
+],
+"SC Farense": [
+0,
+13
+],
+"GD Chaves": [
+0,
+15
+],
+"Boavista FC": [
+0,
+5
+],
+"CS Marítimo": [
+0,
+4
 ]
 },
 "note": "",
@@ -190463,6 +190715,26 @@
 "FC Porto": [
 0,
 0
+],
+"FC Alverca": [
+0,
+14
+],
+"SC Campomaiorense": [
+0,
+12
+],
+"Vitória Setúbal FC": [
+0,
+4
+],
+"Sporting CP": [
+0,
+3
+],
+"CF Estrela Amadora": [
+0,
+7
 ]
 },
 "note": "표 'League table': 승점 동률 팀 사이 순서를 라벨 순위에 맞춤; Académica: 위키 34경기 4승 9무 21패 30-70 → RSSSF 34경기 4승 9무 21패 30-71, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소 (현지어 위키도 RSSSF와 일치)",
@@ -190684,6 +190956,30 @@
 "CF Os Belenenses": [
 0,
 11
+],
+"Boavista FC": [
+0,
+3
+],
+"SC Braga": [
+0,
+8
+],
+"SC Farense": [
+0,
+13
+],
+"CF Estrela Amadora": [
+0,
+7
+],
+"Gil Vicente FC": [
+0,
+4
+],
+"Vitória Guimarães SC": [
+0,
+6
 ]
 },
 "note": "",
@@ -214659,6 +214955,30 @@
 "Adanaspor": [
 0,
 17
+],
+"Erzurumspor": [
+0,
+16
+],
+"Bursaspor": [
+0,
+13
+],
+"Samsunspor": [
+0,
+7
+],
+"Kocaelispor": [
+0,
+12
+],
+"Siirt Jet-PA Spor": [
+0,
+15
+],
+"Gaziantepspor": [
+0,
+2
 ]
 },
 "note": "합침: 튀르키예 2000-01",
@@ -240494,6 +240814,10 @@
 "Istanbulspor": [
 0,
 8
+],
+"Manisaspor": [
+0,
+16
 ]
 },
 "note": "감점 시즌이라 감점 전 승점(승3·무1) 순으로 정렬(동률은 공식 순서)",
@@ -253227,6 +253551,10 @@
 "Bröndby IF": [
 0,
 0
+],
+"FC Midtjylland": [
+0,
+2
 ]
 },
 "note": "",
@@ -271933,6 +272261,10 @@
 "CSKA Sofia": [
 0,
 2
+],
+"Lokomotiv Sofia": [
+0,
+3
 ]
 },
 "note": "",
@@ -298253,6 +298585,10 @@
 "NK Mladost 127": [
 1,
 11
+],
+"GNK Dinamo Zagreb": [
+0,
+0
 ]
 },
 "note": "스플릿 리그: 시즌 전체(정규 단계 + 2단계 그룹) 합계(정규 단계와 2단계 경기를 더함), 순서는 2단계 그룹 최종 순위(승점 반감 등은 무시) | 합침: 크로아티아 1부 1998-99",
@@ -324559,6 +324895,22 @@
 "Esporte Clube Bahia": [
 0,
 6
+],
+"CR Flamengo": [
+0,
+13
+],
+"Cruzeiro Esporte Clube": [
+0,
+21
+],
+"Clube do Remo": [
+0,
+22
+],
+"Paraná Clube": [
+0,
+17
 ]
 },
 "note": "순위 차이(동률 순서·출처 차이 가능): Botafogo de Futebol e Regatas: 라벨 3위, 표 5위; Sport Club Corinthians Paulista: 라벨 4위, 표 2위; Criciúma EC: 라벨 14위, 표 20위 / 표0 팀별 경기 수가 다름 / 최종 순위표(Final standings/Classificação geral): 경기 수·승무패·득실은 결승 토너먼트·후속 단계 경기까지 포함한 대회 전체 합계, 순서는 단계 진출을 우선한 공식 최종 순위",
@@ -324842,6 +325194,22 @@
 "Paysandu SC": [
 0,
 22
+],
+"CR Flamengo": [
+0,
+20
+],
+"Sport Club Internacional": [
+0,
+8
+],
+"Botafogo de Futebol e Regatas": [
+0,
+0
+],
+"Cruzeiro Esporte Clube": [
+0,
+2
 ]
 },
 "note": "순위 차이(동률 순서·출처 차이 가능): Clube Atlético Mineiro: 라벨 6위, 표 7위 / 표0 팀별 경기 수가 다름 / 최종 순위표(Final standings/Classificação geral): 경기 수·승무패·득실은 결승 토너먼트·후속 단계 경기까지 포함한 대회 전체 합계, 순서는 단계 진출을 우선한 공식 최종 순위",
@@ -333212,6 +333580,22 @@
 "AD São Caetano (SP)": [
 0,
 8
+],
+"Marília AC (SP)": [
+0,
+16
+],
+"Clube de Regatas Brasil (AL)": [
+0,
+19
+],
+"Fortaleza Esporte Clube": [
+0,
+15
+],
+"Red Bull Bragantino": [
+0,
+6
 ]
 },
 "note": "",
@@ -346991,6 +347375,14 @@
 "Club Ferro Carril Oeste": [
 0,
 16
+],
+"Racing Club": [
+0,
+1
+],
+"CA River Plate": [
+0,
+6
 ]
 },
 "note": "순위 차이(동률 순서·출처 차이 가능): CA Boca Juniors: 라벨 2위, 표 4위; CA Lanús: 라벨 2위, 표 3위; CA Newell's Old Boys: 라벨 11위, 표 12위; CA Independiente: 라벨 13위, 표 14위 / 표0: 위키 표 내부 점검 실패(sumW123!=sumL129; sumD129 odd; sumGF455!=sumGA459) → RSSSF tablesa/arg96.html 값으로 고치면 내부 점검 통과: Lanús: 위키 9-6-4 25:16 → RSSSF 10-5-4 25:16; Huracán: 위키 8-6-6 25:22 → RSSSF 9-5-5 25:22; San Lorenzo: 위키 9-5-5 30:24 → RSSSF 9-5-5 35:24; Boca Juniors: 위키 9-5-5 27:19 → RSSSF 9-8-2 23:16",
@@ -366091,6 +366483,10 @@
 "Millonarios FC": [
 0,
 4
+],
+"Atlético Nacional": [
+0,
+2
 ]
 },
 "note": "",
@@ -387067,6 +387463,50 @@
 "Al-Ain FC": [
 0,
 3
+],
+"Sharjah FC": [
+0,
+0
+],
+"Shabab Al-Ahli Club": [
+0,
+1
+],
+"Al-Wahda FC": [
+0,
+2
+],
+"Al-Jazira Club": [
+0,
+4
+],
+"Ajman Club": [
+0,
+6
+],
+"Al-Wasl SC": [
+0,
+8
+],
+"Al-Dhafra FC": [
+0,
+9
+],
+"Kalba FC": [
+0,
+10
+],
+"Al-Fujairah SC": [
+0,
+11
+],
+"Emirates Club": [
+0,
+12
+],
+"Dibba SCC": [
+0,
+13
 ]
 },
 "note": "",
@@ -424735,6 +425175,10 @@
 "LD Alajuelense": [
 0,
 0
+],
+"Puntarenas FC": [
+0,
+2
 ]
 },
 "note": "위키백과 순위표가 없어 RSSSF 표를 그대로 씀(출처 하나, 내부 점검만)",
@@ -443366,6 +443810,909 @@
 "note": "",
 "check": "wiki_only",
 "league": "Romania|1"
+},
+"파라과이 1부 1995": {
+"src": "https://www.rsssf.org/tablesp/para95.html",
+"tables": [
+{
+"name": "Paraguayan Primera División 1995 — 1·2단계 합산",
+"rows": [
+[
+"Olimpia",
+24,
+15,
+8,
+1,
+36,
+10
+],
+[
+"Cerro Porteño",
+24,
+14,
+6,
+4,
+44,
+19
+],
+[
+"Humaitá",
+24,
+8,
+10,
+6,
+32,
+27
+],
+[
+"Sportivo Luqueño",
+24,
+7,
+13,
+4,
+27,
+23
+],
+[
+"Guaraní",
+24,
+8,
+10,
+6,
+29,
+25
+],
+[
+"Sol de América",
+24,
+7,
+11,
+6,
+32,
+30
+],
+[
+"Colegiales",
+24,
+4,
+16,
+4,
+26,
+24
+],
+[
+"Libertad",
+24,
+6,
+10,
+8,
+23,
+27
+],
+[
+"Nacional",
+24,
+5,
+12,
+7,
+21,
+31
+],
+[
+"Sport Colombia",
+24,
+5,
+8,
+11,
+26,
+36
+],
+[
+"San Lorenzo",
+24,
+5,
+8,
+11,
+28,
+43
+],
+[
+"Presidente Hayes",
+24,
+3,
+11,
+10,
+21,
+35
+],
+[
+"Cerro Corá",
+24,
+4,
+7,
+13,
+15,
+30
+]
+]
+}
+],
+"map": {
+"Club Olimpia": [
+0,
+0
+]
+},
+"note": "두 단계 표를 더함",
+"check": "rsssf_only",
+"league": "PAR|1"
+},
+"온두라스 1부 2004-05": {
+"src": "https://www.rsssf.org/tablesh/hond05.html",
+"tables": [
+{
+"name": "Apertura 2004",
+"rows": [
+[
+"Olimpia",
+18,
+12,
+3,
+3,
+39,
+17
+],
+[
+"Marathón",
+18,
+10,
+4,
+4,
+23,
+17
+],
+[
+"Real España",
+18,
+9,
+4,
+5,
+23,
+12
+],
+[
+"Victoria",
+18,
+8,
+7,
+3,
+32,
+26
+],
+[
+"Vida",
+18,
+6,
+4,
+8,
+20,
+23
+],
+[
+"Platense",
+18,
+6,
+3,
+9,
+21,
+28
+],
+[
+"Atlético Olanchano",
+18,
+4,
+8,
+6,
+23,
+27
+],
+[
+"Municipal Valencia",
+18,
+4,
+7,
+7,
+17,
+25
+],
+[
+"Motagua",
+18,
+4,
+6,
+8,
+20,
+25
+],
+[
+"Universidad",
+18,
+2,
+4,
+12,
+12,
+30
+]
+]
+}
+],
+"map": {
+"CD Victoria": [
+0,
+3
+]
+},
+"note": "RSSSF 단계별 정규리그 순위표(플레이오프 제외)를 그대로 씀. 합계 점검(승·패, 득점·실점) 통과",
+"check": "rsssf_only",
+"league": "HON|1"
+},
+"온두라스 1부 2005-06": {
+"src": "https://www.rsssf.org/tablesh/hond06.html",
+"tables": [
+{
+"name": "Apertura 2005",
+"rows": [
+[
+"Olimpia",
+18,
+11,
+4,
+3,
+38,
+17
+],
+[
+"Victoria",
+18,
+9,
+3,
+6,
+30,
+27
+],
+[
+"Marathón",
+18,
+7,
+8,
+3,
+30,
+26
+],
+[
+"Platense",
+18,
+8,
+3,
+7,
+28,
+34
+],
+[
+"Universidad",
+18,
+6,
+6,
+6,
+19,
+21
+],
+[
+"Real España",
+18,
+6,
+5,
+7,
+23,
+23
+],
+[
+"Hispano",
+18,
+5,
+7,
+6,
+24,
+24
+],
+[
+"Municipal Valencia",
+18,
+5,
+5,
+8,
+15,
+22
+],
+[
+"Vida",
+18,
+4,
+6,
+8,
+22,
+25
+],
+[
+"Motagua",
+18,
+3,
+5,
+10,
+16,
+26
+]
+]
+},
+{
+"name": "Clausura 2006",
+"rows": [
+[
+"Olimpia",
+18,
+10,
+7,
+1,
+27,
+13
+],
+[
+"Victoria",
+18,
+8,
+7,
+3,
+31,
+18
+],
+[
+"Municipal Valencia",
+18,
+9,
+3,
+6,
+20,
+13
+],
+[
+"Motagua",
+18,
+8,
+5,
+5,
+24,
+20
+],
+[
+"Vida",
+18,
+6,
+9,
+3,
+21,
+21
+],
+[
+"Real España",
+18,
+5,
+8,
+5,
+15,
+17
+],
+[
+"Platense",
+18,
+5,
+7,
+6,
+19,
+21
+],
+[
+"Universidad",
+18,
+3,
+8,
+7,
+15,
+24
+],
+[
+"Marathón",
+18,
+2,
+5,
+11,
+16,
+27
+],
+[
+"Hispano",
+18,
+2,
+5,
+11,
+17,
+31
+]
+]
+}
+],
+"map": {
+"Platense FC": [
+0,
+3
+],
+"CD Marathón": [
+0,
+2
+],
+"CD Victoria": [
+1,
+1
+],
+"Broncos UNAH": [
+1,
+7
+]
+},
+"note": "RSSSF 단계별 정규리그 순위표(플레이오프 제외)를 그대로 씀. 합계 점검(승·패, 득점·실점) 통과",
+"check": "rsssf_only",
+"league": "HON|1"
+},
+"온두라스 1부 2006-07": {
+"src": "https://www.rsssf.org/tablesh/hond07.html",
+"tables": [
+{
+"name": "Apertura 2006",
+"rows": [
+[
+"Olimpia",
+18,
+10,
+5,
+3,
+26,
+14
+],
+[
+"Motagua",
+18,
+9,
+4,
+5,
+27,
+22
+],
+[
+"Hispano",
+18,
+7,
+9,
+2,
+25,
+14
+],
+[
+"Marathón",
+18,
+8,
+6,
+4,
+30,
+20
+],
+[
+"Platense",
+18,
+7,
+8,
+3,
+32,
+29
+],
+[
+"Atlético Olanchano",
+18,
+6,
+5,
+7,
+24,
+25
+],
+[
+"Real España",
+18,
+5,
+6,
+7,
+18,
+20
+],
+[
+"Victoria",
+18,
+5,
+4,
+9,
+21,
+28
+],
+[
+"Universidad",
+18,
+3,
+5,
+10,
+17,
+26
+],
+[
+"Vida",
+18,
+3,
+2,
+13,
+17,
+39
+]
+]
+},
+{
+"name": "Clausura 2007",
+"rows": [
+[
+"Real España",
+18,
+12,
+4,
+2,
+29,
+8
+],
+[
+"Marathón",
+18,
+11,
+3,
+4,
+32,
+16
+],
+[
+"Olimpia",
+18,
+11,
+3,
+4,
+26,
+12
+],
+[
+"Motagua",
+18,
+10,
+1,
+7,
+31,
+26
+],
+[
+"Platense",
+17,
+7,
+2,
+8,
+17,
+22
+],
+[
+"Vida",
+18,
+6,
+4,
+8,
+21,
+23
+],
+[
+"Hispano",
+18,
+5,
+5,
+8,
+19,
+21
+],
+[
+"Atlético Olanchano",
+17,
+5,
+3,
+9,
+16,
+23
+],
+[
+"Victoria",
+17,
+3,
+5,
+9,
+14,
+22
+],
+[
+"Universidad",
+17,
+0,
+6,
+11,
+7,
+39
+]
+]
+}
+],
+"map": {
+"Real España": [
+0,
+6
+],
+"CD Victoria@8": [
+0,
+7
+],
+"CD Marathón": [
+0,
+3
+],
+"CD Victoria@9": [
+1,
+8
+],
+"CD Motagua Tegucigalpa@2": [
+0,
+1
+],
+"CD Motagua Tegucigalpa@4": [
+1,
+3
+]
+},
+"note": "RSSSF 단계별 정규리그 순위표(플레이오프 제외)를 그대로 씀. 합계 점검(승·패, 득점·실점) 통과",
+"check": "rsssf_only",
+"league": "HON|1"
+},
+"과테말라 1부 2005-06": {
+"src": "https://www.rsssf.org/tablesg/guat06.html",
+"tables": [
+{
+"name": "Apertura 2005",
+"rows": [
+[
+"Municipal",
+18,
+11,
+5,
+2,
+35,
+14
+],
+[
+"Comunicaciones",
+18,
+10,
+5,
+3,
+38,
+28
+],
+[
+"Xelajú MC",
+18,
+10,
+2,
+6,
+31,
+22
+],
+[
+"Deportivo Marquense",
+18,
+8,
+4,
+6,
+28,
+18
+],
+[
+"Deportivo Jalapa",
+18,
+7,
+3,
+8,
+25,
+34
+],
+[
+"Suchitepéquez",
+18,
+7,
+2,
+9,
+25,
+32
+],
+[
+"Deportivo Heredia",
+18,
+5,
+6,
+7,
+21,
+26
+],
+[
+"Antigua GFC",
+18,
+4,
+6,
+8,
+21,
+29
+],
+[
+"Petapa",
+18,
+1,
+11,
+6,
+17,
+28
+],
+[
+"Cobán Imperial",
+18,
+2,
+6,
+10,
+18,
+28
+]
+]
+}
+],
+"map": {
+"CD Suchitepéquez": [
+0,
+5
+]
+},
+"note": "RSSSF 단계별 정규리그 순위표(플레이오프 제외)를 그대로 씀. 합계 점검(승·패, 득점·실점) 통과",
+"check": "rsssf_only",
+"league": "Guatemala|1"
+},
+"과테말라 1부 2006-07": {
+"src": "https://www.rsssf.org/tablesg/guat07.html",
+"tables": [
+{
+"name": "Apertura 2006",
+"rows": [
+[
+"Comunicaciones",
+18,
+12,
+4,
+2,
+31,
+13
+],
+[
+"Xelajú MC",
+18,
+10,
+2,
+6,
+35,
+16
+],
+[
+"Municipal",
+18,
+8,
+5,
+5,
+30,
+22
+],
+[
+"Deportivo Jalapa",
+18,
+8,
+3,
+7,
+26,
+23
+],
+[
+"Deportivo Marquense",
+18,
+7,
+4,
+7,
+26,
+20
+],
+[
+"Deportivo Zacapa",
+18,
+7,
+3,
+8,
+20,
+32
+],
+[
+"Petapa",
+18,
+6,
+5,
+7,
+31,
+30
+],
+[
+"Deportivo Heredia",
+18,
+5,
+4,
+9,
+24,
+36
+],
+[
+"Suchitepéquez",
+18,
+5,
+3,
+10,
+17,
+29
+],
+[
+"Mictlán",
+18,
+3,
+5,
+10,
+12,
+31
+]
+]
+}
+],
+"map": {
+"CSD Municipal": [
+0,
+2
+]
+},
+"note": "RSSSF 단계별 정규리그 순위표(플레이오프 제외)를 그대로 씀. 합계 점검(승·패, 득점·실점) 통과",
+"check": "rsssf_only",
+"league": "Guatemala|1"
 }
 }
 }
