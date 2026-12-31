@@ -24,6 +24,8 @@ for e in EVENTS:
     e["date"] = DATE_FIX.get(e["date"], e["date"])
     if not e["minute"]: e["minute"], e["gf_before"], e["ga_before"], e["est"] = _q[e["date"]].pop(0); e["minute_fixed"] = e["minute"]
     if (e["date"], e["minute"]) in GB_FIX and e["type"] == "goal": e["gf_before"], e["ga_before"] = GB_FIX[(e["date"], e["minute"])]
+for e in EVENTS:
+    if (e["date"], e["minute"]) in PK_NO: e["pk_word"] = ""
 if any(_q.values()): sys.exit("남은 추정 골")
 for d, c, rn, ha, tm, o, gf, ga, mi, es in ADD_GAMES:
     GAMES.append({"date": d, "comp": c, "round": rn, "ha": ha, "team": tm, "opp": o, "score_real_club_opp": f"{gf}-{ga}", "gf": gf, "ga": ga, "min": mi, "goals": 0, "est": es})
