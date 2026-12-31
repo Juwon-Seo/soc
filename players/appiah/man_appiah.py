@@ -1,0 +1,35 @@
+# 스티븐 아피아 — 손으로 정한 값. build_appiah.py가 exec로 읽음. 근거는 judgments.md
+def comp_of(g):
+    c, r = g["comp"], g["round"]
+    if c in ("IT1", "TR1", "SER1", "ITPO"): return "lg"      # ITPO = 1999년 UEFA컵 출전권 결정전(인자기·앙리·다비즈 자료와 같게)
+    if c == "CIT":
+        if r.startswith("준결승"): return "dsf"
+        if r.startswith("결승"): return "df"
+        return "dk" if r.startswith("8강") else "dc"
+    if c == "TRP": return {"Final": "df", "Yarı Final": "dsf", "Çeyrek Final": "dk", "Grup Eleme": "dc"}[r]
+    if c == "SCI": return "df"
+    if c == "UEFA": return "elq" if r.startswith("1라운드") else "elg" if r.startswith("조별") else "elk"
+    if c == "CLQ": return "clq"
+    if c == "CL":
+        for k, v in (("조별", "clg"), ("16강", "cl16"), ("8강", "clk")):
+            if k in r: return v
+    raise KeyError((c, r))
+def ko_of(g, comp):   # 단판 1, 리그식·두 경기 합산 0
+    return 0 if comp in ("lg", "clg", "elg") or g["date"] in TIE or g["round"] == "Grup Eleme" else 1
+# 두 경기 합산(골·도움이 있는 경기): [차전, 홈, 1차전 우리·상대 득점, 원정 다득점, 연장]
+TIE = {"1998-09-09": [1, 0, 0, 0, 1, 1], "1998-09-23": [2, 1, 2, 2, 1, 1], "1998-12-01": [1, 1, 0, 0, 1, 1], "2000-09-28": [2, 1, 2, 0, 1, 1], "2000-11-23": [1, 1, 0, 0, 1, 1],
+       "2000-11-29": [1, 1, 0, 0, 1, 1], "2003-12-18": [2, 1, 2, 1, 1, 1], "2006-03-08": [1, 1, 0, 0, 1, 1], "2006-03-22": [2, 0, 2, 1, 1, 1], "2006-07-26": [1, 1, 0, 0, 1, 1], "2006-08-23": [2, 1, 1, 3, 1, 1]}
+FIN_FIX = {}
+NOT_GOAL = set()
+DATE_FIX = {}
+RANKS_DATE = {}
+OPP_NAME = {}
+MIN_FIX = {}
+MIN_EST = {"1998-09-09", "1998-09-23", "2012-05-20"}
+MINUTE_FIX = {}
+YES = set()
+ADD_ASSISTS = []
+A_NO = {}
+SCORER = {}
+LAB_D = {}
+MAN_ELO = {}

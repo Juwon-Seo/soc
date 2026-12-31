@@ -1,0 +1,163 @@
+{
+ "preset": "jovetic",
+ "name": "스테반 요베티치",
+ "prefix": "SJV",
+ "clubs": [
+  {
+   "key": "parjv",
+   "name": "파르티잔",
+   "short": "파르티잔",
+   "years": "2006~2008",
+   "until": "2008-07-01"
+  },
+  {
+   "key": "fiojv",
+   "name": "피오렌티나",
+   "short": "피오렌티나",
+   "years": "2008~2013",
+   "until": "2013-07-19"
+  },
+  {
+   "key": "mcijv",
+   "name": "맨체스터 시티",
+   "short": "맨시티",
+   "years": "2013~2015",
+   "until": "2015-07-31"
+  },
+  {
+   "key": "intjv",
+   "name": "인테르",
+   "short": "인테르",
+   "years": "2015~2017",
+   "until": "2017-01-10"
+  },
+  {
+   "key": "sevjv",
+   "name": "세비야",
+   "short": "세비야",
+   "years": "2017",
+   "until": "2017-07-01"
+  },
+  {
+   "key": "monjv",
+   "name": "모나코",
+   "short": "모나코",
+   "years": "2017~2021",
+   "until": "2021-07-01"
+  },
+  {
+   "key": "herjv",
+   "name": "헤르타 BSC",
+   "short": "헤르타",
+   "years": "2021~2023",
+   "until": "2023-07-01"
+  },
+  {
+   "key": "olyjv",
+   "name": "올림피아코스",
+   "short": "올림피아코스",
+   "years": "2023~2024",
+   "until": "2024-07-01"
+  },
+  {
+   "key": "omojv",
+   "name": "오모니아",
+   "short": "오모니아",
+   "years": "2024~2026",
+   "until": "2026-07-01"
+  },
+  {
+   "key": "aeljv",
+   "name": "AEL 리마솔",
+   "short": "AEL 리마솔",
+   "years": "2026~",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [
+   "parjv",
+   "omojv"
+  ],
+  "jul1": []
+ },
+ "pos": "SS",
+ "pos_sub": [
+  "CF"
+ ],
+ "flag": "ME",
+ "retired": false,
+ "colors": {
+  "parjv": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "fiojv": [
+   "#552A79",
+   "#FFFFFF"
+  ],
+  "mcijv": [
+   "#6CADDE",
+   "#FFFFFF",
+   "#001B40"
+  ],
+  "intjv": [
+   "#0068A8",
+   "#000000"
+  ],
+  "sevjv": [
+   "#FFFFFF",
+   "#E20000"
+  ],
+  "monjv": [
+   "#E11A22",
+   "#FFFFFF"
+  ],
+  "herjv": [
+   "#005CA9",
+   "#FFFFFF"
+  ],
+  "olyjv": [
+   "#E2001A",
+   "#FFFFFF"
+  ],
+  "omojv": [
+   "#00843D",
+   "#FFFFFF"
+  ],
+  "aeljv": [
+   "#FFDD00",
+   "#0033A0"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": [
+    "25/26 오모니아",
+    "13/14 맨시티",
+    "07/08 파르티잔"
+   ],
+   "DC": [
+    "07/08 파르티잔"
+   ],
+   "LC": [
+    "13/14 맨시티"
+   ]
+  },
+  "o": [
+   [
+    "컨퍼런스리그 우승",
+    "23/24 올림피아코스"
+   ]
+  ],
+  "a": {
+   "FOY": [
+    "2015 몬테네그로",
+    "2009 몬테네그로"
+   ]
+  }
+ }
+}
