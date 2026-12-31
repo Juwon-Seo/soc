@@ -34,10 +34,10 @@ MIN_FIX = {"2004-11-28": 69, "2015-02-11": SUB, "2007-04-01": 1, "2008-05-21": 1
 MIN_EST = {"2004-11-28", "2015-02-11"}   # 11-28: 대신 들어온 선수가 70분에 골 → 그 전 교체
 MINUTE_FIX = {}
 FIN_FIX = {"2017-04-02": [5, 0, 0, 4, 0, 0]}
-YES = {("2012-10-31", 22)}   # 후보 가운데 넣은 것
+YES = set()   # 후보 가운데 넣은 것
 A_NO = {("2012-11-07", 80): "마지막 패스가 긱스라는 자료(muss.se 시즌 기록, 이미 수록된 긱스·판 페르시)와 안데르송이라는 자료(uefa.com 경기 글)가 갈림",
  ("2015-11-07", 88): "독립 출처 한 곳(globalsportsarchive)", ("2016-02-20", 68): "독립 출처 한 곳(이스타당 통신 글)", ("2016-03-26", 25): "독립 출처 한 곳(이스타당 통신 글)",
- ("2017-04-02", 84): "독립 출처 한 곳(radardabola)", ("2017-04-12", 43): "독립 출처 한 곳(radardabola)"}
+ ("2016-04-10", 44): "독립 출처 한 곳(이스타당 통신 글, 다른 글은 옮긴 것)", ("2017-04-12", 43): "독립 출처 한 곳(radardabola)"}
 SCORER = {"Carlos Tevez": "Carlos Tévez"}
 _g = "브라질 5부 {0} 순위 없음 (Campeonato {1} {0} (state league); 리그 수준 추정)".format
 _d4 = "브라질 4부 {} {}위/68팀 (Campeonato Brasileiro Série D, 플레이오프·스플릿 뒤 최종 순위, 리그 수준 추정)".format
@@ -47,7 +47,7 @@ MAN_ELO = {"2005-03-06": 1146, "2005-04-23": 1329, "2005-04-29": 1372, "2005-06-
 # 측정용(VARIANT 환경 변수)
 _rm = "EVENTS[:] = [e for e in EVENTS if e['type'] == 'goal' or (e['date'], int(e['minute_fixed'])) not in _S]"
 ONE = {("2006-08-25", 45), ("2006-09-10", 88), ("2006-10-14", 85), ("2005-08-07", 69), ("2005-08-13", 38)}
-VARIANTS = {"noone": "_S = ONE\n" + _rm, "nogig": "_S = {('2012-10-31', 22)}\n" + _rm, "noayl": "_S = {('2016-04-10', 44)}\n" + _rm, "noone3": "_S = ONE | {('2012-10-31', 22), ('2016-04-10', 44)}\n" + _rm,
+VARIANTS = {"noone": "_S = ONE\n" + _rm, "nogig": "_S = {('2012-10-31', 22)}\n" + _rm, "noone2": "_S = ONE | {('2012-10-31', 22)}\n" + _rm,
  "braga": "A_NO.pop(('2012-11-07', 80))", "all5": "[A_NO.pop(k) for k in list(A_NO) if k[0] > '2014']",
  "state": "_S = {g['date'] for g in GAMES if g['comp'] in ('GAU', 'PAR', 'PRL')}\nGAMES[:] = [g for g in GAMES if g['date'] not in _S]\nEVENTS[:] = [e for e in EVENTS if e['date'] not in _S]"}
 for _k in list(A_NO): VARIANTS["y" + _k[0].replace("-", "")] = f"A_NO.pop({_k!r})"

@@ -25,14 +25,19 @@ DATE_FIX = {}
 RANKS_DATE = {}
 OPP_NAME = {"SSC Bari": "AS Bari", "Piacenza Calcio": "Piacenza FC", "Radnički 1923 Kragujevac": "FK Radnicki 1923 Kragujevac", "Salernitana": "US Salernitana 1919"}
 MIN_FIX = {}
-MIN_EST = {"1998-09-09", "1998-09-23", "2010-10-27", "2012-05-20"}
+MIN_EST = {"1998-09-09", "1998-09-23", "1998-10-28", "1998-11-11", "2010-10-27", "2012-05-20"}
 MINUTE_FIX = {}
 YES = set()
-ADD_ASSISTS = [("2007-03-04", "Sivasspor", "67", "1", "2", "Mehmet Yozgatlı"), ("2006-04-09", "Sivasspor", "39", "1", "0", "Alex")]
+ADD_ASSISTS = [("2007-03-04", "Sivasspor", "67", "1", "2", "Mehmet Yozgatlı"), ("2006-04-09", "Sivasspor", "39", "1", "0", "Alex"),
+               ("2000-11-29", "Inter Milan", "34", "2", "0", "Johnnier Montaño")]   # inter.it match_center/2927
 SCORE_FIX = {("2012-05-20", "15"): ("0", "1")}   # 밀루노비치 11분 0-1 뒤 아피아 15분 1-1(mondo.rs)
 # raw에 없던 경기: 공식 선발 명단(blitzquotidiano)으로 확인, 교체 기록이 없어 90분 추정
-ADD_GAMES = [{"date": "2010-10-27", "season": "2010", "comp": "CIT", "round": "3라운드", "ha": "H", "team": "AC Cesena", "opp": "Novara Calcio 1908", "gf": "1", "ga": "3", "min": "", "goals": "0"}]
-A_NO = {("2006-04-09", 39): "상대 발밑 공을 건드려 알렉스 앞에 남음, 한 곳뿐이고 마지막 접촉이 분명하지 않음"}
+ADD_GAMES = [{"date": "2010-10-27", "season": "2010", "comp": "CIT", "round": "3라운드", "ha": "H", "team": "AC Cesena", "opp": "Novara Calcio 1908", "gf": "1", "ga": "3", "min": "", "goals": "0"},
+    # 우디네세 구단 글(코파 6경기)과 위키 시즌표(1998-99 코파 6경기) = 구단이 그 시즌 치른 코파 6경기 전부. 분은 90분 추정
+    {"date": "1998-10-28", "season": "1998", "comp": "CIT", "round": "16강 1차전", "ha": "H", "team": "Udinese Calcio", "opp": "Vicenza Calcio", "gf": "0", "ga": "0", "min": "", "goals": "0"},
+    {"date": "1998-11-11", "season": "1998", "comp": "CIT", "round": "16강 2차전", "ha": "A", "team": "Udinese Calcio", "opp": "Vicenza Calcio", "gf": "1", "ga": "0", "min": "", "goals": "0"}]
+A_NO = {("2006-04-09", 39): "상대 발밑 공을 건드려 알렉스 앞에 남음, 한 곳뿐이고 마지막 접촉이 분명하지 않음",
+        ("1998-04-11", 59): "우디네세 구단 글이 비어호프의 두 골을 문전으로 흐른 공(palle vaganti)을 차 넣은 골로 적음, 도움은 한 곳뿐"}
 SCORER = {}
 LAB_D = {}
 MAN_ELO = {"1998-09-09": 1186, "1998-09-23": 1186, "2005-11-06": 1500, "2006-04-09": 1500, "2006-12-08": 1498, "2007-11-11": 1606}   # tools/league_rank_apply.py 값(league_points_add.json 반영 뒤)
