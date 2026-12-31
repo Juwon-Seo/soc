@@ -1,0 +1,17 @@
+{
+ "preset": "palacios", "name": "윌슨 팔라시오스", "prefix": "WPA",
+ "clubs": [
+  {"key": "olmwpa", "name": "올림피아(온두라스)", "short": "올림피아", "years": "2002~2007, 2018", "until": "2007-08-15"},
+  {"key": "birwpa", "name": "버밍엄 시티 (임대)", "short": "버밍엄", "years": "2007~2008", "until": "2008-01-10"},
+  {"key": "wigwpa", "name": "위건 애슬레틱", "short": "위건", "years": "2008~2009", "until": "2009-01-30"},
+  {"key": "totwpa", "name": "토트넘", "short": "토트넘", "years": "2009~2011", "until": "2011-08-31"},
+  {"key": "stkwpa", "name": "스토크 시티", "short": "스토크", "years": "2011~2015", "until": "2016-01-01"},
+  {"key": "mfcwpa", "name": "마이애미 FC", "short": "마이애미 FC", "years": "2016", "until": "2018-01-01"},
+  {"key": "olmwpa", "name": "올림피아(온두라스)", "short": "올림피아", "years": "2002~2007, 2018", "until": "2019-01-01"},
+  {"key": "rstwpa", "name": "레알 소시에다드(온두라스)", "short": "레알 소시에다드(온두라스)", "years": "2019", "until": null}],
+ "season": {"calendar": ["mfcwpa"], "jul10": [], "jul1": []},
+ "pos": "DM", "pos_sub": [], "flag": "HN", "retired": true,
+ "flag_new": "HN is not in flagBody/FLAG_NAME yet (confOf already lists HN under CONCACAF). Proposed case (same 30x20 style; blue-white-blue stripes, five blue stars in an X): case \"HN\":return `<rect width=\"30\" height=\"20\" fill=\"#fff\"/><rect width=\"30\" height=\"6.67\" fill=\"#00a3e0\"/><rect y=\"13.33\" width=\"30\" height=\"6.67\" fill=\"#00a3e0\"/><path d=\"M15.00 8.85L15.26 9.64L16.09 9.64L15.42 10.14L15.68 10.93L15.00 10.44L14.32 10.93L14.58 10.14L13.91 9.64L14.74 9.64zM11.00 7.20L11.26 7.99L12.09 7.99L11.42 8.49L11.68 9.28L11.00 8.79L10.32 9.28L10.58 8.49L9.91 7.99L10.74 7.99zM19.00 7.20L19.26 7.99L20.09 7.99L19.42 8.49L19.68 9.28L19.00 8.79L18.32 9.28L18.58 8.49L17.91 7.99L18.74 7.99zM11.00 10.50L11.26 11.29L12.09 11.29L11.42 11.79L11.68 12.58L11.00 12.09L10.32 12.58L10.58 11.79L9.91 11.29L10.74 11.29zM19.00 10.50L19.26 11.29L20.09 11.29L19.42 11.79L19.68 12.58L19.00 12.09L18.32 12.58L18.58 11.79L17.91 11.29L18.74 11.29z\" fill=\"#00a3e0\"/>`; FLAG_NAME: \"HN\": \"온두라스\"",
+ "colors": {"olmwpa": ["#FFFFFF", "#E30613", "#003DA5"], "birwpa": ["#0000FF", "#FFFFFF"], "wigwpa": ["#1D59AF", "#FFFFFF"], "totwpa": ["#FFFFFF", "#132257"], "stkwpa": ["#E03A3E", "#FFFFFF"], "mfcwpa": ["#F2682A", "#0A2240", "#FFFFFF"], "rstwpa": ["#0055A4", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["05/06 올림피아(클라우수라)", "05/06 올림피아(아페르투라)", "04/05 올림피아(클라우수라)", "03/04 올림피아(클라우수라)", "02/03 올림피아(아페르투라)"]}, "o": [], "a": {}}
+}
