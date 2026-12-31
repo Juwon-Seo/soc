@@ -1,0 +1,20 @@
+{
+ "preset": "alexsong", "name": "알렉스 송", "prefix": "ASG",
+ "clubs": [
+  {"key": "basasg", "name": "SC 바스티아", "short": "바스티아", "years": "2004~2005", "until": "2005-07-01"},
+  {"key": "arsasg", "name": "아스널", "short": "아스널", "years": "2005~2012", "until": "2007-01-30"},
+  {"key": "chaasg", "name": "찰턴 애슬레틱 (임대)", "short": "찰턴", "years": "2007", "until": "2007-07-01"},
+  {"key": "arsasg", "name": "아스널", "short": "아스널", "years": "2005~2012", "until": "2012-08-18"},
+  {"key": "barasg", "name": "바르셀로나", "short": "바르셀로나", "years": "2012~2014", "until": "2014-08-30"},
+  {"key": "whuasg", "name": "웨스트햄 유나이티드 (임대)", "short": "웨스트햄", "years": "2014~2016", "until": "2016-07-01"},
+  {"key": "rubasg", "name": "루빈 카잔", "short": "루빈", "years": "2016~2017", "until": "2018-08-01"},
+  {"key": "sioasg", "name": "시옹", "short": "시옹", "years": "2018~2020", "until": "2020-11-01"},
+  {"key": "artasg", "name": "아르타 솔라르7", "short": "아르타", "years": "2020~2023", "until": null}],
+ "season": {"calendar": [], "jul10": ["rubasg"], "jul1": []},
+ "pos": "DM", "pos_sub": ["CM", "CB"], "flag": "CM", "retired": true,
+ "colors": {
+  "basasg": ["#0053DB", "#FFFFFF", "#000000"], "arsasg": ["#EF0107", "#FFFFFF"], "chaasg": ["#D4021D", "#FFFFFF"], "barasg": ["#A50044", "#004D98", "#EDBB00"], "whuasg": ["#7A263A", "#1BB1E7"],
+  "rubasg": ["#AA2704", "#00843D"], "sioasg": ["#FF0000", "#FFFFFF"]},
+ "color_light": "", "color_dark": "",
+ "hon": {"t": {"LG": ["12/13 바르셀로나"], "SC": ["13/14 바르셀로나"]}, "o": [], "a": {}}
+}
