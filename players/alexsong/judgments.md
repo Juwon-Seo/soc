@@ -8,7 +8,7 @@ raw의 407경기 13골 30도움(+쟁점 1)에서 경기 +2(아르타 솔라르7�
 | 날짜 | 상대 | 분 | 득점자 | 까닭 | 넣으면 SOC / CAR |
 |---|---|---|---|---|---|
 | 2008-12-06 | 위건 | 16 | 아데바요르 | arsenal.com "Cesc Fabregas prodded a regulation ball forward which seemed to go through Alex Song and his marker Titus Bramble … Adebayor was waiting just behind them", Irish Examiner "helped by Alex Song holding off Bramble. It fell kindly for Adebayor", StatMuse 2008-09 리그 도움 0. TM 계열만 송 | 41.89 / 21.48 |
-| 2010-10-19 | 샤흐타르 | 43 | 나스리 | arsenal.com "Song exchanged passes with Emmanuel Eboue on the right and sent a deflected cross into the middle. Nasri cushioned the ball past Darijo Srna". 굴절된 크로스는 도움에서 뺀다는 규칙. UEFA 기록·TM 계열은 송의 도움이고 UEFA 경기 글 "Song launched a cross which Nasri controlled with a sublime touch"에는 굴절 언급 없음(굴절은 구단 보고 한 곳) | 41.68 / 21.92 |
+| 2010-10-19 | 샤흐타르 | 43 | 나스리 | arsenal.com "Song exchanged passes with Emmanuel Eboue on the right and sent a deflected cross into the middle. Nasri cushioned the ball past Darijo Srna". 굴절된 크로스는 도움에서 뺀다는 규칙. UEFA 기록·TM 계열은 송의 도움이고 UEFA 경기 글 "Song launched a cross which Nasri controlled with a sublime touch"에는 굴절 언급 없음(굴절은 구단 보고와 gunnerblog.com 두 곳) | 41.68 / 21.92 |
 둘 다 넣으면 42.74 / 22.02.
 
 ## 장면을 새로 확인한 도움
@@ -52,3 +52,11 @@ raw의 407경기 13골 30도움(+쟁점 1)에서 경기 +2(아르타 솔라르7�
 ## 기존 선수 자료와의 차이(고치지 않음)
 - 같은 골이 있는 기존 자료 20행과 분·스코어·도움자가 모두 맞음(메시 90+3에 맞춘 뒤)
 - 파브레가스: 2008-12-06 위건 16분 아데바요르 골은 파브레가스의 공이 송·브램블 사이를 지나간 것이라 파브레가스 도움 후보(지금 자료에 없음). 브램블이 건드렸는지는 확인 못 함
+
+## 추가 조사 (2026-12-31, 경기·골·도움 변화 없음)
+- 2010-10-19 샤흐타르 43 나스리: gunnerblog.com 2010-10-20 "He did, however, get lucky with both. His cross for Samir Nasri was deflected" https://gunnerblog.com/2010/10/20/ . 굴절이 독립된 두 곳 → 뺌 확정.
+- 2012-05-13 웨스트브롬 30 산투스: 영어 2회 검색. sportsmole.co.uk 경기 글("Andre Santos's blistering strike")에 도움자 없음, premierleague.com 경기 페이지는 화면이 스크립트로만 채워져 도움자를 읽지 못함. 반증 없음 → 넣음 유지.
+- 2019-08-17 알슈빌 72 송: 프랑스어 2회 검색. 득점자를 적은 것으로 보이는 rts.ch와 lenouvelliste.ch는 자동 접속을 막아 열지 않음. rhonefm.ch는 10-1, 토마 3골·카사미 2골만 적음. 열어 본 근거는 르마탱과 위키백과 그대로.
+- 2021-09-11 투스커: 영어 2회 검색. 검색 요약에는 송이 10분에 기회를 잡았다는 글(ducorsports.com)이 있으나 인증서 오류로 열지 못함, goal.com 경기 글은 404 → 넣지 않음 유지(출전했을 가능성은 큼).
+- 2022-09-11·17 알메리크: 영어·아랍어 각 1회. bulinews.com은 봇 확인 화면이라 닫음. 출전 근거 없음.
+- 2020-12-04 모카울룬: 아랍어·영어 각 1회. youm7.com 경기 글은 1차전 송의 자책골만 언급, pulse.com.gh에 실린 AFP 글은 "the Djibouti club captained by … Alex Song"이라고만 적음. 출전 근거 없음.

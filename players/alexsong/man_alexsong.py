@@ -1,7 +1,7 @@
 # 알렉스 송 — 손으로 정한 값. build_alexsong.py가 exec로 읽음. 근거는 judgments.md
 A_NO = {  # (날짜, 분): 까닭 — all_events.csv의 assist 가운데 넣지 않는 것
     ("2008-12-06", 16): "파브레가스가 찔러 준 공이 송과 브램블 사이를 지나 아데바요르에게 감(구단 경기 보고·Irish Examiner). StatMuse 이 시즌 리그 도움 0",
-    ("2010-10-19", 43): "송의 크로스가 상대에 맞고 굴절된 뒤 나스리에게 감(구단 경기 보고 'sent a deflected cross into the middle')",
+    ("2010-10-19", 43): "송의 크로스가 상대에 맞고 굴절된 뒤 나스리에게 감(구단 경기 보고 'sent a deflected cross into the middle', gunnerblog.com 'His cross for Samir Nasri was deflected')",
 }
 ADD_ASSISTS = []
 SKIP_GAMES = set()

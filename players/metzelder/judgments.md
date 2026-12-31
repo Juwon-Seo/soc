@@ -50,3 +50,12 @@
 - 리가포칼 예선은 국내컵 8강 이후, 준결승은 국내컵 준결승 비중. 독일 슈퍼컵은 국내컵 결승 비중. 겹치는 다른 선수 경기와 모두 같음.
 - 우승 3개. 수페르코파 2008·독일 슈퍼컵 2011은 출전이 없어 뺌(저메인 존스와 같은 처리).
 - 보조 포지션 없음: schwatzgelb.de 2007-05 샬케전 글에 "again replacing Degen as right back"이 있어 오른쪽 수비로 몇 경기 나온 것은 맞지만, 경기 기록의 자리는 모두 센터백이고 저메인 존스(센터백 2경기, 보조 없음)와 같게 둠.
+
+## 추가 조사 (2026-12-31, 경기·골·도움 변화 없음)
+- 2003-02-22 샬케 58 에베르통: schwatzgelb.de 영어 글(글쓴이 Sulke, 독일어 글은 Thomas) "Ewerthon made the equalizer after a pass by our new striker Metzelder" https://schwatzgelb.de/artikel/2003/archiv/dramatic-derby-draw . 글은 둘, 매체는 하나라 '한 곳뿐' 유지.
+- 2002-08-24 슈투트가르트 87 에베르통: schwatzgelb.de 영어 글(MiHi) "a world class solo by Christoph Metzelder, a perfected time double-pass with Ewerthon and an exact pass on the head" https://schwatzgelb.de/artikel/2002/archiv/third-match-first-victory . 독일어 글("maßgenaue Flanke auf den Kopf")의 번역에 가까워 '한 곳뿐' 유지.
+- 2000-09-06 1860 37: 독일어 2회·영어 1회 검색. spiertz.net 관전기에는 이 골 언급 없음. 2002-04-20 쾰른 21: 독일어·영어 각 1회, 열 수 있는 두 번째 글 없음. 2005-09-20 빌레펠트 83: 독일어 2회·영어 1회, the-stadium.de 관전기는 도움자 없음, blaue-daten.de 시즌 페이지에도 없음. 세 개 모두 반증 없음 → 유지.
+- 2007-05-12 샬케 85 스몰라렉: bvbnorge.no(노르웨이어) "Høyrebacken skjærer inn mot mål og fyrer av kanonen. Skuddet blokkeres, og ballen stiger til værs" https://www.bvbnorge.no/nyheter/tidenes-kamper-3-plass . 막힌 슛이 두 매체로 확인 → 뺌 확정. 같은 글은 44분 프라이 골을 메첼더의 긴 크로스로 적음(그 도움의 근거 하나 더).
+- 2005-09-24 마인츠 90: 독일어 2회·영어 1회 검색, 열 수 있는 다른 매체의 장면 글 없음. 로시츠키 도움을 되살릴 근거도 없음.
+- 뮌스터의 빠진 2골: 독일어 2회 검색. 경기별 득점자가 있을 법한 daffs.fandom.com은 봇 확인 화면이라 닫음. 못 찾음.
+- 뮌스터 구단 색: de.wikipedia SC Preußen Münster "Die Vereinsfarben sind Schwarz-Weiß-Grün" → 검정·흰색·초록 순으로 고침. 초록의 색값은 문서에 없어 어림값.

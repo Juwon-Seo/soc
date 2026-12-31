@@ -1,7 +1,7 @@
 # 크리스토프 메첼더 — 손으로 정한 값. build_metzelder.py가 exec로 읽음. 근거는 judgments.md
 # ── 도움: 재조사 결과가 나오면 이 두 목록만 고치고 다시 빌드 ──
 A_NO = {  # (날짜, 분): 까닭 — all_events.csv의 assist 가운데 넣지 않는 것
-    ("2007-05-12", 85): "메첼더의 슛이 수비에 맞고 굴절된 공을 스몰라렉이 넣음(schwatzgelb.de 독일어 글 Abpraller, 영어 글 'His shot was deflected')",
+    ("2007-05-12", 85): "메첼더의 슛이 수비에 맞고 굴절된 공을 스몰라렉이 넣음(schwatzgelb.de 독일어 글 Abpraller, 영어 글 'His shot was deflected', bvbnorge.no 'Skuddet blokkeres')",
 }
 ADD_ASSISTS = []  # (날짜, 표시 분, 골 전 우리·상대 득점, 득점자)
 SKIP_GAMES = set()
