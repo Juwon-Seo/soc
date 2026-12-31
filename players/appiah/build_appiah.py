@@ -3,7 +3,7 @@
 
   python3 players/appiah/build_appiah.py [--out <data 폴더>] [--debug] [--drop 날짜:분,…] [--add …]   # 복사본 검증: SOC_ROOT=<복사본> … --out <복사본>/src/data
 
-경기·골·도움은 raw/all_games.csv(299)·all_events.csv, 상대 순위는 raw/opp_ranks.csv(경기별). 상대 이름·Elo·라벨은 src/data 다른 선수 자료의 값을
+경기·골·도움은 raw/all_games.csv(299)+ADD_GAMES·all_events.csv, 상대 순위는 raw/opp_ranks.csv(경기별). 상대 이름·Elo·라벨은 src/data 다른 선수 자료의 값을
 그대로 쓰고, 없는 것만 man_appiah.py에서 정한다.
 """
 import csv, json, os, re, sys, glob, collections
@@ -15,11 +15,13 @@ OUT_DIR = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else HERE
 exec(open(os.path.join(HERE, "man_appiah.py"), encoding="utf-8").read())
 def rd(n):
     with open(os.path.join(RAW, n), encoding="utf-8") as f: return list(csv.DictReader(f))
-GAMES = rd("all_games.csv")
+GAMES = rd("all_games.csv") + ADD_GAMES
 RANKS = {r["date"]: r["league_label"] for r in rd("opp_ranks.csv")}
 EVENTS = [e for e in rd("all_events.csv") if e["type"] in ("goal", "assist") or (e["date"], e["minute"]) in YES]
 for e in EVENTS:
     if e["type"] != "goal": e["type"] = "assist"
+for e in EVENTS:
+    if (e["date"], e["minute"]) in SCORE_FIX: e["gf_before"], e["ga_before"] = SCORE_FIX[(e["date"], e["minute"])]
 for d, o, mt, gf, ga, sc in ADD_ASSISTS:
     EVENTS.append({"date": d, "opp": o, "type": "assist", "minute": mt, "gf_before": gf, "ga_before": ga, "scorer": sc, "flags": "", "description": ""})
 EVENTS = [e for e in EVENTS if (e["date"], e["minute"]) not in NOT_GOAL]
