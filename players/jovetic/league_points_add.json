@@ -1,0 +1,806 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, append_tables는 기존 시즌에 표 추가, map은 기존 시즌에 팀 추가 [표 번호, 행 번호]",
+ "seasons": {
+  "조지아 1부 2025": {
+   "src": "https://www.rsssf.org/tablesg/geor2025.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Iberia 1999",
+       36,
+       24,
+       8,
+       4,
+       60,
+       24
+      ],
+      [
+       "Dila",
+       36,
+       25,
+       3,
+       8,
+       63,
+       35
+      ],
+      [
+       "Torpedo Kutaisi",
+       36,
+       18,
+       9,
+       9,
+       63,
+       41
+      ],
+      [
+       "Dinamo Tbilisi",
+       36,
+       15,
+       12,
+       9,
+       51,
+       34
+      ],
+      [
+       "Gagra",
+       36,
+       12,
+       7,
+       17,
+       44,
+       55
+      ],
+      [
+       "Dinamo Batumi",
+       36,
+       11,
+       10,
+       15,
+       40,
+       59
+      ],
+      [
+       "Samgurali",
+       36,
+       12,
+       6,
+       18,
+       54,
+       53
+      ],
+      [
+       "Telavi",
+       36,
+       9,
+       9,
+       18,
+       36,
+       59
+      ],
+      [
+       "Gareji",
+       36,
+       7,
+       13,
+       16,
+       41,
+       54
+      ],
+      [
+       "Kolkheti 1913",
+       36,
+       5,
+       7,
+       24,
+       33,
+       71
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Torpedo Kutaisi": [
+     0,
+     2
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tablesg/geor2025.html",
+   "league": "Georgia|1"
+  },
+  "세르비아 2부 2006-07": {
+   "src": "https://www.rsssf.org/tabless/serv07.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Mladost (Lučani)",
+       38,
+       24,
+       10,
+       4,
+       49,
+       19
+      ],
+      [
+       "Čukarički Stankom (Beograd)",
+       38,
+       20,
+       10,
+       8,
+       42,
+       15
+      ],
+      [
+       "Napredak (Kruševac)",
+       38,
+       19,
+       8,
+       11,
+       52,
+       38
+      ],
+      [
+       "BSK (Borča)",
+       38,
+       16,
+       14,
+       8,
+       55,
+       35
+      ],
+      [
+       "Rad (Beograd)",
+       38,
+       18,
+       8,
+       12,
+       53,
+       34
+      ],
+      [
+       "Radnički (Pirot)",
+       38,
+       17,
+       8,
+       13,
+       52,
+       36
+      ],
+      [
+       "Sevojno (Sevojno)",
+       38,
+       17,
+       8,
+       13,
+       47,
+       42
+      ],
+      [
+       "ČSK Pivara (Čelarevo)",
+       38,
+       13,
+       17,
+       8,
+       38,
+       26
+      ],
+      [
+       "Vlasina (Vlasotince)",
+       38,
+       14,
+       14,
+       10,
+       38,
+       37
+      ],
+      [
+       "Mladenovac (Mladenovac)",
+       38,
+       15,
+       10,
+       13,
+       55,
+       44
+      ],
+      [
+       "Radnički (Niš)",
+       38,
+       14,
+       13,
+       11,
+       45,
+       35
+      ],
+      [
+       "Habitpharm Javor (Ivanjica)",
+       38,
+       15,
+       9,
+       14,
+       35,
+       42
+      ],
+      [
+       "Novi Pazar (Novi Pazar)",
+       38,
+       15,
+       8,
+       15,
+       45,
+       51
+      ],
+      [
+       "Srem (Sremska Mitrovica)",
+       38,
+       13,
+       9,
+       16,
+       39,
+       47
+      ],
+      [
+       "Inđjija (Inđjija)",
+       38,
+       11,
+       13,
+       14,
+       42,
+       51
+      ],
+      [
+       "Dinamo (Vranje)",
+       38,
+       10,
+       15,
+       13,
+       33,
+       37
+      ],
+      [
+       "Mačva (Šabac)",
+       38,
+       10,
+       11,
+       17,
+       26,
+       49
+      ],
+      [
+       "BASK (Beograd)",
+       38,
+       8,
+       11,
+       19,
+       32,
+       46
+      ],
+      [
+       "Spartak (Subotica)",
+       38,
+       6,
+       8,
+       24,
+       35,
+       64
+      ],
+      [
+       "Obilić (Beograd)",
+       38,
+       0,
+       6,
+       32,
+       16,
+       81
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "CSK Celarevo": [
+     0,
+     7
+    ],
+    "FK Srem Sremska Mitrovica": [
+     0,
+     13
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tabless/serv07.html",
+   "league": "Serbia|2"
+  },
+  "세르비아 2부 2007-08": {
+   "src": "https://www.rsssf.org/tabless/serv08.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Habitpharm Javor (Ivanjica)",
+       34,
+       18,
+       16,
+       0,
+       38,
+       12
+      ],
+      [
+       "Jagodina (Jagodina)",
+       34,
+       15,
+       13,
+       6,
+       37,
+       19
+      ],
+      [
+       "BSK (Borča)",
+       34,
+       17,
+       7,
+       10,
+       38,
+       21
+      ],
+      [
+       "Rad (Beograd)",
+       34,
+       16,
+       9,
+       9,
+       50,
+       34
+      ],
+      [
+       "Voždovac (Beograd)",
+       34,
+       16,
+       9,
+       9,
+       39,
+       27
+      ],
+      [
+       "Metalac (Gornji Milanovac)",
+       34,
+       13,
+       10,
+       11,
+       33,
+       26
+      ],
+      [
+       "Srem (Sremska Mitrovica)",
+       34,
+       14,
+       5,
+       15,
+       43,
+       41
+      ],
+      [
+       "Mladost (Apatin)",
+       34,
+       13,
+       8,
+       13,
+       30,
+       31
+      ],
+      [
+       "ČSK Pivara (Čelarevo)",
+       34,
+       11,
+       13,
+       10,
+       34,
+       29
+      ],
+      [
+       "Novi Sad (Novi Sad)",
+       34,
+       12,
+       10,
+       12,
+       31,
+       30
+      ],
+      [
+       "Sevojno (Sevojno)",
+       34,
+       11,
+       12,
+       11,
+       34,
+       34
+      ],
+      [
+       "Novi Pazar (Novi Pazar)",
+       34,
+       12,
+       9,
+       13,
+       29,
+       39
+      ],
+      [
+       "Hajduk (Beograd)",
+       34,
+       12,
+       8,
+       14,
+       28,
+       33
+      ],
+      [
+       "Radnički (Niš)",
+       34,
+       11,
+       10,
+       13,
+       29,
+       31
+      ],
+      [
+       "Zemun (Zemun)",
+       34,
+       10,
+       12,
+       12,
+       28,
+       40
+      ],
+      [
+       "Vlasina (Vlasotince)",
+       34,
+       9,
+       10,
+       15,
+       35,
+       47
+      ],
+      [
+       "Mladenovac (Mladenovac)",
+       34,
+       7,
+       9,
+       18,
+       28,
+       51
+      ],
+      [
+       "Radnički (Pirot)",
+       34,
+       1,
+       6,
+       27,
+       16,
+       55
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "FK Rad": [
+     0,
+     3
+    ],
+    "FK Srem Sremska Mitrovica": [
+     0,
+     6
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tabless/serv08.html",
+   "league": "Serbia|2"
+  }
+ },
+ "append_tables": {
+  "독일 4부 2021-22": [
+   {
+    "name": "Regionalliga West",
+    "rows": [
+     [
+      "Rot-Weiss Essen",
+      38,
+      26,
+      9,
+      3,
+      84,
+      32
+     ],
+     [
+      "Preußen Münster",
+      38,
+      26,
+      9,
+      3,
+      73,
+      24
+     ],
+     [
+      "Wuppertaler SV",
+      38,
+      23,
+      9,
+      6,
+      68,
+      28
+     ],
+     [
+      "Rot-Weiß Oberhausen",
+      38,
+      22,
+      9,
+      7,
+      68,
+      35
+     ],
+     [
+      "Fortuna Köln",
+      38,
+      20,
+      14,
+      4,
+      62,
+      31
+     ],
+     [
+      "SV Rödinghausen",
+      38,
+      19,
+      7,
+      12,
+      45,
+      35
+     ],
+     [
+      "1. FC Köln II",
+      38,
+      17,
+      11,
+      10,
+      70,
+      49
+     ],
+     [
+      "SC Wiedenbrück",
+      38,
+      14,
+      13,
+      11,
+      48,
+      37
+     ],
+     [
+      "Schalke 04 II",
+      38,
+      13,
+      8,
+      17,
+      58,
+      65
+     ],
+     [
+      "Rot Weiss Ahlen",
+      38,
+      11,
+      14,
+      13,
+      50,
+      67
+     ],
+     [
+      "Fortuna Düsseldorf II",
+      38,
+      12,
+      10,
+      16,
+      59,
+      62
+     ],
+     [
+      "Alemannia Aachen",
+      38,
+      11,
+      11,
+      16,
+      43,
+      51
+     ],
+     [
+      "Borussia Mönchengladbach II",
+      38,
+      12,
+      7,
+      19,
+      42,
+      51
+     ],
+     [
+      "SV Lippstadt",
+      38,
+      12,
+      7,
+      19,
+      54,
+      65
+     ],
+     [
+      "SV Straelen",
+      38,
+      12,
+      7,
+      19,
+      42,
+      64
+     ],
+     [
+      "Bonner SC",
+      38,
+      10,
+      9,
+      19,
+      44,
+      63
+     ],
+     [
+      "FC Wegberg-Beeck",
+      38,
+      7,
+      10,
+      21,
+      31,
+      64
+     ],
+     [
+      "Sportfreunde Lotte",
+      38,
+      9,
+      3,
+      26,
+      36,
+      63
+     ],
+     [
+      "KFC Uerdingen",
+      38,
+      6,
+      9,
+      23,
+      39,
+      96
+     ],
+     [
+      "VfB Homberg",
+      38,
+      6,
+      8,
+      24,
+      30,
+      64
+     ]
+    ]
+   }
+  ]
+ },
+ "map": {
+  "독일 4부 2021-22": {
+   "Preußen Münster": [
+    1,
+    1
+   ]
+  },
+  "세르비아 1부 2006-07": {
+   "FK Borac 1926 Cacak": [
+    0,
+    9
+   ],
+   "FK Mladost Apatin": [
+    0,
+    5
+   ]
+  },
+  "세르비아 1부 2007-08": {
+   "FK Napredak Krusevac": [
+    0,
+    4
+   ],
+   "OFK Beograd": [
+    0,
+    8
+   ]
+  },
+  "그리스 1부 2023-24": {
+   "Kifisia FC": [
+    0,
+    12
+   ],
+   "Aris Thessaloniki": [
+    0,
+    4
+   ],
+   "OFI Crete": [
+    0,
+    9
+   ],
+   "Asteras Tripolis": [
+    0,
+    7
+   ],
+   "PAS Giannina": [
+    0,
+    13
+   ],
+   "Volos NFC": [
+    0,
+    11
+   ],
+   "PAS Lamia 1964": [
+    0,
+    5
+   ]
+  },
+  "이스라엘 1부 2023-24": {
+   "Maccabi Tel Aviv": [
+    0,
+    0
+   ]
+  },
+  "키프로스 1부 2024-25": {
+   "Pafos FC": [
+    0,
+    0
+   ],
+   "Aris Limassol": [
+    0,
+    1
+   ],
+   "AEK Larnaca": [
+    0,
+    3
+   ],
+   "Apollon Limassol": [
+    0,
+    5
+   ],
+   "Nea Salamina Famagusta": [
+    0,
+    12
+   ],
+   "Omonia 29M": [
+    0,
+    13
+   ]
+  },
+  "키프로스 1부 2025-26": {
+   "AEL Limassol": [
+    0,
+    7
+   ],
+   "Enosis Neon Paralimni": [
+    0,
+    13
+   ]
+  },
+  "리그2 2020-21": {
+   "Grenoble Foot 38": [
+    0,
+    3
+   ]
+  },
+  "2. 분데스리가 2022-23": {
+   "Eintracht Braunschweig": [
+    0,
+    14
+   ]
+  }
+ }
+}

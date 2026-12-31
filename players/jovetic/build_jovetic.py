@@ -81,7 +81,7 @@ for ev in EVENTS:
     d = ev["date"]; g, name, comp = META[d]; mt = ev["minute"] if "+" in ev["minute"] else (ev["minute_fixed"] or ev["minute"]); mt = MINUTE_FIX.get((d, mt), mt); mi, dm = mins(MINUTE_FIX.get((d, mt), mt)); gf, ga = int(ev["gf_before"]), int(ev["ga_before"])
     goal = ev["type"] == "goal"; why = None if goal else A_NO.get((d, mi))
     et = int(comp not in ("lg",) and 90 < mi and not dm or comp == "lg" and mi > 90 and not dm)
-    rl = LAB_D.get(d) or RANKS[d]
+    rl = LAB_D.get(d) or re.sub(r"\(\d{4}–\d\d ", "(", re.sub(r"^((?:리그2|2\. 분데스리가) \S+ \S+) \(.*", r"\1", RANKS[d]))
     q = re.match(RX, rl); cand = LAB.get((q.group(1), int(q.group(2)), name), {}) if q else {}
     if len({v for v, _ in cand}) > 1: problems.append(("Elo 값 여럿", d, name, dict(cand)))
     if SAME.get((d, name)) and d not in LAB_D:
