@@ -1,0 +1,198 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: append_tables는 기존 시즌에 표 하나 더하기(표 목록), map은 기존 시즌에 팀 추가 [표 번호, 행 번호]",
+ "seasons": {},
+ "append_tables": {
+  "독일 3부 1999-00": [
+   {
+    "name": "West/Südwest / Abschlusstabelle",
+    "rows": [
+     [
+      "1. FC Saarbrücken",
+      36,
+      23,
+      8,
+      5,
+      69,
+      22
+     ],
+     [
+      "LR Ahlen",
+      36,
+      21,
+      8,
+      7,
+      82,
+      32
+     ],
+     [
+      "Sportfreunde Siegen",
+      36,
+      20,
+      7,
+      9,
+      61,
+      42
+     ],
+     [
+      "SG Wattenscheid 09",
+      36,
+      18,
+      9,
+      9,
+      72,
+      42
+     ],
+     [
+      "Eintracht Trier",
+      36,
+      17,
+      9,
+      10,
+      54,
+      47
+     ],
+     [
+      "Fortuna Düsseldorf",
+      36,
+      13,
+      14,
+      9,
+      53,
+      35
+     ],
+     [
+      "Rot-Weiss Essen",
+      36,
+      14,
+      10,
+      12,
+      55,
+      46
+     ],
+     [
+      "Preußen Münster",
+      36,
+      14,
+      8,
+      14,
+      50,
+      54
+     ],
+     [
+      "SC Verl",
+      36,
+      12,
+      13,
+      11,
+      49,
+      44
+     ],
+     [
+      "Borussia Dortmund Amateure",
+      36,
+      12,
+      13,
+      11,
+      42,
+      40
+     ],
+     [
+      "KFC Uerdingen 05",
+      36,
+      13,
+      9,
+      14,
+      52,
+      52
+     ],
+     [
+      "SV Elversberg",
+      36,
+      13,
+      9,
+      14,
+      49,
+      49
+     ],
+     [
+      "SC Paderborn 07",
+      36,
+      13,
+      9,
+      14,
+      47,
+      47
+     ],
+     [
+      "1. FC Kaiserslautern Amateure",
+      36,
+      13,
+      9,
+      14,
+      49,
+      55
+     ],
+     [
+      "VfL Bochum Amateure",
+      36,
+      11,
+      7,
+      18,
+      57,
+      69
+     ],
+     [
+      "Bayer 04 Leverkusen Amateure",
+      36,
+      8,
+      14,
+      14,
+      45,
+      52
+     ],
+     [
+      "FK Pirmasens",
+      36,
+      9,
+      6,
+      21,
+      38,
+      75
+     ],
+     [
+      "SC 07 Idar-Oberstein",
+      36,
+      8,
+      7,
+      21,
+      25,
+      78
+     ],
+     [
+      "FSV Salmrohr",
+      36,
+      5,
+      1,
+      30,
+      19,
+      87
+     ]
+    ]
+   }
+  ]
+ },
+ "map": {
+  "독일 3부 1999-00": {
+   "Fortuna Düsseldorf": [
+    1,
+    5
+   ],
+   "Bayer 04 Leverkusen II": [
+    1,
+    15
+   ]
+  }
+ },
+ "penalty_seasons_changes": [],
+ "src": "https://de.wikipedia.org/wiki/Fußball-Regionalliga_1999/2000 (jawattdenn.de 표와 같음). 귀터슬로는 시즌 중 파산으로 모든 경기 무효라 뺌"
+}

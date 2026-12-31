@@ -1,0 +1,13 @@
+{
+ "preset": "metzelder", "name": "크리스토프 메첼더", "prefix": "CME",
+ "clubs": [
+  {"key": "muncme", "name": "프로이센 뮌스터", "short": "뮌스터", "years": "1999~2000", "until": "2000-07-01"},
+  {"key": "bvbcme", "name": "보루시아 도르트문트", "short": "도르트문트", "years": "2000~2007", "until": "2007-07-01"},
+  {"key": "rmacme", "name": "레알 마드리드", "short": "레알", "years": "2007~2010", "until": "2010-07-01"},
+  {"key": "s04cme", "name": "샬케 04", "short": "샬케", "years": "2010~2013", "until": null}],
+ "season": {"calendar": [], "jul10": ["bvbcme", "s04cme"], "jul1": []},
+ "pos": "CB", "pos_sub": [], "flag": "DE", "retired": true,
+ "colors": {"muncme": ["#000000", "#00703C", "#FFFFFF"], "bvbcme": ["#FDE100", "#000000"], "rmacme": ["#FFFFFF", "#FEBE10", "#00529F"], "s04cme": ["#004D9D", "#FFFFFF"]},
+ "color_light": "", "color_dark": "",
+ "hon": {"t": {"LG": ["07/08 레알 마드리드", "01/02 도르트문트"], "DC": ["10/11 샬케"]}, "o": [], "a": {}}
+}
