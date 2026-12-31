@@ -1,0 +1,55 @@
+# 리산드로 로페스 — 손으로 정한 값. build_lisandrolopez.py가 exec로 읽음. 근거는 judgments.md
+DATE_FIX = {}
+COMP_D = {}
+for _c, _ds in {
+ "dc": "2006-01-11 2007-12-08 2008-11-09 2010-01-09 2010-01-13 2010-01-24 2010-10-27 2011-01-08 2011-01-22 2012-01-08 2012-01-22 2012-02-08 2012-10-31 2013-01-06 2016-05-25 2016-08-23 2016-10-19 2017-08-18 2017-09-01 2022-05-04 2023-03-08 2024-02-27",
+ "dk": "2009-01-28 2010-01-27 2012-01-11 2012-03-21 2015-09-23 2015-09-30 2019-05-11 2019-05-14 2021-09-22",
+ "dsf": "2006-03-22 2009-03-22 2009-04-22 2012-01-31 2012-04-10 2014-05-10",
+ "df": "2008-05-18 2009-05-31 2012-04-14 2012-04-28",
+ "cl16": "2007-02-21 2007-03-06 2008-02-19 2008-03-05 2009-02-24 2009-03-11 2010-02-16 2010-03-10 2011-03-16 2012-02-14 2012-03-07",
+ "clk": "2009-04-07 2009-04-15 2010-03-30", "clsf": "2010-04-21 2010-04-27", "clq": "2009-08-19 2009-08-25 2011-08-16 2011-08-24",
+ "elk": "2013-02-14 2013-02-21", "libk": "2015-05-20 2015-05-27 2020-12-16 2020-12-23", "libsf": "2015-07-15 2015-07-22", "csak": "2017-10-24 2017-11-01"}.items():
+    for _d in _ds.split(): COMP_D[_d] = _c
+def comp_of(g):
+    if g["date"] in COMP_D: return COMP_D[g["date"]]
+    return {"ARG1": "lg", "PO1": "lg", "FR1": "lg", "QSL": "lg", "BRA1": "lg", "ARCL": "lg", "ARCM": "lg", "MLS1": "lg", "CL": "clg", "CLQ": "clq", "EL": "elg", "CLI": "lib", "CSA": "csa", "CCL": "ccc", "POSU": "df", "FRSC": "df", "GAU": "dc"}[g["comp"]]
+def ko_of(g, comp): return 0 if comp in ("lg", "clg", "elg", "lib", "csa") or g["date"] in TIE else 1
+# 두 경기 합산(골·도움이 있는 경기만): [차전, 홈, 1차전 우리·상대 득점, 원정 다득점, 연장]
+TIE = {"2008-03-05": [2, 1, 0, 1, 1, 1], "2009-02-24": [1, 0, 0, 0, 1, 1], "2009-04-07": [1, 0, 0, 0, 1, 1], "2009-04-22": [2, 0, 2, 0, 1, 1], "2009-08-19": [1, 1, 0, 0, 1, 1], "2009-08-25": [2, 0, 5, 1, 1, 1],
+       "2010-03-10": [2, 0, 1, 0, 1, 1], "2010-03-30": [1, 1, 0, 0, 1, 1], "2013-08-06": [2, 0, 1, 0, 1, 1], "2015-05-06": [1, 0, 0, 0, 1, 0], "2015-05-13": [2, 1, 2, 2, 1, 0], "2015-07-22": [2, 0, 2, 1, 1, 0],
+       "2015-09-30": [2, 0, 1, 1, 1, 0], "2016-05-04": [2, 0, 0, 0, 1, 0], "2017-07-27": [2, 0, 3, 1, 1, 0], "2019-05-14": [2, 1, 0, 2, 0, 0]}
+OPP_NAME = {"AA Coimbra": "Académica Coimbra", "AA Ponte Preta": "Associação Atlética Ponte Preta", "AC Sparta Prague": "AC Sparta Praha", "AD Cali": "Deportivo Cali", "AFC Ajax": "Ajax Amsterdam", "AMSyD Atlético de Rafaela": "AMSD Atlético de Rafaela",
+ "Atlético de Rafaela": "AMSD Atlético de Rafaela", "APÓEL": "APOEL Nicosia", "AS Monaco FC": "AS Monaco", "Aimoré": "CE Aimoré", "Al Ahli SC": "Al-Ahli SC", "Al Arabi SC": "Al-Arabi SC", "Al Duhail SC": "Lekhwiya SC", "Al Kharaitiyat SC": "Al-Kharaitiyat SC", "Al Khor SC": "Al-Khor SC",
+ "Al Rayyan SC": "Al-Rayyan SC", "Al Sadd SC": "Al-Sadd SC", "Al Sailiya SC": "Al-Sailiya SC", "Al Shahaniya SC": "Al-Shahania SC", "Al Shamal SC": "Al-Shamal SC", "Al Wakrah SC": "Al-Wakrah SC", "El Jaish SC": "El-Jaish SC", "Almagro": "Club Almagro",
+ "Argentinos Juniors": "AA Argentinos Juniors", "Artmedia Bratislava": "FC Artmedia Bratislava", "Associação Naval 1º de Maio": "Associação Naval 1893", "Banfield": "CA Banfield", "Beşiktaş": "Beşiktaş JK", "Boca Juniors": "CA Boca Juniors", "Brasil de Pelotas": "GE Brasil (Pelotas)",
+ "CA Belgrano": "Club Atlético Belgrano", "CA Central Córdoba": "CA Central Córdoba (SdE)", "CA Mineiro": "Clube Atlético Mineiro", "CA Mitre": "CA Mitre (Santiago del Estero)", "CA Platense": "Club Atlético Platense", "CA San Martín de San Juan": "CA San Martín (San Juan)",
+ "CA San Martín de Tucumán": "Club Atlético San Martín (Tucumán)", "CA Tigre": "Club Atlético Tigre", "CA Tucumán": "Club Atlético Tucumán", "CA Unión": "CA Unión (Santa Fe)", "CD Riestra": "Club Deportivo Riestra", "CF Estrela da Amadora": "Clube Futebol Estrela da Amadora|CF Estrela Amadora", "Estrela da Amadora": "Clube Futebol Estrela da Amadora|CF Estrela Amadora",
+ "CF Universidad de Chile": "Club Universidad de Chile", "CR Vasco da Gama": "Clube de Regatas Vasco da Gama", "CSyD Defensa y Justicia": "Defensa y Justicia", "CSyD Flandria": "CSD Flandria", "Chacarita Juniors": "CA Chacarita Juniors", "Club Atlético de Madrid": "Atlético de Madrid", "Club Bolívar": "Bolívar La Paz",
+ "Club Gimnasia y Tiro": "Club de Gimnasia y Tiro", "Club Libertad": "Club Libertad Asunción", "Club Nacional de Football": "Club Nacional", "Club Puebla": "Puebla FC", "Colón": "CA Colón", "Coritiba FBC": "Coritiba Foot Ball Club", "Cruzeiro EC": "Cruzeiro Esporte Clube", "Cruzeiro-RS": "EC Cruzeiro",
+ "Dijon Football Côte d'Or": "Dijon FCO", "Estudiantes": "Club Estudiantes de La Plata", "Estudiantes LP": "Club Estudiantes de La Plata", "Estudiantes de La Plata": "Club Estudiantes de La Plata", "Estudiantes de Mérida FC": "Estudiantes de Mérida", "FC Bayern München": "FC Bayern Munich", "FC Girondins de Bordeaux": "FC Girondins Bordeaux",
+ "FK Dynamo Kyiv": "Dynamo Kyiv", "FK Rubin Kazan": "Rubin Kazan", "Fenerbahçe SK": "Fenerbahce", "Figueirense FC": "Figueirense Futebol Clube", "Fluminense FC": "Fluminense Football Club", "Gazélec Ajaccio": "Gazélec Ajaccio|Gazélec Football Club Olympique Ajaccio", "Gimnasia LP": "Club de Gimnasia y Esgrima La Plata", "Gimnasia y Esgrima (LP)": "Club de Gimnasia y Esgrima La Plata",
+ "Gimnasia y Esgrima de La Plata": "Club de Gimnasia y Esgrima La Plata", "Grêmio FBPA": "Grêmio Foot-Ball Porto Alegrense", "Huracán (TA)": "CA Huracán (Tres Arroyos)", "Independiente": "CA Independiente", "Instituto": "Instituto ACC", "Instituto AC Córdoba": "Instituto ACC", "Juventude": "Esporte Clube Juventude", "Lanús": "CA Lanús", "Lille OSC": "LOSC Lille",
+ "Luçon VF": "Vendée Luçon Football", "Lyon-La Duchère": "AS Lyon-Duchère", "MH Hapoel Tel Aviv": "Hapoel Tel Aviv", "Manchester United FC": "Manchester United", "Newell's Old Boys": "CA Newell's Old Boys", "Nueva Chicago": "CA Nueva Chicago", "Olimpo": "Club Olimpo", "Olympique de Marseille": "Olympique Marseille", "Paris Saint-Germain FC": "Paris Saint-Germain", "Quilmes": "Quilmes AC",
+ "RC Strasbourg": "RC Strasbourg Alsace", "Racing Club de Lens": "RC Lens", "Real Madrid CF": "Real Madrid", "River Plate": "CA River Plate", "Rosario Central": "CA Rosario Central", "SC Corinthians Paulista": "Sport Club Corinthians Paulista", "SC Recife": "Sport Club do Recife", "SE Palmeiras": "Sociedade Esportiva Palmeiras", "San Lorenzo": "CA San Lorenzo de Almagro",
+ "Sport Lisboa e Benfica": "SL Benfica", "Stade Rennais FC 1901": "Stade Rennais FC", "São Paulo FC": "São Paulo Futebol Clube", "Talleres": "CA Talleres", "Tigres de la UANL": "Tigres UANL", "Toulouse FC": "FC Toulouse", "US Boulogne Côte d'Opale": "US Boulogne", "Vitória FC": "Vitória Setúbal FC", "Vitória de Setúbal": "Vitória Setúbal FC", "Vitória SC": "Vitória Guimarães SC",
+ "Vélez Sarsfield": "CA Vélez Sarsfield", "Águilas Doradas Rionegro": "Rionegro Águilas", ("Arsenal", "ARG1"): "Arsenal FC"}
+NAME_D = {}
+ADD_GAMES = []
+ADD_GOALS = []
+ADD_ASSISTS = []
+# 유형상 도움이 아닌 것: PK 유도, 막힌 슛 리바운드, 상대 자책골
+DROP = {("2007-10-24", "도움", "@"), ("2009-02-08", "도움", "@"), ("2008-08-24", "도움", "@"), ("2009-01-04", "도움", "51"), ("2010-05-08", "도움", "@"), ("2013-03-03", "도움", "@")}
+SC_FIX = {}
+MIN_FIX = {}
+MIN_EST = set()   # build가 minutes_check.csv의 '추정'을 더함
+MIN_SURE = set()
+MINUTE_FIX = {}
+FIN_FIX = {}
+A_NO = {}
+SCORER = {}
+LAB_D = {}
+def relabel(l): return l
+MAN_ELO = {}
+ONE = set()
+_rm = "EVENTS[:] = [e for e in EVENTS if not (e['type'] == 'assist' and (e['date'], int(e['minute'].split('+')[0])) in _S)]"
+VARIANTS = {"noone": "_S = ONE\n" + _rm}
