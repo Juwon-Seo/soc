@@ -17,8 +17,8 @@ def rd(n):
     with open(os.path.join(RAW, n), encoding="utf-8") as f: return list(csv.DictReader(f))
 GAMES = rd("all_games.csv")
 for g in GAMES: g["date"] = DATE_FIX.get(g["date"], g["date"])
-RANKS = {r["date"]: r["league_label"] for r in rd("opp_ranks.csv")}
-EVENTS = [e for e in rd("all_events.csv") if e["type"] in ("골", "도움") and (e["date"], e["type"], "@") not in DROP and (e["date"], e["type"], e["minute"]) not in DROP]
+RANKS = {DATE_FIX.get(r["date"], r["date"]): r["league_label"] for r in rd("opp_ranks.csv")}
+EVENTS = [dict(e, date=DATE_FIX.get(e["date"], e["date"])) for e in rd("all_events.csv") if e["type"] in ("골", "도움") and (e["date"], e["type"], "@") not in DROP and (e["date"], e["type"], e["minute"]) not in DROP]
 for e in EVENTS: e["type"] = "goal" if e["type"] == "골" else "assist"
 for e in EVENTS:
     if (e["date"], e["minute"]) in SC_FIX: e["gf_before"], e["ga_before"] = SC_FIX[(e["date"], e["minute"])]
@@ -46,7 +46,7 @@ for e, m in OTH.values():
     for r in m: NAMES_D[r[1]][r[0]] += 1
 days = lambda x: datetime.date.fromisoformat(x).toordinal()
 TEAMS = {"racllz": ["Racing Club"], "porllz": ["FC Porto"], "lyollz": ["Olympique Lyonnais"], "ghallz": ["Al Gharafa SC"], "intllz": ["SC Internacional"], "aullz": ["Atlanta United FC"], "sarllz": ["CA Sarmiento"]}
-MIN_EST = (MIN_EST | {r["date"] for r in rd("minutes_check.csv") if r["other"] == "추정"}) - MIN_SURE
+MIN_EST = (MIN_EST | {DATE_FIX.get(r["date"], r["date"]) for r in rd("minutes_check.csv") if r["other"] == "추정"}) - MIN_SURE
 CLUBS = [(c["key"], c["name"], c["until"], TEAMS[c["key"]]) for c in json.load(open(os.path.join(HERE, "integration.json"), encoding="utf-8"))["clubs"]]
 def club_of(d): return next(c for c in CLUBS if c[2] is None or d < c[2])
 
