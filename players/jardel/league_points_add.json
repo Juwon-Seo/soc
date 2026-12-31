@@ -1,0 +1,358 @@
+{
+"설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, map은 기존 시즌에 팀 추가 [표 번호, 행 번호]",
+"seasons": {
+"파라과이 1부 1995": {
+"src": "https://www.rsssf.org/tablesp/para95.html",
+"tables": [
+{
+"name": "Paraguayan Primera División 1995 — 1·2단계 합산",
+"rows": [
+[
+"Olimpia",
+24,
+15,
+8,
+1,
+36,
+10
+],
+[
+"Cerro Porteño",
+24,
+14,
+6,
+4,
+44,
+19
+],
+[
+"Humaitá",
+24,
+8,
+10,
+6,
+32,
+27
+],
+[
+"Sportivo Luqueño",
+24,
+7,
+13,
+4,
+27,
+23
+],
+[
+"Guaraní",
+24,
+8,
+10,
+6,
+29,
+25
+],
+[
+"Sol de América",
+24,
+7,
+11,
+6,
+32,
+30
+],
+[
+"Colegiales",
+24,
+4,
+16,
+4,
+26,
+24
+],
+[
+"Libertad",
+24,
+6,
+10,
+8,
+23,
+27
+],
+[
+"Nacional",
+24,
+5,
+12,
+7,
+21,
+31
+],
+[
+"Sport Colombia",
+24,
+5,
+8,
+11,
+26,
+36
+],
+[
+"San Lorenzo",
+24,
+5,
+8,
+11,
+28,
+43
+],
+[
+"Presidente Hayes",
+24,
+3,
+11,
+10,
+21,
+35
+],
+[
+"Cerro Corá",
+24,
+4,
+7,
+13,
+15,
+30
+]
+]
+}
+],
+"map": {
+"Club Olimpia": [
+0,
+0
+]
+},
+"note": "두 단계 표를 더함",
+"check": "rsssf_only",
+"league": "PAR|1"
+}
+},
+"append_tables": {},
+"map": {
+"브라질 세리에 A 1994": {
+"CR Flamengo": [
+0,
+13
+],
+"Cruzeiro Esporte Clube": [
+0,
+21
+],
+"Clube do Remo": [
+0,
+22
+],
+"Paraná Clube": [
+0,
+17
+]
+},
+"브라질 세리에 A 1995": {
+"CR Flamengo": [
+0,
+20
+],
+"Sport Club Internacional": [
+0,
+8
+],
+"Botafogo de Futebol e Regatas": [
+0,
+0
+],
+"Cruzeiro Esporte Clube": [
+0,
+2
+]
+},
+"아르헨티나 1부 아페르투라 1995": {
+"Racing Club": [
+0,
+1
+],
+"CA River Plate": [
+0,
+6
+]
+},
+"포르투갈 1부 1996-97": {
+"SC Espinho": [
+0,
+15
+],
+"SC Farense": [
+0,
+10
+],
+"Rio Ave FC": [
+0,
+14
+],
+"GD Chaves": [
+0,
+9
+]
+},
+"포르투갈 1부 1997-98": {
+"CF Estrela Amadora": [
+0,
+6
+],
+"Leça FC": [
+0,
+11
+],
+"SC Campomaiorense": [
+0,
+10
+],
+"Vitória Setúbal FC": [
+0,
+12
+],
+"SC Farense": [
+0,
+13
+],
+"GD Chaves": [
+0,
+15
+],
+"Boavista FC": [
+0,
+5
+],
+"CS Marítimo": [
+0,
+4
+]
+},
+"포르투갈 1부 1998-99": {
+"FC Alverca": [
+0,
+14
+],
+"SC Campomaiorense": [
+0,
+12
+],
+"Vitória Setúbal FC": [
+0,
+4
+],
+"Sporting CP": [
+0,
+3
+],
+"CF Estrela Amadora": [
+0,
+7
+]
+},
+"포르투갈 1부 1999-00": {
+"Boavista FC": [
+0,
+3
+],
+"SC Braga": [
+0,
+8
+],
+"SC Farense": [
+0,
+13
+],
+"CF Estrela Amadora": [
+0,
+7
+],
+"Gil Vicente FC": [
+0,
+4
+],
+"Vitória Guimarães SC": [
+0,
+6
+]
+},
+"크로아티아 1부 1998-99": {
+"GNK Dinamo Zagreb": [
+0,
+0
+]
+},
+"쉬페르리그 2000-01": {
+"Erzurumspor": [
+0,
+16
+],
+"Bursaspor": [
+0,
+13
+],
+"Samsunspor": [
+0,
+7
+],
+"Kocaelispor": [
+0,
+12
+],
+"Siirt Jet-PA Spor": [
+0,
+15
+],
+"Gaziantepspor": [
+0,
+2
+]
+},
+"덴마크 1부 2001-02": {
+"FC Midtjylland": [
+0,
+2
+]
+},
+"브라질 세리에 B 2008": {
+"Marília AC (SP)": [
+0,
+16
+],
+"Clube de Regatas Brasil (AL)": [
+0,
+19
+],
+"Fortaleza Esporte Clube": [
+0,
+15
+],
+"Red Bull Bragantino": [
+0,
+6
+]
+},
+"불가리아 1부 2010-11": {
+"Lokomotiv Sofia": [
+0,
+3
+]
+},
+"콜롬비아 1부 1995-96": {
+"Atlético Nacional": [
+0,
+2
+]
+}
+}
+}
