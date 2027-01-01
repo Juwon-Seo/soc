@@ -1,0 +1,29 @@
+{
+ "preset": "koller",
+ "name": "얀 콜레르",
+ "prefix": "JKO",
+ "clubs": [
+  {"key": "spajko", "name": "스파르타 프라하", "short": "스파르타", "years": "1995~1996", "until": "1996-07-01"},
+  {"key": "lokjko", "name": "KSC 로케런", "short": "로케런", "years": "1996~1999", "until": "1999-07-01"},
+  {"key": "andjko", "name": "안데를레흐트", "short": "안데를레흐트", "years": "1999~2001", "until": "2001-07-01"},
+  {"key": "bvbjko", "name": "보루시아 도르트문트", "short": "도르트문트", "years": "2001~2006", "until": "2006-07-01"},
+  {"key": "monjko", "name": "AS 모나코", "short": "모나코", "years": "2006~2008", "until": "2008-01-31"},
+  {"key": "nurjko", "name": "1. FC 뉘른베르크", "short": "뉘른베르크", "years": "2008", "until": "2008-07-01"},
+  {"key": "krsjko", "name": "크릴리야 소베토프", "short": "사마라", "years": "2008~2009", "until": "2010-01-01"},
+  {"key": "canjko", "name": "AS 칸", "short": "칸", "years": "2010~2011", "until": null}
+ ],
+ "season": {"calendar": ["krsjko"], "jul10": ["spajko", "andjko", "bvbjko"], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "CZ",
+ "retired": true,
+ "colors": {
+  "spajko": ["#8A1014", "#003399", "#FFD100"], "lokjko": ["#FFFFFF", "#000000", "#FFD700"], "andjko": ["#5C2195", "#FFFFFF"], "bvbjko": ["#FDE100", "#000000"],
+  "monjko": ["#E11A22", "#FFFFFF"], "nurjko": ["#900000", "#000000"], "krsjko": ["#007A33", "#0057B8", "#FFFFFF"], "canjko": ["#E30613", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {"LG": ["01/02 도르트문트", "00/01 안데를레흐트", "99/00 안데를레흐트", "94/95 스파르타 프라하"], "SC": ["00/01 안데를레흐트"]},
+  "o": [],
+  "a": {"EPOY": ["2000 벨기에 1부 · 황금 신발(Het Laatste Nieuws)"], "FOY": ["1999 안데를레흐트"], "TOP": ["98/99 벨기에 1부 24골"]}
+ }
+}
