@@ -43,11 +43,11 @@ def relabel(l):
     return l
 MAN_ELO = {"1997-01-05": 1352, "1997-09-16": 1224, "1997-10-01": 1224, "1998-09-23": 1388, "2002-01-05": 1320, "2006-03-19": 1462, "2006-09-02": 1725, "2006-10-29": 1606, "2007-09-08": 1497}
 # 도움을 적은 곳이 한 곳(또는 한 계열)뿐인 것
-ONE = {("1997-09-24", 75), ("1997-09-27", 83), ("1997-10-06", 62), ("1998-01-11", 15), ("1998-10-17", 73), ("1998-12-28", 29), ("1999-05-05", 17), ("1999-08-16", 90), ("1999-08-21", 53), ("1999-08-28", 34),
+ONE = {("1997-09-24", 75), ("1997-09-27", 83), ("1997-10-06", 62), ("1998-01-11", 15), ("1998-10-17", 73), ("1998-12-28", 29), ("1999-05-05", 17), ("1999-08-21", 53), ("1999-08-28", 34),
        ("2000-01-22", 60), ("2000-11-29", 81), ("2002-02-10", 56), ("2003-11-01", 4)}
 def _rm(*k): return f"EVENTS[:] = [e for e in EVENTS if not (e['type'] == 'assist' and (e['date'], int(e['minute'].split('+')[0])) in {set(k)!r})]"
 def _add(d, o, m, a, b, s): return f"EVENTS.append(dict(date='{d}', opp='{o}', type='assist', minute='{m}', minute_fixed='{m}', gf_before={a}, ga_before={b}, scorer='{s}', pk_word=0))"
-VARIANTS = {"noone": _rm(*ONE), "bradford": _rm(("1999-08-28", 34)), "haaland1": _rm(("2000-08-23", 23)), "haaland2": _rm(("2000-12-16", 65)), "fowler": _rm(("2003-11-01", 4)), "anelka": _rm(("2004-05-15", 41)),
+VARIANTS = {"noone": _rm(*ONE), "bradford": _rm(("1999-08-28", 34)), "haaland1": _rm(("2000-08-23", 23)), "howey": _rm(("2002-02-10", 56)), "haaland2": _rm(("2000-12-16", 65)), "fowler": _rm(("2003-11-01", 4)), "anelka": _rm(("2004-05-15", 41)),
             "arsenal": _rm(("1999-10-03", 29)), "leicester": _rm(("1997-10-06", 62)), "lomas": _add("2000-03-04", "Watford", "3", 0, 0, "Steve Lomas"), "swp": _add("2002-01-01", "Sheffield United", "90+1", 2, 1, "Shaun Wright-Phillips"),
             "oviedo": _add("1997-01-05", "AD Carmelita", "80", 1, 0, "Allan Oviedo"), "norwich": _add("2002-01-13", "Norwich City", "43", 0, 0, "Eyal Berkovic"),
             "sevilla": "EVENTS.append(dict(next(e for e in rd('all_events.csv') if e['date'] == '2005-01-15' and e['type'] == 'goal' and e['minute'] == '66')))\nfor g in GAMES: g['goals'] = int(g['goals']) + (g['date'] == '2005-01-15')",
