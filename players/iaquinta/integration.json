@@ -1,0 +1,21 @@
+{
+ "preset": "iaquinta",
+ "name": "빈첸초 이아퀸타",
+ "prefix": "IAQ",
+ "clubs": [
+  {"key": "padiaq", "name": "파도바", "short": "파도바", "years": "1998", "until": "1998-07-01"},
+  {"key": "cdsiaq", "name": "카스텔 디 산그로", "short": "산그로", "years": "1998~2000", "until": "2000-07-01"},
+  {"key": "udiiaq", "name": "우디네세", "short": "우디네세", "years": "2000~2007", "until": "2007-07-01"},
+  {"key": "juviaq", "name": "유벤투스", "short": "유벤투스", "years": "2007~2013", "until": "2012-01-20"},
+  {"key": "cesiaq", "name": "체세나", "short": "체세나", "years": "2012", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "IT",
+ "retired": true,
+ "colors": {
+  "padiaq": ["#FFFFFF", "#E2001A"], "cdsiaq": ["#FFD700", "#E30613"], "udiiaq": ["#000000", "#FFFFFF"], "juviaq": ["#000000", "#FFFFFF"], "cesiaq": ["#FFFFFF", "#000000"]
+ },
+ "hon": {"t": {}, "o": [], "a": {"TOP": ["07/08 코파 이탈리아 4골"]}}
+}
