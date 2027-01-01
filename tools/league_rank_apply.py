@@ -110,7 +110,7 @@ def T1(key, y, cal=False):
 # v1.412: 비유럽 모형 밖 1부의 시기 보정(사용자 결정). 2017년 이후는 고정 기준점(위 값) 그대로, 2016년 이전은 대륙 클럽대회 맞대결로 구한
 #   나라별 상대 실력 변화 × CB(league_world_normalize와 같은 Elo/골)를 더한다. 그 나라 첫 대회 경기 해 이전은 첫 해 값.
 #   하부 리그는 base()가 1부 이동의 절반을 따라간다.
-XCONT = {'Algeria': 'ALG', 'Morocco': 'MAR', 'Tunisia': 'TUN', 'Costa Rica': 'CRC', 'Thailand': 'THA', 'Jordan': 'JOR',
+XCONT = {'South Africa': 'RSA', 'Algeria': 'ALG', 'Morocco': 'MAR', 'Tunisia': 'TUN', 'Costa Rica': 'CRC', 'Thailand': 'THA', 'Jordan': 'JOR',
          'Tajikistan': 'TJK', 'Vietnam': 'VIE', 'El Salvador': 'SLV', 'Guatemala': 'GUA'}
 _XN = W['_CJ'].get('경기수', {})
 XFIRST = {c: min(int(y) for y, n in _XN.get(c, {}).items() if n) for c in XCONT.values() if any(_XN.get(c, {}).values())}
