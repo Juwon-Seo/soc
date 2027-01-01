@@ -1,0 +1,14 @@
+{
+ "preset": "kuranyi", "name": "케빈 쿠라니", "prefix": "KKU",
+ "clubs": [
+  {"key": "vfbkku", "name": "VfB 슈투트가르트", "short": "슈투트가르트", "years": "2001~2005", "until": "2005-07-01"},
+  {"key": "s04kku", "name": "샬케 04", "short": "샬케", "years": "2005~2010", "until": "2010-07-01"},
+  {"key": "dynkku", "name": "디나모 모스크바", "short": "디나모 모스크바", "years": "2010~2015", "until": "2015-07-01"},
+  {"key": "hofkku", "name": "TSG 1899 호펜하임", "short": "호펜하임", "years": "2015~2016", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["vfbkku", "s04kku", "dynkku"], "jul1": []},
+ "pos": "CF", "pos_sub": [], "flag": "DE", "retired": true,
+ "colors": {"vfbkku": ["#FFFFFF", "#E32219"], "s04kku": ["#004D9D", "#FFFFFF"], "dynkku": ["#2447D5", "#FFFFFF"], "hofkku": ["#1C63B7", "#FFFFFF"]},
+ "color_light": "", "color_dark": "",
+ "hon": {"t": {"LC": ["2006 샬케"]}, "o": [["UEFA 인터토토컵", "02/03 슈투트가르트"]], "a": {}}
+}
