@@ -17,9 +17,9 @@ def ko_of(g, comp): return 0 if comp in ("lg", "elg", "clg") or g["date"] in TIE
 TIE = {"2001-12-06": [2, 0, 0, 0, 1, 1], "2002-02-28": [2, 1, 0, 3, 1, 1], "2002-08-29": [2, 1, 2, 0, 1, 1], "2002-09-19": [1, 1, 0, 0, 1, 1], "2002-10-01": [2, 0, 2, 3, 1, 1],
        "2005-09-15": [1, 1, 0, 0, 1, 1], "2009-07-30": [1, 0, 0, 0, 1, 1], "2009-08-06": [2, 1, 2, 2, 1, 1], "2009-08-20": [1, 0, 0, 0, 1, 1], "2009-08-27": [2, 1, 3, 1, 1, 1],
        "2010-08-24": [2, 0, 1, 0, 1, 1], "2011-02-17": [1, 1, 0, 0, 1, 1], "2012-07-17": [1, 0, 0, 0, 1, 1], "2013-03-07": [1, 1, 0, 0, 1, 1]}
-OPP_NAME = {"FC St.Gallen": "FC St. Gallen 1879", "Étoile Carouge": "Etoile Carouge FC", "Croix de Savoie": "Olympique Croix de Savoie 74", "Istres": "FC Istres Ville Nouvelle|FC Istres Ouest Provence|Istres Football Club", "1. FC Nürnberg": "1.FC Nuremberg",
+OPP_NAME = {"FC Biel-Bienne": "FC Biel-Bienne 1896", "FC St.Gallen": "FC St. Gallen 1879", "Étoile Carouge": "Etoile Carouge FC", "Croix de Savoie": "Olympique Croix de Savoie 74", "Istres": "FC Istres Ville Nouvelle|FC Istres Ouest Provence|Istres Football Club", "1. FC Nürnberg": "1.FC Nuremberg",
  "FC Le Mont": "FC Le Mont LS", "Neuchâtel Xamax": "Neuchâtel Xamax", "Otelul Galati": "Otelul Galati|SC Otelul Galati", "FC Biel-Bienne 1896": "FC Biel-Bienne 1896|FC Biel-Bienne"}
-NAME_D = {}
+NAME_D = {"2009-12-12": "FC Biel-Bienne 1896"}
 DROP_GAMES = set()
 ADD_GAMES = []
 ADD_ASSISTS = []

@@ -1,0 +1,46 @@
+{
+ "preset": "bendtner",
+ "name": "니클라스 벤트너",
+ "prefix": "NBE",
+ "clubs": [
+  {"key": "arsnbe", "name": "아스널", "short": "아스널", "years": "2005~2014", "until": "2006-07-01"},
+  {"key": "birnbe", "name": "버밍엄 시티 (임대)", "short": "버밍엄", "years": "2006~2007", "until": "2007-07-01"},
+  {"key": "arsnbe", "name": "아스널", "short": "아스널", "years": "2005~2014", "until": "2011-08-31"},
+  {"key": "sunnbe", "name": "선덜랜드 (임대)", "short": "선덜랜드", "years": "2011~2012", "until": "2012-08-31"},
+  {"key": "juvnbe", "name": "유벤투스 (임대)", "short": "유벤투스", "years": "2012~2013", "until": "2013-07-01"},
+  {"key": "arsnbe", "name": "아스널", "short": "아스널", "years": "2005~2014", "until": "2014-07-01"},
+  {"key": "wobnbe", "name": "볼프스부르크", "short": "볼프스부르크", "years": "2014~2016", "until": "2016-07-01"},
+  {"key": "nfonbe", "name": "노팅엄 포레스트", "short": "노팅엄", "years": "2016~2017", "until": "2017-03-01"},
+  {"key": "rbknbe", "name": "로젠보르그", "short": "로젠보르그", "years": "2017~2019", "until": "2019-09-01"},
+  {"key": "fcknbe", "name": "코펜하겐", "short": "코펜하겐", "years": "2019", "until": null}
+ ],
+ "season": {"calendar": ["rbknbe"], "jul10": [], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "DK",
+ "retired": true,
+ "colors": {
+  "arsnbe": ["#EF0107", "#FFFFFF"],
+  "birnbe": ["#0000FF", "#FFFFFF"],
+  "sunnbe": ["#EB172B", "#FFFFFF", "#000000"],
+  "juvnbe": ["#000000", "#FFFFFF"],
+  "wobnbe": ["#65B32E", "#FFFFFF"],
+  "nfonbe": ["#DD0000", "#FFFFFF"],
+  "rbknbe": ["#FFFFFF", "#000000"],
+  "fcknbe": ["#FFFFFF", "#001E96"]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": ["2018 로젠보르그", "2017 로젠보르그", "12/13 유벤투스"],
+   "DC": ["2018 로젠보르그", "14/15 볼프스부르크", "13/14 아스널"],
+   "SC": ["2018 로젠보르그", "2017 로젠보르그", "15/16 볼프스부르크"]
+  },
+  "o": [],
+  "a": {
+   "FOY": ["2009 덴마크"],
+   "TOP": ["2017 노르웨이 1부 19골"]
+  }
+ }
+}
