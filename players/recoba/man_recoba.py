@@ -1,6 +1,6 @@
 # 알바로 레코바 — 손으로 정한 값. build_recoba.py가 exec로 읽음. 근거는 judgments.md
 DATE_FIX, GOAL_FIX, SC_FIX, NAME_D, FIN_FIX = {}, {}, {}, {}, {}
-DROP, DROP_GAMES, NOT_PK, A_NO = set(), set(), set(), {}
+DROP, DROP_GAMES, NOT_PK, A_NO = set(), set(), set(), {("2000-12-03", 13): "인테르 구단 해설은 사네티가 찬 코너(도움 기록 한 곳만 레코바)"}
 KO1 = {"2012-06-16", "2015-06-14"}   # 한 경기로 우승을 정한 우루과이 리그 결정전
 def comp_of(g):
     c, r = g["comp"], g["round"]
@@ -52,12 +52,12 @@ def relabel(l):
     return l
 MAN_ELO = {}
 # 도움을 적은 곳이 한 곳(또는 한 계열)뿐인 것
-ONE = {("1999-01-31", 45), ("1999-01-31", 52), ("1999-12-15", 41), ("2000-01-12", 29), ("2000-12-03", 13), ("2001-02-25", 18), ("2002-04-21", 60), ("2002-05-05", 24), ("2008-03-30", 4), ("2008-10-18", 64), ("2008-10-18", 77), ("2009-02-21", 92),
+ONE = {("1999-01-31", 45), ("1999-01-31", 52), ("1999-12-15", 41), ("2000-01-12", 29), ("2001-02-25", 18), ("2002-04-21", 60), ("2002-05-05", 24), ("2008-03-30", 4), ("2008-10-18", 64), ("2008-10-18", 77), ("2009-02-21", 92),
  ("2011-10-01", 66), ("2011-10-14", 83), ("2011-11-26", 68), ("2012-02-26", 92), ("2012-04-15", 36), ("2012-04-21", 11), ("2012-11-18", 32), ("2013-03-10", 44), ("2013-11-24", 84)}
 def _rm(*k): return f"EVENTS[:] = [e for e in EVENTS if not (e['type'] == 'assist' and (e['date'], mins(e['minute'])[0]) in {set(k)!r})]"
 def _add(t, d, o, m, a, b, s): return f"EVENTS.append(dict(date='{d}', opp='{o}', type='{t}', minute='{m}', minute_fixed='{m}', gf_before={a}, ga_before={b}, scorer='{s}', pk_word=0))"
 _g = "; next(g for g in GAMES if g['date'] == '1999-05-16')['goals'] = 1"
-VARIANTS = {"noone": _rm(*ONE), "panno": _rm(("2008-10-18", 64), ("2008-10-18", 77), ("2009-02-21", 92)), "blanc": _rm(("2000-12-03", 13)), "chievo": _rm(("2002-04-21", 60)), "corners": _rm(("2001-02-25", 18), ("2002-05-05", 24)),
+VARIANTS = {"noone": _rm(*ONE), "panno": _rm(("2008-10-18", 64), ("2008-10-18", 77), ("2009-02-21", 92)), "blanc": "A_NO.clear()", "chievo": _rm(("2002-04-21", 60)), "corners": _rm(("2001-02-25", 18), ("2002-05-05", 24)),
  "frey": _add("goal", "1999-05-16", "Inter Milan", "4", 1, 0, "") + _g, "bueno12": _add("assist", "2012-09-14", "Central Español", "51", 1, 0, "Gonzalo Bueno"), "nac9": _rm(*[(a[0], sum(map(int, a[2].split("+")))) for a in ADD_ASSISTS]),
  "pan3": ";".join([_add("assist", "2009-04-12", "Thrasyvoulos", "35", 1, 0, "Anderson Gonzaga"), _add("assist", "2009-04-12", "Thrasyvoulos", "61", 2, 0, "Fabián Estoyanoff"), _add("assist", "2009-04-26", "Asteras Tripolis", "62", 2, 3, "Georgios Tzavellas")]),
  "veria": "EVENTS[:] = [e for e in EVENTS if e['date'] != '2009-01-28']; next(g for g in GAMES if g['date'] == '2009-01-28')['goals'] = 0", "milan29": _rm(("2000-01-12", 29)),
