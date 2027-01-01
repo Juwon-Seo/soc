@@ -1,0 +1,32 @@
+{
+ "preset": "wanchope",
+ "name": "파울로 완초페",
+ "prefix": "WAN",
+ "clubs": [
+  {"key": "herwan", "name": "에레디아노", "short": "에레디아노", "years": "1997, 2006", "until": "1997-03-01"},
+  {"key": "derwan", "name": "더비 카운티", "short": "더비", "years": "1997~1999", "until": "1999-07-01"},
+  {"key": "whuwan", "name": "웨스트햄 유나이티드", "short": "웨스트햄", "years": "1999~2000", "until": "2000-08-01"},
+  {"key": "mciwan", "name": "맨체스터 시티", "short": "맨시티", "years": "2000~2004", "until": "2004-08-01"},
+  {"key": "malwan", "name": "말라가", "short": "말라가", "years": "2004~2005", "until": "2005-08-01"},
+  {"key": "ghawan", "name": "알가라파", "short": "알가라파", "years": "2005", "until": "2006-01-01"},
+  {"key": "herwan", "name": "에레디아노", "short": "에레디아노", "years": "1997, 2006", "until": "2006-07-01"},
+  {"key": "roswan", "name": "로사리오 센트랄", "short": "로사리오", "years": "2006", "until": "2007-01-01"},
+  {"key": "tokwan", "name": "FC 도쿄", "short": "FC 도쿄", "years": "2007", "until": "2007-07-01"},
+  {"key": "chiwan", "name": "시카고 파이어", "short": "시카고", "years": "2007", "until": null}
+ ],
+ "season": {"calendar": ["tokwan", "chiwan"], "jul10": ["whuwan"], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "CR",
+ "retired": true,
+ "colors": {
+  "derwan": ["#FFFFFF", "#000000"], "whuwan": ["#7A263A", "#1BB1E7"], "mciwan": ["#6CADDE", "#FFFFFF", "#001B40"],
+  "malwan": ["#084B8A", "#FFFFFF"], "ghawan": ["#FFEE00", "#0000FF"], "herwan": ["#FF0000", "#FFD700"],
+  "roswan": ["#000088", "#FFDF00"], "tokwan": ["#0D2B6B", "#E60012"], "chiwan": ["#FF0000", "#141946", "#7CCDEF"]
+ },
+ "hon": {
+  "t": {},
+  "o": [["UEFA 인터토토컵", "99/00 웨스트햄"], ["잉글랜드 2부 우승", "01/02 맨시티"]],
+  "a": {}
+ }
+}
