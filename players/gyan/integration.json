@@ -1,0 +1,40 @@
+{
+ "preset": "gyan",
+ "name": "아사모아 기안",
+ "prefix": "AGY",
+ "clubs": [
+  {"key": "udiagy", "name": "우디네세", "short": "우디네세", "years": "2003~2004, 2006~2008", "until": "2004-07-01"},
+  {"key": "modagy", "name": "모데나", "short": "모데나", "years": "2004~2006", "until": "2006-07-01"},
+  {"key": "udiagy", "name": "우디네세", "short": "우디네세", "years": "2003~2004, 2006~2008", "until": "2008-07-15"},
+  {"key": "renagy", "name": "렌", "short": "렌", "years": "2008~2010", "until": "2010-09-01"},
+  {"key": "sunagy", "name": "선덜랜드", "short": "선덜랜드", "years": "2010~2011", "until": "2011-09-10"},
+  {"key": "ainagy", "name": "알아인", "short": "알아인", "years": "2011~2015", "until": "2015-07-07"},
+  {"key": "sipagy", "name": "상하이 상강", "short": "상하이 상강", "years": "2015~2016", "until": "2016-08-31"},
+  {"key": "ahlagy", "name": "알아흘리 두바이", "short": "알아흘리", "years": "2016~2017", "until": "2017-07-05"},
+  {"key": "kayagy", "name": "카이세리스포르", "short": "카이세리", "years": "2017~2019", "until": "2019-09-01"},
+  {"key": "neuagy", "name": "노스이스트 유나이티드", "short": "노스이스트", "years": "2019", "until": "2020-10-01"},
+  {"key": "legagy", "name": "레곤 시티즈", "short": "레곤", "years": "2020~2021", "until": null}
+ ],
+ "season": {"calendar": ["sipagy"], "jul10": [], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "GH",
+ "retired": true,
+ "colors": {
+  "udiagy": ["#000000", "#FFFFFF"], "modagy": ["#FFEC00", "#000040"], "renagy": ["#FF0000", "#000000", "#FFFFFF"], "sunagy": ["#EB172B", "#FFFFFF", "#000000"], "ainagy": ["#8754B0", "#FFFFFF"],
+  "sipagy": ["#DD0000", "#FFFFFF"], "ahlagy": ["#FF0000", "#FFFFFF"], "kayagy": ["#FFD700", "#E30A17"], "neuagy": ["#FF0000", "#000000", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["14/15 알아인", "12/13 알아인", "11/12 알아인"],
+   "DC": ["13/14 알아인"],
+   "LC": ["16/17 알아흘리 두바이"],
+   "SC": ["16/17 알아흘리 두바이", "12/13 알아인"]
+  },
+  "o": [],
+  "a": {
+   "EPOY": ["2014 AFC 올해의 외국인 선수 · AFC", "2010 아프리카 올해의 축구 선수 · BBC"],
+   "TOP": ["2014 AFC 챔피언스리그 12골", "13/14 UAE 프로리그 29골", "12/13 UAE 프로리그 31골", "11/12 UAE 프로리그 22골"]
+  }
+ }
+}
