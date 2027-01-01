@@ -32,7 +32,7 @@ OPP_NAME = {"AA Coimbra": "Académica Coimbra", "AA Ponte Preta": "Associação 
  "Luçon VF": "Vendée Luçon Football", "Lyon-La Duchère": "AS Lyon-Duchère", "MH Hapoel Tel Aviv": "Hapoel Tel Aviv", "Manchester United FC": "Manchester United", "Newell's Old Boys": "CA Newell's Old Boys", "Nueva Chicago": "CA Nueva Chicago", "Olimpo": "Club Olimpo", "Olympique de Marseille": "Olympique Marseille", "Paris Saint-Germain FC": "Paris Saint-Germain", "Quilmes": "Quilmes AC",
  "RC Strasbourg": "RC Strasbourg Alsace", "Racing Club de Lens": "RC Lens", "Real Madrid CF": "Real Madrid", "River Plate": "CA River Plate", "Rosario Central": "CA Rosario Central", "SC Corinthians Paulista": "Sport Club Corinthians Paulista", "SC Recife": "Sport Club do Recife", "SE Palmeiras": "Sociedade Esportiva Palmeiras", "San Lorenzo": "CA San Lorenzo de Almagro",
  "Sport Lisboa e Benfica": "SL Benfica", "Stade Rennais FC 1901": "Stade Rennais FC", "São Paulo FC": "São Paulo Futebol Clube", "Talleres": "CA Talleres", "Tigres de la UANL": "Tigres UANL", "Toulouse FC": "FC Toulouse", "US Boulogne Côte d'Opale": "US Boulogne", "Vitória FC": "Vitória Setúbal FC", "Vitória de Setúbal": "Vitória Setúbal FC", "Vitória SC": "Vitória Guimarães SC",
- "Vélez Sarsfield": "CA Vélez Sarsfield", "Águilas Doradas Rionegro": "Rionegro Águilas", ("Arsenal", "ARG1"): "Arsenal FC"}
+ "Vélez Sarsfield": "CA Vélez Sarsfield", "Águilas Doradas Rionegro": "Rionegro Águilas", ("Arsenal", "ARG1"): "Arsenal de Sarandí", ("Arsenal FC", "ARG1"): "Arsenal de Sarandí", ("Arsenal FC", "ARCM"): "Arsenal de Sarandí", "Boca Unidos": "CA Boca Unidos", "Unión": "CA Unión (Santa Fe)"}
 NAME_D = {}
 ADD_GAMES = [   # 날짜, 대회, 라운드, 홈/원정, 팀, 상대, 득점, 실점, 분
  ("2003-11-07", "ARG1", "아페르투라 14", "A", "Racing Club", "Newell's Old Boys", 0, 0, 75),   # Página/12: 선발, 에스테베스로 교체(시각 없음)
@@ -53,13 +53,18 @@ SC_FIX = {("2004-03-06", ""): (0, 0), ("2004-03-14", ""): (0, 0), ("2004-04-17",
 MIN_FIX = {"2017-07-27": 21}   # 69분 투입(La Nación)
 MIN_EST = {"2003-11-07", "2003-11-22", "2004-03-21"}   # build가 minutes_check.csv의 '추정'을 더함
 MIN_SURE = {"2004-04-24", "2017-07-27"}   # 명단·교체 확인
-MINUTE_FIX = {("2004-03-06", ""): "5", ("2004-03-14", ""): "21", ("2004-04-17", ""): "50", ("2004-05-23", ""): "43", ("2014-05-10", ""): "45"}   # 기사로 좁힌 구간의 가운데
+MINUTE_FIX = {("2004-03-06", ""): "5", ("2004-03-14", ""): "21", ("2004-04-17", ""): "50", ("2004-05-23", ""): "43", ("2014-05-10", ""): "45",
+        ("2008-04-05", "86"): "87", ("2008-04-12", "26"): "25", ("2009-01-04", "90+3"): "90+2"}   # 기사로 좁힌 구간의 가운데
 FIN_FIX = {}
 A_NO = {}
-SCORER = {}
-LAB_D = {}
+SCORER = {"G. Fernández": "Gastón Fernández", "Bastos": "Michel Bastos", "Gourcuff": "Yoann Gourcuff"}
+LAB_D = {"2012-01-08": "프랑스 4부 2011-12 3위/17팀 (CFA Groupe B, 리그 수준 추정)",
+ "2015-04-08": "브라질 5부 2015 순위 없음 (Campeonato Gaúcho 2015 (state league); 리그 수준 추정)",
+ "2016-03-18": "콜롬비아 1부 2016 아페르투라·피날리사시온 합산 5위/20팀 (리그 수준 추정)",
+ "2017-08-18": "아르헨티나 2부 2017-18 14위/25팀 (감점 전 순위; Primera B Nacional, 개막 전 경기)",   # 공식 13위, 리에스트라 승점 10 감점을 되돌리면 14위
+ "2020-10-21": "베네수엘라 1부 2020 10위/17팀 (Liga FUTVE, 연간 합산 순위)"}
 def relabel(l): return l
-MAN_ELO = {}
+MAN_ELO = {"2015-04-08": 1143, "2016-03-18": 1651}
 ONE = {("2003-10-25", 20), ("2003-10-25", 52), ("2003-10-28", 78), ("2003-11-01", 89), ("2004-05-23", 0), ("2005-03-06", 28), ("2005-12-22", 59), ("2006-09-22", 90), ("2007-02-25", 70), ("2008-04-05", 8), ("2008-12-17", 63), ("2009-02-15", 90), ("2012-02-08", 118), ("2012-10-04", 17), ("2013-01-06", 15), ("2013-04-28", 54)}
 _rm = "EVENTS[:] = [e for e in EVENTS if not (e['type'] == 'assist' and (e['date'], int((e['minute'] or '0').split('+')[0])) in _S)]"
 VARIANTS = {"noone": "_S = ONE\n" + _rm,
