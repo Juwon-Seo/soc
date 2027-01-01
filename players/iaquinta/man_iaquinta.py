@@ -31,6 +31,6 @@ ONE = {("2004-02-22", 84), ("2004-02-22", 87), ("2004-05-16", 75), ("2004-11-14"
 _rm = "EVENTS[:] = [e for e in EVENTS if not (e['type'] in ('assist', 'assist_candidate') and (e['date'], mins(stop(e['minute']))[0]) in _S)]"
 def _no(d, m): return f"_S = {{('{d}', {m})}}\n" + _rm
 _drop = "GAMES[:] = [g for g in GAMES if g['date'] not in _D]\nEVENTS[:] = [e for e in EVENTS if e['date'] not in _D]"
-VARIANTS = {"noone": "_S = ONE\n" + _rm, "noamauri": _no("2009-10-17", 19), "nodimi29": _no("2005-03-13", 29), "nomarch": _no("2008-01-15", 4), "nozan": _no("2009-04-26", 73), "nocam": _no("2007-11-04", 77),
+VARIANTS = {"spo29": "MINUTE_FIX[('2005-08-10', '27')] = '29'", "noone": "_S = ONE\n" + _rm, "noamauri": _no("2009-10-17", 19), "nodimi29": _no("2005-03-13", 29), "nomarch": _no("2008-01-15", 4), "nozan": _no("2009-04-26", 73), "nocam": _no("2007-11-04", 77),
  "noned": _no("2008-10-29", 56), "yesqua": "YES.add(('2010-12-19', 31)); A_NO.pop(('2010-12-19', 31))", "bre64": "MINUTE_FIX[('2005-02-06', '86')] = '64'", "cat46": "MINUTE_FIX[('2000-01-06', '74')] = '46'", "cat90": "MINUTE_FIX[('2000-01-06', '74')] = '90'",
  "nocds": "_D = {'1998-10-04', '1998-10-28', '1999-01-24', '1999-03-07', '1999-05-02', '2000-01-06'}\n" + _drop, "nocat": "_D = {'2000-01-06'}\n" + _drop, "noparma": "_D = {'2007-08-29'}\n" + _drop, "nocomo": "_D = {'2002-12-18'}\n" + _drop}
