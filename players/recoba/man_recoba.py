@@ -61,4 +61,5 @@ VARIANTS = {"noone": _rm(*ONE), "panno": _rm(("2008-10-18", 64), ("2008-10-18", 
  "frey": _add("goal", "1999-05-16", "Inter Milan", "4", 1, 0, "") + _g, "bueno12": _add("assist", "2012-09-14", "Central Español", "51", 1, 0, "Gonzalo Bueno"), "nac9": _rm(*[(a[0], sum(map(int, a[2].split("+")))) for a in ADD_ASSISTS]),
  "pan3": ";".join([_add("assist", "2009-04-12", "Thrasyvoulos", "35", 1, 0, "Anderson Gonzaga"), _add("assist", "2009-04-12", "Thrasyvoulos", "61", 2, 0, "Fabián Estoyanoff"), _add("assist", "2009-04-26", "Asteras Tripolis", "62", 2, 3, "Georgios Tzavellas")]),
  "veria": "EVENTS[:] = [e for e in EVENTS if e['date'] != '2009-01-28']; next(g for g in GAMES if g['date'] == '2009-01-28')['goals'] = 0", "milan29": _rm(("2000-01-12", 29)),
+ "brocchi": _add("goal", "2001-04-08", "Vicenza Calcio", "90+4", 0, 1, "") + "; next(g for g in GAMES if g['date'] == '2001-04-08')['goals'] += 1",
  "danno": "GAMES[:] = [g for g in GAMES if 'Danubio' not in g['team']]; EVENTS[:] = [e for e in EVENTS if e.get('team') != 'Danubio FC']"}
