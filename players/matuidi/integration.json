@@ -1,0 +1,17 @@
+{"preset":"matuidi","name":"블레즈 마튀디","prefix":"BMT",
+ "clubs":[
+  {"key":"trobmt","name":"ESTAC 트루아","short":"트루아","years":"2004~2007","until":"2007-07-01"},
+  {"key":"stebmt","name":"AS 생테티엔","short":"생테티엔","years":"2007~2011","until":"2011-08-01"},
+  {"key":"psgbmt","name":"파리 생제르맹","short":"PSG","years":"2011~2017","until":"2017-08-17"},
+  {"key":"juvbmt","name":"유벤투스","short":"유벤투스","years":"2017~2020","until":"2020-09-01"},
+  {"key":"miabmt","name":"인터 마이애미","short":"인터 마이애미","years":"2020~2021","until":null}],
+ "season":{"calendar":["miabmt"],"jul10":["trobmt","psgbmt"],"jul1":[]},
+ "pos":"CM","pos_sub":["LM","DM"],"flag":"FR","retired":true,
+ "colors":{"trobmt":["#0055A4","#FFFFFF"],"stebmt":["#139A5A","#FFFFFF"],"psgbmt":["#003665","#D32A31","#FFFFFF"],"juvbmt":["#000000","#FFFFFF"],"miabmt":["#F7B5CD","#231F20"]},
+ "hon":{"t":{"LG":["19/20 유벤투스","18/19 유벤투스","17/18 유벤투스","15/16 PSG","14/15 PSG","13/14 PSG","12/13 PSG"],
+             "DC":["17/18 유벤투스","16/17 PSG","15/16 PSG","14/15 PSG"],
+             "LC":["16/17 PSG","15/16 PSG","14/15 PSG","13/14 PSG"],
+             "SC":["18/19 유벤투스","17/18 PSG","16/17 PSG","15/16 PSG","14/15 PSG","13/14 PSG"]},
+        "o":[],
+        "a":{"FOY":["2015 프랑스 (France Football 선정, PSG)"],
+             "XI":["15/16 리그1 · UNFP(선수협회)","12/13 리그1 · UNFP(선수협회)"]}}}

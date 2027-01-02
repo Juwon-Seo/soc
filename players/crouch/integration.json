@@ -1,0 +1,159 @@
+{
+ "preset": "crouch",
+ "name": "피터 크라우치",
+ "prefix": "PCR",
+ "clubs": [
+  {
+   "key": "qprpcr",
+   "name": "퀸스 파크 레인저스",
+   "short": "QPR",
+   "years": "2000~2001",
+   "until": "2001-07-01"
+  },
+  {
+   "key": "porpcr",
+   "name": "포츠머스",
+   "short": "포츠머스",
+   "years": "2001~2002, 2008~2009",
+   "until": "2002-03-25"
+  },
+  {
+   "key": "avlpcr",
+   "name": "애스턴 빌라",
+   "short": "빌라",
+   "years": "2002~2004",
+   "until": "2003-09-08"
+  },
+  {
+   "key": "norpcr",
+   "name": "노리치 시티 (임대)",
+   "short": "노리치",
+   "years": "2003",
+   "until": "2003-12-10"
+  },
+  {
+   "key": "avlpcr",
+   "name": "애스턴 빌라",
+   "short": "빌라",
+   "years": "2002~2004",
+   "until": "2004-07-01"
+  },
+  {
+   "key": "soupcr",
+   "name": "사우샘프턴",
+   "short": "사우샘프턴",
+   "years": "2004~2005",
+   "until": "2005-07-01"
+  },
+  {
+   "key": "livpcr",
+   "name": "리버풀",
+   "short": "리버풀",
+   "years": "2005~2008",
+   "until": "2008-07-01"
+  },
+  {
+   "key": "porpcr",
+   "name": "포츠머스",
+   "short": "포츠머스",
+   "years": "2001~2002, 2008~2009",
+   "until": "2009-07-20"
+  },
+  {
+   "key": "totpcr",
+   "name": "토트넘 홋스퍼",
+   "short": "토트넘",
+   "years": "2009~2011",
+   "until": "2011-08-31"
+  },
+  {
+   "key": "stkpcr",
+   "name": "스토크 시티",
+   "short": "스토크",
+   "years": "2011~2019",
+   "until": "2019-01-31"
+  },
+  {
+   "key": "brnpcr",
+   "name": "번리",
+   "short": "번리",
+   "years": "2019",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [
+   "avlpcr",
+   "livpcr"
+  ],
+  "jul1": []
+ },
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "ENG",
+ "retired": true,
+ "colors": {
+  "qprpcr": [
+   "#0055A5",
+   "#FFFFFF"
+  ],
+  "porpcr": [
+   "#001489",
+   "#FFFFFF",
+   "#C8102E"
+  ],
+  "avlpcr": [
+   "#670E36",
+   "#95BFE5"
+  ],
+  "norpcr": [
+   "#FFF200",
+   "#009A40"
+  ],
+  "soupcr": [
+   "#D71920",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "livpcr": [
+   "#C8102E",
+   "#FFFFFF"
+  ],
+  "totpcr": [
+   "#FFFFFF",
+   "#132257"
+  ],
+  "stkpcr": [
+   "#E03A3E",
+   "#FFFFFF"
+  ],
+  "brnpcr": [
+   "#6C1D45",
+   "#99D6EA"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": [
+    "03/04 노리치(잉글랜드 2부)"
+   ],
+   "DC": [
+    "2006 리버풀"
+   ],
+   "SC": [
+    "06/07 리버풀"
+   ]
+  },
+  "o": [],
+  "a": {
+   "FOY": [
+    "11/12 스토크",
+    "01/02 포츠머스",
+    "00/01 QPR"
+   ]
+  }
+ }
+}

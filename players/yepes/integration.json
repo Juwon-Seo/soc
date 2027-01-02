@@ -1,0 +1,16 @@
+{
+ "preset": "yepes", "name": "마리오 예페스", "prefix": "MYE",
+ "clubs": [
+  {"key": "calmye", "name": "데포르티보 칼리", "short": "칼리", "years": "1997~1999", "until": "1999-07-15"},
+  {"key": "rivmye", "name": "리버 플레이트", "short": "리버", "years": "1999~2001", "until": "2002-01-15"},
+  {"key": "nanmye", "name": "낭트", "short": "낭트", "years": "2002~2004", "until": "2004-07-15"},
+  {"key": "psgmye", "name": "PSG", "short": "PSG", "years": "2004~2008", "until": "2008-07-15"},
+  {"key": "chvmye", "name": "키에보", "short": "키에보", "years": "2008~2010", "until": "2010-07-01"},
+  {"key": "milmye", "name": "AC 밀란", "short": "밀란", "years": "2010~2013", "until": "2013-07-01"},
+  {"key": "atamye", "name": "아탈란타", "short": "아탈란타", "years": "2013~2014", "until": "2014-07-15"},
+  {"key": "slomye", "name": "산 로렌소", "short": "산 로렌소", "years": "2014~2015", "until": null}],
+ "season": {"calendar": ["calmye", "rivmye", "slomye"], "jul10": ["nanmye", "psgmye"], "jul1": []},
+ "pos": "CB", "pos_sub": [], "flag": "CO", "retired": true,
+ "colors": {"calmye": ["#00843D", "#FFFFFF"], "rivmye": ["#FFFFFF", "#E00000", "#000000"], "nanmye": ["#FFDC00", "#00A558"], "psgmye": ["#003665", "#D32A31", "#FFFFFF"], "chvmye": ["#FFE500", "#0B2DB8"], "milmye": ["#C90C0F", "#000000"], "atamye": ["#1E71B8", "#000000"], "slomye": ["#003399", "#E2001A"]},
+ "hon": {"t": {"LG": ["10/11 밀란", "2000 리버(클라우수라)", "1999 리버(아페르투라)", "1998 칼리"], "DC": ["05/06 PSG"], "LC": ["07/08 PSG"]}, "o": [], "a": {"XI": ["05/06 리그1 · UNFP(선수협회)", "03/04 리그1 · UNFP(선수협회)"]}}
+}

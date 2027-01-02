@@ -1,0 +1,755 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_miranda,stadium,city,home_coach,away_coach
+3297694,2004-02-10T13:00:00+00:00,False,CLI,1,Club Sporting Cristal,1450,Coritiba Foot Ball Club,776,4-1,none,none,RegularlyTerminated,,,True,start,Estadio Nacional José Díaz (Lima),Lima,13204,4725
+3297695,2004-02-17T13:00:00+00:00,False,CLI,2,Coritiba Foot Ball Club,776,Club Olimpia,629,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,9880
+3297697,2004-03-04T13:00:00+00:00,False,CLI,3,CA Rosario Central,1418,Coritiba Foot Ball Club,776,2-0,none,none,RegularlyTerminated,,,True,start,Gigante de Arroyito,Rosario,2738,4725
+3297699,2004-03-10T13:00:00+00:00,False,CLI,4,Coritiba Foot Ball Club,776,CA Rosario Central,1418,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,2738
+3297702,2004-04-06T12:00:00+00:00,False,CLI,5,Club Olimpia,629,Coritiba Foot Ball Club,776,1-1,none,none,RegularlyTerminated,,,True,start,Defensores del Chaco,Asunción,23639,4725
+3297703,2004-04-13T12:00:00+00:00,False,CLI,6,Coritiba Foot Ball Club,776,Club Sporting Cristal,1450,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,13204
+3477107,2004-04-22T23:30:00+00:00,True,BRA1,1,Coritiba Foot Ball Club,776,Guarani Futebol Clube (SP),1755,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,5013
+3477116,2004-04-25T19:00:00+00:00,True,BRA1,2,Fluminense Football Club,2462,Coritiba Foot Ball Club,776,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,2327,4725
+3477124,2004-04-28T23:30:00+00:00,True,BRA1,3,Coritiba Foot Ball Club,776,Sport Club Internacional,6600,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,4931
+3477145,2004-05-02T21:00:00+00:00,True,BRA1,4,Club Athletico Paranaense,679,Coritiba Foot Ball Club,776,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,7592,4725
+3477157,2004-05-09T21:00:00+00:00,True,BRA1,5,Coritiba Foot Ball Club,776,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,4732
+3477173,2004-05-22T21:00:00+00:00,True,BRA1,7,Coritiba Foot Ball Club,776,Clube Atlético Mineiro,330,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,2463
+3477185,2004-05-29T21:00:00+00:00,True,BRA1,8,Sociedade Esportiva Palmeiras,1023,Coritiba Foot Ball Club,776,2-0,none,none,RegularlyTerminated,,,True,start,Nubank Parque,São Paulo,9553,4725
+3477201,2004-06-13T19:00:00+00:00,True,BRA1,9,Coritiba Foot Ball Club,776,AD São Caetano (SP),291,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,4729
+3477206,2004-06-19T19:00:00+00:00,True,BRA1,10,Grêmio Foot-Ball Porto Alegrense,210,Coritiba Foot Ball Club,776,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Monumental,Porto Alegre,133291,4725
+3477220,2004-06-26T19:00:00+00:00,True,BRA1,11,Coritiba Foot Ball Club,776,Paraná Clube,309,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,4692
+3477242,2004-07-04T21:00:00+00:00,True,BRA1,12,Cruzeiro Esporte Clube,609,Coritiba Foot Ball Club,776,0-3,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,1352,4725
+3477254,2004-07-08T00:45:00+00:00,True,BRA1,13,Coritiba Foot Ball Club,776,Sport Club Corinthians Paulista,199,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,6623
+3477260,2004-07-10T19:00:00+00:00,True,BRA1,14,Esporte Clube Juventude,10492,Coritiba Foot Ball Club,776,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Alfredo Jaconi ,Caxias do Sul (RS),2687,4725
+3477275,2004-07-13T23:30:00+00:00,True,BRA1,15,Clube de Regatas Vasco da Gama,978,Coritiba Foot Ball Club,776,2-3,none,none,RegularlyTerminated,,,True,start,Estádio São Januário,Rio de Janeiro,4726,4725
+3477288,2004-07-17T23:30:00+00:00,True,BRA1,16,Coritiba Foot Ball Club,776,Paysandu SC,6347,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,7214
+3477296,2004-07-20T23:30:00+00:00,True,BRA1,17,Figueirense Futebol Clube,4064,Coritiba Foot Ball Club,776,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Orlando Scarpelli,Florianópolis,4724,4725
+3477306,2004-07-24T19:00:00+00:00,True,BRA1,18,Coritiba Foot Ball Club,776,Botafogo de Futebol e Regatas,537,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,57677
+3477326,2004-07-29T23:30:00+00:00,True,BRA1,19,Santos FC,221,Coritiba Foot Ball Club,776,4-2,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,1976,4725
+3477346,2004-08-05T00:45:00+00:00,True,BRA1,21,Coritiba Foot Ball Club,776,CR Flamengo,614,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,2752
+3477353,2004-08-07T19:00:00+00:00,True,BRA1,22,Goiás EC,3197,Coritiba Foot Ball Club,776,1-2,none,none,RegularlyTerminated,,,True,start,Estádio de Hailé Pinheiro,"Goiânia, Goiás",4730,4725
+3477373,2004-08-12T23:30:00+00:00,True,BRA1,23,Coritiba Foot Ball Club,776,Criciúma EC,7178,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,5906
+3477396,2004-08-19T23:30:00+00:00,True,BRA1,25,Coritiba Foot Ball Club,776,Fluminense Football Club,2462,2-0,none,none,RegularlyTerminated,,,True,bench,Estádio Major Antônio Couto Pereira,Curitiba,4725,5405
+3299062,2004-08-26T12:00:00+00:00,False,CS,1,Coritiba Foot Ball Club,776,AD São Caetano (SP),291,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,7580
+3477419,2004-08-29T19:00:00+00:00,True,BRA1,27,Coritiba Foot Ball Club,776,Club Athletico Paranaense,679,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,
+3477424,2004-09-01T23:30:00+00:00,True,BRA1,28,São Paulo Futebol Clube,585,Coritiba Foot Ball Club,776,2-3,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4732,4725
+3299063,2004-09-04T12:00:00+00:00,False,CS,2,AD São Caetano (SP),291,Coritiba Foot Ball Club,776,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Anacleto Campanella,São Caetano do Sul,7580,4725
+3477446,2004-09-09T23:30:00+00:00,True,BRA1,29,Coritiba Foot Ball Club,776,Associação Atlética Ponte Preta,1134,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,
+3477458,2004-09-12T21:00:00+00:00,True,BRA1,30,Clube Atlético Mineiro,330,Coritiba Foot Ball Club,776,2-1,none,none,RegularlyTerminated,,,True,start,,,4931,4725
+3477470,2004-09-19T21:00:00+00:00,True,BRA1,31,Coritiba Foot Ball Club,776,Sociedade Esportiva Palmeiras,1023,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,9553
+3477474,2004-09-25T19:00:00+00:00,True,BRA1,32,AD São Caetano (SP),291,Coritiba Foot Ball Club,776,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Anacleto Campanella,São Caetano do Sul,7580,4725
+3477484,2004-09-28T23:30:00+00:00,True,BRA1,33,Coritiba Foot Ball Club,776,Grêmio Foot-Ball Porto Alegrense,210,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,4732
+3477505,2004-10-02T23:30:00+00:00,True,BRA1,34,Paraná Clube,309,Coritiba Foot Ball Club,776,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Durival Britto e Silva,Curitiba,4692,4725
+3477507,2004-10-06T23:30:00+00:00,True,BRA1,35,Coritiba Foot Ball Club,776,Cruzeiro Esporte Clube,609,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,98201
+3477519,2004-10-16T19:00:00+00:00,True,BRA1,36,Sport Club Corinthians Paulista,199,Coritiba Foot Ball Club,776,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,6623,4725
+3477552,2004-10-28T00:50:00+00:00,True,BRA1,38,Coritiba Foot Ball Club,776,Clube de Regatas Vasco da Gama,978,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,5013
+3477575,2004-11-07T18:00:00+00:00,True,BRA1,40,Coritiba Foot Ball Club,776,Figueirense Futebol Clube,4064,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,4724
+3477580,2004-11-13T18:00:00+00:00,True,BRA1,41,Botafogo de Futebol e Regatas,537,Coritiba Foot Ball Club,776,4-1,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Nilton Santos,Rio de Janeiro,2463,4725
+3477600,2004-11-21T18:00:00+00:00,True,BRA1,42,Coritiba Foot Ball Club,776,Santos FC,221,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,1976
+3477613,2004-11-28T18:00:00+00:00,True,BRA1,43,Coritiba Foot Ball Club,776,Esporte Clube Vitória,2125,5-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,
+3477627,2004-12-05T20:00:00+00:00,True,BRA1,44,CR Flamengo,614,Coritiba Foot Ball Club,776,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,37808,4725
+3477636,2004-12-12T18:00:00+00:00,True,BRA1,45,Coritiba Foot Ball Club,776,Goiás EC,3197,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,4730
+3477642,2004-12-19T18:00:00+00:00,True,BRA1,46,Criciúma EC,7178,Coritiba Foot Ball Club,776,3-3,none,none,RegularlyTerminated,,,True,start,Estádio Heriberto Hülse,"Criciúma, Santa Catarina",4931,4725
+4475999,2005-02-03T00:30:00+00:00,True,BRC,1,Centro de Futebol Zico (DF),27705,Coritiba Foot Ball Club,776,0-2,none,none,RegularlyTerminated,,,True,start,,,,4725
+4476022,2005-03-10T00:30:00+00:00,True,BRC,3,Clube Náutico Capibaribe,2646,Coritiba Foot Ball Club,776,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Eládio de Barros Carvalho,Recife,57677,4725
+4476038,2005-03-17T01:45:00+00:00,True,BRC,4,Coritiba Foot Ball Club,776,Clube Náutico Capibaribe,2646,3-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,57677
+4476074,2005-04-22T18:00:00+00:00,True,BRC,5,Coritiba Foot Ball Club,776,Treze FC,11086,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""4476079"", ""home"": 1, ""away"": 0, ""homeClubId"": ""11086"", ""awayClubId"": ""776"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio Major Antônio Couto Pereira,Curitiba,4725,
+3476407,2005-04-24T19:00:00+00:00,True,BRA1,1,Fortaleza Esporte Clube,10870,Coritiba Foot Ball Club,776,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Governador Plácido Castelo,"Fortaleza, Ceará",5906,4725
+3476422,2005-05-01T21:10:00+00:00,True,BRA1,2,Coritiba Foot Ball Club,776,Santos FC,221,2-3,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4732,4733
+3476437,2005-05-14T21:10:00+00:00,True,BRA1,4,São Paulo Futebol Clube,585,Coritiba Foot Ball Club,776,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2699,4732
+3476449,2005-05-21T21:10:00+00:00,True,BRA1,5,Fluminense Football Club,2462,Coritiba Foot Ball Club,776,2-4,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,5016,4732
+3476466,2005-05-29T21:10:00+00:00,True,BRA1,6,Coritiba Foot Ball Club,776,Esporte Clube Juventude,10492,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4732,2687
+3476477,2005-06-12T21:10:00+00:00,True,BRA1,7,Clube de Regatas Vasco da Gama,978,Coritiba Foot Ball Club,776,2-2,none,none,RegularlyTerminated,,,True,start,Estádio São Januário,Rio de Janeiro,,4732
+3476486,2005-06-19T21:10:00+00:00,True,BRA1,8,Coritiba Foot Ball Club,776,Paraná Clube,309,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4732,4931
+3476521,2005-07-10T21:10:00+00:00,True,BRA1,11,Club Athletico Paranaense,679,Coritiba Foot Ball Club,776,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,4725,4732
+3476530,2005-07-17T19:00:00+00:00,True,BRA1,12,Coritiba Foot Ball Club,776,Botafogo de Futebol e Regatas,537,0-3,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,4732,7580
+39226,2005-08-13T18:00:00+00:00,True,FR1,3,OGC Nice,417,FC Sochaux-Montbéliard,750,1-2,none,none,RegularlyTerminated,,,True,start,Stade du Ray,Nizza,2302,1807
+39261,2005-09-11T18:45:00+00:00,True,FR1,6,FC Sochaux-Montbéliard,750,Olympique Marseille,244,0-1,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,1230
+39268,2005-09-17T18:00:00+00:00,True,FR1,7,Le Mans FC,1164,FC Sochaux-Montbéliard,750,2-1,none,none,RegularlyTerminated,,,True,start,Stade Léon-Bollée,Le Mans,1232,1807
+39287,2005-09-24T18:00:00+00:00,True,FR1,9,AJ Auxerre,290,FC Sochaux-Montbéliard,750,3-0,none,none,RegularlyTerminated,,,True,bench,Stade de l'Abbé-Deschamps,Auxerre,1647,1807
+39295,2005-10-01T18:00:00+00:00,True,FR1,10,FC Sochaux-Montbéliard,750,AS Nancy-Lorraine,1159,0-2,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,1531
+39310,2005-10-15T18:00:00+00:00,True,FR1,11,FC Girondins Bordeaux,40,FC Sochaux-Montbéliard,750,1-1,none,none,RegularlyTerminated,,,True,start,Stade Atlantique Bordeaux Métropole,Bordeaux,2327,1807
+39318,2005-10-23T16:00:00+00:00,True,FR1,12,FC Sochaux-Montbéliard,750,AS Monaco,162,2-1,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,530
+2683581,2005-10-26T19:00:00+00:00,True,FRL,2,AS Nancy-Lorraine,1159,FC Sochaux-Montbéliard,750,1-0,none,none,RegularlyTerminated,,,True,start,Stade Marcel-Picot,Tomblaine,1531,1807
+39325,2005-10-29T18:00:00+00:00,True,FR1,13,Olympique Lyon,1041,FC Sochaux-Montbéliard,750,1-0,none,none,RegularlyTerminated,,,True,start,Stade de Gerland,Lyon,460,1807
+39342,2005-11-19T20:00:00+00:00,True,FR1,15,AC Ajaccio,1147,FC Sochaux-Montbéliard,750,0-1,none,none,RegularlyTerminated,,,True,start,Stade Michel-Moretti,Ajaccio,1806,1807
+39371,2005-12-03T20:00:00+00:00,True,FR1,17,RC Strasbourg Alsace,667,FC Sochaux-Montbéliard,750,0-0,none,none,RegularlyTerminated,,,True,bench,Stade de la Meinau,Strasbourg,1613,1807
+2855519,2006-01-06T23:00:00+00:00,True,FRC,3,CMS Oissel,13529,FC Sochaux-Montbéliard,750,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Stade Robert Diochon,Le Petit-Quevilly,24146,1807
+39409,2006-01-11T20:30:00+00:00,True,FR1,21,FC Sochaux-Montbéliard,750,OGC Nice,417,1-1,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,2302
+39414,2006-01-14T20:00:00+00:00,True,FR1,22,LOSC Lille,1082,FC Sochaux-Montbéliard,750,3-0,none,none,RegularlyTerminated,,,True,start,Stadium Nord Lille Métropole,Villeneuve d'Ascq,1240,1807
+39429,2006-01-21T20:00:00+00:00,True,FR1,23,FC Sochaux-Montbéliard,750,AS Saint-Étienne,618,4-0,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,1291
+39436,2006-01-28T20:00:00+00:00,True,FR1,24,Olympique Marseille,244,FC Sochaux-Montbéliard,750,0-0,none,none,RegularlyTerminated,,,True,start,CEPAC Vélodrome,Marseille,1230,1807
+39449,2006-02-04T20:00:00+00:00,True,FR1,25,FC Sochaux-Montbéliard,750,Le Mans FC,1164,0-0,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,2679
+39460,2006-02-11T20:00:00+00:00,True,FR1,26,FC Nantes,995,FC Sochaux-Montbéliard,750,3-1,none,none,RegularlyTerminated,,,True,start,Stade de la Beaujoire,Nantes,1987,1807
+2855547,2006-02-13T23:00:00+00:00,True,FRC,4,LB Châteauroux,1175,FC Sochaux-Montbéliard,750,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Stade Gaston-Petit,Chateauroux,5067,1807
+2855555,2006-03-21T23:00:00+00:00,True,FRC,5,Olympique Marseille,244,FC Sochaux-Montbéliard,750,2-0,none,none,RegularlyTerminated,,,True,start,CEPAC Vélodrome,Marseille,1230,1807
+39515,2006-03-25T19:00:00+00:00,True,FR1,32,RC Lens,826,FC Sochaux-Montbéliard,750,2-1,none,none,RegularlyTerminated,,,True,start,Stade Bollaert-Delelis,Lens,2046,1807
+39548,2006-04-15T18:00:00+00:00,True,FR1,35,FC Sochaux-Montbéliard,750,RC Strasbourg Alsace,667,1-1,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,1613
+39594,2006-05-06T18:00:00+00:00,True,FR1,37,FC Sochaux-Montbéliard,750,ESTAC Troyes,1095,1-1,none,none,RegularlyTerminated,,,True,start,Stade Auguste-Bonal,Montbéliard,1807,2680
+39607,2006-05-13T18:00:00+00:00,True,FR1,38,FC Toulouse,415,FC Sochaux-Montbéliard,750,1-2,none,none,RegularlyTerminated,,,True,start,Stadium Municipal,Toulouse,1241,1807
+2531426,2006-09-19T23:00:00+00:00,True,BRA1,25,AD São Caetano (SP),291,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Anacleto Campanella,São Caetano do Sul,7839,4729
+2532147,2006-09-24T17:00:00+00:00,True,BRA1,26,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,3-1,none,none,RegularlyTerminated,,,True,start,Estádio Paulo Constantino,Presidente Prudente,43565,4729
+2638709,2006-09-30T17:00:00+00:00,True,BRA1,17,Club Athletico Paranaense,679,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,4910,4729
+2532157,2006-10-03T23:00:00+00:00,True,BRA1,27,São Paulo Futebol Clube,585,Clube de Regatas Vasco da Gama,978,5-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4728
+2532352,2006-10-07T19:10:00+00:00,True,BRA1,28,Fluminense Football Club,2462,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,4834,4729
+2532440,2006-10-14T19:10:00+00:00,True,BRA1,29,São Paulo Futebol Clube,585,Esporte Clube Juventude,10492,5-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,2687
+2532946,2006-10-22T17:00:00+00:00,True,BRA1,30,Grêmio Foot-Ball Porto Alegrense,210,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Monumental,Porto Alegre,4734,4729
+2533306,2006-10-28T17:00:00+00:00,True,BRA1,31,Figueirense Futebol Clube,4064,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Orlando Scarpelli,Florianópolis,9735,4729
+2533320,2006-11-02T22:30:00+00:00,True,BRA1,32,São Paulo Futebol Clube,585,Associação Atlética Ponte Preta,1134,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,
+2533322,2006-11-04T18:00:00+00:00,True,BRA1,33,Santos FC,221,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,1976,4729
+2533559,2006-11-09T22:30:00+00:00,True,BRA1,34,São Paulo Futebol Clube,585,Botafogo de Futebol e Regatas,537,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4732
+2533968,2006-11-12T18:00:00+00:00,True,BRA1,35,Goiás EC,3197,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio de Hailé Pinheiro,"Goiânia, Goiás",4726,4729
+2533981,2006-11-19T18:00:00+00:00,True,BRA1,36,São Paulo Futebol Clube,585,Club Athletico Paranaense,679,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4910
+2533988,2006-11-26T18:00:00+00:00,True,BRA1,37,São Paulo Futebol Clube,585,Cruzeiro Esporte Clube,609,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,7573
+4459211,2007-01-19T00:30:00+00:00,True,BCP1,1,Sertãozinho Futebol Clube (SP),3296,São Paulo Futebol Clube,585,1-3,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Frederico Dalmaso,"Sertãozinho, São Paulo",130368,4729
+4461907,2007-01-19T20:00:00+00:00,True,BCP1,2,São Paulo Futebol Clube,585,Ituano Futebol Clube (SP),4773,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,15698
+4462751,2007-01-25T01:45:00+00:00,True,BCP1,3,Paulista FC (SP),10857,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Jayme Pinheiro de Ulhôa Cintra,"Jundiaí, São Paulo",5667,4729
+4462760,2007-01-28T20:00:00+00:00,True,BCP1,4,Rio Claro Futebol Clube (SP),1442,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Doutor Augusto Schmidt,"Rio Claro, São Paulo",61361,4729
+4462774,2007-02-02T00:30:00+00:00,True,BCP1,5,São Paulo Futebol Clube,585,EC Santo André,7478,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,86524
+4462784,2007-02-04T22:10:00+00:00,True,BCP1,6,Esporte Clube Noroeste (SP),15047,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Alfredo de Castilho,"Bauru, São Paulo",9275,4729
+4462792,2007-02-08T01:45:00+00:00,True,BCP1,7,São Paulo Futebol Clube,585,Esporte Clube São Bento (SP),8433,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,134693
+4462894,2007-02-11T20:00:00+00:00,True,BCP1,8,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,1352
+1173748,2007-02-13T23:45:00+00:00,True,CLI,4,Audax Italiano,6363,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Claro Arena - San Carlos de Apoquindo,Las Condes,12787,4729
+4462910,2007-02-17T22:10:00+00:00,True,BCP1,9,América Futebol Clube (SP),5120,São Paulo Futebol Clube,585,2-4,none,none,RegularlyTerminated,,,True,start,Estádio Benedito Teixeira,São José do Rio Preto,7435,4729
+4462919,2007-02-25T22:10:00+00:00,True,BCP1,10,São Paulo Futebol Clube,585,Red Bull Bragantino,8793,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4737
+3298382,2007-02-28T13:00:00+00:00,False,CLI,4,São Paulo Futebol Clube,585,Club Alianza Lima,184,4-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,9292
+4462922,2007-03-03T22:10:00+00:00,True,BCP1,11,CA Juventus (SP),8144,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,10447,4729
+4479985,2007-03-11T20:00:00+00:00,True,BCP1,13,Santos FC,221,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,1976,4729
+4479994,2007-03-17T20:00:00+00:00,True,BCP1,14,São Paulo Futebol Clube,585,Associação Atlética Ponte Preta,1134,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5267
+3298385,2007-03-21T13:00:00+00:00,False,CLI,4,Club Necaxa,1146,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Victoria,Aguascalientes,5245,4729
+4480007,2007-03-25T19:00:00+00:00,True,BCP1,15,AD São Caetano (SP),291,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Anacleto Campanella,São Caetano do Sul,4724,4729
+4480026,2007-04-01T19:00:00+00:00,True,BCP1,17,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4731
+3298387,2007-04-04T12:00:00+00:00,False,CLI,4,São Paulo Futebol Clube,585,Club Necaxa,1146,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5245
+4460347,2007-04-08T21:10:00+00:00,True,BCP1,18,Grêmio Barueri Futebol Ltda.,8698,São Paulo Futebol Clube,585,0-5,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Walter Ribeiro,Sorocaba,9047,4729
+4481772,2007-04-15T19:00:00+00:00,True,BCPF,1,AD São Caetano (SP),291,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""4481773"", ""home"": 1, ""away"": 4, ""homeClubId"": ""585"", ""awayClubId"": ""291"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,4724,4729
+3298389,2007-04-18T12:00:00+00:00,False,CLI,4,Club Alianza Lima,184,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Alejandro Villanueva,Lima,9292,4729
+4481773,2007-04-21T21:10:00+00:00,True,BCPF,2,São Paulo Futebol Clube,585,AD São Caetano (SP),291,1-4,none,none,RegularlyTerminated,"{""gameId"": ""4481772"", ""home"": 1, ""away"": 1, ""homeClubId"": ""291"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,4729,4724
+3298390,2007-04-25T12:00:00+00:00,False,CLI,4,São Paulo Futebol Clube,585,Audax Italiano,6363,2-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,12787
+3298442,2007-05-02T12:00:00+00:00,False,CLI,11,São Paulo Futebol Clube,585,Grêmio Foot-Ball Porto Alegrense,210,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3298443"", ""home"": 2, ""away"": 0, ""homeClubId"": ""210"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,4729,4734
+73329,2007-05-02T22:00:00+00:00,True,BRA1,1,São Paulo Futebol Clube,585,Goiás EC,3197,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4965
+3298443,2007-05-09T12:00:00+00:00,False,CLI,12,Grêmio Foot-Ball Porto Alegrense,210,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,"{""gameId"": ""3298442"", ""home"": 1, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""210"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Olímpico Monumental,Porto Alegre,4734,4729
+73331,2007-05-19T22:00:00+00:00,True,BRA1,2,Clube Náutico Capibaribe,2646,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Eládio de Barros Carvalho,Recife,4834,4729
+73348,2007-05-26T22:00:00+00:00,True,BRA1,3,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4731
+73354,2007-06-02T22:00:00+00:00,True,BRA1,4,Paraná Clube,309,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Durival Britto e Silva,Curitiba,4735,4729
+73375,2007-06-16T22:00:00+00:00,True,BRA1,6,São Paulo Futebol Clube,585,Clube de Regatas Vasco da Gama,978,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4730
+73384,2007-06-23T22:00:00+00:00,True,BRA1,7,Santos FC,221,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,1976,4729
+73388,2007-06-29T22:00:00+00:00,True,BRA1,8,Figueirense Futebol Clube,4064,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Orlando Scarpelli,Florianópolis,4727,4729
+73400,2007-07-03T22:00:00+00:00,True,BRA1,9,São Paulo Futebol Clube,585,Sport Club Internacional,6600,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4733
+73406,2007-07-06T22:00:00+00:00,True,BRA1,10,São Paulo Futebol Clube,585,CR Flamengo,614,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4474
+73413,2007-07-13T22:00:00+00:00,True,BRA1,11,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,4729
+73428,2007-07-18T22:00:00+00:00,True,BRA1,12,São Paulo Futebol Clube,585,Fluminense Football Club,2462,0-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4728
+73516,2007-07-21T22:00:00+00:00,True,BRA1,13,Cruzeiro Esporte Clube,609,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,4724,4729
+73540,2007-07-26T22:00:00+00:00,True,BRA1,14,São Paulo Futebol Clube,585,Sport Club do Recife,8718,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4726
+74133,2007-07-28T22:00:00+00:00,True,BRA1,15,América FC,1751,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio João Cláudio de Vasconcelos Machado,Natal,4737,4729
+80742,2007-08-01T22:00:00+00:00,True,BRA1,16,São Paulo Futebol Clube,585,Esporte Clube Juventude,10492,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5011
+80747,2007-08-04T22:00:00+00:00,True,BRA1,17,Grêmio Foot-Ball Porto Alegrense,210,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Monumental,Porto Alegre,4734,4729
+81080,2007-08-08T22:00:00+00:00,True,BRA1,18,Botafogo de Futebol e Regatas,537,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,,,4732,4729
+81491,2007-08-10T22:00:00+00:00,True,BRA1,19,São Paulo Futebol Clube,585,Club Athletico Paranaense,679,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4725
+81870,2007-08-18T22:00:00+00:00,True,BRA1,20,Goiás EC,3197,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio do Governo do Estado de Goiás,Goiânia,2463,4729
+81996,2007-08-26T14:00:00+00:00,True,BRA1,21,São Paulo Futebol Clube,585,Clube Náutico Capibaribe,2646,5-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4723
+82703,2007-08-29T18:30:00+00:00,True,BRA1,22,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,4731,4729
+83485,2007-09-01T16:10:00+00:00,True,BRA1,23,São Paulo Futebol Clube,585,Paraná Clube,309,6-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4931
+84563,2007-09-08T14:00:00+00:00,True,BRA1,25,Clube de Regatas Vasco da Gama,978,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio São Januário,Rio de Janeiro,4730,4729
+84602,2007-09-15T11:10:00+00:00,True,BRA1,26,São Paulo Futebol Clube,585,Santos FC,221,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,1976
+994387,2007-09-20T00:45:00+00:00,True,CS,5,CA Boca Juniors,189,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""994394"", ""home"": 1, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""189"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Alberto J. Armando,Buenos Aires,2738,4729
+85095,2007-09-22T16:10:00+00:00,True,BRA1,27,São Paulo Futebol Clube,585,Figueirense Futebol Clube,4064,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4733
+994394,2007-09-27T00:45:00+00:00,True,CS,6,São Paulo Futebol Clube,585,CA Boca Juniors,189,1-0,none,none,RegularlyTerminated,"{""gameId"": ""994387"", ""home"": 2, ""away"": 1, ""homeClubId"": ""189"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,4729,2738
+85109,2007-09-30T14:00:00+00:00,True,BRA1,28,Sport Club Internacional,6600,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Beira-Rio,"Porto Alegre, Rio Grande do Sul",5016,4729
+85130,2007-10-07T14:00:00+00:00,True,BRA1,30,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,0-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5267
+994402,2007-10-11T00:50:00+00:00,True,CS,7,São Paulo Futebol Clube,585,Millonarios FC,2350,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""994405"", ""home"": 2, ""away"": 0, ""homeClubId"": ""2350"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,4729,6721
+85137,2007-10-13T14:00:00+00:00,True,BRA1,31,Fluminense Football Club,2462,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,,,4728,4729
+86054,2007-10-21T14:00:00+00:00,True,BRA1,32,São Paulo Futebol Clube,585,Cruzeiro Esporte Clube,609,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4724
+86065,2007-10-28T15:00:00+00:00,True,BRA1,33,Sport Club do Recife,8718,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Adelmar da Costa Carvalho,Recife,4726,4729
+86077,2007-10-31T15:00:00+00:00,True,BRA1,34,São Paulo Futebol Clube,585,América FC,1751,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5087
+86089,2007-11-04T15:00:00+00:00,True,BRA1,35,Esporte Clube Juventude,10492,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Alfredo Jaconi ,Caxias do Sul (RS),5058,4729
+86096,2007-11-11T15:00:00+00:00,True,BRA1,36,São Paulo Futebol Clube,585,Grêmio Foot-Ball Porto Alegrense,210,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4734
+86110,2007-11-25T15:00:00+00:00,True,BRA1,37,São Paulo Futebol Clube,585,Botafogo de Futebol e Regatas,537,2-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4732
+86112,2007-12-02T15:00:00+00:00,True,BRA1,38,Club Athletico Paranaense,679,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,4474,4729
+4458120,2008-01-18T00:30:00+00:00,True,BCP1,1,Guaratinguetá (SP),15064,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Professor Dario Rodrigues Leite,Guaratinguetá,6498,4729
+4458128,2008-01-20T20:00:00+00:00,True,BCP1,2,São Paulo Futebol Clube,585,Rio Preto EC (SP),12631,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,106312
+4458139,2008-01-24T01:45:00+00:00,True,BCP1,3,Ituano Futebol Clube (SP),4773,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Doutor Novelli Júnior,Itu,4735,4729
+4458148,2008-01-27T20:00:00+00:00,True,BCP1,4,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4734
+4458159,2008-01-31T01:45:00+00:00,True,BCP1,5,São Paulo Futebol Clube,585,Rio Claro Futebol Clube (SP),1442,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,100911
+4458164,2008-02-02T20:00:00+00:00,True,BCP1,6,Associação Atlética Ponte Preta,1134,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Moisés Lucarelli,Campinas,6528,4729
+4458180,2008-02-07T23:30:00+00:00,True,BCP1,7,São Paulo Futebol Clube,585,AD São Caetano (SP),291,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,135809
+4458373,2008-02-10T20:00:00+00:00,True,BCP1,8,São Paulo Futebol Clube,585,Santos FC,221,3-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,1352
+4458397,2008-02-21T23:30:00+00:00,True,BCP1,10,São Paulo Futebol Clube,585,Paulista FC (SP),10857,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4930
+4458406,2008-02-24T20:00:00+00:00,True,BCP1,11,São Paulo Futebol Clube,585,Esporte Clube Noroeste (SP),15047,2-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,7435
+993666,2008-02-28T00:50:00+00:00,True,CLI,3,Atlético Nacional,8172,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Atanasio Girardot,Medellín,10908,4729
+4458601,2008-03-02T22:10:00+00:00,True,BCP1,12,Mirassol Futebol Clube (SP),3876,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal José María de Campos Maia,"Mirassol, São Paulo",38460,4729
+993911,2008-03-06T00:50:00+00:00,True,CLI,4,São Paulo Futebol Clube,585,Audax Italiano,6363,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,12787
+4458494,2008-03-08T22:10:00+00:00,True,BCP1,13,Portuguesa,10247,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Osvaldo Texeira Duarte,São Paulo,5906,4729
+4458482,2008-03-12T23:30:00+00:00,True,BCP1,14,São Paulo Futebol Clube,585,Grêmio Barueri Futebol Ltda.,8698,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5242
+994238,2008-03-20T22:20:00+00:00,True,CLI,5,Sportivo Luqueño,7656,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Feliciano Cáceres, Luque,46255,4729
+4458464,2008-03-23T20:00:00+00:00,True,BCP1,16,Guarani Futebol Clube (SP),1755,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Brinco de Ouro da Princesa,Campinas,16476,4729
+4458459,2008-03-28T01:45:00+00:00,True,BCP1,17,São Paulo Futebol Clube,585,Sertãozinho Futebol Clube (SP),3296,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4931
+4458447,2008-03-30T19:00:00+00:00,True,BCP1,18,Red Bull Bragantino,8793,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Nabi Abi Chedid,"Bragança Paulista, São Paulo",4737,4729
+994254,2008-04-03T00:50:00+00:00,True,CLI,6,São Paulo Futebol Clube,585,Sportivo Luqueño,7656,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,46255
+4458433,2008-04-06T19:00:00+00:00,True,BCP1,19,São Paulo Futebol Clube,585,CA Juventus (SP),8144,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,134439
+994293,2008-04-11T01:30:00+00:00,True,CLI,7,Audax Italiano,6363,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estadio Nacional de Chile,Santiago de Chile,12787,4729
+4458604,2008-04-13T19:00:00+00:00,True,BCPF,1,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""4458606"", ""home"": 2, ""away"": 0, ""homeClubId"": ""1023"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,4729,1976
+4458606,2008-04-20T19:00:00+00:00,True,BCPF,2,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,"{""gameId"": ""4458604"", ""home"": 2, ""away"": 1, ""homeClubId"": ""585"", ""awayClubId"": ""1023"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Nubank Parque,São Paulo,1976,4729
+994312,2008-04-24T00:50:00+00:00,True,CLI,8,São Paulo Futebol Clube,585,Atlético Nacional,8172,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,10908
+994321,2008-05-01T01:00:00+00:00,True,CLI,9,Club Nacional,866,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""994327"", ""home"": 2, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""866"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Gran Parque Central,Montevideo,9292,4729
+994327,2008-05-08T00:50:00+00:00,True,CLI,10,São Paulo Futebol Clube,585,Club Nacional,866,2-0,none,none,RegularlyTerminated,"{""gameId"": ""994321"", ""home"": 0, ""away"": 0, ""homeClubId"": ""866"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,4729,9292
+90316,2008-05-10T16:10:00+00:00,True,BRA1,1,São Paulo Futebol Clube,585,Grêmio Foot-Ball Porto Alegrense,210,0-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4730
+994332,2008-05-15T00:50:00+00:00,True,CLI,11,São Paulo Futebol Clube,585,Fluminense Football Club,2462,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""994336"", ""home"": 3, ""away"": 1, ""homeClubId"": ""2462"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,4729,4728
+994336,2008-05-22T00:50:00+00:00,True,CLI,12,Fluminense Football Club,2462,São Paulo Futebol Clube,585,3-1,none,none,RegularlyTerminated,"{""gameId"": ""994332"", ""home"": 1, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""2462"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,4728,4729
+909273,2008-05-25T14:00:00+00:00,True,BRA1,3,São Paulo Futebol Clube,585,Coritiba Foot Ball Club,776,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4724
+909286,2008-06-01T14:00:00+00:00,True,BRA1,4,Santos FC,221,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,7391,4729
+909292,2008-06-07T16:10:00+00:00,True,BRA1,5,São Paulo Futebol Clube,585,Clube Atlético Mineiro,330,5-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4733
+909305,2008-06-14T14:10:00+00:00,True,BRA1,6,CR Flamengo,614,São Paulo Futebol Clube,585,2-4,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,4731,4729
+909312,2008-06-21T16:10:00+00:00,True,BRA1,7,São Paulo Futebol Clube,585,Sport Club do Recife,8718,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5267
+909326,2008-06-29T14:00:00+00:00,True,BRA1,8,Cruzeiro Esporte Clube,609,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,5668,4729
+909339,2008-07-06T16:10:00+00:00,True,BRA1,9,São Paulo Futebol Clube,585,Ipatinga FC,3270,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4930
+909345,2008-07-09T19:45:00+00:00,True,BRA1,10,Clube Náutico Capibaribe,2646,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Eládio de Barros Carvalho,Recife,6535,4729
+923343,2008-08-31T14:00:00+00:00,True,BRA1,23,São Paulo Futebol Clube,585,Santos FC,221,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,7391
+924005,2008-09-03T20:00:00+00:00,True,BRA1,24,Clube Atlético Mineiro,330,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,4984,4729
+924297,2008-09-14T14:00:00+00:00,True,BRA1,25,São Paulo Futebol Clube,585,CR Flamengo,614,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4731
+924723,2008-09-21T14:00:00+00:00,True,BRA1,26,Sport Club do Recife,8718,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Adelmar da Costa Carvalho,Recife,5267,4729
+926217,2008-10-04T14:00:00+00:00,True,BRA1,28,Ipatinga FC,3270,São Paulo Futebol Clube,585,1-3,none,none,RegularlyTerminated,,,True,start,Estádio Municipal João Lamego Netto,Ipatinga,7435,4729
+926504,2008-10-09T18:30:00+00:00,True,BRA1,29,São Paulo Futebol Clube,585,Clube Náutico Capibaribe,2646,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4723
+926891,2008-10-19T14:00:00+00:00,True,BRA1,30,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Palestra Itália,São Paulo,1976,4729
+927614,2008-10-23T18:30:00+00:00,True,BRA1,31,São Paulo Futebol Clube,585,Esporte Clube Vitória,2125,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5667
+927980,2008-10-29T20:50:00+00:00,True,BRA1,32,Botafogo de Futebol e Regatas,537,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Nilton Santos,Rio de Janeiro,4474,4729
+928493,2008-11-02T18:10:00+00:00,True,BRA1,33,São Paulo Futebol Clube,585,Sport Club Internacional,6600,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,6623
+928680,2008-11-08T17:30:00+00:00,True,BRA1,34,Portuguesa,10247,São Paulo Futebol Clube,585,2-3,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Osvaldo Texeira Duarte,São Paulo,5906,4729
+929536,2008-11-16T16:00:00+00:00,True,BRA1,35,São Paulo Futebol Clube,585,Figueirense Futebol Clube,4064,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4727
+929587,2008-11-23T16:00:00+00:00,True,BRA1,36,Clube de Regatas Vasco da Gama,978,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio São Januário,Rio de Janeiro,4728,4729
+930202,2008-11-30T16:00:00+00:00,True,BRA1,37,São Paulo Futebol Clube,585,Fluminense Football Club,2462,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,7223
+930216,2008-12-07T16:00:00+00:00,True,BRA1,38,Goiás EC,3197,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio do Governo do Estado de Goiás,Goiânia,7839,4729
+4370566,2009-01-21T23:30:00+00:00,True,BCP1,1,São Paulo Futebol Clube,585,Ituano Futebol Clube (SP),4773,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,10810
+4372812,2009-01-25T21:00:00+00:00,True,BCP1,2,Portuguesa,10247,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Osvaldo Texeira Duarte,São Paulo,4727,4729
+4372822,2009-01-29T02:00:00+00:00,True,BCP1,3,Guarani Futebol Clube (SP),1755,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Brinco de Ouro da Princesa,Campinas,106312,4729
+4372831,2009-02-01T21:00:00+00:00,True,BCP1,4,São Paulo Futebol Clube,585,EC Santo André,7478,0-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,6528
+4380907,2009-02-08T21:00:00+00:00,True,BCP1,6,Botafogo FC,9030,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Santa Cruz,"Ribeirão Preto, São Paulo",11776,4729
+4380922,2009-02-13T01:45:00+00:00,True,BCP1,7,São Paulo Futebol Clube,585,Associação Atlética Ponte Preta,1134,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,9047
+936271,2009-02-18T23:50:00+00:00,True,CLI,3,São Paulo Futebol Clube,585,Independiente Medellín,10093,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,7094
+4380941,2009-02-21T22:30:00+00:00,True,BCP1,9,Grêmio Barueri Futebol Ltda.,8698,São Paulo Futebol Clube,585,1-3,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,59333,4729
+4380951,2009-02-27T01:45:00+00:00,True,BCP1,10,São Paulo Futebol Clube,585,Osasco Sporting,21829,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,
+936452,2009-03-06T02:30:00+00:00,True,CLI,4,CD América de Cali,2352,São Paulo Futebol Clube,585,1-3,none,none,RegularlyTerminated,,,True,start,Estadio Olímpico Pascual Guerrero,Santiago de Cali,6720,4729
+4382301,2009-03-08T23:10:00+00:00,True,BCP1,12,Mogi Mirim EC,1784,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Vail Chaves,Mogi Mirim,4692,4729
+4382312,2009-03-13T01:45:00+00:00,True,BCP1,13,São Paulo Futebol Clube,585,Mirassol Futebol Clube (SP),3876,5-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4735
+4385012,2009-03-15T22:10:00+00:00,True,BCP1,14,São Paulo Futebol Clube,585,Marília AC (SP),3334,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,17675
+936469,2009-03-19T00:50:00+00:00,True,CLI,5,Defensor Sporting Club,2619,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Centenario,Montevideo,7633,4729
+4385042,2009-03-22T20:00:00+00:00,True,BCP1,15,Paulista FC (SP),10857,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Jayme Pinheiro de Ulhôa Cintra,"Jundiaí, São Paulo",4930,4729
+4385151,2009-04-05T19:00:00+00:00,True,BCP1,19,AD São Caetano (SP),291,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Anacleto Campanella,São Caetano do Sul,9047,4729
+936485,2009-04-09T21:15:00+00:00,True,CLI,6,São Paulo Futebol Clube,585,Defensor Sporting Club,2619,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,7633
+4397811,2009-04-12T19:00:00+00:00,True,BCPF,1,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""4397813"", ""home"": 0, ""away"": 2, ""homeClubId"": ""585"", ""awayClubId"": ""199"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,4734,4729
+4397813,2009-04-19T19:00:00+00:00,True,BCPF,2,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,0-2,none,none,RegularlyTerminated,"{""gameId"": ""4397811"", ""home"": 2, ""away"": 1, ""homeClubId"": ""199"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,4729,4734
+936518,2009-04-22T23:50:00+00:00,True,CLI,8,São Paulo Futebol Clube,585,CD América de Cali,2352,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,6720
+939073,2009-05-10T14:00:00+00:00,True,BRA1,1,Fluminense Football Club,2462,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,2121,4729
+939082,2009-05-17T14:00:00+00:00,True,BRA1,2,São Paulo Futebol Clube,585,Club Athletico Paranaense,679,2-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,4726
+939095,2009-05-24T14:00:00+00:00,True,BRA1,3,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Nubank Parque,São Paulo,1976,4729
+947102,2009-05-28T00:50:00+00:00,True,CLI,11,Cruzeiro Esporte Clube,609,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""947107"", ""home"": 0, ""away"": 2, ""homeClubId"": ""585"", ""awayClubId"": ""609"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,5668,4729
+939102,2009-05-31T14:00:00+00:00,True,BRA1,4,São Paulo Futebol Clube,585,Cruzeiro Esporte Clube,609,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4729,5668
+939153,2009-07-05T14:00:00+00:00,True,BRA1,9,Coritiba Foot Ball Club,776,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,7223,2327
+939162,2009-07-12T14:00:00+00:00,True,BRA1,10,São Paulo Futebol Clube,585,CR Flamengo,614,2-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4732
+939175,2009-07-16T19:50:00+00:00,True,BRA1,11,Clube Atlético Mineiro,330,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,4730,2327
+939184,2009-07-19T14:00:00+00:00,True,BRA1,12,São Paulo Futebol Clube,585,Santos FC,221,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,9299
+939193,2009-07-22T19:50:00+00:00,True,BRA1,13,Sport Club Internacional,6600,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Beira-Rio,"Porto Alegre, Rio Grande do Sul",6623,2327
+939206,2009-07-26T16:30:00+00:00,True,BRA1,14,Grêmio Barueri Futebol Ltda.,8698,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,9553,2327
+939217,2009-07-30T19:00:00+00:00,True,BRA1,15,São Paulo Futebol Clube,585,Grêmio Foot-Ball Porto Alegrense,210,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,2699
+939237,2009-08-05T19:00:00+00:00,True,BRA1,17,São Paulo Futebol Clube,585,Botafogo de Futebol e Regatas,537,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4474
+939247,2009-08-09T16:30:00+00:00,True,BRA1,18,São Paulo Futebol Clube,585,Goiás EC,3197,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,7839
+939253,2009-08-16T14:00:00+00:00,True,BRA1,19,Sport Club do Recife,8718,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Adelmar da Costa Carvalho,Recife,7580,2327
+965905,2009-08-23T14:00:00+00:00,True,BRA1,21,Club Athletico Paranaense,679,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,4725,2327
+965914,2009-08-30T14:00:00+00:00,True,BRA1,22,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4729
+971364,2009-09-12T16:30:00+00:00,True,BRA1,24,São Paulo Futebol Clube,585,Avaí FC,2035,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,6532
+971377,2009-09-20T14:00:00+00:00,True,BRA1,25,EC Santo André,7478,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Bruno José Daniel,Santo André,9047,2327
+971658,2009-09-27T14:00:00+00:00,True,BRA1,26,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4734
+971670,2009-09-30T19:50:00+00:00,True,BRA1,27,Clube Náutico Capibaribe,2646,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Eládio de Barros Carvalho,Recife,4726,2327
+971718,2009-10-17T16:30:00+00:00,True,BRA1,30,São Paulo Futebol Clube,585,Clube Atlético Mineiro,330,0-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4730
+971730,2009-10-25T15:00:00+00:00,True,BRA1,31,Santos FC,221,São Paulo Futebol Clube,585,3-4,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,1976,2327
+971743,2009-10-28T20:50:00+00:00,True,BRA1,32,São Paulo Futebol Clube,585,Sport Club Internacional,6600,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4727
+971747,2009-10-31T17:30:00+00:00,True,BRA1,33,São Paulo Futebol Clube,585,Grêmio Barueri Futebol Ltda.,8698,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,12249
+971762,2009-11-04T20:50:00+00:00,True,BRA1,34,Grêmio Foot-Ball Porto Alegrense,210,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Monumental,Porto Alegre,2699,2327
+971768,2009-11-14T18:30:00+00:00,True,BRA1,35,São Paulo Futebol Clube,585,Esporte Clube Vitória,2125,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,5667
+971787,2009-11-22T16:00:00+00:00,True,BRA1,36,Botafogo de Futebol e Regatas,537,São Paulo Futebol Clube,585,3-2,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Nilton Santos,Rio de Janeiro,9553,2327
+971798,2009-12-06T16:00:00+00:00,True,BRA1,38,São Paulo Futebol Clube,585,Sport Club do Recife,8718,4-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,7214
+4364837,2010-01-17T21:00:00+00:00,True,BCP1,1,São Paulo Futebol Clube,585,Portuguesa,10247,1-3,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,5906
+4364851,2010-01-23T23:30:00+00:00,True,BCP1,3,São Paulo Futebol Clube,585,Rio Claro Futebol Clube (SP),1442,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,91629
+4364947,2010-01-28T21:00:00+00:00,True,BCP1,4,São Paulo Futebol Clube,585,Paulista FC (SP),10857,3-0,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,2327,130643
+4364959,2010-01-31T23:30:00+00:00,True,BCP1,5,Sertãozinho Futebol Clube (SP),3296,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Frederico Dalmaso,"Sertãozinho, São Paulo",5242,2327
+4364966,2010-02-04T01:50:00+00:00,True,BCP1,6,São Paulo Futebol Clube,585,AD São Caetano (SP),291,3-0,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,2327,10374
+4364975,2010-02-07T21:00:00+00:00,True,BCP1,7,São Paulo Futebol Clube,585,Santos FC,221,1-2,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,2327,4724
+992031,2010-02-10T23:50:00+00:00,True,CLI,3,São Paulo Futebol Clube,585,CF Monterrey,2407,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,5106
+4364985,2010-02-13T20:00:00+00:00,True,BCP1,8,Ituano Futebol Clube (SP),4773,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Doutor Novelli Júnior,Itu,22037,2327
+4365000,2010-02-19T01:50:00+00:00,True,BCP1,9,São Paulo Futebol Clube,585,Grêmio Barueri Futebol Ltda.,8698,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,10810
+4365006,2010-02-21T21:00:00+00:00,True,BCP1,10,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Nubank Parque,São Paulo,10374,2327
+992033,2010-02-25T23:10:00+00:00,True,CLI,4,Once Caldas,6984,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Palogrande,Manizales,6359,2327
+4365017,2010-02-28T21:00:00+00:00,True,BCP1,11,São Paulo Futebol Clube,585,Atlético Monte Azul (SP),25671,5-1,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,2327,130644
+4365027,2010-03-04T01:50:00+00:00,True,BCP1,12,Osasco Sporting,21829,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Olivério Bazzani Filho,Araraquara,151525,2327
+992035,2010-03-11T22:00:00+00:00,True,CLI,5,Club Nacional Asunción,7098,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Defensores del Chaco,Asunción,12941,2327
+4365048,2010-03-14T21:00:00+00:00,True,BCP1,14,São Paulo Futebol Clube,585,Rio Branco EC (SP),22878,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4930
+992037,2010-03-19T00:30:00+00:00,True,CLI,6,São Paulo Futebol Clube,585,Club Nacional Asunción,7098,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,12941
+4365058,2010-03-21T21:00:00+00:00,True,BCP1,15,São Paulo Futebol Clube,585,Mogi Mirim EC,1784,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,2732
+4365066,2010-03-25T01:50:00+00:00,True,BCP1,16,Red Bull Bragantino,8793,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Nabi Abi Chedid,"Bragança Paulista, São Paulo",4737,2327
+4365076,2010-03-28T19:00:00+00:00,True,BCP1,17,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,4-3,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,4734,2327
+992038,2010-04-01T00:50:00+00:00,True,CLI,7,CF Monterrey,2407,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Tecnológico,Monterrey,5106,2327
+4365087,2010-04-04T19:00:00+00:00,True,BCP1,18,São Paulo Futebol Clube,585,Botafogo FC,9030,5-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,130605
+4365096,2010-04-08T00:50:00+00:00,True,BCP1,19,EC Santo André,7478,São Paulo Futebol Clube,585,1-3,none,none,RegularlyTerminated,,,True,start,Estádio Barão da Serra Negra,Piracicaba,9047,2327
+4366534,2010-04-11T19:00:00+00:00,True,BCPF,1,São Paulo Futebol Clube,585,Santos FC,221,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""4366536"", ""home"": 3, ""away"": 0, ""homeClubId"": ""221"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,2327,4724
+4366536,2010-04-18T19:00:00+00:00,True,BCPF,2,Santos FC,221,São Paulo Futebol Clube,585,3-0,none,none,RegularlyTerminated,"{""gameId"": ""4366534"", ""home"": 2, ""away"": 3, ""homeClubId"": ""585"", ""awayClubId"": ""221"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Urbano Caldeira,Santos,4724,2327
+992047,2010-04-22T00:50:00+00:00,True,CLI,8,São Paulo Futebol Clube,585,Once Caldas,6984,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,6359
+1010603,2010-04-28T22:30:00+00:00,True,CLI,9,Universitario de Deportes,6593,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""1010611"", ""home"": 3, ""away"": 1, ""homeClubId"": ""585"", ""awayClubId"": ""6593"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Estadio Monumental de Lima,Lima,9499,2327
+1010611,2010-05-04T22:30:00+00:00,True,CLI,10,São Paulo Futebol Clube,585,Universitario de Deportes,6593,3-1,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""1010603"", ""home"": 0, ""away"": 0, ""homeClubId"": ""6593"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,2327,9499
+1003474,2010-05-09T14:00:00+00:00,True,BRA1,1,CR Flamengo,614,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,11508,2327
+1020188,2010-05-20T00:50:00+00:00,True,CLI,12,São Paulo Futebol Clube,585,Cruzeiro Esporte Clube,609,2-0,none,none,RegularlyTerminated,"{""gameId"": ""1020184"", ""home"": 0, ""away"": 2, ""homeClubId"": ""609"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,2327,5668
+1004152,2010-05-23T14:00:00+00:00,True,BRA1,3,Sport Club Internacional,6600,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Beira-Rio,"Porto Alegre, Rio Grande do Sul",2066,2327
+1005880,2010-07-14T17:30:00+00:00,True,BRA1,8,São Paulo Futebol Clube,585,Avaí FC,2035,1-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,4725
+1005888,2010-07-17T16:30:00+00:00,True,BRA1,9,Esporte Clube Vitória,2125,São Paulo Futebol Clube,585,3-2,none,none,RegularlyTerminated,,,True,start,Estádio Manoel Barradas,"Salvador, Bahia",12290,2327
+1005910,2010-07-21T17:30:00+00:00,True,BRA1,10,São Paulo Futebol Clube,585,Grêmio Barueri Futebol Ltda.,8698,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,13701
+1022323,2010-07-29T00:50:00+00:00,True,CLI,13,Sport Club Internacional,6600,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""1022324"", ""home"": 2, ""away"": 1, ""homeClubId"": ""585"", ""awayClubId"": ""6600"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio Beira-Rio,"Porto Alegre, Rio Grande do Sul",4730,2327
+1006313,2010-07-31T16:30:00+00:00,True,BRA1,12,São Paulo Futebol Clube,585,Ceará Sporting Club,2029,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,2327,9553
+1022324,2010-08-06T00:50:00+00:00,True,CLI,14,São Paulo Futebol Clube,585,Sport Club Internacional,6600,2-1,none,none,RegularlyTerminated,"{""gameId"": ""1022323"", ""home"": 1, ""away"": 0, ""homeClubId"": ""6600"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,2327,4730
+1006331,2010-08-08T16:30:00+00:00,True,BRA1,13,Club Athletico Paranaense,679,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,4721,15133
+1006359,2010-08-22T16:30:00+00:00,True,BRA1,15,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,3-0,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,5668,15133
+1006365,2010-08-25T20:00:00+00:00,True,BRA1,16,São Paulo Futebol Clube,585,Clube de Regatas Vasco da Gama,978,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,15133,4834
+1007615,2010-08-29T16:30:00+00:00,True,BRA1,17,Fluminense Football Club,2462,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,4729,15133
+1007627,2010-09-02T19:00:00+00:00,True,BRA1,18,São Paulo Futebol Clube,585,Atlético Clube Goianiense,15172,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,15133,7223
+1007634,2010-09-05T16:30:00+00:00,True,BRA1,19,Clube Atlético Mineiro,330,São Paulo Futebol Clube,585,2-3,none,none,RegularlyTerminated,,,True,start,Estádio Municipal João Lamego Netto,Ipatinga,1976,15133
+1007638,2010-09-08T20:00:00+00:00,True,BRA1,20,São Paulo Futebol Clube,585,CR Flamengo,614,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,15133,6532
+1009299,2010-09-16T19:00:00+00:00,True,BRA1,22,São Paulo Futebol Clube,585,Sport Club Internacional,6600,1-3,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,15133,4730
+1009310,2010-09-19T14:00:00+00:00,True,BRA1,23,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Paulo Machado de Carvalho,São Paulo,1068,15133
+1009319,2010-09-22T17:30:00+00:00,True,BRA1,24,São Paulo Futebol Clube,585,Guarani Futebol Clube (SP),1755,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,15133,5667
+1009345,2010-09-29T20:00:00+00:00,True,BRA1,26,Grêmio Foot-Ball Porto Alegrense,210,São Paulo Futebol Clube,585,4-2,none,none,RegularlyTerminated,,,True,start,Estádio Olímpico Monumental,Porto Alegre,4728,15133
+1009358,2010-10-02T19:00:00+00:00,True,BRA1,27,Avaí FC,2035,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Aderbal Ramos da Silva,Florianópolis,,15133
+1009359,2010-10-06T19:50:00+00:00,True,BRA1,28,São Paulo Futebol Clube,585,Esporte Clube Vitória,2125,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,
+1009373,2010-10-09T16:30:00+00:00,True,BRA1,29,Grêmio Barueri Futebol Ltda.,8698,São Paulo Futebol Clube,585,2-3,none,none,RegularlyTerminated,,,True,start,,,16292,4721
+1009379,2010-10-17T16:30:00+00:00,True,BRA1,30,São Paulo Futebol Clube,585,Santos FC,221,4-3,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,16828
+1009397,2010-10-24T14:00:00+00:00,True,BRA1,31,Ceará Sporting Club,2029,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Governador Plácido Castelo,"Fortaleza, Ceará",16827,4721
+1009400,2010-10-28T19:00:00+00:00,True,BRA1,32,São Paulo Futebol Clube,585,Club Athletico Paranaense,679,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,9047
+1009415,2010-11-03T20:50:00+00:00,True,BRA1,33,Cruzeiro Esporte Clube,609,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,4732,4721
+1009420,2010-11-07T16:00:00+00:00,True,BRA1,34,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,0-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,6623
+1009432,2010-11-14T18:30:00+00:00,True,BRA1,35,Clube de Regatas Vasco da Gama,978,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio São Januário,Rio de Janeiro,4834,4721
+1009440,2010-11-21T16:00:00+00:00,True,BRA1,36,São Paulo Futebol Clube,585,Fluminense Football Club,2462,1-4,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,4729
+4359614,2011-01-16T21:00:00+00:00,True,BCP1,1,Mogi Mirim EC,1784,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Vail Chaves,Mogi Mirim,10374,4721
+4359625,2011-01-20T02:00:00+00:00,True,BCP1,2,São Paulo Futebol Clube,585,São Bernardo FC,16439,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,9628
+4359631,2011-01-22T23:30:00+00:00,True,BCP1,3,São Paulo Futebol Clube,585,Associação Atlética Ponte Preta,1134,0-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,4981
+4359653,2011-01-27T02:00:00+00:00,True,BCP1,4,Guaratinguetá (SP),15064,São Paulo Futebol Clube,585,3-4,none,none,RegularlyTerminated,,,True,start,Estádio Municipal Professor Dario Rodrigues Leite,Guaratinguetá,16701,4721
+4359665,2011-01-30T21:00:00+00:00,True,BCP1,5,Santos FC,221,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,5668,4721
+4359679,2011-02-03T23:30:00+00:00,True,BCP1,6,São Paulo Futebol Clube,585,Clube Atlético Linense (SP),20132,3-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,19313
+4359689,2011-02-06T23:30:00+00:00,True,BCP1,7,Botafogo FC,9030,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Santa Cruz,"Ribeirão Preto, São Paulo",103943,4721
+4359694,2011-02-13T21:00:00+00:00,True,BCP1,8,Portuguesa,10247,São Paulo Futebol Clube,585,2-3,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Osvaldo Texeira Duarte,São Paulo,6528,4721
+4382322,2011-02-17T02:00:00+00:00,True,BRC,1,Treze FC,11086,São Paulo Futebol Clube,585,0-3,none,none,RegularlyTerminated,,,True,start,Estádio Governador Ernani Satyro,,43565,4721
+4359709,2011-02-19T23:30:00+00:00,True,BCP1,9,São Paulo Futebol Clube,585,Red Bull Bragantino,8793,4-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,4737
+4359723,2011-02-27T20:00:00+00:00,True,BCP1,10,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,1068
+4359749,2011-03-11T01:50:00+00:00,True,BCP1,12,São Paulo Futebol Clube,585,Ituano Futebol Clube (SP),4773,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,9628
+4359767,2011-03-20T22:30:00+00:00,True,BCP1,14,Grêmio Barueri Futebol Ltda.,8698,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,,,16292,4721
+4359777,2011-03-24T01:50:00+00:00,True,BCP1,15,Paulista FC (SP),10857,São Paulo Futebol Clube,585,3-2,none,none,RegularlyTerminated,,,True,start,Estádio Doutor Jayme Pinheiro de Ulhôa Cintra,"Jundiaí, São Paulo",22027,4721
+4359785,2011-03-27T19:00:00+00:00,True,BCP1,16,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,2-1,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,4721,6623
+4383777,2011-03-31T00:50:00+00:00,True,BRC,3,Santa Cruz FC (PE),1785,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio José do Rego Maciel,Recife,10217,4721
+4359796,2011-04-03T19:00:00+00:00,True,BCP1,17,São Paulo Futebol Clube,585,Mirassol Futebol Clube (SP),3876,1-0,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,4721,30847
+4383779,2011-04-07T00:50:00+00:00,True,BRC,4,São Paulo Futebol Clube,585,Santa Cruz FC (PE),1785,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,10217
+4383781,2011-04-21T00:50:00+00:00,True,BRC,5,Goiás EC,3197,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""4383782"", ""home"": 1, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""3197"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio de Hailé Pinheiro,"Goiânia, Goiás",11776,4721
+4364807,2011-04-24T19:00:00+00:00,True,BCPF,1,São Paulo Futebol Clube,585,Portuguesa,10247,2-0,none,none,RegularlyTerminated,,,True,start,Arena Barueri,Barueri,4721,12938
+4383782,2011-04-28T00:50:00+00:00,True,BRC,6,São Paulo Futebol Clube,585,Goiás EC,3197,1-0,none,none,RegularlyTerminated,"{""gameId"": ""4383781"", ""home"": 0, ""away"": 1, ""homeClubId"": ""3197"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,4721,11776
+4364809,2011-04-30T19:00:00+00:00,True,BCPF,2,São Paulo Futebol Clube,585,Santos FC,221,0-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,4721,4729
+4383785,2011-05-05T00:50:00+00:00,True,BRC,7,São Paulo Futebol Clube,585,Avaí FC,2035,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""4383786"", ""home"": 3, ""away"": 1, ""homeClubId"": ""2035"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,4721,6532
+1129179,2011-07-28T19:00:00+00:00,True,ELQ,5,Atlético de Madrid,13,Strømsgodset IF,2817,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,7537
+1135772,2011-08-25T18:30:00+00:00,True,ELQ,8,Vitória Guimarães SC,2420,Atlético de Madrid,13,0-4,none,none,RegularlyTerminated,,,True,start,Estádio D. Afonso Henriques,Guimarães,1590,623
+1125242,2011-09-10T20:00:00+00:00,True,ES1,3,Valencia CF,1049,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,5075,623
+1144548,2011-09-15T19:05:00+00:00,True,EL,3,Atlético de Madrid,13,Celtic FC,371,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,6266
+1125252,2011-09-18T16:00:00+00:00,True,ES1,4,Atlético de Madrid,13,Racing Santander,630,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,526
+1125262,2011-09-21T18:00:00+00:00,True,ES1,5,Atlético de Madrid,13,Sporting Gijón,2448,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,2567
+1125273,2011-09-24T20:00:00+00:00,True,ES1,6,FC Barcelona,131,Atlético de Madrid,13,5-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5672,623
+1145835,2011-09-29T17:00:00+00:00,True,EL,4,Stade Rennais FC,273,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Roazhon Park,Rennes,2302,623
+1125297,2011-10-15T20:00:00+00:00,True,ES1,8,Granada CF,16795,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,6460,623
+1145857,2011-10-20T17:00:00+00:00,True,EL,5,Udinese Calcio,410,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,530,623
+1125304,2011-10-23T18:00:00+00:00,True,ES1,9,Atlético de Madrid,13,RCD Mallorca,237,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,1550
+1125315,2011-10-27T20:00:00+00:00,True,ES1,10,Athletic Bilbao,621,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,2553,623
+1125336,2011-11-06T21:00:00+00:00,True,ES1,12,Getafe CF,3709,Atlético de Madrid,13,3-2,none,none,RegularlyTerminated,,,True,bench,Coliseum,Getafe,6444,623
+1125346,2011-11-20T19:00:00+00:00,True,ES1,13,Atlético de Madrid,13,Levante UD,3368,3-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,5178
+1125357,2011-11-26T19:00:00+00:00,True,ES1,14,Real Madrid,418,Atlético de Madrid,13,4-1,none,none,RegularlyTerminated,,,True,bench,Santiago Bernabéu,Madrid,781,623
+1146156,2011-11-30T18:00:00+00:00,True,EL,7,Celtic FC,371,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Celtic Park,Glasgow,6266,623
+1125367,2011-12-04T11:00:00+00:00,True,ES1,15,Atlético de Madrid,13,Rayo Vallecano,367,3-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,14387
+1158639,2011-12-08T19:00:00+00:00,True,CDR,4,Albacete Balompié,1532,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,bench,Carlos Belmonte,Albacete,11889,623
+1125378,2011-12-11T20:30:00+00:00,True,ES1,16,RCD Espanyol Barcelona,714,Atlético de Madrid,13,4-2,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,9044,623
+1146235,2011-12-15T20:05:00+00:00,True,EL,8,Atlético de Madrid,13,Stade Rennais FC,273,3-1,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,623,2302
+1158647,2011-12-21T19:00:00+00:00,True,CDR,5,Atlético de Madrid,13,Albacete Balompié,1532,0-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,623,11889
+1125409,2012-01-15T11:00:00+00:00,True,ES1,19,Atlético de Madrid,13,Villarreal CF,1050,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,19302
+1125061,2012-01-21T19:00:00+00:00,True,ES1,1,Real Sociedad,681,Atlético de Madrid,13,0-4,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,5065,2868
+1125423,2012-01-30T20:00:00+00:00,True,ES1,21,CA Osasuna,331,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,2662,2868
+1125432,2012-02-05T20:30:00+00:00,True,ES1,22,Atlético de Madrid,13,Valencia CF,1049,0-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5075
+1182334,2012-02-16T18:00:00+00:00,True,EL,9,SS Lazio,398,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,3158,2868
+1125452,2012-02-19T17:00:00+00:00,True,ES1,24,Sporting Gijón,2448,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,El Molinón - Enrique Castro 'Quini',Gijón,2661,2868
+1182359,2012-02-23T20:05:00+00:00,True,EL,10,Atlético de Madrid,13,SS Lazio,398,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,3158
+1125463,2012-02-26T20:30:00+00:00,True,ES1,25,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5672
+1125473,2012-03-03T21:00:00+00:00,True,ES1,26,Sevilla FC,368,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,9897,2868
+1125487,2012-03-11T11:00:00+00:00,True,ES1,27,Atlético de Madrid,13,Granada CF,16795,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5085
+1187764,2012-03-15T20:05:00+00:00,True,EL,12,Beşiktaş JK,114,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,"{""gameId"": ""1187756"", ""home"": 3, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""114"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,İnönü Stadı,Istanbul,1588,2868
+1125494,2012-03-18T15:00:00+00:00,True,ES1,28,RCD Mallorca,237,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Mallorca Son Moix,Palma de Mallorca,1550,2868
+1125505,2012-03-21T19:00:00+00:00,True,ES1,29,Atlético de Madrid,13,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2553
+2193114,2012-03-29T19:05:00+00:00,True,EL,13,Atlético de Madrid,13,Hannover 96,42,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2193115"", ""home"": 1, ""away"": 2, ""homeClubId"": ""42"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,697
+2193115,2012-04-05T19:05:00+00:00,True,EL,14,Hannover 96,42,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2193114"", ""home"": 2, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""42"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Heinz-von-Heiden-Arena,Hannover,697,2868
+1125526,2012-04-08T10:00:00+00:00,True,ES1,32,Levante UD,3368,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,2868
+1125557,2012-04-15T19:30:00+00:00,True,ES1,34,Rayo Vallecano,367,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,14387,2868
+2206125,2012-04-19T19:05:00+00:00,True,EL,15,Atlético de Madrid,13,Valencia CF,1049,4-2,none,none,RegularlyTerminated,,"{""gameId"": ""2206127"", ""home"": 0, ""away"": 1, ""homeClubId"": ""1049"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,5075
+2206127,2012-04-26T19:05:00+00:00,True,EL,16,Valencia CF,1049,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,"{""gameId"": ""2206125"", ""home"": 4, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Mestalla,Valencia,5075,2868
+1125412,2012-05-02T16:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Real Sociedad,681,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5065
+1125589,2012-05-05T19:00:00+00:00,True,ES1,37,Atlético de Madrid,13,Málaga CF,1084,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1558
+2208246,2012-05-09T18:45:00+00:00,True,EL,17,Atlético de Madrid,13,Athletic Bilbao,621,3-0,none,none,RegularlyTerminated,,,True,start,Arena Națională,Bucharest,2868,2553
+1125599,2012-05-13T18:00:00+00:00,True,ES1,38,Villarreal CF,1050,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,630,2868
+2244379,2012-08-19T21:00:00+00:00,True,ES1,1,Levante UD,3368,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,5178,2868
+2242829,2012-08-27T20:00:00+00:00,True,ES1,2,Atlético de Madrid,13,Athletic Bilbao,621,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2553
+2219795,2012-08-31T18:45:00+00:00,True,USC,1,Chelsea FC,631,Atlético de Madrid,13,1-4,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,6783,2868
+2242873,2012-09-16T19:30:00+00:00,True,ES1,4,Atlético de Madrid,13,Rayo Vallecano,367,4-3,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5174
+2262382,2012-09-20T17:00:00+00:00,True,EL,3,Hapoel Tel Aviv,1017,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Bloomfield,Tel Aviv Jaffa,16009,2868
+2242911,2012-09-23T16:00:00+00:00,True,ES1,5,Atlético de Madrid,13,Real Valladolid CF,366,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,3778
+2242909,2012-09-26T19:00:00+00:00,True,ES1,3,Real Betis Balompié,150,Atlético de Madrid,13,2-4,none,none,RegularlyTerminated,,,True,start,La Cartuja,Sevilla,6722,2868
+2242906,2012-09-30T19:30:00+00:00,True,ES1,6,RCD Espanyol Barcelona,714,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,9044,2868
+2242844,2012-10-07T19:30:00+00:00,True,ES1,7,Atlético de Madrid,13,Málaga CF,1084,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1558
+2242863,2012-10-21T19:30:00+00:00,True,ES1,8,Real Sociedad,681,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,5065,2868
+2242857,2012-10-28T18:45:00+00:00,True,ES1,9,Atlético de Madrid,13,CA Osasuna,331,3-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2662
+2242880,2012-11-03T21:00:00+00:00,True,ES1,10,Valencia CF,1049,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,7827,2868
+2242924,2012-11-11T18:45:00+00:00,True,ES1,11,Atlético de Madrid,13,Getafe CF,3709,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6444
+2242983,2012-11-18T18:45:00+00:00,True,ES1,12,Granada CF,16795,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,6526,2868
+2243011,2012-11-25T18:00:00+00:00,True,ES1,13,Atlético de Madrid,13,Sevilla FC,368,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,9897
+2243042,2012-12-01T21:00:00+00:00,True,ES1,14,Real Madrid,418,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,781,2868
+2262502,2012-12-06T18:00:00+00:00,True,EL,8,FC Viktoria Plzen,941,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,Doosan Aréna,Plzeň,4861,2868
+2282713,2012-12-12T21:00:00+00:00,True,CDR,6,Atlético de Madrid,13,Getafe CF,3709,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""2282722"", ""home"": 0, ""away"": 0, ""homeClubId"": ""3709"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,6444
+2243035,2012-12-16T20:00:00+00:00,True,ES1,16,FC Barcelona,131,Atlético de Madrid,13,4-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5685,2868
+2243066,2012-12-21T21:00:00+00:00,True,ES1,17,Atlético de Madrid,13,Celta de Vigo,940,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,7282
+2282722,2013-01-10T18:30:00+00:00,True,CDR,7,Getafe CF,3709,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2282713"", ""home"": 3, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""3709"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Coliseum,Getafe,6444,2868
+2243077,2013-01-13T18:00:00+00:00,True,ES1,19,Atlético de Madrid,13,Real Zaragoza,142,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5113
+2286542,2013-01-17T21:00:00+00:00,True,CDR,8,Atlético de Madrid,13,Real Betis Balompié,150,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""2286547"", ""home"": 1, ""away"": 1, ""homeClubId"": ""150"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,6722
+2243080,2013-01-20T18:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Levante UD,3368,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5178
+2286547,2013-01-24T19:00:00+00:00,True,CDR,9,Real Betis Balompié,150,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2286542"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,La Cartuja,Sevilla,6722,2868
+2288675,2013-01-31T21:00:00+00:00,True,CDR,10,Atlético de Madrid,13,Sevilla FC,368,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2288677"", ""home"": 2, ""away"": 2, ""homeClubId"": ""368"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,5075
+2243095,2013-02-03T20:00:00+00:00,True,ES1,22,Atlético de Madrid,13,Real Betis Balompié,150,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6722
+2243108,2013-02-10T20:00:00+00:00,True,ES1,23,Rayo Vallecano,367,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,2868
+2243115,2013-02-17T18:00:00+00:00,True,ES1,24,Real Valladolid CF,366,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,3778,2868
+2289025,2013-02-21T17:00:00+00:00,True,EL,10,Rubin Kazan,2698,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,"{""gameId"": ""2284483"", ""home"": 0, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""2698"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,,,2754,2868
+2243124,2013-02-24T18:00:00+00:00,True,ES1,25,Atlético de Madrid,13,RCD Espanyol Barcelona,714,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1548
+2288677,2013-02-27T21:00:00+00:00,True,CDR,11,Sevilla FC,368,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2288675"", ""home"": 2, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""368"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Ramón Sánchez-Pizjuán,Sevilla,5075,2868
+2243149,2013-03-03T18:00:00+00:00,True,ES1,26,Málaga CF,1084,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,1558,2868
+2243158,2013-03-10T20:00:00+00:00,True,ES1,27,Atlético de Madrid,13,Real Sociedad,681,0-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5065
+2243155,2013-03-17T18:00:00+00:00,True,ES1,28,CA Osasuna,331,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,2662,2868
+2243170,2013-03-31T19:00:00+00:00,True,ES1,29,Atlético de Madrid,13,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1559
+2243181,2013-04-07T17:00:00+00:00,True,ES1,30,Getafe CF,3709,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,6444,2868
+2243184,2013-04-14T15:00:00+00:00,True,ES1,31,Atlético de Madrid,13,Granada CF,16795,5-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1549
+2242950,2013-04-21T19:00:00+00:00,True,ES1,32,Sevilla FC,368,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5075,2868
+2242930,2013-04-27T18:00:00+00:00,True,ES1,33,Atlético de Madrid,13,Real Madrid,418,1-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,781
+2242939,2013-05-04T20:00:00+00:00,True,ES1,34,Deportivo A Coruña,897,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,16535,2868
+2242977,2013-05-08T17:30:00+00:00,True,ES1,36,Celta de Vigo,940,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,5085,2868
+2243002,2013-05-12T17:00:00+00:00,True,ES1,35,Atlético de Madrid,13,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5685
+2299544,2013-05-17T19:30:00+00:00,True,CDR,12,Atlético de Madrid,13,Real Madrid,418,2-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,2868,781
+2242960,2013-05-26T18:00:00+00:00,True,ES1,37,Atlético de Madrid,13,RCD Mallorca,237,0-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,623
+2243049,2013-06-01T19:00:00+00:00,True,ES1,38,Real Zaragoza,142,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,La Romareda,Zaragoza,5113,2868
+2346407,2013-08-18T21:00:00+00:00,True,ES1,1,Sevilla FC,368,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5075,2868
+2348142,2013-08-21T21:00:00+00:00,True,SUC,1,Atlético de Madrid,13,FC Barcelona,131,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2348143"", ""home"": 0, ""away"": 0, ""homeClubId"": ""131"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,5616
+2341073,2013-08-25T17:00:00+00:00,True,ES1,2,Atlético de Madrid,13,Rayo Vallecano,367,5-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5174
+2348143,2013-08-28T21:00:00+00:00,True,SUC,2,FC Barcelona,131,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2348142"", ""home"": 1, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Spotify Camp Nou,Barcelona,5616,2868
+2341074,2013-09-01T17:00:00+00:00,True,ES1,3,Real Sociedad,681,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,29192,2868
+2367097,2013-09-18T18:45:00+00:00,True,CL,1,Atlético de Madrid,13,Zenit St. Petersburg,964,3-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,517
+2341082,2013-09-21T20:00:00+00:00,True,ES1,5,Real Valladolid CF,366,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,José Zorrilla,Valladolid,5178,2868
+2341171,2013-09-24T20:00:00+00:00,True,ES1,6,Atlético de Madrid,13,CA Osasuna,331,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,10254
+2341165,2013-09-28T20:00:00+00:00,True,ES1,7,Real Madrid,418,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,523,2868
+2367100,2013-10-01T18:45:00+00:00,True,CL,2,FC Porto,720,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Estádio do Dragão,Porto,19944,2868
+2341193,2013-10-06T10:00:00+00:00,True,ES1,8,Atlético de Madrid,13,Celta de Vigo,940,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6499
+2367039,2013-10-22T18:45:00+00:00,True,CL,3,Austria Vienna,14,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Ernst-Happel-Stadion,Wien,5197,2868
+2341161,2013-10-27T20:00:00+00:00,True,ES1,10,Atlético de Madrid,13,Real Betis Balompié,150,5-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6722
+2341147,2013-10-31T19:00:00+00:00,True,ES1,11,Granada CF,16795,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,1549,2868
+2341241,2013-11-03T16:00:00+00:00,True,ES1,12,Atlético de Madrid,13,Athletic Bilbao,621,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1559
+2367040,2013-11-06T19:45:00+00:00,True,CL,4,Atlético de Madrid,13,Austria Vienna,14,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5197
+2341334,2013-11-10T18:00:00+00:00,True,ES1,13,Villarreal CF,1050,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,5095,2868
+2341227,2013-11-23T21:00:00+00:00,True,ES1,14,Atlético de Madrid,13,Getafe CF,3709,7-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6444
+2368461,2013-11-26T17:00:00+00:00,True,CL,5,Zenit St. Petersburg,964,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Petrovskiy,,517,2868
+2341261,2013-11-30T15:00:00+00:00,True,ES1,15,Elche CF,1531,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Manuel Martínez Valero,Elche,2562,2868
+2368488,2013-12-11T19:45:00+00:00,True,CL,6,Atlético de Madrid,13,FC Porto,720,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,19944
+2341222,2013-12-15T20:00:00+00:00,True,ES1,16,Atlético de Madrid,13,Valencia CF,1049,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,3778
+2341196,2013-12-21T19:00:00+00:00,True,ES1,17,Atlético de Madrid,13,Levante UD,3368,3-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1550
+2341201,2014-01-04T15:00:00+00:00,True,ES1,18,Málaga CF,1084,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,555,2868
+2388760,2014-01-07T21:00:00+00:00,True,CDR,6,Valencia CF,1049,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2396425"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Mestalla,Valencia,10838,2868
+2341051,2014-01-11T19:00:00+00:00,True,ES1,19,Atlético de Madrid,13,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5616
+2396425,2014-01-14T20:30:00+00:00,True,CDR,7,Atlético de Madrid,13,Valencia CF,1049,2-0,none,none,RegularlyTerminated,"{""gameId"": ""2388760"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1049"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,10838
+2341048,2014-01-19T20:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Sevilla FC,368,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5075
+2341024,2014-01-26T18:00:00+00:00,True,ES1,21,Rayo Vallecano,367,Atlético de Madrid,13,2-4,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,2868
+2421869,2014-01-29T19:00:00+00:00,True,CDR,8,Athletic Bilbao,621,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2421863"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""621"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,San Mamés,Bilbao,1559,2868
+2341018,2014-02-02T18:00:00+00:00,True,ES1,22,Atlético de Madrid,13,Real Sociedad,681,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,29192
+2423573,2014-02-05T19:00:00+00:00,True,CDR,9,Real Madrid,418,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""2423575"", ""home"": 0, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,523,2868
+2341016,2014-02-08T21:00:00+00:00,True,ES1,23,UD Almería,3302,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,UD Almería Stadium,Almería,28876,2868
+2423575,2014-02-11T20:00:00+00:00,True,CDR,9,Atlético de Madrid,13,Real Madrid,418,0-2,none,none,RegularlyTerminated,"{""gameId"": ""2423573"", ""home"": 3, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,523
+2385039,2014-02-19T19:45:00+00:00,True,CL,7,AC Milan,5,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""2385047"", ""home"": 4, ""away"": 1, ""homeClubId"": ""13"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,32998,2868
+2341103,2014-03-02T16:00:00+00:00,True,ES1,26,Atlético de Madrid,13,Real Madrid,418,2-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,523
+2341106,2014-03-08T19:00:00+00:00,True,ES1,27,Celta de Vigo,940,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,6499,2868
+2385047,2014-03-11T19:45:00+00:00,True,CL,8,Atlético de Madrid,13,AC Milan,5,4-1,none,none,RegularlyTerminated,"{""gameId"": ""2385039"", ""home"": 0, ""away"": 1, ""homeClubId"": ""5"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,32998
+2341329,2014-03-23T16:00:00+00:00,True,ES1,29,Real Betis Balompié,150,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,La Cartuja,Sevilla,2546,2868
+2341315,2014-03-26T21:00:00+00:00,True,ES1,30,Atlético de Madrid,13,Granada CF,16795,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1549
+2341286,2014-03-29T19:00:00+00:00,True,ES1,31,Athletic Bilbao,621,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,San Mamés,Bilbao,1559,2868
+2449278,2014-04-01T18:45:00+00:00,True,CL,9,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2449282"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Spotify Camp Nou,Barcelona,5616,2868
+2449282,2014-04-09T18:45:00+00:00,True,CL,10,Atlético de Madrid,13,FC Barcelona,131,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2449278"", ""home"": 1, ""away"": 1, ""homeClubId"": ""131"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,5616
+2341322,2014-04-13T17:00:00+00:00,True,ES1,33,Getafe CF,3709,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,16059,2868
+2341343,2014-04-18T18:30:00+00:00,True,ES1,34,Atlético de Madrid,13,Elche CF,1531,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,2562
+2452863,2014-04-22T18:45:00+00:00,True,CL,11,Atlético de Madrid,13,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""2452865"", ""home"": 1, ""away"": 3, ""homeClubId"": ""631"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,781
+2341354,2014-04-27T15:00:00+00:00,True,ES1,35,Valencia CF,1049,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,10838,2868
+2452865,2014-04-30T18:45:00+00:00,True,CL,12,Chelsea FC,631,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,"{""gameId"": ""2452863"", ""home"": 0, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,781,2868
+2341364,2014-05-04T15:00:00+00:00,True,ES1,36,Levante UD,3368,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,1550,2868
+2341341,2014-05-11T17:00:00+00:00,True,ES1,37,Atlético de Madrid,13,Málaga CF,1084,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,555
+2341258,2014-05-17T16:00:00+00:00,True,ES1,38,FC Barcelona,131,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5616,2868
+2456475,2014-05-24T18:45:00+00:00,True,CL,13,Real Madrid,418,Atlético de Madrid,13,4-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,523,2868
+2481145,2014-08-19T21:00:00+00:00,True,SUC,1,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2481146"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,523,2868
+2481146,2014-08-22T20:30:00+00:00,True,SUC,2,Atlético de Madrid,13,Real Madrid,418,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2481145"", ""home"": 1, ""away"": 1, ""homeClubId"": ""418"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,523
+2475182,2014-08-25T20:00:00+00:00,True,ES1,1,Rayo Vallecano,367,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Estadio de Vallecas,Madrid,5174,2868
+2475195,2014-08-30T19:00:00+00:00,True,ES1,2,Atlético de Madrid,13,SD Eibar,1533,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,10781
+2475204,2014-09-13T18:00:00+00:00,True,ES1,3,Real Madrid,418,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,523,2868
+2490842,2014-09-16T18:45:00+00:00,True,CL,1,Olympiacos Piraeus,683,Atlético de Madrid,13,3-2,none,none,RegularlyTerminated,,,True,start,Stadio Georgios Karaiskakis,Piraeus,9897,2868
+2475214,2014-09-20T18:00:00+00:00,True,ES1,4,Atlético de Madrid,13,Celta de Vigo,940,2-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,22079
+2475223,2014-09-24T18:00:00+00:00,True,ES1,5,UD Almería,3302,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,UD Almería Stadium,Almería,28876,2868
+2475233,2014-09-27T18:00:00+00:00,True,ES1,6,Atlético de Madrid,13,Sevilla FC,368,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5075
+2495303,2014-10-01T18:45:00+00:00,True,CL,2,Atlético de Madrid,13,Juventus FC,506,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,7671
+2475242,2014-10-04T14:00:00+00:00,True,ES1,7,Valencia CF,1049,Atlético de Madrid,13,3-1,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,16520,2868
+2495319,2014-10-22T18:45:00+00:00,True,CL,3,Atlético de Madrid,13,Malmö FF,496,5-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,592
+2475261,2014-10-26T20:00:00+00:00,True,ES1,9,Getafe CF,3709,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,16059,2868
+2475271,2014-11-01T17:00:00+00:00,True,ES1,10,Atlético de Madrid,13,Córdoba CF,993,4-2,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,3778
+2495327,2014-11-04T19:45:00+00:00,True,CL,4,Malmö FF,496,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Eleda Stadion,Malmö,592,2868
+2475280,2014-11-09T20:00:00+00:00,True,ES1,11,Real Sociedad,681,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,29320,2868
+2475321,2014-12-14T18:00:00+00:00,True,ES1,15,Atlético de Madrid,13,Villarreal CF,1050,0-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5095
+2518532,2015-01-15T19:00:00+00:00,True,CDR,7,Real Madrid,418,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2518524"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,523,2868
+2528139,2015-01-21T21:00:00+00:00,True,CDR,8,FC Barcelona,131,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2528140"", ""home"": 2, ""away"": 3, ""homeClubId"": ""13"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Spotify Camp Nou,Barcelona,6499,2868
+2475372,2015-01-24T19:00:00+00:00,True,ES1,20,Atlético de Madrid,13,Rayo Vallecano,367,3-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5174
+2528140,2015-01-28T20:00:00+00:00,True,CDR,9,Atlético de Madrid,13,FC Barcelona,131,2-3,none,none,RegularlyTerminated,"{""gameId"": ""2528139"", ""home"": 1, ""away"": 0, ""homeClubId"": ""131"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,6499
+2475394,2015-02-07T15:00:00+00:00,True,ES1,22,Atlético de Madrid,13,Real Madrid,418,4-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,523
+2475404,2015-02-15T20:00:00+00:00,True,ES1,23,Celta de Vigo,940,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,22079,2868
+2475413,2015-02-21T19:00:00+00:00,True,ES1,24,Atlético de Madrid,13,UD Almería,3302,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5178
+2517514,2015-02-25T19:45:00+00:00,True,CL,7,Bayer 04 Leverkusen,15,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2517522"", ""home"": 4, ""away"": 2, ""homeClubId"": ""13"", ""awayClubId"": ""15"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,BayArena,Leverkusen,3865,2868
+2475423,2015-03-01T18:00:00+00:00,True,ES1,25,Sevilla FC,368,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Ramón Sánchez-Pizjuán,Sevilla,5075,2868
+2475442,2015-03-14T15:00:00+00:00,True,ES1,27,RCD Espanyol Barcelona,714,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,33241,2868
+2517522,2015-03-17T19:45:00+00:00,True,CL,8,Atlético de Madrid,13,Bayer 04 Leverkusen,15,4-2,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""2517514"", ""home"": 1, ""away"": 0, ""homeClubId"": ""15"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,3865
+2475470,2015-04-07T18:00:00+00:00,True,ES1,30,Atlético de Madrid,13,Real Sociedad,681,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,450
+2475480,2015-04-11T16:00:00+00:00,True,ES1,31,Málaga CF,1084,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,10254,2868
+2547350,2015-04-14T18:45:00+00:00,True,CL,9,Atlético de Madrid,13,Real Madrid,418,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""2547384"", ""home"": 1, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,523
+2547384,2015-04-22T18:45:00+00:00,True,CL,10,Real Madrid,418,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2547350"", ""home"": 0, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Santiago Bernabéu,Madrid,523,2868
+2475511,2015-04-29T20:00:00+00:00,True,ES1,34,Villarreal CF,1050,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,5095,2868
+2475522,2015-05-02T16:00:00+00:00,True,ES1,35,Atlético de Madrid,13,Athletic Bilbao,621,0-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1559
+2475532,2015-05-10T10:00:00+00:00,True,ES1,36,Levante UD,3368,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,1549,2868
+2475553,2015-05-23T16:30:00+00:00,True,ES1,38,Granada CF,16795,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,True,start,Nuevo Los Cármenes,Granada,14387,2868
+2603978,2015-08-23T18:45:00+00:00,True,IT1,1,Inter Milan,46,Atalanta BC,800,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,3158
+2603986,2015-08-30T18:45:00+00:00,True,IT1,2,AC Carpi,4102,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Alberto Braglia,Modena,2126,524
+2604017,2015-09-23T18:45:00+00:00,True,IT1,5,Inter Milan,46,Hellas Verona,276,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,1294
+2604029,2015-09-27T18:45:00+00:00,True,IT1,6,Inter Milan,46,ACF Fiorentina,430,1-4,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,8369
+2604049,2015-10-18T18:45:00+00:00,True,IT1,8,Inter Milan,46,Juventus FC,506,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,7671
+2604061,2015-10-24T18:45:00+00:00,True,IT1,9,Palermo FC,458,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,2132,524
+2604065,2015-10-27T19:45:00+00:00,True,IT1,10,Bologna FC 1909,1025,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,516,524
+2604079,2015-10-31T19:45:00+00:00,True,IT1,11,Inter Milan,46,AS Roma,12,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,1537
+2604093,2015-11-08T11:30:00+00:00,True,IT1,12,Torino FC,416,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,3109,524
+2604100,2015-11-22T19:45:00+00:00,True,IT1,13,Inter Milan,46,Frosinone Calcio,8970,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,22001
+2604109,2015-11-30T20:00:00+00:00,True,IT1,14,SSC Napoli,6195,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,10073,524
+2604120,2015-12-05T19:45:00+00:00,True,IT1,15,Inter Milan,46,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,3436
+2604133,2015-12-12T19:45:00+00:00,True,IT1,16,Udinese Calcio,410,Inter Milan,46,0-4,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,2127,524
+2604140,2015-12-20T19:45:00+00:00,True,IT1,17,Inter Milan,46,SS Lazio,398,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2135
+2604145,2016-01-06T17:00:00+00:00,True,IT1,18,FC Empoli,749,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,3257,524
+2604160,2016-01-10T11:30:00+00:00,True,IT1,19,Inter Milan,46,US Sassuolo,6574,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,12924
+2604168,2016-01-16T14:00:00+00:00,True,IT1,20,Atalanta BC,800,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,3158,524
+2646685,2016-01-19T19:45:00+00:00,True,CIT,6,SSC Napoli,6195,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,10073,524
+2604176,2016-01-24T14:00:00+00:00,True,IT1,21,Inter Milan,46,AC Carpi,4102,1-1,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,524,2126
+2657264,2016-01-27T19:45:00+00:00,True,CIT,7,Juventus FC,506,Inter Milan,46,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""2657265"", ""home"": 6, ""away"": 5, ""homeClubId"": ""46"", ""awayClubId"": ""506"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Allianz Stadium,Torino,7671,524
+2604188,2016-01-31T19:45:00+00:00,True,IT1,22,AC Milan,5,Inter Milan,46,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,3896,524
+2604197,2016-02-03T19:45:00+00:00,True,IT1,23,Inter Milan,46,Chievo Verona,862,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,3018
+2604219,2016-02-14T19:45:00+00:00,True,IT1,25,ACF Fiorentina,430,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,8369,524
+2604232,2016-02-20T19:45:00+00:00,True,IT1,26,Inter Milan,46,UC Sampdoria,1038,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,11795
+2604239,2016-02-28T19:45:00+00:00,True,IT1,27,Juventus FC,506,Inter Milan,46,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,7671,524
+2604251,2016-03-06T19:45:00+00:00,True,IT1,28,Inter Milan,46,Palermo FC,458,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2132
+2604255,2016-03-12T19:45:00+00:00,True,IT1,29,Inter Milan,46,Bologna FC 1909,1025,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2047
+2604272,2016-03-19T19:45:00+00:00,True,IT1,30,AS Roma,12,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,524
+2604283,2016-04-03T18:45:00+00:00,True,IT1,31,Inter Milan,46,Torino FC,416,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,3109
+2604299,2016-04-16T18:45:00+00:00,True,IT1,33,Inter Milan,46,SSC Napoli,6195,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,10073
+2604310,2016-04-20T18:45:00+00:00,True,IT1,34,Genoa CFC,252,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3436,524
+2604323,2016-04-23T18:45:00+00:00,True,IT1,35,Inter Milan,46,Udinese Calcio,410,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,2028
+2604330,2016-05-01T18:45:00+00:00,True,IT1,36,SS Lazio,398,Inter Milan,46,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,21624,524
+2604335,2016-05-07T16:00:00+00:00,True,IT1,37,Inter Milan,46,FC Empoli,749,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,3257
+2725473,2016-08-21T18:45:00+00:00,True,IT1,1,Chievo Verona,862,Inter Milan,46,2-0,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,3018,8371
+2725484,2016-08-28T16:00:00+00:00,True,IT1,2,Inter Milan,46,Palermo FC,458,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,8371,3793
+2725499,2016-09-11T18:45:00+00:00,True,IT1,3,Delfino Pescara 1936,2921,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Adriatico,Pescara,35938,8371
+2726506,2016-09-18T16:00:00+00:00,True,IT1,4,Inter Milan,46,Juventus FC,506,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,8371,7671
+2726516,2016-09-21T18:45:00+00:00,True,IT1,5,FC Empoli,749,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,Carlo Castellani,Empoli,18589,8371
+2726527,2016-09-25T13:00:00+00:00,True,IT1,6,Inter Milan,46,Bologna FC 1909,1025,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,8371,2047
+2726539,2016-10-02T18:45:00+00:00,True,IT1,7,AS Roma,12,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,517,8371
+2726546,2016-10-16T13:00:00+00:00,True,IT1,8,Inter Milan,46,Cagliari Calcio,1390,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,8371,16377
+2758703,2016-10-20T17:00:00+00:00,True,EL,3,Inter Milan,46,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,8371,1240
+2726553,2016-10-23T13:00:00+00:00,True,IT1,9,Atalanta BC,800,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,3436,8371
+2726566,2016-10-26T18:45:00+00:00,True,IT1,10,Inter Milan,46,Torino FC,416,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,8371,3896
+2726581,2016-10-30T19:45:00+00:00,True,IT1,11,UC Sampdoria,1038,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3257,8371
+2758745,2016-11-03T20:05:00+00:00,True,EL,4,Southampton FC,180,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,1240,19628
+2726586,2016-11-06T17:00:00+00:00,True,IT1,12,Inter Milan,46,FC Crotone,4083,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,19628,14892
+2726600,2016-11-20T19:45:00+00:00,True,IT1,13,AC Milan,5,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,11795,2135
+2765901,2016-11-24T18:00:00+00:00,True,EL,5,Hapoel Beer Sheva,2976,Inter Milan,46,3-2,none,none,RegularlyTerminated,,,True,start,Toto Jacob Turner Stadium,Beer Sheva,26280,2135
+2726608,2016-11-28T20:00:00+00:00,True,IT1,14,Inter Milan,46,ACF Fiorentina,430,4-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,8369
+2726618,2016-12-02T19:45:00+00:00,True,IT1,15,SSC Napoli,6195,Inter Milan,46,3-0,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,10073,2135
+2726628,2016-12-11T19:45:00+00:00,True,IT1,16,Inter Milan,46,Genoa CFC,252,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,16508
+2726641,2016-12-18T11:30:00+00:00,True,IT1,17,US Sassuolo,6574,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Mapei Stadium - Città del Tricolore,Reggio Emilia,12924,2135
+2726648,2016-12-21T19:45:00+00:00,True,IT1,18,Inter Milan,46,SS Lazio,398,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,21624
+2726662,2017-01-08T11:30:00+00:00,True,IT1,19,Udinese Calcio,410,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,528,2135
+2726665,2017-01-14T19:45:00+00:00,True,IT1,20,Inter Milan,46,Chievo Verona,862,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,3018
+2726676,2017-01-22T14:00:00+00:00,True,IT1,21,Palermo FC,458,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,14577,2135
+2726691,2017-01-28T19:45:00+00:00,True,IT1,22,Inter Milan,46,Delfino Pescara 1936,2921,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,35938
+2816390,2017-01-31T19:45:00+00:00,True,CIT,6,Inter Milan,46,SS Lazio,398,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,21624
+2726696,2017-02-05T19:45:00+00:00,True,IT1,23,Juventus FC,506,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,7671,2135
+2726706,2017-02-12T14:00:00+00:00,True,IT1,24,Inter Milan,46,FC Empoli,749,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,18589
+2726717,2017-02-19T11:30:00+00:00,True,IT1,25,Bologna FC 1909,1025,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,2047,2135
+2726736,2017-03-05T14:00:00+00:00,True,IT1,27,Cagliari Calcio,1390,Inter Milan,46,1-5,none,none,RegularlyTerminated,,,True,start,Sant'Elia,Cagliari,16377,2135
+2726743,2017-03-12T14:00:00+00:00,True,IT1,28,Inter Milan,46,Atalanta BC,800,7-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,3436
+2726756,2017-03-18T17:00:00+00:00,True,IT1,29,Torino FC,416,Inter Milan,46,2-2,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,3896,2135
+2726771,2017-04-03T18:45:00+00:00,True,IT1,30,Inter Milan,46,UC Sampdoria,1038,1-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,3257
+2726776,2017-04-09T13:00:00+00:00,True,IT1,31,FC Crotone,4083,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,Ezio Scida,Crotone,14892,2135
+2726790,2017-04-15T10:30:00+00:00,True,IT1,32,Inter Milan,46,AC Milan,5,2-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,2135,11795
+2726798,2017-04-22T18:45:00+00:00,True,IT1,33,ACF Fiorentina,430,Inter Milan,46,5-4,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,8369,2135
+2897162,2017-08-20T18:45:00+00:00,True,IT1,1,Inter Milan,46,ACF Fiorentina,430,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,2135
+2897175,2017-08-26T18:45:00+00:00,True,IT1,2,AS Roma,12,Inter Milan,46,1-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,12924,517
+2897183,2017-09-10T10:30:00+00:00,True,IT1,3,Inter Milan,46,SPAL,2722,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,14546
+2897189,2017-09-16T13:00:00+00:00,True,IT1,4,FC Crotone,4083,Inter Milan,46,0-2,none,none,RegularlyTerminated,,,True,start,Ezio Scida,Crotone,14892,517
+2897200,2017-09-19T18:45:00+00:00,True,IT1,5,Bologna FC 1909,1025,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,2047,517
+2897212,2017-09-24T13:00:00+00:00,True,IT1,6,Inter Milan,46,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,16508
+2897219,2017-10-01T13:00:00+00:00,True,IT1,7,Benevento Calcio,4171,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Ciro Vigorito,Benevento,12015,517
+2897233,2017-10-15T18:45:00+00:00,True,IT1,8,Inter Milan,46,AC Milan,5,3-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,11795
+2897243,2017-10-21T18:45:00+00:00,True,IT1,9,SSC Napoli,6195,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,10073,517
+2897254,2017-10-24T18:45:00+00:00,True,IT1,10,Inter Milan,46,UC Sampdoria,1038,3-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,3257
+2897260,2017-10-30T19:45:00+00:00,True,IT1,11,Hellas Verona,276,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,19635,517
+2897274,2017-11-05T11:30:00+00:00,True,IT1,12,Inter Milan,46,Torino FC,416,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,3896
+2897281,2017-11-19T19:45:00+00:00,True,IT1,13,Inter Milan,46,Atalanta BC,800,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,3436
+2897557,2017-11-25T19:45:00+00:00,True,IT1,14,Cagliari Calcio,1390,Inter Milan,46,1-3,none,none,RegularlyTerminated,,,True,start,Unipol Domus,Cagliari,24863,517
+2897449,2017-12-09T19:45:00+00:00,True,IT1,16,Juventus FC,506,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,7671,517
+2897462,2017-12-16T14:00:00+00:00,True,IT1,17,Inter Milan,46,Udinese Calcio,410,1-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,35938
+2897473,2017-12-23T14:00:00+00:00,True,IT1,18,US Sassuolo,6574,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Mapei Stadium - Città del Tricolore,Reggio Emilia,2132,517
+2897305,2018-01-21T19:45:00+00:00,True,IT1,21,Inter Milan,46,AS Roma,12,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,12924
+2897313,2018-01-28T11:30:00+00:00,True,IT1,22,SPAL,2722,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Paolo Mazza,Ferrara,14546,517
+2897319,2018-02-03T19:45:00+00:00,True,IT1,23,Inter Milan,46,FC Crotone,4083,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,1799
+2897330,2018-02-11T14:00:00+00:00,True,IT1,24,Inter Milan,46,Bologna FC 1909,1025,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,2047
+2897373,2018-03-11T19:45:00+00:00,True,IT1,28,Inter Milan,46,SSC Napoli,6195,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,10073
+2897384,2018-03-18T11:30:00+00:00,True,IT1,29,UC Sampdoria,1038,Inter Milan,46,0-5,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3257,517
+2897390,2018-03-31T13:00:00+00:00,True,IT1,30,Inter Milan,46,Hellas Verona,276,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,19635
+2897363,2018-04-04T16:30:00+00:00,True,IT1,27,AC Milan,5,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,27803,517
+2897404,2018-04-08T10:30:00+00:00,True,IT1,31,Torino FC,416,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,1933,517
+2897411,2018-04-14T18:45:00+00:00,True,IT1,32,Atalanta BC,800,Inter Milan,46,0-0,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,3436,517
+2897488,2018-04-17T18:45:00+00:00,True,IT1,33,Inter Milan,46,Cagliari Calcio,1390,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,24863
+2897501,2018-04-22T13:00:00+00:00,True,IT1,34,Chievo Verona,862,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,3018,517
+2897509,2018-04-28T18:45:00+00:00,True,IT1,35,Inter Milan,46,Juventus FC,506,2-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,7671
+2897542,2018-05-20T18:45:00+00:00,True,IT1,38,SS Lazio,398,Inter Milan,46,2-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,21624,517
+3080910,2018-08-19T18:30:00+00:00,True,IT1,1,US Sassuolo,6574,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Mapei Stadium - Città del Tricolore,Reggio Emilia,32157,517
+3097958,2018-09-18T16:55:00+00:00,True,CL,1,Inter Milan,46,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,9044
+3080960,2018-09-22T18:30:00+00:00,True,IT1,5,UC Sampdoria,1038,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3257,517
+3080990,2018-09-29T18:30:00+00:00,True,IT1,7,Inter Milan,46,Cagliari Calcio,1390,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,3018
+3081039,2018-10-07T18:30:00+00:00,True,IT1,8,SPAL,2722,Inter Milan,46,1-2,none,none,RegularlyTerminated,,,True,start,Paolo Mazza,Ferrara,14546,517
+3097998,2018-10-24T19:00:00+00:00,True,CL,3,FC Barcelona,131,Inter Milan,46,2-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,1559,517
+3081056,2018-10-29T19:30:00+00:00,True,IT1,10,SS Lazio,398,Inter Milan,46,0-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,21624,517
+3081141,2018-11-11T11:30:00+00:00,True,IT1,12,Atalanta BC,800,Inter Milan,46,4-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,3436,517
+3098030,2018-11-28T20:00:00+00:00,True,CL,5,Tottenham Hotspur,148,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,bench,Wembley Stadium,London,9044,517
+3081175,2018-12-07T19:30:00+00:00,True,IT1,15,Juventus FC,506,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,7671,517
+3081236,2019-01-27T17:00:00+00:00,True,IT1,21,Torino FC,416,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,1933,517
+3147777,2019-01-31T20:00:00+00:00,True,CIT,6,Inter Milan,46,SS Lazio,398,4-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,21624
+3135837,2019-02-14T17:55:00+00:00,True,EL,7,Rapid Vienna,170,Inter Milan,46,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""3135863"", ""home"": 4, ""away"": 0, ""homeClubId"": ""46"", ""awayClubId"": ""170"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Allianz-Stadion,Wien,8364,517
+3135863,2019-02-21T20:00:00+00:00,True,EL,8,Inter Milan,46,Rapid Vienna,170,4-0,none,none,RegularlyTerminated,"{""gameId"": ""3135837"", ""home"": 0, ""away"": 1, ""homeClubId"": ""170"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Giuseppe Meazza,Milano,517,8364
+3081299,2019-03-10T14:00:00+00:00,True,IT1,27,Inter Milan,46,SPAL,2722,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,14546
+3081316,2019-03-31T18:30:00+00:00,True,IT1,29,Inter Milan,46,SS Lazio,398,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,21624
+3081325,2019-04-03T19:00:00+00:00,True,IT1,30,Genoa CFC,252,Inter Milan,46,0-4,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,521,517
+3081332,2019-04-07T16:00:00+00:00,True,IT1,31,Inter Milan,46,Atalanta BC,800,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,3436
+3081382,2019-05-13T19:00:00+00:00,True,IT1,36,Inter Milan,46,Chievo Verona,862,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,517,4593
+3081397,2019-05-19T18:30:00+00:00,True,IT1,37,SSC Napoli,6195,Inter Milan,46,4-1,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,523,517
+3156508,2019-08-02T12:00:00+00:00,True,CSL,21,Guangzhou City (1995-2023),18916,Jiangsu FC (1994 - 2021),22219,2-2,none,none,RegularlyTerminated,,,True,bench,Yuexiushan Stadium,"Guangzhou, Guangdong",5528,1623
+3156525,2019-08-09T11:35:00+00:00,True,CSL,23,Dalian Professional (2009-2024),33304,Jiangsu FC (1994 - 2021),22219,2-2,none,none,RegularlyTerminated,,,True,start,Dalian Sports Centre Stadium,"Dalian, Liaoning",1522,1623
+3156516,2019-08-12T22:00:00+00:00,True,CSL,22,Jiangsu FC (1994 - 2021),22219,Henan FC,9982,3-0,none,none,RegularlyTerminated,,,True,start,Nanjing Olympic Sports Center Stadium,"Nanjing, Jiangsu",1623,10434
+3156532,2019-09-13T11:35:00+00:00,True,CSL,24,Jiangsu FC (1994 - 2021),22219,Guangzhou FC (1954 - 2024),10948,3-1,none,none,RegularlyTerminated,,,True,start,Nanjing Olympic Sports Center Stadium,"Nanjing, Jiangsu",1623,22575
+3156553,2019-10-20T11:35:00+00:00,True,CSL,26,Jiangsu FC (1994 - 2021),22219,Hebei FC (2010-2023),36630,4-1,none,none,RegularlyTerminated,,,True,start,Nanjing Olympic Sports Center Stadium,"Nanjing, Jiangsu",1623,24285
+3156562,2019-10-27T11:35:00+00:00,True,CSL,27,Jiangsu FC (1994 - 2021),22219,Shandong Taishan,3182,1-1,none,none,RegularlyTerminated,,,True,start,Nanjing Olympic Sports Center Stadium,"Nanjing, Jiangsu",1623,32642
+3156567,2019-11-23T07:30:00+00:00,True,CSL,28,Beijing Chengfeng (1995 - 2020),17250,Jiangsu FC (1994 - 2021),22219,2-3,none,none,RegularlyTerminated,,,True,start,Beijing Fengtai Sports Center,Peking,28728,1623
+3156578,2019-11-27T11:35:00+00:00,True,CSL,29,Shanghai Shenhua,3183,Jiangsu FC (1994 - 2021),22219,1-3,none,none,RegularlyTerminated,,,True,start,Hongkou Football Stadium,Shanghai,8239,1623
+3156584,2019-12-01T07:00:00+00:00,True,CSL,30,Jiangsu FC (1994 - 2021),22219,Tianjin Tianhai (-2019),33714,2-0,none,none,RegularlyTerminated,,,True,start,Nanjing Olympic Sports Center Stadium,"Nanjing, Jiangsu",1623,24281
+3396451,2020-07-26T12:00:00+00:00,True,CSL,1,Henan FC,9982,Jiangsu FC (1994 - 2021),22219,3-4,none,none,RegularlyTerminated,,,True,start,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",31881,1623
+3396458,2020-07-31T10:00:00+00:00,True,CSL,2,Jiangsu FC (1994 - 2021),22219,Shandong Taishan,3182,0-0,none,none,RegularlyTerminated,,,True,start,Dalian Sports Centre Stadium,"Dalian, Liaoning",1623,32642
+3396465,2020-08-04T12:00:00+00:00,True,CSL,3,Jiangsu FC (1994 - 2021),22219,Dalian Professional (2009-2024),33304,2-1,none,none,RegularlyTerminated,,,True,start,Jinzhou Stadium,Dalian,1623,1522
+3396473,2020-08-09T12:00:00+00:00,True,CSL,4,Guangzhou City (1995-2023),18916,Jiangsu FC (1994 - 2021),22219,0-2,none,none,RegularlyTerminated,,,True,start,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",20014,1623
+3396494,2020-08-14T12:00:00+00:00,True,CSL,5,Jiangsu FC (1994 - 2021),22219,Shanghai Shenhua,3183,0-1,none,none,RegularlyTerminated,,,True,start,Jinzhou Stadium,Dalian,1623,8239
+3396503,2020-08-20T10:00:00+00:00,True,CSL,6,Guangzhou FC (1954 - 2024),10948,Jiangsu FC (1994 - 2021),22219,2-1,none,none,RegularlyTerminated,,,True,start,Dalian Sports Centre Stadium,"Dalian, Liaoning",22575,1623
+3396510,2020-08-24T12:00:00+00:00,True,CSL,7,Jiangsu FC (1994 - 2021),22219,Shenzhen FC (1994-2024),1320,1-1,none,none,RegularlyTerminated,,,True,start,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",1623,32897
+3396519,2020-08-30T10:00:00+00:00,True,CSL,8,Jiangsu FC (1994 - 2021),22219,Henan FC,9982,5-2,none,none,RegularlyTerminated,,,True,start,Dalian Sports Centre Stadium,"Dalian, Liaoning",1623,31881
+3396747,2020-09-03T12:00:00+00:00,True,CSL,9,Shandong Taishan,3182,Jiangsu FC (1994 - 2021),22219,0-1,none,none,RegularlyTerminated,,,True,start,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",32642,1623
+3396755,2020-09-08T12:00:00+00:00,True,CSL,10,Dalian Professional (2009-2024),33304,Jiangsu FC (1994 - 2021),22219,1-1,none,none,RegularlyTerminated,,,True,start,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",1522,1623
+3396762,2020-09-13T10:00:00+00:00,True,CSL,11,Jiangsu FC (1994 - 2021),22219,Guangzhou City (1995-2023),18916,3-3,none,none,RegularlyTerminated,,,True,start,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",1623,20014
+3396772,2020-09-21T11:35:00+00:00,True,CSL,12,Shanghai Shenhua,3183,Jiangsu FC (1994 - 2021),22219,0-0,none,none,RegularlyTerminated,,,True,start,Dalian Football Youth Training Center Field 25,"Dalian, Liaoning",8239,1623
+3396781,2020-09-24T10:00:00+00:00,True,CSL,13,Jiangsu FC (1994 - 2021),22219,Guangzhou FC (1954 - 2024),10948,2-1,none,none,RegularlyTerminated,,,True,start,Jinzhou Stadium,Dalian,1623,22575
+3460205,2020-10-19T11:35:00+00:00,True,CSLC,7,Chongqing Liangjiang Athletic,1326,Jiangsu FC (1994 - 2021),22219,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""3460209"", ""home"": 1, ""away"": 0, ""homeClubId"": ""22219"", ""awayClubId"": ""1326"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Suzhou Sports Centre Stadium,"Suzhou, Jiangsu",10588,1623
+3460209,2020-10-24T11:35:00+00:00,True,CSLC,8,Jiangsu FC (1994 - 2021),22219,Chongqing Liangjiang Athletic,1326,1-0,none,none,RegularlyTerminated,"{""gameId"": ""3460205"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1326"", ""awayClubId"": ""22219"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Suzhou Olympic Sports Center Stadium,"Suzhou, Jiangsu",1623,10588
+3475188,2020-10-29T11:35:00+00:00,True,CSLC,9,Jiangsu FC (1994 - 2021),22219,Shanghai Port,27190,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""3476997"", ""home"": 1, ""away"": 2, ""homeClubId"": ""27190"", ""awayClubId"": ""22219"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Suzhou Olympic Sports Center Stadium,"Suzhou, Jiangsu",1623,7571
+3476997,2020-11-02T07:30:00+00:00,True,CSLC,10,Shanghai Port,27190,Jiangsu FC (1994 - 2021),22219,1-2,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""3475188"", ""home"": 1, ""away"": 1, ""homeClubId"": ""22219"", ""awayClubId"": ""27190"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Yuanshen Sports Centre Stadium,Shanghai,7571,1623
+3484225,2020-11-08T11:35:00+00:00,True,CSLC,11,Jiangsu FC (1994 - 2021),22219,Guangzhou FC (1954 - 2024),10948,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""3484229"", ""home"": 1, ""away"": 2, ""homeClubId"": ""10948"", ""awayClubId"": ""22219"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Nanjing Olympic Sports Center Stadium,"Nanjing, Jiangsu",1623,22575
+3484229,2020-11-12T11:35:00+00:00,True,CSLC,12,Guangzhou FC (1954 - 2024),10948,Jiangsu FC (1994 - 2021),22219,1-2,none,none,RegularlyTerminated,"{""gameId"": ""3484225"", ""home"": 0, ""away"": 0, ""homeClubId"": ""22219"", ""awayClubId"": ""10948"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Suzhou Olympic Sports Center Stadium,"Suzhou, Jiangsu",22575,1623
+3550761,2021-04-15T00:30:00+00:00,True,BCP1,9,São Paulo Futebol Clube,585,Guarani Futebol Clube (SP),1755,3-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,76096
+3553449,2021-04-21T00:30:00+00:00,True,CLI,7,Club Sporting Cristal,1450,São Paulo Futebol Clube,585,0-3,none,none,RegularlyTerminated,,,True,bench,Estadio Nacional José Díaz (Lima),Lima,9522,35676
+3539033,2021-04-23T23:00:00+00:00,True,BCP1,6,São Paulo Futebol Clube,585,EC Santo André,7478,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,61361
+3553487,2021-04-30T00:00:00+00:00,True,CLI,8,São Paulo Futebol Clube,585,CA Rentistas,10632,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,91432
+3550779,2021-05-03T01:15:00+00:00,True,BCP1,10,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Neo Química Arena ,São Paulo,5667,35676
+3558608,2021-05-05T22:00:00+00:00,True,CLI,9,Racing Club,1444,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Presidente Perón,Avellaneda,10838,35676
+3565317,2021-05-15T00:30:00+00:00,True,BCPF,1,São Paulo Futebol Clube,585,Ferroviária,15882,4-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,53809
+3570367,2021-05-16T23:30:00+00:00,True,BCPF,2,São Paulo Futebol Clube,585,Mirassol Futebol Clube (SP),3876,4-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,34959
+3570380,2021-05-21T01:00:00+00:00,True,BCPF,3,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""3570381"", ""home"": 2, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""1023"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Nubank Parque,São Paulo,23009,35676
+3570381,2021-05-23T19:00:00+00:00,True,BCPF,4,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,2-0,none,none,RegularlyTerminated,"{""gameId"": ""3570380"", ""home"": 0, ""away"": 0, ""homeClubId"": ""1023"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,35676,23009
+3546466,2021-05-30T00:00:00+00:00,True,BRA1,1,São Paulo Futebol Clube,585,Fluminense Football Club,2462,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,32869
+3546476,2021-06-05T22:00:00+00:00,True,BRA1,2,Atlético Clube Goianiense,15172,São Paulo Futebol Clube,585,2-0,none,none,RegularlyTerminated,,,True,start,Estádio Antonio Accioly,Goiânia (GO),68987,35676
+3580244,2021-06-08T22:00:00+00:00,True,BRC,4,São Paulo Futebol Clube,585,4 de Julho EC,36257,9-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,88190
+3571595,2021-06-13T19:00:00+00:00,True,BRA1,3,Clube Atlético Mineiro,330,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,4732,35676
+3580721,2021-07-01T00:30:00+00:00,True,BRA1,8,Sport Club Corinthians Paulista,199,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Neo Química Arena ,São Paulo,24104,35676
+3583801,2021-07-04T21:15:00+00:00,True,BRA1,9,São Paulo Futebol Clube,585,Red Bull Bragantino,8793,1-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,58565
+3577231,2021-07-21T00:30:00+00:00,True,CLI,14,Racing Club,1444,São Paulo Futebol Clube,585,1-3,none,none,RegularlyTerminated,"{""gameId"": ""3577223"", ""home"": 1, ""away"": 1, ""homeClubId"": ""585"", ""awayClubId"": ""1444"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Presidente Perón,Avellaneda,10838,35676
+3583839,2021-07-25T19:00:00+00:00,True,BRA1,13,CR Flamengo,614,São Paulo Futebol Clube,585,5-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho ,Rio de Janeiro,4728,35676
+3587390,2021-07-29T00:30:00+00:00,True,BRC,5,São Paulo Futebol Clube,585,Clube de Regatas Vasco da Gama,978,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""3587398"", ""home"": 1, ""away"": 2, ""homeClubId"": ""978"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,35676,37824
+3583871,2021-07-31T22:00:00+00:00,True,BRA1,14,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,23009
+3587398,2021-08-05T00:30:00+00:00,True,BRC,6,Clube de Regatas Vasco da Gama,978,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,"{""gameId"": ""3587390"", ""home"": 2, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""978"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio São Januário,Rio de Janeiro,37824,35676
+3583866,2021-08-07T21:00:00+00:00,True,BRA1,15,Club Athletico Paranaense,679,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,52873,35676
+3624216,2021-08-11T00:30:00+00:00,True,CLI,15,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""3624217"", ""home"": 3, ""away"": 0, ""homeClubId"": ""1023"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,35676,23009
+3583851,2021-08-15T00:00:00+00:00,True,BRA1,16,São Paulo Futebol Clube,585,Grêmio Foot-Ball Porto Alegrense,210,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,1068
+3624217,2021-08-18T00:30:00+00:00,True,CLI,16,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,3-0,none,none,RegularlyTerminated,"{""gameId"": ""3624216"", ""home"": 1, ""away"": 1, ""homeClubId"": ""585"", ""awayClubId"": ""1023"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Nubank Parque,São Paulo,23009,35676
+3583885,2021-08-22T23:30:00+00:00,True,BRA1,17,Sport Club do Recife,8718,São Paulo Futebol Clube,585,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Adelmar da Costa Carvalho,Recife,57012,35676
+3650423,2021-08-26T00:30:00+00:00,True,BRC,7,São Paulo Futebol Clube,585,Fortaleza Esporte Clube,10870,2-2,none,none,RegularlyTerminated,,"{""gameId"": ""3650429"", ""home"": 3, ""away"": 1, ""homeClubId"": ""10870"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,35676,45679
+3583897,2021-08-29T19:00:00+00:00,True,BRA1,18,Esporte Clube Juventude,10492,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Alfredo Jaconi ,Caxias do Sul (RS),25809,35676
+3583929,2021-09-12T23:30:00+00:00,True,BRA1,20,Fluminense Football Club,2462,São Paulo Futebol Clube,585,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Jornalista Mário Filho,Rio de Janeiro,38610,35676
+3650429,2021-09-16T00:30:00+00:00,True,BRC,8,Fortaleza Esporte Clube,10870,São Paulo Futebol Clube,585,3-1,none,none,RegularlyTerminated,"{""gameId"": ""3650423"", ""home"": 2, ""away"": 2, ""homeClubId"": ""585"", ""awayClubId"": ""10870"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,,,45679,35676
+3583901,2021-09-22T23:30:00+00:00,True,BRA1,19,São Paulo Futebol Clube,585,América Futebol Clube (MG),2863,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,5667
+3583911,2021-09-26T00:00:00+00:00,True,BRA1,22,São Paulo Futebol Clube,585,Clube Atlético Mineiro,330,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,4732
+3583947,2021-10-03T19:00:00+00:00,True,BRA1,23,Associação Chapecoense de Futebol,17776,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Arena Condá,Chapecó,4735,35676
+3583951,2021-10-07T21:30:00+00:00,True,BRA1,24,São Paulo Futebol Clube,585,Santos FC,221,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,35676,47350
+3583968,2021-10-11T23:00:00+00:00,True,BRA1,25,Cuiabá Esporte Clube (MT),28022,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Arena Pantanal,"Cuiabá, Mato Grosso",3622,35676
+3583991,2021-10-14T22:00:00+00:00,True,BRA1,26,São Paulo Futebol Clube,585,Ceará Sporting Club,2029,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,58610
+3583976,2021-10-24T21:15:00+00:00,True,BRA1,28,Red Bull Bragantino,8793,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Nabi Abi Chedid,"Bragança Paulista, São Paulo",58565,50290
+3584001,2021-10-31T21:15:00+00:00,True,BRA1,29,São Paulo Futebol Clube,585,Sport Club Internacional,6600,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,11780
+3584015,2021-11-07T21:15:00+00:00,True,BRA1,30,Esporte Clube Bahia,10010,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Arena Fonte Nova,Salvador,19584,50290
+3584024,2021-11-11T00:30:00+00:00,True,BRA1,31,Fortaleza Esporte Clube,10870,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Governador Plácido Castelo,"Fortaleza, Ceará",45679,50290
+3584051,2021-11-14T19:00:00+00:00,True,BRA1,32,São Paulo Futebol Clube,585,CR Flamengo,614,0-4,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,4728
+3584040,2021-11-17T23:30:00+00:00,True,BRA1,33,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,0-2,none,none,RegularlyTerminated,,,True,start,Nubank Parque,São Paulo,23009,50290
+3584031,2021-11-25T00:30:00+00:00,True,BRA1,34,São Paulo Futebol Clube,585,Club Athletico Paranaense,679,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,35052
+3584071,2021-11-28T00:30:00+00:00,True,BRA1,36,São Paulo Futebol Clube,585,Sport Club do Recife,8718,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,48531
+3584063,2021-12-02T23:00:00+00:00,True,BRA1,35,Grêmio Foot-Ball Porto Alegrense,210,São Paulo Futebol Clube,585,3-0,none,none,RegularlyTerminated,,,True,start,Arena do Grêmio,Porto Alegre,5667,50290
+3584081,2021-12-06T22:00:00+00:00,True,BRA1,37,São Paulo Futebol Clube,585,Esporte Clube Juventude,10492,3-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,22198
+3737883,2022-01-30T19:00:00+00:00,True,BCP1,2,São Paulo Futebol Clube,585,Ituano Futebol Clube (SP),4773,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,22037
+3740998,2022-02-04T00:30:00+00:00,True,BCP1,3,Red Bull Bragantino,8793,São Paulo Futebol Clube,585,4-3,none,none,RegularlyTerminated,,,True,start,Estádio Nabi Abi Chedid,"Bragança Paulista, São Paulo",58565,50290
+3743576,2022-02-20T21:30:00+00:00,True,BCP1,8,Santos FC,221,São Paulo Futebol Clube,585,0-3,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,39634,50290
+3743587,2022-02-28T18:00:00+00:00,True,BCP1,9,EC Água Santa (SP),45176,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio José Batista Pereira Fernandes,Diadema,6528,50290
+3743600,2022-03-13T19:00:00+00:00,True,BCP1,11,Mirassol Futebol Clube (SP),3876,São Paulo Futebol Clube,585,0-3,none,none,RegularlyTerminated,,,True,start,Estádio Municipal José María de Campos Maia,"Mirassol, São Paulo",30847,50290
+3743611,2022-03-19T19:00:00+00:00,True,BCP1,12,São Paulo Futebol Clube,585,Botafogo FC,9030,2-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,96240
+3788958,2022-03-27T19:00:00+00:00,True,BCPF,2,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,2-1,none,none,RegularlyTerminated,,,True,bench,MorumBIS,São Paulo,50290,7571
+3790527,2022-04-08T00:30:00+00:00,True,CS,3,Ayacucho FC,21178,São Paulo Futebol Clube,585,2-3,none,none,RegularlyTerminated,,,True,start,Estadio Nacional José Díaz (Lima),Lima,17931,50290
+3796122,2022-04-14T22:15:00+00:00,True,CS,4,São Paulo Futebol Clube,585,CD Everton,7020,2-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,67239
+3801264,2022-04-20T21:30:00+00:00,True,BRC,3,Esporte Clube Juventude,10492,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,,,True,start,Estádio Alfredo Jaconi ,Caxias do Sul (RS),34959,50290
+3810891,2022-05-05T22:15:00+00:00,True,CS,6,CD Everton,7020,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Sausalito,Viña del Mar,67239,50290
+3815130,2022-05-20T00:30:00+00:00,True,CS,7,São Paulo Futebol Clube,585,Club Jorge Wilstermann ,4862,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,96612
+3822597,2022-05-25T22:15:00+00:00,True,CS,8,São Paulo Futebol Clube,585,Ayacucho FC,21178,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,17931
+3767860,2022-06-04T22:00:00+00:00,True,BRA1,9,Avaí FC,2035,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Aderbal Ramos da Silva,Florianópolis,68987,50290
+3767891,2022-06-09T23:00:00+00:00,True,BRA1,10,Coritiba Foot Ball Club,776,São Paulo Futebol Clube,585,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Major Antônio Couto Pereira,Curitiba,30359,50290
+3767874,2022-06-12T19:00:00+00:00,True,BRA1,11,São Paulo Futebol Clube,585,América Futebol Clube (MG),2863,1-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,5667
+3767894,2022-06-20T22:00:00+00:00,True,BRA1,13,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,1-2,none,none,RegularlyTerminated,,,True,bench,MorumBIS,São Paulo,50290,23031
+3843746,2022-06-23T23:00:00+00:00,True,BRC,5,São Paulo Futebol Clube,585,Sociedade Esportiva Palmeiras,1023,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3862143"", ""home"": 5, ""away"": 5, ""homeClubId"": ""1023"", ""awayClubId"": ""585"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,bench,MorumBIS,São Paulo,50290,23031
+3767904,2022-06-25T22:00:00+00:00,True,BRA1,14,São Paulo Futebol Clube,585,Esporte Clube Juventude,10492,0-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,57012
+3825346,2022-07-01T00:30:00+00:00,True,CS,9,CD Universidad Católica,3277,São Paulo Futebol Clube,585,2-4,none,none,RegularlyTerminated,,"{""gameId"": ""3825349"", ""home"": 4, ""away"": 1, ""homeClubId"": ""585"", ""awayClubId"": ""3277"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Claro Arena - San Carlos de Apoquindo,Las Condes,41113,50290
+3767919,2022-07-03T19:00:00+00:00,True,BRA1,15,Atlético Clube Goianiense,15172,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Antonio Accioly,Goiânia (GO),3622,50290
+3825349,2022-07-08T00:30:00+00:00,True,CS,10,São Paulo Futebol Clube,585,CD Universidad Católica,3277,4-1,none,none,RegularlyTerminated,"{""gameId"": ""3825346"", ""home"": 2, ""away"": 4, ""homeClubId"": ""3277"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,MorumBIS,São Paulo,50290,41113
+3768142,2022-07-10T21:00:00+00:00,True,BRA1,16,Clube Atlético Mineiro,330,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,4882,50290
+3862143,2022-07-14T23:00:00+00:00,True,BRC,6,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,5-5,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""3843746"", ""home"": 1, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""1023"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Nubank Parque,São Paulo,23009,50290
+3889209,2022-07-28T23:00:00+00:00,True,BRC,7,São Paulo Futebol Clube,585,América Futebol Clube (MG),2863,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3889212"", ""home"": 2, ""away"": 2, ""homeClubId"": ""2863"", ""awayClubId"": ""585"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,MorumBIS,São Paulo,50290,5667
+3768111,2022-07-31T19:00:00+00:00,True,BRA1,20,Club Athletico Paranaense,679,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Mário Celso Petraglia,Curitiba,1068,50290
+3865694,2022-08-03T22:15:00+00:00,True,CS,11,São Paulo Futebol Clube,585,Ceará Sporting Club,2029,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3865695"", ""home"": 5, ""away"": 5, ""homeClubId"": ""2029"", ""awayClubId"": ""585"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,MorumBIS,São Paulo,50290,25809
+3768094,2022-08-06T23:30:00+00:00,True,BRA1,21,São Paulo Futebol Clube,585,CR Flamengo,614,0-2,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,4724
+3865695,2022-08-10T22:15:00+00:00,True,CS,12,Ceará Sporting Club,2029,São Paulo Futebol Clube,585,5-5,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""3865694"", ""home"": 1, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""2029"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Governador Plácido Castelo,"Fortaleza, Ceará",25809,50290
+3768084,2022-08-14T19:00:00+00:00,True,BRA1,22,São Paulo Futebol Clube,585,Red Bull Bragantino,8793,3-0,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,58565
+3889212,2022-08-19T00:00:00+00:00,True,BRC,8,América Futebol Clube (MG),2863,São Paulo Futebol Clube,585,2-2,none,none,RegularlyTerminated,"{""gameId"": ""3889209"", ""home"": 1, ""away"": 0, ""homeClubId"": ""585"", ""awayClubId"": ""2863"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Raimundo Sampaio,"Horto, Belo Horizonte, Minas Gerais, Brasil",5667,50290
+3768076,2022-08-21T21:00:00+00:00,True,BRA1,23,Santos FC,221,São Paulo Futebol Clube,585,1-0,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,37824,50290
+3768044,2022-09-11T19:00:00+00:00,True,BRA1,26,São Paulo Futebol Clube,585,Sport Club Corinthians Paulista,199,1-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,7571
+3768022,2022-10-06T23:00:00+00:00,True,BRA1,30,América Futebol Clube (MG),2863,São Paulo Futebol Clube,585,1-2,none,none,RegularlyTerminated,,,True,start,Estádio Raimundo Sampaio,"Horto, Belo Horizonte, Minas Gerais, Brasil",5667,50290
+3767994,2022-10-09T19:00:00+00:00,True,BRA1,31,São Paulo Futebol Clube,585,Botafogo de Futebol e Regatas,537,0-1,none,none,RegularlyTerminated,,,True,start,MorumBIS,São Paulo,50290,2063
+3767985,2022-10-16T19:00:00+00:00,True,BRA1,32,Sociedade Esportiva Palmeiras,1023,São Paulo Futebol Clube,585,0-0,none,none,RegularlyTerminated,,,True,start,Nubank Parque,São Paulo,23009,50290

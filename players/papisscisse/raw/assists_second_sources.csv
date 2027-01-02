@@ -1,0 +1,33 @@
+date,team,comp,opp,minute,score_before_club_opp,scorer,type,scene,n_confirming_sources,confirming,urls,flags
+2008-08-01,FC Metz,FR2,EA Guingamp,26,0-0,Romain Rocchi,assist,,1,GSA,,한 곳뿐(장면 묘사 못 찾음)
+2008-11-11,FC Metz,FRL,Olympique Lyon,28,1-0,Sébastien Renouard,assist_candidate,,1,TM/데이터셋,,TM 도움 / GSA 도움 표시 없음
+2009-01-30,FC Metz,FR2,Amiens SC,35,1-0,Thibault Bourgeois,assist,,1,GSA,,한 곳뿐(장면 묘사 못 찾음)
+2009-05-29,FC Metz,FR2,EA Guingamp,86,1-0,Victor Mendy,assist,,1,GSA,,한 곳뿐(장면 묘사 못 찾음)
+2009-09-11,FC Metz,FR2,Tours FC,90,0-1,Victor Mendy,assist,,2,GSA; TM/데이터셋,,장면 묘사 없음
+2009-10-02,FC Metz,FR2,Stade Lavallois,51,0-2,Thibault Bourgeois,assist,,1,GSA,,한 곳뿐(장면 묘사 못 찾음)
+2010-03-20,SC Freiburg,L1,1.FSV Mainz 05,10,0-0,Johannes Flum,assist,,1,GSA,,한 곳뿐(장면 묘사 못 찾음)
+2010-10-02,SC Freiburg,L1,1.FC Köln,4,0-0,Jan Rosenthal,assist,,1,GSA,,한 곳뿐(장면 묘사 못 찾음)
+2010-12-12,SC Freiburg,L1,Borussia Mönchengladbach,41,1-0,Oliver Barth,shot_rebound,TM 유형 'Shot on goal'(시세 슛 뒤 바르트 탭인),2,GSA; TM/데이터셋,,막힌 슛 리바운드로 보임(기사 장면 미확인)
+2011-08-20,SC Freiburg,L1,SV Werder Bremen,84,2-3,Stefan Reisinger,shot_rebound,TM 유형 'Shot on goal',1,TM/데이터셋,,GSA는 도움 표시 없음
+2011-08-27,SC Freiburg,L1,VfL Wolfsburg,40,1-0,Erik Jendrišek,assist,TM 유형 Pass,2,GSA; TM/데이터셋,,
+2011-09-24,SC Freiburg,L1,FC Schalke 04,83,1-4,Erik Jendrišek,assist,TM 유형 Pass,2,GSA; TM/데이터셋,,
+2011-11-19,SC Freiburg,L1,Hertha BSC,95,1-2,Stefan Reisinger,assist,,1,GSA,,한 곳뿐(장면 묘사 못 찾음)
+2012-03-25,Newcastle United,GB1,West Bromwich Albion,12,1-0,Hatem Ben Arfa,assist,벤 아르파가 수비를 제치고 시세와 패스를 주고받은 뒤 안으로 접어 왼발 슛,3,GSA; TM/데이터셋; nufc.com,https://www.nufc.com/html/2011-12html/2012-03-25west-brom-a.html,
+2012-04-21,Newcastle United,GB1,Stoke City,14,0-0,Yohan Cabaye,shot_rebound,시세 헤더가 크로스바에 맞고 카바예가 리바운드 헤더,1,nufc.com,https://www.nufc.com/html/2011-12html/2012-04-21stoke-h.html,GSA는 도움 표시 없음
+2012-12-03,Newcastle United,GB1,Wigan Athletic,13,0-0,Demba Ba,assist_pk_won,PK 유도(TM 유형),1,TM/데이터셋,,PK 유도 — 도움 아님
+2013-02-09,Newcastle United,GB1,Tottenham Hotspur,24,0-1,Yoan Gouffran,assist_candidate,"nufc.com: 구프랑이 시소코의 크로스를 잡아 슛, 도슨 등에 맞고 들어감",1,TM/데이터셋,https://www.nufc.com/html/2012-13html/2013-02-09spurs-a.html ; https://www.statmuse.com/fc/match/2-9-2013-tot-vs-new-8103 (검색으로만 봄),"도움자 엇갈림: nufc.com 기사와 StatMuse(검색으로만 봄)는 무사 시소코, 시세는 데이터셋 한 곳"
+2013-03-17,Newcastle United,GB1,Wigan Athletic,72,0-1,Davide Santon,assist,마르보 헤더 → 시세가 오른쪽으로 찔러 준 공을 산톤이 몰고 가 피게로아를 제치고 오른발,2,TM/데이터셋; nufc.com,https://www.nufc.com/html/2012-13html/2013-03-17wigan-a.html,
+2013-04-20,Newcastle United,GB1,West Bromwich Albion,8,0-0,Yoan Gouffran,assist,"박스 왼쪽에서 돌아선 뒤 정확한 크로스, 구프랑 헤더",2,TM/데이터셋; nufc.com,https://www.nufc.com/html/2012-13html/2013-04-20west-brom-a.html,
+2013-09-14,Newcastle United,GB1,Aston Villa,18,0-0,Hatem Ben Arfa,assist,"레미의 컷백을 니어포스트에서 시세가 빗맞힘 → 공이 그대로 벤 아르파에게, 6야드 왼발",2,TM/데이터셋; nufc.com,https://www.nufc.com/html/2013-14html/2013-09-14aston-villa-a.html,빗맞은 슛이 동료에게 곧바로(상대 접촉 묘사 없음) — 사용자 규칙상 도움 쪽
+2013-09-21,Newcastle United,GB1,Hull City,10,0-0,Loïc Rémy,assist,시소코 크로스 → 시세의 첫 슛이 땅에 찍혀 튀어 오른 공을 레미가 헤더,2,TM/데이터셋; nufc.com,https://www.nufc.com/html/2013-14html/2013-09-21hull-h.html,"데이터셋 유형은 'Shot on goal'이지만 기사에는 상대·키퍼 접촉이 없음 — 사용자 규칙상 도움 쪽, 판정 필요"
+2013-10-05,Newcastle United,GB1,Cardiff City,38,1-0,Loïc Rémy,shot_rebound,시세의 발끝 슛을 키퍼가 막고 레미가 리바운드,2,TM/데이터셋; nufc.com,https://www.nufc.com/html/2013-14html/2013-10-05cardiff-a.html,막힌 슛 리바운드 — 도움 아님
+2014-10-18,Newcastle United,GB1,Leicester City,71,0-0,Gabriel Obertan,assist,"콜백에 맞고 나온 공을 자기 진영에서 잡아 하프라인을 넘어 왼쪽 오베르탕에게 패스, 오베르탕이 안으로 접어 슛(제임스에 살짝 굴절)",2,TM/데이터셋; nufc.com,https://www.nufc.com/html/2014-15html/2014-10-18leicester-h.html,
+2019-03-10,Alanyaspor,TR1,Erzurumspor FK,59,1-0,Welinton,assist_pk_won,PK 유도(데이터셋 유형),1,TM/데이터셋,,PK 유도 — 도움 아님
+2020-02-02,Alanyaspor,TR1,Yeni Malatyaspor,46,0-0,Anastasios Bakasetas,assist,"역습에서 오른쪽 코너 부근에서 시세가 올린 크로스, 바카세타스 다이빙 헤더(45+1)",2,TM/데이터셋; haberturk.com,https://yerel-haberler.haberturk.com/antalya-haberleri/super-lig-alanyaspor-1-yeni-malatyaspor-0-ilk-yari-75233977,
+2020-10-25,Fenerbahce,TR1,Trabzonspor,55,1-1,Enner Valencia,assist,"빠른 역습, 시세의 패스를 박스 오른쪽 밖에서 받은 발렌시아가 박스에 들어서며 낮은 슛",2,TM/데이터셋; haberturk.com,https://www.haberturk.com/fenerbahce-trabzonspor-canli-yayin-2847526-spor,
+2021-02-09,Fenerbahce,TRP,Basaksehir FK,72,0-1,Enner Valencia,assist_candidate,헤더 도움(TM 유형),1,TM/데이터셋,,"TM 한 곳, 2곳 필요"
+2022-03-12,Caykur Rizespor,TR1,Kasimpasa,65,0-1,Selim Ay,assist,"코너 혼전: 홀멘이 못 찬 공이 시세에게, 시세에게서 튄 공(seken)이 셀림 아이 앞에 떨어져 마무리",3,TM/데이터셋; haberturk.com; Fox Sports(검색으로만 봄),https://www.haberturk.com/kasimpasa-caykur-rizespor-canli-yayin-3373371-spor,"의도한 패스가 아니라 시세에게 맞고 튄 공 — 상대 접촉 묘사는 없음, 판정 필요"
+2022-04-09,Caykur Rizespor,TR1,Konyaspor,43,0-1,Yannick Bolasie,assist,"코너, 페르난데스 크로스를 뒤 포스트의 시세가 빈 볼라시에 앞에 떨궈 줌",2,TM/데이터셋; beinsports.com.tr,https://beinsports.com.tr/haber/caykur-rizespor-ittifak-holding-konyaspor-2,
+2022-05-01,Caykur Rizespor,TR1,Göztepe,53,3-1,Gedson Fernandes,assist,괴뉠의 긴 패스를 시세가 헤더로 침투하는 페르난데스 앞에 내줌,2,TM/데이터셋; beinsports.com.tr,https://beinsports.com.tr/haber/goztepe-caykur-rizespor-4,
+2022-09-17,Amiens SC,FR2,Chamois Niortais FC,55,0-0,Mamadou Fofana,assist,,1,GSA,,두 번째 출처 없음(2014-08 이후라 2곳 필요)
+2023-01-13,Amiens SC,FR2,FC Girondins Bordeaux,92,0-1,George Ilenikhena,assist,보르도 공식 기사: 왼쪽 측면 공격 마무리(도움자 언급 없음),2,"GSA; weltfussball(검색으로만 봄, 접속 금지 사이트)",https://backend.girondins.com/en/node/35927,접속해 확인한 두 번째 출처 없음

@@ -1,0 +1,18 @@
+{"preset":"leeyoungpyo","name":"이영표","prefix":"LYP",
+ "clubs":[
+  {"key":"anylyp","name":"안양 LG 치타스","short":"안양","years":"2000~2002","until":"2003-01-01"},
+  {"key":"psvlyp","name":"PSV","short":"PSV","years":"2003~2005","until":"2005-09-01"},
+  {"key":"totlyp","name":"토트넘","short":"토트넘","years":"2005~2008","until":"2008-07-01"},
+  {"key":"bvblyp","name":"보루시아 도르트문트","short":"도르트문트","years":"2008~2009","until":"2009-07-01"},
+  {"key":"hillyp","name":"알힐랄","short":"알힐랄","years":"2009~2011","until":"2012-01-01"},
+  {"key":"vanlyp","name":"밴쿠버 화이트캡스","short":"밴쿠버","years":"2012~2013","until":null}],
+ "season":{"calendar":["anylyp","vanlyp"],"jul10":[],"jul1":[]},
+ "pos":"LB","pos_sub":["RB","LM"],"flag":"KR","retired":true,
+ "colors":{"anylyp":["#C70A1C","#1B1212"],"psvlyp":["#ED1C24","#FFFFFF"],"totlyp":["#FFFFFF","#132257"],"bvblyp":["#FDE100","#000000"],
+           "hillyp":["#0000DF","#FFFFFF"],"vanlyp":["#FFFFFF","#00245E","#9DC2EA"]},
+ "hon":{"t":{"LG":["10/11 알힐랄","09/10 알힐랄","04/05 PSV","02/03 PSV","2000 안양"],
+             "DC":["10/11 알힐랄(왕세자컵)","09/10 알힐랄(왕세자컵)","04/05 PSV"],
+             "LC":["2008 토트넘"],
+             "SC":["03/04 PSV","2001 안양"]},
+        "o":[],
+        "a":{"XI":["2001 K리그1 · 사무국"],"FOY":["2012 밴쿠버"]}}}

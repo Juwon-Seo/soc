@@ -1,0 +1,115 @@
+{
+ "preset": "pazzini",
+ "name": "잠파올로 파치니",
+ "prefix": "GPZ",
+ "clubs": [
+  {
+   "key": "atagpz",
+   "name": "아탈란타",
+   "short": "아탈란타",
+   "years": "2003~2005",
+   "until": "2005-01-30"
+  },
+  {
+   "key": "fiogpz",
+   "name": "피오렌티나",
+   "short": "피오렌티나",
+   "years": "2005~2009",
+   "until": "2009-01-15"
+  },
+  {
+   "key": "samgpz",
+   "name": "삼프도리아",
+   "short": "삼프도리아",
+   "years": "2009~2011",
+   "until": "2011-01-28"
+  },
+  {
+   "key": "intgpz",
+   "name": "인테르",
+   "short": "인테르",
+   "years": "2011~2012",
+   "until": "2012-08-22"
+  },
+  {
+   "key": "milgpz",
+   "name": "AC 밀란",
+   "short": "밀란",
+   "years": "2012~2015",
+   "until": "2015-07-12"
+  },
+  {
+   "key": "vergpz",
+   "name": "헬라스 베로나",
+   "short": "베로나",
+   "years": "2015~2018",
+   "until": "2018-01-31"
+  },
+  {
+   "key": "levgpz",
+   "name": "레반테 (임대)",
+   "short": "레반테",
+   "years": "2018",
+   "until": "2018-06-30"
+  },
+  {
+   "key": "vergpz",
+   "name": "헬라스 베로나",
+   "short": "베로나",
+   "years": "2018~2020",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CF",
+ "flag": "IT",
+ "retired": true,
+ "hon": {
+  "t": {
+   "DC": [
+    "10/11 인테르"
+   ]
+  },
+  "o": [],
+  "a": {
+   "TOP": [
+    "16/17 세리에B 23골"
+   ]
+  }
+ },
+ "colors": {
+  "atagpz": [
+   "#1E71B8",
+   "#000000"
+  ],
+  "fiogpz": [
+   "#552A79",
+   "#FFFFFF"
+  ],
+  "samgpz": [
+   "#2345C0",
+   "#FFFFFF",
+   "#E2001A"
+  ],
+  "intgpz": [
+   "#0068A8",
+   "#000000"
+  ],
+  "milgpz": [
+   "#C90C0F",
+   "#000000"
+  ],
+  "vergpz": [
+   "#203664",
+   "#FFE500"
+  ],
+  "levgpz": [
+   "#E32221",
+   "#000000"
+  ]
+ }
+}

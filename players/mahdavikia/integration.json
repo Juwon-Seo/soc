@@ -1,0 +1,12 @@
+{
+ "preset": "mahdavikia", "name": "메흐디 마흐다비키아", "prefix": "MHM",
+ "clubs": [
+  {"key": "bocmhm", "name": "VfL 보훔 (임대)", "short": "보훔", "years": "1999", "until": "1999-07-01"},
+  {"key": "hsvmhm", "name": "함부르크 SV", "short": "함부르크", "years": "1999~2007", "until": "2007-07-01"},
+  {"key": "sgemhm", "name": "아인트라흐트 프랑크푸르트", "short": "프랑크푸르트", "years": "2007~2010", "until": null}],
+ "season": {"calendar": [], "jul10": [], "jul1": ["hsvmhm"]},
+ "pos": "RW", "pos_sub": ["RB"], "flag": "IR", "retired": true,
+ "colors": {"bocmhm": ["#005BA4", "#FFFFFF"], "hsvmhm": ["#FFFFFF", "#E2001A", "#0A3F86"], "sgemhm": ["#000000", "#E1000F", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["98/99 페르세폴리스", "96/97 페르세폴리스", "95/96 페르세폴리스"], "LC": ["2003 함부르크"]}, "o": [["UEFA 인터토토컵", "05/06 함부르크"]],
+  "a": {"AST": ["02/03 분데스리가"], "EPOY": ["2003 AFC 올해의 선수 · AFC"], "FOY": ["2004 함부르크 (팬 선정)", "2003 함부르크 (팬 선정)"]}}
+}

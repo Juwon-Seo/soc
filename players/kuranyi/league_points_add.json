@@ -1,0 +1,278 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, map은 기존 시즌에 팀 추가 [표 번호, 행 번호]",
+ "seasons": {
+  "라트비아 1부 2002": {
+   "src": "https://www.rsssf.org/tablesl/let02.html",
+   "tables": [
+    {
+     "name": "Final table",
+     "rows": [
+      [
+       "Skonto Riga",
+       28,
+       23,
+       4,
+       1,
+       95,
+       19
+      ],
+      [
+       "FK Ventspils",
+       28,
+       22,
+       5,
+       1,
+       77,
+       20
+      ],
+      [
+       "Metalurgs Liepaja",
+       28,
+       15,
+       6,
+       7,
+       56,
+       31
+      ],
+      [
+       "Dinaburg Daugavpils",
+       28,
+       12,
+       4,
+       12,
+       37,
+       35
+      ],
+      [
+       "BFK Valmiera",
+       28,
+       6,
+       6,
+       16,
+       26,
+       54
+      ],
+      [
+       "PFK/Daugava Riga",
+       28,
+       6,
+       5,
+       17,
+       29,
+       60
+      ],
+      [
+       "FK Riga",
+       28,
+       6,
+       2,
+       20,
+       24,
+       75
+      ],
+      [
+       "Auda Riga",
+       28,
+       5,
+       2,
+       21,
+       23,
+       73
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "JFK Ventspils": [
+     0,
+     1
+    ]
+   }
+  },
+  "이스라엘 1부 2014-15": {
+   "src": "https://rsssf.org/tablesi/isra2015.html",
+   "note": "스플릿: 챔피언십·강등 플레이오프 누적 표를 이어 최종 순위표로 만듦. 승점 감점 2팀은 순위에 영향 없음",
+   "tables": [
+    {
+     "name": "Final standings: Championship Playoff + Relegation Playoff (누적 기록)",
+     "rows": [
+      [
+       "Maccabi Tel-Aviv",
+       36,
+       21,
+       9,
+       6,
+       67,
+       32
+      ],
+      [
+       "Ironi Kiriat-Shmona",
+       36,
+       18,
+       10,
+       8,
+       53,
+       38
+      ],
+      [
+       "Hapoel Be'er-Sheva",
+       36,
+       17,
+       11,
+       8,
+       63,
+       40
+      ],
+      [
+       "Beitar Jerusalem",
+       36,
+       13,
+       13,
+       10,
+       48,
+       43
+      ],
+      [
+       "Maccabi Haifa",
+       36,
+       14,
+       8,
+       14,
+       51,
+       37
+      ],
+      [
+       "Maccabi Petah-Tikva",
+       36,
+       12,
+       12,
+       12,
+       34,
+       41
+      ],
+      [
+       "Bnei-Sakhnin",
+       33,
+       11,
+       11,
+       11,
+       43,
+       44
+      ],
+      [
+       "Hapoel Tel-Aviv",
+       33,
+       12,
+       8,
+       13,
+       36,
+       40
+      ],
+      [
+       "Maccabi Netanya",
+       33,
+       11,
+       8,
+       14,
+       46,
+       54
+      ],
+      [
+       "Hapoel Raanana",
+       33,
+       10,
+       9,
+       14,
+       35,
+       36
+      ],
+      [
+       "Hapoel Acco",
+       33,
+       9,
+       11,
+       13,
+       28,
+       42
+      ],
+      [
+       "Hapoel Haifa",
+       33,
+       9,
+       7,
+       17,
+       25,
+       47
+      ],
+      [
+       "Hapoel Petah-Tikva",
+       33,
+       8,
+       8,
+       17,
+       43,
+       59
+      ],
+      [
+       "M.S. Ashdod",
+       33,
+       6,
+       13,
+       14,
+       32,
+       51
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Ironi Kiryat Shmona": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "map": {
+  "독일 3부 2002-03": {
+   "SC Paderborn 07": [
+    0,
+    7
+   ]
+  },
+  "불가리아 1부 2005-06": {
+   "Levski Sofia": [
+    0,
+    0
+   ]
+  },
+  "독일 4부 2006-07": {
+   "FC Hansa Rostock II": [
+    0,
+    1
+   ]
+  },
+  "독일 3부 2009-10": {
+   "VfL Osnabrück": [
+    0,
+    0
+   ]
+  },
+  "러시아 1부 2010": {
+   "Lokomotiv Moscow": [
+    0,
+    4
+   ],
+   "Saturn Ramenskoe": [
+    0,
+    9
+   ]
+  },
+  "헝가리 1부 2002-03": {"Ferencvárosi TC": [0, 1]}, "스코틀랜드 1부 2012-13": {
+   "Dundee United FC": [
+    0,
+    5
+   ]
+  }
+ }
+}

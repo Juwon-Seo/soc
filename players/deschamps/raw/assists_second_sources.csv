@@ -1,0 +1,19 @@
+date_local,comp,opponent,tm_minute,scorer,tm_assist_type,score_before_club_opp,second_source_count,second_sources,status,exclusion_flag
+1990-03-14,FR1,FC Sochaux-Montbéliard,77,Jean-Pierre Papin,Pass,1-0,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1993-01-16,FR1,FC Metz,78,Franck Sauzée,Pass,0-2,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1993-03-17,CL,CSKA Moscow,43,Abédi Pelé,Pass,2-0,0,"UEFA API goals 43 Abédi Ayew, 79 Desailly (no assist field); livefoot.fr / sportbox.ru search summaries give scorers only",not confirmed,
+1993-03-17,CL,CSKA Moscow,79,Marcel Desailly,Shot on goal,5-0,0,"UEFA API goals 43 Abédi Ayew, 79 Desailly (no assist field); livefoot.fr / sportbox.ru search summaries give scorers only",not confirmed,"Shot on goal (TM) — rebound/shot type, excluded category per rules"
+1993-06-02,FR1,FC Toulouse,5,Alen Bokšić,Pass,0-1,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1995-08-27,IT1,US Cremonese,87,Andrea Tentoni,Shot on goal,3-1,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,"Shot on goal (TM) — rebound/shot type, excluded category per rules"
+1995-12-03,IT1,Torino FC,47,Ciro Ferrara,Pass,3-0,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1996-03-02,IT1,Calcio Padova,67,Alessandro Del Piero,Pass,2-0,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1997-04-09,CL,Ajax Amsterdam,41,Christian Vieri,Pass,1-0,0,afc-ajax.info match page 503; 100bombardirov.ru UEFA archive (search summary: lineup only); UEFA API goal 41 Vieri (no assist field),not confirmed,
+1997-04-19,IT1,Bologna FC 1909,40,Alen Bokšić,Pass,0-0,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1997-04-23,CL,Ajax Amsterdam,80,Zinédine Zidane,Pass,3-1,0,afc-ajax.info 503; UEFA API goal 81 Zidane (TM 80),not confirmed,
+1997-05-15,IT1,Piacenza Calcio 1919,51,Zinédine Zidane,Pass,0-0,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1997-08-31,IT1,US Lecce,84,Filippo Inzaghi,Pass,0-0,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1998-01-25,IT1,Atalanta BC,90+2,Zinédine Zidane,Pass,2-1,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1998-03-28,IT1,AC Milan,60,Filippo Inzaghi,Pass,2-1,0,"juventus.com ""Black & White stories: Del Piero e Inzaghi travolgono il Milan nel 98"" — describes Inzaghi goals (run on offside line, dribbled past Rossi / cut between defenders) without naming the passer",not confirmed,
+1999-03-07,IT1,UC Sampdoria,74,Nicola Amoruso,Pass,0-1,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+1999-04-25,IT1,ACF Fiorentina,24,Filippo Inzaghi,Cross,0-0,0,not searched beyond TM / deux-zero / UEFA API (no assist data in those),not confirmed,
+2000-04-05,CL,FC Barcelona,38,Tore André Flo,Pass,2-0,2,"chelseafc.com ""Tore Andre Flo: my greatest Chelsea moment"" (Flo: ""The second goal was a ball over from [Didier] Deschamps, which I reached before the defender."") https://www.chelseafc.com/en/news/article/tore-andre-flo-my-greatest-chelsea-moment ; chelseafc.com ""Reliving the dream: Chelsea's first Champions League adventure"" (search-result summary: Deschamps sliced open the Barcelona defence, Flo lobbed Hesp) https://www.chelseafc.com/en/news/article/reliving-the-dream--chelsea-s-first-champions-league-adventure--3 ; UEFA API goal minute 38 Flo",confirmed by 2 sources (WebSearch summaries; second chelseafc.com page not opened directly),

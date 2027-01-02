@@ -1,0 +1,8 @@
+gameId,comp,opponent,tm_date_utc,date_used_local,source1,source2,note
+2329731,BE1,KAA Gent (A),2013-10-06T18:30:00+00:00,2013-10-06,TM 2013-10-06 20:30 local; ESPN 381902 2013-10-06T18:30Z,"nl.wikipedia KRC Genk in het seizoen 2013/14: ""5 oktober 2013 14:30 Ghelamco Arena""",nl.wiki differs (date and time); TM and ESPN agree on 6 Oct
+4138244,SA1,Abha Club (H),2023-12-20T23:00:00+00:00,2023-12-21,TM stamp = Berlin 00:00 (time placeholder) -> 2023-12-21,ESPN 682232 2023-12-21T18:00Z,"agree on 21 Dec; also amt.js/smk.js 2023-12-21"
+4138338,SA1,Al-Shabab FC (A),2024-03-29T23:00:00+00:00,2024-03-30,TM placeholder -> 2024-03-30,ESPN 682296 2024-03-30T19:00Z,"agree; amt.js/smk.js 2024-03-30"
+4138328,SA1,Al-Khaleej FC (A),2024-04-04T22:00:00+00:00,2024-04-05,TM placeholder (CEST) -> 2024-04-05,ESPN 682310 2024-04-05T19:00Z,"agree; smk.js 2024-04-05"
+4410827,SA1,Al-Fateh SC (H),2025-01-15T23:00:00+00:00,2025-01-16,TM placeholder -> 2025-01-16,ESPN 716048 2025-01-16T15:05Z,"agree; jca.js/smk.js 2025-01-16"
+4506858,KLUB,CF Pachuca (Nashville),2025-06-27T01:00:00+00:00,2025-06-26,local US Central evening 26 Jun,ESPN fifa.cwc,UTC date is one day later than local date
+4506865,KLUB,Manchester City (Orlando),2025-07-01T01:00:00+00:00,2025-06-30,local US Eastern evening 30 Jun,ESPN fifa.cwc,UTC date is one day later than local date

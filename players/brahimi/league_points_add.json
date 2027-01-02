@@ -1,0 +1,341 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: map은 기존 시즌에 팀 추가, new_seasons는 새 시즌",
+ "map": {
+  "프랑스 3부 2010-11": {
+   "AS Cannes": [
+    0,
+    4
+   ]
+  },
+  "카타르 1부 2019-20": {
+   "Al-Duhail SC": [
+    0,
+    0
+   ],
+   "Al-Rayyan SC": [
+    0,
+    1
+   ],
+   "Al-Gharafa SC": [
+    0,
+    3
+   ],
+   "Al-Arabi SC": [
+    0,
+    6
+   ],
+   "Qatar SC": [
+    0,
+    7
+   ],
+   "Umm Salal SC": [
+    0,
+    9
+   ],
+   "Al-Khor SC": [
+    0,
+    10
+   ],
+   "Al-Shahania SC": [
+    0,
+    11
+   ]
+  },
+  "카타르 1부 2020-21": {
+   "Al-Wakrah SC": [
+    0,
+    7
+   ]
+  },
+  "카타르 1부 2021-22": {
+   "Al-Sadd SC": [
+    1,
+    0
+   ]
+  },
+  "카타르 1부 2022-23": {
+   "Al-Sadd SC": [
+    1,
+    2
+   ]
+  },
+  "카타르 1부 2023-24": {
+   "Al-Sadd SC": [
+    0,
+    0
+   ],
+   "Al-Rayyan SC": [
+    0,
+    1
+   ]
+  },
+  "우즈베키스탄 1부 2025": {
+   "Pakhtakor Tashkent": [
+    0,
+    1
+   ]
+  },
+  "카타르 2부 2025-26": {
+   "Al-Kharaitiyat SC": [
+    0,
+    1
+   ]
+  }
+ },
+ "new_seasons": {
+  "타지키스탄 1부 2022": {
+   "src": "https://en.wikipedia.org/wiki/2022_Tajikistan_Higher_League",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Istiklol",
+       18,
+       11,
+       6,
+       1,
+       38,
+       11
+      ],
+      [
+       "Khatlon",
+       18,
+       7,
+       7,
+       4,
+       16,
+       11
+      ],
+      [
+       "Ravshan Kulob",
+       18,
+       7,
+       7,
+       4,
+       19,
+       16
+      ],
+      [
+       "Khujand",
+       18,
+       7,
+       6,
+       5,
+       21,
+       13
+      ],
+      [
+       "CSKA Pamir",
+       18,
+       7,
+       4,
+       7,
+       22,
+       24
+      ],
+      [
+       "Fayzkand",
+       18,
+       6,
+       4,
+       8,
+       18,
+       29
+      ],
+      [
+       "Istaravshan",
+       18,
+       6,
+       4,
+       8,
+       23,
+       19
+      ],
+      [
+       "Eskhata",
+       18,
+       5,
+       5,
+       8,
+       22,
+       29
+      ],
+      [
+       "Ravshan Zafarobod",
+       18,
+       4,
+       7,
+       7,
+       20,
+       35
+      ],
+      [
+       "Regar-TadAZ",
+       18,
+       3,
+       4,
+       11,
+       13,
+       25
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "FC Istiklol": [
+     0,
+     0
+    ]
+   },
+   "note": "챔피언십·강등 라운드 앞 18경기 표(이스티클롤은 최종 우승)",
+   "check": "wiki_only",
+   "league": "Tajikistan|1"
+  },
+  "UAE 프로리그 2021-22": {
+   "src": "https://en.wikipedia.org/wiki/2021%E2%80%9322_UAE_Pro_League",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Al Ain",
+       26,
+       20,
+       5,
+       1,
+       57,
+       17
+      ],
+      [
+       "Sharjah",
+       26,
+       17,
+       4,
+       5,
+       46,
+       25
+      ],
+      [
+       "Al Wahda",
+       26,
+       15,
+       8,
+       3,
+       51,
+       25
+      ],
+      [
+       "Al Jazira",
+       26,
+       14,
+       3,
+       9,
+       42,
+       34
+      ],
+      [
+       "Shabab Al Ahli",
+       26,
+       12,
+       6,
+       8,
+       33,
+       30
+      ],
+      [
+       "Al Wasl",
+       26,
+       9,
+       9,
+       8,
+       36,
+       30
+      ],
+      [
+       "Ajman",
+       26,
+       10,
+       5,
+       11,
+       35,
+       40
+      ],
+      [
+       "Al Nasr",
+       26,
+       9,
+       6,
+       11,
+       42,
+       38
+      ],
+      [
+       "Baniyas",
+       26,
+       8,
+       7,
+       11,
+       33,
+       39
+      ],
+      [
+       "Khor Fakkan",
+       26,
+       8,
+       4,
+       14,
+       38,
+       49
+      ],
+      [
+       "Kalba",
+       26,
+       6,
+       10,
+       10,
+       32,
+       38
+      ],
+      [
+       "Al Dhafra",
+       26,
+       6,
+       6,
+       14,
+       28,
+       36
+      ],
+      [
+       "Al Urooba",
+       26,
+       3,
+       9,
+       14,
+       25,
+       57
+      ],
+      [
+       "Emirates",
+       26,
+       2,
+       4,
+       20,
+       21,
+       61
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Sharjah FC": [
+     0,
+     1
+    ]
+   },
+   "note": "",
+   "check": "wiki_only",
+   "league": "UAE|1"
+  }
+ }
+}

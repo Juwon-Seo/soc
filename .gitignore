@@ -1,2 +1,8 @@
 node_modules/
 dist/
+elo/ents.json
+players/*/raw/**
+!players/*/raw/**/
+!players/*/raw/**/*.csv
+players/*/raw/_cache/
+__pycache__/

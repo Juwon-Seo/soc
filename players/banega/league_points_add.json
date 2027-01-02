@@ -1,0 +1,694 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: map은 기존 시즌에 팀 추가, new_seasons는 새 시즌",
+ "map": {
+  "사우디 프로리그 2020-21": {
+   "Al-Raed SFC": [
+    0,
+    9
+   ]
+  },
+  "사우디 프로리그 2022-23": {
+   "Al-Ettifaq FC": [
+    0,
+    6
+   ],
+   "Al-Batin FC": [
+    0,
+    15
+   ],
+   "Abha Club": [
+    0,
+    11
+   ],
+   "Al-Fateh SC": [
+    0,
+    5
+   ]
+  },
+  "아르헨티나 1부 2024 리가": {
+   "Club Atlético Tigre": [
+    1,
+    17
+   ],
+   "CA Independiente": [
+    1,
+    6
+   ]
+  },
+  "아르헨티나 1부 아페르투라 2025 통합": {
+   "Club Atlético Tucumán": [
+    0,
+    24
+   ],
+   "Club Atlético Tigre": [
+    0,
+    8
+   ]
+  }
+ },
+ "new_seasons": {
+  "인도 슈퍼리그 2021-22": {
+   "src": "https://en.wikipedia.org/wiki/2021–22_Indian_Super_League",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Jamshedpur FC",
+       20,
+       13,
+       4,
+       3,
+       42,
+       21
+      ],
+      [
+       "Hyderabad FC",
+       20,
+       11,
+       5,
+       4,
+       43,
+       23
+      ],
+      [
+       "ATK Mohun Bagan",
+       20,
+       10,
+       7,
+       3,
+       37,
+       26
+      ],
+      [
+       "Kerala Blasters",
+       20,
+       9,
+       7,
+       4,
+       34,
+       24
+      ],
+      [
+       "Mumbai City FC",
+       20,
+       9,
+       4,
+       7,
+       36,
+       31
+      ],
+      [
+       "Bengaluru FC",
+       20,
+       8,
+       5,
+       7,
+       32,
+       27
+      ],
+      [
+       "Odisha FC",
+       20,
+       6,
+       5,
+       9,
+       31,
+       43
+      ],
+      [
+       "Chennaiyin FC",
+       20,
+       5,
+       5,
+       10,
+       17,
+       35
+      ],
+      [
+       "FC Goa",
+       20,
+       4,
+       7,
+       9,
+       29,
+       35
+      ],
+      [
+       "NorthEast United",
+       20,
+       3,
+       5,
+       12,
+       25,
+       43
+      ],
+      [
+       "East Bengal",
+       20,
+       1,
+       8,
+       11,
+       18,
+       36
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Mumbai City FC": [
+     0,
+     4
+    ]
+   },
+   "note": "승점·득실차·다득점 순",
+   "check": "wiki_only",
+   "league": "IND|1"
+  },
+  "우즈베키스탄 1부 2022": {
+   "src": "https://en.wikipedia.org/wiki/2022_Uzbekistan_Super_League",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Pakhtakor",
+       26,
+       15,
+       9,
+       2,
+       47,
+       18
+      ],
+      [
+       "Navbahor Namangan",
+       26,
+       15,
+       8,
+       3,
+       33,
+       15
+      ],
+      [
+       "Nasaf",
+       26,
+       13,
+       10,
+       3,
+       37,
+       16
+      ],
+      [
+       "AGMK",
+       26,
+       13,
+       5,
+       8,
+       44,
+       23
+      ],
+      [
+       "Qizilqum",
+       26,
+       12,
+       3,
+       11,
+       34,
+       36
+      ],
+      [
+       "Olympic Tashkent",
+       26,
+       7,
+       14,
+       5,
+       31,
+       28
+      ],
+      [
+       "Sogdiana",
+       26,
+       9,
+       7,
+       10,
+       31,
+       31
+      ],
+      [
+       "Bunyodkor",
+       26,
+       9,
+       7,
+       10,
+       29,
+       37
+      ],
+      [
+       "Neftchi Fergana",
+       26,
+       8,
+       8,
+       10,
+       31,
+       32
+      ],
+      [
+       "Metallurg Bekabad",
+       26,
+       8,
+       8,
+       10,
+       19,
+       27
+      ],
+      [
+       "Surkhon",
+       26,
+       7,
+       5,
+       14,
+       25,
+       44
+      ],
+      [
+       "Lokomotiv Tashkent",
+       26,
+       6,
+       6,
+       14,
+       22,
+       36
+      ],
+      [
+       "Kokand 1912",
+       26,
+       4,
+       10,
+       12,
+       21,
+       38
+      ],
+      [
+       "Dinamo Samarqand",
+       26,
+       3,
+       6,
+       17,
+       24,
+       47
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Nasaf Qarshi": [
+     0,
+     2
+    ]
+   },
+   "note": "승점·득실차·다득점 순",
+   "check": "wiki_only",
+   "league": "UZB|1"
+  },
+  "이라크 1부 2022-23": {
+   "src": "https://en.wikipedia.org/wiki/2022–23_Iraqi_Premier_League",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Al-Shorta",
+       38,
+       25,
+       7,
+       6,
+       63,
+       24
+      ],
+      [
+       "Al-Quwa Al-Jawiya",
+       38,
+       23,
+       9,
+       6,
+       62,
+       26
+      ],
+      [
+       "Al-Zawraa",
+       38,
+       18,
+       14,
+       6,
+       50,
+       32
+      ],
+      [
+       "Al-Talaba",
+       38,
+       19,
+       9,
+       10,
+       52,
+       39
+      ],
+      [
+       "Al-Kahrabaa",
+       38,
+       17,
+       11,
+       10,
+       51,
+       38
+      ],
+      [
+       "Erbil",
+       38,
+       16,
+       10,
+       12,
+       44,
+       39
+      ],
+      [
+       "Al-Najaf",
+       38,
+       15,
+       11,
+       12,
+       46,
+       41
+      ],
+      [
+       "Karbala",
+       38,
+       15,
+       11,
+       12,
+       39,
+       34
+      ],
+      [
+       "Duhok",
+       38,
+       12,
+       16,
+       10,
+       37,
+       39
+      ],
+      [
+       "Al-Karkh",
+       38,
+       13,
+       12,
+       13,
+       40,
+       36
+      ],
+      [
+       "Newroz",
+       38,
+       14,
+       9,
+       15,
+       45,
+       43
+      ],
+      [
+       "Naft Maysan",
+       38,
+       13,
+       12,
+       13,
+       42,
+       54
+      ],
+      [
+       "Al-Hudood",
+       38,
+       10,
+       19,
+       9,
+       40,
+       37
+      ],
+      [
+       "Zakho",
+       38,
+       10,
+       14,
+       14,
+       40,
+       40
+      ],
+      [
+       "Naft Al-Basra",
+       38,
+       9,
+       15,
+       14,
+       32,
+       41
+      ],
+      [
+       "Al-Naft",
+       38,
+       9,
+       13,
+       16,
+       39,
+       50
+      ],
+      [
+       "Al-Qasim",
+       38,
+       9,
+       12,
+       17,
+       31,
+       43
+      ],
+      [
+       "Naft Al-Wasat",
+       38,
+       5,
+       21,
+       12,
+       26,
+       34
+      ],
+      [
+       "Al-Sinaa",
+       38,
+       7,
+       7,
+       24,
+       26,
+       54
+      ],
+      [
+       "Al-Diwaniya",
+       38,
+       2,
+       6,
+       30,
+       25,
+       86
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Al-Quwa Al-Jawiya": [
+     0,
+     1
+    ]
+   },
+   "note": "승점·득실차·다득점 순",
+   "check": "wiki_only",
+   "league": "IRQ|1"
+  },
+  "아르헨티나 2부 2026 A조": {
+   "src": "https://en.wikipedia.org/wiki/2026_Primera_Nacional",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Godoy Cruz",
+       36,
+       19,
+       9,
+       8,
+       53,
+       33
+      ],
+      [
+       "Ferro Carril Oeste",
+       36,
+       19,
+       9,
+       8,
+       38,
+       31
+      ],
+      [
+       "Deportivo Morón",
+       36,
+       18,
+       7,
+       11,
+       53,
+       37
+      ],
+      [
+       "Deportivo Madryn",
+       36,
+       16,
+       12,
+       8,
+       52,
+       31
+      ],
+      [
+       "Colón",
+       36,
+       16,
+       12,
+       8,
+       45,
+       27
+      ],
+      [
+       "Almirante Brown",
+       36,
+       13,
+       12,
+       11,
+       30,
+       26
+      ],
+      [
+       "Ciudad de Bolívar",
+       36,
+       13,
+       12,
+       11,
+       30,
+       33
+      ],
+      [
+       "Estudiantes (BA)",
+       36,
+       13,
+       10,
+       13,
+       35,
+       35
+      ],
+      [
+       "Chaco For Ever",
+       36,
+       12,
+       10,
+       14,
+       39,
+       37
+      ],
+      [
+       "Los Andes",
+       36,
+       9,
+       16,
+       11,
+       27,
+       26
+      ],
+      [
+       "All Boys",
+       36,
+       8,
+       17,
+       11,
+       22,
+       30
+      ],
+      [
+       "San Telmo",
+       36,
+       10,
+       11,
+       15,
+       30,
+       41
+      ],
+      [
+       "Mitre",
+       36,
+       8,
+       16,
+       12,
+       31,
+       42
+      ],
+      [
+       "Racing (Córdoba)",
+       36,
+       10,
+       10,
+       16,
+       32,
+       45
+      ],
+      [
+       "Defensores de Belgrano",
+       36,
+       8,
+       15,
+       13,
+       25,
+       34
+      ],
+      [
+       "Central Norte",
+       36,
+       7,
+       17,
+       12,
+       23,
+       32
+      ],
+      [
+       "Acassuso",
+       36,
+       8,
+       11,
+       17,
+       25,
+       35
+      ],
+      [
+       "San Miguel",
+       36,
+       6,
+       15,
+       15,
+       27,
+       42
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "CA Chaco For Ever": [
+     0,
+     8
+    ]
+   },
+   "note": "승점·득실차·다득점 순",
+   "check": "wiki_only",
+   "league": "ARG|2"
+  }
+ }
+}

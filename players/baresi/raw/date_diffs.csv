@@ -1,0 +1,12 @@
+gameId,comp,opponent,venue,tm_date_local,tm_date_utc,tm_time_defined,itwiki_box_date,calcioseriea_date,note
+2972785,CIT,Juventus FC,home,1978-06-06,1978-06-05T23:00:00+00:00,True,1978-06-04,,RSSSF tablesi/italcup78.html: (4-6-78) AC Milan - Juventus Torino 4-2
+2375663,IT1,Torino FC,away,1979-10-11,1979-10-10T23:00:00+00:00,True,1979-11-11,1979-11-11,TM likely month error (cs giornata 9 = 11 Nov 1979)
+2375237,IT1,Genoa CFC,away,1982-04-11,1982-04-10T22:00:00+00:00,True,1982-04-18,1982-04-18,cs tabellino: Domenica 18 Aprile 1982 Genova (giornata 26)
+2374564,IT1,US Avellino 1912,away,1983-09-12,1983-09-11T22:00:00+00:00,True,1983-09-11,1983-09-11,TM time undefined (midnight placeholder); cs giornata 1 Domenica 11 Settembre 1983
+2217789,IT1,Atalanta BC,away,1989-04-02,1989-04-01T22:00:00+00:00,True,1989-04-01,1989-04-01,TM time undefined; Saturday match; pml.js/rij.js use 1989-04-01
+2217804,IT1,US Lecce,away,1989-04-16,1989-04-15T22:00:00+00:00,True,1989-04-15,1989-04-15,TM time undefined; Saturday match; rij.js uses 1989-04-15
+2217255,IT1,UC Sampdoria,home,1990-04-14,1990-04-13T22:00:00+00:00,True,1990-04-13,1990-04-13,TM time undefined; Friday/Saturday match; pml.js/rij.js use 1990-04-13
+1169658,WEPO,CA Vélez Sarsfield,away,1994-12-11,1994-12-11T13:00:00+00:00,False,1994-12-01,,TM date collides with no match; it.wiki box 1 dicembre 1994 Tokyo 19:15 UTC+9; Maldini judgments D3 same (pml.js 1994-12-01)
+1170393,UEFA,RC Strasbourg Alsace,home,1995-10-31,1995-10-31T19:45:00+00:00,True,1995-11-02,,RSSSF ec199596 round dates Oct 17 & 31 agree with TM; it.wiki 2 Nov; Maldini judgments kept TM (bag.js 1995-10-31)
+1170408,UEFA,AC Sparta Praha,home,1995-11-21,1995-11-21T19:45:00+00:00,True,1995-11-23,,RSSSF round dates Nov 21 & Dec 5 agree with TM; it.wiki 23 Nov
+1170409,UEFA,AC Sparta Praha,away,1995-12-05,1995-12-05T19:15:00+00:00,True,1995-12-07,,RSSSF round dates agree with TM; it.wiki 7 Dec

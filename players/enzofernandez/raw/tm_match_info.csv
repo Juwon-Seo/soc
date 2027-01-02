@@ -1,0 +1,306 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_enzo,stadium,city,home_coach,away_coach
+3328799,2020-03-05T00:30:00+00:00,True,CLI,7,LDU Quito,9855,CA River Plate,209,3-0,none,none,RegularlyTerminated,,,True,bench,Rodrigo Paz Delgado,Quito,15809,86643
+3329162,2020-09-17T22:01:00+00:00,True,CLI,9,Defensa y Justicia,2402,Delfín SC,19304,3-0,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,35676,23658
+3419698,2020-09-23T22:15:00+00:00,True,CLI,10,Defensa y Justicia,2402,Club Olimpia,629,2-1,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,35676,6802
+3419741,2020-10-02T02:00:00+00:00,True,CLI,11,Delfín SC,19304,Defensa y Justicia,2402,3-0,none,none,RegularlyTerminated,,,True,start,Estadio Jocay,Manta,23658,35676
+3419764,2020-10-20T22:15:00+00:00,True,CLI,12,Santos FC,221,Defensa y Justicia,2402,2-1,none,none,RegularlyTerminated,,,True,start,Estádio Urbano Caldeira,Santos,4732,35676
+3473863,2020-10-28T22:15:00+00:00,True,CS,3,Sportivo Luqueño,7656,Defensa y Justicia,2402,1-2,none,none,RegularlyTerminated,,,True,bench,Estadio Luis Alfonso Giagni,Asunción,46582,35676
+3473060,2020-11-01T14:00:00+00:00,True,CDLP,1,Defensa y Justicia,2402,CA Colón,1070,0-3,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,35676,42453
+3481628,2020-11-21T20:10:00+00:00,True,CDLP,4,CA Colón,1070,Defensa y Justicia,2402,2-0,none,none,RegularlyTerminated,,,True,start,Brigadier General Estanislao López,Santa Fe,42453,35676
+3494916,2020-12-09T22:15:00+00:00,True,CS,7,Esporte Clube Bahia,10010,Defensa y Justicia,2402,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""3494920"", ""home"": 1, ""away"": 0, ""homeClubId"": ""2402"", ""awayClubId"": ""10010"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Arena Fonte Nova,Salvador,4734,35676
+3494920,2020-12-16T22:15:00+00:00,True,CS,8,Defensa y Justicia,2402,Esporte Clube Bahia,10010,1-0,none,none,RegularlyTerminated,"{""gameId"": ""3494916"", ""home"": 2, ""away"": 3, ""homeClubId"": ""10010"", ""awayClubId"": ""2402"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Norberto Tomaghello,Florencio Varela,35676,4734
+3495146,2020-12-20T20:10:00+00:00,True,CDCO,2,CA Lanús,333,Defensa y Justicia,2402,1-1,none,none,RegularlyTerminated,,,True,start,Ciudad de Lanús - Néstor Díaz Pérez,Lanús,19544,35676
+4278636,2020-12-23T20:10:00+00:00,True,ARLC,1,Defensa y Justicia,2402,Club Estudiantes de La Plata,288,2-1,none,none,RegularlyTerminated,,,True,bench,Norberto Tomaghello,Florencio Varela,35676,77620
+3495153,2020-12-27T20:10:00+00:00,True,CDCO,3,Defensa y Justicia,2402,CA Patronato,19806,2-1,none,none,RegularlyTerminated,,,True,bench,Norberto Tomaghello,Florencio Varela,35676,87352
+3498587,2021-01-12T22:15:00+00:00,True,CS,9,Coquimbo Unido,11004,Defensa y Justicia,2402,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""3498589"", ""home"": 4, ""away"": 2, ""homeClubId"": ""2402"", ""awayClubId"": ""11004"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estadio Ueno Osvaldo Dominguez Dibb,Asunción,60026,35676
+3498589,2021-01-16T23:30:00+00:00,True,CS,10,Defensa y Justicia,2402,Coquimbo Unido,11004,4-2,none,none,RegularlyTerminated,"{""gameId"": ""3498587"", ""home"": 0, ""away"": 0, ""homeClubId"": ""11004"", ""awayClubId"": ""2402"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Norberto Tomaghello,Florencio Varela,35676,60026
+3508849,2021-01-23T20:00:00+00:00,True,CS,11,CA Lanús,333,Defensa y Justicia,2402,0-3,none,none,RegularlyTerminated,,,True,start,Mario Alberto Kempes,Córdoba,6890,35676
+3515324,2021-02-14T20:10:00+00:00,True,CDLP,1,Defensa y Justicia,2402,CA Huracán,2063,3-2,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,57542,75966
+3515334,2021-02-20T20:10:00+00:00,True,CDLP,2,CA Lanús,333,Defensa y Justicia,2402,2-1,none,none,RegularlyTerminated,,,True,start,Ciudad de Lanús - Néstor Díaz Pérez,Lanús,6890,34076
+3523190,2021-02-26T22:15:00+00:00,True,CDLP,3,Defensa y Justicia,2402,CA Patronato,19806,1-0,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,27814
+3316640,2021-03-03T01:15:00+00:00,True,ARCA,3,Defensa y Justicia,2402,CA Estudiantes,14312,1-0,none,none,RegularlyTerminated,,,True,start,Alfredo Martín Beranger,Turdera,34076,32891
+3527816,2021-03-07T22:20:00+00:00,True,CDLP,4,Club de Gimnasia y Esgrima La Plata,1106,Defensa y Justicia,2402,1-1,none,none,RegularlyTerminated,,,True,start,Juan Carmelo Zerillo,La Plata,86519,34076
+3531654,2021-03-13T22:20:00+00:00,True,CDLP,5,Defensa y Justicia,2402,CA Newell's Old Boys,1286,4-0,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,12865
+3535005,2021-03-21T17:00:00+00:00,True,CDLP,6,CA Sarmiento (Junin),12454,Defensa y Justicia,2402,3-1,none,none,RegularlyTerminated,,,True,start,Eva Perón,Junín,22808,34076
+3531845,2021-03-25T22:15:00+00:00,True,ARCA,4,CA San Lorenzo de Almagro,1775,Defensa y Justicia,2402,0-2,none,none,RegularlyTerminated,,,True,start,Florencio Sola,Banfield,22168,34076
+3537540,2021-03-28T18:15:00+00:00,True,CDLP,7,Defensa y Justicia,2402,CA Vélez Sarsfield,1029,1-1,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,7827
+3548140,2021-04-08T00:30:00+00:00,True,RECO,1,Defensa y Justicia,2402,Sociedade Esportiva Palmeiras,1023,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""3548141"", ""home"": 4, ""away"": 6, ""homeClubId"": ""1023"", ""awayClubId"": ""2402"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Norberto Tomaghello,Florencio Varela,34076,23009
+3540448,2021-04-10T20:30:00+00:00,True,CDLP,9,Defensa y Justicia,2402,CA Talleres,3938,2-2,none,none,RegularlyTerminated,,,True,bench,Norberto Tomaghello,Florencio Varela,34076,47797
+3548141,2021-04-15T00:30:00+00:00,True,RECO,2,Sociedade Esportiva Palmeiras,1023,Defensa y Justicia,2402,4-6,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""3548140"", ""home"": 1, ""away"": 2, ""homeClubId"": ""2402"", ""awayClubId"": ""1023"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Nacional de Brasília Mané Garrincha,Brasília,23009,34076
+3540463,2021-04-18T21:00:00+00:00,True,CDLP,10,CA Independiente,1234,Defensa y Justicia,2402,1-0,none,none,RegularlyTerminated,,,True,start,Libertadores de América-Ricardo Enrique Bochini,Avellaneda,59163,34076
+3541765,2021-04-25T16:30:00+00:00,True,CDLP,11,Defensa y Justicia,2402,Arsenal FC,4673,0-1,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,22807
+3553479,2021-04-28T22:00:00+00:00,True,CLI,8,Defensa y Justicia,2402,Universitario de Deportes,6593,3-0,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,14105
+3558616,2021-05-13T02:00:00+00:00,True,CLI,10,Universitario de Deportes,6593,Defensa y Justicia,2402,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental de Lima,Lima,14105,34076
+3563559,2021-05-18T22:15:00+00:00,True,CLI,11,Sociedade Esportiva Palmeiras,1023,Defensa y Justicia,2402,3-4,none,none,RegularlyTerminated,,,True,start,Nubank Parque,São Paulo,23009,34076
+3563652,2021-05-27T22:00:00+00:00,True,CLI,12,Defensa y Justicia,2402,Independiente del Valle,19309,1-1,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,63611
+3577220,2021-07-15T00:30:00+00:00,True,CLI,13,CA River Plate,209,AA Argentinos Juniors,1030,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""3577228"", ""home"": 0, ""away"": 2, ""homeClubId"": ""1030"", ""awayClubId"": ""209"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Estadio Monumental,Buenos Aires,19885,39953
+3590613,2021-07-18T21:00:00+00:00,True,AR1N,1,CA River Plate,209,CA Colón,1070,1-2,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,42453
+3577228,2021-07-22T00:30:00+00:00,True,CLI,14,AA Argentinos Juniors,1030,CA River Plate,209,0-2,none,none,RegularlyTerminated,"{""gameId"": ""3577220"", ""home"": 1, ""away"": 1, ""homeClubId"": ""209"", ""awayClubId"": ""1030"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Diego Armando Maradona,Buenos Aires,39953,19885
+3590614,2021-07-25T21:00:00+00:00,True,AR1N,2,CA River Plate,209,CA Unión (Santa Fe),7097,4-0,none,none,RegularlyTerminated,,,True,bench,Estadio Monumental,Buenos Aires,19885,21642
+3590844,2021-08-01T21:00:00+00:00,True,AR1N,4,CA River Plate,209,CA Huracán,2063,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,12865
+3590867,2021-08-07T23:15:00+00:00,True,AR1N,5,CD Godoy Cruz Antonio Tomba,12574,CA River Plate,209,2-1,none,none,RegularlyTerminated,,,True,start,Feliciano Gambarte,Godoy Cruz,13505,19885
+3590871,2021-08-14T21:00:00+00:00,True,AR1N,6,CA River Plate,209,CA Vélez Sarsfield,1029,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,7827
+3624219,2021-08-19T00:30:00+00:00,True,CLI,16,Clube Atlético Mineiro,330,CA River Plate,209,3-0,none,none,RegularlyTerminated,"{""gameId"": ""3624218"", ""home"": 0, ""away"": 1, ""homeClubId"": ""209"", ""awayClubId"": ""330"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estádio Governador Magalhães Pinto,Belo Horizonte,4732,19885
+3607982,2021-08-27T00:00:00+00:00,True,AR1N,8,CA River Plate,209,CA Aldosivi,12301,2-0,none,none,RegularlyTerminated,,,True,bench,Estadio Monumental,Buenos Aires,19885,88413
+3607962,2021-08-30T22:00:00+00:00,True,AR1N,9,CA Sarmiento (Junin),12454,CA River Plate,209,1-2,none,none,RegularlyTerminated,,,True,start,Eva Perón,Junín,19755,19885
+3608009,2021-09-06T00:15:00+00:00,True,AR1N,10,CA River Plate,209,CA Independiente,1234,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,5163
+3608049,2021-09-19T23:15:00+00:00,True,AR1N,12,CA River Plate,209,Arsenal FC,4673,1-0,none,none,RegularlyTerminated,,,True,bench,Estadio Monumental,Buenos Aires,19885,75966
+3608089,2021-10-09T21:00:00+00:00,True,AR1N,15,CA Banfield,830,CA River Plate,209,0-1,none,none,RegularlyTerminated,,,True,start,Florencio Sola,Banfield,21639,19885
+3608077,2021-10-17T23:15:00+00:00,True,AR1N,16,CA River Plate,209,CA San Lorenzo de Almagro,1775,3-1,none,none,RegularlyTerminated,,,True,bench,Estadio Monumental,Buenos Aires,19885,32593
+3608062,2021-10-22T00:15:00+00:00,True,AR1N,17,CA Talleres,3938,CA River Plate,209,0-2,none,none,RegularlyTerminated,,,True,start,Mario Alberto Kempes,Córdoba,47797,19885
+3607870,2021-10-25T22:00:00+00:00,True,AR1N,18,CA River Plate,209,AA Argentinos Juniors,1030,3-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,39953
+3608126,2021-10-31T23:15:00+00:00,True,AR1N,19,Club Estudiantes de La Plata,288,CA River Plate,209,1-1,none,none,RegularlyTerminated,,,True,start,Jorge Luis Hirschi,La Plata,11405,19885
+3608118,2021-11-07T23:15:00+00:00,True,AR1N,20,CA River Plate,209,CA Patronato,19806,5-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,27814
+3608099,2021-11-22T00:30:00+00:00,True,AR1N,21,Club Atlético Platense,928,CA River Plate,209,0-1,none,none,RegularlyTerminated,,,True,start,Ciudad de Vicente López,Vicente López,78064,19885
+3608145,2021-11-26T00:30:00+00:00,True,AR1N,22,CA River Plate,209,Racing Club,1444,4-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,88413
+3608187,2021-11-28T20:00:00+00:00,True,AR1N,23,CA Rosario Central,1418,CA River Plate,209,2-2,none,none,RegularlyTerminated,,,True,start,Gigante de Arroyito,Rosario,81288,19885
+3608172,2021-12-06T00:30:00+00:00,True,AR1N,24,CA River Plate,209,Defensa y Justicia,2402,2-3,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,34076
+3608149,2021-12-11T22:15:00+00:00,True,AR1N,25,Club Atlético Tucumán,14554,CA River Plate,209,1-1,none,none,RegularlyTerminated,,,True,bench,Monumental José Fierro,San Miguel de Tucumán,97143,19885
+3704066,2021-12-19T00:10:00+00:00,True,TDCS,1,CA Colón,1070,CA River Plate,209,0-4,none,none,RegularlyTerminated,,,True,start,Único Madre de Ciudades,Santiago del Estero,42453,19885
+3729858,2022-02-12T22:15:00+00:00,True,CDLP,1,CA Unión (Santa Fe),7097,CA River Plate,209,1-0,none,none,RegularlyTerminated,,,True,start,15 de Abril,Santa Fe,40987,19885
+3729936,2022-02-17T00:30:00+00:00,True,CDLP,2,CA River Plate,209,CA Patronato,19806,4-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,27814
+3729952,2022-02-21T00:30:00+00:00,True,CDLP,3,CA Newell's Old Boys,1286,CA River Plate,209,0-2,none,none,RegularlyTerminated,,,True,start,Marcelo Bielsa,Rosario,21639,19885
+3756586,2022-02-27T22:15:00+00:00,True,CDLP,4,CA River Plate,209,Racing Club,1444,2-2,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,88413
+3756626,2022-03-05T20:00:00+00:00,True,CDLP,5,CA San Lorenzo de Almagro,1775,CA River Plate,209,0-1,none,none,RegularlyTerminated,,,True,start,Pedro Bidegain,Buenos Aires,4885,19885
+3756675,2022-03-13T22:15:00+00:00,True,CDLP,6,CA River Plate,209,Club de Gimnasia y Esgrima La Plata,1106,4-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,3264
+3765941,2022-03-20T23:00:00+00:00,True,CDLP,7,CA River Plate,209,CA Boca Juniors,189,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,60365
+3765946,2022-04-02T21:00:00+00:00,True,CDLP,8,Defensa y Justicia,2402,CA River Plate,209,1-2,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,19885
+3789760,2022-04-07T00:00:00+00:00,True,CLI,7,Club Alianza Lima,184,CA River Plate,209,0-1,none,none,RegularlyTerminated,,,True,start,Estadio Nacional José Díaz (Lima),Lima,24228,19885
+3777668,2022-04-10T22:00:00+00:00,True,CDLP,9,CA River Plate,209,AA Argentinos Juniors,1030,4-2,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,39953
+3789855,2022-04-13T22:00:00+00:00,True,CLI,8,CA River Plate,209,Fortaleza Esporte Clube,10870,2-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,45679
+3777676,2022-04-18T00:30:00+00:00,True,CDLP,10,CA Banfield,830,CA River Plate,209,1-2,none,none,RegularlyTerminated,,,True,start,Florencio Sola,Banfield,22168,19885
+3777696,2022-04-20T22:00:00+00:00,True,CDLP,11,CA Talleres,3938,CA River Plate,209,1-0,none,none,RegularlyTerminated,,,True,bench,Mario Alberto Kempes,Córdoba,6175,19885
+3777706,2022-04-24T22:00:00+00:00,True,CDLP,12,CA River Plate,209,Club Atlético Tucumán,14554,1-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,65241
+3791167,2022-04-28T00:00:00+00:00,True,CLI,9,CSD Colo-Colo,2433,CA River Plate,209,1-2,none,none,RegularlyTerminated,,,True,start,Monumental David Arellano,Santiago de Chile,7631,19885
+3777723,2022-05-01T00:30:00+00:00,True,CDLP,13,CA Sarmiento (Junin),12454,CA River Plate,209,0-7,none,none,RegularlyTerminated,,,True,start,Eva Perón,Junín,75966,19885
+3791529,2022-05-05T22:00:00+00:00,True,CLI,10,Fortaleza Esporte Clube,10870,CA River Plate,209,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Governador Plácido Castelo,"Fortaleza, Ceará",45679,19885
+3777734,2022-05-09T00:00:00+00:00,True,CDLP,14,CA River Plate,209,Club Atlético Platense,928,2-1,none,none,RegularlyTerminated,,,True,bench,Estadio Monumental,Buenos Aires,19885,11496
+3814077,2022-05-12T00:30:00+00:00,True,CDCA,1,CA River Plate,209,Club Atlético Tigre,11831,1-2,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,70683
+3791546,2022-05-20T00:00:00+00:00,True,CLI,11,CA River Plate,209,CSD Colo-Colo,2433,4-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,7631
+3792489,2022-05-25T22:00:00+00:00,True,CLI,12,CA River Plate,209,Club Alianza Lima,184,8-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,24228
+3824607,2022-06-06T00:30:00+00:00,True,AR1N,1,Defensa y Justicia,2402,CA River Plate,209,0-0,none,none,RegularlyTerminated,,,True,start,Norberto Tomaghello,Florencio Varela,34076,19885
+3825416,2022-06-11T23:30:00+00:00,True,AR1N,2,CA River Plate,209,Club Atlético Tucumán,14554,0-0,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,65241
+3837128,2022-06-15T22:00:00+00:00,True,AR1N,3,CA Colón,1070,CA River Plate,209,1-0,none,none,RegularlyTerminated,,,True,start,Brigadier General Estanislao López,Santa Fe,5163,19885
+3840720,2022-06-19T21:00:00+00:00,True,AR1N,4,CA Unión (Santa Fe),7097,CA River Plate,209,1-5,none,none,RegularlyTerminated,,,True,start,15 de Abril,Santa Fe,40987,19885
+3845713,2022-06-25T23:30:00+00:00,True,AR1N,5,CA River Plate,209,CA Lanús,333,2-1,none,none,RegularlyTerminated,,,True,start,Estadio Monumental,Buenos Aires,19885,10227
+3825356,2022-06-30T00:30:00+00:00,True,CLI,13,CA Vélez Sarsfield,1029,CA River Plate,209,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3825363"", ""home"": 0, ""away"": 0, ""homeClubId"": ""209"", ""awayClubId"": ""1029"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,José Amalfitani,Buenos Aires,47797,19885
+3825363,2022-07-07T00:30:00+00:00,True,CLI,14,CA River Plate,209,CA Vélez Sarsfield,1029,0-0,none,none,RegularlyTerminated,"{""gameId"": ""3825356"", ""home"": 1, ""away"": 0, ""homeClubId"": ""1029"", ""awayClubId"": ""209"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Estadio Monumental,Buenos Aires,19885,47797
+3887498,2022-08-02T19:00:00+00:00,True,CLQ,7,SL Benfica,294,FC Midtjylland,865,4-1,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,38851
+3869045,2022-08-05T19:15:00+00:00,True,PO1,1,SL Benfica,294,FC Arouca,8024,4-0,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,28508
+3887503,2022-08-09T17:45:00+00:00,True,CLQ,8,FC Midtjylland,865,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,True,start,MCH Arena,Herning,38851,3865
+3869060,2022-08-13T17:00:00+00:00,True,PO1,2,Casa Pia AC,3268,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Dr. Magalhães Pessoa,Leiria,55398,3865
+3898922,2022-08-17T19:00:00+00:00,True,CLQ,9,Dynamo Kyiv,338,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,True,start,Stadion MOSiR Lodz,Lodz,805,3865
+3898927,2022-08-23T19:00:00+00:00,True,CLQ,10,SL Benfica,294,Dynamo Kyiv,338,3-0,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,805
+3869113,2022-08-27T17:00:00+00:00,True,PO1,4,Boavista FC,2503,SL Benfica,294,0-3,none,none,RegularlyTerminated,,,True,start,Estádio do Bessa Século XXI,Porto,31291,3865
+3869070,2022-08-30T19:15:00+00:00,True,PO1,3,SL Benfica,294,FC Paços de Ferreira,2995,3-2,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,63523
+3869079,2022-09-02T18:00:00+00:00,True,PO1,5,SL Benfica,294,FC Vizela,6912,2-1,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,38406
+3913703,2022-09-06T19:00:00+00:00,True,CL,1,SL Benfica,294,Maccabi Haifa,1064,2-0,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,26280
+3869085,2022-09-10T14:30:00+00:00,True,PO1,6,FC Famalicão,3329,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,True,start,Estádio Municipal de Famalicão,Vila Nova de Famalicão,14301,3865
+3913723,2022-09-14T19:00:00+00:00,True,CL,2,Juventus FC,506,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,7671,3865
+3869094,2022-09-18T17:00:00+00:00,True,PO1,7,SL Benfica,294,CS Marítimo,1301,5-0,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,55787
+3869122,2022-10-01T19:30:00+00:00,True,PO1,8,Vitória Guimarães SC,2420,SL Benfica,294,0-0,none,none,RegularlyTerminated,,,True,start,Estádio D. Afonso Henriques,Guimarães,60631,3865
+3913727,2022-10-05T19:00:00+00:00,True,CL,3,SL Benfica,294,Paris Saint-Germain,583,1-1,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,5035
+3869103,2022-10-08T17:00:00+00:00,True,PO1,9,SL Benfica,294,Rio Ave FC,2425,4-2,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,53596
+3913739,2022-10-11T19:00:00+00:00,True,CL,4,Paris Saint-Germain,583,SL Benfica,294,1-1,none,none,RegularlyTerminated,,,True,start,Parc des Princes,Paris,5035,3865
+3943106,2022-10-15T19:45:00+00:00,True,POPO,3,Caldas SC,4275,SL Benfica,294,4-6,n.E.,after_shootout,RegularlyTerminated,,,True,start,Campo da Mata,Caldas da Raínha,57919,3865
+3869132,2022-10-21T19:15:00+00:00,True,PO1,10,FC Porto,720,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,True,start,Estádio do Dragão,Porto,22532,3865
+3913741,2022-10-25T19:00:00+00:00,True,CL,5,SL Benfica,294,Juventus FC,506,4-3,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,7671
+3869350,2022-10-29T17:00:00+00:00,True,PO1,11,SL Benfica,294,GD Chaves,3325,5-0,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,38447
+3869193,2022-11-06T20:30:00+00:00,True,PO1,12,GD Estoril Praia,1465,SL Benfica,294,1-5,none,none,RegularlyTerminated,,,True,start,Estádio António Coimbra da Mota,Estoril,25143,3865
+3947254,2022-11-09T20:45:00+00:00,True,POPO,4,GD Estoril Praia,1465,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,True,start,Estádio António Coimbra da Mota,Estoril,25143,3865
+3869140,2022-11-13T18:00:00+00:00,True,PO1,13,SL Benfica,294,Gil Vicente FC,2424,3-1,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,52501
+3869149,2022-12-30T21:15:00+00:00,True,PO1,14,SC Braga,1075,SL Benfica,294,3-0,none,none,RegularlyTerminated,,,True,start,Estádio Municipal de Braga,Braga,24055,3865
+3963011,2023-01-10T20:45:00+00:00,True,POPO,5,Varzim SC,4297,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,True,start,Estádio do Varzim SC,Póvoa de Varzim,75365,3865
+3869251,2023-01-15T18:00:00+00:00,True,PO1,16,SL Benfica,294,Sporting CP,336,2-2,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,3865,65202
+3869180,2023-01-21T18:00:00+00:00,True,PO1,17,CD Santa Clara,2423,SL Benfica,294,0-3,none,none,RegularlyTerminated,,,True,start,Estádio de São Miguel,Ponta Delgada,34559,3865
+3869215,2023-01-26T20:15:00+00:00,True,PO1,20,FC Paços de Ferreira,2995,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,True,start,Estádio Capital do Móvel,Paços de Ferreira,63523,3865
+3838774,2023-02-03T20:00:00+00:00,True,GB1,22,Chelsea FC,631,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,23954,19631
+3838761,2023-02-11T12:30:00+00:00,True,GB1,23,West Ham United,379,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,London Stadium,London,450,23954
+3956697,2023-02-15T20:00:00+00:00,True,CL,7,Borussia Dortmund,16,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3956689"", ""home"": 2, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""16"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,SIGNAL IDUNA PARK,Dortmund,14226,23954
+3838754,2023-02-18T15:00:00+00:00,True,GB1,24,Chelsea FC,631,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,23954,58333
+3838749,2023-02-26T13:30:00+00:00,True,GB1,25,Tottenham Hotspur,148,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,3517,23954
+3838736,2023-03-04T15:00:00+00:00,True,GB1,26,Chelsea FC,631,Leeds United,399,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,23954,10254
+3956689,2023-03-07T20:00:00+00:00,True,CL,8,Chelsea FC,631,Borussia Dortmund,16,2-0,none,none,RegularlyTerminated,"{""gameId"": ""3956697"", ""home"": 1, ""away"": 0, ""homeClubId"": ""16"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,23954,14226
+3838730,2023-03-11T15:00:00+00:00,True,GB1,27,Leicester City,1003,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,1366,23954
+3838715,2023-03-18T17:30:00+00:00,True,GB1,28,Chelsea FC,631,Everton FC,29,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,23954,15856
+3838707,2023-04-01T16:30:00+00:00,True,GB1,29,Chelsea FC,631,Aston Villa,405,0-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,23954,5075
+3838001,2023-04-04T19:00:00+00:00,True,GB1,8,Chelsea FC,631,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,93538,118
+3838691,2023-04-08T14:00:00+00:00,True,GB1,30,Wolverhampton Wanderers,543,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Molineux Stadium,Wolverhampton,6615,60805
+4041600,2023-04-12T19:00:00+00:00,True,CL,9,Real Madrid,418,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""4041607"", ""home"": 0, ""away"": 2, ""homeClubId"": ""631"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,523,60805
+3838684,2023-04-15T14:00:00+00:00,True,GB1,31,Chelsea FC,631,Brighton & Hove Albion,1237,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,60805,32157
+4041607,2023-04-18T19:00:00+00:00,True,CL,10,Chelsea FC,631,Real Madrid,418,0-2,none,none,RegularlyTerminated,"{""gameId"": ""4041600"", ""home"": 2, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,60805,523
+3838649,2023-04-26T18:45:00+00:00,True,GB1,33,Chelsea FC,631,Brentford FC,1148,0-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,60805,9002
+3838648,2023-05-02T19:00:00+00:00,True,GB1,34,Arsenal FC,11,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,47620,60805
+3838623,2023-05-06T14:00:00+00:00,True,GB1,35,AFC Bournemouth,989,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Vitality Stadium,Bournemouth,82647,60805
+3838616,2023-05-13T14:00:00+00:00,True,GB1,36,Chelsea FC,631,Nottingham Forest,703,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,60805,37574
+3838607,2023-05-21T15:00:00+00:00,True,GB1,37,Manchester City,281,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,5672,60805
+3838666,2023-05-25T19:00:00+00:00,True,GB1,32,Manchester United,985,Chelsea FC,631,4-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,3816,60805
+3838596,2023-05-28T15:30:00+00:00,True,GB1,38,Chelsea FC,631,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,60805,10976
+4087932,2023-08-13T15:30:00+00:00,True,GB1,1,Chelsea FC,631,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,118
+4087942,2023-08-20T15:30:00+00:00,True,GB1,2,West Ham United,379,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,London Stadium,London,450,9044
+4087949,2023-08-25T19:00:00+00:00,True,GB1,3,Chelsea FC,631,Luton Town,1031,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,49800
+4164121,2023-08-30T18:45:00+00:00,True,CGB,2,Chelsea FC,631,AFC Wimbledon,3884,2-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,9044,54483
+4087958,2023-09-02T14:00:00+00:00,True,GB1,4,Chelsea FC,631,Nottingham Forest,703,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,37574
+4087964,2023-09-17T13:00:00+00:00,True,GB1,5,AFC Bournemouth,989,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Vitality Stadium,Bournemouth,60677,9044
+4095066,2023-09-24T13:00:00+00:00,True,GB1,6,Chelsea FC,631,Aston Villa,405,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,5075
+4188450,2023-09-27T18:45:00+00:00,True,CGB,3,Chelsea FC,631,Brighton & Hove Albion,1237,1-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,9044,32157
+4095139,2023-10-02T19:00:00+00:00,True,GB1,7,Fulham FC,931,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,19631,9044
+4095148,2023-10-07T14:00:00+00:00,True,GB1,8,Burnley FC,1132,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,69681,9044
+4095159,2023-10-21T16:30:00+00:00,True,GB1,9,Chelsea FC,631,Arsenal FC,11,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,47620
+4220939,2023-11-01T19:45:00+00:00,True,CGB,4,Chelsea FC,631,Blackburn Rovers,164,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,19838
+4095185,2023-11-06T20:00:00+00:00,True,GB1,11,Tottenham Hotspur,148,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,11929,9044
+4095190,2023-11-12T16:30:00+00:00,True,GB1,12,Chelsea FC,631,Manchester City,281,4-4,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,5672
+4095202,2023-11-25T15:00:00+00:00,True,GB1,13,Newcastle United,762,Chelsea FC,631,4-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,10976,9044
+4095210,2023-12-03T14:00:00+00:00,True,GB1,14,Chelsea FC,631,Brighton & Hove Albion,1237,3-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,32157
+4095225,2023-12-06T20:15:00+00:00,True,GB1,15,Manchester United,985,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,3816,9044
+4095229,2023-12-10T14:00:00+00:00,True,GB1,16,Everton FC,29,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,15856,9044
+4095240,2023-12-16T15:00:00+00:00,True,GB1,17,Chelsea FC,631,Sheffield United,350,2-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,9044,15289
+4221835,2023-12-19T20:00:00+00:00,True,CGB,5,Chelsea FC,631,Newcastle United,762,5-3,n.E.,after_shootout,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,10976
+4095270,2023-12-30T12:30:00+00:00,True,GB1,20,Luton Town,1031,Chelsea FC,631,2-3,none,none,RegularlyTerminated,,,True,bench,Kenilworth Road,Luton,49800,9044
+4246485,2024-01-06T17:30:00+00:00,True,FAC,5,Chelsea FC,631,Preston North End,466,4-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,57137
+4246517,2024-01-09T20:00:00+00:00,True,CGB,6,Middlesbrough FC,641,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""4246519"", ""home"": 6, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""641"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Riverside Stadium,Middlesbrough,65647,9044
+4095281,2024-01-13T12:30:00+00:00,True,GB1,21,Chelsea FC,631,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,19631
+4246519,2024-01-23T20:00:00+00:00,True,CGB,7,Chelsea FC,631,Middlesbrough FC,641,6-1,none,none,RegularlyTerminated,"{""gameId"": ""4246517"", ""home"": 1, ""away"": 0, ""homeClubId"": ""641"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,9044,65647
+4268990,2024-01-26T19:45:00+00:00,True,FAC,7,Chelsea FC,631,Aston Villa,405,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,5075
+4095294,2024-01-31T20:15:00+00:00,True,GB1,22,Liverpool FC,31,Chelsea FC,631,4-1,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,118,9044
+4095301,2024-02-04T14:00:00+00:00,True,GB1,23,Chelsea FC,631,Wolverhampton Wanderers,543,2-4,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,82647
+4279372,2024-02-07T20:00:00+00:00,True,FAC,8,Aston Villa,405,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,5075,9044
+4095311,2024-02-12T20:00:00+00:00,True,GB1,24,Crystal Palace,873,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1775,9044
+4095325,2024-02-17T17:30:00+00:00,True,GB1,25,Manchester City,281,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,5672,9044
+4273822,2024-02-25T15:00:00+00:00,True,CGB,8,Chelsea FC,631,Liverpool FC,31,0-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,118
+4285022,2024-02-28T19:30:00+00:00,True,FAC,9,Chelsea FC,631,Leeds United,399,3-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,10939
+4095340,2024-03-02T15:00:00+00:00,True,GB1,27,Brentford FC,1148,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Gtech Community Stadium,London,9002,9044
+4095354,2024-03-11T20:00:00+00:00,True,GB1,28,Chelsea FC,631,Newcastle United,762,3-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,10976
+4095373,2024-03-30T15:00:00+00:00,True,GB1,30,Chelsea FC,631,Burnley FC,1132,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,69681
+4095386,2024-04-04T19:15:00+00:00,True,GB1,31,Chelsea FC,631,Manchester United,985,4-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,9044,3816
+4095397,2024-04-07T16:30:00+00:00,True,GB1,32,Sheffield United,350,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Bramall Lane,Sheffield,15289,9044
+4313193,2024-04-20T16:15:00+00:00,True,FAC,11,Manchester City,281,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,5672,9044
+4095360,2024-04-23T19:00:00+00:00,True,GB1,29,Arsenal FC,11,Chelsea FC,631,5-0,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,47620,9044
+4361269,2024-08-18T15:30:00+00:00,True,GB1,1,Chelsea FC,631,Manchester City,281,0-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,5672
+4431118,2024-08-22T19:00:00+00:00,True,ECLQ,7,Chelsea FC,631,Servette FC,61,2-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,53749,10737
+4361280,2024-08-25T13:00:00+00:00,True,GB1,2,Wolverhampton Wanderers,543,Chelsea FC,631,2-6,none,none,RegularlyTerminated,,,True,start,Molineux Stadium,Wolverhampton,82647,53749
+4431124,2024-08-29T18:30:00+00:00,True,ECLQ,8,Servette FC,61,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Stade de Genève,Lancy,10737,53749
+4361292,2024-09-01T12:30:00+00:00,True,GB1,3,Chelsea FC,631,Crystal Palace,873,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,22891
+4361369,2024-09-21T11:30:00+00:00,True,GB1,5,West Ham United,379,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,London Stadium,London,6615,53749
+4361373,2024-09-28T14:00:00+00:00,True,GB1,6,Chelsea FC,631,Brighton & Hove Albion,1237,4-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,48076
+4361384,2024-10-06T13:00:00+00:00,True,GB1,7,Chelsea FC,631,Nottingham Forest,703,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,16520
+4361393,2024-10-20T15:30:00+00:00,True,GB1,8,Liverpool FC,31,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,bench,Anfield,Liverpool,34822,53749
+4445543,2024-10-24T16:45:00+00:00,True,UCOL,2,Panathinaikos,265,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,20973,53749
+4361404,2024-10-27T14:00:00+00:00,True,GB1,9,Chelsea FC,631,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,53749,10976
+4468615,2024-10-30T19:45:00+00:00,True,CGB,4,Newcastle United,762,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,10976,53749
+4361414,2024-11-03T16:30:00+00:00,True,GB1,10,Manchester United,985,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,bench,Old Trafford,Manchester,36058,53749
+4445563,2024-11-07T20:00:00+00:00,True,UCOL,3,Chelsea FC,631,FC Noah Yerevan,60368,8-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,53922
+4361422,2024-11-10T16:30:00+00:00,True,GB1,11,Chelsea FC,631,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,53749,47620
+4361436,2024-11-23T12:30:00+00:00,True,GB1,12,Leicester City,1003,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,37574,53749
+4361442,2024-12-01T13:30:00+00:00,True,GB1,13,Chelsea FC,631,Aston Villa,405,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,5075
+4361459,2024-12-04T19:30:00+00:00,True,GB1,14,Southampton FC,180,Chelsea FC,631,1-5,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,74204,53749
+4361467,2024-12-08T16:30:00+00:00,True,GB1,15,Tottenham Hotspur,148,Chelsea FC,631,3-4,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,11929,53749
+4361473,2024-12-15T19:00:00+00:00,True,GB1,16,Chelsea FC,631,Brentford FC,1148,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,9002
+4361483,2024-12-22T14:00:00+00:00,True,GB1,17,Everton FC,29,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,15856,53749
+4361493,2024-12-26T15:00:00+00:00,True,GB1,18,Chelsea FC,631,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,19631
+4361505,2024-12-30T19:45:00+00:00,True,GB1,19,Ipswich Town,677,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Portman Road,Ipswich,45670,53749
+4361516,2025-01-04T15:00:00+00:00,True,GB1,20,Crystal Palace,873,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,22891,53749
+4361527,2025-01-14T19:30:00+00:00,True,GB1,21,Chelsea FC,631,AFC Bournemouth,989,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,60677
+4362744,2025-01-25T17:30:00+00:00,True,GB1,23,Manchester City,281,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,5672,53749
+4362751,2025-02-03T20:00:00+00:00,True,GB1,24,Chelsea FC,631,West Ham United,379,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,23954
+4532771,2025-02-08T20:00:00+00:00,True,FAC,4,Brighton & Hove Albion,1237,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,bench,American Express Stadium,Brighton,48076,53749
+4362759,2025-02-14T20:00:00+00:00,True,GB1,25,Brighton & Hove Albion,1237,Chelsea FC,631,3-0,none,none,RegularlyTerminated,,,True,start,American Express Stadium,Brighton,48076,53749
+4362770,2025-02-22T17:30:00+00:00,True,GB1,26,Aston Villa,405,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,5075,53749
+4362785,2025-02-25T20:15:00+00:00,True,GB1,27,Chelsea FC,631,Southampton FC,180,4-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,16508
+4513810,2025-03-06T17:45:00+00:00,True,UCOL,9,FC Copenhagen,190,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""4513818"", ""home"": 1, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""190"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Parken - connected by 3,København Ø,27714,53749
+4362790,2025-03-09T14:00:00+00:00,True,GB1,28,Chelsea FC,631,Leicester City,1003,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,36058
+4513818,2025-03-13T20:00:00+00:00,True,UCOL,10,Chelsea FC,631,FC Copenhagen,190,1-0,none,none,RegularlyTerminated,"{""gameId"": ""4513810"", ""home"": 1, ""away"": 2, ""homeClubId"": ""190"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,53749,27714
+4362799,2025-03-16T13:30:00+00:00,True,GB1,29,Arsenal FC,11,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,47620,53749
+4362813,2025-04-03T19:00:00+00:00,True,GB1,30,Chelsea FC,631,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,11929
+4362819,2025-04-06T13:00:00+00:00,True,GB1,31,Brentford FC,1148,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Gtech Community Stadium,London,9002,53749
+4362831,2025-04-13T13:00:00+00:00,True,GB1,32,Chelsea FC,631,Ipswich Town,677,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,45670
+4362842,2025-04-20T13:00:00+00:00,True,GB1,33,Fulham FC,931,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,19631,53749
+4362851,2025-04-26T11:30:00+00:00,True,GB1,34,Chelsea FC,631,Everton FC,29,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,450
+4604197,2025-05-01T19:00:00+00:00,True,UCOL,13,Djurgårdens IF,1044,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,"{""gameId"": ""4604198"", ""home"": 1, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""1044"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,3Arena,"Johanneshov, Stockholms län",19452,53749
+4362862,2025-05-04T15:30:00+00:00,True,GB1,35,Chelsea FC,631,Liverpool FC,31,3-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,34822
+4362873,2025-05-11T11:00:00+00:00,True,GB1,36,Newcastle United,762,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,10976,53749
+4362882,2025-05-16T19:00:00+00:00,True,GB1,37,Chelsea FC,631,Manchester United,985,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,65202
+4361536,2025-05-25T15:00:00+00:00,True,GB1,38,Nottingham Forest,703,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,The City Ground,West Bridgford,16520,53749
+4547831,2025-05-28T19:00:00+00:00,True,UCOL,15,Real Betis Balompié,150,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,Tarczyński Arena Wrocław,Wrocław,1558,53749
+4504585,2025-06-16T19:00:00+00:00,True,KLUB,1,Chelsea FC,631,Los Angeles FC,51828,2-0,none,none,RegularlyTerminated,,,True,bench,Mercedes-Benz Stadium,"Atlanta, Georgia",53749,34485
+4506837,2025-06-20T18:00:00+00:00,True,KLUB,2,CR Flamengo,614,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Lincoln Financial Field,Philadelphia,128436,53749
+4506852,2025-06-25T01:00:00+00:00,True,KLUB,3,Esperance Tunis,3342,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,Lincoln Financial Field,Philadelphia,16321,53749
+4506861,2025-06-28T20:00:00+00:00,True,KLUB,4,SL Benfica,294,Chelsea FC,631,1-4,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Bank of America Stadium,"Charlotte, North Carolina",61477,53749
+4506869,2025-07-05T01:00:00+00:00,True,KLUB,5,Sociedade Esportiva Palmeiras,1023,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Lincoln Financial Field,Philadelphia,23009,53749
+4506872,2025-07-08T19:00:00+00:00,True,KLUB,6,Fluminense Football Club,2462,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,MetLife Stadium,"East Rutherford, New Jersey",4728,53749
+4506874,2025-07-13T19:00:00+00:00,True,KLUB,7,Chelsea FC,631,Paris Saint-Germain,583,3-0,none,none,RegularlyTerminated,,,True,start,MetLife Stadium,"East Rutherford, New Jersey",53749,6499
+4625781,2025-08-17T13:00:00+00:00,True,GB1,1,Chelsea FC,631,Crystal Palace,873,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,22891
+4625784,2025-08-22T19:00:00+00:00,True,GB1,2,West Ham United,379,Chelsea FC,631,1-5,none,none,RegularlyTerminated,,,True,start,London Stadium,London,23954,53749
+4625796,2025-08-30T11:30:00+00:00,True,GB1,3,Chelsea FC,631,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,19631
+4625806,2025-09-13T19:00:00+00:00,True,GB1,4,Brentford FC,1148,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Gtech Community Stadium,London,68347,53749
+4717478,2025-09-17T19:00:00+00:00,True,CL,1,FC Bayern Munich,27,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,69681,53749
+4625820,2025-09-20T16:30:00+00:00,True,GB1,5,Manchester United,985,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,65202,53749
+4715847,2025-09-23T18:45:00+00:00,True,CGB,4,Lincoln City,1198,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,ProAmpac Stadium,Lincoln,106421,53749
+4625826,2025-09-27T14:00:00+00:00,True,GB1,6,Chelsea FC,631,Brighton & Hove Albion,1237,1-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,48076
+4715003,2025-09-30T19:00:00+00:00,True,CL,2,Chelsea FC,631,SL Benfica,294,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,781
+4625838,2025-10-04T16:30:00+00:00,True,GB1,7,Chelsea FC,631,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,34822
+4715004,2025-10-22T19:00:00+00:00,True,CL,3,Chelsea FC,631,Ajax Amsterdam,610,5-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,51774
+4625858,2025-10-25T14:00:00+00:00,True,GB1,9,Chelsea FC,631,Sunderland AFC,289,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,40910
+4740853,2025-10-29T19:45:00+00:00,True,CGB,5,Wolverhampton Wanderers,543,Chelsea FC,631,3-4,none,none,RegularlyTerminated,,,True,bench,Molineux Stadium,Wolverhampton,7571,53749
+4625872,2025-11-01T17:30:00+00:00,True,GB1,10,Tottenham Hotspur,148,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9002,53749
+4715055,2025-11-05T17:45:00+00:00,True,CL,4,Qarabağ FK,10625,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,bench,Tofiq Bahramov Republican Stadium,Baku,10554,53749
+4625876,2025-11-08T20:00:00+00:00,True,GB1,11,Chelsea FC,631,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,75599
+4625887,2025-11-22T12:30:00+00:00,True,GB1,12,Burnley FC,1132,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,54455,53749
+4715053,2025-11-25T20:00:00+00:00,True,CL,5,Chelsea FC,631,FC Barcelona,131,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,67
+4625896,2025-11-30T16:30:00+00:00,True,GB1,13,Chelsea FC,631,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,47620
+4625909,2025-12-03T20:00:00+00:00,True,GB1,14,Leeds United,399,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Elland Road,Leeds,10939,53749
+4625915,2025-12-06T15:00:00+00:00,True,GB1,15,AFC Bournemouth,989,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Vitality Stadium,Bournemouth,60677,53749
+4715112,2025-12-09T20:00:00+00:00,True,CL,6,Atalanta BC,800,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,95674,53749
+4625927,2025-12-13T15:00:00+00:00,True,GB1,16,Chelsea FC,631,Everton FC,29,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,450
+4625941,2025-12-20T12:30:00+00:00,True,GB1,17,Newcastle United,762,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,bench,St James' Park,Newcastle upon Tyne,10976,53749
+4625947,2025-12-27T17:30:00+00:00,True,GB1,18,Chelsea FC,631,Aston Villa,405,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,5075
+4625957,2025-12-30T19:30:00+00:00,True,GB1,19,Chelsea FC,631,AFC Bournemouth,989,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,53749,60677
+4625970,2026-01-04T17:30:00+00:00,True,GB1,20,Manchester City,281,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,5672,94579
+4626004,2026-01-07T19:30:00+00:00,True,GB1,21,Fulham FC,931,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,19631,94579
+4788524,2026-01-10T20:00:00+00:00,True,FAC,3,Charlton Athletic,358,Chelsea FC,631,1-5,none,none,RegularlyTerminated,,,True,bench,The Valley,London,15622,62134
+4798809,2026-01-14T20:00:00+00:00,True,CGB,7,Chelsea FC,631,Arsenal FC,11,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""4798810"", ""home"": 1, ""away"": 0, ""homeClubId"": ""11"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Stamford Bridge,London,62134,47620
+4626010,2026-01-17T15:00:00+00:00,True,GB1,22,Chelsea FC,631,Brentford FC,1148,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,62134,68347
+4715052,2026-01-21T20:00:00+00:00,True,CL,7,Chelsea FC,631,Pafos FC,45457,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,62134,34279
+4626022,2026-01-25T14:00:00+00:00,True,GB1,23,Crystal Palace,873,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,22891,62134
+4714981,2026-01-28T20:00:00+00:00,True,CL,8,SSC Napoli,6195,Chelsea FC,631,2-3,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,3517,62134
+4626030,2026-01-31T17:30:00+00:00,True,GB1,24,Chelsea FC,631,West Ham United,379,3-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,62134,16520
+4798810,2026-02-03T20:00:00+00:00,True,CGB,8,Arsenal FC,11,Chelsea FC,631,1-0,none,none,RegularlyTerminated,"{""gameId"": ""4798809"", ""home"": 2, ""away"": 3, ""homeClubId"": ""631"", ""awayClubId"": ""11"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Emirates Stadium,London,47620,62134
+4626047,2026-02-07T15:00:00+00:00,True,GB1,25,Wolverhampton Wanderers,543,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Molineux Stadium,Wolverhampton,49800,62134
+4626050,2026-02-10T19:30:00+00:00,True,GB1,26,Chelsea FC,631,Leeds United,399,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,62134,10939
+4808360,2026-02-13T19:45:00+00:00,True,FAC,4,Hull City,3008,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,bench,MKM Stadium,Hull,55762,62134
+4626060,2026-02-21T15:00:00+00:00,True,GB1,27,Chelsea FC,631,Burnley FC,1132,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,62134,54455
+4626068,2026-03-01T16:30:00+00:00,True,GB1,28,Arsenal FC,11,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,47620,62134
+4626078,2026-03-04T19:30:00+00:00,True,GB1,29,Aston Villa,405,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,5075,62134
+4814354,2026-03-11T20:00:00+00:00,True,CL,11,Paris Saint-Germain,583,Chelsea FC,631,5-2,none,none,RegularlyTerminated,,"{""gameId"": ""4814362"", ""home"": 0, ""away"": 3, ""homeClubId"": ""631"", ""awayClubId"": ""583"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Parc des Princes,Paris,6499,62134
+4626091,2026-03-14T17:30:00+00:00,True,GB1,30,Chelsea FC,631,Newcastle United,762,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,62134,10976
+4814362,2026-03-17T20:00:00+00:00,True,CL,12,Chelsea FC,631,Paris Saint-Germain,583,0-3,none,none,RegularlyTerminated,"{""gameId"": ""4814354"", ""home"": 5, ""away"": 2, ""homeClubId"": ""583"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,62134,6499
+4626101,2026-03-21T17:30:00+00:00,True,GB1,31,Everton FC,29,Chelsea FC,631,3-0,none,none,RegularlyTerminated,,,True,start,Hill Dickinson Stadium,Liverpool,450,62134
+4626120,2026-04-18T19:00:00+00:00,True,GB1,33,Chelsea FC,631,Manchester United,985,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,62134,65647
+4626130,2026-04-21T19:00:00+00:00,True,GB1,34,Brighton & Hove Albion,1237,Chelsea FC,631,3-0,none,none,RegularlyTerminated,,,True,start,American Express Stadium,Brighton,48076,62134
+4859278,2026-04-26T14:00:00+00:00,True,FAC,7,Chelsea FC,631,Leeds United,399,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,94579,10939
+4626142,2026-05-04T14:00:00+00:00,True,GB1,35,Chelsea FC,631,Nottingham Forest,703,1-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,94579,7571
+4626152,2026-05-09T11:30:00+00:00,True,GB1,36,Liverpool FC,31,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,34822,94579
+4872130,2026-05-16T14:00:00+00:00,True,FAC,8,Chelsea FC,631,Manchester City,281,0-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,94579,5672
+4626162,2026-05-19T19:15:00+00:00,True,GB1,37,Chelsea FC,631,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,94579,32157
+4626175,2026-05-24T15:00:00+00:00,True,GB1,38,Sunderland AFC,289,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,40910,94579
+4899191,2026-08-24T19:00:00+00:00,True,GB1,1,Fulham FC,931,Chelsea FC,631,2-3,none,none,RegularlyTerminated,,,True,bench,Craven Cottage,London,87908,63052
+4899274,2026-09-05T14:00:00+00:00,True,GB1,3,Manchester City,281,Coventry City,990,1-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,53749,60805
+5035908,2026-09-08T19:00:00+00:00,True,CL,1,FC Porto,720,Manchester City,281,0-2,none,none,RegularlyTerminated,,,True,start,Estádio do Dragão,Porto,73923,53749
+4899284,2026-09-13T15:30:00+00:00,True,GB1,4,Manchester United,985,Manchester City,281,0-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,65647,53749
+4899293,2026-09-20T13:00:00+00:00,True,GB1,5,Manchester City,281,Sunderland AFC,289,5-3,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,53749,40910
+4899304,2026-10-11T15:30:00+00:00,True,GB1,6,Liverpool FC,31,Manchester City,281,0-3,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,60677,53749
+5035876,2026-10-14T19:00:00+00:00,True,CL,2,Manchester City,281,Paris Saint-Germain,583,2-4,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,53749,6499
+4899313,2026-10-17T14:00:00+00:00,True,GB1,7,Manchester City,281,Ipswich Town,677,3-2,none,none,RegularlyTerminated,,,True,bench,Etihad Stadium,Manchester,53749,82647
+5035879,2026-10-20T19:00:00+00:00,True,CL,3,Manchester City,281,AEK Athens,2441,5-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,53749,8142
+4899326,2026-10-24T11:30:00+00:00,True,GB1,8,Aston Villa,405,Manchester City,281,2-1,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,5075,53749
+5056515,2026-10-28T19:30:00+00:00,True,CGB,5,Manchester City,281,Brighton & Hove Albion,1237,6-5,n.E.,after_shootout,RegularlyTerminated,,,True,bench,Etihad Stadium,Manchester,53749,48076
+4899342,2026-10-31T15:00:00+00:00,True,GB1,9,Manchester City,281,Brighton & Hove Albion,1237,0-1,none,none,,,,True,start,Etihad Stadium,Manchester,53749,48076
+5035944,2026-11-04T20:00:00+00:00,True,CL,4,RB Leipzig,23826,Manchester City,281,2-3,none,none,RegularlyTerminated,,,True,start,Red Bull Arena,Leipzig,70585,53749
+4899353,2026-11-07T17:30:00+00:00,True,GB1,10,Nottingham Forest,703,Manchester City,281,3-1,none,none,RegularlyTerminated,,,True,start,The City Ground,West Bridgford,22891,53749
+4899362,2026-11-21T12:30:00+00:00,True,GB1,11,Manchester City,281,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,True,bench,Etihad Stadium,Manchester,53749,87908
+5035878,2026-11-24T20:00:00+00:00,True,CL,5,Manchester City,281,SSC Napoli,6195,2-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,53749,7671
+4899365,2026-11-29T16:30:00+00:00,True,GB1,12,Arsenal FC,11,Manchester City,281,2-2,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,47620,53749
+4899390,2026-12-02T19:30:00+00:00,True,GB1,13,Manchester City,281,Leeds United,399,2-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,53749,10939
+4899395,2026-12-05T20:00:00+00:00,True,GB1,14,Brentford FC,1148,Manchester City,281,1-1,none,none,RegularlyTerminated,,,True,start,Gtech Community Stadium,London,68347,53749
+5035884,2026-12-08T20:00:00+00:00,True,CL,6,FC Barcelona,131,Manchester City,281,2-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,67,53749
+4899419,2026-12-12T17:30:00+00:00,True,GB1,15,Manchester City,281,Chelsea FC,631,3-3,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,53749,63052

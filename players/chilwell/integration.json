@@ -1,0 +1,20 @@
+{
+ "preset": "chilwell", "name": "벤 칠웰", "prefix": "BCH",
+ "clubs": [
+  {"key": "leibch", "name": "레스터 시티", "short": "레스터", "years": "2015~2020", "until": "2015-11-20"},
+  {"key": "hudbch", "name": "허더즈필드 타운 (임대)", "short": "허더즈필드", "years": "2015~2016", "until": "2016-01-05"},
+  {"key": "leibch", "name": "레스터 시티", "short": "레스터", "years": "2015~2020", "until": "2020-08-26"},
+  {"key": "chebch", "name": "첼시", "short": "첼시", "years": "2020~2025", "until": "2025-02-03"},
+  {"key": "cpbch", "name": "크리스털 팰리스", "short": "팰리스", "years": "2025(임대)", "until": "2025-07-01"},
+  {"key": "strbch", "name": "RC 스트라스부르", "short": "스트라스부르", "years": "2025~2026", "until": "2026-07-01"},
+  {"key": "cpbch", "name": "크리스털 팰리스", "short": "팰리스", "years": "2026~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "LB", "pos_sub": ["LM"], "flag": "EN", "retired": false,
+ "colors": {"leibch": ["#003090", "#FFFFFF"], "hudbch": ["#0E63AD", "#FFFFFF"], "chebch": ["#034694", "#FFFFFF", "#DBA111"], "cpbch": ["#1B458F", "#C4122E", "#FFFFFF"], "strbch": ["#009FE3", "#FFFFFF"]},
+ "hon": {
+  "t": {"UCL": ["20/21 첼시"], "DC": ["24/25 크리스털 팰리스"]},
+  "o": [],
+  "a": {"XI": ["20/21 챔피언스리그 · 사무국"]}
+ }
+}

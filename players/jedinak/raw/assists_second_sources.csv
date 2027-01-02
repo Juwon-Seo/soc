@@ -1,0 +1,19 @@
+date,team,comp,opp,minute,score_before_club_opp,scorer,ds_type,n_confirming_sources,source1,confirming,urls,contrary_or_missing,flags
+2011-09-10,Crystal Palace,GB2,Leeds United,12,0-1,Patrick McCarthy,,2,"홈스데일·리즈 팬 블로그 theeaglesbeaks/glorygloryleedsunited, fcupdate(검색 요약만)",확인,,,
+2012-01-10,Crystal Palace,CGB,Cardiff City,43,0-0,Anthony Gardner,,2,"football.co.uk(flick-on), Sports Mole(cross)",확인,,,시각 40~43분 차이
+2013-02-19,Crystal Palace,GB2,Bristol City,34,0-0,Glenn Murray,,2,"Sports Mole, cpfc.co.uk",확인,,,
+2013-03-01,Crystal Palace,GB2,Derby County,13,0-0,Yannick Bolasie,,1,"cpfc.co.uk, football.co.uk, foxsports","장면은 확인, 도움 표현 없음",,,패스가 아니라 태클·경합 공
+2012-10-27,Crystal Palace,GB2,Leicester City,23,0-0,Damien Delaney,,1,"football.co.uk, theviewfromsk1","코너 전담자는 2곳 확인, 1곳 반대",,,골키퍼 실수로 떨어진 공 / Sports Mole은 가번 코너라 함
+2016-09-14,Aston Villa,GB2,Brentford FC,19,0-0,Jonathan Kodjia,,1,avfchistory(검색 요약만),단일(검색 요약),,,도움 근거가 avfchistory 검색 요약 하나
+2016-11-05,Aston Villa,GB2,Blackburn Rovers,70,1-1,Jonathan Kodjia,,2,"Sky Sports 기사, avfchistory(검색 요약만)",확인,,,시각 70/71 차이
+2009-02-08,Gençlerbirliği,TR1,Bursaspor,35,0-2,İlhan Eker,,1,TFF 경기 쪽,TFF 경기 보고(본문 장면),,,
+2009-09-26,Antalyaspor,TR1,Fenerbahçe,21,0-1,Ali Zitouni,,1,TFF 경기 쪽,TFF 경기 보고(본문 장면),,,
+2009-10-18,Antalyaspor,TR1,Diyarbakırspor,21,1-0,Necati Ateş,,1,TFF 경기 쪽,TFF 경기 보고(본문 장면),,,2차 패스
+2009-12-19,Antalyaspor,TR1,Kayserispor,48,1-0,Makukula(자책골),,1,TFF 경기 쪽,TFF 경기 보고(본문 장면),,,상대 자책골 유도
+2010-05-08,Antalyaspor,TR1,Galatasaray,65,0-1,Tita(Melih Gökçek),,1,TFF 경기 쪽,TFF 경기 보고(본문 장면),,,
+2010-05-08,Antalyaspor,TR1,Galatasaray,88,1-1,Veysel Cihan,,1,TFF 경기 쪽,TFF 경기 보고(본문 장면),,,
+2011-04-03,Gençlerbirliği,TR1,Manisaspor,57,1-0,Mustafa Pektemek,,1,TFF 경기 쪽,TFF 경기 보고(본문 장면),,,2차 패스
+2014-01-01,Crystal Palace,GB1,Norwich City,44,0-1,Jason Puncheon,", Penalty, 1. Goal of the Season Assist: , Fouled player",1,데이터셋 transfermarkt-datasets,없음,,,PK 유도(본인이 얻은 PK) — 도움에서 빼는 유형
+2014-05-05,Crystal Palace,GB1,Liverpool FC,79,0-3,Damien Delaney,", Left-footed shot, 1. Goal of the Season Assist: , Pass, 2. Assist of the Season",1,데이터셋 transfermarkt-datasets,없음,,,굴절 슛. 예디낙을 적은 두 번째 출처 못 찾음
+2014-12-26,Crystal Palace,GB1,Southampton FC,86,0-3,Scott Dann,", Header, 1. Goal of the Season Assist: , 1. Assist of the Season",2,데이터셋 transfermarkt-datasets,Sports Mole,,,
+2015-04-11,Crystal Palace,GB1,Sunderland AFC,53,2-0,Yannick Bolasie,", Right-footed shot, 3. Goal of the Season Assist: , 2. Assist of the Season",1,데이터셋 transfermarkt-datasets,없음,,,Sports Mole 문자 중계는 '긴 킥'만 적고 이름 없음(검색 요약만)

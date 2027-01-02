@@ -1,0 +1,716 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_vanbommel,stadium,city,home_coach,away_coach
+1095897,1993-05-15T17:30:00+00:00,True,NL1,32,Fortuna Sittard,385,SC Cambuur Leeuwarden,133,1-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1271,13699
+2617275,1993-08-14T18:00:00+00:00,True,NL2,1,Fortuna Sittard,385,PEC Zwolle,1269,1-3,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1271,23388
+2617279,1993-08-18T16:30:00+00:00,True,NL2,2,TOP Oss,1228,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,bench,Frans Heesen Stadion,Oss,11723,1271
+2617293,1993-08-25T18:00:00+00:00,True,NL2,3,Fortuna Sittard,385,FC Den Bosch,404,1-0,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1271,22528
+2617401,1993-11-28T13:30:00+00:00,True,NL2,15,ADO Den Haag,1268,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,bench,Zuiderparkstadion,Den Haag,21836,1271
+2617409,1993-12-04T19:00:00+00:00,True,NL2,16,Fortuna Sittard,385,FC Dordrecht,1455,2-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1271,24196
+2617389,1993-12-14T19:00:00+00:00,True,NL2,14,Fortuna Sittard,385,Excelsior Rotterdam,798,1-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1271,839
+2617428,1993-12-17T18:30:00+00:00,True,NL2,18,PEC Zwolle,1269,Fortuna Sittard,385,3-2,none,none,RegularlyTerminated,,,True,bench,MAC³PARK stadion,Zwolle,23388,1271
+2617432,1994-01-15T19:00:00+00:00,True,NL2,19,Fortuna Sittard,385,TOP Oss,1228,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1271,11723
+2617446,1994-01-22T18:30:00+00:00,True,NL2,20,FC Den Bosch,404,Fortuna Sittard,385,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vliert""",’s-Hertogenbosch,22528,1271
+2617523,1994-04-02T17:30:00+00:00,True,NL2,29,HFC Haarlem (- 2009),643,Fortuna Sittard,385,0-0,none,none,RegularlyTerminated,,,True,start,Haarlem-Stadion Jan Gijzenkade,Haarlem,23384,1188
+2617538,1994-04-09T18:00:00+00:00,True,NL2,30,Fortuna Sittard,385,RBC Roosendaal,1227,2-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1188,28540
+2617542,1994-04-16T17:30:00+00:00,True,NL2,31,Excelsior Rotterdam,798,Fortuna Sittard,385,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Woudestein""",Rotterdam,839,1188
+2617554,1994-04-23T18:00:00+00:00,True,NL2,32,Fortuna Sittard,385,ADO Den Haag,1268,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1188,21836
+2222146,1994-08-19T17:30:00+00:00,True,NLP,3,Fortuna Sittard,385,Roda JC Kerkrade,192,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,300
+2621943,1994-08-27T17:30:00+00:00,True,NL2,1,Heracles Almelo,1304,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,start,Sportpark aan de Bornsestraat,Almelo,15088,1815
+2621950,1994-08-31T18:00:00+00:00,True,NL2,2,Fortuna Sittard,385,Excelsior Rotterdam,798,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,3787
+2621959,1994-09-10T17:30:00+00:00,True,NL2,3,FC Den Bosch,404,Fortuna Sittard,385,2-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vliert""",’s-Hertogenbosch,22528,1815
+2621969,1994-09-17T18:00:00+00:00,True,NL2,4,Fortuna Sittard,385,Helmond Sport,500,4-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,2200
+2621975,1994-09-21T17:30:00+00:00,True,NL2,5,RBC Roosendaal,1227,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,"Sportpark ""De Luiten""",Roosendaal,20854,1815
+2621988,1994-09-24T18:00:00+00:00,True,NL2,6,Fortuna Sittard,385,FC Eindhoven,3892,4-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,28277
+2622000,1994-10-01T18:30:00+00:00,True,NL2,7,HFC Haarlem (- 2009),643,Fortuna Sittard,385,1-4,none,none,RegularlyTerminated,,,True,start,Haarlem-Stadion Jan Gijzenkade,Haarlem,23384,1815
+2622006,1994-10-15T19:00:00+00:00,True,NL2,8,Fortuna Sittard,385,FC Emmen,1283,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,6554
+2622016,1994-10-22T18:30:00+00:00,True,NL2,9,VVV-Venlo,1426,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,start,Seacon Stadion - De Koel ,Venlo,20356,1815
+2622025,1994-10-29T19:00:00+00:00,True,NL2,10,Fortuna Sittard,385,AZ Alkmaar,1090,5-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,24526
+2622032,1994-11-05T19:00:00+00:00,True,NL2,11,Fortuna Sittard,385,SC Cambuur Leeuwarden,133,2-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,19270
+2622043,1994-11-12T18:30:00+00:00,True,NL2,12,TOP Oss,1228,Fortuna Sittard,385,0-2,none,none,RegularlyTerminated,,,True,start,Frans Heesen Stadion,Oss,19587,1815
+2622050,1994-11-19T19:00:00+00:00,True,NL2,13,Fortuna Sittard,385,PEC Zwolle,1269,5-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,23388
+2622061,1994-11-26T18:30:00+00:00,True,NL2,14,De Graafschap Doetinchem,642,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,3742,1815
+2622068,1994-12-03T19:00:00+00:00,True,NL2,15,Fortuna Sittard,385,SC Telstar,1434,3-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,20639
+2622078,1994-12-17T18:30:00+00:00,True,NL2,16,SC Veendam (- 2013),1284,Fortuna Sittard,385,3-2,none,none,RegularlyTerminated,,,True,start,Gjaltema Stadion aan de Langeleegte,Veendam,2193,1815
+2622087,1995-01-14T19:00:00+00:00,True,NL2,17,Fortuna Sittard,385,Heracles Almelo,1304,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,15088
+2622094,1995-01-21T18:30:00+00:00,True,NL2,18,Excelsior Rotterdam,798,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""Woudestein""",Rotterdam,3787,1815
+2622119,1995-02-11T19:00:00+00:00,True,NL2,21,Fortuna Sittard,385,RBC Roosendaal,1227,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,20854
+2622130,1995-02-15T18:30:00+00:00,True,NL2,22,Fortuna Sittard,385,ADO Den Haag,1268,3-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,503
+2622141,1995-02-18T18:30:00+00:00,True,NL2,23,FC Eindhoven,3892,Fortuna Sittard,385,1-2,none,none,RegularlyTerminated,,,True,start,Jan Louwers Stadion,Eindhoven,28277,1815
+2622153,1995-03-04T19:00:00+00:00,True,NL2,24,Fortuna Sittard,385,HFC Haarlem (- 2009),643,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,3912
+2622103,1995-03-08T19:00:00+00:00,True,NL2,19,Fortuna Sittard,385,FC Den Bosch,404,4-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,22528
+2622159,1995-03-11T18:30:00+00:00,True,NL2,25,FC Emmen,1283,Fortuna Sittard,385,3-2,none,none,RegularlyTerminated,,,True,start,De Oude Meerdijk,Emmen,6554,1815
+2622169,1995-03-18T19:00:00+00:00,True,NL2,26,Fortuna Sittard,385,VVV-Venlo,1426,2-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,20356
+2622175,1995-03-26T12:30:00+00:00,True,NL2,27,ADO Den Haag,1268,Fortuna Sittard,385,1-3,none,none,RegularlyTerminated,,,True,start,Zuiderparkstadion,Den Haag,503,1815
+2622187,1995-04-01T17:30:00+00:00,True,NL2,28,AZ Alkmaar,1090,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,1426,1815
+2622194,1995-04-08T17:30:00+00:00,True,NL2,29,SC Cambuur Leeuwarden,133,Fortuna Sittard,385,0-2,none,none,RegularlyTerminated,,,True,start,Cambuurstadion,,27528,1815
+2622205,1995-04-14T18:00:00+00:00,True,NL2,30,Fortuna Sittard,385,TOP Oss,1228,0-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,19587
+2622221,1995-04-28T17:30:00+00:00,True,NL2,32,PEC Zwolle,1269,Fortuna Sittard,385,0-3,none,none,RegularlyTerminated,,,True,bench,MAC³PARK stadion,Zwolle,24526,1815
+2622232,1995-05-06T18:00:00+00:00,True,NL2,33,Fortuna Sittard,385,De Graafschap Doetinchem,642,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,3742
+2219699,1995-08-12T17:30:00+00:00,True,NLP,3,MVV Maastricht,384,Fortuna Sittard,385,3-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Geusselt""",Maastricht,14530,1815
+1093840,1995-08-18T18:00:00+00:00,True,NL1,1,Fortuna Sittard,385,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,3
+1093849,1995-08-23T17:30:00+00:00,True,NL1,2,FC Groningen,202,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,5107,1815
+1093862,1995-09-09T17:30:00+00:00,True,NL1,3,Willem II Tilburg,403,Fortuna Sittard,385,4-0,none,none,RegularlyTerminated,,,True,bench,Koning Willem II Stadion,Tilburg,13699,1815
+1093871,1995-09-16T17:30:00+00:00,True,NL1,4,Fortuna Sittard,385,De Graafschap Doetinchem,642,1-0,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,3742
+1093884,1995-09-20T17:30:00+00:00,True,NL1,5,Ajax Amsterdam,610,Fortuna Sittard,385,4-0,none,none,RegularlyTerminated,,,True,start,"Ajax-stadion ""De Meer""",Amsterdam,2029,1815
+1093889,1995-09-23T17:30:00+00:00,True,NL1,6,Fortuna Sittard,385,NEC Nijmegen,467,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,1287
+1093900,1995-10-01T13:30:00+00:00,True,NL1,7,Sparta Rotterdam,468,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,start,Spartastadion Het Kasteel,Rotterdam,573,1815
+1093909,1995-10-04T19:00:00+00:00,True,NL1,8,Fortuna Sittard,385,Go Ahead Eagles,1435,2-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,24195
+1093912,1995-10-14T18:30:00+00:00,True,NL1,9,FC Utrecht,200,Fortuna Sittard,385,2-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,20639,1815
+1093926,1995-10-21T18:30:00+00:00,True,NL1,10,Fortuna Sittard,385,SC Heerenveen,306,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,498
+1093932,1995-10-25T18:30:00+00:00,True,NL1,11,NAC Breda,132,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,start,NAC-stadion aan de Beatrixstraat,Breda,3319,1815
+1093947,1995-10-29T13:30:00+00:00,True,NL1,12,Vitesse Arnhem,499,Fortuna Sittard,385,5-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""Nieuw-Monnikenhuize""",Arnhem,13973,1815
+1093949,1995-11-03T23:00:00+00:00,True,NL1,13,Fortuna Sittard,385,FC Twente Enschede,317,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,19554
+1093965,1995-11-19T13:30:00+00:00,True,NL1,14,FC Volendam,724,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,start,Kras Stadion,Volendam,24131,1815
+1093968,1995-11-23T23:00:00+00:00,True,NL1,15,Fortuna Sittard,385,Feyenoord Rotterdam,234,1-0,none,none,RegularlyTerminated,,,True,start,Fortuna Sittard Stadion,Sittard,1815,83
+2219539,1995-11-28T18:30:00+00:00,True,NLP,6,Go Ahead Eagles,1435,Fortuna Sittard,385,5-6,n.E.,after_shootout,RegularlyTerminated,,,True,start,De Adelaarshorst,Deventer,24195,1815
+1093975,1995-11-30T23:00:00+00:00,True,NL1,16,Roda JC Kerkrade,192,Fortuna Sittard,385,1-1,none,none,RegularlyTerminated,,,True,start,Gemeentelijk Sportpark Kaalheide,Kerkrade,300,1815
+1093984,1995-12-08T23:00:00+00:00,True,NL1,17,Fortuna Sittard,385,RKC Waalwijk,235,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,24534
+1093990,1995-12-16T18:30:00+00:00,True,NL1,18,PSV Eindhoven,383,Fortuna Sittard,385,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,1815
+1094000,1995-12-22T23:00:00+00:00,True,NL1,19,Fortuna Sittard,385,FC Groningen,202,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,5107
+1094011,1996-01-19T23:00:00+00:00,True,NL1,20,Fortuna Sittard,385,Willem II Tilburg,403,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,13699
+2219553,1996-01-24T19:00:00+00:00,True,NLP,7,VVV-Venlo,1426,Fortuna Sittard,385,4-3,n.E.,after_shootout,RegularlyTerminated,,,True,start,Seacon Stadion - De Koel ,Venlo,18495,1815
+1094023,1996-02-06T23:00:00+00:00,True,NL1,21,De Graafschap Doetinchem,642,Fortuna Sittard,385,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,19270,1815
+1094030,1996-02-23T23:00:00+00:00,True,NL1,24,Fortuna Sittard,385,Sparta Rotterdam,468,0-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,573
+1094037,1996-03-01T23:00:00+00:00,True,NL1,25,Go Ahead Eagles,1435,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,start,De Adelaarshorst,Deventer,24195,1815
+1094055,1996-03-12T23:00:00+00:00,True,NL1,22,Fortuna Sittard,385,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,2029
+1094059,1996-03-15T23:00:00+00:00,True,NL1,27,Fortuna Sittard,385,NAC Breda,132,2-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,3319
+1094070,1996-03-22T23:00:00+00:00,True,NL1,28,SC Heerenveen,306,Fortuna Sittard,385,5-1,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,1815
+1094134,1996-04-27T22:00:00+00:00,True,NL1,33,Fortuna Sittard,385,Roda JC Kerkrade,192,1-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,300
+1047944,1996-08-20T22:00:00+00:00,True,NL1,1,Sparta Rotterdam,468,Fortuna Sittard,385,0-0,none,none,RegularlyTerminated,,,True,start,Spartastadion Het Kasteel,Rotterdam,573,1815
+1047954,1996-08-23T22:00:00+00:00,True,NL1,2,Willem II Tilburg,403,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,657,1815
+1047972,1996-09-02T22:00:00+00:00,True,NL1,4,Fortuna Sittard,385,Feyenoord Rotterdam,234,0-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,83
+1047982,1996-09-06T22:00:00+00:00,True,NL1,5,AZ Alkmaar,1090,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,1426,1815
+1047989,1996-09-13T22:00:00+00:00,True,NL1,6,Fortuna Sittard,385,FC Utrecht,200,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,13973
+1048000,1996-09-20T22:00:00+00:00,True,NL1,7,Fortuna Sittard,385,FC Volendam,724,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,25863
+1047961,1996-09-26T22:00:00+00:00,True,NL1,3,Fortuna Sittard,385,SC Heerenveen,306,2-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,498
+1048006,1996-09-27T22:00:00+00:00,True,NL1,8,Roda JC Kerkrade,192,Fortuna Sittard,385,0-1,none,none,RegularlyTerminated,,,True,start,Gemeentelijk Sportpark Kaalheide,Kerkrade,300,1815
+1048015,1996-10-07T22:00:00+00:00,True,NL1,9,Fortuna Sittard,385,De Graafschap Doetinchem,642,0-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,19270
+1048024,1996-10-10T22:00:00+00:00,True,NL1,10,Fortuna Sittard,385,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,3
+1048567,1997-02-22T23:00:00+00:00,True,NL1,22,FC Volendam,724,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,bench,Kras Stadion,Volendam,25863,1815
+1048574,1997-02-28T23:00:00+00:00,True,NL1,23,Fortuna Sittard,385,Willem II Tilburg,403,2-0,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,657
+1048585,1997-03-07T23:00:00+00:00,True,NL1,24,Fortuna Sittard,385,Roda JC Kerkrade,192,0-3,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,500
+1048599,1997-03-21T23:00:00+00:00,True,NL1,26,Fortuna Sittard,385,Sparta Rotterdam,468,2-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,25994
+1048608,1997-04-04T22:00:00+00:00,True,NL1,27,Fortuna Sittard,385,FC Groningen,202,0-2,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,1478
+1048636,1997-05-02T22:00:00+00:00,True,NL1,30,FC Twente Enschede,317,Fortuna Sittard,385,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""Het Diekman""",Enschede,302,1815
+1048645,1997-05-09T22:00:00+00:00,True,NL1,31,Fortuna Sittard,385,NEC Nijmegen,467,3-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,6554
+1048658,1997-05-16T22:00:00+00:00,True,NL1,32,Vitesse Arnhem,499,Fortuna Sittard,385,2-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""Nieuw-Monnikenhuize""",Arnhem,573,1815
+1048669,1997-05-24T22:00:00+00:00,True,NL1,33,Fortuna Sittard,385,Ajax Amsterdam,610,2-1,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,1815,2029
+1046996,1997-08-21T22:00:00+00:00,True,NL1,2,Fortuna Sittard,385,Ajax Amsterdam,610,0-5,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,502,179
+1047006,1997-08-29T22:00:00+00:00,True,NL1,3,Fortuna Sittard,385,RKC Waalwijk,235,0-3,none,none,RegularlyTerminated,,,True,bench,"Stadion ""De Baandert""",Sittard,502,508
+1047021,1997-09-09T22:00:00+00:00,True,NL1,4,Sparta Rotterdam,468,Fortuna Sittard,385,1-1,none,none,RegularlyTerminated,,,True,start,Spartastadion Het Kasteel,Rotterdam,25863,502
+1047025,1997-09-12T22:00:00+00:00,True,NL1,5,Willem II Tilburg,403,Fortuna Sittard,385,0-0,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,501,502
+1047032,1997-09-18T22:00:00+00:00,True,NL1,6,Fortuna Sittard,385,De Graafschap Doetinchem,642,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,19270
+1047040,1997-09-22T22:00:00+00:00,True,NL1,6,PSV Eindhoven,383,Fortuna Sittard,385,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,502
+1047052,1997-09-26T22:00:00+00:00,True,NL1,8,Fortuna Sittard,385,Vitesse Arnhem,499,1-7,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,1815,573
+1047068,1997-10-13T22:00:00+00:00,True,NL1,10,FC Volendam,724,Fortuna Sittard,385,0-3,none,none,RegularlyTerminated,,,True,start,Kras Stadion,Volendam,3442,502
+1047074,1997-10-16T22:00:00+00:00,True,NL1,10,Fortuna Sittard,385,FC Groningen,202,4-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,3319
+1047084,1997-10-25T22:00:00+00:00,True,NL1,11,Vitesse Arnhem,499,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Nieuw-Monnikenhuize""",Arnhem,573,502
+1047089,1997-10-28T23:00:00+00:00,True,NL1,12,Feyenoord Rotterdam,234,Fortuna Sittard,385,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,2120,502
+1047096,1997-10-31T23:00:00+00:00,True,NL1,13,Fortuna Sittard,385,NEC Nijmegen,467,0-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,657
+1047112,1997-11-14T23:00:00+00:00,True,NL1,14,Fortuna Sittard,385,SC Heerenveen,306,3-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,498
+1047123,1997-11-21T23:00:00+00:00,True,NL1,16,NAC Breda,132,Fortuna Sittard,385,3-1,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,2324,502
+1047133,1997-11-29T23:00:00+00:00,True,NL1,17,Ajax Amsterdam,610,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,179,502
+1047139,1997-12-02T23:00:00+00:00,True,NL1,17,Fortuna Sittard,385,FC Volendam,724,3-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,3442
+1047141,1997-12-05T23:00:00+00:00,True,NL1,18,Fortuna Sittard,385,FC Twente Enschede,317,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,302
+1047152,1997-12-13T23:00:00+00:00,True,NL1,19,RKC Waalwijk,235,Fortuna Sittard,385,1-2,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,508,502
+1047156,1997-12-18T23:00:00+00:00,True,NL1,19,Fortuna Sittard,385,Roda JC Kerkrade,192,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,500
+1047164,1998-02-04T23:00:00+00:00,True,NL1,20,Fortuna Sittard,385,Sparta Rotterdam,468,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,25863
+1047187,1998-02-27T23:00:00+00:00,True,NL1,23,De Graafschap Doetinchem,642,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,19270,502
+1047194,1998-03-05T23:00:00+00:00,True,NL1,24,Fortuna Sittard,385,MVV Maastricht,384,4-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,3742
+1047201,1998-03-12T23:00:00+00:00,True,NL1,24,Roda JC Kerkrade,192,Fortuna Sittard,385,0-0,none,none,RegularlyTerminated,,,True,start,Gemeentelijk Sportpark Kaalheide,Kerkrade,1426,502
+1047208,1998-03-19T23:00:00+00:00,True,NL1,25,Fortuna Sittard,385,FC Utrecht,200,3-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,496
+1047216,1998-03-24T23:00:00+00:00,True,NL1,26,Fortuna Sittard,385,Feyenoord Rotterdam,234,0-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,2120
+2196557,1998-03-31T18:00:00+00:00,True,NLP,7,SC Heerenveen,306,Fortuna Sittard,385,3-0,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,502
+1047245,1998-04-07T22:00:00+00:00,True,NL1,29,FC Utrecht,200,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,496,502
+1047246,1998-04-10T22:00:00+00:00,True,NL1,29,NEC Nijmegen,467,Fortuna Sittard,385,2-2,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,657,502
+1047254,1998-04-16T22:00:00+00:00,True,NL1,30,MVV Maastricht,384,Fortuna Sittard,385,1-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Geusselt""",Maastricht,3742,502
+1047264,1998-04-21T22:00:00+00:00,True,NL1,31,Fortuna Sittard,385,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,3
+1047268,1998-04-24T22:00:00+00:00,True,NL1,32,SC Heerenveen,306,Fortuna Sittard,385,2-2,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,502
+1047289,1998-05-09T22:00:00+00:00,True,NL1,34,FC Groningen,202,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,1478,502
+2233664,1998-07-18T12:00:00+00:00,False,UI,5,Fortuna Sittard,385,Vorskla Poltava,2740,3-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,100869
+2233665,1998-07-25T12:00:00+00:00,False,UI,6,Vorskla Poltava,2740,Fortuna Sittard,385,2-2,none,none,RegularlyTerminated,,,True,start,Vorskla im. Oleksiy Butovskyi,Poltava,100869,502
+986526,1998-07-29T18:00:00+00:00,True,UI,7,Fortuna Sittard,385,Red Bull Salzburg,409,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""986527"", ""home"": 3, ""away"": 1, ""homeClubId"": ""409"", ""awayClubId"": ""385"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,"Stadion ""De Baandert""",Sittard,502,128
+986527,1998-08-05T16:00:00+00:00,True,UI,8,Red Bull Salzburg,409,Fortuna Sittard,385,3-1,none,none,RegularlyTerminated,"{""gameId"": ""986526"", ""home"": 2, ""away"": 1, ""homeClubId"": ""385"", ""awayClubId"": ""409"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Lehener Stadion,,128,502
+1025265,1998-08-21T18:00:00+00:00,True,NL1,1,Fortuna Sittard,385,Feyenoord Rotterdam,234,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,2120
+1025275,1998-08-29T17:30:00+00:00,True,NL1,2,Willem II Tilburg,403,Fortuna Sittard,385,1-0,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,501,502
+1025287,1998-09-09T18:00:00+00:00,True,NL1,3,Fortuna Sittard,385,Vitesse Arnhem,499,0-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,3033
+1025293,1998-09-12T17:30:00+00:00,True,NL1,4,Fortuna Sittard,385,AZ Alkmaar,1090,2-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,4715
+1025305,1998-09-20T12:30:00+00:00,True,NL1,5,FC Utrecht,200,Fortuna Sittard,385,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,496,502
+1025314,1998-09-23T18:00:00+00:00,True,NL1,6,Fortuna Sittard,385,Ajax Amsterdam,610,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,179
+1025316,1998-09-26T17:30:00+00:00,True,NL1,7,Fortuna Sittard,385,MVV Maastricht,384,0-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,20854
+1025326,1998-10-02T17:30:00+00:00,True,NL1,8,PSV Eindhoven,383,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,461,502
+1025338,1998-10-17T17:30:00+00:00,True,NL1,9,Fortuna Sittard,385,Sparta Rotterdam,468,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,25863
+1025344,1998-10-23T18:00:00+00:00,True,NL1,10,Roda JC Kerkrade,192,Fortuna Sittard,385,5-3,none,none,RegularlyTerminated,,,True,start,Gemeentelijk Sportpark Kaalheide,Kerkrade,718,502
+2195461,1998-10-27T19:00:00+00:00,True,NLP,5,Fortuna Sittard,385,RKC Waalwijk,235,5-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,500
+1025351,1998-10-30T19:00:00+00:00,True,NL1,11,Fortuna Sittard,385,FC Twente Enschede,317,0-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,302
+1025363,1998-11-08T17:00:00+00:00,True,NL1,12,SC Heerenveen,306,Fortuna Sittard,385,2-0,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,502
+1025371,1998-11-11T19:00:00+00:00,True,NL1,13,Fortuna Sittard,385,De Graafschap Doetinchem,642,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,19270
+1025572,1998-11-21T18:30:00+00:00,True,NL1,15,NAC Breda,132,Fortuna Sittard,385,1-1,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,13973,502
+1025394,1998-11-27T19:00:00+00:00,True,NL1,16,SC Cambuur Leeuwarden,133,Fortuna Sittard,385,3-1,none,none,RegularlyTerminated,,,True,start,Cambuurstadion,,1428,502
+1025404,1998-12-03T19:00:00+00:00,True,NL1,17,Fortuna Sittard,385,RKC Waalwijk,235,3-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,500
+1025414,1998-12-11T19:00:00+00:00,True,NL1,18,MVV Maastricht,384,Fortuna Sittard,385,3-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Geusselt""",Maastricht,20854,502
+1025430,1998-12-20T17:00:00+00:00,True,NL1,19,NEC Nijmegen,467,Fortuna Sittard,385,0-3,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,657,502
+2195475,1999-02-02T19:00:00+00:00,True,NLP,6,FC Twente Enschede,317,Fortuna Sittard,385,2-5,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,302,502
+1025570,1999-02-06T18:30:00+00:00,True,NL1,20,Fortuna Sittard,385,NAC Breda,132,2-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,13973
+1025442,1999-02-17T19:00:00+00:00,True,NL1,21,RKC Waalwijk,235,Fortuna Sittard,385,0-0,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,500,502
+1025446,1999-02-20T18:30:00+00:00,True,NL1,21,Fortuna Sittard,385,SC Cambuur Leeuwarden,133,2-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,1428
+1025464,1999-03-06T19:00:00+00:00,True,NL1,23,Vitesse Arnhem,499,Fortuna Sittard,385,1-2,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,2324,502
+2195482,1999-03-09T19:00:00+00:00,True,NLP,7,Fortuna Sittard,385,FC Emmen,1283,3-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,1873
+1025480,1999-03-17T19:00:00+00:00,True,NL1,24,Fortuna Sittard,385,FC Utrecht,200,3-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,496
+1025485,1999-03-20T18:30:00+00:00,True,NL1,25,AZ Alkmaar,1090,Fortuna Sittard,385,0-3,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,4715,502
+1025494,1999-04-02T18:00:00+00:00,True,NL1,26,Fortuna Sittard,385,SC Heerenveen,306,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,498
+1025503,1999-04-07T18:00:00+00:00,True,NL1,27,Fortuna Sittard,385,Willem II Tilburg,403,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,501
+2195486,1999-04-13T18:00:00+00:00,True,NLP,8,PSV Eindhoven,383,Fortuna Sittard,385,1-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,461,502
+1025521,1999-04-18T16:00:00+00:00,True,NL1,28,Ajax Amsterdam,610,Fortuna Sittard,385,1-3,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,3193,502
+1025530,1999-04-25T12:30:00+00:00,True,NL1,30,Fortuna Sittard,385,Roda JC Kerkrade,192,0-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,718
+1025534,1999-05-01T17:30:00+00:00,True,NL1,31,FC Twente Enschede,317,Fortuna Sittard,385,2-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,302,502
+1025542,1999-05-07T18:00:00+00:00,True,NL1,32,Fortuna Sittard,385,PSV Eindhoven,383,6-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Baandert""",Sittard,502,461
+1025556,1999-05-16T12:30:00+00:00,True,NL1,33,Sparta Rotterdam,468,Fortuna Sittard,385,5-0,none,none,RegularlyTerminated,,,True,start,Woudestein,Rotterdam,3786,502
+1016120,1999-08-14T17:30:00+00:00,True,NL1,1,PSV Eindhoven,383,MVV Maastricht,384,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,20854
+1016130,1999-08-22T16:00:00+00:00,True,NL1,2,Vitesse Arnhem,499,PSV Eindhoven,383,1-6,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,2324,301
+1160672,1999-08-25T18:00:00+00:00,True,CLQ,6,PSV Eindhoven,383,FC Zimbru Chisinau,2714,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,4363
+1016134,1999-08-28T17:30:00+00:00,True,NL1,3,PSV Eindhoven,383,Fortuna Sittard,385,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,502
+1016146,1999-09-12T16:00:00+00:00,True,NL1,4,De Graafschap Doetinchem,642,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,1071,301
+984677,1999-09-15T18:45:00+00:00,True,CL,1,FC Bayern Munich,27,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,Olympiastadion München,München,92,301
+1016160,1999-09-25T18:00:00+00:00,True,NL1,6,PSV Eindhoven,383,Willem II Tilburg,403,6-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,501
+1016171,1999-10-02T17:30:00+00:00,True,NL1,7,PSV Eindhoven,383,Sparta Rotterdam,468,7-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,3786
+1016182,1999-10-13T18:00:00+00:00,True,NL1,8,RKC Waalwijk,235,PSV Eindhoven,383,1-6,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,500,301
+1016465,1999-10-17T12:30:00+00:00,True,NL1,9,PSV Eindhoven,383,FC Den Bosch,404,7-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,7850
+985145,1999-10-20T18:45:00+00:00,True,CL,4,Rangers FC,124,PSV Eindhoven,383,4-1,none,none,RegularlyTerminated,,,True,start,Ibrox Stadium,Glasgow,3,301
+1016469,1999-10-23T17:30:00+00:00,True,NL1,10,PSV Eindhoven,383,FC Twente Enschede,317,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1883
+985143,1999-10-26T18:45:00+00:00,True,CL,5,PSV Eindhoven,383,FC Bayern Munich,27,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,92
+1016592,1999-10-31T17:00:00+00:00,True,NL1,11,AZ Alkmaar,1090,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,3241,301
+985140,1999-11-03T19:45:00+00:00,True,CL,6,Valencia CF,1049,PSV Eindhoven,383,1-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,526,301
+1016601,1999-11-07T13:30:00+00:00,True,NL1,12,NEC Nijmegen,467,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,657,301
+1016642,1999-11-21T17:00:00+00:00,True,NL1,13,SC Cambuur Leeuwarden,133,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Cambuurstadion,,1428,301
+1016647,1999-11-28T12:00:00+00:00,True,NL1,14,Feyenoord Rotterdam,234,PSV Eindhoven,383,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,2120,301
+1016661,1999-12-04T18:00:00+00:00,True,NL1,15,PSV Eindhoven,383,Roda JC Kerkrade,192,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,718
+1016668,1999-12-11T23:00:00+00:00,True,NL1,16,FC Utrecht,200,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,496,301
+1016675,1999-12-14T23:00:00+00:00,True,NL1,17,Ajax Amsterdam,610,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,3193,301
+1016679,1999-12-17T23:00:00+00:00,True,NL1,17,PSV Eindhoven,383,SC Heerenveen,306,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,498
+1016949,1999-12-20T23:00:00+00:00,True,NL1,18,MVV Maastricht,384,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Geusselt""",Maastricht,20854,301
+1166425,2000-01-28T23:00:00+00:00,True,NLP,7,PSV Eindhoven,383,Vitesse Arnhem,499,0-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,439
+1016959,2000-02-02T23:00:00+00:00,True,NL1,19,PSV Eindhoven,383,Feyenoord Rotterdam,234,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,2120
+1016967,2000-02-05T23:00:00+00:00,True,NL1,20,FC Den Bosch,404,PSV Eindhoven,383,2-6,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vliert""",’s-Hertogenbosch,7850,301
+1016974,2000-02-09T23:00:00+00:00,True,NL1,21,PSV Eindhoven,383,Ajax Amsterdam,610,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,3193
+1016978,2000-02-12T23:00:00+00:00,True,NL1,21,SC Heerenveen,306,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,301
+1016985,2000-02-18T23:00:00+00:00,True,NL1,22,PSV Eindhoven,383,Vitesse Arnhem,499,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,439
+1016992,2000-02-24T23:00:00+00:00,True,NL1,23,Roda JC Kerkrade,192,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Gemeentelijk Sportpark Kaalheide,Kerkrade,718,301
+1017014,2000-03-11T23:00:00+00:00,True,NL1,25,PSV Eindhoven,383,FC Utrecht,200,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,496
+1017017,2000-03-17T23:00:00+00:00,True,NL1,26,PSV Eindhoven,383,De Graafschap Doetinchem,642,6-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,16350
+1017025,2000-03-23T23:00:00+00:00,True,NL1,27,Willem II Tilburg,403,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,501,301
+1017036,2000-03-31T22:00:00+00:00,True,NL1,28,PSV Eindhoven,383,AZ Alkmaar,1090,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,3241
+1017058,2000-04-15T22:00:00+00:00,True,NL1,30,PSV Eindhoven,383,SC Cambuur Leeuwarden,133,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1428
+1017150,2000-04-20T22:00:00+00:00,True,NL1,31,FC Twente Enschede,317,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,1883,301
+1017166,2000-04-29T22:00:00+00:00,True,NL1,32,PSV Eindhoven,383,RKC Waalwijk,235,7-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,500
+1017170,2000-05-06T22:00:00+00:00,True,NL1,33,Sparta Rotterdam,468,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,Spartastadion Het Kasteel,Rotterdam,2190,301
+1017260,2000-05-13T22:00:00+00:00,True,NL1,34,PSV Eindhoven,383,NEC Nijmegen,467,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,2960
+1027005,2000-08-13T16:00:00+00:00,True,NLSC,1,PSV Eindhoven,383,Roda JC Kerkrade,192,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,301,718
+1015051,2000-08-18T22:00:00+00:00,True,NL1,1,De Graafschap Doetinchem,642,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,16350,301
+1015155,2000-08-26T22:00:00+00:00,True,NL1,2,FC Utrecht,200,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,1479,301
+1015160,2000-09-04T22:00:00+00:00,True,NL1,3,PSV Eindhoven,383,Willem II Tilburg,403,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,5107
+1015167,2000-09-07T22:00:00+00:00,True,NL1,4,Fortuna Sittard,385,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Fortuna Sittard Stadion,Sittard,3794,301
+990064,2000-09-13T18:45:00+00:00,True,CL,1,PSV Eindhoven,383,Dynamo Kyiv,338,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,5563
+1015176,2000-09-15T22:00:00+00:00,True,NL1,5,PSV Eindhoven,383,Sparta Rotterdam,468,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,2190
+990088,2000-09-19T18:45:00+00:00,True,CL,2,RSC Anderlecht,58,PSV Eindhoven,383,1-0,none,none,RegularlyTerminated,,,True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),7,301
+990111,2000-09-26T18:45:00+00:00,True,CL,3,PSV Eindhoven,383,Manchester United,985,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,4
+1015191,2000-09-30T22:00:00+00:00,True,NL1,7,FC Groningen,202,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,1478,301
+1015200,2000-10-13T22:00:00+00:00,True,NL1,8,PSV Eindhoven,383,NEC Nijmegen,467,0-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,507
+990125,2000-10-18T18:45:00+00:00,True,CL,4,Manchester United,985,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,301
+990138,2000-10-24T18:45:00+00:00,True,CL,5,Dynamo Kyiv,338,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,NSK Olimpiskyi,Kyiv,5563,301
+1015218,2000-10-28T22:00:00+00:00,True,NL1,10,PSV Eindhoven,383,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,501
+1015223,2000-10-31T23:00:00+00:00,True,NL1,10,PSV Eindhoven,383,Vitesse Arnhem,499,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,439
+1015226,2000-11-03T23:00:00+00:00,True,NL1,11,FC Twente Enschede,317,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,1883,301
+990153,2000-11-08T19:45:00+00:00,True,CL,6,PSV Eindhoven,383,RSC Anderlecht,58,2-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,7
+1015326,2000-11-11T23:00:00+00:00,True,NL1,11,PSV Eindhoven,383,Feyenoord Rotterdam,234,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,502
+1015336,2000-11-17T23:00:00+00:00,True,NL1,12,SC Heerenveen,306,PSV Eindhoven,383,1-4,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,301
+2264735,2000-11-23T13:00:00+00:00,False,UEFA,5,PSV Eindhoven,383,PAOK Thessaloniki,1091,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1154
+1015344,2000-11-25T23:00:00+00:00,True,NL1,13,PSV Eindhoven,383,NAC Breda,132,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,573
+1015354,2000-11-30T23:00:00+00:00,True,NL1,14,Roda JC Kerkrade,192,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,718,301
+2264736,2000-12-07T13:00:00+00:00,False,UEFA,6,PAOK Thessaloniki,1091,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Kaftanzoglio Stadio,Thessaloniki,1154,301
+1015210,2000-12-11T23:00:00+00:00,True,NL1,9,RKC Waalwijk,235,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,500,301
+1015522,2000-12-16T23:00:00+00:00,True,NL1,18,AZ Alkmaar,1090,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,6832,301
+1015529,2000-12-20T23:00:00+00:00,True,NL1,18,PSV Eindhoven,383,Fortuna Sittard,385,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,3794
+1154574,2001-01-23T23:00:00+00:00,True,NLP,6,PSV Eindhoven,383,FC Den Bosch,404,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1283
+1015533,2001-01-30T23:00:00+00:00,True,NL1,19,PSV Eindhoven,383,FC Groningen,202,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1478
+1015604,2001-02-03T23:00:00+00:00,True,NL1,20,Sparta Rotterdam,468,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Spartastadion Het Kasteel,Rotterdam,2190,301
+1154582,2001-02-07T19:30:00+00:00,True,NLP,7,Roda JC Kerkrade,192,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,718,301
+1015610,2001-02-09T23:00:00+00:00,True,NL1,21,PSV Eindhoven,383,AZ Alkmaar,1090,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,6832
+2264747,2001-02-15T19:00:00+00:00,True,UEFA,7,PSV Eindhoven,383,Parma Calcio 1913,130,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2264748"", ""home"": 3, ""away"": 2, ""homeClubId"": ""130"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Philips Stadion,Eindhoven,301,5432
+1015616,2001-02-16T23:00:00+00:00,True,NL1,21,NAC Breda,132,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,573,301
+2264748,2001-02-22T18:15:00+00:00,True,UEFA,8,Parma Calcio 1913,130,PSV Eindhoven,383,3-2,none,none,RegularlyTerminated,"{""gameId"": ""2264747"", ""home"": 2, ""away"": 1, ""homeClubId"": ""383"", ""awayClubId"": ""130"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Ennio Tardini,Parma,5432,301
+1015626,2001-02-24T23:00:00+00:00,True,NL1,22,Feyenoord Rotterdam,234,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,502,301
+1015632,2001-03-02T23:00:00+00:00,True,NL1,23,PSV Eindhoven,383,Roda JC Kerkrade,192,0-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,718
+940788,2001-03-15T19:30:00+00:00,True,UEFA,10,PSV Eindhoven,383,1.FC Kaiserslautern,2,0-1,none,none,RegularlyTerminated,"{""gameId"": ""940787"", ""home"": 1, ""away"": 0, ""homeClubId"": ""2"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,301,23
+1015743,2001-03-17T23:00:00+00:00,True,NL1,25,PSV Eindhoven,383,FC Utrecht,200,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1479
+1015745,2001-03-30T22:00:00+00:00,True,NL1,26,PSV Eindhoven,383,FC Twente Enschede,317,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1883
+1015761,2001-04-07T22:00:00+00:00,True,NL1,27,Ajax Amsterdam,610,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,501,301
+1154586,2001-04-11T18:30:00+00:00,True,NLP,8,SC Heerenveen,306,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,301
+1015768,2001-04-14T22:00:00+00:00,True,NL1,28,Vitesse Arnhem,499,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,439,301
+1015771,2001-04-19T22:00:00+00:00,True,NL1,29,PSV Eindhoven,383,RKC Waalwijk,235,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,500
+1015873,2001-04-27T22:00:00+00:00,True,NL1,30,Willem II Tilburg,403,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,5107,301
+1015880,2001-05-04T22:00:00+00:00,True,NL1,31,PSV Eindhoven,383,SC Heerenveen,306,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,498
+1015888,2001-05-10T22:00:00+00:00,True,NL1,32,RBC Roosendaal,1227,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Atik Stadion,Roosendaal,505,301
+1015897,2001-05-19T22:00:00+00:00,True,NL1,33,PSV Eindhoven,383,De Graafschap Doetinchem,642,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,3857
+1154588,2001-05-24T16:00:00+00:00,True,NLP,9,PSV Eindhoven,383,FC Twente Enschede,317,3-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,301,1883
+1027004,2001-08-12T12:30:00+00:00,True,NLSC,1,PSV Eindhoven,383,FC Twente Enschede,317,3-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,301,6210
+1014315,2001-08-18T17:00:00+00:00,True,NL1,1,FC Groningen,202,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,9102,301
+1014366,2001-08-22T18:00:00+00:00,True,NL1,2,PSV Eindhoven,383,FC Den Bosch,404,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,499
+1014471,2001-08-25T17:30:00+00:00,True,NL1,3,Willem II Tilburg,403,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,5107,301
+1014573,2001-09-08T17:30:00+00:00,True,NL1,4,PSV Eindhoven,383,Fortuna Sittard,385,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,13870
+1014648,2001-09-15T17:30:00+00:00,True,NL1,5,NAC Breda,132,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,573,301
+1023489,2001-09-19T18:45:00+00:00,True,CL,2,PSV Eindhoven,383,Galatasaray,141,3-1,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,301,805
+1014657,2001-09-22T17:30:00+00:00,True,NL1,6,SC Heerenveen,306,PSV Eindhoven,383,4-1,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,301
+1023506,2001-09-26T18:45:00+00:00,True,CL,3,PSV Eindhoven,383,SS Lazio,398,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,628
+1173380,2001-12-06T19:00:00+00:00,True,UEFA,6,PSV Eindhoven,383,PAOK Thessaloniki,1091,4-1,none,none,RegularlyTerminated,,,True,bench,Philips Stadion,Eindhoven,301,1154
+1014861,2001-12-09T13:30:00+00:00,True,NL1,17,PSV Eindhoven,383,FC Twente Enschede,317,1-0,none,none,RegularlyTerminated,,,True,bench,Philips Stadion,Eindhoven,301,6210
+1154243,2001-12-11T23:00:00+00:00,True,NLP,6,RKC Waalwijk,235,PSV Eindhoven,383,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,500,301
+1014870,2001-12-16T13:30:00+00:00,True,NL1,18,Feyenoord Rotterdam,234,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,502,301
+1014874,2001-12-22T18:30:00+00:00,True,NL1,19,PSV Eindhoven,383,FC Groningen,202,8-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,9102
+1014889,2002-01-26T18:30:00+00:00,True,NL1,20,PSV Eindhoven,383,NAC Breda,132,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,573
+1154245,2002-01-29T23:00:00+00:00,True,NLP,7,PSV Eindhoven,383,Feyenoord Rotterdam,234,8-7,n.E.,after_shootout,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,502
+1014896,2002-02-02T18:30:00+00:00,True,NL1,21,Fortuna Sittard,385,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Fortuna Sittard Stadion,Sittard,2312,301
+1014922,2002-02-16T18:30:00+00:00,True,NL1,23,NEC Nijmegen,467,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,507,301
+1173399,2002-02-21T18:00:00+00:00,True,UEFA,7,PSV Eindhoven,383,Leeds United,399,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""1173400"", ""home"": 0, ""away"": 1, ""homeClubId"": ""399"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Philips Stadion,Eindhoven,301,446
+1014933,2002-02-24T14:00:00+00:00,True,NL1,24,PSV Eindhoven,383,FC Utrecht,200,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1479
+1173400,2002-02-28T20:00:00+00:00,True,UEFA,8,Leeds United,399,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,"{""gameId"": ""1173399"", ""home"": 0, ""away"": 0, ""homeClubId"": ""383"", ""awayClubId"": ""399"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Elland Road,Leeds,446,301
+1014947,2002-03-09T18:30:00+00:00,True,NL1,26,PSV Eindhoven,383,Roda JC Kerkrade,192,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,1752
+1173401,2002-03-14T19:15:00+00:00,True,UEFA,9,PSV Eindhoven,383,Feyenoord Rotterdam,234,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""1173402"", ""home"": 4, ""away"": 3, ""homeClubId"": ""234"", ""awayClubId"": ""383"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Philips Stadion,Eindhoven,301,502
+1014959,2002-03-17T13:30:00+00:00,True,NL1,27,Vitesse Arnhem,499,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,597,301
+1173402,2002-03-21T19:15:00+00:00,True,UEFA,10,Feyenoord Rotterdam,234,PSV Eindhoven,383,4-3,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""1173401"", ""home"": 1, ""away"": 1, ""homeClubId"": ""383"", ""awayClubId"": ""234"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,502,301
+1014967,2002-03-24T12:00:00+00:00,True,NL1,28,PSV Eindhoven,383,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,439
+1014944,2002-04-01T11:00:00+00:00,True,NL1,25,PSV Eindhoven,383,SC Heerenveen,306,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,498
+1014908,2002-04-07T12:30:00+00:00,True,NL1,30,FC Den Bosch,404,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vliert""",’s-Hertogenbosch,499,301
+1154250,2002-04-09T22:00:00+00:00,True,NLP,8,Ajax Amsterdam,610,PSV Eindhoven,383,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,439,301
+1014987,2002-04-14T11:00:00+00:00,True,NL1,31,PSV Eindhoven,383,Feyenoord Rotterdam,234,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,502
+1014994,2002-04-20T17:30:00+00:00,True,NL1,32,FC Twente Enschede,317,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,6210,301
+1014980,2002-04-24T18:00:00+00:00,True,NL1,29,PSV Eindhoven,383,Willem II Tilburg,403,6-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,5107
+1015008,2002-04-28T11:00:00+00:00,True,NL1,33,PSV Eindhoven,383,Sparta Rotterdam,468,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,301,570
+1015010,2002-05-05T11:00:00+00:00,True,NL1,34,De Graafschap Doetinchem,642,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,1276,301
+1027003,2002-08-11T16:00:00+00:00,True,NLSC,1,Ajax Amsterdam,610,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,439,506
+1010736,2002-08-17T17:30:00+00:00,True,NL1,1,Excelsior Rotterdam,798,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,"Stadion ""Woudestein""",Rotterdam,2200,506
+1010747,2002-08-24T17:30:00+00:00,True,NL1,2,PSV Eindhoven,383,FC Groningen,202,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,9102
+1010871,2002-08-28T17:30:00+00:00,True,NL1,6,PSV Eindhoven,383,De Graafschap Doetinchem,642,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1269
+1010759,2002-09-10T18:00:00+00:00,True,NL1,3,AZ Alkmaar,1090,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,6832,506
+1010761,2002-09-14T17:30:00+00:00,True,NL1,4,PSV Eindhoven,383,RKC Waalwijk,235,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,500
+1010861,2002-09-21T17:30:00+00:00,True,NL1,5,PEC Zwolle,1269,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,,,508,506
+988684,2002-09-25T18:45:00+00:00,True,CL,2,PSV Eindhoven,383,Arsenal FC,11,0-4,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,280
+988687,2002-10-02T18:45:00+00:00,True,CL,3,PSV Eindhoven,383,Borussia Dortmund,16,1-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,219
+1010970,2002-10-05T17:30:00+00:00,True,NL1,7,NAC Breda,132,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,573,506
+1010978,2002-10-19T17:30:00+00:00,True,NL1,8,PSV Eindhoven,383,Roda JC Kerkrade,192,0-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,499
+988691,2002-10-22T18:45:00+00:00,True,CL,4,Borussia Dortmund,16,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,219,506
+1010989,2002-10-26T18:00:00+00:00,True,NL1,9,NEC Nijmegen,467,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,507,506
+988695,2002-10-30T19:45:00+00:00,True,CL,5,PSV Eindhoven,383,AJ Auxerre,290,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,213
+1011087,2002-11-02T19:00:00+00:00,True,NL1,10,FC Twente Enschede,317,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,1439,506
+1011095,2002-11-09T18:30:00+00:00,True,NL1,11,PSV Eindhoven,383,SC Heerenveen,306,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,498
+988700,2002-11-12T19:45:00+00:00,True,CL,6,Arsenal FC,11,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Highbury,London,280,506
+1011106,2002-11-17T12:00:00+00:00,True,NL1,12,PSV Eindhoven,383,Feyenoord Rotterdam,234,1-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,502
+1012377,2003-01-31T19:00:00+00:00,True,NL1,18,PSV Eindhoven,383,RBC Roosendaal,1227,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,505
+1154025,2003-02-05T13:30:00+00:00,True,NLP,6,ADO Den Haag,1268,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,5409,506
+1012449,2003-02-08T18:30:00+00:00,True,NL1,19,RKC Waalwijk,235,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,500,506
+1012518,2003-02-15T18:30:00+00:00,True,NL1,20,PSV Eindhoven,383,PEC Zwolle,1269,6-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,508
+1012923,2003-02-22T18:30:00+00:00,True,NL1,21,PSV Eindhoven,383,NAC Breda,132,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,573
+1012933,2003-03-01T18:30:00+00:00,True,NL1,22,SC Heerenveen,306,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,506
+1154031,2003-03-05T18:30:00+00:00,True,NLP,7,PSV Eindhoven,383,SC Heerenveen,306,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,498
+1013149,2003-03-08T18:30:00+00:00,True,NL1,23,PSV Eindhoven,383,NEC Nijmegen,467,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,507
+1013160,2003-03-15T18:30:00+00:00,True,NL1,24,Vitesse Arnhem,499,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,497,506
+1013171,2003-03-23T12:00:00+00:00,True,NL1,25,PSV Eindhoven,383,Ajax Amsterdam,610,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,439
+1013181,2003-04-06T12:30:00+00:00,True,NL1,26,Willem II Tilburg,403,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,496,506
+1154034,2003-04-15T17:30:00+00:00,True,NLP,8,FC Utrecht,200,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,510,506
+1013193,2003-04-19T17:30:00+00:00,True,NL1,28,PSV Eindhoven,383,FC Twente Enschede,317,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1439
+1013202,2003-04-26T17:30:00+00:00,True,NL1,29,De Graafschap Doetinchem,642,PSV Eindhoven,383,1-6,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,1269,506
+1013211,2003-05-03T17:30:00+00:00,True,NL1,30,PSV Eindhoven,383,AZ Alkmaar,1090,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,501
+1013222,2003-05-10T17:30:00+00:00,True,NL1,31,PSV Eindhoven,383,Excelsior Rotterdam,798,7-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,2200
+1013235,2003-05-18T11:00:00+00:00,True,NL1,32,Feyenoord Rotterdam,234,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,502,506
+1013242,2003-05-25T12:30:00+00:00,True,NL1,33,PSV Eindhoven,383,FC Utrecht,200,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,510
+1013248,2003-05-29T12:30:00+00:00,True,NL1,34,FC Groningen,202,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,512,506
+1026946,2003-08-10T16:00:00+00:00,True,NLSC,1,PSV Eindhoven,383,FC Utrecht,200,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,506,510
+447,2003-08-15T18:00:00+00:00,True,NL1,1,Roda JC Kerkrade,192,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,499,506
+669,2003-08-23T17:30:00+00:00,True,NL1,2,PSV Eindhoven,383,Willem II Tilburg,403,6-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,496
+874,2003-08-30T17:30:00+00:00,True,NL1,3,FC Twente Enschede,317,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,1439,506
+1094,2003-09-12T22:00:00+00:00,True,NL1,4,PSV Eindhoven,383,FC Utrecht,200,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,510
+6,2003-09-17T18:45:00+00:00,True,CL,1,PSV Eindhoven,383,AS Monaco,162,1-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1229
+1295,2003-09-20T22:00:00+00:00,True,NL1,5,Feyenoord Rotterdam,234,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,502,506
+1489,2003-09-26T22:00:00+00:00,True,NL1,6,PSV Eindhoven,383,AZ Alkmaar,1090,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,501
+161,2003-09-30T18:45:00+00:00,True,CL,2,Deportivo A Coruña,897,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,1556,506
+1689,2003-10-03T22:00:00+00:00,True,NL1,7,ADO Den Haag,1268,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Zuiderparkstadion,Den Haag,5409,506
+2092,2003-10-25T22:00:00+00:00,True,NL1,9,PSV Eindhoven,383,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,439
+3704,2004-01-24T23:00:00+00:00,True,NL1,17,FC Groningen,202,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,512,506
+3859,2004-01-27T23:00:00+00:00,True,NL1,18,PSV Eindhoven,383,PEC Zwolle,1269,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1285
+4012,2004-01-30T23:00:00+00:00,True,NL1,19,PSV Eindhoven,383,Vitesse Arnhem,499,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,597
+1153730,2004-02-04T18:30:00+00:00,True,NLP,6,PSV Eindhoven,383,NAC Breda,132,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1280
+4208,2004-02-07T23:00:00+00:00,True,NL1,20,Ajax Amsterdam,610,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,439,506
+4390,2004-02-13T23:00:00+00:00,True,NL1,21,PSV Eindhoven,383,FC Twente Enschede,317,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1439
+4563,2004-02-20T23:00:00+00:00,True,NL1,22,SC Heerenveen,306,PSV Eindhoven,383,3-2,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,506
+986217,2004-02-26T18:30:00+00:00,True,UEFA,5,AC Perugia Calcio,839,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Renato Curi,Perugia,520,506
+986233,2004-03-03T19:30:00+00:00,True,UEFA,6,PSV Eindhoven,383,AC Perugia Calcio,839,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,520
+4990,2004-03-06T23:00:00+00:00,True,NL1,24,FC Utrecht,200,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,510,506
+986245,2004-03-11T19:30:00+00:00,True,UEFA,7,AJ Auxerre,290,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""986253"", ""home"": 3, ""away"": 0, ""homeClubId"": ""383"", ""awayClubId"": ""290"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Stade de l'Abbé-Deschamps,Auxerre,213,506
+5185,2004-03-13T23:00:00+00:00,True,NL1,25,PSV Eindhoven,383,Feyenoord Rotterdam,234,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,502
+5370,2004-03-19T23:00:00+00:00,True,NL1,26,PSV Eindhoven,383,NAC Breda,132,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1280
+986253,2004-03-25T19:30:00+00:00,True,UEFA,8,PSV Eindhoven,383,AJ Auxerre,290,3-0,none,none,RegularlyTerminated,"{""gameId"": ""986245"", ""home"": 1, ""away"": 1, ""homeClubId"": ""290"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,506,213
+5780,2004-04-02T22:00:00+00:00,True,NL1,28,RKC Waalwijk,235,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,500,506
+986260,2004-04-08T18:45:00+00:00,True,UEFA,9,PSV Eindhoven,383,Newcastle United,762,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""986264"", ""home"": 2, ""away"": 1, ""homeClubId"": ""762"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Philips Stadion,Eindhoven,506,461
+5993,2004-04-09T22:00:00+00:00,True,NL1,29,PSV Eindhoven,383,FC Groningen,202,5-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,512
+986264,2004-04-14T18:45:00+00:00,True,UEFA,10,Newcastle United,762,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,"{""gameId"": ""986260"", ""home"": 1, ""away"": 1, ""homeClubId"": ""383"", ""awayClubId"": ""762"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,St James' Park,Newcastle upon Tyne,461,506
+6198,2004-04-16T22:00:00+00:00,True,NL1,30,PSV Eindhoven,383,NEC Nijmegen,467,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,507
+6406,2004-04-23T22:00:00+00:00,True,NL1,31,RBC Roosendaal,1227,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Atik Stadion,Roosendaal,505,506
+6631,2004-05-01T22:00:00+00:00,True,NL1,32,FC Volendam,724,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,Kras Stadion,Volendam,2205,506
+6836,2004-05-08T22:00:00+00:00,True,NL1,33,PSV Eindhoven,383,ADO Den Haag,1268,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,503
+1003920,2004-08-11T18:30:00+00:00,True,CLQ,5,Red Star Belgrade,159,PSV Eindhoven,383,3-2,none,none,RegularlyTerminated,,,True,start,Rajko Mitić,Belgrade ,2078,506
+26687,2004-08-14T17:30:00+00:00,True,NL1,1,RBC Roosendaal,1227,PSV Eindhoven,383,2-5,none,none,RegularlyTerminated,,,True,start,Atik Stadion,Roosendaal,1478,506
+26698,2004-08-21T17:30:00+00:00,True,NL1,2,PSV Eindhoven,383,AZ Alkmaar,1090,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,501
+1003934,2004-08-25T18:30:00+00:00,True,CLQ,6,PSV Eindhoven,383,Red Star Belgrade,159,5-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,2077
+26706,2004-08-28T17:30:00+00:00,True,NL1,3,NAC Breda,132,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,1280,506
+26716,2004-09-11T17:30:00+00:00,True,NL1,4,PSV Eindhoven,383,RKC Waalwijk,235,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1275
+27442,2004-09-14T18:45:00+00:00,True,CL,1,Arsenal FC,11,PSV Eindhoven,383,1-0,none,none,RegularlyTerminated,,,True,start,Highbury,London,280,506
+26725,2004-09-18T16:30:00+00:00,True,NL1,5,NEC Nijmegen,467,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,507,506
+26731,2004-09-25T17:30:00+00:00,True,NL1,6,PSV Eindhoven,383,SC Heerenveen,306,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1288
+27444,2004-09-29T18:45:00+00:00,True,CL,2,PSV Eindhoven,383,Panathinaikos,265,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,629
+26742,2004-10-02T17:30:00+00:00,True,NL1,7,PSV Eindhoven,383,FC Groningen,202,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,512
+26752,2004-10-16T17:30:00+00:00,True,NL1,8,ADO Den Haag,1268,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,Zuiderparkstadion,Den Haag,1479,506
+27447,2004-10-20T18:45:00+00:00,True,CL,3,Rosenborg BK,195,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Lerkendal Stadion,Trondheim,1762,506
+26764,2004-10-24T10:30:00+00:00,True,NL1,9,PSV Eindhoven,383,Ajax Amsterdam,610,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,439
+27449,2004-11-02T19:45:00+00:00,True,CL,4,PSV Eindhoven,383,Rosenborg BK,195,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1762
+26779,2004-11-07T13:30:00+00:00,True,NL1,11,FC Den Bosch,404,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vliert""",’s-Hertogenbosch,509,506
+26788,2004-11-13T18:30:00+00:00,True,NL1,12,PSV Eindhoven,383,Willem II Tilburg,403,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,505
+27450,2004-11-24T19:45:00+00:00,True,CL,5,PSV Eindhoven,383,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,280
+26804,2004-11-27T18:30:00+00:00,True,NL1,14,PSV Eindhoven,383,FC Twente Enschede,317,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1477
+26813,2004-12-04T18:30:00+00:00,True,NL1,15,De Graafschap Doetinchem,642,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,1428,506
+27453,2004-12-07T19:45:00+00:00,True,CL,6,Panathinaikos,265,PSV Eindhoven,383,4-1,none,none,RegularlyTerminated,,,True,start,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,1636,506
+26826,2004-12-12T11:30:00+00:00,True,NL1,16,Feyenoord Rotterdam,234,PSV Eindhoven,383,3-3,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,1273,506
+26831,2004-12-18T18:30:00+00:00,True,NL1,17,PSV Eindhoven,383,Roda JC Kerkrade,192,0-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,499
+26842,2005-01-22T18:30:00+00:00,True,NL1,18,PSV Eindhoven,383,NAC Breda,132,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1280
+1153157,2005-01-25T19:00:00+00:00,True,NLP,4,PSV Eindhoven,383,FC Volendam,724,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,7865
+26855,2005-01-30T11:30:00+00:00,True,NL1,19,RKC Waalwijk,235,PSV Eindhoven,383,1-4,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,1275,506
+26857,2005-02-02T19:00:00+00:00,True,NL1,20,PSV Eindhoven,383,RBC Roosendaal,1227,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1478
+26870,2005-02-12T18:30:00+00:00,True,NL1,21,AZ Alkmaar,1090,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,501,506
+30835,2005-02-22T19:45:00+00:00,True,CL,7,PSV Eindhoven,383,AS Monaco,162,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""30851"", ""home"": 0, ""away"": 2, ""homeClubId"": ""162"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Philips Stadion,Eindhoven,506,1229
+26888,2005-02-27T13:30:00+00:00,True,NL1,23,SC Heerenveen,306,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,1288,506
+1153168,2005-03-03T18:45:00+00:00,True,NLP,5,PSV Eindhoven,383,TOP Oss,1228,6-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,2064
+30851,2005-03-09T19:45:00+00:00,True,CL,8,AS Monaco,162,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,"{""gameId"": ""30835"", ""home"": 1, ""away"": 0, ""homeClubId"": ""383"", ""awayClubId"": ""162"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stade Louis-II,Monaco,1229,506
+26909,2005-03-13T11:30:00+00:00,True,NL1,25,PSV Eindhoven,383,ADO Den Haag,1268,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1479
+26895,2005-03-17T18:30:00+00:00,True,NL1,24,FC Groningen,202,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,512,506
+26916,2005-03-20T11:30:00+00:00,True,NL1,26,Ajax Amsterdam,610,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,1870,506
+26924,2005-04-02T17:30:00+00:00,True,NL1,27,PSV Eindhoven,383,FC Utrecht,200,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,510
+31088,2005-04-05T18:45:00+00:00,True,CL,9,Olympique Lyon,1041,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""31092"", ""home"": 4, ""away"": 2, ""homeClubId"": ""383"", ""awayClubId"": ""1041"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Stade de Gerland,Lyon,1234,506
+26931,2005-04-09T17:30:00+00:00,True,NL1,28,PSV Eindhoven,383,FC Den Bosch,404,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,3836
+31092,2005-04-13T18:45:00+00:00,True,CL,10,PSV Eindhoven,383,Olympique Lyon,1041,4-2,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""31088"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1041"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,506,1234
+26943,2005-04-17T12:30:00+00:00,True,NL1,29,Willem II Tilburg,403,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,505,506
+1153169,2005-04-20T18:45:00+00:00,True,NLP,6,Feyenoord Rotterdam,234,PSV Eindhoven,383,3-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,1273,506
+26949,2005-04-23T18:00:00+00:00,True,NL1,30,PSV Eindhoven,383,Vitesse Arnhem,499,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,597
+31188,2005-04-26T18:45:00+00:00,True,CL,11,AC Milan,5,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""31189"", ""home"": 3, ""away"": 1, ""homeClubId"": ""383"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,523,506
+26959,2005-04-29T17:00:00+00:00,True,NL1,31,FC Twente Enschede,317,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,1477,506
+31189,2005-05-04T18:45:00+00:00,True,CL,12,PSV Eindhoven,383,AC Milan,5,3-1,none,none,RegularlyTerminated,"{""gameId"": ""31188"", ""home"": 2, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,506,523
+26967,2005-05-08T12:30:00+00:00,True,NL1,32,PSV Eindhoven,383,De Graafschap Doetinchem,642,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1428
+26982,2005-05-15T12:30:00+00:00,True,NL1,33,PSV Eindhoven,383,Feyenoord Rotterdam,234,4-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1273
+1153171,2005-05-29T16:00:00+00:00,True,NLP,7,Willem II Tilburg,403,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,505,506
+1097468,2005-08-13T20:00:00+00:00,True,SUC,1,Real Betis Balompié,150,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,"{""gameId"": ""1097469"", ""home"": 1, ""away"": 2, ""homeClubId"": ""131"", ""awayClubId"": ""150"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,La Cartuja,Sevilla,1552,570
+35961,2005-09-11T17:00:00+00:00,True,ES1,2,FC Barcelona,131,RCD Mallorca,237,2-0,none,none,RegularlyTerminated,,,True,bench,Spotify Camp Nou,Barcelona,570,526
+35579,2005-09-14T18:45:00+00:00,True,CL,1,SV Werder Bremen,86,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,True,bench,Weserstadion,Bremen,224,570
+35969,2005-09-18T19:00:00+00:00,True,ES1,3,Atlético de Madrid,13,FC Barcelona,131,2-1,none,none,RegularlyTerminated,,,True,bench,Vicente Calderón,Madrid,2588,570
+35981,2005-09-24T20:00:00+00:00,True,ES1,5,Real Betis Balompié,150,FC Barcelona,131,1-4,none,none,RegularlyTerminated,,,True,start,,,1552,570
+35611,2005-09-27T18:45:00+00:00,True,CL,2,FC Barcelona,131,Udinese Calcio,410,4-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,520
+35982,2005-10-01T18:00:00+00:00,True,ES1,6,FC Barcelona,131,Real Zaragoza,142,2-2,none,none,RegularlyTerminated,,,True,bench,Spotify Camp Nou,Barcelona,570,5082
+35613,2005-10-18T18:45:00+00:00,True,CL,3,Panathinaikos,265,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,True,start,Apostolos Nikolaidis,Athen,522,570
+37249,2005-10-22T20:00:00+00:00,True,ES1,8,FC Barcelona,131,CA Osasuna,331,3-0,none,none,RegularlyTerminated,,,True,bench,Spotify Camp Nou,Barcelona,570,1548
+49091,2005-10-26T18:30:00+00:00,True,ES1,11,FC Barcelona,131,Málaga CF,1084,2-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,2572
+49106,2005-10-30T19:00:00+00:00,True,ES1,9,FC Barcelona,131,Real Sociedad,681,5-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,2846
+35615,2005-11-02T19:45:00+00:00,True,CL,4,FC Barcelona,131,Panathinaikos,265,5-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,522
+49114,2005-11-06T21:00:00+00:00,True,ES1,10,Getafe CF,3709,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,,True,start,Coliseum,Getafe,555,570
+2423086,2006-01-03T20:00:00+00:00,True,CDR,7,Zamora CF,10907,FC Barcelona,131,1-3,none,none,RegularlyTerminated,,"{""gameId"": ""2423094"", ""home"": 6, ""away"": 0, ""homeClubId"": ""131"", ""awayClubId"": ""10907"", ""addition"": ""none"", ""additionType"": ""none""}",True,bench,Ruta de la Plata,Zamora,26865,570
+36017,2006-01-07T22:00:00+00:00,True,ES1,18,RCD Espanyol Barcelona,714,FC Barcelona,131,1-2,none,none,RegularlyTerminated,,,True,bench,Olímpic Lluís Companys,Barcelona,630,570
+2423094,2006-01-11T19:00:00+00:00,True,CDR,8,FC Barcelona,131,Zamora CF,10907,6-0,none,none,RegularlyTerminated,"{""gameId"": ""2423086"", ""home"": 1, ""away"": 3, ""homeClubId"": ""10907"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Spotify Camp Nou,Barcelona,570,26865
+36020,2006-01-15T19:00:00+00:00,True,ES1,19,FC Barcelona,131,Athletic Bilbao,621,2-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,2661
+36025,2006-01-22T18:00:00+00:00,True,ES1,20,FC Barcelona,131,Deportivo Alavés,1108,2-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,2922
+2421923,2006-01-25T23:00:00+00:00,True,CDR,9,Real Zaragoza,142,FC Barcelona,131,4-2,none,none,RegularlyTerminated,,"{""gameId"": ""2421924"", ""home"": 2, ""away"": 1, ""homeClubId"": ""131"", ""awayClubId"": ""142"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,La Romareda,Zaragoza,5082,570
+36031,2006-01-29T18:00:00+00:00,True,ES1,21,RCD Mallorca,237,FC Barcelona,131,0-3,none,none,RegularlyTerminated,,,True,start,Mallorca Son Moix,Palma de Mallorca,526,570
+2421924,2006-01-31T23:00:00+00:00,True,CDR,10,FC Barcelona,131,Real Zaragoza,142,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2421923"", ""home"": 4, ""away"": 2, ""homeClubId"": ""142"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Spotify Camp Nou,Barcelona,570,5082
+36033,2006-02-05T19:00:00+00:00,True,ES1,22,FC Barcelona,131,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,3030
+37307,2006-02-12T21:00:00+00:00,True,ES1,23,Valencia CF,1049,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,,True,start,Mestalla,Valencia,1553,570
+37315,2006-02-25T22:00:00+00:00,True,ES1,25,Real Zaragoza,142,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,True,bench,La Romareda,Zaragoza,5082,570
+36046,2006-03-05T18:00:00+00:00,True,ES1,26,FC Barcelona,131,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,True,bench,Spotify Camp Nou,Barcelona,570,1550
+37330,2006-03-19T18:00:00+00:00,True,ES1,28,Real Sociedad,681,FC Barcelona,131,0-2,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,5172,570
+37333,2006-03-22T18:00:00+00:00,True,ES1,29,FC Barcelona,131,Getafe CF,3709,3-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,555
+36053,2006-03-26T16:00:00+00:00,True,ES1,30,Málaga CF,1084,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,,True,start,La Rosaleda,Málaga,6470,570
+53418,2006-03-28T18:45:00+00:00,True,CL,9,SL Benfica,294,FC Barcelona,131,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""53422"", ""home"": 2, ""away"": 0, ""homeClubId"": ""131"", ""awayClubId"": ""294"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio da Luz,Lisboa,439,570
+36056,2006-04-02T16:00:00+00:00,True,ES1,31,FC Barcelona,131,Real Madrid,418,1-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,2765
+53422,2006-04-05T18:45:00+00:00,True,CL,10,FC Barcelona,131,SL Benfica,294,2-0,none,none,RegularlyTerminated,"{""gameId"": ""53418"", ""home"": 0, ""away"": 0, ""homeClubId"": ""294"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Spotify Camp Nou,Barcelona,570,439
+36057,2006-04-09T16:00:00+00:00,True,ES1,32,Racing Santander,630,FC Barcelona,131,2-2,none,none,RegularlyTerminated,,,True,start,El Sardinero,Santander,2567,570
+36058,2006-04-16T16:00:00+00:00,True,ES1,33,FC Barcelona,131,Villarreal CF,1050,1-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,1558
+53455,2006-04-18T18:45:00+00:00,True,CL,11,AC Milan,5,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""53457"", ""home"": 0, ""away"": 0, ""homeClubId"": ""131"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,523,570
+53457,2006-04-26T18:45:00+00:00,True,CL,12,FC Barcelona,131,AC Milan,5,0-0,none,none,RegularlyTerminated,"{""gameId"": ""53455"", ""home"": 0, ""away"": 1, ""homeClubId"": ""5"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Spotify Camp Nou,Barcelona,570,523
+36061,2006-04-30T16:00:00+00:00,True,ES1,35,FC Barcelona,131,Cádiz CF,2687,1-0,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,570,2630
+36067,2006-05-03T19:00:00+00:00,True,ES1,36,Celta de Vigo,940,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,16535,570
+53463,2006-05-17T18:45:00+00:00,True,CL,13,FC Barcelona,131,Arsenal FC,11,2-1,none,none,RegularlyTerminated,,,True,start,Stade de France,Saint-Denis,570,280
+54792,2006-09-09T18:15:00+00:00,True,DFB,1,FC St. Pauli,35,FC Bayern Munich,27,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Millerntor-Stadion,Hamburg,586,149
+64817,2006-09-12T18:45:00+00:00,True,CL,1,FC Bayern Munich,27,Spartak Moscow,232,4-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,4343
+53523,2006-09-16T13:30:00+00:00,True,L1,4,Arminia Bielefeld,10,FC Bayern Munich,27,2-1,none,none,RegularlyTerminated,,,True,start,SchücoArena,Bielefeld,1007,149
+53529,2006-09-23T13:30:00+00:00,True,L1,5,FC Bayern Munich,27,Alemannia Aachen,8,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,1266
+64834,2006-09-27T18:45:00+00:00,True,CL,2,Inter Milan,46,FC Bayern Munich,27,0-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,524,149
+53544,2006-09-30T13:30:00+00:00,True,L1,6,VfL Wolfsburg,82,FC Bayern Munich,27,1-0,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,10,149
+53546,2006-10-14T13:30:00+00:00,True,L1,7,FC Bayern Munich,27,Hertha BSC,44,4-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,78
+66328,2006-10-18T18:45:00+00:00,True,CL,3,Sporting CP,336,FC Bayern Munich,27,0-1,none,none,RegularlyTerminated,,,True,start,Estádio José Alvalade,Lisboa,2594,149
+53555,2006-10-21T13:30:00+00:00,True,L1,8,SV Werder Bremen,86,FC Bayern Munich,27,3-1,none,none,RegularlyTerminated,,,True,start,Weserstadion,Bremen,224,149
+66102,2006-10-25T18:30:00+00:00,True,DFB,2,FC Bayern Munich,27,1.FC Kaiserslautern,2,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,285
+53564,2006-10-28T13:30:00+00:00,True,L1,9,FC Bayern Munich,27,Eintracht Frankfurt,24,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,72
+53574,2006-11-05T16:00:00+00:00,True,L1,10,FC Schalke 04,33,FC Bayern Munich,27,2-2,none,none,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,697,149
+53582,2006-11-08T19:00:00+00:00,True,L1,11,FC Bayern Munich,27,Hannover 96,42,0-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,306
+53594,2006-11-11T14:30:00+00:00,True,L1,12,Bayer 04 Leverkusen,15,FC Bayern Munich,27,2-3,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,681,149
+53600,2006-11-18T14:30:00+00:00,True,L1,13,FC Bayern Munich,27,VfB Stuttgart,79,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,269
+66331,2006-11-22T18:30:00+00:00,True,CL,5,Spartak Moscow,232,FC Bayern Munich,27,2-2,none,none,RegularlyTerminated,,,True,start,,,4343,149
+53610,2006-11-25T14:30:00+00:00,True,L1,14,Hamburger SV,41,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Volksparkstadion,Hamburg,383,149
+53618,2006-12-02T14:30:00+00:00,True,L1,15,FC Bayern Munich,27,Borussia Mönchengladbach,18,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,90
+66334,2006-12-05T20:45:00+00:00,True,CL,6,FC Bayern Munich,27,Inter Milan,46,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,524
+53640,2006-12-16T14:30:00+00:00,True,L1,17,1.FSV Mainz 05,39,FC Bayern Munich,27,0-4,none,none,RegularlyTerminated,,,True,start,Bruchwegstadion auf dem WOLFGANG FRANK CAMPUS,Mainz,118,149
+66406,2006-12-20T20:30:00+00:00,True,DFB,3,Alemannia Aachen,8,FC Bayern Munich,27,4-2,none,none,RegularlyTerminated,,,True,start,Tivoli,Aachen,1266,149
+53645,2007-01-26T19:30:00+00:00,True,L1,18,Borussia Dortmund,16,FC Bayern Munich,27,3-2,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,207,149
+53660,2007-01-30T19:00:00+00:00,True,L1,19,FC Bayern Munich,27,VfL Bochum,80,0-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,149,531
+53663,2007-02-02T19:30:00+00:00,True,L1,20,1.FC Nuremberg,4,FC Bayern Munich,27,3-0,none,none,RegularlyTerminated,,,True,start,Max-Morlock-Stadion,Nürnberg,302,92
+53676,2007-02-11T16:00:00+00:00,True,L1,21,FC Bayern Munich,27,Arminia Bielefeld,10,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,420
+53681,2007-02-17T14:30:00+00:00,True,L1,22,Alemannia Aachen,8,FC Bayern Munich,27,1-0,none,none,RegularlyTerminated,,,True,start,Tivoli,Aachen,1266,92
+66500,2007-02-20T20:45:00+00:00,True,CL,7,Real Madrid,418,FC Bayern Munich,27,3-2,none,none,RegularlyTerminated,,"{""gameId"": ""67337"", ""home"": 2, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""418"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Santiago Bernabéu,Madrid,518,92
+53697,2007-02-24T14:30:00+00:00,True,L1,23,FC Bayern Munich,27,VfL Wolfsburg,82,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,10
+53699,2007-03-03T14:30:00+00:00,True,L1,24,Hertha BSC,44,FC Bayern Munich,27,2-3,none,none,RegularlyTerminated,,,True,start,Olympiastadion Berlin,Berlin,78,92
+67337,2007-03-07T20:45:00+00:00,True,CL,8,FC Bayern Munich,27,Real Madrid,418,2-1,none,none,RegularlyTerminated,"{""gameId"": ""66500"", ""home"": 3, ""away"": 2, ""homeClubId"": ""418"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Allianz Arena,München,92,518
+53708,2007-03-11T16:00:00+00:00,True,L1,25,FC Bayern Munich,27,SV Werder Bremen,86,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,224
+53717,2007-03-17T14:30:00+00:00,True,L1,26,Eintracht Frankfurt,24,FC Bayern Munich,27,1-0,none,none,RegularlyTerminated,,,True,start,Deutsche Bank Park,Frankfurt am Main,72,92
+53727,2007-03-31T13:30:00+00:00,True,L1,27,FC Bayern Munich,27,FC Schalke 04,33,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,697
+53735,2007-04-07T13:30:00+00:00,True,L1,28,Hannover 96,42,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Heinz-von-Heiden-Arena,Hannover,306,92
+67389,2007-04-11T18:45:00+00:00,True,CL,10,FC Bayern Munich,27,AC Milan,5,0-2,none,none,RegularlyTerminated,"{""gameId"": ""67385"", ""home"": 2, ""away"": 2, ""homeClubId"": ""5"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Allianz Arena,München,92,523
+53747,2007-04-15T15:00:00+00:00,True,L1,29,FC Bayern Munich,27,Bayer 04 Leverkusen,15,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,681
+53753,2007-04-21T13:30:00+00:00,True,L1,30,VfB Stuttgart,79,FC Bayern Munich,27,2-0,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,269,92
+53763,2007-04-28T13:30:00+00:00,True,L1,31,FC Bayern Munich,27,Hamburger SV,41,1-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,300
+53780,2007-05-12T13:30:00+00:00,True,L1,33,FC Energie Cottbus,25,FC Bayern Munich,27,0-3,none,none,RegularlyTerminated,,,True,start,LEAG Energie Stadion,Cottbus,577,92
+53793,2007-05-19T13:30:00+00:00,True,L1,34,FC Bayern Munich,27,1.FSV Mainz 05,39,5-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,118
+72609,2007-07-21T16:00:00+00:00,True,LPO,1,SV Werder Bremen,86,FC Bayern Munich,27,1-4,none,none,RegularlyTerminated,,,True,start,MERKUR SPIEL-ARENA,Düsseldorf,224,92
+73530,2007-07-25T18:30:00+00:00,True,LPO,2,VfB Stuttgart,79,FC Bayern Munich,27,0-2,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,269,92
+73312,2007-08-06T18:30:00+00:00,True,DFB,1,SV Wacker Burghausen,110,FC Bayern Munich,27,4-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,flatbuy-Stadion an der Liebigstraße,Burghausen,2935,92
+69024,2007-08-11T13:30:00+00:00,True,L1,1,FC Bayern Munich,27,FC Hansa Rostock,30,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,184
+69034,2007-08-18T13:30:00+00:00,True,L1,2,SV Werder Bremen,86,FC Bayern Munich,27,0-4,none,none,RegularlyTerminated,,,True,start,Weserstadion,Bremen,224,92
+69043,2007-08-25T13:30:00+00:00,True,L1,3,FC Bayern Munich,27,Hannover 96,42,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,306
+69057,2007-09-02T15:00:00+00:00,True,L1,4,Hamburger SV,41,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,Volksparkstadion,Hamburg,300,92
+69061,2007-09-15T13:30:00+00:00,True,L1,5,FC Bayern Munich,27,FC Schalke 04,33,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,697
+84530,2007-09-20T16:00:00+00:00,True,UEFA,1,FC Bayern Munich,27,CF Os Belenenses,68608,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,2145
+69075,2007-09-23T15:00:00+00:00,True,L1,6,Karlsruher SC,48,FC Bayern Munich,27,1-4,none,none,RegularlyTerminated,,,True,start,BBBank Wildpark,Karlsruhe,745,92
+69078,2007-09-26T18:00:00+00:00,True,L1,7,FC Bayern Munich,27,FC Energie Cottbus,25,5-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,1144
+69088,2007-09-29T13:30:00+00:00,True,L1,8,Bayer 04 Leverkusen,15,FC Bayern Munich,27,0-1,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,681,92
+84531,2007-10-04T17:30:00+00:00,True,UEFA,2,CF Os Belenenses,68608,FC Bayern Munich,27,0-2,none,none,RegularlyTerminated,,,True,start,Estádio do Restelo,Lisboa,2145,92
+69097,2007-10-07T15:00:00+00:00,True,L1,9,FC Bayern Munich,27,1.FC Nuremberg,4,3-0,none,none,RegularlyTerminated,,,True,bench,Allianz Arena,München,92,302
+69108,2007-10-20T13:30:00+00:00,True,L1,10,VfL Bochum,80,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Vonovia Ruhrstadion,Bochum,531,92
+85462,2007-10-25T18:15:00+00:00,True,UEFA,3,Red Star Belgrade,159,FC Bayern Munich,27,2-3,none,none,RegularlyTerminated,,,True,start,Rajko Mitić,Belgrade ,4890,92
+69115,2007-10-28T16:00:00+00:00,True,L1,11,Borussia Dortmund,16,FC Bayern Munich,27,0-0,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,383,92
+81883,2007-10-31T19:30:00+00:00,True,DFB,2,FC Bayern Munich,27,Borussia Mönchengladbach,18,3-1,none,none,RegularlyTerminated,,,True,bench,Allianz Arena,München,92,684
+69123,2007-11-03T14:30:00+00:00,True,L1,12,FC Bayern Munich,27,Eintracht Frankfurt,24,0-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,72
+85477,2007-11-08T18:00:00+00:00,True,UEFA,4,FC Bayern Munich,27,Bolton Wanderers,355,2-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,600
+69140,2007-11-24T14:30:00+00:00,True,L1,14,FC Bayern Munich,27,VfL Wolfsburg,82,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,149
+87750,2007-11-29T20:00:00+00:00,True,UEFA,5,SC Braga,1075,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,Estádio Municipal de Braga,Braga,1590,92
+69153,2007-12-02T16:00:00+00:00,True,L1,15,Arminia Bielefeld,10,FC Bayern Munich,27,0-1,none,none,RegularlyTerminated,,,True,start,SchücoArena,Bielefeld,321,92
+69159,2007-12-08T14:30:00+00:00,True,L1,16,FC Bayern Munich,27,MSV Duisburg,52,0-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,19
+69169,2007-12-15T14:30:00+00:00,True,L1,17,Hertha BSC,44,FC Bayern Munich,27,0-0,none,none,RegularlyTerminated,,,True,start,Olympiastadion Berlin,Berlin,535,92
+88376,2007-12-19T19:45:00+00:00,True,UEFA,7,FC Bayern Munich,27,Aris Thessaloniki,605,6-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,1154
+86740,2008-01-29T18:15:00+00:00,True,DFB,3,Wuppertaler SV,299,FC Bayern Munich,27,2-5,none,none,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,966,92
+69177,2008-02-01T19:30:00+00:00,True,L1,18,FC Hansa Rostock,30,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Ostseestadion,Rostock,184,92
+69186,2008-02-10T16:00:00+00:00,True,L1,19,FC Bayern Munich,27,SV Werder Bremen,86,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,224
+69195,2008-02-17T16:00:00+00:00,True,L1,20,Hannover 96,42,FC Bayern Munich,27,0-3,none,none,RegularlyTerminated,,,True,start,Heinz-von-Heiden-Arena,Hannover,306,92
+88947,2008-02-21T17:45:00+00:00,True,UEFA,9,FC Bayern Munich,27,Aberdeen FC,370,5-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,657
+69205,2008-02-24T16:00:00+00:00,True,L1,21,FC Bayern Munich,27,Hamburger SV,41,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,300
+88976,2008-02-27T19:30:00+00:00,True,DFB,4,FC Bayern Munich,27,TSV 1860 Munich,72,1-0,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Allianz Arena,München,92,2716
+89572,2008-03-06T18:00:00+00:00,True,UEFA,10,RSC Anderlecht,58,FC Bayern Munich,27,0-5,none,none,RegularlyTerminated,,"{""gameId"": ""89580"", ""home"": 1, ""away"": 2, ""homeClubId"": ""27"", ""awayClubId"": ""58"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),714,92
+89580,2008-03-12T19:45:00+00:00,True,UEFA,11,FC Bayern Munich,27,RSC Anderlecht,58,1-2,none,none,RegularlyTerminated,"{""gameId"": ""89572"", ""home"": 0, ""away"": 5, ""homeClubId"": ""58"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Allianz Arena,München,92,714
+89849,2008-03-19T19:30:00+00:00,True,DFB,5,FC Bayern Munich,27,VfL Wolfsburg,82,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,149
+69241,2008-03-22T14:30:00+00:00,True,L1,25,FC Bayern Munich,27,Bayer 04 Leverkusen,15,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,681
+90153,2008-04-03T18:45:00+00:00,True,UEFA,12,FC Bayern Munich,27,Getafe CF,3709,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""90158"", ""home"": 3, ""away"": 3, ""homeClubId"": ""3709"", ""awayClubId"": ""27"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Allianz Arena,München,92,554
+69261,2008-04-06T15:00:00+00:00,True,L1,27,FC Bayern Munich,27,VfL Bochum,80,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,531
+90158,2008-04-10T18:45:00+00:00,True,UEFA,13,Getafe CF,3709,FC Bayern Munich,27,3-3,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""90153"", ""home"": 1, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""3709"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Coliseum,Getafe,554,92
+90295,2008-04-19T17:00:00+00:00,True,DFB,6,Borussia Dortmund,16,FC Bayern Munich,27,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Olympiastadion Berlin,Berlin,383,92
+90913,2008-04-24T18:45:00+00:00,True,UEFA,14,FC Bayern Munich,27,Zenit St. Petersburg,964,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""90915"", ""home"": 4, ""away"": 0, ""homeClubId"": ""964"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Allianz Arena,München,92,3
+69284,2008-04-27T15:00:00+00:00,True,L1,30,FC Bayern Munich,27,VfB Stuttgart,79,4-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,269
+90915,2008-05-01T16:30:00+00:00,True,UEFA,15,Zenit St. Petersburg,964,FC Bayern Munich,27,4-0,none,none,RegularlyTerminated,"{""gameId"": ""90913"", ""home"": 1, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""964"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Petrovsky,Saint Petersburg,3,92
+69293,2008-05-04T15:00:00+00:00,True,L1,31,VfL Wolfsburg,82,FC Bayern Munich,27,0-0,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,149,92
+69306,2008-05-07T18:00:00+00:00,True,L1,32,FC Bayern Munich,27,Arminia Bielefeld,10,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,1266
+69312,2008-05-10T13:30:00+00:00,True,L1,33,MSV Duisburg,52,FC Bayern Munich,27,2-3,none,none,RegularlyTerminated,,,True,start,Schauinsland-Reisen-Arena,Duisburg,19,92
+69322,2008-05-17T13:30:00+00:00,True,L1,34,FC Bayern Munich,27,Hertha BSC,44,4-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,92,535
+912076,2008-08-10T18:30:00+00:00,True,DFB,1,Rot-Weiß Erfurt,111,FC Bayern Munich,27,3-4,none,none,RegularlyTerminated,,,True,start,Steigerwaldstadion,Erfurt,3475,1427
+910245,2008-08-15T17:30:00+00:00,True,L1,1,FC Bayern Munich,27,Hamburger SV,41,2-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,500
+912446,2008-08-23T12:30:00+00:00,True,L1,2,Borussia Dortmund,16,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,1427
+923740,2008-09-17T18:45:00+00:00,True,CL,1,FCSB,301,FC Bayern Munich,27,0-1,none,none,RegularlyTerminated,,,True,start,Ghencea (1974-2018),Bucharest,4785,1427
+912468,2008-09-20T13:30:00+00:00,True,L1,5,FC Bayern Munich,27,SV Werder Bremen,86,2-5,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,224
+912478,2008-09-27T12:30:00+00:00,True,L1,6,Hannover 96,42,FC Bayern Munich,27,1-0,none,none,RegularlyTerminated,,,True,start,Heinz-von-Heiden-Arena,Hannover,306,1427
+912499,2008-10-18T12:30:00+00:00,True,L1,8,Karlsruher SC,48,FC Bayern Munich,27,0-1,none,none,RegularlyTerminated,,,True,start,BBBank Wildpark,Karlsruhe,745,1427
+923866,2008-10-21T18:45:00+00:00,True,CL,3,FC Bayern Munich,27,ACF Fiorentina,430,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,521
+912504,2008-10-25T12:30:00+00:00,True,L1,9,FC Bayern Munich,27,VfL Wolfsburg,82,4-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,149
+912516,2008-10-29T19:00:00+00:00,True,L1,10,Eintracht Frankfurt,24,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Deutsche Bank Park,Frankfurt am Main,72,1427
+912522,2008-11-01T14:30:00+00:00,True,L1,11,FC Bayern Munich,27,Arminia Bielefeld,10,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,1266
+923891,2008-11-05T19:45:00+00:00,True,CL,4,ACF Fiorentina,430,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,521,1427
+912531,2008-11-09T16:00:00+00:00,True,L1,12,FC Schalke 04,33,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,1883,1427
+912546,2008-11-15T14:30:00+00:00,True,L1,13,Borussia Mönchengladbach,18,FC Bayern Munich,27,2-2,none,none,RegularlyTerminated,,,True,start,ista-Borussia-Park,Mönchengladbach,302,1427
+912549,2008-11-22T14:30:00+00:00,True,L1,14,FC Bayern Munich,27,FC Energie Cottbus,25,4-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,5261
+923898,2008-11-25T19:45:00+00:00,True,CL,5,FC Bayern Munich,27,FCSB,301,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,2371
+912574,2008-12-05T19:30:00+00:00,True,L1,16,FC Bayern Munich,27,TSG 1899 Hoffenheim,533,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,196
+923922,2008-12-10T19:45:00+00:00,True,CL,6,Olympique Lyon,1041,FC Bayern Munich,27,2-3,none,none,RegularlyTerminated,,,True,start,Stade de Gerland,Lyon,1240,1427
+912578,2008-12-13T14:30:00+00:00,True,L1,17,VfB Stuttgart,79,FC Bayern Munich,27,2-2,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,4487,1427
+926606,2009-01-27T19:30:00+00:00,True,DFB,3,VfB Stuttgart,79,FC Bayern Munich,27,1-5,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,4487,1427
+912585,2009-01-30T19:30:00+00:00,True,L1,18,Hamburger SV,41,FC Bayern Munich,27,1-0,none,none,RegularlyTerminated,,,True,start,Volksparkstadion,Hamburg,500,1427
+912599,2009-02-08T16:00:00+00:00,True,L1,19,FC Bayern Munich,27,Borussia Dortmund,16,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,118
+912611,2009-02-14T14:30:00+00:00,True,L1,20,Hertha BSC,44,FC Bayern Munich,27,2-1,none,none,RegularlyTerminated,,,True,start,Olympiastadion Berlin,Berlin,535,1427
+912618,2009-02-21T14:30:00+00:00,True,L1,21,FC Bayern Munich,27,1.FC Köln,3,1-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,38
+933244,2009-02-25T19:45:00+00:00,True,CL,7,Sporting CP,336,FC Bayern Munich,27,0-5,none,none,RegularlyTerminated,,"{""gameId"": ""933252"", ""home"": 7, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""336"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio José Alvalade,Lisboa,2594,1427
+912621,2009-03-01T16:00:00+00:00,True,L1,22,SV Werder Bremen,86,FC Bayern Munich,27,0-0,none,none,RegularlyTerminated,,,True,start,Weserstadion,Bremen,224,1427
+935802,2009-03-04T19:30:00+00:00,True,DFB,4,Bayer 04 Leverkusen,15,FC Bayern Munich,27,4-2,none,none,RegularlyTerminated,,,True,start,MERKUR SPIEL-ARENA,Düsseldorf,588,1427
+933252,2009-03-10T19:45:00+00:00,True,CL,8,FC Bayern Munich,27,Sporting CP,336,7-1,none,none,RegularlyTerminated,"{""gameId"": ""933244"", ""home"": 0, ""away"": 5, ""homeClubId"": ""336"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Allianz Arena,München,1427,2594
+912639,2009-03-14T14:30:00+00:00,True,L1,24,VfL Bochum,80,FC Bayern Munich,27,0-3,none,none,RegularlyTerminated,,,True,start,Vonovia Ruhrstadion,Bochum,531,1427
+912652,2009-03-21T14:30:00+00:00,True,L1,25,FC Bayern Munich,27,Karlsruher SC,48,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,745
+912657,2009-04-04T13:30:00+00:00,True,L1,26,VfL Wolfsburg,82,FC Bayern Munich,27,5-1,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,149,1427
+940383,2009-04-08T18:45:00+00:00,True,CL,9,FC Barcelona,131,FC Bayern Munich,27,4-0,none,none,RegularlyTerminated,,"{""gameId"": ""940387"", ""home"": 1, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Spotify Camp Nou,Barcelona,5672,1427
+912669,2009-04-11T13:30:00+00:00,True,L1,27,FC Bayern Munich,27,Eintracht Frankfurt,24,4-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,72
+940387,2009-04-14T18:45:00+00:00,True,CL,10,FC Bayern Munich,27,FC Barcelona,131,1-1,none,none,RegularlyTerminated,"{""gameId"": ""940383"", ""home"": 4, ""away"": 0, ""homeClubId"": ""131"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Allianz Arena,München,1427,5672
+912675,2009-04-18T13:30:00+00:00,True,L1,28,Arminia Bielefeld,10,FC Bayern Munich,27,0-1,none,none,RegularlyTerminated,,,True,start,SchücoArena,Bielefeld,1266,1427
+912684,2009-04-25T13:30:00+00:00,True,L1,29,FC Bayern Munich,27,FC Schalke 04,33,0-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,2278
+912699,2009-05-02T13:30:00+00:00,True,L1,30,FC Bayern Munich,27,Borussia Mönchengladbach,18,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,90,302
+912702,2009-05-09T13:30:00+00:00,True,L1,31,FC Energie Cottbus,25,FC Bayern Munich,27,1-3,none,none,RegularlyTerminated,,,True,start,LEAG Energie Stadion,Cottbus,5261,90
+912711,2009-05-12T18:00:00+00:00,True,L1,32,FC Bayern Munich,27,Bayer 04 Leverkusen,15,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,90,588
+912727,2009-05-16T13:30:00+00:00,True,L1,33,TSG 1899 Hoffenheim,533,FC Bayern Munich,27,2-2,none,none,RegularlyTerminated,,,True,start,SNP Arena,Sinsheim,196,90
+912731,2009-05-23T13:30:00+00:00,True,L1,34,FC Bayern Munich,27,VfB Stuttgart,79,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,90,4487
+955478,2009-08-02T15:30:00+00:00,True,DFB,1,SpVgg Neckarelz,8983,FC Bayern Munich,27,1-3,none,none,RegularlyTerminated,,,True,start,SNP Arena,Sinsheim,11057,2029
+953880,2009-08-08T16:30:00+00:00,True,L1,1,TSG 1899 Hoffenheim,533,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,SNP Arena,Sinsheim,196,2029
+959078,2009-10-17T13:30:00+00:00,True,L1,9,SC Freiburg,60,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Dreisamstadion,Freiburg im Breisgau,1049,2029
+972446,2009-10-21T18:45:00+00:00,True,CL,3,FC Girondins Bordeaux,40,FC Bayern Munich,27,2-1,none,none,RegularlyTerminated,,,True,start,Stade Atlantique Bordeaux Métropole,Bordeaux,4589,2029
+959080,2009-10-24T13:30:00+00:00,True,L1,10,FC Bayern Munich,27,Eintracht Frankfurt,24,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,681
+974972,2009-10-28T19:30:00+00:00,True,DFB,3,Eintracht Frankfurt,24,FC Bayern Munich,27,0-4,none,none,RegularlyTerminated,,,True,start,Deutsche Bank Park,Frankfurt am Main,681,2029
+959090,2009-10-31T14:30:00+00:00,True,L1,11,VfB Stuttgart,79,FC Bayern Munich,27,0-0,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,4487,2029
+972449,2009-11-03T19:45:00+00:00,True,CL,4,FC Bayern Munich,27,FC Girondins Bordeaux,40,0-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,4589
+959099,2009-11-07T14:30:00+00:00,True,L1,12,FC Bayern Munich,27,FC Schalke 04,33,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,149
+959107,2009-11-22T14:30:00+00:00,True,L1,13,FC Bayern Munich,27,Bayer 04 Leverkusen,15,1-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,90
+972451,2009-11-25T19:45:00+00:00,True,CL,5,FC Bayern Munich,27,Maccabi Haifa,1064,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,10216
+959120,2009-11-29T16:30:00+00:00,True,L1,14,Hannover 96,42,FC Bayern Munich,27,0-3,none,none,RegularlyTerminated,,,True,start,Heinz-von-Heiden-Arena,Hannover,586,2029
+959125,2009-12-04T19:30:00+00:00,True,L1,15,FC Bayern Munich,27,Borussia Mönchengladbach,18,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,1266
+972452,2009-12-08T19:45:00+00:00,True,CL,6,Juventus FC,506,FC Bayern Munich,27,1-4,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,3333,2029
+959136,2009-12-12T14:30:00+00:00,True,L1,16,VfL Bochum,80,FC Bayern Munich,27,1-5,none,none,RegularlyTerminated,,,True,start,Vonovia Ruhrstadion,Bochum,4044,2029
+959153,2010-01-15T19:30:00+00:00,True,L1,18,FC Bayern Munich,27,TSG 1899 Hoffenheim,533,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,196
+959161,2010-01-23T14:30:00+00:00,True,L1,19,SV Werder Bremen,86,FC Bayern Munich,27,2-3,none,none,RegularlyTerminated,,,True,start,Weserstadion,Bremen,224,2029
+959177,2010-01-30T14:30:00+00:00,True,L1,20,FC Bayern Munich,27,1.FSV Mainz 05,39,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,7471
+959181,2010-02-06T14:30:00+00:00,True,L1,21,VfL Wolfsburg,82,FC Bayern Munich,27,1-3,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,126,2029
+981895,2010-02-10T18:00:00+00:00,True,DFB,4,FC Bayern Munich,27,SpVgg Greuther Fürth,65,6-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,2278
+959189,2010-02-13T17:30:00+00:00,True,L1,22,FC Bayern Munich,27,Borussia Dortmund,16,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,118
+988845,2010-02-17T19:45:00+00:00,True,CL,7,FC Bayern Munich,27,ACF Fiorentina,430,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""988850"", ""home"": 3, ""away"": 2, ""homeClubId"": ""430"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Allianz Arena,München,2029,521
+959197,2010-02-20T14:30:00+00:00,True,L1,23,1.FC Nuremberg,4,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,Max-Morlock-Stadion,Nürnberg,306,2029
+959206,2010-02-28T16:30:00+00:00,True,L1,24,FC Bayern Munich,27,Hamburger SV,41,1-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,588
+959221,2010-03-06T14:30:00+00:00,True,L1,25,1.FC Köln,3,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,RheinEnergieSTADION,Köln,5440,2029
+988850,2010-03-09T19:45:00+00:00,True,CL,8,ACF Fiorentina,430,FC Bayern Munich,27,3-2,none,none,RegularlyTerminated,"{""gameId"": ""988845"", ""home"": 2, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""430"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Artemio Franchi,Firenze,521,2029
+959227,2010-03-13T17:30:00+00:00,True,L1,26,FC Bayern Munich,27,SC Freiburg,60,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,1049
+959233,2010-03-20T14:30:00+00:00,True,L1,27,Eintracht Frankfurt,24,FC Bayern Munich,27,2-1,none,none,RegularlyTerminated,,,True,start,Deutsche Bank Park,Frankfurt am Main,681,2029
+998888,2010-03-24T19:30:00+00:00,True,DFB,5,FC Schalke 04,33,FC Bayern Munich,27,0-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,149,2029
+959242,2010-03-27T14:30:00+00:00,True,L1,28,FC Bayern Munich,27,VfB Stuttgart,79,1-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,532
+1003664,2010-03-30T18:45:00+00:00,True,CL,9,FC Bayern Munich,27,Manchester United,985,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""1003668"", ""home"": 3, ""away"": 2, ""homeClubId"": ""985"", ""awayClubId"": ""27"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Allianz Arena,München,2029,4
+959253,2010-04-03T13:30:00+00:00,True,L1,29,FC Schalke 04,33,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,149,2029
+1003668,2010-04-07T18:45:00+00:00,True,CL,10,Manchester United,985,FC Bayern Munich,27,3-2,none,none,RegularlyTerminated,"{""gameId"": ""1003664"", ""home"": 2, ""away"": 1, ""homeClubId"": ""27"", ""awayClubId"": ""985"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Old Trafford,Manchester,4,2029
+959261,2010-04-10T16:30:00+00:00,True,L1,30,Bayer 04 Leverkusen,15,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,90,2029
+959273,2010-04-17T16:30:00+00:00,True,L1,31,FC Bayern Munich,27,Hannover 96,42,7-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,697
+1005190,2010-04-27T18:45:00+00:00,True,CL,12,Olympique Lyon,1041,FC Bayern Munich,27,0-3,none,none,RegularlyTerminated,"{""gameId"": ""1005188"", ""home"": 1, ""away"": 0, ""homeClubId"": ""27"", ""awayClubId"": ""1041"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stade de Gerland,Lyon,1240,2029
+959288,2010-05-01T13:30:00+00:00,True,L1,33,FC Bayern Munich,27,VfL Bochum,80,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,7488
+959296,2010-05-08T13:30:00+00:00,True,L1,34,Hertha BSC,44,FC Bayern Munich,27,1-3,none,none,RegularlyTerminated,,,True,start,Olympiastadion Berlin,Berlin,72,2029
+1003968,2010-05-15T18:00:00+00:00,True,DFB,6,SV Werder Bremen,86,FC Bayern Munich,27,0-4,none,none,RegularlyTerminated,,,True,start,Olympiastadion Berlin,Berlin,224,2029
+1016825,2010-05-22T18:45:00+00:00,True,CL,13,Inter Milan,46,FC Bayern Munich,27,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,781,2029
+1024547,2010-08-16T16:00:00+00:00,True,DFB,1,TSV Germania Windeck,4258,FC Bayern Munich,27,0-4,none,none,RegularlyTerminated,,,True,start,RheinEnergieSTADION,Köln,428,2029
+1029852,2010-08-20T18:30:00+00:00,True,L1,1,FC Bayern Munich,27,VfL Wolfsburg,82,2-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,458
+1029968,2010-08-27T18:30:00+00:00,True,L1,2,1.FC Kaiserslautern,2,FC Bayern Munich,27,2-0,none,none,RegularlyTerminated,,,True,start,Fritz-Walter-Stadion,Kaiserslautern,2716,2029
+1029970,2010-09-11T16:30:00+00:00,True,L1,3,FC Bayern Munich,27,SV Werder Bremen,86,0-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,224
+1050076,2010-09-15T18:45:00+00:00,True,CL,1,FC Bayern Munich,27,AS Roma,12,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,456
+1029979,2010-09-18T13:30:00+00:00,True,L1,4,FC Bayern Munich,27,1.FC Köln,3,0-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,5440
+1029992,2010-09-21T18:00:00+00:00,True,L1,5,TSG 1899 Hoffenheim,533,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,SNP Arena,Sinsheim,196,2029
+1029997,2010-09-25T13:30:00+00:00,True,L1,6,FC Bayern Munich,27,1.FSV Mainz 05,39,1-2,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,7471
+1050084,2010-09-28T18:45:00+00:00,True,CL,2,FC Basel 1893,26,FC Bayern Munich,27,1-2,none,none,RegularlyTerminated,,,True,start,St. Jakob-Park,Basel,3770,2029
+1030007,2010-10-03T15:30:00+00:00,True,L1,7,Borussia Dortmund,16,FC Bayern Munich,27,2-0,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,2029
+1030069,2010-11-27T14:30:00+00:00,True,L1,14,FC Bayern Munich,27,Eintracht Frankfurt,24,4-1,none,none,RegularlyTerminated,,,True,bench,Allianz Arena,München,2029,681
+1030078,2010-12-04T17:30:00+00:00,True,L1,15,FC Schalke 04,33,FC Bayern Munich,27,2-0,none,none,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,149,2029
+1050158,2010-12-08T19:45:00+00:00,True,CL,6,FC Bayern Munich,27,FC Basel 1893,26,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,3770
+1030087,2010-12-11T14:30:00+00:00,True,L1,16,FC Bayern Munich,27,FC St. Pauli,35,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,3227
+1030099,2010-12-19T16:30:00+00:00,True,L1,17,VfB Stuttgart,79,FC Bayern Munich,27,3-5,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,588,2029
+1061429,2010-12-22T19:30:00+00:00,True,DFB,3,VfB Stuttgart,79,FC Bayern Munich,27,3-6,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,588,2029
+1030113,2011-01-15T14:30:00+00:00,True,L1,18,VfL Wolfsburg,82,FC Bayern Munich,27,1-1,none,none,RegularlyTerminated,,,True,start,Volkswagen Arena,Wolfsburg,458,2029
+1030130,2011-01-22T14:30:00+00:00,True,L1,19,FC Bayern Munich,27,1.FC Kaiserslautern,2,5-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,2029,2716
+1074592,2011-01-26T16:30:00+00:00,True,CIT,6,UC Sampdoria,1038,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,4593,7671
+1047541,2011-01-29T19:45:00+00:00,True,IT1,22,Catania FC,1627,AC Milan,5,0-2,none,none,RegularlyTerminated,,,True,start,Cibali - Angelo Massimino,Catania,2868,7671
+1047561,2011-02-06T14:00:00+00:00,True,IT1,24,Genoa CFC,252,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Luigi Ferraris,Genova,3793,7671
+1047573,2011-02-12T17:00:00+00:00,True,IT1,25,AC Milan,5,Parma Calcio 1913,130,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,3776
+1047581,2011-02-20T14:00:00+00:00,True,IT1,26,Chievo Verona,862,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Marcantonio Bentegodi,Verona,2135,7671
+1047595,2011-02-28T19:45:00+00:00,True,IT1,27,AC Milan,5,SSC Napoli,6195,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,1933
+1047604,2011-03-05T19:45:00+00:00,True,IT1,28,Juventus FC,506,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,528,7671
+1047609,2011-03-13T11:30:00+00:00,True,IT1,29,AC Milan,5,SSC Bari,332,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,1295
+1047618,2011-03-19T19:45:00+00:00,True,IT1,30,Palermo FC,458,AC Milan,5,1-0,none,none,RegularlyTerminated,,,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,520,7671
+1047627,2011-04-02T18:45:00+00:00,True,IT1,31,AC Milan,5,Inter Milan,46,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,8631
+1047640,2011-04-10T18:45:00+00:00,True,IT1,32,ACF Fiorentina,430,AC Milan,5,1-2,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Firenze,3896,7671
+1047654,2011-04-16T18:45:00+00:00,True,IT1,33,AC Milan,5,UC Sampdoria,1038,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,2060
+1047656,2011-04-23T17:00:00+00:00,True,IT1,34,Brescia Calcio (- 2025),19,AC Milan,5,0-1,none,none,RegularlyTerminated,,,True,start,Mario Rigamonti,Brescia,2132,7671
+1047679,2011-05-07T18:45:00+00:00,True,IT1,36,AS Roma,12,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,11795,7671
+1076009,2011-05-10T18:45:00+00:00,True,CIT,8,Palermo FC,458,AC Milan,5,2-1,none,none,RegularlyTerminated,"{""gameId"": ""1076007"", ""home"": 2, ""away"": 2, ""homeClubId"": ""5"", ""awayClubId"": ""458"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,"Comunale Renzo Barbera ""La Favorita""",Palermo,516,7671
+1047698,2011-05-22T18:45:00+00:00,True,IT1,38,Udinese Calcio,410,AC Milan,5,0-0,none,none,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,530,7671
+1122460,2011-08-06T12:00:00+00:00,True,SCI,1,AC Milan,5,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,True,start,National Stadium (Bird's Nest),Peking,7671,3436
+1133602,2011-09-09T18:45:00+00:00,True,IT1,2,AC Milan,5,SS Lazio,398,2-2,none,none,RegularlyTerminated,,,True,bench,Giuseppe Meazza,Milano,7671,3158
+1141846,2011-09-13T18:45:00+00:00,True,CL,1,FC Barcelona,131,AC Milan,5,2-2,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,5672,7671
+1133611,2011-09-18T18:45:00+00:00,True,IT1,3,SSC Napoli,6195,AC Milan,5,3-1,none,none,RegularlyTerminated,,,True,start,Diego Armando Maradona,Napoli,1933,7671
+1133621,2011-09-21T18:45:00+00:00,True,IT1,4,AC Milan,5,Udinese Calcio,410,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,530
+1137119,2011-09-24T18:45:00+00:00,True,IT1,5,AC Milan,5,Cesena FC,1429,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,3257
+1141871,2011-09-28T18:45:00+00:00,True,CL,2,AC Milan,5,FC Viktoria Plzen,941,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,4861
+1137126,2011-10-02T18:45:00+00:00,True,IT1,6,Juventus FC,506,AC Milan,5,2-0,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,3517,7671
+1137140,2011-10-15T18:45:00+00:00,True,IT1,7,AC Milan,5,Palermo FC,458,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,12602
+1141886,2011-10-19T18:45:00+00:00,True,CL,3,AC Milan,5,BATE Borisov,713,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,7484
+1137148,2011-10-23T10:30:00+00:00,True,IT1,8,US Lecce,1005,AC Milan,5,3-4,none,none,RegularlyTerminated,,,True,start,Via del Mare - Ettore Giardiniero,Lecce,12924,7671
+1137170,2011-10-29T16:00:00+00:00,True,IT1,10,AS Roma,12,AC Milan,5,2-3,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,6499,7671
+1141924,2011-11-23T19:45:00+00:00,True,CL,5,AC Milan,5,FC Barcelona,131,2-3,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,5672
+1137198,2011-11-27T19:45:00+00:00,True,IT1,13,AC Milan,5,Chievo Verona,862,4-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,4593
+1137214,2011-12-11T14:00:00+00:00,True,IT1,15,Bologna FC 1909,1025,AC Milan,5,2-2,none,none,RegularlyTerminated,,,True,start,Stadio Renato Dall’Ara,Bologna,2135,7671
+1137230,2011-12-17T19:45:00+00:00,True,IT1,16,AC Milan,5,Siena FC,1387,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,12913
+1133587,2011-12-20T19:45:00+00:00,True,IT1,1,Cagliari Calcio,1390,AC Milan,5,0-2,none,none,RegularlyTerminated,,,True,bench,Sant'Elia,Cagliari,3793,7671
+1137233,2012-01-08T14:00:00+00:00,True,IT1,17,Atalanta BC,800,AC Milan,5,0-2,none,none,RegularlyTerminated,,,True,start,New Balance Arena - Bergamo,Bergamo,2127,7671
+1137250,2012-01-15T19:45:00+00:00,True,IT1,18,AC Milan,5,Inter Milan,46,0-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,456
+1137258,2012-01-22T14:00:00+00:00,True,IT1,19,Novara FC,6692,AC Milan,5,0-3,none,none,RegularlyTerminated,,,True,start,Silvio Piola,Novara,2141,7671
+1181380,2012-01-26T19:45:00+00:00,True,CIT,6,AC Milan,5,SS Lazio,398,3-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,3158
+1137270,2012-01-29T19:45:00+00:00,True,IT1,20,AC Milan,5,Cagliari Calcio,1390,3-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,3793
+1137277,2012-02-01T19:45:00+00:00,True,IT1,21,SS Lazio,398,AC Milan,5,2-0,none,none,RegularlyTerminated,,,True,start,Olimpico di Roma,Roma,3158,7671
+1137289,2012-02-05T14:00:00+00:00,True,IT1,22,AC Milan,5,SSC Napoli,6195,0-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,1933
+1182655,2012-02-08T19:45:00+00:00,True,CIT,7,AC Milan,5,Juventus FC,506,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""1182657"", ""home"": 2, ""away"": 2, ""homeClubId"": ""506"", ""awayClubId"": ""5"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Giuseppe Meazza,Milano,7671,3517
+1174220,2012-02-15T19:45:00+00:00,True,CL,7,AC Milan,5,Arsenal FC,11,4-0,none,none,RegularlyTerminated,,"{""gameId"": ""1174221"", ""home"": 3, ""away"": 0, ""homeClubId"": ""11"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,7671,280
+1137303,2012-02-19T14:00:00+00:00,True,IT1,24,Cesena FC,1429,AC Milan,5,1-3,none,none,RegularlyTerminated,,,True,bench,Orogel Stadium - Dino Manuzzi,Cesena,1934,7671
+1137320,2012-02-25T19:45:00+00:00,True,IT1,25,AC Milan,5,Juventus FC,506,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,3517
+1174221,2012-03-06T19:45:00+00:00,True,CL,8,Arsenal FC,11,AC Milan,5,3-0,none,none,RegularlyTerminated,"{""gameId"": ""1174220"", ""home"": 4, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""11"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Emirates Stadium,London,280,7671
+1137339,2012-03-11T14:00:00+00:00,True,IT1,27,AC Milan,5,US Lecce,1005,2-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,520
+1137410,2012-04-22T13:00:00+00:00,True,IT1,34,AC Milan,5,Bologna FC 1909,1025,1-1,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,2135
+1137397,2012-04-25T16:00:00+00:00,True,IT1,33,AC Milan,5,Genoa CFC,252,1-0,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,2028
+1137421,2012-04-29T13:00:00+00:00,True,IT1,35,Siena FC,1387,AC Milan,5,1-4,none,none,RegularlyTerminated,,,True,start,Artemio Franchi,Siena,12913,7671
+1137436,2012-05-06T18:45:00+00:00,True,IT1,37,Inter Milan,46,AC Milan,5,4-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,19857,7671
+2211607,2012-08-05T16:00:00+00:00,True,NLSC,1,PSV Eindhoven,383,Ajax Amsterdam,610,4-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,3,8371
+2250169,2012-08-11T16:45:00+00:00,True,NL1,1,RKC Waalwijk,235,PSV Eindhoven,383,3-2,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,1275,3
+2250177,2012-08-18T16:45:00+00:00,True,NL1,2,PSV Eindhoven,383,Roda JC Kerkrade,192,5-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,1270
+2254950,2012-08-23T19:00:00+00:00,True,ELQ,7,FK Zeta Golubovci,1004,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,Tresnjica,Golubovci,24754,3
+2250194,2012-08-26T14:30:00+00:00,True,NL1,3,FC Groningen,202,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,505,3
+2250202,2012-09-02T12:30:00+00:00,True,NL1,4,PSV Eindhoven,383,AZ Alkmaar,1090,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,1288
+2250211,2012-09-16T12:30:00+00:00,True,NL1,5,FC Utrecht,200,PSV Eindhoven,383,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,3193,3
+2262390,2012-09-20T17:00:00+00:00,True,EL,3,Dnipro Dnipropetrovsk (- 2020),339,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,start,Dnipro-Arena,Dnipro,2317,3
+2250230,2012-09-30T14:30:00+00:00,True,NL1,7,VVV-Venlo,1426,PSV Eindhoven,383,0-6,none,none,RegularlyTerminated,,,True,start,Seacon Stadion - De Koel ,Venlo,1280,3
+2262426,2012-10-04T19:05:00+00:00,True,EL,4,PSV Eindhoven,383,SSC Napoli,6195,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,1933
+2250237,2012-10-07T12:30:00+00:00,True,NL1,8,PSV Eindhoven,383,NAC Breda,132,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,3200
+2250275,2012-11-11T15:30:00+00:00,True,NL1,12,PSV Eindhoven,383,SC Heerenveen,306,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,2148
+2250276,2012-11-17T17:45:00+00:00,True,NL1,13,ADO Den Haag,1268,PSV Eindhoven,383,1-6,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,13405,3
+2250290,2012-11-25T13:30:00+00:00,True,NL1,14,PSV Eindhoven,383,Vitesse Arnhem,499,1-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,1883
+2250298,2012-12-01T19:45:00+00:00,True,NL1,15,Ajax Amsterdam,610,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3
+2250316,2012-12-15T19:45:00+00:00,True,NL1,17,NEC Nijmegen,467,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,3801,3
+2250325,2012-12-22T19:45:00+00:00,True,NL1,18,NAC Breda,132,PSV Eindhoven,383,1-6,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,19179,3
+2250330,2013-01-18T19:00:00+00:00,True,NL1,19,PSV Eindhoven,383,PEC Zwolle,1269,1-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,12386
+2250340,2013-01-26T19:45:00+00:00,True,NL1,20,Heracles Almelo,1304,PSV Eindhoven,383,1-5,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,1269,3
+2284522,2013-01-30T19:45:00+00:00,True,NLP,5,PSV Eindhoven,383,Feyenoord Rotterdam,234,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,439
+2250351,2013-02-02T19:45:00+00:00,True,NL1,21,PSV Eindhoven,383,ADO Den Haag,1268,7-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,13405
+2250359,2013-02-09T19:45:00+00:00,True,NL1,22,Vitesse Arnhem,499,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,1883,3
+2250370,2013-02-16T19:45:00+00:00,True,NL1,23,PSV Eindhoven,383,FC Utrecht,200,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,3193
+2289089,2013-02-27T17:45:00+00:00,True,NLP,6,PEC Zwolle,1269,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,MAC³PARK stadion,Zwolle,12386,3
+2250388,2013-03-02T18:45:00+00:00,True,NL1,25,PSV Eindhoven,383,VVV-Venlo,1426,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,1280
+2250401,2013-03-09T17:45:00+00:00,True,NL1,26,SC Heerenveen,306,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,2148,3
+2250403,2013-03-16T18:45:00+00:00,True,NL1,27,PSV Eindhoven,383,RKC Waalwijk,235,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,1275
+2250415,2013-03-31T10:30:00+00:00,True,NL1,28,Roda JC Kerkrade,192,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,1270,3
+2250422,2013-04-06T18:45:00+00:00,True,NL1,29,Willem II Tilburg,403,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,7032,3
+2250435,2013-04-14T14:30:00+00:00,True,NL1,30,PSV Eindhoven,383,Ajax Amsterdam,610,2-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,8371
+2250439,2013-04-20T18:45:00+00:00,True,NL1,31,AZ Alkmaar,1090,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Alkmaar,1288,3
+2250450,2013-04-27T16:45:00+00:00,True,NL1,32,PSV Eindhoven,383,FC Groningen,202,5-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,505
+2250458,2013-05-05T10:30:00+00:00,True,NL1,33,PSV Eindhoven,383,NEC Nijmegen,467,4-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,3801
+2299197,2013-05-09T16:00:00+00:00,True,NLP,7,PSV Eindhoven,383,AZ Alkmaar,1090,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,3,1288
+2250471,2013-05-12T12:30:00+00:00,True,NL1,34,FC Twente Enschede,317,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,28258,3

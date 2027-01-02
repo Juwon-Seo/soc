@@ -1,0 +1,982 @@
+gameId,dateUTC,date,season,seasonId,competitionId,gameDay,isNational,clubId,club,opponentId,opponent,venue,score_club,score_opp,gameState,gameDuration,coachId,participation,isStarting,playedMinutes,goals,goalsOfficial,assists,assistsOfficial,penGoals,penMissed,penAttempts,ownGoals,yellowNet,teamGoalsOnPitch,oppGoalsOnPitch,api_game_json
+1042155,2010-08-15T09:00:00+00:00,2010-08-15,10/11,2010,BJ2,1,0,21085,VfL Bochum U17,21070,MSV Duisburg U17,away,1,2,regularly_terminated,80,8667,played,True,80,0,,1,,0,0,0,0,0,1,2,0
+1049095,2010-08-22T09:00:00+00:00,2010-08-22,10/11,2010,BJ2,2,0,21085,VfL Bochum U17,21054,Bayer 04 Leverkusen U17,home,1,1,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,1,1,0
+1042165,2010-09-08T16:30:00+00:00,2010-09-08,10/11,2010,BJ2,23,0,21085,VfL Bochum U17,21055,Borussia Dortmund U17,away,2,1,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,2,1,0
+1049867,2010-09-11T13:00:00+00:00,2010-09-11,10/11,2010,BJ2,4,0,21085,VfL Bochum U17,28766,SV Bergisch Gladbach 09 U17,home,3,0,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,3,0,0
+1055897,2010-09-26T09:00:00+00:00,2010-09-26,10/11,2010,BJ2,5,0,21085,VfL Bochum U17,21048,1.FC Köln U17,away,1,2,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,1,2,0
+1057230,2010-10-03T09:00:00+00:00,2010-10-03,10/11,2010,BJ2,6,0,21085,VfL Bochum U17,21056,Borussia Mönchengladbach U17,home,2,0,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,2,0,0
+1057843,2010-10-09T09:00:00+00:00,2010-10-09,10/11,2010,BJ2,7,0,21085,VfL Bochum U17,21061,FC Schalke 04 U17,away,0,2,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,0,2,0
+1058354,2010-10-15T14:00:00+00:00,2010-10-15,10/11,2010,FS,1,1,17368,Germany U16,30227,Northern Ireland U16,home,3,2,regularly_terminated,80,340,played,True,80,1,,0,,0,0,0,0,0,3,2,0
+1058355,2010-10-17T10:00:00+00:00,2010-10-17,10/11,2010,FS,2,1,17368,Germany U16,30227,Northern Ireland U16,home,4,1,regularly_terminated,80,340,played,True,40,0,,0,,0,0,0,0,0,1,0,0
+1059338,2010-10-24T09:00:00+00:00,2010-10-24,10/11,2010,BJ2,8,0,21085,VfL Bochum U17,21071,Preußen Münster U17,home,5,1,regularly_terminated,80,8667,played,True,80,1,,1,,0,0,0,0,0,5,1,0
+1061182,2010-10-31T10:00:00+00:00,2010-10-31,10/11,2010,BJ2,9,0,21085,VfL Bochum U17,21416,SG Wattenscheid 09 U17,away,5,1,regularly_terminated,80,8667,played,True,80,1,,0,,1,0,1,0,0,5,1,0
+1061184,2010-11-03T18:00:00+00:00,2010-11-03,10/11,2010,BJ2,10,0,21085,VfL Bochum U17,21055,Borussia Dortmund U17,home,0,2,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,0,2,0
+1059402,2010-11-12T15:00:00+00:00,2010-11-12,10/11,2010,FS,8,1,17368,Germany U16,30420,Russia U16,home,4,0,regularly_terminated,80,340,played,True,80,0,,0,,0,0,0,0,0,4,0,0
+1049851,2010-11-14T12:00:00+00:00,2010-11-14,10/11,2010,BJ2,3,0,21085,VfL Bochum U17,21053,Arminia Bielefeld U17,away,2,1,regularly_terminated,80,8667,not in squad,False,,,,,,,,,,,,,0
+1059403,2010-11-16T11:00:00+00:00,2010-11-16,10/11,2010,FS,9,1,17368,Germany U16,30420,Russia U16,home,1,0,regularly_terminated,80,340,played,True,72,0,,0,,0,0,0,0,0,1,0,0
+1064552,2010-11-20T17:00:00+00:00,2010-11-20,10/11,2010,BJ2,11,0,21085,VfL Bochum U17,21088,Wuppertaler SV U17,away,7,1,regularly_terminated,80,8667,not in squad,False,,,,,,,,,,,,,0
+1064559,2010-11-28T10:00:00+00:00,2010-11-28,10/11,2010,BJ2,12,0,21085,VfL Bochum U17,21073,Rot-Weiss Essen U17,home,1,0,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,1,0,0
+1077170,2011-01-30T10:00:00+00:00,2011-01-30,10/11,2010,BJ2,14,0,21085,VfL Bochum U17,21070,MSV Duisburg U17,home,1,1,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,1,1,0
+1077183,2011-02-06T12:00:00+00:00,2011-02-06,10/11,2010,BJ2,16,0,21085,VfL Bochum U17,21053,Arminia Bielefeld U17,home,2,0,regularly_terminated,80,8667,played,True,78,2,,0,,0,0,0,0,0,2,0,0
+1077177,2011-02-12T10:00:00+00:00,2011-02-12,10/11,2010,BJ2,15,0,21085,VfL Bochum U17,21054,Bayer 04 Leverkusen U17,away,3,1,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,3,1,0
+1090281,2011-02-14T23:00:00+00:00,2011-02-14,10/11,2010,FS,5,1,17368,Germany U16,28166,Cyprus U16,away,4,0,regularly_terminated,90,340,played,True,90,0,,0,,0,0,0,0,0,4,0,0
+1090282,2011-02-16T23:00:00+00:00,2011-02-16,10/11,2010,FS,6,1,17368,Germany U16,28166,Cyprus U16,away,6,0,regularly_terminated,90,340,played,False,20,0,,0,,0,0,0,0,0,1,0,0
+1077191,2011-03-05T14:00:00+00:00,2011-03-05,10/11,2010,BJ2,17,0,21085,VfL Bochum U17,28766,SV Bergisch Gladbach 09 U17,away,5,1,regularly_terminated,80,8667,played,True,80,1,,0,,0,0,0,0,0,5,1,0
+1080545,2011-03-09T18:00:00+00:00,2011-03-09,10/11,2010,BJ2,19,0,21085,VfL Bochum U17,21056,Borussia Mönchengladbach U17,away,3,2,regularly_terminated,80,8667,played,True,69,1,,0,,0,0,0,0,0,2,2,0
+1082916,2011-03-12T12:00:00+00:00,2011-03-12,10/11,2010,BJ2,18,0,21085,VfL Bochum U17,21048,1.FC Köln U17,home,1,3,regularly_terminated,80,8667,played,True,80,1,,0,,0,0,0,0,0,1,3,0
+1090283,2011-03-14T23:00:00+00:00,2011-03-14,10/11,2010,FS,7,1,17368,Germany U16,32196,Romania U16,home,5,0,regularly_terminated,90,340,played,True,68,1,,0,,0,0,0,0,0,3,0,0
+1090284,2011-03-16T23:00:00+00:00,2011-03-16,10/11,2010,FS,8,1,17368,Germany U16,32196,Romania U16,home,2,0,regularly_terminated,90,340,played,True,67,0,,0,,0,0,0,0,0,2,0,0
+1082911,2011-03-20T10:00:00+00:00,2011-03-20,10/11,2010,BJ2,13,0,21085,VfL Bochum U17,21052,Alemannia Aachen U17,away,4,1,regularly_terminated,80,8667,played,True,80,1,,0,,0,0,0,0,0,4,1,0
+1087490,2011-04-03T09:00:00+00:00,2011-04-03,10/11,2010,BJ2,20,0,21085,VfL Bochum U17,21061,FC Schalke 04 U17,home,2,2,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,2,2,0
+1092106,2011-04-09T13:00:00+00:00,2011-04-09,10/11,2010,BJ2,21,0,21085,VfL Bochum U17,21071,Preußen Münster U17,away,2,4,regularly_terminated,80,8667,played,True,80,1,,1,,0,0,0,0,0,2,4,0
+1098074,2011-04-12T22:00:00+00:00,2011-04-12,10/11,2010,FS,9,1,17368,Germany U16,32618,Latvia U16,away,5,0,regularly_terminated,90,340,played,True,90,0,,0,,0,0,0,0,0,5,0,0
+1093125,2011-04-13T16:30:00+00:00,2011-04-13,10/11,2010,BJ2,22,0,21085,VfL Bochum U17,21416,SG Wattenscheid 09 U17,home,4,1,regularly_terminated,80,8667,not in squad,False,,,,,,,,,,,,,0
+1093132,2011-05-14T11:00:00+00:00,2011-05-14,10/11,2010,BJ2,24,0,21085,VfL Bochum U17,21088,Wuppertaler SV U17,home,9,0,regularly_terminated,80,8667,played,True,80,1,,0,,0,0,0,0,0,9,0,0
+1093145,2011-05-21T09:00:00+00:00,2011-05-21,10/11,2010,BJ2,25,0,21085,VfL Bochum U17,21073,Rot-Weiss Essen U17,away,2,0,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,2,0,0
+1106429,2011-05-25T09:00:00+00:00,2011-05-25,10/11,2010,FS,10,1,17368,Germany U16,10844,France U16,home,2,1,regularly_terminated,80,340,played,True,80,0,,0,,0,0,0,0,0,2,1,0
+1093146,2011-05-29T09:00:00+00:00,2011-05-29,10/11,2010,BJ2,26,0,21085,VfL Bochum U17,21052,Alemannia Aachen U17,home,4,1,regularly_terminated,80,8667,played,True,80,1,,0,,0,0,0,0,0,4,1,0
+1125602,2011-08-14T09:00:00+00:00,2011-08-14,11/12,2011,BJ2,1,0,21085,VfL Bochum U17,21053,Arminia Bielefeld U17,away,4,0,regularly_terminated,80,8667,played,True,80,2,,0,,0,0,0,0,0,4,0,0
+1125615,2011-08-20T12:00:00+00:00,2011-08-20,11/12,2011,BJ2,2,0,21085,VfL Bochum U17,21054,Bayer 04 Leverkusen U17,home,1,1,regularly_terminated,80,8667,played,True,80,1,,0,,0,0,0,0,0,1,1,0
+1136359,2011-08-24T10:00:00+00:00,2011-08-24,11/12,2011,FS,1,1,17662,Germany U17,22462,Türkiye U17,home,4,0,regularly_terminated,80,340,played,True,69,0,,0,,0,0,0,0,0,2,0,0
+1125620,2011-08-28T09:00:00+00:00,2011-08-28,11/12,2011,BJ2,3,0,21085,VfL Bochum U17,21048,1.FC Köln U17,away,2,4,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,2,4,0
+1142624,2011-09-04T09:00:00+00:00,2011-09-04,11/12,2011,BJ2,19,0,21085,VfL Bochum U17,21073,Rot-Weiss Essen U17,away,3,1,regularly_terminated,80,8667,played,True,80,1,,0,,1,1,2,0,0,3,1,0
+1125629,2011-09-10T12:00:00+00:00,2011-09-10,11/12,2011,BJ2,4,0,21085,VfL Bochum U17,21071,Preußen Münster U17,home,3,0,regularly_terminated,80,8667,played,True,80,2,,0,,0,0,0,0,0,3,0,0
+1136360,2011-09-14T15:00:00+00:00,2011-09-14,11/12,2011,FS,2,1,17662,Germany U17,10933,Netherlands U17,home,2,0,regularly_terminated,80,340,played,True,80,0,,0,,0,0,0,0,0,2,0,0
+1136361,2011-09-16T16:00:00+00:00,2011-09-16,11/12,2011,FS,3,1,17662,Germany U17,25725,Israel U17,home,5,0,regularly_terminated,80,340,played,True,61,0,,0,,0,0,0,0,0,3,0,0
+1136362,2011-09-19T10:00:00+00:00,2011-09-19,11/12,2011,FS,4,1,17662,Germany U17,23133,Italy U17,home,2,0,regularly_terminated,80,340,played,True,68,1,,0,,0,0,0,0,1,2,0,0
+1143992,2011-09-25T11:00:00+00:00,2011-09-25,11/12,2011,BJ2,5,0,21085,VfL Bochum U17,28766,SV Bergisch Gladbach 09 U17,away,1,1,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,1,1,0
+1150234,2011-10-02T09:00:00+00:00,2011-10-02,11/12,2011,AJ2,6,0,3862,VfL Bochum U19,7642,Rot Weiss Ahlen U19,away,2,0,regularly_terminated,90,7488,played,True,90,1,,0,,0,0,0,0,0,2,0,0
+1144007,2011-10-08T12:00:00+00:00,2011-10-08,11/12,2011,BJ2,7,0,21085,VfL Bochum U17,21061,FC Schalke 04 U17,away,1,3,regularly_terminated,80,8667,played,True,80,0,,0,,0,0,0,0,0,1,3,0
+4235212,2011-10-13T16:00:00+00:00,2011-10-13,11/12,2011,U17Q,1,1,17662,Germany U17,26032,Estonia U17,away,5,0,regularly_terminated,80,340,played,True,80,0,,0,,0,0,0,0,0,5,0,0
+4235214,2011-10-15T12:00:00+00:00,2011-10-15,11/12,2011,U17Q,2,1,17662,Germany U17,30118,Albania U17,away,1,0,regularly_terminated,80,340,played,True,80,0,,0,,0,0,0,0,0,1,0,0
+4235215,2011-10-18T12:00:00+00:00,2011-10-18,11/12,2011,U17Q,3,1,17662,Germany U17,25792,Slovakia U17,away,2,0,regularly_terminated,80,340,played,True,80,1,,0,,0,0,0,0,0,2,0,0
+1150245,2011-10-23T09:00:00+00:00,2011-10-23,11/12,2011,AJ2,7,0,3862,VfL Bochum U19,1463,FC Schalke 04 U19,home,0,3,regularly_terminated,90,7488,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+1154075,2011-10-30T10:00:00+00:00,2011-10-30,11/12,2011,AJ2,8,0,3862,VfL Bochum U19,7382,Rot-Weiß Oberhausen U19,away,0,4,regularly_terminated,90,7488,played,True,90,0,,0,,0,0,0,0,0,0,4,0
+1161345,2011-11-06T10:00:00+00:00,2011-11-06,11/12,2011,AJ2,9,0,3862,VfL Bochum U19,6675,Fortuna Düsseldorf U19,home,3,2,regularly_terminated,90,7488,played,True,90,1,,0,,0,0,0,0,0,3,2,0
+1136366,2011-11-12T12:00:00+00:00,2011-11-12,11/12,2011,FS,8,1,17662,Germany U17,29840,Azerbaijan U17,away,3,1,regularly_terminated,90,340,not in squad,False,,,,,,,,,,,,,0
+1136367,2011-11-14T23:00:00+00:00,2011-11-14,11/12,2011,FS,9,1,17662,Germany U17,29840,Azerbaijan U17,away,4,0,regularly_terminated,90,340,not in squad,False,,,,,,,,,,,,,0
+1165164,2011-11-19T13:00:00+00:00,2011-11-19,11/12,2011,AJ2,10,0,3862,VfL Bochum U19,1464,Borussia Dortmund U19,away,2,4,regularly_terminated,90,7488,played,True,29,0,,0,,0,0,0,0,1,0,2,0
+1165167,2011-11-26T13:00:00+00:00,2011-11-26,11/12,2011,AJ2,11,0,3862,VfL Bochum U19,7781,Bonner SC U19,home,3,1,regularly_terminated,90,7488,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+1168514,2011-12-04T10:00:00+00:00,2011-12-04,11/12,2011,AJ2,12,0,3862,VfL Bochum U19,4121,Borussia Mönchengladbach U19,away,4,0,regularly_terminated,90,7488,played,True,81,2,,0,,0,0,0,0,0,3,0,0
+1168526,2011-12-11T10:00:00+00:00,2011-12-11,11/12,2011,AJ2,13,0,3862,VfL Bochum U19,2758,MSV Duisburg U19,home,5,2,regularly_terminated,90,7488,played,True,90,2,,0,,0,0,0,0,0,5,2,0
+1168533,2012-02-12T11:00:00+00:00,2012-02-12,11/12,2011,AJ2,14,0,3862,VfL Bochum U19,4713,Bayer 04 Leverkusen U19,away,0,2,regularly_terminated,90,7488,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+1183116,2012-02-19T10:00:00+00:00,2012-02-19,11/12,2011,AJ2,15,0,3862,VfL Bochum U19,1461,1.FC Köln U19,home,0,2,regularly_terminated,90,7488,not in squad,False,,,,,,,,,,,,,0
+1182666,2012-02-21T14:00:00+00:00,2012-02-21,11/12,2011,FS,10,1,17662,Germany U17,23133,Italy U17,away,1,0,regularly_terminated,80,340,played,False,40,0,,0,,0,0,0,0,0,1,0,0
+1182667,2012-02-23T10:00:00+00:00,2012-02-23,11/12,2011,FS,11,1,17662,Germany U17,23133,Italy U17,away,5,0,regularly_terminated,80,340,played,True,67,1,,0,,0,0,0,0,0,5,0,0
+1183125,2012-02-26T10:00:00+00:00,2012-02-26,11/12,2011,AJ2,16,0,3862,VfL Bochum U19,10029,Preußen Münster U19,away,1,1,regularly_terminated,90,7488,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1183128,2012-03-04T10:00:00+00:00,2012-03-04,11/12,2011,AJ2,17,0,3862,VfL Bochum U19,9723,Wuppertaler SV U19,home,5,0,regularly_terminated,90,7488,played,True,90,2,,0,,0,0,0,0,0,5,0,0
+1188453,2012-03-11T10:00:00+00:00,2012-03-11,11/12,2011,AJ2,18,0,3862,VfL Bochum U19,5295,Alemannia Aachen U19,away,1,0,regularly_terminated,90,7488,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+1188456,2012-03-18T10:00:00+00:00,2012-03-18,11/12,2011,AJ2,19,0,3862,VfL Bochum U19,7642,Rot Weiss Ahlen U19,home,2,0,regularly_terminated,90,7488,not in squad,False,,,,,,,,,,,,,0
+3884452,2012-03-20T15:00:00+00:00,2012-03-20,11/12,2011,U17Q,4,1,17662,Germany U17,22462,Türkiye U17,home,4,0,regularly_terminated,80,340,played,True,80,0,,0,,0,0,0,0,0,4,0,0
+3884454,2012-03-22T12:00:00+00:00,2012-03-22,11/12,2011,U17Q,5,1,17662,Germany U17,35746,Bulgaria U17,home,2,1,regularly_terminated,80,340,played,True,40,0,,0,,0,0,0,0,0,2,0,0
+3884456,2012-03-25T11:00:00+00:00,2012-03-25,11/12,2011,U17Q,6,1,17662,Germany U17,23137,Portugal U17,home,0,0,regularly_terminated,80,340,played,True,80,0,,0,,0,0,0,0,0,0,0,0
+1188467,2012-04-01T09:00:00+00:00,2012-04-01,11/12,2011,AJ2,20,0,3862,VfL Bochum U19,1463,FC Schalke 04 U19,away,1,4,regularly_terminated,90,7488,not in squad,False,,,,,,,,,,,,,0
+2193143,2012-04-14T13:00:00+00:00,2012-04-14,11/12,2011,FS,15,1,17662,Germany U17,19533,Austria U18,home,2,1,regularly_terminated,80,340,played,True,50,0,,0,,0,0,0,0,0,1,0,0
+1188472,2012-04-15T09:00:00+00:00,2012-04-15,11/12,2011,AJ2,21,0,3862,VfL Bochum U19,7382,Rot-Weiß Oberhausen U19,home,1,4,regularly_terminated,90,7488,not in squad,False,,,,,,,,,,,,,0
+1188482,2012-04-22T09:00:00+00:00,2012-04-22,11/12,2011,AJ2,22,0,3862,VfL Bochum U19,6675,Fortuna Düsseldorf U19,away,3,0,regularly_terminated,90,7488,played,True,76,1,,1,,0,1,1,0,0,3,0,0
+1188486,2012-04-28T09:00:00+00:00,2012-04-28,11/12,2011,AJ2,23,0,3862,VfL Bochum U19,1464,Borussia Dortmund U19,home,0,1,regularly_terminated,90,7488,played,False,45,0,,0,,0,0,0,0,0,0,0,0
+2210841,2012-05-04T16:30:00+00:00,2012-05-04,2012,2011,17EU,1,1,17662,Germany U17,25787,Georgia U17,away,1,0,regularly_terminated,80,340,played,True,80,0,,1,,0,0,0,0,0,1,0,0
+1188490,2012-05-05T12:00:00+00:00,2012-05-05,11/12,2011,AJ2,24,0,3862,VfL Bochum U19,7781,Bonner SC U19,away,1,3,regularly_terminated,90,7488,not in squad,False,,,,,,,,,,,,,0
+2210844,2012-05-07T16:30:00+00:00,2012-05-07,2012,2011,17EU,2,1,17662,Germany U17,26034,Iceland U17,away,1,0,regularly_terminated,80,340,played,True,52,0,,0,,0,0,0,0,1,1,0,0
+2210845,2012-05-10T17:30:00+00:00,2012-05-10,2012,2011,17EU,3,1,17662,Germany U17,10831,France U17,away,3,0,regularly_terminated,80,340,in squad,False,,,,,,,,,,,,,0
+2211019,2012-05-13T15:30:00+00:00,2012-05-13,2012,2011,17EU,4,1,17662,Germany U17,23136,Poland U17,away,1,0,regularly_terminated,80,340,played,True,80,1,,0,,0,0,0,0,0,1,0,0
+2211212,2012-05-16T16:00:00+00:00,2012-05-16,2012,2011,17EU,5,1,17662,Germany U17,10933,Netherlands U17,away,5,6,penalty_shootout,80,340,played,True,80,1,,0,,0,0,0,0,0,1,0,0
+1188498,2012-05-23T17:30:00+00:00,2012-05-23,11/12,2011,AJ2,25,0,3862,VfL Bochum U19,4121,Borussia Mönchengladbach U19,home,3,1,regularly_terminated,90,7488,played,True,90,2,,1,,0,0,0,0,0,3,1,0
+1188510,2012-06-03T09:00:00+00:00,2012-06-03,11/12,2011,AJ2,26,0,3862,VfL Bochum U19,2758,MSV Duisburg U19,away,1,4,regularly_terminated,90,7488,not in squad,False,,,,,,,,,,,,,0
+2222531,2012-08-04T13:30:00+00:00,2012-08-04,12/13,2012,L2,1,0,80,VfL Bochum,129,SG Dynamo Dresden,home,2,1,regularly_terminated,90,586,played,True,79,1,,0,,0,0,0,0,0,1,1,1
+2231683,2012-08-11T11:00:00+00:00,2012-08-11,12/13,2012,L2,2,0,80,VfL Bochum,127,SC Paderborn 07,away,0,4,regularly_terminated,90,586,played,True,77,0,,0,,0,0,0,0,0,0,3,1
+2246157,2012-08-14T13:00:00+00:00,2012-08-14,12/13,2012,FS,1,1,5710,Germany U19,17622,Scotland U19,away,1,0,regularly_terminated,90,3380,played,False,17,0,,0,,0,0,0,0,0,0,0,0
+2221750,2012-08-18T16:00:00+00:00,2012-08-18,12/13,2012,DFB,1,0,80,VfL Bochum,2036,1.FC Heidenheim 1846,away,2,0,regularly_terminated,90,586,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2231690,2012-08-26T11:30:00+00:00,2012-08-26,12/13,2012,L2,3,0,80,VfL Bochum,83,VfR Aalen,home,0,1,regularly_terminated,90,586,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2231704,2012-09-02T11:30:00+00:00,2012-09-02,12/13,2012,L2,4,0,80,VfL Bochum,109,SSV Jahn Regensburg,away,1,0,regularly_terminated,90,586,played,True,86,0,,0,,0,0,0,0,0,1,0,1
+2257277,2012-09-06T16:15:00+00:00,2012-09-06,12/13,2012,FS,3,1,5710,Germany U19,21340,England U19,home,3,1,regularly_terminated,90,3380,not in squad,False,,,,,,,,,,,,,0
+2266023,2012-09-10T17:30:00+00:00,2012-09-10,12/13,2012,FS,3,1,5710,Germany U19,26181,Wales U19,home,3,1,regularly_terminated,90,3380,not in squad,False,,,,,,,,,,,,,0
+2231719,2012-09-14T16:00:00+00:00,2012-09-14,12/13,2012,L2,5,0,80,VfL Bochum,72,TSV 1860 Munich,home,0,0,regularly_terminated,90,586,played,True,86,0,,0,,0,0,0,0,0,0,0,1
+2231733,2012-09-23T11:30:00+00:00,2012-09-23,12/13,2012,L2,6,0,80,VfL Bochum,52,MSV Duisburg,away,0,0,regularly_terminated,90,586,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2231736,2012-09-27T18:15:00+00:00,2012-09-27,12/13,2012,L2,7,0,80,VfL Bochum,2,1.FC Kaiserslautern,home,1,2,regularly_terminated,90,586,not in squad,False,,,,,,,,,,,,,0
+2231753,2012-09-30T11:30:00+00:00,2012-09-30,12/13,2012,L2,8,0,80,VfL Bochum,4795,FC Ingolstadt 04,home,1,1,regularly_terminated,90,586,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2231717,2012-10-06T11:00:00+00:00,2012-10-06,12/13,2012,L2,9,0,80,VfL Bochum,23,Eintracht Braunschweig,away,0,3,regularly_terminated,90,586,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+3952063,2012-10-11T18:00:00+00:00,2012-10-11,12/13,2012,U19Q,1,1,5710,Germany U19,25784,North Macedonia U19,away,5,0,regularly_terminated,90,3380,not in squad,False,,,,,,,,,,,,,0
+3952065,2012-10-13T15:00:00+00:00,2012-10-13,12/13,2012,U19Q,2,1,5710,Germany U19,21648,Luxembourg U19,away,5,0,regularly_terminated,90,3380,not in squad,False,,,,,,,,,,,,,0
+3952067,2012-10-16T18:00:00+00:00,2012-10-16,12/13,2012,U19Q,3,1,5710,Germany U19,23102,Republic of Ireland U19,away,2,2,regularly_terminated,90,3380,not in squad,False,,,,,,,,,,,,,0
+2231758,2012-10-19T16:00:00+00:00,2012-10-19,12/13,2012,L2,10,0,80,VfL Bochum,44,Hertha BSC,home,0,2,regularly_terminated,90,586,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+2231774,2012-10-27T11:00:00+00:00,2012-10-27,12/13,2012,L2,11,0,80,VfL Bochum,94,FC Erzgebirge Aue,away,1,6,regularly_terminated,90,586,played,True,90,0,,0,,0,0,0,0,0,1,6,1
+2258311,2012-10-30T19:30:00+00:00,2012-10-30,12/13,2012,DFB,2,0,80,VfL Bochum,476,TSV Havelse,away,3,1,regularly_terminated,90,433,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+2231784,2012-11-04T12:30:00+00:00,2012-11-04,12/13,2012,L2,12,0,80,VfL Bochum,25,FC Energie Cottbus,home,2,2,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2231778,2012-11-12T19:15:00+00:00,2012-11-12,12/13,2012,L2,13,0,80,VfL Bochum,35,FC St. Pauli,away,1,1,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2270545,2012-11-14T13:00:00+00:00,2012-11-14,12/13,2012,FS,7,1,5710,Germany U19,23101,France U19,home,3,0,regularly_terminated,90,3380,not in squad,False,,,,,,,,,,,,,0
+2231797,2012-11-18T12:30:00+00:00,2012-11-18,12/13,2012,L2,14,0,80,VfL Bochum,254,SV Sandhausen,home,5,2,regularly_terminated,90,433,played,True,90,0,,1,,0,0,0,0,0,5,2,1
+2231794,2012-11-23T17:00:00+00:00,2012-11-23,12/13,2012,L2,15,0,80,VfL Bochum,3,1.FC Köln,away,1,3,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2231824,2012-11-27T16:30:00+00:00,2012-11-27,12/13,2012,L2,16,0,80,VfL Bochum,293,FSV Frankfurt,home,1,3,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2231809,2012-12-01T12:00:00+00:00,2012-12-01,12/13,2012,L2,17,0,80,VfL Bochum,89,1.FC Union Berlin,away,1,2,regularly_terminated,90,433,played,True,71,0,,0,,0,0,0,0,0,1,2,1
+2231832,2012-12-08T12:00:00+00:00,2012-12-08,12/13,2012,L2,18,0,80,VfL Bochum,129,SG Dynamo Dresden,away,3,0,regularly_terminated,90,433,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+2231841,2012-12-16T12:30:00+00:00,2012-12-16,12/13,2012,L2,19,0,80,VfL Bochum,127,SC Paderborn 07,home,4,0,regularly_terminated,90,433,played,True,90,1,,1,,0,0,0,0,0,4,0,1
+2271111,2012-12-19T18:00:00+00:00,2012-12-19,12/13,2012,DFB,3,0,80,VfL Bochum,72,TSV 1860 Munich,home,3,0,regularly_terminated,90,433,played,True,90,0,,2,,0,0,0,0,0,3,0,1
+2231853,2013-02-01T17:00:00+00:00,2013-02-01,12/13,2012,L2,20,0,80,VfL Bochum,83,VfR Aalen,away,2,2,regularly_terminated,90,433,played,True,90,1,,0,,0,0,0,0,0,2,2,1
+2286046,2013-02-06T10:00:00+00:00,2013-02-06,12/13,2012,FS,8,1,5710,Germany U19,21426,Italy U19,away,0,1,regularly_terminated,90,3380,not in squad,False,,,,,,,,,,,,,0
+2231845,2013-02-10T12:30:00+00:00,2013-02-10,12/13,2012,L2,21,0,80,VfL Bochum,109,SSV Jahn Regensburg,home,0,2,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2231870,2013-02-15T17:00:00+00:00,2013-02-15,12/13,2012,L2,22,0,80,VfL Bochum,72,TSV 1860 Munich,away,1,0,regularly_terminated,90,433,in squad,False,,,,,,,,,,,,,0
+2231888,2013-02-22T17:00:00+00:00,2013-02-22,12/13,2012,L2,23,0,80,VfL Bochum,52,MSV Duisburg,home,2,2,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2284438,2013-02-27T18:00:00+00:00,2013-02-27,12/13,2012,DFB,4,0,80,VfL Bochum,79,VfB Stuttgart,away,0,2,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2231881,2013-03-02T12:00:00+00:00,2013-03-02,12/13,2012,L2,24,0,80,VfL Bochum,2,1.FC Kaiserslautern,away,0,0,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2231892,2013-03-10T12:30:00+00:00,2013-03-10,12/13,2012,L2,25,0,80,VfL Bochum,4795,FC Ingolstadt 04,away,1,2,regularly_terminated,90,433,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+2231901,2013-03-16T12:00:00+00:00,2013-03-16,12/13,2012,L2,26,0,80,VfL Bochum,23,Eintracht Braunschweig,home,0,1,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2301941,2013-03-20T19:00:00+00:00,2013-03-20,12/13,2012,FS,9,1,5710,Germany U19,12609,Spain U19,home,1,0,regularly_terminated,90,3380,played,True,89,0,,0,,0,0,0,0,0,1,0,0
+2289390,2013-03-25T17:45:00+00:00,2013-03-25,12/13,2012,FS,10,1,5710,Germany U19,21233,Ukraine U19,home,2,0,regularly_terminated,90,3380,played,True,45,0,,0,,0,0,0,0,0,1,0,0
+2231943,2013-03-30T12:00:00+00:00,2013-03-30,12/13,2012,L2,27,0,80,VfL Bochum,44,Hertha BSC,away,0,2,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2231918,2013-04-05T16:00:00+00:00,2013-04-05,12/13,2012,L2,28,0,80,VfL Bochum,94,FC Erzgebirge Aue,home,0,3,regularly_terminated,90,433,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2231904,2013-04-14T11:30:00+00:00,2013-04-14,12/13,2012,L2,29,0,80,VfL Bochum,25,FC Energie Cottbus,away,2,0,regularly_terminated,90,173,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+2231923,2013-04-19T16:00:00+00:00,2013-04-19,12/13,2012,L2,30,0,80,VfL Bochum,35,FC St. Pauli,home,3,0,regularly_terminated,90,173,played,True,83,0,,1,,0,0,0,0,0,3,0,1
+2231947,2013-04-26T16:00:00+00:00,2013-04-26,12/13,2012,L2,31,0,80,VfL Bochum,254,SV Sandhausen,away,1,0,regularly_terminated,90,173,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2231958,2013-05-04T11:00:00+00:00,2013-05-04,12/13,2012,L2,32,0,80,VfL Bochum,3,1.FC Köln,home,2,1,regularly_terminated,90,173,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2231963,2013-05-12T11:30:00+00:00,2013-05-12,12/13,2012,L2,33,0,80,VfL Bochum,293,FSV Frankfurt,away,1,2,regularly_terminated,90,173,played,True,85,0,,0,,0,0,0,0,0,1,2,1
+2231974,2013-05-19T11:30:00+00:00,2013-05-19,12/13,2012,L2,34,0,80,VfL Bochum,89,1.FC Union Berlin,home,1,2,regularly_terminated,90,173,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2320456,2013-08-05T16:30:00+00:00,2013-08-05,13/14,2013,DFB,1,0,33,FC Schalke 04,1203,FC Nöttingen,away,2,0,regularly_terminated,90,12312,played,False,6,1,,0,,0,0,0,0,0,1,0,1
+2321027,2013-08-11T15:30:00+00:00,2013-08-11,13/14,2013,L1,1,0,33,FC Schalke 04,41,Hamburger SV,home,3,3,regularly_terminated,90,12312,played,False,67,0,,0,,0,0,0,0,0,2,2,1
+2301915,2013-08-13T18:30:00+00:00,2013-08-13,13/14,2013,FS,1,1,3817,Germany U21,9323,France U21,home,0,0,regularly_terminated,90,97,played,True,60,0,,0,,0,0,0,0,0,0,0,0
+2321047,2013-08-17T13:30:00+00:00,2013-08-17,13/14,2013,L1,2,0,33,FC Schalke 04,82,VfL Wolfsburg,away,0,4,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2363717,2013-08-21T18:45:00+00:00,2013-08-21,13/14,2013,CLQ,7,0,33,FC Schalke 04,1091,PAOK Thessaloniki,home,1,1,regularly_terminated,90,12312,played,False,13,0,,0,,0,0,0,0,0,0,0,1
+2321056,2013-08-24T13:30:00+00:00,2013-08-24,13/14,2013,L1,3,0,33,FC Schalke 04,42,Hannover 96,away,1,2,regularly_terminated,90,12312,played,True,38,0,,0,,0,0,0,0,0,0,1,1
+2363718,2013-08-27T18:45:00+00:00,2013-08-27,13/14,2013,CLQ,8,0,33,FC Schalke 04,1091,PAOK Thessaloniki,away,3,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321063,2013-08-31T16:30:00+00:00,2013-08-31,13/14,2013,L1,4,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,2,0,regularly_terminated,90,12312,played,False,2,0,,0,,0,0,0,0,0,0,0,1
+2301916,2013-09-06T18:45:00+00:00,2013-09-06,13/14,2013,U21Q,5,1,3817,Germany U21,24959,Faroe Islands U21,away,3,0,regularly_terminated,90,97,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+2301917,2013-09-09T18:45:00+00:00,2013-09-09,13/14,2013,U21Q,6,1,3817,Germany U21,21103,Republic of Ireland U21,away,4,0,regularly_terminated,90,97,played,True,90,0,,0,,0,0,0,0,1,4,0,0
+2321077,2013-09-14T13:30:00+00:00,2013-09-14,13/14,2013,L1,5,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,0,regularly_terminated,90,12312,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+2367093,2013-09-18T18:45:00+00:00,2013-09-18,13/14,2013,CL,1,0,33,FC Schalke 04,301,FCSB,home,3,0,regularly_terminated,90,12312,played,False,2,0,,0,,0,0,0,0,0,0,0,1
+2321081,2013-09-21T16:30:00+00:00,2013-09-21,13/14,2013,L1,6,0,33,FC Schalke 04,27,FC Bayern Munich,home,0,4,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2361070,2013-09-25T18:30:00+00:00,2013-09-25,13/14,2013,DFB,2,0,33,FC Schalke 04,105,SV Darmstadt 98,away,3,1,regularly_terminated,90,12312,played,False,15,0,,0,,0,0,0,0,0,1,0,1
+2321112,2013-09-28T13:30:00+00:00,2013-09-28,13/14,2013,L1,7,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,3,3,regularly_terminated,90,12312,played,False,28,0,,0,,0,0,0,0,0,0,0,1
+2367103,2013-10-01T18:45:00+00:00,2013-10-01,13/14,2013,CL,2,0,33,FC Schalke 04,26,FC Basel 1893,away,1,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321117,2013-10-05T13:30:00+00:00,2013-10-05,13/14,2013,L1,8,0,33,FC Schalke 04,167,FC Augsburg,home,4,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2302364,2013-10-11T16:30:00+00:00,2013-10-11,13/14,2013,U21Q,7,1,3817,Germany U21,16267,Montenegro U21,home,2,0,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2302365,2013-10-15T16:30:00+00:00,2013-10-15,13/14,2013,U21Q,8,1,3817,Germany U21,24959,Faroe Islands U21,home,3,2,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2321132,2013-10-19T13:30:00+00:00,2013-10-19,13/14,2013,L1,9,0,33,FC Schalke 04,23,Eintracht Braunschweig,away,3,2,regularly_terminated,90,12312,played,False,54,1,,0,,0,0,0,0,0,2,1,1
+2368431,2013-10-22T18:45:00+00:00,2013-10-22,13/14,2013,CL,3,0,33,FC Schalke 04,631,Chelsea FC,home,0,3,regularly_terminated,90,12312,played,False,12,0,,0,,0,0,0,0,0,0,1,1
+2321136,2013-10-26T13:30:00+00:00,2013-10-26,13/14,2013,L1,10,0,33,FC Schalke 04,16,Borussia Dortmund,home,1,3,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2321152,2013-11-02T14:30:00+00:00,2013-11-02,13/14,2013,L1,11,0,33,FC Schalke 04,44,Hertha BSC,away,2,0,regularly_terminated,90,12312,not in squad,False,,,,,,,,,,,,,0
+2368455,2013-11-06T19:45:00+00:00,2013-11-06,13/14,2013,CL,4,0,33,FC Schalke 04,631,Chelsea FC,away,0,3,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321154,2013-11-09T14:30:00+00:00,2013-11-09,13/14,2013,L1,12,0,33,FC Schalke 04,86,SV Werder Bremen,home,3,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2302366,2013-11-15T16:00:00+00:00,2013-11-15,13/14,2013,U21Q,9,1,3817,Germany U21,16267,Montenegro U21,away,1,1,regularly_terminated,90,31883,not in squad,False,,,,,,,,,,,,,0
+2302367,2013-11-19T17:00:00+00:00,2013-11-19,13/14,2013,U21Q,10,1,3817,Germany U21,16864,Romania U21,away,2,2,regularly_terminated,90,31883,not in squad,False,,,,,,,,,,,,,0
+2321169,2013-11-23T14:30:00+00:00,2013-11-23,13/14,2013,L1,13,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,3,3,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2368463,2013-11-26T19:45:00+00:00,2013-11-26,13/14,2013,CL,5,0,33,FC Schalke 04,301,FCSB,away,0,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321172,2013-11-30T17:30:00+00:00,2013-11-30,13/14,2013,L1,14,0,33,FC Schalke 04,79,VfB Stuttgart,home,3,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2370751,2013-12-03T19:30:00+00:00,2013-12-03,13/14,2013,DFB,3,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,1,3,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2321182,2013-12-07T14:30:00+00:00,2013-12-07,13/14,2013,L1,15,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2368484,2013-12-11T19:45:00+00:00,2013-12-11,13/14,2013,CL,6,0,33,FC Schalke 04,26,FC Basel 1893,home,2,0,regularly_terminated,90,12312,played,False,2,0,,0,,0,0,0,0,0,0,0,1
+2321191,2013-12-15T14:30:00+00:00,2013-12-15,13/14,2013,L1,16,0,33,FC Schalke 04,60,SC Freiburg,home,2,0,regularly_terminated,90,12312,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+2321203,2013-12-21T17:30:00+00:00,2013-12-21,13/14,2013,L1,17,0,33,FC Schalke 04,4,1.FC Nuremberg,away,0,0,regularly_terminated,90,1303,played,False,59,0,,0,,0,0,0,0,0,0,0,1
+2321215,2014-01-26T16:30:00+00:00,2014-01-26,13/14,2013,L1,18,0,33,FC Schalke 04,41,Hamburger SV,away,3,0,regularly_terminated,90,12312,played,False,15,0,,0,,0,0,0,0,0,0,0,1
+2321218,2014-02-01T14:30:00+00:00,2014-02-01,13/14,2013,L1,19,0,33,FC Schalke 04,82,VfL Wolfsburg,home,2,1,regularly_terminated,90,12312,played,False,30,0,,0,,0,0,0,0,0,1,1,1
+2321226,2014-02-09T16:30:00+00:00,2014-02-09,13/14,2013,L1,20,0,33,FC Schalke 04,42,Hannover 96,home,2,0,regularly_terminated,90,12312,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+2321237,2014-02-15T17:30:00+00:00,2014-02-15,13/14,2013,L1,21,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,2,1,regularly_terminated,90,12312,played,True,79,1,,0,,0,0,0,0,1,2,1,1
+2321244,2014-02-21T19:30:00+00:00,2014-02-21,13/14,2013,L1,22,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,0,0,regularly_terminated,90,12312,played,True,81,0,,0,,0,0,0,0,0,0,0,1
+2385042,2014-02-26T19:45:00+00:00,2014-02-26,13/14,2013,CL,7,0,33,FC Schalke 04,418,Real Madrid,home,1,6,regularly_terminated,90,12312,played,False,31,0,,0,,0,0,0,0,0,1,2,1
+2321254,2014-03-01T17:30:00+00:00,2014-03-01,13/14,2013,L1,23,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,5,regularly_terminated,90,12312,played,True,29,0,,0,,0,0,0,0,0,0,4,1
+2361969,2014-03-04T19:30:00+00:00,2014-03-04,13/14,2013,FS,12,1,3817,Germany U21,9567,Spain U21,away,0,2,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2321262,2014-03-08T14:30:00+00:00,2014-03-08,13/14,2013,L1,24,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,4,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2321275,2014-03-14T19:30:00+00:00,2014-03-14,13/14,2013,L1,25,0,33,FC Schalke 04,167,FC Augsburg,away,2,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2385050,2014-03-18T19:45:00+00:00,2014-03-18,13/14,2013,CL,8,0,33,FC Schalke 04,418,Real Madrid,away,1,3,regularly_terminated,90,12312,in squad,False,,,,,,,,,,,,,0
+2321280,2014-03-22T14:30:00+00:00,2014-03-22,13/14,2013,L1,26,0,33,FC Schalke 04,23,Eintracht Braunschweig,home,3,1,regularly_terminated,90,12312,played,True,90,1,,0,,0,0,0,0,0,3,1,1
+2321289,2014-03-25T19:00:00+00:00,2014-03-25,13/14,2013,L1,27,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,0,regularly_terminated,90,12312,played,True,85,0,,0,,0,0,0,0,0,0,0,1
+2321299,2014-03-28T19:30:00+00:00,2014-03-28,13/14,2013,L1,28,0,33,FC Schalke 04,44,Hertha BSC,home,2,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2321309,2014-04-05T13:30:00+00:00,2014-04-05,13/14,2013,L1,29,0,33,FC Schalke 04,86,SV Werder Bremen,away,1,1,regularly_terminated,90,12312,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+2321317,2014-04-11T18:30:00+00:00,2014-04-11,13/14,2013,L1,30,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,2,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2321326,2014-04-20T15:30:00+00:00,2014-04-20,13/14,2013,L1,31,0,33,FC Schalke 04,79,VfB Stuttgart,away,1,3,regularly_terminated,90,12312,played,True,90,0,,1,,0,0,0,0,0,1,3,1
+2321335,2014-04-27T15:30:00+00:00,2014-04-27,13/14,2013,L1,32,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,0,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2321348,2014-05-03T13:30:00+00:00,2014-05-03,13/14,2013,L1,33,0,33,FC Schalke 04,60,SC Freiburg,away,2,0,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2321353,2014-05-10T13:30:00+00:00,2014-05-10,13/14,2013,L1,34,0,33,FC Schalke 04,4,1.FC Nuremberg,home,4,1,regularly_terminated,90,12312,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2383372,2014-05-13T18:45:00+00:00,2014-05-13,13/14,2013,FS,5,1,3262,Germany,3442,Poland,home,0,0,regularly_terminated,90,495,played,True,45,0,,0,,0,0,0,0,0,0,0,0
+2385389,2014-06-01T18:30:00+00:00,2014-06-01,13/14,2013,FS,6,1,3262,Germany,3434,Cameroon,home,2,2,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2389048,2014-06-06T18:30:00+00:00,2014-06-06,13/14,2013,FS,7,1,3262,Germany,6219,Armenia,home,6,1,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2384340,2014-06-16T16:00:00+00:00,2014-06-16,2014,2013,FIWC,1,1,3262,Germany,3300,Portugal,away,4,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2384356,2014-06-21T19:00:00+00:00,2014-06-21,2014,2013,FIWC,2,1,3262,Germany,3441,Ghana,away,2,2,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2384324,2014-06-26T16:00:00+00:00,2014-06-26,2014,2013,FIWC,3,1,3262,Germany,3505,United States,away,1,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2462534,2014-06-30T20:00:00+00:00,2014-06-30,2014,2013,FIWC,4,1,3262,Germany,3614,Algeria,away,2,1,extra_time,120,495,not in squad,False,,,,,,,,,,,,,0
+2463274,2014-07-04T16:00:00+00:00,2014-07-04,2014,2013,FIWC,5,1,3262,Germany,3377,France,away,1,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2464545,2014-07-08T20:00:00+00:00,2014-07-08,2014,2013,FIWC,6,1,3262,Germany,3439,Brazil,away,7,1,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2466308,2014-07-13T19:00:00+00:00,2014-07-13,2014,2013,FIWC,8,1,3262,Germany,3437,Argentina,away,1,0,extra_time,120,495,injured,False,,,,,,,,,,,,,0
+2458317,2014-08-18T18:30:00+00:00,2014-08-18,14/15,2014,DFB,1,0,33,FC Schalke 04,129,SG Dynamo Dresden,away,1,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460630,2014-08-23T13:30:00+00:00,2014-08-23,14/15,2014,L1,1,0,33,FC Schalke 04,42,Hannover 96,away,1,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460635,2014-08-30T16:30:00+00:00,2014-08-30,14/15,2014,L1,2,0,33,FC Schalke 04,27,FC Bayern Munich,home,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2451569,2014-09-03T18:45:00+00:00,2014-09-03,14/15,2014,FS,1,1,3262,Germany,3437,Argentina,home,2,4,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2302368,2014-09-05T16:00:00+00:00,2014-09-05,13/14,2013,U21Q,16,1,3817,Germany U21,21103,Republic of Ireland U21,home,2,0,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2429322,2014-09-07T18:45:00+00:00,2014-09-07,14/15,2014,EMQ,1,1,3262,Germany,3380,Scotland,home,2,1,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2302369,2014-09-09T16:00:00+00:00,2014-09-09,13/14,2013,U21Q,17,1,3817,Germany U21,16864,Romania U21,home,8,0,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2460647,2014-09-13T16:30:00+00:00,2014-09-13,14/15,2014,L1,3,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,4,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2490854,2014-09-17T18:45:00+00:00,2014-09-17,14/15,2014,CL,1,0,33,FC Schalke 04,631,Chelsea FC,away,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460653,2014-09-20T13:30:00+00:00,2014-09-20,14/15,2014,L1,4,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,2,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460669,2014-09-23T18:00:00+00:00,2014-09-23,14/15,2014,L1,5,0,33,FC Schalke 04,86,SV Werder Bremen,away,3,0,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460671,2014-09-27T13:30:00+00:00,2014-09-27,14/15,2014,L1,6,0,33,FC Schalke 04,16,Borussia Dortmund,home,2,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2495299,2014-09-30T18:45:00+00:00,2014-09-30,14/15,2014,CL,2,0,33,FC Schalke 04,790,NK Maribor,home,1,1,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2460685,2014-10-04T13:30:00+00:00,2014-10-04,14/15,2014,L1,7,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,1,2,regularly_terminated,90,12312,injured,False,,,,,,,,,,,,,0
+2496818,2014-10-10T15:30:00+00:00,2014-10-10,13/14,2013,U21Q,18,1,3817,Germany U21,16274,Ukraine U21,away,3,0,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2429368,2014-10-11T18:45:00+00:00,2014-10-11,14/15,2014,EMQ,2,1,3262,Germany,3442,Poland,away,0,2,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2496825,2014-10-14T16:00:00+00:00,2014-10-14,13/14,2013,U21Q,19,1,3817,Germany U21,16274,Ukraine U21,home,2,0,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2429392,2014-10-14T18:45:00+00:00,2014-10-14,14/15,2014,EMQ,3,1,3262,Germany,3509,Republic of Ireland,home,1,1,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2460690,2014-10-18T16:30:00+00:00,2014-10-18,14/15,2014,L1,8,0,33,FC Schalke 04,44,Hertha BSC,home,2,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2495314,2014-10-21T18:45:00+00:00,2014-10-21,14/15,2014,CL,3,0,33,FC Schalke 04,336,Sporting CP,home,4,3,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460699,2014-10-25T16:30:00+00:00,2014-10-25,14/15,2014,L1,9,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,0,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460708,2014-10-31T19:30:00+00:00,2014-10-31,14/15,2014,L1,10,0,33,FC Schalke 04,167,FC Augsburg,home,1,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2495339,2014-11-05T19:45:00+00:00,2014-11-05,14/15,2014,CL,4,0,33,FC Schalke 04,336,Sporting CP,away,2,4,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460724,2014-11-08T14:30:00+00:00,2014-11-08,14/15,2014,L1,11,0,33,FC Schalke 04,60,SC Freiburg,away,0,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2451568,2014-11-13T17:00:00+00:00,2014-11-13,14/15,2014,FS,1,1,3817,Germany U21,11944,Netherlands U21,home,3,1,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2429403,2014-11-14T19:45:00+00:00,2014-11-14,14/15,2014,EMQ,4,1,3262,Germany,37574,Gibraltar,home,4,0,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2483854,2014-11-18T16:30:00+00:00,2014-11-18,14/15,2014,FS,2,1,3817,Germany U21,8771,Czechia U21,away,1,1,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2509879,2014-11-18T19:45:00+00:00,2014-11-18,14/15,2014,FS,2,1,3262,Germany,3375,Spain,away,1,0,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2460726,2014-11-22T14:30:00+00:00,2014-11-22,14/15,2014,L1,12,0,33,FC Schalke 04,82,VfL Wolfsburg,home,3,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2495347,2014-11-25T19:45:00+00:00,2014-11-25,14/15,2014,CL,5,0,33,FC Schalke 04,631,Chelsea FC,home,0,5,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460734,2014-11-29T14:30:00+00:00,2014-11-29,14/15,2014,L1,13,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,4,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460748,2014-12-06T14:30:00+00:00,2014-12-06,14/15,2014,L1,14,0,33,FC Schalke 04,79,VfB Stuttgart,away,4,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2495370,2014-12-10T19:45:00+00:00,2014-12-10,14/15,2014,CL,6,0,33,FC Schalke 04,790,NK Maribor,away,1,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460752,2014-12-13T14:30:00+00:00,2014-12-13,14/15,2014,L1,15,0,33,FC Schalke 04,3,1.FC Köln,home,1,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460769,2014-12-17T19:00:00+00:00,2014-12-17,14/15,2014,L1,16,0,33,FC Schalke 04,127,SC Paderborn 07,away,2,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460770,2014-12-20T14:30:00+00:00,2014-12-20,14/15,2014,L1,17,0,33,FC Schalke 04,41,Hamburger SV,home,0,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460779,2015-01-31T14:30:00+00:00,2015-01-31,14/15,2014,L1,18,0,33,FC Schalke 04,42,Hannover 96,home,1,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460788,2015-02-03T19:00:00+00:00,2015-02-03,14/15,2014,L1,19,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460797,2015-02-06T19:40:00+00:00,2015-02-06,14/15,2014,L1,20,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,1,0,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460814,2015-02-14T17:30:00+00:00,2015-02-14,14/15,2014,L1,21,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2517516,2015-02-18T19:45:00+00:00,2015-02-18,14/15,2014,CL,7,0,33,FC Schalke 04,418,Real Madrid,home,0,2,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2460815,2015-02-21T14:30:00+00:00,2015-02-21,14/15,2014,L1,22,0,33,FC Schalke 04,86,SV Werder Bremen,home,1,1,regularly_terminated,90,6783,injured,False,,,,,,,,,,,,,0
+2473347,2015-02-28T13:00:00+00:00,2015-02-28,14/15,2014,RLW3,23,0,34,FC Schalke 04 II,97,SG Wattenscheid 09,away,1,1,regularly_terminated,90,1016,played,True,45,0,,0,,0,0,0,0,0,1,0,0
+2460825,2015-02-28T14:30:00+00:00,2015-02-28,14/15,2014,L1,23,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,3,regularly_terminated,90,6783,played for a different team,False,,,,,,,,,,,,,0
+2460833,2015-03-07T14:30:00+00:00,2015-03-07,14/15,2014,L1,24,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,3,1,regularly_terminated,90,6783,played,False,34,0,,0,,0,0,0,0,0,0,1,1
+2517524,2015-03-10T19:45:00+00:00,2015-03-10,14/15,2014,CL,8,0,33,FC Schalke 04,418,Real Madrid,away,4,3,regularly_terminated,90,6783,played,False,33,0,,0,,0,0,0,0,0,2,0,1
+2460848,2015-03-14T14:30:00+00:00,2015-03-14,14/15,2014,L1,25,0,33,FC Schalke 04,44,Hertha BSC,away,2,2,regularly_terminated,90,6783,played,False,33,0,,0,,0,0,0,0,0,1,1,1
+2460852,2015-03-21T17:30:00+00:00,2015-03-21,14/15,2014,L1,26,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,0,1,regularly_terminated,90,6783,played,False,26,0,,0,,0,0,0,0,0,0,0,1
+2536118,2015-03-25T19:30:00+00:00,2015-03-25,14/15,2014,FS,3,1,3262,Germany,3433,Australia,home,2,2,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2483852,2015-03-27T19:00:00+00:00,2015-03-27,14/15,2014,FS,3,1,3817,Germany U21,11947,Italy U21,home,2,2,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2429447,2015-03-29T16:00:00+00:00,2015-03-29,14/15,2014,EMQ,5,1,3262,Germany,3669,Georgia,away,2,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2483853,2015-03-30T18:45:00+00:00,2015-03-30,14/15,2014,FS,4,1,3817,Germany U21,9565,England U21,away,2,3,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2460863,2015-04-05T13:30:00+00:00,2015-04-05,14/15,2014,L1,27,0,33,FC Schalke 04,167,FC Augsburg,away,0,0,regularly_terminated,90,6783,played,True,16,0,,0,,0,0,0,0,0,0,0,1
+2460870,2015-04-11T13:30:00+00:00,2015-04-11,14/15,2014,L1,28,0,33,FC Schalke 04,60,SC Freiburg,home,0,0,regularly_terminated,90,6783,not in squad,False,,,,,,,,,,,,,0
+2460880,2015-04-19T15:30:00+00:00,2015-04-19,14/15,2014,L1,29,0,33,FC Schalke 04,82,VfL Wolfsburg,away,1,1,regularly_terminated,90,6783,played,False,17,0,,0,,0,0,0,0,0,0,1,1
+2460890,2015-04-24T18:30:00+00:00,2015-04-24,14/15,2014,L1,30,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,0,2,regularly_terminated,90,6783,played,False,36,0,,0,,0,0,0,0,0,0,0,1
+2460896,2015-05-02T13:30:00+00:00,2015-05-02,14/15,2014,L1,31,0,33,FC Schalke 04,79,VfB Stuttgart,home,3,2,regularly_terminated,90,6783,played,True,71,0,,0,,0,0,0,0,0,1,2,1
+2460912,2015-05-10T15:30:00+00:00,2015-05-10,14/15,2014,L1,32,0,33,FC Schalke 04,3,1.FC Köln,away,0,2,regularly_terminated,90,6783,played,True,75,0,,0,,0,0,0,0,0,0,1,1
+2460914,2015-05-16T13:30:00+00:00,2015-05-16,14/15,2014,L1,33,0,33,FC Schalke 04,127,SC Paderborn 07,home,1,0,regularly_terminated,90,6783,played,False,45,0,,0,,0,0,0,0,1,1,0,1
+2460929,2015-05-23T13:30:00+00:00,2015-05-23,14/15,2014,L1,34,0,33,FC Schalke 04,41,Hamburger SV,away,0,2,regularly_terminated,90,6783,played,False,28,0,,0,,0,0,0,0,0,0,0,1
+2528459,2015-06-10T18:45:00+00:00,2015-06-10,14/15,2014,FS,4,1,3262,Germany,3505,United States,home,1,2,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2429467,2015-06-13T18:45:00+00:00,2015-06-13,14/15,2014,EMQ,6,1,3262,Germany,37574,Gibraltar,away,7,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2520493,2015-06-17T18:45:00+00:00,2015-06-17,2015,2014,21EU,1,1,3817,Germany U21,9566,Serbia U21,away,1,1,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2520497,2015-06-20T18:45:00+00:00,2015-06-20,2015,2014,21EU,2,1,3817,Germany U21,16783,Denmark U21,away,3,0,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2520516,2015-06-23T18:45:00+00:00,2015-06-23,2015,2014,21EU,3,1,3817,Germany U21,8771,Czechia U21,away,1,1,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2582005,2015-06-27T16:00:00+00:00,2015-06-27,2015,2014,21EU,4,1,3817,Germany U21,16374,Portugal U21,away,0,5,regularly_terminated,90,97,not in squad,False,,,,,,,,,,,,,0
+2576671,2015-08-08T13:30:00+00:00,2015-08-08,15/16,2015,DFB,1,0,33,FC Schalke 04,52,MSV Duisburg,away,5,0,regularly_terminated,90,17465,played,True,90,1,,0,,0,0,0,0,0,5,0,1
+2581149,2015-08-15T13:30:00+00:00,2015-08-15,15/16,2015,L1,1,0,33,FC Schalke 04,86,SV Werder Bremen,away,3,0,regularly_terminated,90,17465,played,True,82,0,,0,,0,0,0,0,0,2,0,1
+2581174,2015-08-22T13:30:00+00:00,2015-08-22,15/16,2015,L1,2,0,33,FC Schalke 04,105,SV Darmstadt 98,home,1,1,regularly_terminated,90,17465,in squad,False,,,,,,,,,,,,,0
+2581185,2015-08-28T18:30:00+00:00,2015-08-28,15/16,2015,L1,3,0,33,FC Schalke 04,82,VfL Wolfsburg,away,0,3,regularly_terminated,90,17465,played,False,19,0,,0,,0,0,0,0,0,0,0,1
+2619642,2015-09-03T16:00:00+00:00,2015-09-03,15/16,2015,FS,3,1,3817,Germany U21,16783,Denmark U21,home,2,1,regularly_terminated,90,97,played,True,45,0,,0,,0,0,0,0,0,0,1,0
+2429493,2015-09-04T18:45:00+00:00,2015-09-04,14/15,2014,EMQ,7,1,3262,Germany,3442,Poland,home,3,1,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2429521,2015-09-07T18:45:00+00:00,2015-09-07,14/15,2014,EMQ,8,1,3262,Germany,3380,Scotland,away,3,2,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2558091,2015-09-08T14:00:00+00:00,2015-09-08,15/16,2015,U21Q,5,1,3817,Germany U21,24957,Azerbaijan U21,away,3,0,regularly_terminated,90,97,played,True,90,0,,1,,0,0,0,0,0,3,0,0
+2581193,2015-09-13T15:30:00+00:00,2015-09-13,15/16,2015,L1,4,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,2,1,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2618741,2015-09-17T19:05:00+00:00,2015-09-17,15/16,2015,EL,1,0,33,FC Schalke 04,2784,APOEL Nicosia,away,3,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2581636,2015-09-20T13:30:00+00:00,2015-09-20,15/16,2015,L1,5,0,33,FC Schalke 04,79,VfB Stuttgart,away,1,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2581643,2015-09-23T18:00:00+00:00,2015-09-23,15/16,2015,L1,6,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,2,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2581653,2015-09-26T16:30:00+00:00,2015-09-26,15/16,2015,L1,7,0,33,FC Schalke 04,41,Hamburger SV,away,1,0,regularly_terminated,90,17465,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+2618766,2015-10-01T17:00:00+00:00,2015-10-01,15/16,2015,EL,2,0,33,FC Schalke 04,6676,Asteras Aktor,home,4,0,regularly_terminated,90,17465,played,True,73,0,,0,,0,0,0,0,0,3,0,1
+2581667,2015-10-04T13:30:00+00:00,2015-10-04,15/16,2015,L1,8,0,33,FC Schalke 04,3,1.FC Köln,home,0,3,regularly_terminated,90,17465,played,True,66,0,,0,,0,0,0,0,0,0,1,1
+2429538,2015-10-08T18:45:00+00:00,2015-10-08,14/15,2014,EMQ,9,1,3262,Germany,3509,Republic of Ireland,away,0,1,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2558093,2015-10-09T16:00:00+00:00,2015-10-09,15/16,2015,U21Q,6,1,3817,Germany U21,20796,Finland U21,home,4,0,regularly_terminated,90,97,played,True,82,0,,0,,0,0,0,0,0,3,0,0
+2429591,2015-10-11T18:45:00+00:00,2015-10-11,14/15,2014,EMQ,10,1,3262,Germany,3669,Georgia,home,2,1,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2558094,2015-10-13T16:30:00+00:00,2015-10-13,15/16,2015,U21Q,7,1,3817,Germany U21,24959,Faroe Islands U21,away,6,0,regularly_terminated,90,97,played,True,69,0,,0,,0,0,0,0,0,4,0,0
+2581675,2015-10-17T13:30:00+00:00,2015-10-17,15/16,2015,L1,9,0,33,FC Schalke 04,44,Hertha BSC,home,2,1,regularly_terminated,90,17465,played,True,76,0,,0,,0,0,0,0,0,1,1,1
+2618801,2015-10-22T17:00:00+00:00,2015-10-22,15/16,2015,EL,3,0,33,FC Schalke 04,197,AC Sparta Praha,home,2,2,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2581693,2015-10-25T16:30:00+00:00,2015-10-25,15/16,2015,L1,10,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,3,regularly_terminated,90,17465,in squad,False,,,,,,,,,,,,,0
+2615037,2015-10-28T19:30:00+00:00,2015-10-28,15/16,2015,DFB,2,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,0,2,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2581699,2015-10-31T14:30:00+00:00,2015-10-31,15/16,2015,L1,11,0,33,FC Schalke 04,4795,FC Ingolstadt 04,home,1,1,regularly_terminated,90,17465,played,True,68,0,,0,,0,0,0,0,0,0,1,1
+2618803,2015-11-05T20:05:00+00:00,2015-11-05,15/16,2015,EL,4,0,33,FC Schalke 04,197,AC Sparta Praha,away,1,1,regularly_terminated,90,17465,played,True,87,0,,1,,0,0,0,0,0,1,1,1
+2581715,2015-11-08T14:30:00+00:00,2015-11-08,15/16,2015,L1,12,0,33,FC Schalke 04,16,Borussia Dortmund,away,2,3,regularly_terminated,90,17465,played,True,90,0,,1,,0,0,0,0,1,2,3,1
+2558092,2015-11-13T17:00:00+00:00,2015-11-13,15/16,2015,U21Q,8,1,3817,Germany U21,24957,Azerbaijan U21,home,3,1,regularly_terminated,90,97,played,True,90,0,,1,,0,0,0,0,0,3,1,0
+2619640,2015-11-13T20:00:00+00:00,2015-11-13,15/16,2015,FS,12,1,3262,Germany,3377,France,away,0,2,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2558095,2015-11-17T17:00:00+00:00,2015-11-17,15/16,2015,U21Q,9,1,3817,Germany U21,9316,Austria U21,home,4,2,regularly_terminated,90,97,played,True,90,1,,0,,0,0,0,0,1,4,2,0
+2581723,2015-11-21T17:30:00+00:00,2015-11-21,15/16,2015,L1,13,0,33,FC Schalke 04,27,FC Bayern Munich,home,1,3,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,1,0,1,3,1
+2618805,2015-11-26T18:00:00+00:00,2015-11-26,15/16,2015,EL,5,0,33,FC Schalke 04,2784,APOEL Nicosia,home,1,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2581740,2015-11-29T16:30:00+00:00,2015-11-29,15/16,2015,L1,14,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,1,1,regularly_terminated,90,17465,played,True,78,0,,1,,0,0,0,0,1,1,0,1
+2581753,2015-12-04T19:30:00+00:00,2015-12-04,15/16,2015,L1,15,0,33,FC Schalke 04,42,Hannover 96,home,3,1,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2618808,2015-12-10T20:05:00+00:00,2015-12-10,15/16,2015,EL,6,0,33,FC Schalke 04,6676,Asteras Aktor,away,4,0,regularly_terminated,90,17465,not in squad,False,,,,,,,,,,,,,0
+2581766,2015-12-13T14:30:00+00:00,2015-12-13,15/16,2015,L1,16,0,33,FC Schalke 04,167,FC Augsburg,away,1,2,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2581777,2015-12-18T19:30:00+00:00,2015-12-18,15/16,2015,L1,17,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,1,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2581786,2016-01-24T16:30:00+00:00,2016-01-24,15/16,2015,L1,18,0,33,FC Schalke 04,86,SV Werder Bremen,home,1,3,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2581815,2016-01-30T14:30:00+00:00,2016-01-30,15/16,2015,L1,19,0,33,FC Schalke 04,105,SV Darmstadt 98,away,2,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2581822,2016-02-06T14:30:00+00:00,2016-02-06,15/16,2015,L1,20,0,33,FC Schalke 04,82,VfL Wolfsburg,home,3,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2581850,2016-02-12T19:30:00+00:00,2016-02-12,15/16,2015,L1,21,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,2,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2646012,2016-02-18T20:05:00+00:00,2016-02-18,15/16,2015,EL,7,0,33,FC Schalke 04,660,Shakhtar Donetsk,away,0,0,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2581853,2016-02-21T16:30:00+00:00,2016-02-21,15/16,2015,L1,22,0,33,FC Schalke 04,79,VfB Stuttgart,home,1,1,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2646027,2016-02-25T18:00:00+00:00,2016-02-25,15/16,2015,EL,8,0,33,FC Schalke 04,660,Shakhtar Donetsk,home,0,3,regularly_terminated,90,17465,played,True,45,0,,0,,0,0,0,0,1,0,1,1
+2581873,2016-02-28T18:30:00+00:00,2016-02-28,15/16,2015,L1,23,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,0,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581889,2016-03-02T19:00:00+00:00,2016-03-02,15/16,2015,L1,24,0,33,FC Schalke 04,41,Hamburger SV,home,3,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581910,2016-03-05T14:30:00+00:00,2016-03-05,15/16,2015,L1,25,0,33,FC Schalke 04,3,1.FC Köln,away,3,1,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581923,2016-03-11T19:30:00+00:00,2016-03-11,15/16,2015,L1,26,0,33,FC Schalke 04,44,Hertha BSC,away,0,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581933,2016-03-18T19:30:00+00:00,2016-03-18,15/16,2015,L1,27,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,2,1,regularly_terminated,90,17465,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+2558096,2016-03-24T19:00:00+00:00,2016-03-24,15/16,2015,U21Q,10,1,3817,Germany U21,24959,Faroe Islands U21,home,4,1,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2619638,2016-03-26T19:45:00+00:00,2016-03-26,15/16,2015,FS,2,1,3262,Germany,3299,England,home,2,3,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2558097,2016-03-29T17:00:00+00:00,2016-03-29,15/16,2015,U21Q,12,1,3817,Germany U21,11945,Russia U21,away,2,0,regularly_terminated,90,97,injured,False,,,,,,,,,,,,,0
+2590379,2016-03-29T18:45:00+00:00,2016-03-29,15/16,2015,FS,3,1,3262,Germany,3376,Italy,home,4,1,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2581949,2016-04-02T13:30:00+00:00,2016-04-02,15/16,2015,L1,28,0,33,FC Schalke 04,4795,FC Ingolstadt 04,away,0,3,regularly_terminated,90,17465,played,True,62,0,,0,,0,0,0,0,0,0,2,1
+2581951,2016-04-10T13:30:00+00:00,2016-04-10,15/16,2015,L1,29,0,33,FC Schalke 04,16,Borussia Dortmund,home,2,2,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581960,2016-04-16T16:30:00+00:00,2016-04-16,15/16,2015,L1,30,0,33,FC Schalke 04,27,FC Bayern Munich,away,0,3,regularly_terminated,90,17465,injured,False,,,,,,,,,,,,,0
+2581969,2016-04-23T16:30:00+00:00,2016-04-23,15/16,2015,L1,31,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,2,3,regularly_terminated,90,17465,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+2581983,2016-04-30T13:30:00+00:00,2016-04-30,15/16,2015,L1,32,0,33,FC Schalke 04,42,Hannover 96,away,3,1,regularly_terminated,90,17465,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+2581987,2016-05-07T13:30:00+00:00,2016-05-07,15/16,2015,L1,33,0,33,FC Schalke 04,167,FC Augsburg,home,1,1,regularly_terminated,90,17465,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+2582002,2016-05-14T13:30:00+00:00,2016-05-14,15/16,2015,L1,34,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,4,1,regularly_terminated,90,17465,absent,False,,,,,,,,,,,,,0
+2660263,2016-05-29T15:45:00+00:00,2016-05-29,15/16,2015,FS,4,1,3262,Germany,3503,Slovakia,home,1,3,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2660788,2016-06-04T16:00:00+00:00,2016-06-04,15/16,2015,FS,5,1,3262,Germany,3468,Hungary,home,2,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2645639,2016-06-12T19:00:00+00:00,2016-06-12,2016,2015,EURO,1,1,3262,Germany,3699,Ukraine,away,2,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2645651,2016-06-16T19:00:00+00:00,2016-06-16,2016,2015,EURO,2,1,3262,Germany,3442,Poland,away,0,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2645663,2016-06-21T16:00:00+00:00,2016-06-21,2016,2015,EURO,3,1,3262,Germany,5674,Northern Ireland,away,1,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2701331,2016-06-26T16:00:00+00:00,2016-06-26,2016,2015,EURO,4,1,3262,Germany,3503,Slovakia,away,3,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2702908,2016-07-02T19:00:00+00:00,2016-07-02,2016,2015,EURO,5,1,3262,Germany,3376,Italy,away,7,6,penalty_shootout,120,495,not in squad,False,,,,,,,,,,,,,0
+2707829,2016-07-07T19:00:00+00:00,2016-07-07,2016,2015,EURO,6,1,3262,Germany,3377,France,away,0,2,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2688652,2016-08-04T20:00:00+00:00,2016-08-04,2016,2015,OLYM,1,1,49503,Germany Olympic Team,53815,Mexico Olympic Team,away,2,2,regularly_terminated,90,97,played,True,28,0,,0,,0,0,0,0,0,0,0,0
+2699231,2016-08-20T13:30:00+00:00,2016-08-20,16/17,2016,DFB,1,0,33,FC Schalke 04,951,FC 08 Villingen,away,4,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704212,2016-08-27T13:30:00+00:00,2016-08-27,16/17,2016,L1,1,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,0,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2702083,2016-08-31T18:45:00+00:00,2016-08-31,16/17,2016,FS,1,1,3262,Germany,3443,Finland,home,2,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2758389,2016-09-02T16:15:00+00:00,2016-09-02,16/17,2016,FS,1,1,3817,Germany U21,24965,Slovakia U21,home,3,0,regularly_terminated,90,134,not in squad,False,,,,,,,,,,,,,0
+2643522,2016-09-04T18:45:00+00:00,2016-09-04,16/17,2016,WMQ6,1,1,3262,Germany,3440,Norway,away,3,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2558098,2016-09-06T16:00:00+00:00,2016-09-06,15/16,2015,U21Q,15,1,3817,Germany U21,20796,Finland U21,away,1,0,regularly_terminated,90,134,not in squad,False,,,,,,,,,,,,,0
+2704223,2016-09-09T18:30:00+00:00,2016-09-09,16/17,2016,L1,2,0,33,FC Schalke 04,27,FC Bayern Munich,home,0,2,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2754300,2016-09-15T19:05:00+00:00,2016-09-15,16/17,2016,EL,1,0,33,FC Schalke 04,417,OGC Nice,away,1,0,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2704234,2016-09-18T15:30:00+00:00,2016-09-18,16/17,2016,L1,3,0,33,FC Schalke 04,44,Hertha BSC,away,0,2,regularly_terminated,90,8513,played,True,60,0,,0,,0,0,0,0,0,0,0,1
+2704242,2016-09-21T18:00:00+00:00,2016-09-21,16/17,2016,L1,4,0,33,FC Schalke 04,3,1.FC Köln,home,1,3,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704258,2016-09-25T13:30:00+00:00,2016-09-25,16/17,2016,L1,5,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,1,2,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2754323,2016-09-29T17:00:00+00:00,2016-09-29,16/17,2016,EL,2,0,33,FC Schalke 04,409,Red Bull Salzburg,home,3,1,regularly_terminated,90,8513,played,True,67,1,,0,,0,0,0,0,0,3,0,1
+2704262,2016-10-02T15:30:00+00:00,2016-10-02,16/17,2016,L1,6,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,4,0,regularly_terminated,90,8513,played,True,82,1,,0,,0,0,0,0,0,3,0,1
+2558099,2016-10-07T16:00:00+00:00,2016-10-07,15/16,2015,U21Q,16,1,3817,Germany U21,11945,Russia U21,home,4,3,regularly_terminated,90,134,not in squad,False,,,,,,,,,,,,,0
+2643525,2016-10-08T18:45:00+00:00,2016-10-08,16/17,2016,WMQ6,2,1,3262,Germany,3445,Czechia,home,3,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2558100,2016-10-11T16:00:00+00:00,2016-10-11,15/16,2015,U21Q,17,1,3817,Germany U21,9316,Austria U21,away,4,1,regularly_terminated,90,134,not in squad,False,,,,,,,,,,,,,0
+2643527,2016-10-11T18:45:00+00:00,2016-10-11,16/17,2016,WMQ6,3,1,3262,Germany,5674,Northern Ireland,home,2,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2704274,2016-10-15T13:30:00+00:00,2016-10-15,16/17,2016,L1,7,0,33,FC Schalke 04,167,FC Augsburg,away,1,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2758699,2016-10-20T17:00:00+00:00,2016-10-20,16/17,2016,EL,3,0,33,FC Schalke 04,16704,FC Krasnodar,away,1,0,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704280,2016-10-23T15:30:00+00:00,2016-10-23,16/17,2016,L1,8,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,3,0,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2754876,2016-10-26T18:45:00+00:00,2016-10-26,16/17,2016,DFB,2,0,33,FC Schalke 04,4,1.FC Nuremberg,away,3,2,regularly_terminated,90,8513,in squad,False,,,,,,,,,,,,,0
+2704304,2016-10-29T16:30:00+00:00,2016-10-29,16/17,2016,L1,9,0,33,FC Schalke 04,16,Borussia Dortmund,away,0,0,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+2758741,2016-11-03T20:05:00+00:00,2016-11-03,16/17,2016,EL,4,0,33,FC Schalke 04,16704,FC Krasnodar,home,2,0,regularly_terminated,90,8513,played,False,32,0,,0,,0,0,0,0,0,0,0,1
+2704315,2016-11-06T16:30:00+00:00,2016-11-06,16/17,2016,L1,10,0,33,FC Schalke 04,86,SV Werder Bremen,home,3,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2766511,2016-11-10T17:00:00+00:00,2016-11-10,16/17,2016,FS,2,1,3817,Germany U21,9568,Türkiye U21,home,1,0,regularly_terminated,90,134,not in squad,False,,,,,,,,,,,,,0
+2643531,2016-11-11T19:45:00+00:00,2016-11-11,16/17,2016,WMQ6,4,1,3262,Germany,10521,San Marino,away,8,0,regularly_terminated,90,495,played,False,13,0,,0,,0,0,0,0,0,2,0,0
+2766512,2016-11-15T17:30:00+00:00,2016-11-15,16/17,2016,FS,5,1,3817,Germany U21,9324,Poland U21,away,0,1,regularly_terminated,90,134,not in squad,False,,,,,,,,,,,,,0
+2691522,2016-11-15T19:45:00+00:00,2016-11-15,16/17,2016,FS,10,1,3262,Germany,3376,Italy,away,0,0,regularly_terminated,90,495,played,True,60,0,,0,,0,0,0,0,0,0,0,0
+2704335,2016-11-19T14:30:00+00:00,2016-11-19,16/17,2016,L1,11,0,33,FC Schalke 04,82,VfL Wolfsburg,away,1,0,regularly_terminated,90,8513,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+2765898,2016-11-24T18:00:00+00:00,2016-11-24,16/17,2016,EL,5,0,33,FC Schalke 04,417,OGC Nice,home,2,0,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704353,2016-11-27T14:30:00+00:00,2016-11-27,16/17,2016,L1,12,0,33,FC Schalke 04,105,SV Darmstadt 98,home,3,1,regularly_terminated,90,8513,played,True,45,0,,0,,0,0,0,0,0,1,1,1
+2704368,2016-12-03T17:30:00+00:00,2016-12-03,16/17,2016,L1,13,0,33,FC Schalke 04,23826,RB Leipzig,away,1,2,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2765933,2016-12-08T20:05:00+00:00,2016-12-08,16/17,2016,EL,6,0,33,FC Schalke 04,409,Red Bull Salzburg,away,0,2,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2704427,2016-12-11T16:30:00+00:00,2016-12-11,16/17,2016,L1,14,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,0,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2704435,2016-12-17T14:30:00+00:00,2016-12-17,16/17,2016,L1,15,0,33,FC Schalke 04,60,SC Freiburg,home,1,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2704457,2016-12-20T19:00:00+00:00,2016-12-20,16/17,2016,L1,16,0,33,FC Schalke 04,41,Hamburger SV,away,1,2,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2704462,2017-01-21T14:30:00+00:00,2017-01-21,16/17,2016,L1,17,0,33,FC Schalke 04,4795,FC Ingolstadt 04,home,1,0,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2704480,2017-01-27T19:30:00+00:00,2017-01-27,16/17,2016,L1,18,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,0,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2704497,2017-02-04T14:30:00+00:00,2017-02-04,16/17,2016,L1,19,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,1,regularly_terminated,90,8513,played,True,87,0,,0,,0,0,0,0,0,1,1,1
+2770145,2017-02-08T17:30:00+00:00,2017-02-08,16/17,2016,DFB,3,0,33,FC Schalke 04,254,SV Sandhausen,away,4,1,regularly_terminated,90,8513,played,True,86,0,,0,,0,0,0,0,0,4,1,1
+2704507,2017-02-11T17:30:00+00:00,2017-02-11,16/17,2016,L1,20,0,33,FC Schalke 04,44,Hertha BSC,home,2,0,regularly_terminated,90,8513,played,True,88,1,,0,,0,0,0,0,0,2,0,1
+2805668,2017-02-16T20:05:00+00:00,2017-02-16,16/17,2016,EL,7,0,33,FC Schalke 04,1091,PAOK Thessaloniki,away,3,0,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+2704528,2017-02-19T16:30:00+00:00,2017-02-19,16/17,2016,L1,21,0,33,FC Schalke 04,3,1.FC Köln,away,1,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2805684,2017-02-22T17:00:00+00:00,2017-02-22,16/17,2016,EL,8,0,33,FC Schalke 04,1091,PAOK Thessaloniki,home,1,1,regularly_terminated,90,8513,played,False,34,0,,0,,0,0,0,0,1,0,0,1
+2704544,2017-02-26T16:30:00+00:00,2017-02-26,16/17,2016,L1,22,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,1,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2823316,2017-03-01T19:45:00+00:00,2017-03-01,16/17,2016,DFB,4,0,33,FC Schalke 04,27,FC Bayern Munich,away,0,3,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2704552,2017-03-04T17:30:00+00:00,2017-03-04,16/17,2016,L1,23,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,2,4,regularly_terminated,90,8513,played,True,90,1,,0,,0,0,0,0,0,2,4,1
+2831519,2017-03-09T20:05:00+00:00,2017-03-09,16/17,2016,EL,9,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,1,1,regularly_terminated,90,8513,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+2704571,2017-03-12T14:30:00+00:00,2017-03-12,16/17,2016,L1,24,0,33,FC Schalke 04,167,FC Augsburg,home,3,0,regularly_terminated,90,8513,not in squad,False,,,,,,,,,,,,,0
+2831537,2017-03-16T20:05:00+00:00,2017-03-16,16/17,2016,EL,10,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,2,2,regularly_terminated,90,8513,played,True,90,1,,0,,0,0,0,0,0,2,2,1
+2704580,2017-03-19T14:30:00+00:00,2017-03-19,16/17,2016,L1,25,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,0,regularly_terminated,90,8513,played,True,45,0,,0,,0,0,0,0,0,0,0,1
+2767538,2017-03-22T19:45:00+00:00,2017-03-22,16/17,2016,FS,3,1,3262,Germany,3299,England,home,1,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2842537,2017-03-24T19:00:00+00:00,2017-03-24,16/17,2016,FS,3,1,3817,Germany U21,9565,England U21,home,1,0,regularly_terminated,90,134,not in squad,False,,,,,,,,,,,,,0
+2643533,2017-03-26T16:00:00+00:00,2017-03-26,16/17,2016,WMQ6,5,1,3262,Germany,8605,Azerbaijan,away,4,1,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+2844049,2017-03-28T16:00:00+00:00,2017-03-28,16/17,2016,FS,4,1,3817,Germany U21,16374,Portugal U21,home,0,1,regularly_terminated,90,134,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+2704589,2017-04-01T13:30:00+00:00,2017-04-01,16/17,2016,L1,26,0,33,FC Schalke 04,16,Borussia Dortmund,home,1,1,regularly_terminated,90,8513,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+2704611,2017-04-04T18:02:00+00:00,2017-04-04,16/17,2016,L1,27,0,33,FC Schalke 04,86,SV Werder Bremen,away,0,3,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+2704624,2017-04-08T13:30:00+00:00,2017-04-08,16/17,2016,L1,28,0,33,FC Schalke 04,82,VfL Wolfsburg,home,4,1,regularly_terminated,90,8513,played,True,90,1,,0,,0,0,0,0,0,4,1,1
+2840955,2017-04-13T19:05:00+00:00,2017-04-13,16/17,2016,EL,11,0,33,FC Schalke 04,610,Ajax Amsterdam,away,0,2,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2704647,2017-04-16T15:30:00+00:00,2017-04-16,16/17,2016,L1,29,0,33,FC Schalke 04,105,SV Darmstadt 98,away,1,2,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2840959,2017-04-20T19:05:00+00:00,2017-04-20,16/17,2016,EL,12,0,33,FC Schalke 04,610,Ajax Amsterdam,home,3,2,extra_time,120,8513,played,True,84,1,,0,,0,0,0,0,0,2,0,1
+2704652,2017-04-23T15:30:00+00:00,2017-04-23,16/17,2016,L1,30,0,33,FC Schalke 04,23826,RB Leipzig,home,1,1,regularly_terminated,90,8513,injured,False,,,,,,,,,,,,,0
+2704669,2017-04-28T18:30:00+00:00,2017-04-28,16/17,2016,L1,31,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,4,1,regularly_terminated,90,8513,played,True,90,0,,2,,0,0,0,0,0,4,1,1
+2704685,2017-05-07T15:30:00+00:00,2017-05-07,16/17,2016,L1,32,0,33,FC Schalke 04,60,SC Freiburg,away,0,2,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2704696,2017-05-13T13:30:00+00:00,2017-05-13,16/17,2016,L1,33,0,33,FC Schalke 04,41,Hamburger SV,home,1,1,regularly_terminated,90,8513,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2704710,2017-05-20T13:30:00+00:00,2017-05-20,16/17,2016,L1,34,0,33,FC Schalke 04,4795,FC Ingolstadt 04,away,1,1,regularly_terminated,90,8513,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+2858774,2017-06-06T18:45:00+00:00,2017-06-06,16/17,2016,FS,4,1,3262,Germany,3436,Denmark,away,1,1,regularly_terminated,90,495,played,True,77,0,,0,,0,0,0,0,0,0,1,0
+2643537,2017-06-10T18:45:00+00:00,2017-06-10,16/17,2016,WMQ6,6,1,3262,Germany,10521,San Marino,home,7,0,regularly_terminated,90,495,played,True,90,0,,0,,0,0,0,0,0,7,0,0
+2852376,2017-06-19T15:00:00+00:00,2017-06-19,2017,2016,CONC,1,1,3262,Germany,3433,Australia,away,3,2,regularly_terminated,90,495,played,True,90,1,,1,,0,0,0,0,1,3,2,0
+2852380,2017-06-22T18:00:00+00:00,2017-06-22,2017,2016,CONC,2,1,3262,Germany,3700,Chile,away,1,1,regularly_terminated,90,495,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+2852384,2017-06-25T15:00:00+00:00,2017-06-25,2017,2016,CONC,3,1,3262,Germany,3434,Cameroon,away,3,1,regularly_terminated,90,495,in squad,False,,,,,,,,,,,,,0
+2868777,2017-06-29T18:00:00+00:00,2017-06-29,2017,2016,CONC,4,1,3262,Germany,6303,Mexico,away,4,1,regularly_terminated,90,495,played,True,67,2,,0,,0,0,0,0,0,3,0,0
+2873232,2017-07-02T18:00:00+00:00,2017-07-02,2017,2016,CONC,5,1,3262,Germany,3700,Chile,away,1,0,regularly_terminated,90,495,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+2864739,2017-08-14T16:30:00+00:00,2017-08-14,17/18,2017,DFB,1,0,33,FC Schalke 04,222,BFC Dynamo,away,2,0,regularly_terminated,90,30857,played,False,35,0,,1,,0,0,0,0,0,2,0,1
+2871500,2017-08-19T16:30:00+00:00,2017-08-19,17/18,2017,L1,1,0,33,FC Schalke 04,23826,RB Leipzig,home,2,0,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2871550,2017-08-27T16:00:00+00:00,2017-08-27,17/18,2017,L1,2,0,33,FC Schalke 04,42,Hannover 96,away,0,1,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+2643541,2017-09-01T18:45:00+00:00,2017-09-01,16/17,2016,WMQ6,7,1,3262,Germany,3445,Czechia,away,2,1,regularly_terminated,90,495,in squad,False,,,,,,,,,,,,,0
+2643543,2017-09-04T18:45:00+00:00,2017-09-04,16/17,2016,WMQ6,8,1,3262,Germany,3440,Norway,home,6,0,regularly_terminated,90,495,played,False,45,1,,0,,0,0,0,0,0,2,0,0
+2871595,2017-09-10T16:02:00+00:00,2017-09-10,17/18,2017,L1,3,0,33,FC Schalke 04,79,VfB Stuttgart,home,3,1,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2871659,2017-09-16T13:32:00+00:00,2017-09-16,17/18,2017,L1,4,0,33,FC Schalke 04,86,SV Werder Bremen,away,2,1,regularly_terminated,90,30857,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+2871695,2017-09-19T18:30:00+00:00,2017-09-19,17/18,2017,L1,5,0,33,FC Schalke 04,27,FC Bayern Munich,home,0,3,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2871730,2017-09-23T13:30:00+00:00,2017-09-23,17/18,2017,L1,6,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,away,0,2,regularly_terminated,90,30857,played,False,16,0,,0,,0,0,0,0,0,0,1,1
+2871777,2017-09-29T18:30:00+00:00,2017-09-29,17/18,2017,L1,7,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,home,1,1,regularly_terminated,90,30857,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+2643546,2017-10-05T18:45:00+00:00,2017-10-05,16/17,2016,WMQ6,9,1,3262,Germany,5674,Northern Ireland,away,3,1,regularly_terminated,90,495,played,True,66,0,,0,,0,0,0,0,0,2,0,0
+2643548,2017-10-08T18:45:00+00:00,2017-10-08,16/17,2016,WMQ6,10,1,3262,Germany,8605,Azerbaijan,home,5,1,regularly_terminated,90,495,played,True,90,2,,0,,0,0,0,0,0,5,1,0
+2871812,2017-10-14T13:30:00+00:00,2017-10-14,17/18,2017,L1,8,0,33,FC Schalke 04,44,Hertha BSC,away,2,0,regularly_terminated,90,30857,played,True,90,1,,0,,1,0,1,0,0,2,0,1
+2871858,2017-10-20T18:32:00+00:00,2017-10-20,17/18,2017,L1,9,0,33,FC Schalke 04,39,1.FSV Mainz 05,home,2,0,regularly_terminated,90,30857,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+2914243,2017-10-24T16:30:00+00:00,2017-10-24,17/18,2017,DFB,2,0,33,FC Schalke 04,108,SV Wehen Wiesbaden,away,3,1,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2871903,2017-10-28T13:30:00+00:00,2017-10-28,17/18,2017,L1,10,0,33,FC Schalke 04,82,VfL Wolfsburg,home,1,1,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2871956,2017-11-04T14:30:00+00:00,2017-11-04,17/18,2017,L1,11,0,33,FC Schalke 04,60,SC Freiburg,away,1,0,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2958155,2017-11-10T20:00:00+00:00,2017-11-10,17/18,2017,FS,1,1,3262,Germany,3299,England,away,0,0,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2959081,2017-11-14T19:45:00+00:00,2017-11-14,17/18,2017,FS,2,1,3262,Germany,3377,France,home,2,2,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2871993,2017-11-19T14:30:00+00:00,2017-11-19,17/18,2017,L1,12,0,33,FC Schalke 04,41,Hamburger SV,home,2,0,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2872025,2017-11-25T14:30:00+00:00,2017-11-25,17/18,2017,L1,13,0,33,FC Schalke 04,16,Borussia Dortmund,away,4,4,regularly_terminated,90,30857,played,False,57,0,,0,,0,0,0,0,0,4,0,1
+2871985,2017-12-02T17:30:00+00:00,2017-12-02,17/18,2017,L1,14,0,33,FC Schalke 04,3,1.FC Köln,home,2,2,regularly_terminated,90,30857,played,False,34,0,,0,,0,0,0,0,0,1,1,1
+2871938,2017-12-09T17:30:00+00:00,2017-12-09,17/18,2017,L1,15,0,33,FC Schalke 04,18,Borussia Mönchengladbach,away,1,1,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2871912,2017-12-13T19:30:00+00:00,2017-12-13,17/18,2017,L1,16,0,33,FC Schalke 04,167,FC Augsburg,home,3,2,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2871877,2017-12-16T14:30:00+00:00,2017-12-16,17/18,2017,L1,17,0,33,FC Schalke 04,24,Eintracht Frankfurt,away,2,2,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2957392,2017-12-19T19:45:00+00:00,2017-12-19,17/18,2017,DFB,3,0,33,FC Schalke 04,3,1.FC Köln,home,1,0,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2871491,2018-01-13T17:30:00+00:00,2018-01-13,17/18,2017,L1,18,0,33,FC Schalke 04,23826,RB Leipzig,away,1,3,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2871552,2018-01-21T17:00:00+00:00,2018-01-21,17/18,2017,L1,19,0,33,FC Schalke 04,42,Hannover 96,home,1,1,regularly_terminated,90,30857,played,True,63,0,,0,,0,0,0,0,0,1,0,1
+2871579,2018-01-27T14:30:00+00:00,2018-01-27,17/18,2017,L1,20,0,33,FC Schalke 04,79,VfB Stuttgart,away,2,0,regularly_terminated,90,30857,played,True,56,0,,1,,0,0,0,0,0,2,0,1
+2871650,2018-02-03T14:30:00+00:00,2018-02-03,17/18,2017,L1,21,0,33,FC Schalke 04,86,SV Werder Bremen,home,1,2,regularly_terminated,90,30857,played,False,45,0,,0,,0,0,0,0,0,0,2,1
+2988237,2018-02-07T19:46:00+00:00,2018-02-07,17/18,2017,DFB,4,0,33,FC Schalke 04,82,VfL Wolfsburg,home,1,0,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2871673,2018-02-10T17:30:00+00:00,2018-02-10,17/18,2017,L1,22,0,33,FC Schalke 04,27,FC Bayern Munich,away,1,2,regularly_terminated,90,30857,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+2871722,2018-02-17T17:30:00+00:00,2018-02-17,17/18,2017,L1,23,0,33,FC Schalke 04,533,TSG 1899 Hoffenheim,home,2,1,regularly_terminated,90,30857,played,True,90,0,,1,,0,0,0,0,1,2,1,1
+2871759,2018-02-25T14:30:00+00:00,2018-02-25,17/18,2017,L1,24,0,33,FC Schalke 04,15,Bayer 04 Leverkusen,away,2,0,regularly_terminated,90,30857,played,True,66,0,,0,,0,0,0,0,0,1,0,1
+2872110,2018-03-03T14:30:00+00:00,2018-03-03,17/18,2017,L1,25,0,33,FC Schalke 04,44,Hertha BSC,home,1,0,regularly_terminated,90,30857,injured,False,,,,,,,,,,,,,0
+2871797,2018-03-09T19:30:00+00:00,2018-03-09,17/18,2017,L1,26,0,33,FC Schalke 04,39,1.FSV Mainz 05,away,1,0,regularly_terminated,90,30857,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+2871835,2018-03-17T17:30:00+00:00,2018-03-17,17/18,2017,L1,27,0,33,FC Schalke 04,82,VfL Wolfsburg,away,1,0,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2959076,2018-03-23T19:45:00+00:00,2018-03-23,17/18,2017,FS,3,1,3262,Germany,3375,Spain,home,1,1,regularly_terminated,90,495,played,False,10,0,,0,,0,0,0,0,0,0,0,0
+2959077,2018-03-27T18:45:00+00:00,2018-03-27,17/18,2017,FS,4,1,3262,Germany,3439,Brazil,home,0,1,regularly_terminated,90,495,played,True,61,0,0,0,0,0,0,0,0,0,0,1,0
+2872020,2018-03-31T13:30:00+00:00,2018-03-31,17/18,2017,L1,28,0,33,FC Schalke 04,60,SC Freiburg,home,2,0,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+2872050,2018-04-07T16:32:00+00:00,2018-04-07,17/18,2017,L1,29,0,33,FC Schalke 04,41,Hamburger SV,away,2,3,regularly_terminated,90,30857,played,True,90,0,,1,,0,0,0,0,0,2,3,1
+2872065,2018-04-15T13:30:00+00:00,2018-04-15,17/18,2017,L1,30,0,33,FC Schalke 04,16,Borussia Dortmund,home,2,0,regularly_terminated,90,30857,played,True,71,0,,0,,0,0,0,0,0,1,0,1
+3002965,2018-04-18T18:45:00+00:00,2018-04-18,17/18,2017,DFB,5,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,0,1,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2872072,2018-04-22T16:00:00+00:00,2018-04-22,17/18,2017,L1,31,0,33,FC Schalke 04,3,1.FC Köln,away,2,2,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2872084,2018-04-28T13:30:00+00:00,2018-04-28,17/18,2017,L1,32,0,33,FC Schalke 04,18,Borussia Mönchengladbach,home,1,1,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2872094,2018-05-05T13:30:00+00:00,2018-05-05,17/18,2017,L1,33,0,33,FC Schalke 04,167,FC Augsburg,away,2,1,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2872101,2018-05-12T13:31:00+00:00,2018-05-12,17/18,2017,L1,34,0,33,FC Schalke 04,24,Eintracht Frankfurt,home,1,0,regularly_terminated,90,30857,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3018415,2018-06-02T17:40:00+00:00,2018-06-02,17/18,2017,FS,5,1,3262,Germany,3383,Austria,away,1,2,regularly_terminated,90,495,played,False,33,0,0,0,0,0,0,0,0,0,0,1,0
+3023575,2018-06-08T17:30:00+00:00,2018-06-08,17/18,2017,FS,6,1,3262,Germany,3807,Saudi Arabia,home,2,1,regularly_terminated,90,495,in squad,False,,,,,,,,,,,,,0
+2977713,2018-06-17T15:00:00+00:00,2018-06-17,2018,2017,FIWC,1,1,3262,Germany,6303,Mexico,away,0,1,regularly_terminated,90,495,in squad,False,,,0,,0,,,,,,,,0
+2977715,2018-06-23T18:00:00+00:00,2018-06-23,2018,2017,FIWC,2,1,3262,Germany,3557,Sweden,away,2,1,regularly_terminated,90,495,in squad,False,,,0,,0,,,,,,,,0
+2977717,2018-06-27T14:00:00+00:00,2018-06-27,2018,2017,FIWC,3,1,3262,Germany,3589,South Korea,away,0,2,regularly_terminated,90,495,played,True,63,0,0,0,0,0,0,0,0,0,0,0,0
+3069371,2018-08-12T18:30:00+00:00,2018-08-12,18/19,2018,DFL,1,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,5,0,regularly_terminated,90,10463,played,False,26,0,0,0,0,0,0,0,0,0,1,0,1
+3048430,2018-08-18T13:30:00+00:00,2018-08-18,18/19,2018,DFB,1,0,27,FC Bayern Munich,10213,SV Drochtersen/Assel,away,1,0,regularly_terminated,90,10463,played,False,37,0,0,1,1,0,0,0,0,0,1,0,1
+3058406,2018-08-24T18:30:00+00:00,2018-08-24,18/19,2018,L1,1,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,3,1,regularly_terminated,90,10463,played,False,23,0,0,0,0,0,0,0,0,0,2,0,1
+3058428,2018-09-01T16:30:00+00:00,2018-09-01,18/19,2018,L1,2,0,27,FC Bayern Munich,79,VfB Stuttgart,away,3,0,regularly_terminated,90,10463,played,True,90,1,1,1,1,0,0,0,0,0,3,0,1
+2992446,2018-09-06T18:45:00+00:00,2018-09-06,18/19,2018,UNLA,1,1,3262,Germany,3377,France,home,0,0,regularly_terminated,90,495,played,True,66,0,,0,,0,0,0,0,0,0,0,0
+3094886,2018-09-09T18:45:00+00:00,2018-09-09,18/19,2018,FS,4,1,3262,Germany,3584,Peru,home,2,1,regularly_terminated,90,495,in squad,False,,,0,,0,,,,,,,,0
+3058433,2018-09-15T13:30:00+00:00,2018-09-15,18/19,2018,L1,3,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,3,1,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3097964,2018-09-19T19:00:00+00:00,2018-09-19,18/19,2018,CL,1,0,27,FC Bayern Munich,294,SL Benfica,away,2,0,regularly_terminated,90,10463,played,False,11,0,0,0,0,0,0,0,0,0,0,0,1
+3058442,2018-09-22T16:30:00+00:00,2018-09-22,18/19,2018,L1,4,0,27,FC Bayern Munich,33,FC Schalke 04,away,2,0,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3058451,2018-09-25T18:30:00+00:00,2018-09-25,18/19,2018,L1,5,0,27,FC Bayern Munich,167,FC Augsburg,home,1,1,regularly_terminated,90,10463,played,True,45,0,0,0,0,0,0,0,0,1,0,0,1
+3058465,2018-09-28T18:30:00+00:00,2018-09-28,18/19,2018,L1,6,0,27,FC Bayern Munich,44,Hertha BSC,away,0,2,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3097987,2018-10-02T19:00:00+00:00,2018-10-02,18/19,2018,CL,2,0,27,FC Bayern Munich,610,Ajax Amsterdam,home,1,1,regularly_terminated,90,10463,in squad,False,,,0,,0,,,,,,,,0
+3058469,2018-10-06T16:30:00+00:00,2018-10-06,18/19,2018,L1,7,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,0,3,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,0,3,1
+2996607,2018-10-13T18:45:00+00:00,2018-10-13,18/19,2018,UNLA,3,1,3262,Germany,3379,Netherlands,away,0,3,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+2996620,2018-10-16T18:45:00+00:00,2018-10-16,18/19,2018,UNLA,4,1,3262,Germany,3377,France,away,1,2,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+3058485,2018-10-20T13:30:00+00:00,2018-10-20,18/19,2018,L1,8,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,3,1,regularly_terminated,90,10463,played,False,25,0,0,0,0,0,0,0,0,0,1,0,1
+3098004,2018-10-23T16:55:00+00:00,2018-10-23,18/19,2018,CL,3,0,27,FC Bayern Munich,2441,AEK Athens,away,2,0,regularly_terminated,90,10463,played,False,27,0,0,0,0,0,0,0,0,0,1,0,1
+3058493,2018-10-27T13:30:00+00:00,2018-10-27,18/19,2018,L1,9,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,2,1,regularly_terminated,90,10463,played,True,55,1,1,0,0,0,0,0,0,0,1,1,1
+3096438,2018-10-30T19:45:00+00:00,2018-10-30,18/19,2018,DFB,2,0,27,FC Bayern Munich,26957,SV Rödinghausen,away,2,1,regularly_terminated,90,10463,played,True,69,0,0,0,0,0,0,0,0,0,2,1,1
+3058496,2018-11-03T14:30:00+00:00,2018-11-03,18/19,2018,L1,10,0,27,FC Bayern Munich,60,SC Freiburg,home,1,1,regularly_terminated,90,10463,played,False,7,0,0,0,0,0,0,0,0,0,0,1,1
+3098019,2018-11-07T20:00:00+00:00,2018-11-07,18/19,2018,CL,4,0,27,FC Bayern Munich,2441,AEK Athens,home,2,0,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3058506,2018-11-10T17:30:00+00:00,2018-11-10,18/19,2018,L1,11,0,27,FC Bayern Munich,16,Borussia Dortmund,away,2,3,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+3071009,2018-11-15T19:45:00+00:00,2018-11-15,18/19,2018,FS,4,1,3262,Germany,3448,Russia,home,3,0,regularly_terminated,90,495,played,False,13,0,0,0,0,0,0,0,0,0,0,0,0
+2996628,2018-11-19T19:45:00+00:00,2018-11-19,18/19,2018,UNLA,6,1,3262,Germany,3379,Netherlands,home,2,2,regularly_terminated,90,495,played,False,10,0,0,0,0,0,0,0,0,0,0,2,0
+3058514,2018-11-24T14:30:00+00:00,2018-11-24,18/19,2018,L1,12,0,27,FC Bayern Munich,38,Fortuna Düsseldorf,home,3,3,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,3,3,1
+3098035,2018-11-27T20:00:00+00:00,2018-11-27,18/19,2018,CL,5,0,27,FC Bayern Munich,294,SL Benfica,home,5,1,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,5,1,1
+3058528,2018-12-01T14:30:00+00:00,2018-12-01,18/19,2018,L1,13,0,27,FC Bayern Munich,86,SV Werder Bremen,away,2,1,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+3058532,2018-12-08T14:30:00+00:00,2018-12-08,18/19,2018,L1,14,0,27,FC Bayern Munich,4,1.FC Nuremberg,home,3,0,regularly_terminated,90,10463,played,True,63,0,0,1,0,0,0,0,0,0,3,0,1
+3098052,2018-12-12T20:00:00+00:00,2018-12-12,18/19,2018,CL,6,0,27,FC Bayern Munich,610,Ajax Amsterdam,away,3,3,regularly_terminated,90,10463,played,True,89,0,0,0,0,0,0,0,0,0,2,2,1
+3058547,2018-12-15T14:30:00+00:00,2018-12-15,18/19,2018,L1,15,0,27,FC Bayern Munich,42,Hannover 96,away,4,0,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,4,0,1
+3058550,2018-12-19T19:30:00+00:00,2018-12-19,18/19,2018,L1,16,0,27,FC Bayern Munich,23826,RB Leipzig,home,1,0,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3058564,2018-12-22T17:30:00+00:00,2018-12-22,18/19,2018,L1,17,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,3,0,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3058569,2019-01-18T19:30:00+00:00,2019-01-18,18/19,2018,L1,18,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,3,1,regularly_terminated,90,10463,played,True,90,2,2,0,0,0,0,0,0,0,3,1,1
+3058577,2019-01-27T14:30:00+00:00,2019-01-27,18/19,2018,L1,19,0,27,FC Bayern Munich,79,VfB Stuttgart,home,4,1,regularly_terminated,90,10463,played,True,90,1,1,0,0,0,0,0,0,0,4,1,1
+3058587,2019-02-02T14:30:00+00:00,2019-02-02,18/19,2018,L1,20,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,1,3,regularly_terminated,90,10463,played,True,90,1,1,0,0,0,0,0,0,0,1,3,1
+3122482,2019-02-06T19:45:00+00:00,2019-02-06,18/19,2018,DFB,3,0,27,FC Bayern Munich,44,Hertha BSC,away,3,2,extra_time,120,10463,played,True,120,0,0,0,0,0,0,0,0,1,3,2,1
+3058594,2019-02-09T17:30:00+00:00,2019-02-09,18/19,2018,L1,21,0,27,FC Bayern Munich,33,FC Schalke 04,home,3,1,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3058609,2019-02-15T19:30:00+00:00,2019-02-15,18/19,2018,L1,22,0,27,FC Bayern Munich,167,FC Augsburg,away,3,2,regularly_terminated,90,10463,played,True,90,0,0,1,1,0,0,0,1,1,3,2,1
+3135804,2019-02-19T20:00:00+00:00,2019-02-19,18/19,2018,CL,7,0,27,FC Bayern Munich,31,Liverpool FC,away,0,0,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3058612,2019-02-23T14:30:00+00:00,2019-02-23,18/19,2018,L1,23,0,27,FC Bayern Munich,44,Hertha BSC,home,1,0,regularly_terminated,90,10463,played,True,45,0,0,0,0,0,0,0,0,0,0,0,1
+3058634,2019-03-02T17:30:00+00:00,2019-03-02,18/19,2018,L1,24,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,5,1,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3058639,2019-03-09T14:30:00+00:00,2019-03-09,18/19,2018,L1,25,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,6,0,regularly_terminated,90,10463,played,False,35,0,0,0,0,0,0,0,0,0,3,0,1
+3135813,2019-03-13T20:00:00+00:00,2019-03-13,18/19,2018,CL,8,0,27,FC Bayern Munich,31,Liverpool FC,home,1,3,regularly_terminated,90,10463,played,False,18,0,0,0,0,0,0,0,0,0,0,1,1
+3058648,2019-03-17T17:00:00+00:00,2019-03-17,18/19,2018,L1,26,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,6,0,regularly_terminated,90,10463,played,True,90,0,0,1,1,0,0,0,0,0,6,0,1
+3167724,2019-03-20T19:45:00+00:00,2019-03-20,18/19,2018,FS,39,1,3262,Germany,3438,Serbia,home,1,1,regularly_terminated,90,495,played,False,34,1,1,0,0,0,0,0,0,0,1,0,0
+3131688,2019-03-24T19:45:00+00:00,2019-03-24,2019,2018,EMQ,2,1,3262,Germany,3379,Netherlands,away,3,2,regularly_terminated,90,495,played,True,70,0,0,0,0,0,0,0,0,0,2,2,0
+3058663,2019-03-30T14:30:00+00:00,2019-03-30,18/19,2018,L1,27,0,27,FC Bayern Munich,60,SC Freiburg,away,1,1,regularly_terminated,90,10463,played,True,90,0,0,1,1,0,0,0,0,0,1,1,1
+3158831,2019-04-03T16:30:00+00:00,2019-04-03,18/19,2018,DFB,4,0,27,FC Bayern Munich,2036,1.FC Heidenheim 1846,home,5,4,regularly_terminated,90,10463,played,True,90,1,1,0,0,0,0,0,0,0,5,4,1
+3058666,2019-04-06T16:30:00+00:00,2019-04-06,18/19,2018,L1,28,0,27,FC Bayern Munich,16,Borussia Dortmund,home,5,0,regularly_terminated,90,10463,played,False,13,0,0,0,0,0,0,0,0,0,1,0,1
+3058682,2019-04-14T13:30:00+00:00,2019-04-14,18/19,2018,L1,29,0,27,FC Bayern Munich,38,Fortuna Düsseldorf,away,4,1,regularly_terminated,90,10463,played,False,20,1,1,0,0,0,0,0,0,0,1,1,1
+3058684,2019-04-20T13:30:00+00:00,2019-04-20,18/19,2018,L1,30,0,27,FC Bayern Munich,86,SV Werder Bremen,home,1,0,regularly_terminated,90,10463,played,False,31,0,0,0,0,0,0,0,0,0,1,0,1
+3174557,2019-04-24T18:45:00+00:00,2019-04-24,18/19,2018,DFB,5,0,27,FC Bayern Munich,86,SV Werder Bremen,away,3,2,regularly_terminated,90,10463,played,False,33,0,0,1,1,0,0,0,0,0,2,2,1
+3058701,2019-04-28T16:00:00+00:00,2019-04-28,18/19,2018,L1,31,0,27,FC Bayern Munich,4,1.FC Nuremberg,away,1,1,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3058702,2019-05-04T13:30:00+00:00,2019-05-04,18/19,2018,L1,32,0,27,FC Bayern Munich,42,Hannover 96,home,3,1,regularly_terminated,90,10463,played,True,90,1,1,0,0,0,0,0,0,0,3,1,1
+3058714,2019-05-11T13:30:00+00:00,2019-05-11,18/19,2018,L1,33,0,27,FC Bayern Munich,23826,RB Leipzig,away,0,0,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,1,0,0,1
+3058720,2019-05-18T13:30:00+00:00,2019-05-18,18/19,2018,L1,34,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,5,1,regularly_terminated,90,10463,played,True,38,0,0,0,0,0,0,0,0,0,1,0,1
+3179584,2019-05-25T18:00:00+00:00,2019-05-25,18/19,2018,DFB,6,0,27,FC Bayern Munich,23826,RB Leipzig,away,3,0,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3131718,2019-06-08T18:45:00+00:00,2019-06-08,2019,2018,EMQ,3,1,3262,Germany,3450,Belarus,away,2,0,regularly_terminated,90,495,played,False,9,0,0,0,0,0,0,0,0,0,0,0,0
+3148863,2019-06-11T18:45:00+00:00,2019-06-11,2019,2018,EMQ,4,1,3262,Germany,6133,Estonia,home,8,0,regularly_terminated,90,495,played,True,90,1,1,1,0,0,0,0,0,0,8,0,0
+3193275,2019-08-03T18:30:00+00:00,2019-08-03,19/20,2019,DFL,1,0,27,FC Bayern Munich,16,Borussia Dortmund,away,0,2,regularly_terminated,90,10463,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3195536,2019-08-12T18:45:00+00:00,2019-08-12,19/20,2019,DFB,1,0,27,FC Bayern Munich,25,FC Energie Cottbus,away,3,1,regularly_terminated,90,10463,played,False,27,1,1,1,1,0,0,0,0,0,2,1,1
+3203424,2019-08-16T18:30:00+00:00,2019-08-16,19/20,2019,L1,1,0,27,FC Bayern Munich,44,Hertha BSC,home,2,2,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3203447,2019-08-24T16:30:00+00:00,2019-08-24,19/20,2019,L1,2,0,27,FC Bayern Munich,33,FC Schalke 04,away,3,0,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3203451,2019-08-31T13:30:00+00:00,2019-08-31,19/20,2019,L1,3,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,6,1,regularly_terminated,90,10463,in squad,False,,,0,,0,,,,,,,,0
+3148865,2019-09-06T18:45:00+00:00,2019-09-06,2019,2018,EMQ,5,1,3262,Germany,3379,Netherlands,home,2,4,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+3148867,2019-09-09T18:45:00+00:00,2019-09-09,2019,2018,EMQ,6,1,3262,Germany,5674,Northern Ireland,away,2,0,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+3203461,2019-09-14T16:30:00+00:00,2019-09-14,19/20,2019,L1,4,0,27,FC Bayern Munich,23826,RB Leipzig,away,1,1,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3252149,2019-09-18T19:00:00+00:00,2019-09-18,19/20,2019,CL,1,0,27,FC Bayern Munich,159,Red Star Belgrade,home,3,0,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3203469,2019-09-21T13:30:00+00:00,2019-09-21,19/20,2019,L1,5,0,27,FC Bayern Munich,3,1.FC Köln,home,4,0,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3203485,2019-09-28T13:30:00+00:00,2019-09-28,19/20,2019,L1,6,0,27,FC Bayern Munich,127,SC Paderborn 07,away,3,2,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3252165,2019-10-01T19:00:00+00:00,2019-10-01,19/20,2019,CL,2,0,27,FC Bayern Munich,148,Tottenham Hotspur,away,7,2,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3203487,2019-10-05T13:30:00+00:00,2019-10-05,19/20,2019,L1,7,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,1,2,regularly_terminated,90,10463,injured,False,,,,,,,,,,,,,0
+3266636,2019-10-09T18:45:00+00:00,2019-10-09,19/20,2019,FS,2,1,3262,Germany,3437,Argentina,home,2,2,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+3148871,2019-10-13T18:45:00+00:00,2019-10-13,2019,2018,EMQ,8,1,3262,Germany,6133,Estonia,away,3,0,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+3203502,2019-10-19T13:30:00+00:00,2019-10-19,19/20,2019,L1,8,0,27,FC Bayern Munich,167,FC Augsburg,away,2,2,regularly_terminated,90,10463,played,False,4,0,0,0,0,0,0,0,0,0,0,1,1
+3252188,2019-10-22T19:00:00+00:00,2019-10-22,19/20,2019,CL,3,0,27,FC Bayern Munich,683,Olympiacos Piraeus,away,3,2,regularly_terminated,90,10463,in squad,False,,,0,,0,,,,,,,,0
+3203505,2019-10-26T13:30:00+00:00,2019-10-26,19/20,2019,L1,9,0,27,FC Bayern Munich,89,1.FC Union Berlin,home,2,1,regularly_terminated,90,10463,played,False,4,0,0,0,0,0,0,0,0,0,0,1,1
+3245518,2019-10-29T19:00:00+00:00,2019-10-29,19/20,2019,DFB,2,0,27,FC Bayern Munich,80,VfL Bochum,away,2,1,regularly_terminated,90,10463,played,True,57,0,0,0,0,0,0,0,0,0,0,1,1
+3203517,2019-11-02T14:30:00+00:00,2019-11-02,19/20,2019,L1,10,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,1,5,regularly_terminated,90,10463,played,False,21,0,0,0,0,0,0,0,0,0,0,1,1
+3252212,2019-11-06T17:55:00+00:00,2019-11-06,19/20,2019,CL,4,0,27,FC Bayern Munich,683,Olympiacos Piraeus,home,2,0,regularly_terminated,90,67,played,True,82,0,0,0,0,0,0,0,0,0,1,0,1
+3203523,2019-11-09T17:30:00+00:00,2019-11-09,19/20,2019,L1,11,0,27,FC Bayern Munich,16,Borussia Dortmund,home,4,0,regularly_terminated,90,67,played,True,72,0,0,0,0,0,0,0,0,0,2,0,1
+3148872,2019-11-16T19:45:00+00:00,2019-11-16,2019,2018,EMQ,9,1,3262,Germany,3450,Belarus,home,4,0,regularly_terminated,90,495,played,True,90,1,1,0,0,0,0,0,0,0,4,0,0
+3148874,2019-11-19T19:45:00+00:00,2019-11-19,2019,2018,EMQ,10,1,3262,Germany,5674,Northern Ireland,home,6,1,regularly_terminated,90,495,played,True,73,2,2,0,0,0,0,0,0,0,5,1,0
+3203538,2019-11-23T14:30:00+00:00,2019-11-23,19/20,2019,L1,12,0,27,FC Bayern Munich,38,Fortuna Düsseldorf,away,4,0,regularly_terminated,90,67,played,False,14,0,0,0,0,0,0,0,0,0,0,0,1
+3252220,2019-11-26T20:00:00+00:00,2019-11-26,19/20,2019,CL,5,0,27,FC Bayern Munich,159,Red Star Belgrade,away,6,0,regularly_terminated,90,67,played,True,90,1,1,0,0,0,0,0,0,0,6,0,1
+3203541,2019-11-30T17:30:00+00:00,2019-11-30,19/20,2019,L1,13,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,1,2,regularly_terminated,90,67,played,True,90,0,0,1,1,0,0,0,0,1,1,2,1
+3203553,2019-12-07T14:30:00+00:00,2019-12-07,19/20,2019,L1,14,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,1,2,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3252244,2019-12-11T20:00:00+00:00,2019-12-11,19/20,2019,CL,6,0,27,FC Bayern Munich,148,Tottenham Hotspur,home,3,1,regularly_terminated,90,67,played,False,3,0,0,0,0,0,0,0,0,0,0,0,1
+3203559,2019-12-14T14:30:00+00:00,2019-12-14,19/20,2019,L1,15,0,27,FC Bayern Munich,86,SV Werder Bremen,home,6,1,regularly_terminated,90,67,played,True,70,0,0,0,0,0,0,0,0,0,3,1,1
+3203574,2019-12-18T19:30:00+00:00,2019-12-18,19/20,2019,L1,16,0,27,FC Bayern Munich,60,SC Freiburg,away,3,1,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3203577,2019-12-21T14:30:00+00:00,2019-12-21,19/20,2019,L1,17,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,0,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3203589,2020-01-19T14:30:00+00:00,2020-01-19,19/20,2019,L1,18,0,27,FC Bayern Munich,44,Hertha BSC,away,4,0,regularly_terminated,90,67,played,True,90,0,0,2,1,0,0,0,0,0,4,0,1
+3203595,2020-01-25T17:30:00+00:00,2020-01-25,19/20,2019,L1,19,0,27,FC Bayern Munich,33,FC Schalke 04,home,5,0,regularly_terminated,90,67,played,True,78,1,1,1,1,0,0,0,0,0,4,0,1
+3203609,2020-02-01T14:30:00+00:00,2020-02-01,19/20,2019,L1,20,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,3,1,regularly_terminated,90,67,played,True,65,0,0,1,1,0,0,0,0,1,3,1,1
+3279216,2020-02-05T19:45:00+00:00,2020-02-05,19/20,2019,DFB,3,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,4,3,regularly_terminated,90,67,in squad,False,,,0,,0,,,,,,,,0
+3203613,2020-02-09T17:00:00+00:00,2020-02-09,19/20,2019,L1,21,0,27,FC Bayern Munich,23826,RB Leipzig,home,0,0,regularly_terminated,90,67,played,True,85,0,0,0,0,0,0,0,0,0,0,0,1
+3203628,2020-02-16T14:30:00+00:00,2020-02-16,19/20,2019,L1,22,0,27,FC Bayern Munich,3,1.FC Köln,away,4,1,regularly_terminated,90,67,played,False,11,0,0,0,0,0,0,0,0,0,0,0,1
+3203631,2020-02-21T19:30:00+00:00,2020-02-21,19/20,2019,L1,23,0,27,FC Bayern Munich,127,SC Paderborn 07,home,3,2,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3291931,2020-02-25T20:00:00+00:00,2020-02-25,19/20,2019,CL,7,0,27,FC Bayern Munich,631,Chelsea FC,away,3,0,regularly_terminated,90,67,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+3203643,2020-02-29T14:30:00+00:00,2020-02-29,19/20,2019,L1,24,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,6,0,regularly_terminated,90,67,played,False,34,1,1,0,0,0,0,0,0,0,1,0,1
+3319620,2020-03-03T19:45:00+00:00,2020-03-03,19/20,2019,DFB,4,0,27,FC Bayern Munich,33,FC Schalke 04,away,1,0,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3203649,2020-03-08T14:30:00+00:00,2020-03-08,19/20,2019,L1,25,0,27,FC Bayern Munich,167,FC Augsburg,home,2,0,regularly_terminated,90,67,played,False,20,1,1,0,0,0,0,0,0,0,1,0,1
+3203666,2020-05-17T16:00:00+00:00,2020-05-17,19/20,2019,L1,26,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,2,0,regularly_terminated,90,67,played,True,71,0,0,1,0,0,0,0,0,0,1,0,1
+3203667,2020-05-23T16:30:00+00:00,2020-05-23,19/20,2019,L1,27,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,5,2,regularly_terminated,90,67,played,True,90,1,1,0,0,0,0,0,0,0,5,2,1
+3203676,2020-05-26T16:30:00+00:00,2020-05-26,19/20,2019,L1,28,0,27,FC Bayern Munich,16,Borussia Dortmund,away,1,0,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3203685,2020-05-30T16:30:00+00:00,2020-05-30,19/20,2019,L1,29,0,27,FC Bayern Munich,38,Fortuna Düsseldorf,home,5,0,regularly_terminated,90,67,played,True,90,0,0,1,0,0,0,0,0,0,5,0,1
+3203696,2020-06-06T13:30:00+00:00,2020-06-06,19/20,2019,L1,30,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,4,2,regularly_terminated,90,67,played,True,74,1,1,1,1,0,0,0,0,0,4,1,1
+3332668,2020-06-10T18:45:00+00:00,2020-06-10,19/20,2019,DFB,5,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,2,1,regularly_terminated,90,67,played,True,86,0,,0,,0,0,0,0,0,2,1,1
+3203703,2020-06-13T16:30:00+00:00,2020-06-13,19/20,2019,L1,31,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,2,1,regularly_terminated,90,67,played,True,90,1,1,0,0,0,0,0,0,0,2,1,1
+3203717,2020-06-16T18:30:00+00:00,2020-06-16,19/20,2019,L1,32,0,27,FC Bayern Munich,86,SV Werder Bremen,away,1,0,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3203721,2020-06-20T13:30:00+00:00,2020-06-20,19/20,2019,L1,33,0,27,FC Bayern Munich,60,SC Freiburg,home,3,1,regularly_terminated,90,67,played,True,90,0,0,1,0,0,0,0,0,0,3,1,1
+3203733,2020-06-27T13:30:00+00:00,2020-06-27,19/20,2019,L1,34,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,4,0,regularly_terminated,90,67,played,True,80,0,0,0,0,0,0,0,0,0,4,0,1
+3383750,2020-07-04T18:00:00+00:00,2020-07-04,19/20,2019,DFB,6,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,4,2,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,4,2,1
+3291939,2020-08-08T19:00:00+00:00,2020-08-08,19/20,2019,CL,8,0,27,FC Bayern Munich,631,Chelsea FC,home,4,1,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,4,1,1
+3414688,2020-08-14T19:00:00+00:00,2020-08-14,19/20,2019,CL,9,0,27,FC Bayern Munich,131,FC Barcelona,away,8,2,regularly_terminated,90,67,played,True,84,0,0,1,1,0,0,0,0,0,6,2,1
+3418670,2020-08-19T19:00:00+00:00,2020-08-19,19/20,2019,CL,10,0,27,FC Bayern Munich,1041,Olympique Lyon,away,3,0,regularly_terminated,90,67,played,True,82,0,0,0,0,0,0,0,0,0,2,0,1
+3421017,2020-08-23T19:00:00+00:00,2020-08-23,19/20,2019,CL,11,0,27,FC Bayern Munich,583,Paris Saint-Germain,away,1,0,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3330683,2020-09-03T18:45:00+00:00,2020-09-03,20/21,2020,UNLA,1,1,3262,Germany,3375,Spain,home,1,1,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+3330692,2020-09-06T18:45:00+00:00,2020-09-06,20/21,2020,UNLA,2,1,3262,Germany,3384,Switzerland,away,1,1,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+3412883,2020-09-18T18:30:00+00:00,2020-09-18,20/21,2020,L1,1,0,27,FC Bayern Munich,33,FC Schalke 04,home,8,0,regularly_terminated,90,67,played,True,51,1,1,0,0,0,0,0,0,0,4,0,1
+3423860,2020-09-24T19:00:00+00:00,2020-09-24,20/21,2020,USC,1,0,27,FC Bayern Munich,368,Sevilla FC,home,2,1,extra_time,120,67,played,True,99,1,1,0,0,0,0,0,0,0,1,1,1
+3412903,2020-09-27T13:30:00+00:00,2020-09-27,20/21,2020,L1,2,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,1,4,regularly_terminated,90,67,played,False,33,0,0,0,0,0,0,0,0,0,0,2,1
+3416338,2020-09-30T18:30:00+00:00,2020-09-30,20/21,2020,DFL,1,0,27,FC Bayern Munich,16,Borussia Dortmund,home,3,2,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3412919,2020-10-04T16:00:00+00:00,2020-10-04,20/21,2020,L1,3,0,27,FC Bayern Munich,44,Hertha BSC,home,4,3,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,4,3,1
+3396794,2020-10-07T18:45:00+00:00,2020-10-07,20/21,2020,FS,13,1,3262,Germany,3381,Turkiye,home,3,3,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+3330706,2020-10-10T18:45:00+00:00,2020-10-10,20/21,2020,UNLA,3,1,3262,Germany,3699,Ukraine,away,2,1,regularly_terminated,90,495,played,True,90,1,1,0,0,0,0,0,0,0,2,1,0
+3330713,2020-10-13T18:45:00+00:00,2020-10-13,20/21,2020,UNLA,4,1,3262,Germany,3384,Switzerland,home,3,3,regularly_terminated,90,495,played,True,90,0,0,0,0,0,0,0,0,0,3,3,0
+3422910,2020-10-15T18:45:00+00:00,2020-10-15,20/21,2020,DFB,1,0,27,FC Bayern Munich,67453,1.FC Düren,away,3,0,regularly_terminated,90,67,not in squad,False,,,,,,,,,,,,,0
+3412945,2020-10-17T16:30:00+00:00,2020-10-17,20/21,2020,L1,4,0,27,FC Bayern Munich,10,Arminia Bielefeld,away,4,1,regularly_terminated,90,67,played,True,65,0,0,1,1,0,0,0,0,0,4,1,1
+3461711,2020-10-21T19:00:00+00:00,2020-10-21,20/21,2020,CL,1,0,27,FC Bayern Munich,13,Atlético de Madrid,home,4,0,regularly_terminated,90,67,played,True,83,1,1,0,0,0,0,0,0,0,4,0,1
+3412955,2020-10-24T13:30:00+00:00,2020-10-24,20/21,2020,L1,5,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,5,0,regularly_terminated,90,67,played,True,90,0,0,1,0,0,0,0,0,1,5,0,1
+3461733,2020-10-27T17:55:00+00:00,2020-10-27,20/21,2020,CL,2,0,27,FC Bayern Munich,932,Lokomotiv Moscow,away,2,1,regularly_terminated,90,67,played,True,45,1,1,0,0,0,0,0,0,0,1,0,1
+3412979,2020-10-31T14:30:00+00:00,2020-10-31,20/21,2020,L1,6,0,27,FC Bayern Munich,3,1.FC Köln,away,2,1,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3461750,2020-11-03T20:00:00+00:00,2020-11-03,20/21,2020,CL,3,0,27,FC Bayern Munich,409,Red Bull Salzburg,away,6,2,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3412991,2020-11-07T17:30:00+00:00,2020-11-07,20/21,2020,L1,7,0,27,FC Bayern Munich,16,Borussia Dortmund,away,3,2,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,3,2,1
+3485747,2020-11-11T19:45:00+00:00,2020-11-11,20/21,2020,FS,14,1,3262,Germany,3445,Czechia,home,1,0,regularly_terminated,90,495,not in squad,False,,,,,,,,,,,,,0
+3330719,2020-11-14T19:45:00+00:00,2020-11-14,20/21,2020,UNLA,5,1,3262,Germany,3699,Ukraine,home,3,1,regularly_terminated,90,495,played,True,90,0,0,2,2,0,0,0,0,0,3,1,0
+3330733,2020-11-17T19:45:00+00:00,2020-11-17,20/21,2020,UNLA,6,1,3262,Germany,3375,Spain,away,0,6,regularly_terminated,90,495,played,True,61,0,0,0,0,0,0,0,0,0,0,4,0
+3413009,2020-11-21T14:30:00+00:00,2020-11-21,20/21,2020,L1,8,0,27,FC Bayern Munich,86,SV Werder Bremen,home,1,1,regularly_terminated,90,67,played,False,71,0,0,1,1,0,0,0,0,0,1,1,1
+3461765,2020-11-25T20:00:00+00:00,2020-11-25,20/21,2020,CL,4,0,27,FC Bayern Munich,409,Red Bull Salzburg,home,3,1,regularly_terminated,90,67,played,True,90,0,0,0,1,0,0,0,0,0,3,1,1
+3413026,2020-11-28T14:30:00+00:00,2020-11-28,20/21,2020,L1,9,0,27,FC Bayern Munich,79,VfB Stuttgart,away,3,1,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3461803,2020-12-01T20:00:00+00:00,2020-12-01,20/21,2020,CL,5,0,27,FC Bayern Munich,13,Atlético de Madrid,away,1,1,regularly_terminated,90,67,not in squad,False,,,,,,,,,,,,,0
+3413036,2020-12-05T17:30:00+00:00,2020-12-05,20/21,2020,L1,10,0,27,FC Bayern Munich,23826,RB Leipzig,home,3,3,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,3,3,1
+3461824,2020-12-09T20:00:00+00:00,2020-12-09,20/21,2020,CL,6,0,27,FC Bayern Munich,932,Lokomotiv Moscow,home,2,0,regularly_terminated,90,67,played,True,61,0,0,0,0,0,0,0,0,0,0,0,1
+3413060,2020-12-12T17:30:00+00:00,2020-12-12,20/21,2020,L1,11,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,1,1,regularly_terminated,90,67,played,True,76,0,0,0,0,0,0,0,0,0,1,1,1
+3413072,2020-12-16T19:30:00+00:00,2020-12-16,20/21,2020,L1,12,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,1,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3413083,2020-12-19T17:30:00+00:00,2020-12-19,20/21,2020,L1,13,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,2,1,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3413099,2021-01-03T17:00:00+00:00,2021-01-03,20/21,2020,L1,14,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,5,2,regularly_terminated,90,67,played,False,45,0,0,0,0,0,0,0,0,0,5,0,1
+3413118,2021-01-08T19:30:00+00:00,2021-01-08,20/21,2020,L1,15,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,2,3,regularly_terminated,90,67,played,True,90,1,1,0,0,0,0,0,0,0,2,3,1
+3485247,2021-01-13T19:45:00+00:00,2021-01-13,20/21,2020,DFB,2,0,27,FC Bayern Munich,269,Holstein Kiel,away,7,8,penalty_shootout,120,67,not in squad,False,,,,,,,,,,,,,0
+3413135,2021-01-17T14:30:00+00:00,2021-01-17,20/21,2020,L1,16,0,27,FC Bayern Munich,60,SC Freiburg,home,2,1,regularly_terminated,90,67,played,True,86,0,0,0,0,0,0,0,0,0,2,1,1
+3413160,2021-01-20T19:30:00+00:00,2021-01-20,20/21,2020,L1,17,0,27,FC Bayern Munich,167,FC Augsburg,away,1,0,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3413176,2021-01-24T14:30:00+00:00,2021-01-24,20/21,2020,L1,18,0,27,FC Bayern Munich,33,FC Schalke 04,away,4,0,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,4,0,1
+3413162,2021-01-30T14:30:00+00:00,2021-01-30,20/21,2020,L1,19,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,4,1,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3413148,2021-02-05T19:00:00+00:00,2021-02-05,20/21,2020,L1,20,0,27,FC Bayern Munich,44,Hertha BSC,away,1,0,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3515968,2021-02-08T18:00:00+00:00,2021-02-08,20/21,2020,KLUB,2,0,27,FC Bayern Munich,7,Al Ahly FC,away,2,0,regularly_terminated,90,67,injured,False,,,0,,0,,,,,,,,0
+3519511,2021-02-11T18:00:00+00:00,2021-02-11,20/21,2020,KLUB,4,0,27,FC Bayern Munich,7055,Tigres UANL,home,1,0,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3413126,2021-02-15T19:30:00+00:00,2021-02-15,20/21,2020,L1,21,0,27,FC Bayern Munich,10,Arminia Bielefeld,home,3,3,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3413111,2021-02-20T14:30:00+00:00,2021-02-20,20/21,2020,L1,22,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,1,2,regularly_terminated,90,67,played,False,45,0,0,0,0,0,0,0,0,0,1,0,1
+3496449,2021-02-23T20:00:00+00:00,2021-02-23,20/21,2020,CL,7,0,27,FC Bayern Munich,398,SS Lazio,away,4,1,regularly_terminated,90,67,played,True,63,0,0,1,1,0,0,0,0,0,4,1,1
+3413090,2021-02-27T14:30:00+00:00,2021-02-27,20/21,2020,L1,23,0,27,FC Bayern Munich,3,1.FC Köln,home,5,1,regularly_terminated,90,67,played,True,90,0,0,3,3,0,0,0,0,0,5,1,1
+3413063,2021-03-06T17:30:00+00:00,2021-03-06,20/21,2020,L1,24,0,27,FC Bayern Munich,16,Borussia Dortmund,home,4,2,regularly_terminated,90,67,played,True,90,1,1,0,0,0,0,0,0,0,4,2,1
+3413051,2021-03-13T14:30:00+00:00,2021-03-13,20/21,2020,L1,25,0,27,FC Bayern Munich,86,SV Werder Bremen,away,3,1,regularly_terminated,90,67,played,True,90,1,1,0,0,0,0,0,0,0,3,1,1
+3496457,2021-03-17T20:00:00+00:00,2021-03-17,20/21,2020,CL,8,0,27,FC Bayern Munich,398,SS Lazio,home,2,1,regularly_terminated,90,67,played,True,64,0,0,1,0,0,0,0,0,1,1,0,1
+3413027,2021-03-20T14:30:00+00:00,2021-03-20,20/21,2020,L1,26,0,27,FC Bayern Munich,79,VfB Stuttgart,home,4,0,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,4,0,1
+3495191,2021-03-25T19:45:00+00:00,2021-03-25,2021,2020,WMQ6,1,1,3262,Germany,3574,Iceland,home,3,0,regularly_terminated,90,495,played,True,71,1,1,0,0,0,0,0,0,0,3,0,0
+3495218,2021-03-28T18:45:00+00:00,2021-03-28,2021,2020,WMQ6,2,1,3262,Germany,3447,Romania,away,1,0,regularly_terminated,90,495,played,True,90,0,0,0,0,0,0,0,0,0,1,0,0
+3495242,2021-03-31T18:45:00+00:00,2021-03-31,2021,2020,WMQ6,3,1,3262,Germany,5148,North Macedonia,home,1,2,regularly_terminated,90,495,played,True,90,0,0,0,0,0,0,0,0,0,1,2,0
+3413001,2021-04-03T16:30:00+00:00,2021-04-03,20/21,2020,L1,27,0,27,FC Bayern Munich,23826,RB Leipzig,away,1,0,regularly_terminated,90,67,played,True,72,1,1,0,0,0,0,0,0,0,1,0,1
+3537801,2021-04-07T19:00:00+00:00,2021-04-07,20/21,2020,CL,9,0,27,FC Bayern Munich,583,Paris Saint-Germain,home,2,3,regularly_terminated,90,67,played,True,33,0,0,0,0,0,0,0,0,0,0,2,1
+3412982,2021-04-10T13:30:00+00:00,2021-04-10,20/21,2020,L1,28,0,27,FC Bayern Munich,89,1.FC Union Berlin,home,1,1,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3537805,2021-04-13T19:00:00+00:00,2021-04-13,20/21,2020,CL,10,0,27,FC Bayern Munich,583,Paris Saint-Germain,away,1,0,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3412968,2021-04-17T13:30:00+00:00,2021-04-17,20/21,2020,L1,29,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,3,2,regularly_terminated,90,67,not in squad,False,,,,,,,,,,,,,0
+3412946,2021-04-20T18:30:00+00:00,2021-04-20,20/21,2020,L1,30,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,2,0,regularly_terminated,90,67,played,False,27,0,0,0,0,0,0,0,0,0,0,0,1
+3412935,2021-04-24T13:30:00+00:00,2021-04-24,20/21,2020,L1,31,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,1,2,regularly_terminated,90,67,played,True,45,0,0,0,0,0,0,0,0,1,0,2,1
+3412910,2021-05-08T16:30:00+00:00,2021-05-08,20/21,2020,L1,32,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,6,0,regularly_terminated,90,67,played,False,10,0,0,0,0,0,0,0,0,0,1,0,1
+3412895,2021-05-15T13:30:00+00:00,2021-05-15,20/21,2020,L1,33,0,27,FC Bayern Munich,60,SC Freiburg,away,2,2,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3412874,2021-05-22T13:30:00+00:00,2021-05-22,20/21,2020,L1,34,0,27,FC Bayern Munich,167,FC Augsburg,home,5,2,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3541734,2021-06-02T19:00:00+00:00,2021-06-02,20/21,2020,FS,3,1,3262,Germany,3436,Denmark,away,1,1,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+3541735,2021-06-07T18:45:00+00:00,2021-06-07,20/21,2020,FS,4,1,3262,Germany,3555,Latvia,home,7,1,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+3287206,2021-06-15T19:00:00+00:00,2021-06-15,2021,2020,EURO,1,1,3262,Germany,3377,France,home,0,1,regularly_terminated,90,495,injured,False,,,,,,,,,,,,,0
+3287214,2021-06-19T16:00:00+00:00,2021-06-19,2021,2020,EURO,2,1,3262,Germany,3300,Portugal,home,4,2,regularly_terminated,90,495,played,False,17,0,0,0,0,0,0,0,0,0,0,0,0
+3486438,2021-06-23T19:00:00+00:00,2021-06-23,2021,2020,EURO,3,1,3262,Germany,3468,Hungary,home,2,2,regularly_terminated,90,495,played,False,32,1,1,0,0,0,0,0,0,0,2,1,0
+3587345,2021-06-29T16:00:00+00:00,2021-06-29,2021,2020,EURO,4,1,3262,Germany,3299,England,away,0,2,regularly_terminated,90,495,played,True,90,0,0,0,0,0,0,0,0,0,0,2,0
+3588139,2021-08-13T18:30:00+00:00,2021-08-13,21/22,2021,L1,1,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,1,1,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3575344,2021-08-17T18:30:00+00:00,2021-08-17,21/22,2021,DFL,1,0,27,FC Bayern Munich,16,Borussia Dortmund,away,3,1,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3588148,2021-08-22T15:30:00+00:00,2021-08-22,21/22,2021,L1,2,0,27,FC Bayern Munich,3,1.FC Köln,home,3,2,regularly_terminated,90,8402,played,True,66,0,0,0,0,0,0,0,0,0,2,2,1
+3601588,2021-08-25T18:15:00+00:00,2021-08-25,21/22,2021,DFB,1,0,27,FC Bayern Munich,1328,Bremer SV,away,12,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588166,2021-08-28T16:30:00+00:00,2021-08-28,21/22,2021,L1,3,0,27,FC Bayern Munich,44,Hertha BSC,home,5,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,5,0,1
+3495267,2021-09-02T18:45:00+00:00,2021-09-02,2021,2020,WMQ6,4,1,3262,Germany,5673,Liechtenstein,away,2,0,regularly_terminated,90,67,played,False,17,0,0,1,1,0,0,0,0,0,1,0,0
+3495293,2021-09-05T18:45:00+00:00,2021-09-05,2021,2020,WMQ6,5,1,3262,Germany,6219,Armenia,home,6,0,regularly_terminated,90,67,played,True,90,0,0,2,2,0,0,0,0,0,6,0,0
+3495405,2021-09-08T18:45:00+00:00,2021-09-08,2021,2020,WMQ6,6,1,3262,Germany,3574,Iceland,away,4,0,regularly_terminated,90,67,played,True,80,0,0,1,1,0,0,0,0,0,3,0,0
+3588175,2021-09-11T16:30:00+00:00,2021-09-11,21/22,2021,L1,4,0,27,FC Bayern Munich,23826,RB Leipzig,away,4,1,regularly_terminated,90,8402,played,True,59,0,0,0,0,0,0,0,0,0,3,1,1
+3651142,2021-09-14T19:00:00+00:00,2021-09-14,21/22,2021,CL,1,0,27,FC Bayern Munich,131,FC Barcelona,away,3,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+3588193,2021-09-18T13:30:00+00:00,2021-09-18,21/22,2021,L1,5,0,27,FC Bayern Munich,80,VfL Bochum,home,7,0,regularly_terminated,90,8402,played,True,90,0,0,1,1,0,0,0,0,0,7,0,1
+3588219,2021-09-24T18:30:00+00:00,2021-09-24,21/22,2021,L1,6,0,27,FC Bayern Munich,65,SpVgg Greuther Fürth,away,3,1,regularly_terminated,90,8402,played,True,87,0,0,0,0,0,0,0,0,0,3,0,1
+3651069,2021-09-29T19:00:00+00:00,2021-09-29,21/22,2021,CL,2,0,27,FC Bayern Munich,338,Dynamo Kyiv,home,5,0,regularly_terminated,90,8402,played,True,80,0,0,0,0,0,0,0,0,0,4,0,1
+3588220,2021-10-03T15:30:00+00:00,2021-10-03,21/22,2021,L1,7,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,1,2,regularly_terminated,90,8402,played,True,90,1,1,0,0,0,0,0,0,0,1,2,1
+3495476,2021-10-08T18:45:00+00:00,2021-10-08,2021,2020,WMQ6,7,1,3262,Germany,3447,Romania,home,2,1,regularly_terminated,90,67,played,True,90,0,0,1,1,0,0,0,0,0,2,1,0
+3495502,2021-10-11T18:45:00+00:00,2021-10-11,2021,2020,WMQ6,8,1,3262,Germany,5148,North Macedonia,away,4,0,regularly_terminated,90,67,played,True,61,0,0,0,0,0,0,0,0,0,1,0,0
+3588240,2021-10-17T13:30:00+00:00,2021-10-17,21/22,2021,L1,8,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,5,1,regularly_terminated,90,8402,played,True,45,0,0,1,1,0,0,0,0,0,5,0,1
+3651086,2021-10-20T19:00:00+00:00,2021-10-20,21/22,2021,CL,3,0,27,FC Bayern Munich,294,SL Benfica,away,4,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588256,2021-10-23T13:30:00+00:00,2021-10-23,21/22,2021,L1,9,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,4,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3651886,2021-10-27T18:45:00+00:00,2021-10-27,21/22,2021,DFB,2,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,0,5,regularly_terminated,90,8402,played,True,64,0,,0,,0,0,0,0,0,0,5,1
+3588277,2021-10-30T13:30:00+00:00,2021-10-30,21/22,2021,L1,10,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,5,2,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+3651094,2021-11-02T20:00:00+00:00,2021-11-02,21/22,2021,CL,4,0,27,FC Bayern Munich,294,SL Benfica,home,5,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,5,2,1
+3588283,2021-11-06T14:30:00+00:00,2021-11-06,21/22,2021,L1,11,0,27,FC Bayern Munich,60,SC Freiburg,home,2,1,regularly_terminated,90,8402,played,True,71,1,1,0,0,0,0,0,0,0,1,0,1
+3495648,2021-11-11T19:45:00+00:00,2021-11-11,2021,2020,WMQ6,9,1,3262,Germany,5673,Liechtenstein,home,9,0,regularly_terminated,90,67,played,True,45,0,0,2,1,0,0,0,0,0,4,0,0
+3495786,2021-11-14T17:00:00+00:00,2021-11-14,2021,2020,WMQ6,10,1,3262,Germany,6219,Armenia,away,4,1,regularly_terminated,90,67,not in squad,False,,,,,,,,,,,,,0
+3588308,2021-11-19T19:30:00+00:00,2021-11-19,21/22,2021,L1,12,0,27,FC Bayern Munich,167,FC Augsburg,away,1,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3651109,2021-11-23T17:45:00+00:00,2021-11-23,21/22,2021,CL,5,0,27,FC Bayern Munich,338,Dynamo Kyiv,away,2,1,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+3588319,2021-11-27T17:30:00+00:00,2021-11-27,21/22,2021,L1,13,0,27,FC Bayern Munich,10,Arminia Bielefeld,home,1,0,regularly_terminated,90,8402,played,True,56,0,0,0,0,0,0,0,0,0,0,0,1
+3588337,2021-12-04T17:30:00+00:00,2021-12-04,21/22,2021,L1,14,0,27,FC Bayern Munich,16,Borussia Dortmund,away,3,2,regularly_terminated,90,8402,played,True,65,0,0,0,0,0,0,0,0,0,2,2,1
+3651134,2021-12-08T20:00:00+00:00,2021-12-08,21/22,2021,CL,6,0,27,FC Bayern Munich,131,FC Barcelona,home,3,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588346,2021-12-11T14:30:00+00:00,2021-12-11,21/22,2021,L1,15,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,2,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588378,2021-12-14T17:30:00+00:00,2021-12-14,21/22,2021,L1,16,0,27,FC Bayern Munich,79,VfB Stuttgart,away,5,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588382,2021-12-17T19:30:00+00:00,2021-12-17,21/22,2021,L1,17,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,4,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588400,2022-01-07T19:30:00+00:00,2022-01-07,21/22,2021,L1,18,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,1,2,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588426,2022-01-15T14:30:00+00:00,2022-01-15,21/22,2021,L1,19,0,27,FC Bayern Munich,3,1.FC Köln,away,4,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588442,2022-01-23T16:30:00+00:00,2022-01-23,21/22,2021,L1,20,0,27,FC Bayern Munich,44,Hertha BSC,away,4,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588454,2022-02-05T17:30:00+00:00,2022-02-05,21/22,2021,L1,21,0,27,FC Bayern Munich,23826,RB Leipzig,home,3,2,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588470,2022-02-12T14:30:00+00:00,2022-02-12,21/22,2021,L1,22,0,27,FC Bayern Munich,80,VfL Bochum,away,2,4,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3714214,2022-02-16T20:00:00+00:00,2022-02-16,21/22,2021,CL,7,0,27,FC Bayern Munich,409,Red Bull Salzburg,away,1,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588481,2022-02-20T14:30:00+00:00,2022-02-20,21/22,2021,L1,23,0,27,FC Bayern Munich,65,SpVgg Greuther Fürth,home,4,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588490,2022-02-26T17:30:00+00:00,2022-02-26,21/22,2021,L1,24,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,1,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588508,2022-03-05T14:30:00+00:00,2022-03-05,21/22,2021,L1,25,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,1,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3714222,2022-03-08T20:00:00+00:00,2022-03-08,21/22,2021,CL,8,0,27,FC Bayern Munich,409,Red Bull Salzburg,home,7,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588532,2022-03-12T14:30:00+00:00,2022-03-12,21/22,2021,L1,26,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,1,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3588544,2022-03-19T17:30:00+00:00,2022-03-19,21/22,2021,L1,27,0,27,FC Bayern Munich,89,1.FC Union Berlin,home,4,0,regularly_terminated,90,8402,in squad,False,,,0,,0,,,,,,,,0
+3731307,2022-03-26T19:45:00+00:00,2022-03-26,21/22,2021,FS,5,1,3262,Germany,5547,Israel,home,2,0,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3773015,2022-03-29T18:45:00+00:00,2022-03-29,21/22,2021,FS,2,1,3262,Germany,3379,Netherlands,away,1,1,regularly_terminated,90,67,not in squad,False,,,,,,,,,,,,,0
+3588567,2022-04-02T13:30:00+00:00,2022-04-02,21/22,2021,L1,28,0,27,FC Bayern Munich,60,SC Freiburg,away,4,1,regularly_terminated,90,8402,played,True,62,1,1,0,0,0,0,0,0,0,1,0,1
+3773446,2022-04-06T19:00:00+00:00,2022-04-06,21/22,2021,CL,9,0,27,FC Bayern Munich,1050,Villarreal CF,away,0,1,regularly_terminated,90,8402,played,False,28,0,0,0,0,0,0,0,0,0,0,0,1
+3588580,2022-04-09T13:30:00+00:00,2022-04-09,21/22,2021,L1,29,0,27,FC Bayern Munich,167,FC Augsburg,home,1,0,regularly_terminated,90,8402,played,True,57,0,0,0,0,0,0,0,0,0,0,0,1
+3773450,2022-04-12T19:00:00+00:00,2022-04-12,21/22,2021,CL,10,0,27,FC Bayern Munich,1050,Villarreal CF,home,1,1,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3588597,2022-04-17T13:30:00+00:00,2022-04-17,21/22,2021,L1,30,0,27,FC Bayern Munich,10,Arminia Bielefeld,away,3,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+3588607,2022-04-23T16:30:00+00:00,2022-04-23,21/22,2021,L1,31,0,27,FC Bayern Munich,16,Borussia Dortmund,home,3,1,regularly_terminated,90,8402,played,True,90,0,0,1,1,0,0,0,0,0,3,1,1
+3588631,2022-04-30T13:30:00+00:00,2022-04-30,21/22,2021,L1,32,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,1,3,regularly_terminated,90,8402,played,True,45,0,0,0,0,0,0,0,0,0,1,2,1
+3588649,2022-05-08T15:30:00+00:00,2022-05-08,21/22,2021,L1,33,0,27,FC Bayern Munich,79,VfB Stuttgart,home,2,2,regularly_terminated,90,8402,played,True,72,0,0,0,0,0,0,0,0,0,2,2,1
+3588668,2022-05-14T13:30:00+00:00,2022-05-14,21/22,2021,L1,34,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,2,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3716444,2022-06-04T18:45:00+00:00,2022-06-04,22/23,2022,UNLA,1,1,3262,Germany,3376,Italy,away,1,1,regularly_terminated,90,67,played,True,69,0,0,0,0,0,0,0,0,0,0,0,0
+3716452,2022-06-07T18:45:00+00:00,2022-06-07,22/23,2022,UNLA,2,1,3262,Germany,3299,England,home,1,1,regularly_terminated,90,67,played,False,15,0,0,0,0,0,0,0,0,0,0,1,0
+3716459,2022-06-11T18:45:00+00:00,2022-06-11,22/23,2022,UNLA,3,1,3262,Germany,3468,Hungary,away,1,1,regularly_terminated,90,67,played,True,69,0,0,0,0,0,0,0,0,0,1,1,0
+3716467,2022-06-14T18:45:00+00:00,2022-06-14,22/23,2022,UNLA,4,1,3262,Germany,3376,Italy,home,5,2,regularly_terminated,90,67,in squad,False,,,0,,0,,,,,,,,0
+3822486,2022-07-30T18:30:00+00:00,2022-07-30,22/23,2022,DFL,1,0,27,FC Bayern Munich,23826,RB Leipzig,away,5,3,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3839025,2022-08-05T18:30:00+00:00,2022-08-05,22/23,2022,L1,1,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,6,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3839052,2022-08-14T15:30:00+00:00,2022-08-14,22/23,2022,L1,2,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3839085,2022-08-21T15:30:00+00:00,2022-08-21,22/23,2022,L1,3,0,27,FC Bayern Munich,80,VfL Bochum,away,7,0,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3839096,2022-08-27T16:30:00+00:00,2022-08-27,22/23,2022,L1,4,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,1,1,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+3825616,2022-08-31T18:46:00+00:00,2022-08-31,22/23,2022,DFB,1,0,27,FC Bayern Munich,1622,FC Viktoria Köln,away,5,0,regularly_terminated,90,8402,played,False,22,1,1,0,0,0,0,0,0,0,1,0,1
+3839107,2022-09-03T13:30:00+00:00,2022-09-03,22/23,2022,L1,5,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,1,1,regularly_terminated,90,8402,played,False,5,0,0,0,0,0,0,0,0,0,0,0,1
+3911787,2022-09-07T19:00:00+00:00,2022-09-07,22/23,2022,CL,1,0,27,FC Bayern Munich,46,Inter Milan,away,2,0,regularly_terminated,90,8402,played,False,29,0,0,0,0,0,0,0,0,0,1,0,1
+3839114,2022-09-10T13:30:00+00:00,2022-09-10,22/23,2022,L1,6,0,27,FC Bayern Munich,79,VfB Stuttgart,home,2,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3911765,2022-09-13T19:00:00+00:00,2022-09-13,22/23,2022,CL,2,0,27,FC Bayern Munich,131,FC Barcelona,home,2,0,regularly_terminated,90,8402,played,False,45,0,0,0,0,0,0,0,0,0,2,0,1
+3839139,2022-09-17T13:30:00+00:00,2022-09-17,22/23,2022,L1,7,0,27,FC Bayern Munich,167,FC Augsburg,away,0,1,regularly_terminated,90,8402,played,True,69,0,0,0,0,0,0,0,0,0,0,1,1
+3716474,2022-09-23T18:45:00+00:00,2022-09-23,22/23,2022,UNLA,5,1,3262,Germany,3468,Hungary,home,0,1,regularly_terminated,90,67,injured,False,,,,,,,,,,,,,0
+3716482,2022-09-26T18:45:00+00:00,2022-09-26,22/23,2022,UNLA,6,1,3262,Germany,3299,England,away,3,3,regularly_terminated,90,67,not in squad,False,,,,,,,,,,,,,0
+3839150,2022-09-30T18:30:00+00:00,2022-09-30,22/23,2022,L1,8,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,4,0,regularly_terminated,90,8402,played,False,25,0,0,0,0,0,0,0,0,0,1,0,1
+3911759,2022-10-04T16:45:00+00:00,2022-10-04,22/23,2022,CL,3,0,27,FC Bayern Munich,941,FC Viktoria Plzen,home,5,0,regularly_terminated,90,8402,played,True,72,0,0,2,2,0,0,0,0,0,5,0,1
+3839159,2022-10-08T16:30:00+00:00,2022-10-08,22/23,2022,L1,9,0,27,FC Bayern Munich,16,Borussia Dortmund,away,2,2,regularly_terminated,90,8402,played,True,90,1,1,0,0,0,0,0,0,1,2,2,1
+3911790,2022-10-12T19:00:00+00:00,2022-10-12,22/23,2022,CL,4,0,27,FC Bayern Munich,941,FC Viktoria Plzen,away,4,2,regularly_terminated,90,8402,played,True,56,2,2,1,1,0,0,0,0,0,4,0,1
+3839177,2022-10-16T17:30:00+00:00,2022-10-16,22/23,2022,L1,10,0,27,FC Bayern Munich,60,SC Freiburg,home,5,0,regularly_terminated,90,8402,played,True,76,0,0,0,0,0,0,0,0,0,4,0,1
+3918227,2022-10-19T18:45:00+00:00,2022-10-19,22/23,2022,DFB,2,0,27,FC Bayern Munich,167,FC Augsburg,away,5,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,5,2,1
+3839199,2022-10-22T13:30:00+00:00,2022-10-22,22/23,2022,L1,11,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,2,0,regularly_terminated,90,8402,played,True,70,0,0,1,1,0,0,0,0,0,2,0,1
+3911756,2022-10-26T19:00:00+00:00,2022-10-26,22/23,2022,CL,5,0,27,FC Bayern Munich,131,FC Barcelona,away,3,0,regularly_terminated,90,8402,played,True,45,0,0,0,0,0,0,0,0,1,2,0,1
+3839213,2022-10-29T13:30:00+00:00,2022-10-29,22/23,2022,L1,12,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,6,2,regularly_terminated,90,8402,played,True,60,1,1,0,0,0,0,0,0,0,4,1,1
+3911754,2022-11-01T20:00:00+00:00,2022-11-01,22/23,2022,CL,6,0,27,FC Bayern Munich,46,Inter Milan,home,2,0,regularly_terminated,90,8402,in squad,False,,,0,,0,,,,,,,,0
+3839238,2022-11-05T14:30:00+00:00,2022-11-05,22/23,2022,L1,13,0,27,FC Bayern Munich,44,Hertha BSC,away,3,2,regularly_terminated,90,8402,played,True,78,0,0,0,0,0,0,0,0,0,3,2,1
+3839249,2022-11-08T19:30:00+00:00,2022-11-08,22/23,2022,L1,14,0,27,FC Bayern Munich,86,SV Werder Bremen,home,6,1,regularly_terminated,90,8402,played,True,71,1,1,0,0,0,0,0,0,0,4,1,1
+3839265,2022-11-12T17:30:00+00:00,2022-11-12,22/23,2022,L1,15,0,27,FC Bayern Munich,33,FC Schalke 04,away,2,0,regularly_terminated,90,8402,played,True,72,0,0,0,0,0,0,0,0,0,2,0,1
+3931935,2022-11-16T17:00:00+00:00,2022-11-16,22/23,2022,FS,26,1,3262,Germany,14165,Oman,away,1,0,regularly_terminated,90,67,played,True,45,0,0,0,0,0,0,0,0,0,0,0,0
+3788843,2022-11-23T13:00:00+00:00,2022-11-23,2022,2021,FIWC,1,1,3262,Germany,3435,Japan,away,1,2,regularly_terminated,90,67,played,False,23,0,0,0,0,0,0,0,0,0,0,2,0
+3788867,2022-11-27T19:00:00+00:00,2022-11-27,2022,2021,FIWC,2,1,3262,Germany,3375,Spain,away,1,1,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,1,1,1,0
+3788892,2022-12-01T19:00:00+00:00,2022-12-01,2022,2021,FIWC,3,1,3262,Germany,8497,Costa Rica,away,4,2,regularly_terminated,90,67,played,True,45,0,0,0,0,0,0,0,0,0,1,0,0
+3839277,2023-01-20T19:30:00+00:00,2023-01-20,22/23,2022,L1,16,0,27,FC Bayern Munich,23826,RB Leipzig,away,1,1,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,1,1,1,1
+3839294,2023-01-24T19:30:00+00:00,2023-01-24,22/23,2022,L1,17,0,27,FC Bayern Munich,3,1.FC Köln,home,1,1,regularly_terminated,90,8402,played,True,45,0,0,0,0,0,0,0,0,0,0,1,1
+3839312,2023-01-28T17:30:00+00:00,2023-01-28,22/23,2022,L1,18,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,1,1,regularly_terminated,90,8402,injured,False,,,,,,,,,,,,,0
+3949453,2023-02-01T19:45:00+00:00,2023-02-01,22/23,2022,DFB,3,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,4,0,regularly_terminated,90,8402,played,False,19,0,0,0,0,0,0,0,0,0,1,0,1
+3839335,2023-02-05T16:30:00+00:00,2023-02-05,22/23,2022,L1,19,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,4,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,1,4,2,1
+3839348,2023-02-11T14:30:00+00:00,2023-02-11,22/23,2022,L1,20,0,27,FC Bayern Munich,80,VfL Bochum,home,3,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+3956699,2023-02-14T20:00:00+00:00,2023-02-14,22/23,2022,CL,7,0,27,FC Bayern Munich,583,Paris Saint-Germain,away,1,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3839369,2023-02-18T14:30:00+00:00,2023-02-18,22/23,2022,L1,21,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,2,3,regularly_terminated,90,8402,played,True,62,0,0,0,0,0,0,0,0,1,1,2,1
+3839384,2023-02-26T16:30:00+00:00,2023-02-26,22/23,2022,L1,22,0,27,FC Bayern Munich,89,1.FC Union Berlin,home,3,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+3839401,2023-03-04T17:30:00+00:00,2023-03-04,22/23,2022,L1,23,0,27,FC Bayern Munich,79,VfB Stuttgart,away,2,1,regularly_terminated,90,8402,played,True,82,0,0,0,0,0,0,0,0,0,2,0,1
+3956691,2023-03-08T20:00:00+00:00,2023-03-08,22/23,2022,CL,8,0,27,FC Bayern Munich,583,Paris Saint-Germain,home,2,0,regularly_terminated,90,8402,played,True,90,0,0,1,1,0,0,0,0,0,2,0,1
+3839411,2023-03-11T14:30:00+00:00,2023-03-11,22/23,2022,L1,24,0,27,FC Bayern Munich,167,FC Augsburg,home,5,3,regularly_terminated,90,8402,in squad,False,,,0,,0,,,,,,,,0
+3839430,2023-03-19T16:30:00+00:00,2023-03-19,22/23,2022,L1,25,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,1,2,regularly_terminated,90,8402,played,True,76,0,0,1,1,0,0,0,0,0,1,2,1
+4014548,2023-03-25T19:45:00+00:00,2023-03-25,21/22,2021,FS,4,1,3262,Germany,3584,Peru,home,2,0,regularly_terminated,90,67,played,False,45,0,0,0,0,0,0,0,0,0,0,0,0
+4014549,2023-03-28T18:45:00+00:00,2023-03-28,21/22,2021,FS,5,1,3262,Germany,3382,Belgium,home,2,3,regularly_terminated,90,67,played,True,32,0,0,0,0,0,0,0,0,0,0,2,0
+3839447,2023-04-01T16:30:00+00:00,2023-04-01,22/23,2022,L1,26,0,27,FC Bayern Munich,16,Borussia Dortmund,home,4,2,regularly_terminated,90,7471,played,True,86,0,0,0,0,0,0,0,0,0,4,1,1
+4027696,2023-04-04T18:45:00+00:00,2023-04-04,22/23,2022,DFB,4,0,27,FC Bayern Munich,60,SC Freiburg,home,1,2,regularly_terminated,90,7471,played,True,79,0,0,0,0,0,0,0,0,0,1,1,1
+3839467,2023-04-08T13:30:00+00:00,2023-04-08,22/23,2022,L1,27,0,27,FC Bayern Munich,60,SC Freiburg,away,1,0,regularly_terminated,90,7471,played,False,22,0,0,0,0,0,0,0,0,0,0,0,1
+4041602,2023-04-11T19:00:00+00:00,2023-04-11,22/23,2022,CL,9,0,27,FC Bayern Munich,281,Manchester City,away,0,3,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,0,3,1
+3839483,2023-04-15T13:30:00+00:00,2023-04-15,22/23,2022,L1,28,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,1,1,regularly_terminated,90,7471,played,True,60,0,0,0,0,0,0,0,0,0,1,0,1
+4041605,2023-04-19T19:00:00+00:00,2023-04-19,22/23,2022,CL,10,0,27,FC Bayern Munich,281,Manchester City,home,1,1,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3839504,2023-04-22T13:30:00+00:00,2023-04-22,22/23,2022,L1,29,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,1,3,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3839510,2023-04-30T13:30:00+00:00,2023-04-30,22/23,2022,L1,30,0,27,FC Bayern Munich,44,Hertha BSC,home,2,0,regularly_terminated,90,7471,played,True,45,0,0,0,0,0,0,0,0,1,0,0,1
+3839536,2023-05-06T16:30:00+00:00,2023-05-06,22/23,2022,L1,31,0,27,FC Bayern Munich,86,SV Werder Bremen,away,2,1,regularly_terminated,90,7471,absent,False,,,,,,,,,,,,,0
+3839546,2023-05-13T13:30:00+00:00,2023-05-13,22/23,2022,L1,32,0,27,FC Bayern Munich,33,FC Schalke 04,home,6,0,regularly_terminated,90,7471,played,False,20,0,0,0,0,0,0,0,0,0,2,0,1
+3839564,2023-05-20T16:30:00+00:00,2023-05-20,22/23,2022,L1,33,0,27,FC Bayern Munich,23826,RB Leipzig,home,1,3,regularly_terminated,90,7471,played,True,69,0,0,0,0,0,0,0,0,0,1,1,1
+3839585,2023-05-27T13:30:00+00:00,2023-05-27,22/23,2022,L1,34,0,27,FC Bayern Munich,3,1.FC Köln,away,2,1,regularly_terminated,90,7471,played,False,14,0,0,0,0,0,0,0,0,0,0,1,1
+4064886,2023-06-12T16:00:00+00:00,2023-06-12,21/22,2021,FS,4,1,3262,Germany,3699,Ukraine,home,3,3,regularly_terminated,90,67,played,True,62,0,0,0,0,0,0,0,0,0,1,3,0
+4064887,2023-06-16T18:45:00+00:00,2023-06-16,21/22,2021,FS,5,1,3262,Germany,3442,Poland,away,0,1,regularly_terminated,90,67,played,False,10,0,0,0,0,0,0,0,0,0,0,0,0
+4064888,2023-06-20T18:45:00+00:00,2023-06-20,21/22,2021,FS,6,1,3262,Germany,3816,Colombia,home,0,2,regularly_terminated,90,67,played,True,90,0,0,0,0,0,0,0,0,0,0,2,0
+4085971,2023-08-12T18:45:00+00:00,2023-08-12,23/24,2023,DFL,1,0,27,FC Bayern Munich,23826,RB Leipzig,home,0,3,regularly_terminated,90,7471,played,False,12,0,0,0,0,0,0,0,0,0,0,0,1
+4095967,2023-08-18T18:30:00+00:00,2023-08-18,23/24,2023,L1,1,0,27,FC Bayern Munich,86,SV Werder Bremen,away,4,0,regularly_terminated,90,7471,played,True,79,0,0,0,0,0,0,0,0,0,2,0,1
+4095976,2023-08-27T15:30:00+00:00,2023-08-27,23/24,2023,L1,2,0,27,FC Bayern Munich,167,FC Augsburg,home,3,1,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+4095989,2023-09-02T16:30:00+00:00,2023-09-02,23/24,2023,L1,3,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,2,1,regularly_terminated,90,7471,played,True,81,0,0,0,0,0,0,0,0,0,1,1,1
+4082538,2023-09-09T18:45:00+00:00,2023-09-09,23/24,2023,FS,21,1,3262,Germany,3435,Japan,home,1,4,regularly_terminated,90,67,not in squad,False,,,,,,,,,,,,,0
+4082539,2023-09-12T19:00:00+00:00,2023-09-12,23/24,2023,FS,6,1,3262,Germany,3377,France,home,2,1,regularly_terminated,90,680,not in squad,False,,,,,,,,,,,,,0
+4095994,2023-09-15T18:30:00+00:00,2023-09-15,23/24,2023,L1,4,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,2,2,regularly_terminated,90,7471,played,True,90,1,1,0,0,0,0,0,0,0,2,2,1
+4171216,2023-09-20T19:00:00+00:00,2023-09-20,23/24,2023,CL,1,0,27,FC Bayern Munich,985,Manchester United,home,4,3,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,1,4,3,1
+4096003,2023-09-23T13:30:00+00:00,2023-09-23,23/24,2023,L1,5,0,27,FC Bayern Munich,80,VfL Bochum,home,7,0,regularly_terminated,90,7471,played,False,13,0,0,0,0,0,0,0,0,0,2,0,1
+4088596,2023-09-26T18:45:00+00:00,2023-09-26,23/24,2023,DFB,1,0,27,FC Bayern Munich,91,Preußen Münster,away,4,0,regularly_terminated,90,7471,played,True,90,0,0,1,1,0,0,0,0,0,4,0,1
+4096012,2023-09-30T16:30:00+00:00,2023-09-30,23/24,2023,L1,6,0,27,FC Bayern Munich,23826,RB Leipzig,away,2,2,regularly_terminated,90,7471,played,True,45,0,0,0,0,0,0,0,0,0,0,2,1
+4171222,2023-10-03T19:00:00+00:00,2023-10-03,23/24,2023,CL,2,0,27,FC Bayern Munich,190,FC Copenhagen,away,2,1,regularly_terminated,90,7471,played,False,13,0,0,0,0,0,0,0,0,0,1,0,1
+4096021,2023-10-08T15:30:00+00:00,2023-10-08,23/24,2023,L1,7,0,27,FC Bayern Munich,60,SC Freiburg,home,3,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+4082540,2023-10-14T19:00:00+00:00,2023-10-14,23/24,2023,FS,41,1,3262,Germany,3505,United States,away,3,1,regularly_terminated,90,8402,played,False,19,0,0,0,0,0,0,0,0,0,0,0,0
+4131223,2023-10-18T00:15:00+00:00,2023-10-18,23/24,2023,FS,41,1,3262,Germany,6303,Mexico,away,2,2,regularly_terminated,90,8402,played,False,45,0,0,0,0,0,0,0,0,0,1,1,0
+4096034,2023-10-21T16:30:00+00:00,2023-10-21,23/24,2023,L1,8,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,3,1,regularly_terminated,90,7471,played,True,75,1,1,1,1,0,0,0,0,0,3,1,1
+4171225,2023-10-24T16:45:00+00:00,2023-10-24,23/24,2023,CL,3,0,27,FC Bayern Munich,141,Galatasaray,away,3,1,regularly_terminated,90,7471,injured,False,,,,,,,,,,,,,0
+4096039,2023-10-28T13:30:00+00:00,2023-10-28,23/24,2023,L1,9,0,27,FC Bayern Munich,105,SV Darmstadt 98,home,8,0,regularly_terminated,90,7471,injured,False,,,,,,,,,,,,,0
+4194144,2023-11-01T19:45:00+00:00,2023-11-01,23/24,2023,DFB,2,0,27,FC Bayern Munich,1,1.FC Saarbrücken,away,1,2,regularly_terminated,90,7471,injured,False,,,,,,,,,,,,,0
+4096048,2023-11-04T17:30:00+00:00,2023-11-04,23/24,2023,L1,10,0,27,FC Bayern Munich,16,Borussia Dortmund,away,4,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,4,0,1
+4171218,2023-11-08T20:00:00+00:00,2023-11-08,23/24,2023,CL,4,0,27,FC Bayern Munich,141,Galatasaray,home,2,1,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4096057,2023-11-11T14:30:00+00:00,2023-11-11,23/24,2023,L1,11,0,27,FC Bayern Munich,2036,1.FC Heidenheim 1846,home,4,2,regularly_terminated,90,7471,injured,False,,,,,,,,,,,,,0
+4196473,2023-11-18T19:45:00+00:00,2023-11-18,23/24,2023,FS,14,1,3262,Germany,3381,Turkiye,home,2,3,regularly_terminated,90,8402,played,False,18,0,0,0,0,0,0,0,0,0,0,0,0
+4156977,2023-11-21T19:45:00+00:00,2023-11-21,23/24,2023,FS,13,1,3262,Germany,3383,Austria,away,0,2,regularly_terminated,90,8402,played,True,61,0,0,0,0,0,0,0,0,0,0,1,0
+4096071,2023-11-24T19:30:00+00:00,2023-11-24,23/24,2023,L1,12,0,27,FC Bayern Munich,3,1.FC Köln,away,1,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+4173957,2023-11-29T20:00:00+00:00,2023-11-29,23/24,2023,CL,5,0,27,FC Bayern Munich,190,FC Copenhagen,home,0,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+4096086,2023-12-09T14:30:00+00:00,2023-12-09,23/24,2023,L1,14,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,1,5,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,1,5,1
+4171219,2023-12-12T20:00:00+00:00,2023-12-12,23/24,2023,CL,6,0,27,FC Bayern Munich,985,Manchester United,away,1,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,1,1,0,1
+4096093,2023-12-17T18:30:00+00:00,2023-12-17,23/24,2023,L1,15,0,27,FC Bayern Munich,79,VfB Stuttgart,home,3,0,regularly_terminated,90,7471,injured,False,,,,,,,,,,,,,0
+4096106,2023-12-20T19:30:00+00:00,2023-12-20,23/24,2023,L1,16,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,2,1,regularly_terminated,90,7471,injured,False,,,,,,,,,,,,,0
+4096111,2024-01-12T19:30:00+00:00,2024-01-12,23/24,2023,L1,17,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,3,0,regularly_terminated,90,7471,played,False,12,0,0,1,1,0,0,0,0,0,1,0,1
+4096120,2024-01-21T14:30:00+00:00,2024-01-21,23/24,2023,L1,18,0,27,FC Bayern Munich,86,SV Werder Bremen,home,0,1,regularly_terminated,90,7471,played,False,25,0,0,0,0,0,0,0,0,0,0,0,1
+4096075,2024-01-24T19:30:00+00:00,2024-01-24,23/24,2023,L1,13,0,27,FC Bayern Munich,89,1.FC Union Berlin,home,1,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+4096129,2024-01-27T14:30:00+00:00,2024-01-27,23/24,2023,L1,19,0,27,FC Bayern Munich,167,FC Augsburg,away,3,2,regularly_terminated,90,7471,played,True,90,0,0,2,1,0,0,0,0,1,3,2,1
+4096142,2024-02-03T14:30:00+00:00,2024-02-03,23/24,2023,L1,20,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,3,1,regularly_terminated,90,7471,played,True,90,0,0,1,0,0,0,0,0,0,3,1,1
+4096147,2024-02-10T17:30:00+00:00,2024-02-10,23/24,2023,L1,21,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,0,3,regularly_terminated,90,7471,played,True,71,0,0,0,0,0,0,0,0,1,0,2,1
+4243693,2024-02-14T20:00:00+00:00,2024-02-14,23/24,2023,CL,7,0,27,FC Bayern Munich,398,SS Lazio,away,0,1,regularly_terminated,90,7471,played,True,73,0,0,0,0,0,0,0,0,0,0,1,1
+4096156,2024-02-18T16:30:00+00:00,2024-02-18,23/24,2023,L1,22,0,27,FC Bayern Munich,80,VfL Bochum,away,2,3,regularly_terminated,90,7471,played,True,90,0,0,1,1,0,0,0,0,1,2,3,1
+4096165,2024-02-24T17:30:00+00:00,2024-02-24,23/24,2023,L1,23,0,27,FC Bayern Munich,23826,RB Leipzig,home,2,1,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4096174,2024-03-01T19:30:00+00:00,2024-03-01,23/24,2023,L1,24,0,27,FC Bayern Munich,60,SC Freiburg,away,2,2,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+4243701,2024-03-05T20:00:00+00:00,2024-03-05,23/24,2023,CL,8,0,27,FC Bayern Munich,398,SS Lazio,home,3,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+4096187,2024-03-09T14:30:00+00:00,2024-03-09,23/24,2023,L1,25,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,8,1,regularly_terminated,90,7471,played,True,90,2,2,2,2,0,0,0,0,0,8,1,1
+4096192,2024-03-16T14:30:00+00:00,2024-03-16,23/24,2023,L1,26,0,27,FC Bayern Munich,105,SV Darmstadt 98,away,5,2,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,5,2,1
+4284932,2024-03-23T20:00:00+00:00,2024-03-23,23/24,2023,FS,15,1,3262,Germany,3377,France,away,2,0,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4285049,2024-03-26T19:45:00+00:00,2024-03-26,23/24,2023,FS,15,1,3262,Germany,3379,Netherlands,home,2,1,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4096201,2024-03-30T17:30:00+00:00,2024-03-30,23/24,2023,L1,27,0,27,FC Bayern Munich,16,Borussia Dortmund,home,0,2,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+4096210,2024-04-06T13:30:00+00:00,2024-04-06,23/24,2023,L1,28,0,27,FC Bayern Munich,2036,1.FC Heidenheim 1846,away,2,3,regularly_terminated,90,7471,played,True,83,0,0,0,0,0,0,0,0,0,2,3,1
+4312021,2024-04-09T19:00:00+00:00,2024-04-09,23/24,2023,CL,9,0,27,FC Bayern Munich,11,Arsenal FC,away,2,2,regularly_terminated,90,7471,played,True,90,0,0,1,1,0,0,0,0,0,2,2,1
+4096224,2024-04-13T13:30:00+00:00,2024-04-13,23/24,2023,L1,29,0,27,FC Bayern Munich,3,1.FC Köln,home,2,0,regularly_terminated,90,7471,played,False,11,0,0,0,0,0,0,0,0,0,1,0,1
+4312025,2024-04-17T19:00:00+00:00,2024-04-17,23/24,2023,CL,10,0,27,FC Bayern Munich,11,Arsenal FC,home,1,0,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+4096228,2024-04-20T16:30:00+00:00,2024-04-20,23/24,2023,L1,30,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,5,1,regularly_terminated,90,7471,played,True,71,1,1,1,1,0,0,0,0,0,5,0,1
+4096239,2024-04-27T13:30:00+00:00,2024-04-27,23/24,2023,L1,31,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,2,1,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4331178,2024-04-30T19:00:00+00:00,2024-04-30,23/24,2023,CL,11,0,27,FC Bayern Munich,418,Real Madrid,home,2,2,regularly_terminated,90,7471,played,True,45,0,0,0,0,0,0,0,0,0,0,1,1
+4096246,2024-05-04T13:30:00+00:00,2024-05-04,23/24,2023,L1,32,0,27,FC Bayern Munich,79,VfB Stuttgart,away,1,3,regularly_terminated,90,7471,played,False,73,0,0,0,0,0,0,0,0,0,1,3,1
+4331177,2024-05-08T19:00:00+00:00,2024-05-08,23/24,2023,CL,12,0,27,FC Bayern Munich,418,Real Madrid,away,1,2,regularly_terminated,90,7471,in squad,False,,,0,,0,,,,,,,,0
+4096259,2024-05-12T15:30:00+00:00,2024-05-12,23/24,2023,L1,33,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,2,0,regularly_terminated,90,7471,played,True,74,1,1,0,0,0,0,0,0,0,2,0,1
+4096264,2024-05-18T13:30:00+00:00,2024-05-18,23/24,2023,L1,34,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,2,4,regularly_terminated,90,7471,played,True,90,0,0,0,0,0,0,0,0,0,2,4,1
+4314085,2024-06-03T18:45:00+00:00,2024-06-03,23/24,2023,FS,9,1,3262,Germany,3699,Ukraine,home,0,0,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4314698,2024-06-07T18:45:00+00:00,2024-06-07,23/24,2023,FS,10,1,3262,Germany,3378,Greece,home,2,1,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4235807,2024-06-14T19:00:00+00:00,2024-06-14,2024,2023,EURO,1,1,3262,Germany,3380,Scotland,home,5,1,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4235819,2024-06-19T16:00:00+00:00,2024-06-19,2024,2023,EURO,2,1,3262,Germany,3468,Hungary,home,2,0,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4235832,2024-06-23T19:00:00+00:00,2024-06-23,2024,2023,EURO,3,1,3262,Germany,3384,Switzerland,home,1,1,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4359329,2024-06-29T19:00:00+00:00,2024-06-29,2024,2023,EURO,4,1,3262,Germany,3436,Denmark,home,2,0,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4359336,2024-07-05T16:00:00+00:00,2024-07-05,2024,2023,EURO,5,1,3262,Germany,3375,Spain,home,1,2,extra_time,120,8402,not in squad,False,,,,,,,,,,,,,0
+4353910,2024-08-16T18:45:00+00:00,2024-08-16,24/25,2024,DFB,1,0,27,FC Bayern Munich,69,SSV Ulm 1846,away,4,0,regularly_terminated,90,69681,not in squad,False,,,,,,,,,,,,,0
+4373299,2024-08-25T13:30:00+00:00,2024-08-25,24/25,2024,L1,1,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,3,2,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4373313,2024-09-01T15:30:00+00:00,2024-09-01,24/25,2024,L1,2,0,27,FC Bayern Munich,60,SC Freiburg,home,2,0,regularly_terminated,90,69681,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4284253,2024-09-07T18:45:00+00:00,2024-09-07,24/25,2024,UNLA,1,1,3262,Germany,3468,Hungary,home,5,0,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4352586,2024-09-10T18:45:00+00:00,2024-09-10,24/25,2024,UNLA,2,1,3262,Germany,3379,Netherlands,away,2,2,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4373328,2024-09-14T16:30:00+00:00,2024-09-14,24/25,2024,L1,3,0,27,FC Bayern Munich,269,Holstein Kiel,away,6,1,regularly_terminated,90,69681,not in squad,False,,,,,,,,,,,,,0
+4445042,2024-09-17T19:00:00+00:00,2024-09-17,24/25,2024,CL,1,0,27,FC Bayern Munich,419,GNK Dinamo Zagreb,home,9,2,regularly_terminated,90,69681,played,False,9,1,1,0,0,0,0,0,0,0,2,0,1
+4373342,2024-09-21T13:30:00+00:00,2024-09-21,24/25,2024,L1,4,0,27,FC Bayern Munich,86,SV Werder Bremen,away,5,0,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4373365,2024-09-28T16:30:00+00:00,2024-09-28,24/25,2024,L1,5,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,1,1,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4445160,2024-10-02T19:00:00+00:00,2024-10-02,24/25,2024,CL,2,0,27,FC Bayern Munich,405,Aston Villa,away,0,1,regularly_terminated,90,69681,played,False,4,0,0,0,0,0,0,0,0,0,0,0,1
+4373385,2024-10-06T15:30:00+00:00,2024-10-06,24/25,2024,L1,6,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,3,3,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4284257,2024-10-11T18:45:00+00:00,2024-10-11,24/25,2024,UNLA,3,1,3262,Germany,3446,Bosnia-Herzegovina,away,2,1,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4284252,2024-10-14T18:45:00+00:00,2024-10-14,24/25,2024,UNLA,4,1,3262,Germany,3379,Netherlands,home,1,0,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4373402,2024-10-19T16:30:00+00:00,2024-10-19,24/25,2024,L1,7,0,27,FC Bayern Munich,79,VfB Stuttgart,home,4,0,regularly_terminated,90,69681,played,False,8,0,0,0,0,0,0,0,0,0,1,0,1
+4445064,2024-10-23T19:00:00+00:00,2024-10-23,24/25,2024,CL,3,0,27,FC Bayern Munich,131,FC Barcelona,away,1,4,regularly_terminated,90,69681,played,False,30,0,0,0,0,0,0,0,0,1,0,0,1
+4373426,2024-10-27T14:30:00+00:00,2024-10-27,24/25,2024,L1,8,0,27,FC Bayern Munich,80,VfL Bochum,away,5,0,regularly_terminated,90,69681,played,False,29,0,0,0,0,0,0,0,0,0,2,0,1
+4446792,2024-10-30T19:45:00+00:00,2024-10-30,24/25,2024,DFB,2,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,4,0,regularly_terminated,90,69681,played,False,32,0,0,0,0,0,0,0,0,0,0,0,1
+4373438,2024-11-02T14:30:00+00:00,2024-11-02,24/25,2024,L1,9,0,27,FC Bayern Munich,89,1.FC Union Berlin,home,3,0,regularly_terminated,90,69681,played,False,21,0,0,0,0,0,0,0,0,0,0,0,1
+4445051,2024-11-06T20:15:00+00:00,2024-11-06,24/25,2024,CL,4,0,27,FC Bayern Munich,294,SL Benfica,home,1,0,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4373463,2024-11-09T14:30:00+00:00,2024-11-09,24/25,2024,L1,10,0,27,FC Bayern Munich,35,FC St. Pauli,away,1,0,regularly_terminated,90,69681,played,True,82,0,0,0,0,0,0,0,0,0,1,0,1
+4284254,2024-11-16T19:45:00+00:00,2024-11-16,24/25,2024,UNLA,5,1,3262,Germany,3446,Bosnia-Herzegovina,home,7,0,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4284250,2024-11-19T19:45:00+00:00,2024-11-19,24/25,2024,UNLA,6,1,3262,Germany,3468,Hungary,away,1,1,regularly_terminated,90,8402,not in squad,False,,,,,,,,,,,,,0
+4373475,2024-11-22T19:30:00+00:00,2024-11-22,24/25,2024,L1,11,0,27,FC Bayern Munich,167,FC Augsburg,home,3,0,regularly_terminated,90,69681,played,True,90,0,0,1,1,0,0,0,0,0,3,0,1
+4445046,2024-11-26T20:00:00+00:00,2024-11-26,24/25,2024,CL,5,0,27,FC Bayern Munich,583,Paris Saint-Germain,home,1,0,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+4373492,2024-11-30T17:30:00+00:00,2024-11-30,24/25,2024,L1,12,0,27,FC Bayern Munich,16,Borussia Dortmund,away,1,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+4485932,2024-12-03T19:45:00+00:00,2024-12-03,24/25,2024,DFB,3,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,0,1,regularly_terminated,90,69681,played,True,73,0,0,0,0,0,0,0,0,1,0,1,1
+4373511,2024-12-07T14:30:00+00:00,2024-12-07,24/25,2024,L1,13,0,27,FC Bayern Munich,2036,1.FC Heidenheim 1846,home,4,2,regularly_terminated,90,69681,played,False,19,1,1,0,0,0,0,0,0,0,2,1,1
+4445096,2024-12-10T20:00:00+00:00,2024-12-10,24/25,2024,CL,6,0,27,FC Bayern Munich,660,Shakhtar Donetsk,away,5,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,1,5,1,1
+4373532,2024-12-14T14:30:00+00:00,2024-12-14,24/25,2024,L1,14,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,1,2,regularly_terminated,90,69681,played,False,32,0,0,0,0,0,0,0,0,0,1,1,1
+4373547,2024-12-20T19:30:00+00:00,2024-12-20,24/25,2024,L1,15,0,27,FC Bayern Munich,23826,RB Leipzig,home,5,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,5,1,1
+4373570,2025-01-11T17:30:00+00:00,2025-01-11,24/25,2024,L1,16,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,1,0,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+4373583,2025-01-15T19:30:00+00:00,2025-01-15,24/25,2024,L1,17,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,5,0,regularly_terminated,90,69681,played,False,29,0,0,0,0,0,0,0,0,0,1,0,1
+4373592,2025-01-18T14:30:00+00:00,2025-01-18,24/25,2024,L1,18,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,3,2,regularly_terminated,90,69681,played,True,90,2,2,0,0,0,0,0,0,0,3,2,1
+4445104,2025-01-22T20:00:00+00:00,2025-01-22,24/25,2024,CL,7,0,27,FC Bayern Munich,234,Feyenoord Rotterdam,away,0,3,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,1,0,3,1
+4373611,2025-01-25T14:30:00+00:00,2025-01-25,24/25,2024,L1,19,0,27,FC Bayern Munich,60,SC Freiburg,away,2,1,regularly_terminated,90,69681,played,True,40,0,0,0,0,0,0,0,0,0,1,0,1
+4445043,2025-01-29T20:00:00+00:00,2025-01-29,24/25,2024,CL,8,0,27,FC Bayern Munich,540,Slovan Bratislava,home,3,1,regularly_terminated,90,69681,injured,False,,,,,,,,,,,,,0
+4373628,2025-02-01T14:30:00+00:00,2025-02-01,24/25,2024,L1,20,0,27,FC Bayern Munich,269,Holstein Kiel,home,4,3,regularly_terminated,90,69681,injured,False,,,,,,,,,,,,,0
+4373644,2025-02-07T19:30:00+00:00,2025-02-07,24/25,2024,L1,21,0,27,FC Bayern Munich,86,SV Werder Bremen,home,3,0,regularly_terminated,90,69681,played,False,9,0,0,0,0,0,0,0,0,1,2,0,1
+4547621,2025-02-12T20:00:00+00:00,2025-02-12,24/25,2024,CL,9,0,27,FC Bayern Munich,371,Celtic FC,away,2,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4373662,2025-02-15T17:30:00+00:00,2025-02-15,24/25,2024,L1,22,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,0,0,regularly_terminated,90,69681,played,False,22,0,0,0,0,0,0,0,0,0,0,0,1
+4547627,2025-02-18T20:00:00+00:00,2025-02-18,24/25,2024,CL,10,0,27,FC Bayern Munich,371,Celtic FC,home,1,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+4373689,2025-02-23T16:30:00+00:00,2025-02-23,24/25,2024,L1,23,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,4,0,regularly_terminated,90,69681,played,False,47,0,0,0,0,0,0,0,0,0,4,0,1
+4373707,2025-02-28T19:30:00+00:00,2025-02-28,24/25,2024,L1,24,0,27,FC Bayern Munich,79,VfB Stuttgart,away,3,1,regularly_terminated,90,69681,played,True,90,1,1,0,0,0,0,0,0,1,3,1,1
+4547634,2025-03-05T20:00:00+00:00,2025-03-05,24/25,2024,CL,11,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,3,0,regularly_terminated,90,69681,played,True,89,0,0,0,0,0,0,0,0,1,3,0,1
+4373726,2025-03-08T14:30:00+00:00,2025-03-08,24/25,2024,L1,25,0,27,FC Bayern Munich,80,VfL Bochum,home,2,3,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+4547641,2025-03-11T20:00:00+00:00,2025-03-11,24/25,2024,CL,12,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,2,0,regularly_terminated,90,69681,played,True,84,0,0,0,0,0,0,0,0,0,2,0,1
+4373749,2025-03-15T14:30:00+00:00,2025-03-15,24/25,2024,L1,26,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,1,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+4498078,2025-03-20T19:45:00+00:00,2025-03-20,2025,2024,UNFI,1,1,3262,Germany,3376,Italy,away,2,1,regularly_terminated,90,8402,played,True,90,1,1,0,0,0,0,0,0,0,2,1,0
+4498082,2025-03-23T19:45:00+00:00,2025-03-23,2025,2024,UNFI,2,1,3262,Germany,3376,Italy,home,3,3,regularly_terminated,90,8402,played,True,63,0,0,0,0,0,0,0,0,0,3,1,0
+4373762,2025-03-29T14:30:00+00:00,2025-03-29,24/25,2024,L1,27,0,27,FC Bayern Munich,35,FC St. Pauli,home,3,2,regularly_terminated,90,69681,played,True,45,0,0,0,0,0,0,0,0,0,1,1,1
+4373783,2025-04-04T18:30:00+00:00,2025-04-04,24/25,2024,L1,28,0,27,FC Bayern Munich,167,FC Augsburg,away,3,1,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4547646,2025-04-08T19:00:00+00:00,2025-04-08,24/25,2024,CL,13,0,27,FC Bayern Munich,46,Inter Milan,home,1,2,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+4373799,2025-04-12T16:30:00+00:00,2025-04-12,24/25,2024,L1,29,0,27,FC Bayern Munich,16,Borussia Dortmund,home,2,2,regularly_terminated,90,69681,played,True,63,0,0,0,0,0,0,0,0,0,0,1,1
+4547650,2025-04-16T19:00:00+00:00,2025-04-16,24/25,2024,CL,14,0,27,FC Bayern Munich,46,Inter Milan,away,2,2,regularly_terminated,90,69681,played,True,83,0,0,1,1,0,0,0,0,0,2,2,1
+4373817,2025-04-19T13:30:00+00:00,2025-04-19,24/25,2024,L1,30,0,27,FC Bayern Munich,2036,1.FC Heidenheim 1846,away,4,0,regularly_terminated,90,69681,injured,False,,,,,,,,,,,,,0
+4373835,2025-04-26T13:30:00+00:00,2025-04-26,24/25,2024,L1,31,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,3,0,regularly_terminated,90,69681,played,False,6,0,0,0,0,0,0,0,0,0,1,0,1
+4373851,2025-05-03T13:30:00+00:00,2025-05-03,24/25,2024,L1,32,0,27,FC Bayern Munich,23826,RB Leipzig,away,3,3,regularly_terminated,90,69681,played,False,29,0,0,0,0,0,0,0,0,0,3,1,1
+4373871,2025-05-10T16:30:00+00:00,2025-05-10,24/25,2024,L1,33,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,2,0,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+4373889,2025-05-17T13:30:00+00:00,2025-05-17,24/25,2024,L1,34,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,4,0,regularly_terminated,90,69681,played,False,23,0,0,0,0,0,0,0,0,0,2,0,1
+4498087,2025-06-04T19:00:00+00:00,2025-06-04,2025,2024,UNFI,3,1,3262,Germany,3300,Portugal,home,1,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,1,2,0
+4498089,2025-06-08T13:00:00+00:00,2025-06-08,2025,2024,UNFI,4,1,3262,Germany,3377,France,home,0,2,regularly_terminated,90,8402,played,True,65,0,0,0,0,0,0,0,0,0,0,1,0
+4504582,2025-06-15T16:00:00+00:00,2025-06-15,2025,2024,KLUB,1,0,27,FC Bayern Munich,11391,Auckland City FC,home,10,0,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4506539,2025-06-21T01:00:00+00:00,2025-06-21,2025,2024,KLUB,2,0,27,FC Bayern Munich,189,CA Boca Juniors,home,2,1,regularly_terminated,90,69681,played,True,57,0,0,0,0,0,0,0,0,1,1,0,1
+4506850,2025-06-24T19:00:00+00:00,2025-06-24,2025,2024,KLUB,3,0,27,FC Bayern Munich,294,SL Benfica,away,0,1,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4506863,2025-06-29T20:00:00+00:00,2025-06-29,2025,2024,KLUB,4,0,27,FC Bayern Munich,614,CR Flamengo,away,4,2,regularly_terminated,90,69681,played,True,58,1,1,0,0,0,0,0,0,0,3,2,1
+4506870,2025-07-05T16:00:00+00:00,2025-07-05,2025,2024,KLUB,5,0,27,FC Bayern Munich,583,Paris Saint-Germain,away,0,2,regularly_terminated,90,69681,played,False,10,0,0,0,0,0,0,0,0,0,0,1,1
+4622725,2025-08-16T18:30:00+00:00,2025-08-16,25/26,2025,DFL,1,0,27,FC Bayern Munich,79,VfB Stuttgart,away,2,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4632805,2025-08-22T18:30:00+00:00,2025-08-22,25/26,2025,L1,1,0,27,FC Bayern Munich,23826,RB Leipzig,home,6,0,regularly_terminated,90,69681,played,True,68,0,0,0,0,0,0,0,0,0,4,0,1
+4623575,2025-08-27T18:45:00+00:00,2025-08-27,25/26,2025,DFB,1,0,27,FC Bayern Munich,108,SV Wehen Wiesbaden,away,3,2,regularly_terminated,90,69681,played,False,23,0,0,0,0,0,0,0,0,0,1,1,1
+4634142,2025-08-30T16:30:00+00:00,2025-08-30,25/26,2025,L1,2,0,27,FC Bayern Munich,167,FC Augsburg,away,3,2,regularly_terminated,90,69681,played,True,71,0,0,0,0,0,0,0,0,0,3,1,1
+4510649,2025-09-04T18:45:00+00:00,2025-09-04,2025,2024,WMQ6,5,1,3262,Germany,3503,Slovakia,away,0,2,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,0,2,0
+4510708,2025-09-07T18:45:00+00:00,2025-09-07,2025,2024,WMQ6,6,1,3262,Germany,5674,Northern Ireland,home,3,1,regularly_terminated,90,8402,played,False,24,0,0,0,0,0,0,0,0,0,2,0,0
+4634146,2025-09-13T16:30:00+00:00,2025-09-13,25/26,2025,L1,3,0,27,FC Bayern Munich,41,Hamburger SV,home,5,0,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4717478,2025-09-17T19:00:00+00:00,2025-09-17,25/26,2025,CL,1,0,27,FC Bayern Munich,631,Chelsea FC,home,3,1,regularly_terminated,90,69681,played,False,26,0,0,0,0,0,0,0,0,0,0,0,1
+4634162,2025-09-20T13:30:00+00:00,2025-09-20,25/26,2025,L1,4,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,away,4,1,regularly_terminated,90,69681,played,True,62,0,0,0,0,0,0,0,0,1,2,0,1
+4634164,2025-09-26T18:30:00+00:00,2025-09-26,25/26,2025,L1,5,0,27,FC Bayern Munich,86,SV Werder Bremen,home,4,0,regularly_terminated,90,69681,played,True,61,0,0,0,0,0,0,0,0,0,2,0,1
+4715137,2025-09-30T19:00:00+00:00,2025-09-30,25/26,2025,CL,2,0,27,FC Bayern Munich,45457,Pafos FC,away,5,1,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4634174,2025-10-04T16:30:00+00:00,2025-10-04,25/26,2025,L1,6,0,27,FC Bayern Munich,24,Eintracht Frankfurt,away,3,0,regularly_terminated,90,69681,played,True,45,0,0,0,0,0,0,0,0,1,2,0,1
+4510709,2025-10-10T18:45:00+00:00,2025-10-10,2025,2024,WMQ6,7,1,3262,Germany,3580,Luxembourg,home,4,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,4,0,0
+4510703,2025-10-13T18:45:00+00:00,2025-10-13,2025,2024,WMQ6,8,1,3262,Germany,5674,Northern Ireland,away,1,0,regularly_terminated,90,8402,played,True,90,0,0,0,0,0,0,0,0,0,1,0,0
+4634182,2025-10-18T16:30:00+00:00,2025-10-18,25/26,2025,L1,7,0,27,FC Bayern Munich,16,Borussia Dortmund,home,2,1,regularly_terminated,90,69681,played,False,29,0,0,0,0,0,0,0,0,0,1,1,1
+4714987,2025-10-22T19:00:00+00:00,2025-10-22,25/26,2025,CL,3,0,27,FC Bayern Munich,2282,Club Brugge KV,home,4,0,regularly_terminated,90,69681,played,False,21,0,0,0,0,0,0,0,0,0,1,0,1
+4634196,2025-10-25T13:30:00+00:00,2025-10-25,25/26,2025,L1,8,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,away,3,0,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+4717160,2025-10-29T19:45:00+00:00,2025-10-29,25/26,2025,DFB,2,0,27,FC Bayern Munich,3,1.FC Köln,away,4,1,regularly_terminated,90,69681,played,False,28,0,0,0,0,0,0,0,0,0,2,0,1
+4634200,2025-11-01T17:30:00+00:00,2025-11-01,25/26,2025,L1,9,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,home,3,0,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,1,3,0,1
+4714994,2025-11-04T20:00:00+00:00,2025-11-04,25/26,2025,CL,4,0,27,FC Bayern Munich,583,Paris Saint-Germain,away,2,1,regularly_terminated,90,69681,played,False,2,0,0,0,0,0,0,0,0,0,0,0,1
+4634215,2025-11-08T14:30:00+00:00,2025-11-08,25/26,2025,L1,10,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,2,2,regularly_terminated,90,69681,played,True,80,0,0,0,0,0,0,0,0,0,1,1,1
+4510706,2025-11-14T19:45:00+00:00,2025-11-14,2025,2024,WMQ6,9,1,3262,Germany,3580,Luxembourg,away,2,0,regularly_terminated,90,8402,played,True,54,0,0,0,0,0,0,0,0,1,1,0,0
+4510707,2025-11-17T19:45:00+00:00,2025-11-17,2025,2024,WMQ6,10,1,3262,Germany,3503,Slovakia,home,6,0,regularly_terminated,90,8402,played,True,90,0,0,1,1,0,0,0,0,0,6,0,0
+4634218,2025-11-22T14:30:00+00:00,2025-11-22,25/26,2025,L1,11,0,27,FC Bayern Munich,60,SC Freiburg,home,6,2,regularly_terminated,90,69681,played,True,45,0,0,0,0,0,0,0,0,0,2,2,1
+4715130,2025-11-26T20:00:00+00:00,2025-11-26,25/26,2025,CL,5,0,27,FC Bayern Munich,11,Arsenal FC,away,1,3,regularly_terminated,90,69681,played,False,9,0,0,0,0,0,0,0,0,0,0,0,1
+4634227,2025-11-29T14:30:00+00:00,2025-11-29,25/26,2025,L1,12,0,27,FC Bayern Munich,35,FC St. Pauli,home,3,1,regularly_terminated,90,69681,played,False,13,0,0,0,0,0,0,0,0,0,2,0,1
+4761581,2025-12-03T19:45:00+00:00,2025-12-03,25/26,2025,DFB,3,0,27,FC Bayern Munich,89,1.FC Union Berlin,away,3,2,regularly_terminated,90,69681,played,False,41,0,0,0,0,0,0,0,0,0,0,1,1
+4634239,2025-12-06T14:30:00+00:00,2025-12-06,25/26,2025,L1,13,0,27,FC Bayern Munich,79,VfB Stuttgart,away,5,0,regularly_terminated,90,69681,played,True,61,0,0,0,0,0,0,0,0,1,1,0,1
+4715092,2025-12-09T17:45:00+00:00,2025-12-09,25/26,2025,CL,6,0,27,FC Bayern Munich,336,Sporting CP,home,3,1,regularly_terminated,90,69681,played,False,2,0,0,0,0,0,0,0,0,0,0,0,1
+4634245,2025-12-14T16:30:00+00:00,2025-12-14,25/26,2025,L1,14,0,27,FC Bayern Munich,39,1.FSV Mainz 05,home,2,2,regularly_terminated,90,69681,played,True,61,0,0,0,0,0,0,0,0,0,1,1,1
+4634260,2025-12-21T16:30:00+00:00,2025-12-21,25/26,2025,L1,15,0,27,FC Bayern Munich,2036,1.FC Heidenheim 1846,away,4,0,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,4,0,1
+4634263,2026-01-11T16:30:00+00:00,2026-01-11,25/26,2025,L1,16,0,27,FC Bayern Munich,82,VfL Wolfsburg,home,8,1,regularly_terminated,90,69681,played,False,32,1,1,0,0,0,0,0,0,0,4,0,1
+4634279,2026-01-14T19:30:00+00:00,2026-01-14,25/26,2025,L1,17,0,27,FC Bayern Munich,3,1.FC Köln,away,3,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+4634282,2026-01-17T17:30:00+00:00,2026-01-17,25/26,2025,L1,18,0,27,FC Bayern Munich,23826,RB Leipzig,away,5,1,regularly_terminated,90,69681,played,True,45,0,0,0,0,0,0,0,0,0,0,1,1
+4715068,2026-01-21T20:00:00+00:00,2026-01-21,25/26,2025,CL,7,0,27,FC Bayern Munich,3948,Union Saint-Gilloise,home,2,0,regularly_terminated,90,69681,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4634297,2026-01-24T14:30:00+00:00,2026-01-24,25/26,2025,L1,19,0,27,FC Bayern Munich,167,FC Augsburg,home,1,2,regularly_terminated,90,69681,played,True,79,0,0,0,0,0,0,0,0,0,1,1,1
+4714989,2026-01-28T20:00:00+00:00,2026-01-28,25/26,2025,CL,8,0,27,FC Bayern Munich,383,PSV Eindhoven,away,2,1,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4634314,2026-01-31T17:30:00+00:00,2026-01-31,25/26,2025,L1,20,0,27,FC Bayern Munich,41,Hamburger SV,away,2,2,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4634324,2026-02-08T16:30:00+00:00,2026-02-08,25/26,2025,L1,21,0,27,FC Bayern Munich,533,TSG 1899 Hoffenheim,home,5,1,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4782524,2026-02-11T19:45:00+00:00,2026-02-11,25/26,2025,DFB,4,0,27,FC Bayern Munich,23826,RB Leipzig,home,2,0,regularly_terminated,90,69681,played,False,10,0,0,0,0,0,0,0,0,0,0,0,1
+4634346,2026-02-14T14:30:00+00:00,2026-02-14,25/26,2025,L1,22,0,27,FC Bayern Munich,86,SV Werder Bremen,away,3,0,regularly_terminated,90,69681,played,True,90,1,1,0,0,0,0,0,0,0,3,0,1
+4634360,2026-02-21T14:30:00+00:00,2026-02-21,25/26,2025,L1,23,0,27,FC Bayern Munich,24,Eintracht Frankfurt,home,3,2,regularly_terminated,90,69681,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4634380,2026-02-28T17:30:00+00:00,2026-02-28,25/26,2025,L1,24,0,27,FC Bayern Munich,16,Borussia Dortmund,away,3,2,regularly_terminated,90,69681,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4634387,2026-03-06T19:30:00+00:00,2026-03-06,25/26,2025,L1,25,0,27,FC Bayern Munich,18,Borussia Mönchengladbach,home,4,1,regularly_terminated,90,69681,played,True,90,0,0,1,1,0,0,0,0,0,4,1,1
+4814357,2026-03-10T20:00:00+00:00,2026-03-10,25/26,2025,CL,11,0,27,FC Bayern Munich,800,Atalanta BC,away,6,1,regularly_terminated,90,69681,played,False,22,0,0,0,0,0,0,0,0,0,0,1,1
+4634405,2026-03-14T14:30:00+00:00,2026-03-14,25/26,2025,L1,26,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,1,1,regularly_terminated,90,69681,played,False,29,0,0,0,0,0,0,0,0,0,1,0,1
+4814365,2026-03-18T20:00:00+00:00,2026-03-18,25/26,2025,CL,12,0,27,FC Bayern Munich,800,Atalanta BC,home,4,1,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,4,1,1
+4634423,2026-03-21T14:30:00+00:00,2026-03-21,25/26,2025,L1,27,0,27,FC Bayern Munich,89,1.FC Union Berlin,home,4,0,regularly_terminated,90,69681,played,True,87,0,0,1,0,0,0,0,0,0,4,0,1
+4782873,2026-03-27T19:45:00+00:00,2026-03-27,25/26,2025,FS,1,1,3262,Germany,3384,Switzerland,away,4,3,regularly_terminated,90,8402,played,True,80,0,0,0,0,0,0,0,0,0,3,3,0
+4785287,2026-03-30T18:45:00+00:00,2026-03-30,25/26,2025,FS,2,1,3262,Germany,3441,Ghana,home,2,1,regularly_terminated,90,8402,played,False,29,0,0,0,0,0,0,0,0,0,1,1,0
+4634443,2026-04-04T13:30:00+00:00,2026-04-04,25/26,2025,L1,28,0,27,FC Bayern Munich,60,SC Freiburg,away,3,2,regularly_terminated,90,69681,played,True,56,0,0,0,0,0,0,0,0,0,0,1,1
+4814371,2026-04-07T19:00:00+00:00,2026-04-07,25/26,2025,CL,13,0,27,FC Bayern Munich,418,Real Madrid,away,2,1,regularly_terminated,90,69681,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4634465,2026-04-11T16:30:00+00:00,2026-04-11,25/26,2025,L1,29,0,27,FC Bayern Munich,35,FC St. Pauli,away,5,0,regularly_terminated,90,69681,played,True,90,1,1,1,1,0,0,0,0,0,5,0,1
+4814375,2026-04-15T19:00:00+00:00,2026-04-15,25/26,2025,CL,14,0,27,FC Bayern Munich,418,Real Madrid,home,4,3,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4634477,2026-04-19T15:30:00+00:00,2026-04-19,25/26,2025,L1,30,0,27,FC Bayern Munich,79,VfB Stuttgart,home,4,2,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,4,2,1
+4830557,2026-04-22T18:45:00+00:00,2026-04-22,25/26,2025,DFB,5,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,2,0,regularly_terminated,90,69681,played,False,17,0,0,1,1,0,0,0,0,0,1,0,1
+4634496,2026-04-25T13:30:00+00:00,2026-04-25,25/26,2025,L1,31,0,27,FC Bayern Munich,39,1.FSV Mainz 05,away,4,3,regularly_terminated,90,69681,played,True,90,0,0,0,0,0,0,0,0,0,4,3,1
+4814378,2026-04-28T19:00:00+00:00,2026-04-28,25/26,2025,CL,15,0,27,FC Bayern Munich,583,Paris Saint-Germain,away,4,5,regularly_terminated,90,69681,played,False,11,0,0,0,0,0,0,0,0,0,0,0,1
+4634513,2026-05-02T13:30:00+00:00,2026-05-02,25/26,2025,L1,32,0,27,FC Bayern Munich,2036,1.FC Heidenheim 1846,home,3,3,regularly_terminated,90,69681,played,True,90,2,2,0,0,0,0,0,0,0,3,3,1
+4814380,2026-05-06T19:00:00+00:00,2026-05-06,25/26,2025,CL,16,0,27,FC Bayern Munich,583,Paris Saint-Germain,home,1,1,regularly_terminated,90,69681,in squad,False,,,0,,0,,,,,,,,0
+4634535,2026-05-09T16:30:00+00:00,2026-05-09,25/26,2025,L1,33,0,27,FC Bayern Munich,82,VfL Wolfsburg,away,1,0,regularly_terminated,90,69681,played,True,45,0,0,0,0,0,0,0,0,0,0,0,1
+4634549,2026-05-16T13:30:00+00:00,2026-05-16,25/26,2025,L1,34,0,27,FC Bayern Munich,3,1.FC Köln,home,5,1,regularly_terminated,90,69681,played,True,83,0,0,1,1,0,0,0,0,0,5,1,1
+4849052,2026-05-23T18:00:00+00:00,2026-05-23,25/26,2025,DFB,6,0,27,FC Bayern Munich,79,VfB Stuttgart,home,3,0,regularly_terminated,90,69681,played,False,1,0,0,0,0,0,0,0,0,0,1,0,1
+4720126,2026-05-31T18:45:00+00:00,2026-05-31,25/26,2025,FS,2,1,3262,Germany,3443,Finland,home,4,0,regularly_terminated,90,8402,in squad,False,,,0,,0,,,,,,,,0
+4780804,2026-06-06T18:30:00+00:00,2026-06-06,25/26,2025,FS,3,1,3262,Germany,3505,United States,away,2,1,regularly_terminated,90,8402,played,False,10,0,0,0,0,0,0,0,0,0,0,0,0
+4776607,2026-06-14T17:00:00+00:00,2026-06-14,2026,2025,FIWC,1,1,3262,Germany,32364,Curaçao,away,7,1,regularly_terminated,90,8402,played,False,17,0,0,0,0,0,0,0,0,0,2,0,0
+4776631,2026-06-20T20:00:00+00:00,2026-06-20,2026,2025,FIWC,2,1,3262,Germany,3591,Ivory Coast,away,2,1,regularly_terminated,90,8402,played,False,5,0,0,0,0,0,0,0,0,0,1,0,0
+4776655,2026-06-25T20:00:00+00:00,2026-06-25,2026,2025,FIWC,3,1,3262,Germany,5750,Ecuador,away,1,2,regularly_terminated,90,8402,in squad,False,,,0,,0,,,,,,,,0
+4776680,2026-06-29T20:30:00+00:00,2026-06-29,2026,2025,FIWC,4,1,3262,Germany,3581,Paraguay,away,4,5,penalty_shootout,120,8402,played,False,74,0,0,0,0,0,0,0,0,0,1,0,0
+4899192,2026-08-31T19:00:00+00:00,2026-08-31,26/27,2026,GB1,2,0,405,Aston Villa,11,Arsenal FC,home,0,1,regularly_terminated,90,5075,not in squad,False,,,,,,,,,,,,,0
+4899272,2026-09-05T16:30:00+00:00,2026-09-05,26/27,2026,GB1,3,0,405,Aston Villa,3008,Hull City,away,0,0,regularly_terminated,90,5075,not in squad,False,,,,,,,,,,,,,0
+5035917,2026-09-08T16:45:00+00:00,2026-09-08,26/27,2026,CL,1,0,405,Aston Villa,2282,Club Brugge KV,away,3,2,regularly_terminated,90,5075,injured,False,,,,,,,,,,,,,0
+4899278,2026-09-12T14:00:00+00:00,2026-09-12,26/27,2026,GB1,4,0,405,Aston Villa,703,Nottingham Forest,home,1,2,regularly_terminated,90,5075,injured,False,,,,,,,,,,,,,0
+5045451,2026-09-16T19:00:00+00:00,2026-09-16,26/27,2026,CGB,4,0,405,Aston Villa,990,Coventry City,away,3,1,regularly_terminated,90,5075,injured,False,,,,,,,,,,,,,0
+4899296,2026-09-19T11:30:00+00:00,2026-09-19,26/27,2026,GB1,5,0,405,Aston Villa,148,Tottenham Hotspur,away,3,2,regularly_terminated,90,5075,injured,False,,,,,,,,,,,,,0
+4899298,2026-10-10T14:00:00+00:00,2026-10-10,26/27,2026,GB1,6,0,405,Aston Villa,1148,Brentford FC,home,2,2,regularly_terminated,90,5075,injured,False,,,,,,,,,,,,,0
+5035906,2026-10-14T19:00:00+00:00,2026-10-14,26/27,2026,CL,2,0,405,Aston Villa,36,Fenerbahce,home,6,0,regularly_terminated,90,5075,played,False,7,0,0,0,0,0,0,0,0,0,1,0,1
+4899314,2026-10-17T16:30:00+00:00,2026-10-17,26/27,2026,GB1,7,0,405,Aston Villa,762,Newcastle United,away,1,0,regularly_terminated,90,5075,played,False,18,0,0,0,0,0,0,0,0,0,0,0,1
+5035907,2026-10-21T19:00:00+00:00,2026-10-21,26/27,2026,CL,3,0,405,Aston Villa,239,Viking FK,home,3,1,regularly_terminated,90,5075,played,False,20,0,0,0,0,0,0,0,0,0,0,1,1
+4899326,2026-10-24T11:30:00+00:00,2026-10-24,26/27,2026,GB1,8,0,405,Aston Villa,281,Manchester City,home,2,1,regularly_terminated,90,5075,played,False,8,0,0,0,0,0,0,0,0,0,0,0,1
+5056521,2026-10-28T19:45:00+00:00,2026-10-28,26/27,2026,CGB,5,0,405,Aston Villa,989,AFC Bournemouth,away,0,3,regularly_terminated,90,5075,played,True,70,0,0,0,0,0,0,0,0,0,0,3,1
+4899336,2026-10-31T20:00:00+00:00,2026-10-31,26/27,2026,GB1,9,0,405,Aston Villa,931,Fulham FC,home,1,1,regularly_terminated,90,5075,played,True,66,0,0,0,0,0,0,0,0,0,1,1,1
+5035885,2026-11-03T20:00:00+00:00,2026-11-03,26/27,2026,CL,4,0,405,Aston Villa,131,FC Barcelona,away,0,3,regularly_terminated,90,5075,played,False,28,0,0,0,0,0,0,0,0,0,0,1,1
+4899352,2026-11-08T16:30:00+00:00,2026-11-08,26/27,2026,GB1,10,0,405,Aston Villa,985,Manchester United,away,4,4,regularly_terminated,90,5075,played,True,78,1,1,0,0,0,0,0,0,0,4,2,1
+4899356,2026-11-21T15:00:00+00:00,2026-11-21,26/27,2026,GB1,11,0,405,Aston Villa,289,Sunderland AFC,home,0,0,regularly_terminated,90,5075,played,True,73,0,0,0,0,0,0,0,0,1,0,0,1
+5035960,2026-11-24T17:45:00+00:00,2026-11-24,26/27,2026,CL,5,0,405,Aston Villa,141,Galatasaray,away,0,1,regularly_terminated,90,5075,played,False,24,0,0,0,0,0,0,0,0,0,0,1,1
+4899370,2026-11-28T17:30:00+00:00,2026-11-28,26/27,2026,GB1,12,0,405,Aston Villa,677,Ipswich Town,away,2,2,regularly_terminated,90,5075,played,False,12,0,0,0,0,0,0,0,0,0,0,0,1
+4899384,2026-12-02T20:15:00+00:00,2026-12-02,26/27,2026,GB1,13,0,405,Aston Villa,29,Everton FC,home,2,1,regularly_terminated,90,5075,played,False,16,0,0,0,0,0,0,0,0,0,1,0,1
+4899394,2026-12-05T15:00:00+00:00,2026-12-05,26/27,2026,GB1,14,0,405,Aston Villa,873,Crystal Palace,home,3,3,regularly_terminated,90,5075,played,False,30,0,0,0,0,0,0,0,0,0,3,0,1
+5035904,2026-12-08T20:00:00+00:00,2026-12-08,26/27,2026,CL,6,0,405,Aston Villa,583,Paris Saint-Germain,home,1,1,regularly_terminated,90,5075,played,True,79,1,1,0,0,0,0,0,0,0,1,0,1
+4899413,2026-12-13T16:30:00+00:00,2026-12-13,26/27,2026,GB1,15,0,405,Aston Villa,990,Coventry City,away,6,0,regularly_terminated,90,5075,played,True,7,0,0,0,0,0,0,0,0,0,0,0,1

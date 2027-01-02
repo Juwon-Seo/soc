@@ -1,0 +1,978 @@
+gameId,dateUTC,date,season,seasonId,competitionId,gameDay,isNational,clubId,club,opponentId,opponent,venue,score_club,score_opp,gameState,gameDuration,coachId,participation,isStarting,playedMinutes,goals,goalsOfficial,assists,assistsOfficial,penGoals,penMissed,penAttempts,ownGoals,yellowNet,teamGoalsOnPitch,oppGoalsOnPitch,api_game_json
+998536,2010-03-31T10:00:00+00:00,2010-03-31,2010,2009,JAPC,1,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,away,0,2,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1004076,2010-04-03T10:00:00+00:00,2010-04-03,2010,2009,JAP1,5,0,8457,Shonan Bellmare,828,Urawa Red Diamonds,away,1,2,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1004089,2010-04-10T04:00:00+00:00,2010-04-10,2010,2009,JAP1,6,0,8457,Shonan Bellmare,937,Júbilo Iwata,home,0,0,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1004276,2010-04-18T04:00:00+00:00,2010-04-18,2010,2009,JAP1,7,0,8457,Shonan Bellmare,1022,Cerezo Osaka,away,1,2,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1004286,2010-04-25T05:00:00+00:00,2010-04-25,2010,2009,JAP1,8,0,8457,Shonan Bellmare,6395,Vegalta Sendai,home,1,0,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1018367,2010-05-01T07:00:00+00:00,2010-05-01,2010,2009,JAP1,9,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,away,2,4,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1004297,2010-05-05T04:00:00+00:00,2010-05-05,2010,2009,JAP1,10,0,8457,Shonan Bellmare,3958,Vissel Kobe,home,2,2,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1019898,2010-05-16T10:00:00+00:00,2010-05-16,2010,2009,JAP1,12,0,8457,Shonan Bellmare,596,Gamba Osaka,home,1,3,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+998548,2010-05-22T05:00:00+00:00,2010-05-22,2010,2009,JAPC,3,0,8457,Shonan Bellmare,828,Urawa Red Diamonds,home,1,2,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+998555,2010-05-26T10:00:00+00:00,2010-05-26,2010,2009,JAPC,4,0,8457,Shonan Bellmare,937,Júbilo Iwata,home,1,2,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+998560,2010-05-29T06:00:00+00:00,2010-05-29,2010,2009,JAPC,5,0,8457,Shonan Bellmare,3828,Yokohama F. Marinos,away,0,3,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+998566,2010-06-05T07:00:00+00:00,2010-06-05,2010,2009,JAPC,6,0,8457,Shonan Bellmare,16190,Montedio Yamagata,away,0,3,regularly_terminated,90,5148,played,True,45,0,,0,,0,0,0,0,0,0,2,1
+998573,2010-06-09T10:00:00+00:00,2010-06-09,2010,2009,JAPC,7,0,8457,Shonan Bellmare,3958,Vissel Kobe,home,2,3,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1019886,2010-07-14T10:00:00+00:00,2010-07-14,2010,2009,JAP1,11,0,8457,Shonan Bellmare,2241,Kashima Antlers,away,0,1,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1019905,2010-07-18T09:00:00+00:00,2010-07-18,2010,2009,JAP1,13,0,8457,Shonan Bellmare,593,Kyoto Sanga,away,1,0,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1030613,2010-07-25T09:00:00+00:00,2010-07-25,2010,2009,JAP1,14,0,8457,Shonan Bellmare,6631,FC Tokyo,home,1,3,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030622,2010-07-28T10:00:00+00:00,2010-07-28,2010,2009,JAP1,15,0,8457,Shonan Bellmare,1066,Nagoya Grampus,away,1,2,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030633,2010-08-01T10:00:00+00:00,2010-08-01,2010,2009,JAP1,16,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,home,3,6,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030634,2010-08-07T09:00:00+00:00,2010-08-07,2010,2009,JAP1,17,0,8457,Shonan Bellmare,7452,RB Omiya Ardija,away,0,3,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030644,2010-08-14T09:00:00+00:00,2010-08-14,2010,2009,JAP1,18,0,8457,Shonan Bellmare,3958,Vissel Kobe,away,0,0,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1030657,2010-08-18T10:00:00+00:00,2010-08-18,2010,2009,JAP1,19,0,8457,Shonan Bellmare,593,Kyoto Sanga,home,2,2,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030663,2010-08-21T10:00:00+00:00,2010-08-21,2010,2009,JAP1,20,0,8457,Shonan Bellmare,828,Urawa Red Diamonds,home,1,4,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030775,2010-08-28T10:00:00+00:00,2010-08-28,2010,2009,JAP1,21,0,8457,Shonan Bellmare,6395,Vegalta Sendai,away,1,2,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+3133974,2010-09-04T22:00:00+00:00,2010-09-04,2010,2009,JEMP,2,0,8457,Shonan Bellmare,28730,Renofa Yamaguchi,home,4,0,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030786,2010-09-11T06:30:00+00:00,2010-09-11,2010,2009,JAP1,22,0,8457,Shonan Bellmare,937,Júbilo Iwata,away,2,3,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030793,2010-09-18T10:00:00+00:00,2010-09-18,2010,2009,JAP1,23,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,home,1,6,regularly_terminated,90,5148,played,True,45,0,,0,,0,0,0,0,0,1,3,1
+1030800,2010-09-25T07:00:00+00:00,2010-09-25,2010,2009,JAP1,24,0,8457,Shonan Bellmare,16190,Montedio Yamagata,away,1,1,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1030816,2010-10-03T06:00:00+00:00,2010-10-03,2010,2009,JAP1,25,0,8457,Shonan Bellmare,6631,FC Tokyo,away,0,3,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1173944,2010-10-08T22:00:00+00:00,2010-10-08,2010,2009,JEMP,3,0,8457,Shonan Bellmare,16190,Montedio Yamagata,away,1,3,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030821,2010-10-16T04:00:00+00:00,2010-10-16,2010,2009,JAP1,26,0,8457,Shonan Bellmare,2241,Kashima Antlers,home,1,1,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1030835,2010-10-24T04:00:00+00:00,2010-10-24,2010,2009,JAP1,27,0,8457,Shonan Bellmare,2697,Sanfrecce Hiroshima,away,0,3,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1030847,2010-11-06T05:00:00+00:00,2010-11-06,2010,2009,JAP1,29,0,8457,Shonan Bellmare,3828,Yokohama F. Marinos,home,1,4,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1030839,2010-11-10T10:00:00+00:00,2010-11-10,2010,2009,JAP1,28,0,8457,Shonan Bellmare,7452,RB Omiya Ardija,home,1,3,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+1030860,2010-11-14T05:00:00+00:00,2010-11-14,2010,2009,JAP1,30,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,away,0,5,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,5,1
+1030866,2010-11-20T05:00:00+00:00,2010-11-20,2010,2009,JAP1,31,0,8457,Shonan Bellmare,1066,Nagoya Grampus,home,0,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1030880,2010-11-23T05:00:00+00:00,2010-11-23,2010,2009,JAP1,32,0,8457,Shonan Bellmare,596,Gamba Osaka,away,1,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1030889,2010-11-28T04:03:00+00:00,2010-11-28,2010,2009,JAP1,33,0,8457,Shonan Bellmare,1022,Cerezo Osaka,home,0,4,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1030894,2010-12-04T06:30:00+00:00,2010-12-04,2010,2009,JAP1,34,0,8457,Shonan Bellmare,8344,Albirex Niigata,away,1,3,regularly_terminated,90,5148,played,True,90,1,,0,,0,0,0,0,0,1,3,1
+1074063,2011-03-06T04:00:00+00:00,2011-03-06,2011,2010,JAP2,1,0,8457,Shonan Bellmare,22171,Fagiano Okayama,home,5,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+1097280,2011-04-23T07:00:00+00:00,2011-04-23,2011,2010,JAP2,8,0,8457,Shonan Bellmare,16032,Hokkaido Consadole Sapporo,away,1,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1098146,2011-04-30T04:00:00+00:00,2011-04-30,2011,2010,JAP2,9,0,8457,Shonan Bellmare,943,Yokohama FC,home,0,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1098647,2011-05-04T04:00:00+00:00,2011-05-04,2011,2010,JAP2,10,0,8457,Shonan Bellmare,21975,Mito HollyHock,away,0,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1100824,2011-05-08T07:00:00+00:00,2011-05-08,2011,2010,JAP2,11,0,8457,Shonan Bellmare,20682,Ehime FC,home,1,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1102356,2011-05-15T07:00:00+00:00,2011-05-15,2011,2010,JAP2,12,0,8457,Shonan Bellmare,22177,Sagan Tosu,home,1,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1107503,2011-05-22T07:00:00+00:00,2011-05-22,2011,2010,JAP2,13,0,8457,Shonan Bellmare,6631,FC Tokyo,away,1,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1107514,2011-05-29T04:00:00+00:00,2011-05-29,2011,2010,JAP2,14,0,8457,Shonan Bellmare,22178,Thespa Gunma,home,2,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1107529,2011-06-04T10:00:00+00:00,2011-06-04,2011,2010,JAP2,15,0,8457,Shonan Bellmare,13600,FC Gifu,away,1,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1113722,2011-06-12T10:00:00+00:00,2011-06-12,2011,2010,JAP2,16,0,8457,Shonan Bellmare,22179,Tochigi SC,home,0,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1120816,2011-06-19T09:00:00+00:00,2011-06-19,2011,2010,JAP2,17,0,8457,Shonan Bellmare,20805,Gainare Tottori,away,0,4,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+1122728,2011-06-24T22:00:00+00:00,2011-06-24,2011,2010,JAP2,18,0,8457,Shonan Bellmare,17832,Tokushima Vortis,away,0,4,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+1107438,2011-06-29T10:00:00+00:00,2011-06-29,2011,2010,JAP2,2,0,8457,Shonan Bellmare,672,JEF United Chiba,away,0,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1124539,2011-07-02T10:00:00+00:00,2011-07-02,2011,2010,JAP2,19,0,8457,Shonan Bellmare,3734,Tokyo Verdy,home,1,3,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+1124500,2011-07-09T10:00:00+00:00,2011-07-09,2011,2010,JAP2,20,0,8457,Shonan Bellmare,22171,Fagiano Okayama,away,1,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1124511,2011-07-17T10:00:00+00:00,2011-07-17,2011,2010,JAP2,21,0,8457,Shonan Bellmare,672,JEF United Chiba,home,2,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1124518,2011-07-23T10:00:00+00:00,2011-07-23,2011,2010,JAP2,22,0,8457,Shonan Bellmare,3935,Oita Trinita,away,1,3,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+1124534,2011-07-31T10:00:00+00:00,2011-07-31,2011,2010,JAP2,23,0,8457,Shonan Bellmare,22175,Roasso Kumamoto,home,1,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1107455,2011-08-07T10:00:00+00:00,2011-08-07,2011,2010,JAP2,3,0,8457,Shonan Bellmare,3935,Oita Trinita,home,2,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1138309,2011-08-14T10:00:00+00:00,2011-08-14,2011,2010,JAP2,24,0,8457,Shonan Bellmare,20682,Ehime FC,away,0,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1138707,2011-08-21T10:00:00+00:00,2011-08-21,2011,2010,JAP2,25,0,8457,Shonan Bellmare,22178,Thespa Gunma,away,0,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1138716,2011-08-27T10:00:00+00:00,2011-08-27,2011,2010,JAP2,26,0,8457,Shonan Bellmare,23575,Giravanz Kitakyushu,home,1,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1107465,2011-09-04T10:00:00+00:00,2011-09-04,2011,2010,JAP2,4,0,8457,Shonan Bellmare,22175,Roasso Kumamoto,away,1,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1138728,2011-09-11T09:00:00+00:00,2011-09-11,2011,2010,JAP2,27,0,8457,Shonan Bellmare,22173,Kataller Toyama,away,3,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+1138738,2011-09-18T10:00:00+00:00,2011-09-18,2011,2010,JAP2,28,0,8457,Shonan Bellmare,21975,Mito HollyHock,home,3,2,regularly_terminated,90,5148,played,True,90,1,,0,,0,0,0,0,0,3,2,1
+1150494,2011-09-25T04:00:00+00:00,2011-09-25,2011,2010,JAP2,29,0,8457,Shonan Bellmare,22177,Sagan Tosu,away,0,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1107472,2011-09-28T10:00:00+00:00,2011-09-28,2011,2010,JAP2,5,0,8457,Shonan Bellmare,22173,Kataller Toyama,home,2,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1150503,2011-10-01T07:00:00+00:00,2011-10-01,2011,2010,JAP2,30,0,8457,Shonan Bellmare,20805,Gainare Tottori,home,0,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1169566,2011-10-07T22:00:00+00:00,2011-10-07,2011,2010,JEMP,2,0,8457,Shonan Bellmare,28267,Fagiano Okayama Reserve,home,2,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1150509,2011-10-15T04:00:00+00:00,2011-10-15,2011,2010,JAP2,31,0,8457,Shonan Bellmare,22179,Tochigi SC,away,3,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1107483,2011-10-19T10:00:00+00:00,2011-10-19,2011,2010,JAP2,6,0,8457,Shonan Bellmare,23575,Giravanz Kitakyushu,away,0,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1150519,2011-10-22T05:00:00+00:00,2011-10-22,2011,2010,JAP2,32,0,8457,Shonan Bellmare,13600,FC Gifu,home,7,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,7,1,1
+1107490,2011-10-26T10:00:00+00:00,2011-10-26,2011,2010,JAP2,7,0,8457,Shonan Bellmare,593,Kyoto Sanga,home,0,1,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1164567,2011-10-29T08:00:00+00:00,2011-10-29,2011,2010,JAP2,33,0,8457,Shonan Bellmare,593,Kyoto Sanga,away,0,1,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1150546,2011-11-06T07:00:00+00:00,2011-11-06,2011,2010,JAP2,34,0,8457,Shonan Bellmare,6631,FC Tokyo,home,1,2,regularly_terminated,90,5148,not in squad,False,,,,,,,,,,,,,0
+1150557,2011-11-13T07:00:00+00:00,2011-11-13,2011,2010,JAP2,35,0,8457,Shonan Bellmare,943,Yokohama FC,away,2,3,regularly_terminated,90,5148,in squad,False,,,,,,,,,,,,,0
+1169454,2011-11-15T23:00:00+00:00,2011-11-15,2011,2010,JEMP,3,0,8457,Shonan Bellmare,26644,Fukuoka University,away,3,0,extra_time,120,5148,played,True,120,0,,0,,0,0,0,0,0,3,0,1
+1150560,2011-11-19T08:00:00+00:00,2011-11-19,2011,2010,JAP2,36,0,8457,Shonan Bellmare,17832,Tokushima Vortis,home,1,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1150569,2011-11-26T05:00:00+00:00,2011-11-26,2011,2010,JAP2,37,0,8457,Shonan Bellmare,16032,Hokkaido Consadole Sapporo,home,0,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1150582,2011-12-03T03:30:00+00:00,2011-12-03,2011,2010,JAP2,38,0,8457,Shonan Bellmare,3734,Tokyo Verdy,away,2,2,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1169466,2011-12-17T08:00:00+00:00,2011-12-17,2011,2010,JEMP,4,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,away,1,0,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1174386,2011-12-24T04:00:00+00:00,2011-12-24,2011,2010,JEMP,5,0,8457,Shonan Bellmare,593,Kyoto Sanga,away,0,1,regularly_terminated,90,5148,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1178855,2012-03-04T08:30:00+00:00,2012-03-04,2012,2011,JAP2,1,0,8457,Shonan Bellmare,593,Kyoto Sanga,home,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1178865,2012-03-11T06:00:00+00:00,2012-03-11,2012,2011,JAP2,2,0,8457,Shonan Bellmare,22178,Thespa Gunma,away,3,1,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,3,1,1
+1185995,2012-03-17T07:00:00+00:00,2012-03-17,2012,2011,JAP2,3,0,8457,Shonan Bellmare,9597,Avispa Fukuoka,home,3,1,regularly_terminated,90,22608,played,True,90,1,,0,,1,0,1,0,0,3,1,1
+1186768,2012-03-20T07:00:00+00:00,2012-03-20,2012,2011,JAP2,4,0,8457,Shonan Bellmare,13600,FC Gifu,home,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1186800,2012-03-25T07:00:00+00:00,2012-03-25,2012,2011,JAP2,5,0,8457,Shonan Bellmare,22175,Roasso Kumamoto,away,3,3,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+1186808,2012-04-01T04:00:00+00:00,2012-04-01,2012,2011,JAP2,6,0,8457,Shonan Bellmare,20805,Gainare Tottori,away,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1186795,2012-04-08T07:00:00+00:00,2012-04-08,2012,2011,JAP2,7,0,8457,Shonan Bellmare,23568,Machida Zelvia,home,2,0,regularly_terminated,90,22608,played,True,90,2,,0,,1,0,1,0,0,2,0,1
+1186754,2012-04-15T07:00:00+00:00,2012-04-15,2012,2011,JAP2,8,0,8457,Shonan Bellmare,943,Yokohama FC,home,3,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+1186764,2012-04-22T05:30:00+00:00,2012-04-22,2012,2011,JAP2,9,0,8457,Shonan Bellmare,3734,Tokyo Verdy,away,2,1,regularly_terminated,90,22608,played,True,90,1,,0,,1,0,1,0,1,2,1,1
+1186818,2012-04-27T10:00:00+00:00,2012-04-27,2012,2011,JAP2,10,0,8457,Shonan Bellmare,21975,Mito HollyHock,home,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1186900,2012-04-30T05:00:00+00:00,2012-04-30,2012,2011,JAP2,11,0,8457,Shonan Bellmare,20682,Ehime FC,away,1,2,regularly_terminated,90,22608,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+1186857,2012-05-03T09:30:00+00:00,2012-05-03,2012,2011,JAP2,12,0,8457,Shonan Bellmare,10999,Ventforet Kofu,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1186884,2012-05-06T07:00:00+00:00,2012-05-06,2012,2011,JAP2,13,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,away,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1186850,2012-05-13T07:00:00+00:00,2012-05-13,2012,2011,JAP2,14,0,8457,Shonan Bellmare,3935,Oita Trinita,home,1,1,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,1,1,1,1
+1186811,2012-05-20T07:00:00+00:00,2012-05-20,2012,2011,JAP2,15,0,8457,Shonan Bellmare,22179,Tochigi SC,away,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1186837,2012-05-27T07:00:00+00:00,2012-05-27,2012,2011,JAP2,16,0,8457,Shonan Bellmare,17832,Tokushima Vortis,home,0,0,regularly_terminated,90,22608,played,True,42,0,,0,,0,0,0,0,0,0,0,1
+1186896,2012-06-02T04:00:00+00:00,2012-06-02,2012,2011,JAP2,17,0,8457,Shonan Bellmare,23575,Giravanz Kitakyushu,away,2,3,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+1186868,2012-06-09T07:00:00+00:00,2012-06-09,2012,2011,JAP2,18,0,8457,Shonan Bellmare,22173,Kataller Toyama,home,1,0,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+1186871,2012-06-13T10:00:00+00:00,2012-06-13,2012,2011,JAP2,19,0,8457,Shonan Bellmare,16190,Montedio Yamagata,away,2,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+1186932,2012-06-17T09:30:00+00:00,2012-06-17,2012,2011,JAP2,20,0,8457,Shonan Bellmare,22171,Fagiano Okayama,home,2,0,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+1186939,2012-06-24T10:00:00+00:00,2012-06-24,2012,2011,JAP2,21,0,8457,Shonan Bellmare,672,JEF United Chiba,away,1,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+1186948,2012-07-01T09:30:00+00:00,2012-07-01,2012,2011,JAP2,22,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,home,1,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+1186976,2012-07-08T09:00:00+00:00,2012-07-08,2012,2011,JAP2,23,0,8457,Shonan Bellmare,21975,Mito HollyHock,away,1,1,regularly_terminated,90,22608,played,False,26,0,,0,,0,0,0,0,0,1,0,1
+1186959,2012-07-15T09:00:00+00:00,2012-07-15,2012,2011,JAP2,24,0,8457,Shonan Bellmare,3935,Oita Trinita,away,4,1,regularly_terminated,90,22608,played,True,90,1,,0,,1,0,1,0,0,4,1,1
+1186965,2012-07-22T09:30:00+00:00,2012-07-22,2012,2011,JAP2,25,0,8457,Shonan Bellmare,16190,Montedio Yamagata,home,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1187006,2012-07-29T09:30:00+00:00,2012-07-29,2012,2011,JAP2,26,0,8457,Shonan Bellmare,23575,Giravanz Kitakyushu,home,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1186999,2012-08-05T09:00:00+00:00,2012-08-05,2012,2011,JAP2,27,0,8457,Shonan Bellmare,943,Yokohama FC,away,0,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1186991,2012-08-12T09:00:00+00:00,2012-08-12,2012,2011,JAP2,28,0,8457,Shonan Bellmare,9597,Avispa Fukuoka,away,3,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1187044,2012-08-19T09:30:00+00:00,2012-08-19,2012,2011,JAP2,29,0,8457,Shonan Bellmare,3734,Tokyo Verdy,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1187035,2012-08-22T10:00:00+00:00,2012-08-22,2012,2011,JAP2,30,0,8457,Shonan Bellmare,17832,Tokushima Vortis,away,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1187021,2012-08-26T09:30:00+00:00,2012-08-26,2012,2011,JAP2,31,0,8457,Shonan Bellmare,22179,Tochigi SC,home,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1187135,2012-09-02T10:00:00+00:00,2012-09-02,2012,2011,JAP2,32,0,8457,Shonan Bellmare,593,Kyoto Sanga,away,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2262749,2012-09-07T22:00:00+00:00,2012-09-07,2012,2011,JEMP,2,0,8457,Shonan Bellmare,20682,Ehime FC,home,1,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+1187136,2012-09-14T10:00:00+00:00,2012-09-14,2012,2011,JAP2,33,0,8457,Shonan Bellmare,22178,Thespa Gunma,home,2,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1187172,2012-09-17T05:00:00+00:00,2012-09-17,2012,2011,JAP2,34,0,8457,Shonan Bellmare,22171,Fagiano Okayama,away,1,3,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,1,1,3,1
+1187167,2012-09-23T10:00:00+00:00,2012-09-23,2012,2011,JAP2,35,0,8457,Shonan Bellmare,13600,FC Gifu,away,2,3,regularly_terminated,90,22608,played,True,16,0,,0,,0,0,0,0,0,0,0,1
+1187155,2012-10-01T10:00:00+00:00,2012-10-01,2012,2011,JAP2,36,0,8457,Shonan Bellmare,22175,Roasso Kumamoto,home,1,2,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+1187064,2012-10-07T07:00:00+00:00,2012-10-07,2012,2011,JAP2,37,0,8457,Shonan Bellmare,20682,Ehime FC,home,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2264681,2012-10-10T10:00:00+00:00,2012-10-10,2012,2011,JEMP,3,0,8457,Shonan Bellmare,6632,Kashiwa Reysol,away,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1187067,2012-10-14T06:00:00+00:00,2012-10-14,2012,2011,JAP2,38,0,8457,Shonan Bellmare,10999,Ventforet Kofu,away,2,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1187078,2012-10-21T07:00:00+00:00,2012-10-21,2012,2011,JAP2,39,0,8457,Shonan Bellmare,672,JEF United Chiba,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1187092,2012-10-28T07:00:00+00:00,2012-10-28,2012,2011,JAP2,40,0,8457,Shonan Bellmare,22173,Kataller Toyama,away,2,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2300182,2012-11-03T17:00:00+00:00,2012-11-03,12/13,2012,A192,1,1,28425,Japan U19,28424,Iran U19,away,0,2,regularly_terminated,90,12993,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+1187091,2012-11-04T07:00:00+00:00,2012-11-04,2012,2011,JAP2,41,0,8457,Shonan Bellmare,20805,Gainare Tottori,home,1,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2300183,2012-11-05T13:00:00+00:00,2012-11-05,12/13,2012,A192,2,1,28425,Japan U19,39284,Kuwait U19,away,1,0,regularly_terminated,90,12993,played,True,90,0,,0,,0,0,0,0,1,1,0,0
+2300185,2012-11-07T17:00:00+00:00,2012-11-07,12/13,2012,A192,3,1,28425,Japan U19,28209,United Arab Emirates U19,away,0,0,regularly_terminated,90,12993,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+1187108,2012-11-11T04:00:00+00:00,2012-11-11,2012,2011,JAP2,42,0,8457,Shonan Bellmare,23568,Machida Zelvia,away,3,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2300208,2012-11-11T17:00:00+00:00,2012-11-11,12/13,2012,A192,4,1,28425,Japan U19,32765,Iraq U19,away,1,2,regularly_terminated,90,12993,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+2286655,2013-03-02T05:00:00+00:00,2013-03-02,2013,2012,JAP1,1,0,8457,Shonan Bellmare,3828,Yokohama F. Marinos,away,2,4,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2287818,2013-03-09T10:00:00+00:00,2013-03-09,2013,2012,JAP1,2,0,8457,Shonan Bellmare,22177,Sagan Tosu,home,1,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2296347,2013-03-16T07:00:00+00:00,2013-03-16,2013,2012,JAP1,3,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,home,1,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2289761,2013-03-23T07:00:00+00:00,2013-03-23,2013,2012,JAPC,2,0,8457,Shonan Bellmare,7452,RB Omiya Ardija,home,1,3,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2296342,2013-03-30T06:00:00+00:00,2013-03-30,2013,2012,JAP1,4,0,8457,Shonan Bellmare,1066,Nagoya Grampus,away,0,2,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2289763,2013-04-03T10:00:00+00:00,2013-04-03,2013,2012,JAPC,3,0,8457,Shonan Bellmare,10999,Ventforet Kofu,away,1,0,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2296331,2013-04-06T08:00:00+00:00,2013-04-06,2013,2012,JAP1,5,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,home,1,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2289767,2013-04-10T10:00:00+00:00,2013-04-10,2013,2012,JAPC,4,0,8457,Shonan Bellmare,937,Júbilo Iwata,away,0,1,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296370,2013-04-14T06:00:00+00:00,2013-04-14,2013,2012,JAP1,6,0,8457,Shonan Bellmare,828,Urawa Red Diamonds,away,0,2,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296364,2013-04-20T07:00:00+00:00,2013-04-20,2013,2012,JAP1,7,0,8457,Shonan Bellmare,3935,Oita Trinita,home,2,1,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2289769,2013-04-24T10:00:00+00:00,2013-04-24,2013,2012,JAPC,5,0,8457,Shonan Bellmare,3828,Yokohama F. Marinos,home,0,1,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296358,2013-04-27T07:00:00+00:00,2013-04-27,2013,2012,JAP1,8,0,8457,Shonan Bellmare,937,Júbilo Iwata,away,0,4,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296405,2013-05-03T07:00:00+00:00,2013-05-03,2013,2012,JAP1,9,0,8457,Shonan Bellmare,1022,Cerezo Osaka,home,0,3,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296404,2013-05-06T07:00:00+00:00,2013-05-06,2013,2012,JAP1,10,0,8457,Shonan Bellmare,2241,Kashima Antlers,away,0,1,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296399,2013-05-11T08:00:00+00:00,2013-05-11,2013,2012,JAP1,11,0,8457,Shonan Bellmare,6631,FC Tokyo,home,3,2,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2289772,2013-05-15T10:00:00+00:00,2013-05-15,2013,2012,JAPC,6,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,away,1,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296385,2013-05-18T08:00:00+00:00,2013-05-18,2013,2012,JAP1,12,0,8457,Shonan Bellmare,7452,RB Omiya Ardija,away,1,2,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2289774,2013-05-22T10:00:00+00:00,2013-05-22,2013,2012,JAPC,7,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,home,1,1,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296423,2013-05-25T05:00:00+00:00,2013-05-25,2013,2012,JAP1,13,0,8457,Shonan Bellmare,2697,Sanfrecce Hiroshima,home,0,2,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296441,2013-07-06T10:00:00+00:00,2013-07-06,2013,2012,JAP1,14,0,8457,Shonan Bellmare,6395,Vegalta Sendai,away,0,0,regularly_terminated,90,22608,in squad,False,,,,,,,,,,,,,0
+2296414,2013-07-10T10:00:00+00:00,2013-07-10,2013,2012,JAP1,15,0,8457,Shonan Bellmare,6632,Kashiwa Reysol,home,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2296431,2013-07-13T09:30:00+00:00,2013-07-13,2013,2012,JAP1,16,0,8457,Shonan Bellmare,10999,Ventforet Kofu,away,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2296451,2013-07-17T10:00:00+00:00,2013-07-17,2013,2012,JAP1,17,0,8457,Shonan Bellmare,8344,Albirex Niigata,home,0,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2296541,2013-07-31T10:00:00+00:00,2013-07-31,2013,2012,JAP1,18,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,away,2,1,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+2296542,2013-08-03T10:00:00+00:00,2013-08-03,2013,2012,JAP1,19,0,8457,Shonan Bellmare,3828,Yokohama F. Marinos,home,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2296528,2013-08-10T09:00:00+00:00,2013-08-10,2013,2012,JAP1,20,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,away,1,3,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2296543,2013-08-17T10:00:00+00:00,2013-08-17,2013,2012,JAP1,21,0,8457,Shonan Bellmare,937,Júbilo Iwata,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2296526,2013-08-24T10:00:00+00:00,2013-08-24,2013,2012,JAP1,22,0,8457,Shonan Bellmare,10999,Ventforet Kofu,home,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2296571,2013-08-28T10:00:00+00:00,2013-08-28,2013,2012,JAP1,23,0,8457,Shonan Bellmare,6632,Kashiwa Reysol,away,2,5,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,5,1
+2296579,2013-08-31T10:00:00+00:00,2013-08-31,2013,2012,JAP1,24,0,8457,Shonan Bellmare,6395,Vegalta Sendai,home,3,2,regularly_terminated,90,22608,played,True,90,0,,1,,0,0,0,0,0,3,2,1
+2373598,2013-09-07T22:00:00+00:00,2013-09-07,2013,2012,JEMP,2,0,8457,Shonan Bellmare,23569,Ryukyu Okinawa,home,4,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2296561,2013-09-14T10:00:00+00:00,2013-09-14,2013,2012,JAP1,25,0,8457,Shonan Bellmare,22177,Sagan Tosu,away,0,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2296568,2013-09-21T10:00:00+00:00,2013-09-21,2013,2012,JAP1,26,0,8457,Shonan Bellmare,3935,Oita Trinita,away,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2296478,2013-09-28T07:00:00+00:00,2013-09-28,2013,2012,JAP1,27,0,8457,Shonan Bellmare,828,Urawa Red Diamonds,home,2,2,regularly_terminated,90,22608,played,True,90,1,,1,,0,0,0,0,1,2,2,1
+2296490,2013-10-05T07:00:00+00:00,2013-10-05,2013,2012,JAP1,28,0,8457,Shonan Bellmare,1066,Nagoya Grampus,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2373645,2013-10-12T22:00:00+00:00,2013-10-12,2013,2012,JEMP,3,0,8457,Shonan Bellmare,10999,Ventforet Kofu,home,0,1,extra_time,120,22608,played,True,120,0,,0,,0,0,0,0,0,0,1,1
+2296503,2013-10-19T10:00:00+00:00,2013-10-19,2013,2012,JAP1,29,0,8457,Shonan Bellmare,1022,Cerezo Osaka,away,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2296497,2013-10-27T04:00:00+00:00,2013-10-27,2013,2012,JAP1,30,0,8457,Shonan Bellmare,8344,Albirex Niigata,away,2,3,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2296464,2013-11-10T04:00:00+00:00,2013-11-10,2013,2012,JAP1,31,0,8457,Shonan Bellmare,2241,Kashima Antlers,home,1,2,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+2296470,2013-11-23T08:00:00+00:00,2013-11-23,2013,2012,JAP1,32,0,8457,Shonan Bellmare,6631,FC Tokyo,away,1,2,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2296604,2013-11-30T05:00:00+00:00,2013-11-30,2013,2012,JAP1,33,0,8457,Shonan Bellmare,2697,Sanfrecce Hiroshima,away,0,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2296606,2013-12-07T06:30:00+00:00,2013-12-07,2013,2012,JAP1,34,0,8457,Shonan Bellmare,7452,RB Omiya Ardija,home,0,1,regularly_terminated,90,22608,injured,False,,,,,,,,,,,,,0
+2422143,2014-03-02T07:00:00+00:00,2014-03-02,2014,2013,JAP2,1,0,8457,Shonan Bellmare,16190,Montedio Yamagata,home,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2422165,2014-03-09T04:00:00+00:00,2014-03-09,2014,2013,JAP2,2,0,8457,Shonan Bellmare,23581,V-Varen Nagasaki,away,3,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2424915,2014-03-16T07:00:00+00:00,2014-03-16,2014,2013,JAP2,3,0,8457,Shonan Bellmare,16032,Hokkaido Consadole Sapporo,home,2,0,regularly_terminated,90,22608,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+2424991,2014-03-22T04:00:00+00:00,2014-03-22,2014,2013,JAP2,4,0,8457,Shonan Bellmare,13600,FC Gifu,away,3,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2424995,2014-03-30T04:00:00+00:00,2014-03-30,2014,2013,JAP2,5,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,away,4,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2424921,2014-04-05T07:00:00+00:00,2014-04-05,2014,2013,JAP2,6,0,8457,Shonan Bellmare,22171,Fagiano Okayama,home,2,0,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+2424905,2014-04-13T08:00:00+00:00,2014-04-13,2014,2013,JAP2,7,0,8457,Shonan Bellmare,672,JEF United Chiba,away,6,0,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,6,0,1
+2424975,2014-04-20T07:00:00+00:00,2014-04-20,2014,2013,JAP2,8,0,8457,Shonan Bellmare,3935,Oita Trinita,home,4,0,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,4,0,1
+2424806,2014-04-26T05:00:00+00:00,2014-04-26,2014,2013,JAP2,9,0,8457,Shonan Bellmare,943,Yokohama FC,away,3,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2424793,2014-04-29T10:00:00+00:00,2014-04-29,2014,2013,JAP2,10,0,8457,Shonan Bellmare,593,Kyoto Sanga,home,3,0,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+2424790,2014-05-03T07:00:00+00:00,2014-05-03,2014,2013,JAP2,11,0,8457,Shonan Bellmare,21975,Mito HollyHock,away,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2424787,2014-05-06T07:00:00+00:00,2014-05-06,2014,2013,JAP2,12,0,8457,Shonan Bellmare,22179,Tochigi SC,home,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2424763,2014-05-11T07:00:00+00:00,2014-05-11,2014,2013,JAP2,13,0,8457,Shonan Bellmare,22175,Roasso Kumamoto,away,3,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2562748,2014-05-14T10:00:00+00:00,2014-05-14,2015,2014,JL11,12,0,8457,Shonan Bellmare,6632,Kashiwa Reysol,away,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2424762,2014-05-18T07:00:00+00:00,2014-05-18,2014,2013,JAP2,14,0,8457,Shonan Bellmare,9597,Avispa Fukuoka,home,2,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2424885,2014-05-24T04:00:00+00:00,2014-05-24,2014,2013,JAP2,15,0,8457,Shonan Bellmare,20682,Ehime FC,away,0,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2424874,2014-05-31T07:00:00+00:00,2014-05-31,2014,2013,JAP2,16,0,8457,Shonan Bellmare,3734,Tokyo Verdy,home,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2424867,2014-06-07T04:00:00+00:00,2014-06-07,2014,2013,JAP2,17,0,8457,Shonan Bellmare,22173,Kataller Toyama,away,1,0,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+2463691,2014-06-14T07:00:00+00:00,2014-06-14,2014,2013,JAP2,18,0,8457,Shonan Bellmare,28522,Kamatamare Sanuki,home,3,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2424831,2014-06-21T10:00:00+00:00,2014-06-21,2014,2013,JAP2,19,0,8457,Shonan Bellmare,937,Júbilo Iwata,away,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2424841,2014-06-28T10:00:00+00:00,2014-06-28,2014,2013,JAP2,20,0,8457,Shonan Bellmare,23575,Giravanz Kitakyushu,home,2,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2424890,2014-07-05T10:30:00+00:00,2014-07-05,2014,2013,JAP2,21,0,8457,Shonan Bellmare,22178,Thespa Gunma,away,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2616120,2014-07-13T07:00:00+00:00,2014-07-13,2014,2013,JEMP,2,0,8457,Shonan Bellmare,23569,Ryukyu Okinawa,home,2,1,extra_time,120,22608,not in squad,False,,,,,,,,,,,,,0
+2424916,2014-07-20T10:00:00+00:00,2014-07-20,2014,2013,JAP2,22,0,8457,Shonan Bellmare,22175,Roasso Kumamoto,home,2,1,regularly_terminated,90,22608,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+2424908,2014-07-26T10:00:00+00:00,2014-07-26,2014,2013,JAP2,23,0,8457,Shonan Bellmare,22173,Kataller Toyama,home,2,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2425110,2014-07-30T10:00:00+00:00,2014-07-30,2014,2013,JAP2,24,0,8457,Shonan Bellmare,9597,Avispa Fukuoka,away,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2425096,2014-08-03T10:00:00+00:00,2014-08-03,2014,2013,JAP2,25,0,8457,Shonan Bellmare,672,JEF United Chiba,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2425098,2014-08-10T10:00:00+00:00,2014-08-10,2014,2013,JAP2,26,0,8457,Shonan Bellmare,22171,Fagiano Okayama,away,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2425160,2014-08-17T09:00:00+00:00,2014-08-17,2014,2013,JAP2,27,0,8457,Shonan Bellmare,22179,Tochigi SC,away,3,0,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+2597407,2014-08-20T10:00:00+00:00,2014-08-20,2014,2013,JEMP,3,0,8457,Shonan Bellmare,7452,RB Omiya Ardija,away,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2425109,2014-08-24T10:00:00+00:00,2014-08-24,2014,2013,JAP2,28,0,8457,Shonan Bellmare,937,Júbilo Iwata,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2425094,2014-08-31T09:00:00+00:00,2014-08-31,2014,2013,JAP2,29,0,8457,Shonan Bellmare,16190,Montedio Yamagata,away,3,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2425095,2014-09-06T10:00:00+00:00,2014-09-06,2014,2013,JAP2,30,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,home,1,1,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+2500403,2014-09-14T09:00:00+00:00,2014-09-14,2014,2013,JAP2,31,0,8457,Shonan Bellmare,28522,Kamatamare Sanuki,away,2,0,regularly_terminated,90,22608,absent,False,,,,,,,,,,,,,0
+4249356,2014-09-17T11:00:00+00:00,2014-09-17,2014,2013,AG18,2,1,53813,Japan Olympic Team,53808,Iraq Olympic Team,away,1,3,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,0,1,3,0
+2425121,2014-09-20T10:00:00+00:00,2014-09-20,2014,2013,JAP2,32,0,8457,Shonan Bellmare,21975,Mito HollyHock,home,5,2,regularly_terminated,90,22608,absent,False,,,,,,,,,,,,,0
+4249368,2014-09-21T05:00:00+00:00,2014-09-21,2014,2013,AG18,3,1,53813,Japan Olympic Team,115533,Nepal Olympic Team,away,4,0,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2424972,2014-09-23T09:00:00+00:00,2014-09-23,2014,2013,JAP2,33,0,8457,Shonan Bellmare,593,Kyoto Sanga,away,2,2,regularly_terminated,90,22608,absent,False,,,,,,,,,,,,,0
+4248069,2014-09-25T08:00:00+00:00,2014-09-25,2014,2013,AG18,4,1,53813,Japan Olympic Team,113135,Palestine Olympic Team,away,4,0,regularly_terminated,90,,absent,False,,,,,,,,,,,,,0
+4116824,2014-09-28T08:00:00+00:00,2014-09-28,2014,2013,AG18,5,1,53813,Japan Olympic Team,53812,South Korea Olympic Team,away,0,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2424986,2014-09-28T10:00:00+00:00,2014-09-28,2014,2013,JAP2,34,0,8457,Shonan Bellmare,13600,FC Gifu,home,0,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2424947,2014-10-04T10:00:00+00:00,2014-10-04,2014,2013,JAP2,35,0,8457,Shonan Bellmare,20682,Ehime FC,home,3,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+2424969,2014-10-11T07:00:00+00:00,2014-10-11,2014,2013,JAP2,36,0,8457,Shonan Bellmare,3734,Tokyo Verdy,away,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2425038,2014-10-19T07:00:00+00:00,2014-10-19,2014,2013,JAP2,37,0,8457,Shonan Bellmare,23581,V-Varen Nagasaki,home,1,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2425050,2014-10-26T04:00:00+00:00,2014-10-26,2014,2013,JAP2,38,0,8457,Shonan Bellmare,16032,Hokkaido Consadole Sapporo,away,0,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2425014,2014-11-01T10:00:00+00:00,2014-11-01,2014,2013,JAP2,39,0,8457,Shonan Bellmare,22178,Thespa Gunma,home,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2425055,2014-11-09T07:00:00+00:00,2014-11-09,2014,2013,JAP2,40,0,8457,Shonan Bellmare,23575,Giravanz Kitakyushu,away,4,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2425035,2014-11-15T07:00:00+00:00,2014-11-15,2014,2013,JAP2,41,0,8457,Shonan Bellmare,943,Yokohama FC,home,4,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2425069,2014-11-23T05:00:00+00:00,2014-11-23,2014,2013,JAP2,42,0,8457,Shonan Bellmare,3935,Oita Trinita,away,3,2,regularly_terminated,90,22608,played,False,34,0,,0,,0,0,0,0,0,1,1,1
+2582559,2015-02-13T23:00:00+00:00,2015-02-13,14/15,2014,FS,2,1,29810,Japan U21,34658,Singapore U23,away,8,1,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,0,8,1,0
+2528386,2015-03-07T10:00:00+00:00,2015-03-07,2015,2014,JL11,1,0,8457,Shonan Bellmare,828,Urawa Red Diamonds,home,1,3,regularly_terminated,90,22608,played,True,90,1,1,0,0,1,0,1,0,0,1,3,1
+2582387,2015-03-10T23:00:00+00:00,2015-03-10,14/15,2014,FS,1,1,29810,Japan U21,49474,Myanmar U23,home,9,0,regularly_terminated,90,5121,played,True,45,0,,1,,0,0,0,0,0,7,0,0
+2528393,2015-03-14T05:00:00+00:00,2015-03-14,2015,2014,JL11,2,0,8457,Shonan Bellmare,2241,Kashima Antlers,away,2,1,regularly_terminated,90,22608,played,True,90,1,,1,,1,0,1,0,0,2,1,1
+2535600,2015-03-18T10:00:00+00:00,2015-03-18,2015,2014,JAPC,1,0,8457,Shonan Bellmare,10999,Ventforet Kofu,home,1,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2532176,2015-03-22T07:00:00+00:00,2015-03-22,2015,2014,JL11,3,0,8457,Shonan Bellmare,6395,Vegalta Sendai,home,0,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2535611,2015-03-28T08:00:00+00:00,2015-03-28,2015,2014,JAPC,2,0,8457,Shonan Bellmare,22177,Sagan Tosu,away,0,0,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2532183,2015-04-04T05:00:00+00:00,2015-04-04,2015,2014,JL11,4,0,8457,Shonan Bellmare,16190,Montedio Yamagata,away,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2535616,2015-04-08T10:00:00+00:00,2015-04-08,2015,2014,JAPC,3,0,8457,Shonan Bellmare,2697,Sanfrecce Hiroshima,away,2,2,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2532193,2015-04-12T07:00:00+00:00,2015-04-12,2015,2014,JL11,5,0,8457,Shonan Bellmare,6631,FC Tokyo,home,0,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2532205,2015-04-18T09:30:00+00:00,2015-04-18,2015,2014,JL11,6,0,8457,Shonan Bellmare,596,Gamba Osaka,home,0,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+2532210,2015-04-25T06:00:00+00:00,2015-04-25,2015,2014,JL11,7,0,8457,Shonan Bellmare,3828,Yokohama F. Marinos,away,0,3,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2532220,2015-04-29T07:00:00+00:00,2015-04-29,2015,2014,JL11,8,0,8457,Shonan Bellmare,22177,Sagan Tosu,home,4,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+2532225,2015-05-02T04:00:00+00:00,2015-05-02,2015,2014,JL11,9,0,8457,Shonan Bellmare,1066,Nagoya Grampus,away,0,3,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2532239,2015-05-06T08:00:00+00:00,2015-05-06,2015,2014,JL11,10,0,8457,Shonan Bellmare,3958,Vissel Kobe,home,1,1,regularly_terminated,90,22608,played,True,90,1,,0,,1,0,1,0,0,1,1,1
+2562742,2015-05-10T05:00:00+00:00,2015-05-10,2015,2014,JL11,11,0,8457,Shonan Bellmare,10999,Ventforet Kofu,away,1,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2535628,2015-05-20T10:00:00+00:00,2015-05-20,2015,2014,JAPC,5,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,home,2,1,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2562758,2015-05-23T08:00:00+00:00,2015-05-23,2015,2014,JL11,13,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,home,4,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2562821,2015-05-27T10:00:00+00:00,2015-05-27,2015,2014,JAPC,6,0,8457,Shonan Bellmare,8344,Albirex Niigata,away,0,2,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2562774,2015-05-30T10:00:00+00:00,2015-05-30,2015,2014,JL11,14,0,8457,Shonan Bellmare,2697,Sanfrecce Hiroshima,home,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2562823,2015-06-03T10:00:00+00:00,2015-06-03,2015,2014,JAPC,7,0,8457,Shonan Bellmare,6631,FC Tokyo,home,0,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2562781,2015-06-07T07:00:00+00:00,2015-06-07,2015,2014,JL11,15,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,away,1,2,regularly_terminated,90,22608,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+2562788,2015-06-20T07:00:00+00:00,2015-06-20,2015,2014,JL11,16,0,8457,Shonan Bellmare,8344,Albirex Niigata,home,1,3,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2562801,2015-06-26T22:00:00+00:00,2015-06-26,2015,2014,JL11,17,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,away,3,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+2580215,2015-07-01T10:00:00+00:00,2015-07-01,15/16,2015,FS,5,1,29810,Japan U21,36209,Costa Rica U23,home,2,0,regularly_terminated,90,5121,played,True,88,0,,0,,0,0,0,0,0,2,0,0
+2583055,2015-07-11T09:00:00+00:00,2015-07-11,2015,2014,JL12,1,0,8457,Shonan Bellmare,1066,Nagoya Grampus,home,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2583070,2015-07-15T10:00:00+00:00,2015-07-15,2015,2014,JL12,2,0,8457,Shonan Bellmare,3958,Vissel Kobe,away,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2583078,2015-07-19T10:00:00+00:00,2015-07-19,2015,2014,JL12,3,0,8457,Shonan Bellmare,10999,Ventforet Kofu,home,0,2,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2583088,2015-07-25T10:00:00+00:00,2015-07-25,2015,2014,JL12,4,0,8457,Shonan Bellmare,22177,Sagan Tosu,away,1,1,regularly_terminated,90,22608,played,False,45,0,,0,,0,0,0,0,0,0,0,1
+2583092,2015-07-29T10:00:00+00:00,2015-07-29,2015,2014,JL12,5,0,8457,Shonan Bellmare,6632,Kashiwa Reysol,home,3,0,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+3542885,2015-08-02T09:20:00+00:00,2015-08-02,2015,2014,EAFC,7,1,3435,Japan,15457,North Korea,away,1,2,regularly_terminated,90,1231,played,True,90,0,,1,,0,0,0,0,0,1,2,0
+3542887,2015-08-05T09:20:00+00:00,2015-08-05,2015,2014,EAFC,8,1,3435,Japan,3589,South Korea,away,1,1,regularly_terminated,90,1231,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+3542890,2015-08-09T11:10:00+00:00,2015-08-09,2015,2014,EAFC,9,1,3435,Japan,5598,China,away,1,1,regularly_terminated,90,1231,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+2583105,2015-08-12T10:00:00+00:00,2015-08-12,2015,2014,JL12,6,0,8457,Shonan Bellmare,1062,Shimizu S-Pulse,away,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2583109,2015-08-16T09:00:00+00:00,2015-08-16,2015,2014,JL12,7,0,8457,Shonan Bellmare,828,Urawa Red Diamonds,away,0,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2616134,2015-08-22T10:00:00+00:00,2015-08-22,2015,2014,JL12,8,0,8457,Shonan Bellmare,9598,Kawasaki Frontale,home,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2616142,2015-08-30T10:00:00+00:00,2015-08-30,2015,2014,JL12,9,0,8457,Shonan Bellmare,596,Gamba Osaka,away,0,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2578628,2015-09-03T10:25:00+00:00,2015-09-03,14/15,2014,WMQ1,5,1,3435,Japan,16038,Cambodia,home,3,0,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2619173,2015-09-05T09:00:00+00:00,2015-09-05,2015,2014,JEMP,2,0,8457,Shonan Bellmare,36718,Toin University of Yokohama,home,4,3,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2578644,2015-09-08T12:25:00+00:00,2015-09-08,14/15,2014,WMQ1,6,1,3435,Japan,3576,Afghanistan,away,6,0,regularly_terminated,90,1231,played,False,9,0,,0,,0,0,0,0,0,0,0,0
+2616150,2015-09-12T10:00:00+00:00,2015-09-12,2015,2014,JL12,10,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,home,1,1,regularly_terminated,90,22608,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+2616154,2015-09-19T09:30:00+00:00,2015-09-19,2015,2014,JL12,11,0,8457,Shonan Bellmare,6395,Vegalta Sendai,away,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2616164,2015-09-26T06:00:00+00:00,2015-09-26,2015,2014,JL12,12,0,8457,Shonan Bellmare,3828,Yokohama F. Marinos,home,1,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2616175,2015-10-03T07:00:00+00:00,2015-10-03,2015,2014,JL12,13,0,8457,Shonan Bellmare,16190,Montedio Yamagata,home,0,1,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2630759,2015-10-08T13:00:00+00:00,2015-10-08,14/15,2014,WMQ1,7,1,3435,Japan,13674,Syria,away,3,0,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2621795,2015-10-10T05:00:00+00:00,2015-10-10,2015,2014,JEMP,3,0,8457,Shonan Bellmare,25765,Matsumoto Yamaga,home,2,3,regularly_terminated,90,22608,not in squad,False,,,,,,,,,,,,,0
+2633049,2015-10-13T13:30:00+00:00,2015-10-13,15/16,2015,FS,10,1,3435,Japan,3582,Iran,away,1,1,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2616181,2015-10-17T05:00:00+00:00,2015-10-17,2015,2014,JL12,14,0,8457,Shonan Bellmare,6631,FC Tokyo,away,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2616194,2015-10-24T05:00:00+00:00,2015-10-24,2015,2014,JL12,15,0,8457,Shonan Bellmare,2241,Kashima Antlers,home,2,1,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2616202,2015-11-07T05:00:00+00:00,2015-11-07,2015,2014,JL12,16,0,8457,Shonan Bellmare,8344,Albirex Niigata,away,2,0,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2636023,2015-11-12T11:15:00+00:00,2015-11-12,14/15,2014,WMQ1,9,1,3435,Japan,15357,Singapore,away,3,0,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2636038,2015-11-17T12:14:00+00:00,2015-11-17,14/15,2014,WMQ1,10,1,3435,Japan,16038,Cambodia,away,2,0,regularly_terminated,90,1231,played,True,45,0,,0,,0,0,0,0,0,0,0,0
+2616215,2015-11-22T04:30:00+00:00,2015-11-22,2015,2014,JL12,17,0,8457,Shonan Bellmare,2697,Sanfrecce Hiroshima,away,0,5,regularly_terminated,90,22608,played,True,90,0,,0,,0,0,0,0,0,0,5,1
+4782437,2016-01-22T13:30:00+00:00,2016-01-22,2016,2015,23AF,4,1,28642,Japan U23,32341,Iran U23,away,3,0,extra_time,120,5121,played,True,113,0,,0,,0,0,0,0,1,3,0,0
+4782441,2016-01-26T13:30:00+00:00,2016-01-26,2016,2015,23AF,5,1,28642,Japan U23,40739,Iraq U23,away,2,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+4782444,2016-01-30T14:45:00+00:00,2016-01-30,2016,2015,23AF,7,1,28642,Japan U23,34950,South Korea U23,away,3,2,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,0,3,2,0
+2653654,2016-02-24T10:30:00+00:00,2016-02-24,2016,2015,AFCL,1,0,828,Urawa Red Diamonds,8054,Sydney FC,home,2,0,regularly_terminated,90,913,played,False,15,0,,0,,0,0,0,0,0,0,0,1
+2657010,2016-02-27T06:00:00+00:00,2016-02-27,2016,2015,JL11,1,0,828,Urawa Red Diamonds,6632,Kashiwa Reysol,away,2,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2663134,2016-03-02T10:30:00+00:00,2016-03-02,2016,2015,AFCL,2,0,828,Urawa Red Diamonds,311,Pohang Steelers,away,0,1,regularly_terminated,90,913,in squad,False,,,,,,,,,,,,,0
+2659543,2016-03-06T05:00:00+00:00,2016-03-06,2016,2015,JL11,2,0,828,Urawa Red Diamonds,937,Júbilo Iwata,home,1,2,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+2659550,2016-03-12T05:00:00+00:00,2016-03-12,2016,2015,JL11,3,0,828,Urawa Red Diamonds,9597,Avispa Fukuoka,home,2,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2653656,2016-03-16T11:30:00+00:00,2016-03-16,2016,2015,AFCL,3,0,828,Urawa Red Diamonds,10948,Guangzhou FC (1954 - 2024),away,2,2,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2659563,2016-03-20T07:00:00+00:00,2016-03-20,2016,2015,JL11,4,0,828,Urawa Red Diamonds,8457,Shonan Bellmare,away,2,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2676314,2016-03-24T10:34:00+00:00,2016-03-24,14/15,2014,WMQ1,11,1,3435,Japan,3576,Afghanistan,home,5,0,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2678294,2016-03-25T14:36:00+00:00,2016-03-25,15/16,2015,FS,8,1,28642,Japan U23,16418,Mexico U23,away,2,1,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,1,2,1,0
+2676328,2016-03-29T10:30:00+00:00,2016-03-29,14/15,2014,WMQ1,12,1,3435,Japan,13674,Syria,home,5,0,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2659564,2016-04-01T10:30:00+00:00,2016-04-01,2016,2015,JL11,5,0,828,Urawa Red Diamonds,10999,Ventforet Kofu,home,2,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2653657,2016-04-05T10:30:00+00:00,2016-04-05,2016,2015,AFCL,4,0,828,Urawa Red Diamonds,10948,Guangzhou FC (1954 - 2024),home,1,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2659573,2016-04-10T04:00:00+00:00,2016-04-10,2016,2015,JL11,6,0,828,Urawa Red Diamonds,3828,Yokohama F. Marinos,away,0,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2659586,2016-04-16T05:00:00+00:00,2016-04-16,2016,2015,JL11,7,0,828,Urawa Red Diamonds,6395,Vegalta Sendai,home,3,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2653658,2016-04-20T10:00:00+00:00,2016-04-20,2016,2015,AFCL,5,0,828,Urawa Red Diamonds,8054,Sydney FC,away,0,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2659597,2016-04-24T07:00:00+00:00,2016-04-24,2016,2015,JL11,8,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,away,1,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2659601,2016-04-29T05:00:00+00:00,2016-04-29,2016,2015,JL11,9,0,828,Urawa Red Diamonds,1066,Nagoya Grampus,home,4,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2663138,2016-05-03T10:30:00+00:00,2016-05-03,2016,2015,AFCL,6,0,828,Urawa Red Diamonds,311,Pohang Steelers,home,1,1,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2659623,2016-05-08T07:00:00+00:00,2016-05-08,2016,2015,JL11,11,0,828,Urawa Red Diamonds,7452,RB Omiya Ardija,away,1,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2659631,2016-05-14T05:00:00+00:00,2016-05-14,2016,2015,JL11,12,0,828,Urawa Red Diamonds,8344,Albirex Niigata,home,0,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2690755,2016-05-18T10:30:00+00:00,2016-05-18,2016,2015,AFCL,7,0,828,Urawa Red Diamonds,6500,FC Seoul,home,1,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2693409,2016-05-21T14:15:00+00:00,2016-05-21,15/16,2015,FS,2,1,28642,Japan U23,22982,Paraguay U20,away,1,2,regularly_terminated,80,5121,not in squad,False,,,,,,,,,,,,,0
+2693411,2016-05-23T15:15:00+00:00,2016-05-23,15/16,2015,FS,3,1,28642,Japan U23,16373,Portugal U20,away,0,1,regularly_terminated,90,5121,not in squad,False,,,,,,,,,,,,,0
+2690772,2016-05-25T10:30:00+00:00,2016-05-25,2016,2015,AFCL,8,0,828,Urawa Red Diamonds,6500,FC Seoul,away,6,7,penalty_shootout,120,913,played,True,120,0,,0,,0,0,0,0,0,2,3,1
+2693413,2016-05-25T15:15:00+00:00,2016-05-25,15/16,2015,FS,4,1,28642,Japan U23,39099,Guinea U23,away,2,1,regularly_terminated,90,5121,not in squad,False,,,,,,,,,,,,,0
+2691754,2016-05-27T15:15:00+00:00,2016-05-27,15/16,2015,FS,5,1,28642,Japan U23,9565,England U21,away,0,1,regularly_terminated,80,5121,not in squad,False,,,,,,,,,,,,,0
+2659650,2016-05-29T07:00:00+00:00,2016-05-29,2016,2015,JL11,14,0,828,Urawa Red Diamonds,22177,Sagan Tosu,away,0,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2696721,2016-06-03T10:40:00+00:00,2016-06-03,15/16,2015,FS,1,1,3435,Japan,3394,Bulgaria,home,7,2,regularly_terminated,90,1231,played,False,14,0,,0,,0,0,0,0,0,1,1,0
+2696358,2016-06-07T10:30:00+00:00,2016-06-07,15/16,2015,FS,34,1,3435,Japan,3446,Bosnia-Herzegovina,home,1,2,regularly_terminated,90,1231,played,False,45,0,,0,,0,0,0,0,0,0,1,0
+2659654,2016-06-11T10:00:00+00:00,2016-06-11,2016,2015,JL11,15,0,828,Urawa Red Diamonds,2241,Kashima Antlers,home,0,2,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+2659617,2016-06-15T10:00:00+00:00,2016-06-15,2016,2015,JL11,10,0,828,Urawa Red Diamonds,596,Gamba Osaka,away,0,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2659669,2016-06-18T10:00:00+00:00,2016-06-18,2016,2015,JL11,16,0,828,Urawa Red Diamonds,2697,Sanfrecce Hiroshima,away,2,4,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+2659636,2016-06-22T10:30:00+00:00,2016-06-22,2016,2015,JL11,13,0,828,Urawa Red Diamonds,6631,FC Tokyo,home,3,2,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,1,3,2,1
+2659673,2016-06-25T10:00:00+00:00,2016-06-25,2016,2015,JL11,17,0,828,Urawa Red Diamonds,3958,Vissel Kobe,home,3,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2707024,2016-06-29T10:30:00+00:00,2016-06-29,15/16,2015,FS,9,1,28642,Japan U23,28649,South Africa U23,home,4,1,regularly_terminated,90,5121,injured,False,,,,,,,,,,,,,0
+2659688,2016-07-02T10:00:00+00:00,2016-07-02,2016,2015,JL12,1,0,828,Urawa Red Diamonds,9597,Avispa Fukuoka,away,2,1,regularly_terminated,90,913,injured,False,,,,,,,,,,,,,0
+2659690,2016-07-09T10:00:00+00:00,2016-07-09,2016,2015,JL12,2,0,828,Urawa Red Diamonds,6632,Kashiwa Reysol,home,2,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2659699,2016-07-13T10:00:00+00:00,2016-07-13,2016,2015,JL12,3,0,828,Urawa Red Diamonds,6395,Vegalta Sendai,away,1,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2659708,2016-07-17T10:00:00+00:00,2016-07-17,2016,2015,JL12,4,0,828,Urawa Red Diamonds,7452,RB Omiya Ardija,home,2,2,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2659718,2016-07-23T09:30:00+00:00,2016-07-23,2016,2015,JL12,5,0,828,Urawa Red Diamonds,2241,Kashima Antlers,away,2,1,regularly_terminated,90,913,absent,False,,,,,,,,,,,,,0
+2659728,2016-07-30T09:00:00+00:00,2016-07-30,2016,2015,JL12,6,0,828,Urawa Red Diamonds,10999,Ventforet Kofu,away,2,0,regularly_terminated,90,913,absent,False,,,,,,,,,,,,,0
+2688653,2016-08-05T01:00:00+00:00,2016-08-05,2016,2015,OLYM,1,1,53813,Japan Olympic Team,53810,Nigeria Olympic Team,away,4,5,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,0,4,5,0
+2659736,2016-08-06T09:30:00+00:00,2016-08-06,2016,2015,JL12,7,0,828,Urawa Red Diamonds,8457,Shonan Bellmare,home,4,1,regularly_terminated,90,913,absent,False,,,,,,,,,,,,,0
+2688660,2016-08-08T01:00:00+00:00,2016-08-08,2016,2015,OLYM,2,1,53813,Japan Olympic Team,53817,Colombia Olympic Team,away,2,2,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,1,2,2,0
+2688667,2016-08-10T22:01:00+00:00,2016-08-10,2016,2015,OLYM,3,1,53813,Japan Olympic Team,53805,Sweden Olympic Team,away,1,0,regularly_terminated,90,5121,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+2659759,2016-08-13T09:00:00+00:00,2016-08-13,2016,2015,JL12,8,0,828,Urawa Red Diamonds,1066,Nagoya Grampus,away,2,0,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2659772,2016-08-20T10:00:00+00:00,2016-08-20,2016,2015,JL12,9,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,home,1,2,regularly_terminated,90,913,played,False,15,0,,0,,0,0,0,0,0,0,0,1
+2659787,2016-08-27T10:00:00+00:00,2016-08-27,2016,2015,JL12,10,0,828,Urawa Red Diamonds,3958,Vissel Kobe,away,1,2,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2707905,2016-08-31T10:00:00+00:00,2016-08-31,2016,2015,JAPC,8,0,828,Urawa Red Diamonds,3958,Vissel Kobe,away,2,1,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2696973,2016-09-01T10:35:00+00:00,2016-09-01,16/17,2016,WMQ1,1,1,3435,Japan,5147,United Arab Emirates,home,1,2,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2707907,2016-09-04T09:30:00+00:00,2016-09-04,2016,2015,JAPC,9,0,828,Urawa Red Diamonds,3958,Vissel Kobe,home,4,0,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2696979,2016-09-06T12:15:00+00:00,2016-09-06,16/17,2016,WMQ1,2,1,3435,Japan,5676,Thailand,away,2,0,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2659790,2016-09-10T10:00:00+00:00,2016-09-10,2016,2015,JL12,11,0,828,Urawa Red Diamonds,22177,Sagan Tosu,home,2,0,regularly_terminated,90,913,in squad,False,,,,,,,,,,,,,0
+2659800,2016-09-17T10:00:00+00:00,2016-09-17,2016,2015,JL12,12,0,828,Urawa Red Diamonds,6631,FC Tokyo,away,3,1,regularly_terminated,90,913,in squad,False,,,,,,,,,,,,,0
+2659808,2016-09-25T06:00:00+00:00,2016-09-25,2016,2015,JL12,13,0,828,Urawa Red Diamonds,2697,Sanfrecce Hiroshima,home,3,0,regularly_terminated,90,913,played,False,39,0,0,0,0,0,0,0,0,1,1,0,1
+2659817,2016-10-01T05:05:00+00:00,2016-10-01,2016,2015,JL12,14,0,828,Urawa Red Diamonds,596,Gamba Osaka,home,4,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2758493,2016-10-05T10:30:00+00:00,2016-10-05,2016,2015,JAPC,10,0,828,Urawa Red Diamonds,6631,FC Tokyo,away,2,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2696986,2016-10-06T10:35:00+00:00,2016-10-06,16/17,2016,WMQ1,3,1,3435,Japan,3560,Iraq,home,2,1,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2758494,2016-10-09T05:00:00+00:00,2016-10-09,2016,2015,JAPC,11,0,828,Urawa Red Diamonds,6631,FC Tokyo,home,3,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2696992,2016-10-11T09:00:00+00:00,2016-10-11,16/17,2016,WMQ1,4,1,3435,Japan,3433,Australia,away,1,1,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2767539,2016-10-15T04:05:00+00:00,2016-10-15,2016,2015,JAPC,12,0,828,Urawa Red Diamonds,596,Gamba Osaka,away,6,5,penalty_shootout,120,913,played,True,120,0,,0,,0,0,0,0,0,1,1,1
+2659831,2016-10-22T05:00:00+00:00,2016-10-22,2016,2015,JL12,15,0,828,Urawa Red Diamonds,8344,Albirex Niigata,away,2,1,regularly_terminated,90,913,played,True,90,0,0,1,1,0,0,0,0,0,2,1,1
+2659838,2016-10-29T05:00:00+00:00,2016-10-29,2016,2015,JL12,16,0,828,Urawa Red Diamonds,937,Júbilo Iwata,away,1,0,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+2659845,2016-11-03T04:30:00+00:00,2016-11-03,2016,2015,JL12,17,0,828,Urawa Red Diamonds,3828,Yokohama F. Marinos,home,1,1,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+2815355,2016-11-10T23:00:00+00:00,2016-11-10,16/17,2016,FS,8,1,3435,Japan,14165,Oman,home,4,0,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2779880,2016-11-12T10:00:00+00:00,2016-11-12,2016,2015,JEMP,4,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,away,4,7,penalty_shootout,120,913,played,True,120,0,,0,,0,0,0,0,0,3,3,1
+2696998,2016-11-15T10:35:00+00:00,2016-11-15,16/17,2016,WMQ1,5,1,3435,Japan,3807,Saudi Arabia,home,2,1,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2789938,2016-11-29T10:25:00+00:00,2016-11-29,2016,2015,SUNC,2,0,828,Urawa Red Diamonds,2241,Kashima Antlers,away,1,0,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+2789939,2016-12-03T10:30:00+00:00,2016-12-03,2016,2015,SUNC,3,0,828,Urawa Red Diamonds,2241,Kashima Antlers,home,1,2,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+2815374,2017-02-18T04:35:00+00:00,2017-02-18,2017,2016,JASP,1,0,828,Urawa Red Diamonds,2241,Kashima Antlers,away,2,3,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2823352,2017-02-21T08:00:00+00:00,2017-02-21,2017,2016,AFCL,1,0,828,Urawa Red Diamonds,36100,Western Sydney Wanderers,away,4,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2815378,2017-02-25T03:30:00+00:00,2017-02-25,2017,2016,JAP1,1,0,828,Urawa Red Diamonds,3828,Yokohama F. Marinos,away,2,3,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+2823354,2017-02-28T10:30:00+00:00,2017-02-28,2017,2016,AFCL,2,0,828,Urawa Red Diamonds,6500,FC Seoul,home,5,2,regularly_terminated,90,913,in squad,False,,,,,,,,,,,,,0
+2815384,2017-03-04T05:00:00+00:00,2017-03-04,2017,2016,JAP1,2,0,828,Urawa Red Diamonds,1022,Cerezo Osaka,home,3,1,regularly_terminated,90,913,played,True,90,0,0,1,1,0,0,0,0,0,3,1,1
+2818740,2017-03-10T10:30:00+00:00,2017-03-10,2017,2016,JAP1,3,0,828,Urawa Red Diamonds,10999,Ventforet Kofu,home,4,1,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,4,1,1
+2823356,2017-03-15T11:30:00+00:00,2017-03-15,2017,2016,AFCL,3,0,828,Urawa Red Diamonds,27190,Shanghai Port,away,2,3,regularly_terminated,90,913,played,True,90,1,,0,,0,0,0,0,0,2,3,1
+2818755,2017-03-19T08:00:00+00:00,2017-03-19,2017,2016,JAP1,4,0,828,Urawa Red Diamonds,596,Gamba Osaka,away,1,1,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2697003,2017-03-23T15:30:00+00:00,2017-03-23,16/17,2016,WMQ1,6,1,3435,Japan,5147,United Arab Emirates,away,2,0,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2697009,2017-03-28T10:35:00+00:00,2017-03-28,16/17,2016,WMQ1,7,1,3435,Japan,5676,Thailand,home,4,0,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2818762,2017-04-01T07:00:00+00:00,2017-04-01,2017,2016,JAP1,5,0,828,Urawa Red Diamonds,3958,Vissel Kobe,away,3,1,regularly_terminated,90,913,played,True,90,1,1,0,0,0,0,0,0,0,3,1,1
+2818766,2017-04-07T10:30:00+00:00,2017-04-07,2017,2016,JAP1,6,0,828,Urawa Red Diamonds,6395,Vegalta Sendai,home,7,0,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,7,0,1
+2823357,2017-04-11T10:30:00+00:00,2017-04-11,2017,2016,AFCL,4,0,828,Urawa Red Diamonds,27190,Shanghai Port,home,1,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2818777,2017-04-16T05:00:00+00:00,2017-04-16,2017,2016,JAP1,7,0,828,Urawa Red Diamonds,6631,FC Tokyo,away,1,0,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+2818785,2017-04-22T05:00:00+00:00,2017-04-22,2017,2016,JAP1,8,0,828,Urawa Red Diamonds,16032,Hokkaido Consadole Sapporo,home,3,2,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,3,2,1
+2823358,2017-04-26T10:30:00+00:00,2017-04-26,2017,2016,AFCL,5,0,828,Urawa Red Diamonds,36100,Western Sydney Wanderers,home,6,1,regularly_terminated,90,913,in squad,False,,,,,,,,,,,,,0
+2818826,2017-04-30T06:00:00+00:00,2017-04-30,2017,2016,JAP1,9,0,828,Urawa Red Diamonds,7452,RB Omiya Ardija,away,0,1,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+2818833,2017-05-04T05:00:00+00:00,2017-05-04,2017,2016,JAP1,10,0,828,Urawa Red Diamonds,2241,Kashima Antlers,home,0,1,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2823360,2017-05-10T10:00:00+00:00,2017-05-10,2017,2016,AFCL,6,0,828,Urawa Red Diamonds,6500,FC Seoul,away,0,1,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2818845,2017-05-14T05:00:00+00:00,2017-05-14,2017,2016,JAP1,11,0,828,Urawa Red Diamonds,8344,Albirex Niigata,away,6,1,regularly_terminated,90,913,played,True,90,1,1,0,0,0,0,0,0,0,6,1,1
+2818852,2017-05-20T05:00:00+00:00,2017-05-20,2017,2016,JAP1,12,0,828,Urawa Red Diamonds,1062,Shimizu S-Pulse,home,3,3,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,3,3,1
+2853547,2017-05-24T06:00:00+00:00,2017-05-24,2017,2016,AFCL,7,0,828,Urawa Red Diamonds,19684,Jeju SK,away,0,2,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2853551,2017-05-31T10:30:00+00:00,2017-05-31,2017,2016,AFCL,8,0,828,Urawa Red Diamonds,19684,Jeju SK,home,3,0,extra_time,120,913,played,True,120,0,,0,,0,0,0,0,0,3,0,1
+2818877,2017-06-04T10:00:00+00:00,2017-06-04,2017,2016,JAP1,14,0,828,Urawa Red Diamonds,6632,Kashiwa Reysol,away,0,1,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+2901745,2017-06-07T10:25:00+00:00,2017-06-07,16/17,2016,FS,1,1,3435,Japan,13674,Syria,home,1,1,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2697016,2017-06-13T12:25:00+00:00,2017-06-13,16/17,2016,WMQ1,8,1,3435,Japan,3560,Iraq,away,1,1,regularly_terminated,90,1231,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+2818886,2017-06-18T09:30:00+00:00,2017-06-18,2017,2016,JAP1,15,0,828,Urawa Red Diamonds,937,Júbilo Iwata,home,2,4,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,2,4,1
+2849554,2017-06-21T10:00:00+00:00,2017-06-21,2017,2016,JEMP,2,0,828,Urawa Red Diamonds,16005,Iwate Grulla Morioka,home,3,2,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2818895,2017-06-25T10:00:00+00:00,2017-06-25,2017,2016,JAP1,16,0,828,Urawa Red Diamonds,22177,Sagan Tosu,away,1,2,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+2818898,2017-07-01T10:00:00+00:00,2017-07-01,2017,2016,JAP1,17,0,828,Urawa Red Diamonds,2697,Sanfrecce Hiroshima,home,4,3,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,1,4,3,1
+2818863,2017-07-05T10:00:00+00:00,2017-07-05,2017,2016,JAP1,13,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,away,1,4,regularly_terminated,90,913,played,True,80,0,0,0,0,0,0,0,0,0,1,2,1
+2818913,2017-07-09T09:30:00+00:00,2017-07-09,2017,2016,JAP1,18,0,828,Urawa Red Diamonds,8344,Albirex Niigata,home,2,1,regularly_terminated,90,913,not in squad,False,,,,,,,,,,,,,0
+2867387,2017-07-12T10:00:00+00:00,2017-07-12,2017,2016,JEMP,3,0,828,Urawa Red Diamonds,22175,Roasso Kumamoto,home,1,0,regularly_terminated,90,913,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3967607,2017-07-19T12:00:00+00:00,2017-07-19,17/18,2017,A23Q,1,1,28642,Japan U23,34771,Philippines U23,away,8,0,regularly_terminated,90,8813,not in squad,False,,,,,,,,,,,,,0
+3969468,2017-07-21T12:00:00+00:00,2017-07-21,17/18,2017,A23Q,2,1,28642,Japan U23,38229,Cambodia U23,away,2,0,regularly_terminated,90,8813,not in squad,False,,,,,,,,,,,,,0
+2862266,2017-07-22T10:00:00+00:00,2017-07-22,2017,2016,JAP1,22,0,828,Urawa Red Diamonds,1022,Cerezo Osaka,away,2,4,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,2,4,1
+3971199,2017-07-23T12:00:00+00:00,2017-07-23,17/18,2017,A23Q,3,1,28642,Japan U23,35185,China U23,away,1,2,regularly_terminated,90,8813,not in squad,False,,,,,,,,,,,,,0
+2818914,2017-07-29T05:00:00+00:00,2017-07-29,2017,2016,JAP1,19,0,828,Urawa Red Diamonds,16032,Hokkaido Consadole Sapporo,away,0,2,regularly_terminated,90,913,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+2818923,2017-08-05T10:00:00+00:00,2017-08-05,2017,2016,JAP1,20,0,828,Urawa Red Diamonds,7452,RB Omiya Ardija,home,2,2,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+2818936,2017-08-09T10:00:00+00:00,2017-08-09,2017,2016,JAP1,21,0,828,Urawa Red Diamonds,10999,Ventforet Kofu,away,1,0,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+2842171,2017-08-15T10:00:00+00:00,2017-08-15,2017,2016,SURU,1,0,828,Urawa Red Diamonds,17776,Associação Chapecoense de Futebol,home,1,0,regularly_terminated,90,21383,played,False,25,0,,0,,0,0,0,0,0,1,0,1
+2895036,2017-08-19T11:00:00+00:00,2017-08-19,2017,2016,JAP1,23,0,828,Urawa Red Diamonds,6631,FC Tokyo,home,2,1,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+2863286,2017-08-23T10:00:00+00:00,2017-08-23,2017,2016,AFCL,9,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,away,1,3,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2895051,2017-08-27T09:00:00+00:00,2017-08-27,2017,2016,JAP1,24,0,828,Urawa Red Diamonds,1062,Shimizu S-Pulse,away,2,1,regularly_terminated,90,21383,played,True,90,1,1,0,0,0,0,0,0,0,2,1,1
+2902036,2017-08-30T10:00:00+00:00,2017-08-30,2017,2016,JAPC,10,0,828,Urawa Red Diamonds,1022,Cerezo Osaka,away,0,0,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2697022,2017-08-31T10:35:00+00:00,2017-08-31,16/17,2016,WMQ1,9,1,3435,Japan,3433,Australia,home,2,0,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2902040,2017-09-03T09:30:00+00:00,2017-09-03,2017,2016,JAPC,11,0,828,Urawa Red Diamonds,1022,Cerezo Osaka,home,2,2,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2697028,2017-09-05T17:30:00+00:00,2017-09-05,16/17,2016,WMQ1,10,1,3435,Japan,3807,Saudi Arabia,away,0,1,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2895058,2017-09-09T10:00:00+00:00,2017-09-09,2017,2016,JAP1,25,0,828,Urawa Red Diamonds,6632,Kashiwa Reysol,home,1,2,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+2863290,2017-09-13T10:30:00+00:00,2017-09-13,2017,2016,AFCL,10,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,home,4,1,regularly_terminated,90,21383,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+2895073,2017-09-17T07:00:00+00:00,2017-09-17,2017,2016,JAP1,26,0,828,Urawa Red Diamonds,937,Júbilo Iwata,away,1,1,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+2905506,2017-09-20T10:00:00+00:00,2017-09-20,2017,2016,JEMP,4,0,828,Urawa Red Diamonds,2241,Kashima Antlers,home,2,4,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+2895076,2017-09-23T07:00:00+00:00,2017-09-23,2017,2016,JAP1,27,0,828,Urawa Red Diamonds,22177,Sagan Tosu,home,2,2,regularly_terminated,90,21383,played,True,90,0,0,1,0,0,0,0,0,0,2,2,1
+2925304,2017-09-27T12:00:00+00:00,2017-09-27,2017,2016,AFCL,11,0,828,Urawa Red Diamonds,27190,Shanghai Port,away,1,1,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2895108,2017-10-01T05:00:00+00:00,2017-10-01,2017,2016,JAP1,28,0,828,Urawa Red Diamonds,6395,Vegalta Sendai,away,3,2,regularly_terminated,90,21383,played,True,90,0,0,1,1,0,0,0,0,0,3,2,1
+2931685,2017-10-06T10:20:00+00:00,2017-10-06,17/18,2017,FS,11,1,3435,Japan,9171,New Zealand,home,2,1,regularly_terminated,90,1231,played,False,1,0,,0,,0,0,0,0,0,0,0,0
+2924150,2017-10-10T10:30:00+00:00,2017-10-10,17/18,2017,FS,13,1,3435,Japan,14161,Haiti,home,3,3,regularly_terminated,90,1231,played,True,90,0,,0,,0,0,0,0,0,3,3,0
+2895122,2017-10-14T10:00:00+00:00,2017-10-14,2017,2016,JAP1,29,0,828,Urawa Red Diamonds,3958,Vissel Kobe,home,1,1,regularly_terminated,90,21383,in squad,False,,,0,,0,,,,,,,,0
+2925306,2017-10-18T10:30:00+00:00,2017-10-18,2017,2016,AFCL,12,0,828,Urawa Red Diamonds,27190,Shanghai Port,home,1,0,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2895183,2017-10-22T08:00:00+00:00,2017-10-22,2017,2016,JAP1,30,0,828,Urawa Red Diamonds,596,Gamba Osaka,home,3,3,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,3,3,1
+2895149,2017-10-29T07:00:00+00:00,2017-10-29,2017,2016,JAP1,31,0,828,Urawa Red Diamonds,2697,Sanfrecce Hiroshima,away,1,0,regularly_terminated,90,21383,played,True,90,0,0,1,1,0,0,0,0,0,1,0,1
+2895158,2017-11-05T05:00:00+00:00,2017-11-05,2017,2016,JAP1,32,0,828,Urawa Red Diamonds,2241,Kashima Antlers,away,0,1,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+2931574,2017-11-10T12:00:00+00:00,2017-11-10,17/18,2017,FS,14,1,3435,Japan,3439,Brazil,away,1,3,regularly_terminated,90,1231,played,False,4,0,,0,,0,0,0,0,0,0,0,0
+2931575,2017-11-14T19:45:00+00:00,2017-11-14,17/18,2017,FS,15,1,3435,Japan,3382,Belgium,away,0,1,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2936920,2017-11-18T16:15:00+00:00,2017-11-18,2017,2016,AFCL,13,0,828,Urawa Red Diamonds,1114,Al-Hilal SFC,away,1,1,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2936921,2017-11-25T10:15:00+00:00,2017-11-25,2017,2016,AFCL,14,0,828,Urawa Red Diamonds,1114,Al-Hilal SFC,home,1,0,regularly_terminated,90,21383,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2895172,2017-11-29T10:30:00+00:00,2017-11-29,2017,2016,JAP1,33,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,home,0,1,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+2895174,2017-12-02T05:00:00+00:00,2017-12-02,2017,2016,JAP1,34,0,828,Urawa Red Diamonds,3828,Yokohama F. Marinos,home,0,1,regularly_terminated,90,21383,not in squad,False,,,,,,,,,,,,,0
+3542675,2017-12-09T10:15:00+00:00,2017-12-09,2017,2016,EAFC,7,1,3435,Japan,15457,North Korea,home,1,0,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+4044634,2017-12-09T13:00:00+00:00,2017-12-09,17/18,2017,FS,41,1,28642,Japan U23,40464,Thailand U23,away,1,2,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2979777,2017-12-09T16:30:00+00:00,2017-12-09,17/18,2017,KLUB,2,0,828,Urawa Red Diamonds,2524,Al-Jazira Club,away,0,1,regularly_terminated,90,21383,played,True,72,0,,0,,0,0,0,0,0,0,1,1
+4044636,2017-12-11T13:00:00+00:00,2017-12-11,17/18,2017,FS,41,1,28642,Japan U23,64230,North Korea U23,away,4,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+3542677,2017-12-12T10:15:00+00:00,2017-12-12,2017,2016,EAFC,8,1,3435,Japan,5598,China,home,2,1,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2982113,2017-12-12T14:00:00+00:00,2017-12-12,17/18,2017,KLUB,3,0,828,Urawa Red Diamonds,6603,Wydad Casablanca,away,3,2,regularly_terminated,90,21383,in squad,False,,,,,,,,,,,,,0
+2982786,2017-12-15T13:00:00+00:00,2017-12-15,17/18,2017,FS,13,1,28642,Japan U23,33815,Uzbekistan U23,away,5,6,penalty_shootout,90,,not in squad,False,,,,,,,,,,,,,0
+3542679,2017-12-16T10:15:00+00:00,2017-12-16,2017,2016,EAFC,9,1,3435,Japan,3589,South Korea,home,1,4,regularly_terminated,90,1231,not in squad,False,,,,,,,,,,,,,0
+2988795,2018-02-24T05:00:00+00:00,2018-02-24,2018,2017,JAP1,1,0,828,Urawa Red Diamonds,6631,FC Tokyo,away,1,1,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+2988809,2018-03-04T07:00:00+00:00,2018-03-04,2018,2017,JAP1,2,0,828,Urawa Red Diamonds,2697,Sanfrecce Hiroshima,home,1,2,regularly_terminated,90,21383,played,True,90,0,0,1,1,0,0,0,0,1,1,2,1
+2993624,2018-03-07T10:00:00+00:00,2018-03-07,2018,2017,JAPC,1,0,828,Urawa Red Diamonds,1066,Nagoya Grampus,away,4,1,regularly_terminated,90,21383,played,True,90,0,,1,,0,0,0,0,0,4,1,1
+2994584,2018-03-10T05:00:00+00:00,2018-03-10,2018,2017,JAP1,3,0,828,Urawa Red Diamonds,23581,V-Varen Nagasaki,away,1,1,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+2993633,2018-03-14T10:30:00+00:00,2018-03-14,2018,2017,JAPC,2,0,828,Urawa Red Diamonds,596,Gamba Osaka,home,1,4,regularly_terminated,90,21383,played,True,45,0,,0,,0,0,0,0,0,0,2,1
+2994592,2018-03-18T07:00:00+00:00,2018-03-18,2018,2017,JAP1,4,0,828,Urawa Red Diamonds,3828,Yokohama F. Marinos,home,0,1,regularly_terminated,90,21383,injured,False,,,,,,,,,,,,,0
+3011541,2018-03-23T12:20:00+00:00,2018-03-23,17/18,2017,FS,15,1,3435,Japan,3674,Mali,away,1,1,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+3000615,2018-03-27T12:20:00+00:00,2018-03-27,17/18,2017,FS,16,1,3435,Japan,3699,Ukraine,away,1,2,regularly_terminated,90,1231,in squad,False,,,,,,,,,,,,,0
+2994605,2018-04-01T06:00:00+00:00,2018-04-01,2018,2017,JAP1,5,0,828,Urawa Red Diamonds,937,Júbilo Iwata,away,1,2,regularly_terminated,90,21383,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+2993642,2018-04-04T10:00:00+00:00,2018-04-04,2018,2017,JAPC,3,0,828,Urawa Red Diamonds,2697,Sanfrecce Hiroshima,away,0,0,regularly_terminated,90,59839,not in squad,False,,,,,,,,,,,,,0
+2994609,2018-04-07T07:00:00+00:00,2018-04-07,2018,2017,JAP1,6,0,828,Urawa Red Diamonds,6395,Vegalta Sendai,home,1,0,regularly_terminated,90,59839,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+2994621,2018-04-11T10:00:00+00:00,2018-04-11,2018,2017,JAP1,7,0,828,Urawa Red Diamonds,3958,Vissel Kobe,away,3,2,regularly_terminated,90,59839,played,True,90,0,0,0,0,0,0,0,0,0,3,2,1
+2994631,2018-04-15T07:00:00+00:00,2018-04-15,2018,2017,JAP1,8,0,828,Urawa Red Diamonds,1062,Shimizu S-Pulse,home,2,1,regularly_terminated,90,59839,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+2993650,2018-04-18T10:00:00+00:00,2018-04-18,2018,2017,JAPC,4,0,828,Urawa Red Diamonds,596,Gamba Osaka,away,1,0,regularly_terminated,90,59839,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2994636,2018-04-21T07:00:00+00:00,2018-04-21,2018,2017,JAP1,9,0,828,Urawa Red Diamonds,16032,Hokkaido Consadole Sapporo,home,0,0,regularly_terminated,90,59839,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+2994644,2018-04-25T10:00:00+00:00,2018-04-25,2018,2017,JAP1,10,0,828,Urawa Red Diamonds,6632,Kashiwa Reysol,away,0,1,regularly_terminated,90,7573,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+2994656,2018-04-28T07:00:00+00:00,2018-04-28,2018,2017,JAP1,11,0,828,Urawa Red Diamonds,8457,Shonan Bellmare,home,0,1,regularly_terminated,90,7573,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+2994661,2018-05-02T10:00:00+00:00,2018-05-02,2018,2017,JAP1,12,0,828,Urawa Red Diamonds,9598,Kawasaki Frontale,away,2,0,regularly_terminated,90,7573,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+2994673,2018-05-05T08:00:00+00:00,2018-05-05,2018,2017,JAP1,13,0,828,Urawa Red Diamonds,2241,Kashima Antlers,away,0,1,regularly_terminated,90,7573,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+2993658,2018-05-09T10:30:00+00:00,2018-05-09,2018,2017,JAPC,5,0,828,Urawa Red Diamonds,1066,Nagoya Grampus,home,2,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,0
+2994685,2018-05-13T05:00:00+00:00,2018-05-13,2018,2017,JAP1,14,0,828,Urawa Red Diamonds,22177,Sagan Tosu,home,0,0,regularly_terminated,90,7573,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+2993665,2018-05-16T10:00:00+00:00,2018-05-16,2018,2017,JAPC,6,0,828,Urawa Red Diamonds,2697,Sanfrecce Hiroshima,home,1,0,regularly_terminated,90,7573,played,True,72,0,,0,,0,0,0,0,0,0,0,1
+2994688,2018-05-19T05:00:00+00:00,2018-05-19,2018,2017,JAP1,15,0,828,Urawa Red Diamonds,596,Gamba Osaka,away,0,0,regularly_terminated,90,7573,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+3025493,2018-05-30T10:25:00+00:00,2018-05-30,17/18,2017,FS,21,1,3435,Japan,3441,Ghana,home,0,2,regularly_terminated,90,7569,in squad,False,,,,,,,,,,,,,0
+3042052,2018-06-02T06:00:00+00:00,2018-06-02,2018,2017,JAPC,7,0,828,Urawa Red Diamonds,10999,Ventforet Kofu,away,0,2,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,0
+3045333,2018-06-06T10:00:00+00:00,2018-06-06,2018,2017,JEMP,2,0,828,Urawa Red Diamonds,34177,Yokohama Sports & Culture Club,home,3,0,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,0
+2990312,2018-06-08T17:00:00+00:00,2018-06-08,17/18,2017,FS,22,1,3435,Japan,3384,Switzerland,away,0,2,regularly_terminated,90,7569,in squad,False,,,0,,0,,,,,,,,0
+3042056,2018-06-09T07:00:00+00:00,2018-06-09,2018,2017,JAPC,8,0,828,Urawa Red Diamonds,10999,Ventforet Kofu,home,2,1,regularly_terminated,90,7573,not in squad,False,,,,,,,,,,,,,0
+3000204,2018-06-12T13:05:00+00:00,2018-06-12,17/18,2017,FS,23,1,3435,Japan,3581,Paraguay,away,4,2,regularly_terminated,90,7569,played,True,45,0,,0,,0,0,0,0,0,0,1,0
+2977726,2018-06-19T12:00:00+00:00,2018-06-19,2018,2017,FIWC,1,1,3435,Japan,3816,Colombia,away,2,1,regularly_terminated,90,7569,in squad,False,,,0,,0,,,,,,,,0
+2977727,2018-06-24T15:00:00+00:00,2018-06-24,2018,2017,FIWC,2,1,3435,Japan,3499,Senegal,away,2,2,regularly_terminated,90,7569,in squad,False,,,0,,0,,,,,,,,0
+2977731,2018-06-28T14:00:00+00:00,2018-06-28,2018,2017,FIWC,3,1,3435,Japan,3442,Poland,away,0,1,regularly_terminated,90,7569,in squad,False,,,0,,0,,,,,,,,0
+3058403,2018-07-02T18:00:00+00:00,2018-07-02,2018,2017,FIWC,4,1,3435,Japan,3382,Belgium,away,2,3,regularly_terminated,90,7569,in squad,False,,,0,,0,,,,,,,,0
+3047251,2018-07-11T10:00:00+00:00,2018-07-11,2018,2017,JEMP,3,0,828,Urawa Red Diamonds,25765,Matsumoto Yamaga,home,2,1,regularly_terminated,90,7573,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2994704,2018-07-18T10:30:00+00:00,2018-07-18,2018,2017,JAP1,16,0,828,Urawa Red Diamonds,1066,Nagoya Grampus,home,3,1,regularly_terminated,90,7573,played,True,90,2,2,0,0,0,0,0,0,0,3,1,1
+2994712,2018-07-22T10:00:00+00:00,2018-07-22,2018,2017,JAP1,17,0,828,Urawa Red Diamonds,1022,Cerezo Osaka,away,1,1,regularly_terminated,90,7573,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3059300,2018-07-28T18:00:00+00:00,2018-07-28,18/19,2018,BE1,1,0,475,Sint-Truidense VV,520,Cercle Brugge ,home,0,0,regularly_terminated,90,1010,not in squad,False,,,,,,,,,,,,,0
+3059311,2018-08-05T16:00:00+00:00,2018-08-05,18/19,2018,BE1,2,0,475,Sint-Truidense VV,1184,KRC Genk,away,1,1,regularly_terminated,90,1010,played,False,21,1,,0,,0,0,0,0,0,1,0,1
+3084090,2018-08-11T18:00:00+00:00,2018-08-11,18/19,2018,BE1,3,0,475,Sint-Truidense VV,498,KSC Lokeren (-2020),home,1,1,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3090103,2018-08-14T12:00:00+00:00,2018-08-14,2018,2017,AG18,1,1,53813,Japan Olympic Team,115533,Nepal Olympic Team,away,1,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3093380,2018-08-16T09:00:00+00:00,2018-08-16,2018,2017,AG18,2,1,53813,Japan Olympic Team,115535,Pakistan Olympic Team,away,4,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3084099,2018-08-18T18:00:00+00:00,2018-08-18,18/19,2018,BE1,4,0,475,Sint-Truidense VV,28643,SK Beveren,away,2,2,regularly_terminated,90,1010,played,True,90,1,1,0,0,0,0,0,0,1,2,2,1
+3094211,2018-08-19T09:00:00+00:00,2018-08-19,2018,2017,AG18,3,1,53813,Japan Olympic Team,113132,Vietnam Olympic Team,away,0,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3094579,2018-08-24T11:30:00+00:00,2018-08-24,2018,2017,AG18,6,1,53813,Japan Olympic Team,53914,Malaysia Olympia,away,1,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3084105,2018-08-25T16:00:00+00:00,2018-08-25,18/19,2018,BE1,5,0,475,Sint-Truidense VV,3057,Standard Liège,away,2,3,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+3096003,2018-08-27T09:00:00+00:00,2018-08-27,2018,2017,AG18,7,1,53813,Japan Olympic Team,53859,Saudi Arabia Olympic Team,away,2,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3097417,2018-08-29T12:30:00+00:00,2018-08-29,2018,2017,AG18,8,1,53813,Japan Olympic Team,53826,United Arab Emirates Olympic Team,away,1,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3097628,2018-09-01T11:30:00+00:00,2018-09-01,2018,2017,AG18,9,1,53813,Japan Olympic Team,53812,South Korea Olympic Team,away,1,2,extra_time,120,21905,not in squad,False,,,,,,,,,,,,,0
+3084115,2018-09-01T18:00:00+00:00,2018-09-01,18/19,2018,BE1,6,0,475,Sint-Truidense VV,2861,KV Oostende (-2024),home,1,0,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3048017,2018-09-11T10:20:00+00:00,2018-09-11,18/19,2018,FS,2,1,3435,Japan,8497,Costa Rica,home,3,0,regularly_terminated,90,21905,played,True,90,0,0,1,1,0,0,0,0,0,3,0,0
+3099220,2018-09-16T18:00:00+00:00,2018-09-16,18/19,2018,BE1,7,0,475,Sint-Truidense VV,157,KAA Gent,away,2,1,regularly_terminated,90,1010,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+3099225,2018-09-22T18:30:00+00:00,2018-09-22,18/19,2018,BE1,8,0,475,Sint-Truidense VV,1096,Royal Antwerp FC,home,2,0,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3104524,2018-09-26T18:30:00+00:00,2018-09-26,18/19,2018,CCB,2,0,475,Sint-Truidense VV,7776,KFC Duffel (-2020),home,3,0,regularly_terminated,90,1010,in squad,False,,,,,,,,,,,,,0
+3099234,2018-09-30T12:30:00+00:00,2018-09-30,18/19,2018,BE1,9,0,475,Sint-Truidense VV,58,RSC Anderlecht,away,0,0,regularly_terminated,90,1010,played,False,17,0,,0,,0,0,0,0,0,0,0,1
+3099240,2018-10-06T18:00:00+00:00,2018-10-06,18/19,2018,BE1,10,0,475,Sint-Truidense VV,29228,Royal Excel Mouscron (-2022),home,3,1,regularly_terminated,90,1010,played,False,25,0,0,0,0,0,0,0,0,0,2,0,1
+3046397,2018-10-12T10:35:00+00:00,2018-10-12,18/19,2018,FS,3,1,3435,Japan,3577,Panama,home,3,0,regularly_terminated,90,21905,in squad,False,,,,,,,,,,,,,0
+3111049,2018-10-16T10:35:00+00:00,2018-10-16,18/19,2018,FS,4,1,3435,Japan,3449,Uruguay,home,4,3,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,4,3,0
+3099247,2018-10-20T18:00:00+00:00,2018-10-20,18/19,2018,BE1,11,0,475,Sint-Truidense VV,601,KV Kortrijk,away,1,3,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3099257,2018-10-27T18:30:00+00:00,2018-10-27,18/19,2018,BE1,12,0,475,Sint-Truidense VV,2282,Club Brugge KV,home,2,2,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3099263,2018-10-30T19:30:00+00:00,2018-10-30,18/19,2018,BE1,13,0,475,Sint-Truidense VV,172,Royal Charleroi SC,away,0,1,regularly_terminated,90,1010,played,True,75,0,0,0,0,0,0,0,0,0,0,1,1
+3099276,2018-11-04T19:00:00+00:00,2018-11-04,18/19,2018,BE1,14,0,475,Sint-Truidense VV,3508,Zulte Waregem,home,2,1,regularly_terminated,90,1010,played,True,45,0,0,0,0,0,0,0,0,0,0,1,1
+3117059,2018-11-10T19:00:00+00:00,2018-11-10,18/19,2018,BE1,15,0,475,Sint-Truidense VV,1245,KAS Eupen,away,4,1,regularly_terminated,90,1010,in squad,False,,,0,,0,,,,,,,,0
+3114055,2018-11-16T10:30:00+00:00,2018-11-16,18/19,2018,FS,5,1,3435,Japan,3504,Venezuela,home,1,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,1,0
+3115435,2018-11-20T10:20:00+00:00,2018-11-20,18/19,2018,FS,6,1,3435,Japan,3956,Kyrgyzstan,home,4,0,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+3117071,2018-11-25T17:00:00+00:00,2018-11-25,18/19,2018,BE1,16,0,475,Sint-Truidense VV,58,RSC Anderlecht,home,4,2,regularly_terminated,90,1010,in squad,False,,,,,,,,,,,,,0
+3117077,2018-12-01T19:30:00+00:00,2018-12-01,18/19,2018,BE1,17,0,475,Sint-Truidense VV,1096,Royal Antwerp FC,away,3,1,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3117096,2018-12-05T19:30:00+00:00,2018-12-05,18/19,2018,CCB,3,0,475,Sint-Truidense VV,25032,RFC Mandel United,home,3,2,regularly_terminated,90,1010,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+3117085,2018-12-08T19:30:00+00:00,2018-12-08,18/19,2018,BE1,18,0,475,Sint-Truidense VV,3057,Standard Liège,home,1,1,regularly_terminated,90,1010,in squad,False,,,0,,0,,,,,,,,0
+3117172,2018-12-15T19:00:00+00:00,2018-12-15,18/19,2018,BE1,19,0,475,Sint-Truidense VV,498,KSC Lokeren (-2020),away,0,2,regularly_terminated,90,1010,played,False,45,0,0,0,0,0,0,0,0,0,0,1,1
+3135302,2018-12-18T19:45:00+00:00,2018-12-18,18/19,2018,CCB,4,0,475,Sint-Truidense VV,157,KAA Gent,home,1,3,regularly_terminated,90,1010,played,True,58,0,,0,,0,0,0,0,0,0,2,1
+3117180,2018-12-22T19:00:00+00:00,2018-12-22,18/19,2018,BE1,20,0,475,Sint-Truidense VV,601,KV Kortrijk,home,0,0,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+3136363,2018-12-26T13:30:00+00:00,2018-12-26,18/19,2018,BE1,21,0,475,Sint-Truidense VV,2861,KV Oostende (-2024),away,1,1,regularly_terminated,90,1010,played,True,68,0,0,0,0,0,0,0,0,1,1,1,1
+3039732,2019-01-09T11:00:00+00:00,2019-01-09,2019,2018,AFAC,1,1,3435,Japan,14248,Turkmenistan,away,3,2,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+3039735,2019-01-13T13:30:00+00:00,2019-01-13,2019,2018,AFAC,2,1,3435,Japan,14165,Oman,away,1,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,0,0
+3039736,2019-01-17T13:30:00+00:00,2019-01-17,2019,2018,AFAC,3,1,3435,Japan,3563,Uzbekistan,away,2,1,regularly_terminated,90,21905,played,False,5,0,0,0,0,0,0,0,0,0,0,0,0
+3136371,2019-01-18T19:30:00+00:00,2019-01-18,18/19,2018,BE1,22,0,475,Sint-Truidense VV,1184,KRC Genk,home,2,3,regularly_terminated,90,1010,absent,False,,,,,,,,,,,,,0
+3148280,2019-01-21T11:00:00+00:00,2019-01-21,2019,2018,AFAC,4,1,3435,Japan,3807,Saudi Arabia,away,1,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,0,0
+3149931,2019-01-24T13:00:00+00:00,2019-01-24,2019,2018,AFAC,5,1,3435,Japan,8778,Vietnam,away,1,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,0,0
+3139962,2019-01-26T19:00:00+00:00,2019-01-26,18/19,2018,BE1,23,0,475,Sint-Truidense VV,520,Cercle Brugge ,away,2,1,regularly_terminated,90,1010,absent,False,,,,,,,,,,,,,0
+3150996,2019-01-28T14:00:00+00:00,2019-01-28,2019,2018,AFAC,6,1,3435,Japan,3582,Iran,away,3,0,regularly_terminated,90,21905,played,True,60,0,0,0,0,0,0,0,0,0,1,0,0
+3152361,2019-02-01T14:00:00+00:00,2019-02-01,2019,2018,AFAC,7,1,3435,Japan,14162,Qatar,away,1,3,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+3139978,2019-02-03T19:00:00+00:00,2019-02-03,18/19,2018,BE1,24,0,475,Sint-Truidense VV,1245,KAS Eupen,home,4,1,regularly_terminated,90,1010,not in squad,False,,,,,,,,,,,,,0
+3139982,2019-02-09T19:00:00+00:00,2019-02-09,18/19,2018,BE1,25,0,475,Sint-Truidense VV,28643,SK Beveren,home,2,1,regularly_terminated,90,1010,injured,False,,,,,,,,,,,,,0
+3139993,2019-02-16T19:00:00+00:00,2019-02-16,18/19,2018,BE1,26,0,475,Sint-Truidense VV,3508,Zulte Waregem,away,1,1,regularly_terminated,90,1010,injured,False,,,,,,,,,,,,,0
+3140014,2019-02-24T19:00:00+00:00,2019-02-24,18/19,2018,BE1,27,0,475,Sint-Truidense VV,172,Royal Charleroi SC,home,3,1,regularly_terminated,90,1010,injured,False,,,,,,,,,,,,,0
+3140019,2019-03-02T19:30:00+00:00,2019-03-02,18/19,2018,BE1,28,0,475,Sint-Truidense VV,2282,Club Brugge KV,away,0,1,regularly_terminated,90,1010,injured,False,,,,,,,,,,,,,0
+3140026,2019-03-10T17:00:00+00:00,2019-03-10,18/19,2018,BE1,29,0,475,Sint-Truidense VV,29228,Royal Excel Mouscron (-2022),away,1,1,regularly_terminated,90,1010,injured,False,,,,,,,,,,,,,0
+3140038,2019-03-17T17:00:00+00:00,2019-03-17,18/19,2018,BE1,30,0,475,Sint-Truidense VV,157,KAA Gent,home,0,2,regularly_terminated,90,1010,injured,False,,,,,,,,,,,,,0
+3851598,2019-03-22T08:30:00+00:00,2019-03-22,19/20,2019,A23Q,1,1,28642,Japan U23,78560,Macau U23,away,8,0,regularly_terminated,90,20015,injured,False,,,,,,,,,,,,,0
+3160613,2019-03-22T10:20:00+00:00,2019-03-22,18/19,2018,FS,7,1,3435,Japan,3816,Colombia,home,0,1,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+3851596,2019-03-24T08:30:00+00:00,2019-03-24,19/20,2019,A23Q,2,1,28642,Japan U23,68627,Timor-Leste U23,away,6,0,regularly_terminated,90,20015,injured,False,,,,,,,,,,,,,0
+3167753,2019-03-26T10:30:00+00:00,2019-03-26,18/19,2018,FS,8,1,3435,Japan,5233,Bolivia,home,1,0,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+3851595,2019-03-26T12:00:00+00:00,2019-03-26,19/20,2019,A23Q,3,1,28642,Japan U23,49474,Myanmar U23,away,7,0,regularly_terminated,90,20015,injured,False,,,,,,,,,,,,,0
+3169849,2019-03-31T12:30:00+00:00,2019-03-31,18/19,2018,POBE,1,0,475,Sint-Truidense VV,172,Royal Charleroi SC,home,3,1,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3169855,2019-04-03T18:30:00+00:00,2019-04-03,18/19,2018,POBE,2,0,475,Sint-Truidense VV,41274,Beerschot VA,away,2,1,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+3169861,2019-04-06T18:00:00+00:00,2019-04-06,18/19,2018,POBE,3,0,475,Sint-Truidense VV,968,KVC Westerlo,away,2,2,regularly_terminated,90,1010,played,True,65,0,0,0,0,0,0,0,0,0,1,1,1
+3169867,2019-04-13T18:00:00+00:00,2019-04-13,18/19,2018,POBE,4,0,475,Sint-Truidense VV,2861,KV Oostende (-2024),home,1,0,regularly_terminated,90,1010,played,True,90,0,0,1,1,0,0,0,0,0,1,0,1
+3169873,2019-04-20T18:30:00+00:00,2019-04-20,18/19,2018,POBE,5,0,475,Sint-Truidense VV,1245,KAS Eupen,away,1,1,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3169880,2019-04-28T18:00:00+00:00,2019-04-28,18/19,2018,POBE,6,0,475,Sint-Truidense VV,41274,Beerschot VA,home,2,2,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3169884,2019-05-04T16:00:00+00:00,2019-05-04,18/19,2018,POBE,7,0,475,Sint-Truidense VV,172,Royal Charleroi SC,away,0,2,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3169892,2019-05-12T18:00:00+00:00,2019-05-12,18/19,2018,POBE,8,0,475,Sint-Truidense VV,1245,KAS Eupen,home,2,2,regularly_terminated,90,1010,in squad,False,,,0,,0,,,,,,,,0
+3169896,2019-05-15T18:30:00+00:00,2019-05-15,18/19,2018,POBE,9,0,475,Sint-Truidense VV,2861,KV Oostende (-2024),away,1,1,regularly_terminated,90,1010,played,True,90,0,0,1,1,0,0,0,0,0,1,1,1
+3169904,2019-05-18T18:00:00+00:00,2019-05-18,18/19,2018,POBE,10,0,475,Sint-Truidense VV,968,KVC Westerlo,home,2,1,regularly_terminated,90,1010,played,True,21,0,0,0,0,0,0,0,0,0,0,0,1
+3192270,2019-06-01T13:05:00+00:00,2019-06-01,18/19,2018,FS,1,1,28642,Japan U23,22907,England U20,away,2,1,regularly_terminated,90,20015,injured,False,,,,,,,,,,,,,0
+3192928,2019-06-04T14:05:00+00:00,2019-06-04,18/19,2018,FS,50,1,28642,Japan U23,74816,Chile U23,away,6,1,regularly_terminated,90,20015,injured,False,,,,,,,,,,,,,0
+3174555,2019-06-05T10:30:00+00:00,2019-06-05,18/19,2018,FS,9,1,3435,Japan,7149,Trinidad and Tobago,home,0,0,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+3192315,2019-06-07T15:05:00+00:00,2019-06-07,18/19,2018,FS,50,1,28642,Japan U23,16372,Portugal U19,away,0,1,regularly_terminated,90,20015,injured,False,,,,,,,,,,,,,0
+3188009,2019-06-09T10:00:00+00:00,2019-06-09,18/19,2018,FS,10,1,3435,Japan,13951,El Salvador,home,2,0,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+3194038,2019-06-12T13:00:00+00:00,2019-06-12,18/19,2018,FS,48,1,28642,Japan U23,48791,Mexico U22,away,7,6,penalty_shootout,90,20015,not in squad,False,,,,,,,,,,,,,0
+3817687,2019-06-15T14:00:00+00:00,2019-06-15,18/19,2018,FS,5,1,28642,Japan U23,37018,Brazil U23,away,5,6,penalty_shootout,90,20015,not in squad,False,,,,,,,,,,,,,0
+3150755,2019-06-17T23:00:00+00:00,2019-06-17,2019,2018,COPA,1,1,3435,Japan,3700,Chile,away,0,4,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3150756,2019-06-20T23:00:00+00:00,2019-06-20,2019,2018,COPA,2,1,3435,Japan,3449,Uruguay,away,2,2,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3150759,2019-06-24T23:00:00+00:00,2019-06-24,2019,2018,COPA,3,1,3435,Japan,5750,Ecuador,away,1,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3216665,2019-07-27T18:00:00+00:00,2019-07-27,19/20,2019,BE1,1,0,475,Sint-Truidense VV,29228,Royal Excel Mouscron (-2022),home,0,1,regularly_terminated,90,1010,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3216680,2019-08-02T18:30:00+00:00,2019-08-02,19/20,2019,BE1,2,0,475,Sint-Truidense VV,2282,Club Brugge KV,away,0,6,regularly_terminated,90,1010,played,False,34,0,0,0,0,0,0,0,0,0,0,2,1
+3216702,2019-08-11T12:30:00+00:00,2019-08-11,19/20,2019,BE1,3,0,475,Sint-Truidense VV,3057,Standard Liège,home,2,1,regularly_terminated,90,1010,played,False,25,0,0,0,0,0,0,0,0,0,0,0,1
+3203748,2019-08-17T11:00:00+00:00,2019-08-17,19/20,2019,L2,3,0,79,VfB Stuttgart,35,FC St. Pauli,home,2,1,regularly_terminated,90,30352,in squad,False,,,0,,0,,,,,,,,0
+3203771,2019-08-23T16:30:00+00:00,2019-08-23,19/20,2019,L2,4,0,79,VfB Stuttgart,94,FC Erzgebirge Aue,away,0,0,regularly_terminated,90,30352,in squad,False,,,0,,0,,,,,,,,0
+3203780,2019-09-02T18:30:00+00:00,2019-09-02,19/20,2019,L2,5,0,79,VfB Stuttgart,80,VfL Bochum,home,2,1,regularly_terminated,90,30352,in squad,False,,,0,,0,,,,,,,,0
+3253587,2019-09-05T10:20:00+00:00,2019-09-05,19/20,2019,FS,3,1,3435,Japan,3581,Paraguay,home,2,0,regularly_terminated,90,21905,in squad,False,,,,,,,,,,,,,0
+3234790,2019-09-10T12:20:00+00:00,2019-09-10,19/20,2019,WMQ1,4,1,3435,Japan,16423,Myanmar,away,2,0,regularly_terminated,90,21905,in squad,False,,,,,,,,,,,,,0
+3203798,2019-09-14T11:00:00+00:00,2019-09-14,19/20,2019,L2,6,0,79,VfB Stuttgart,109,SSV Jahn Regensburg,away,3,2,regularly_terminated,90,30352,not in squad,False,,,,,,,,,,,,,0
+3203819,2019-09-21T11:00:00+00:00,2019-09-21,19/20,2019,L2,7,0,79,VfB Stuttgart,65,SpVgg Greuther Fürth,home,2,0,regularly_terminated,90,30352,not in squad,False,,,,,,,,,,,,,0
+3203836,2019-09-27T16:30:00+00:00,2019-09-27,19/20,2019,L2,8,0,79,VfB Stuttgart,10,Arminia Bielefeld,away,1,0,regularly_terminated,90,30352,in squad,False,,,0,,0,,,,,,,,0
+3203844,2019-10-04T16:30:00+00:00,2019-10-04,19/20,2019,L2,9,0,79,VfB Stuttgart,108,SV Wehen Wiesbaden,home,1,2,regularly_terminated,90,30352,in squad,False,,,0,,0,,,,,,,,0
+3234875,2019-10-10T10:35:00+00:00,2019-10-10,19/20,2019,WMQ1,5,1,3435,Japan,15739,Mongolia,home,6,0,regularly_terminated,90,21905,played,True,90,1,,0,,0,0,0,0,0,6,0,0
+3234878,2019-10-15T12:15:00+00:00,2019-10-15,19/20,2019,WMQ1,6,1,3435,Japan,13975,Tajikistan,away,3,0,regularly_terminated,90,21905,in squad,False,,,,,,,,,,,,,0
+3203853,2019-10-20T11:30:00+00:00,2019-10-20,19/20,2019,L2,10,0,79,VfB Stuttgart,269,Holstein Kiel,home,0,1,regularly_terminated,90,30352,not in squad,False,,,,,,,,,,,,,0
+3203863,2019-10-26T11:00:00+00:00,2019-10-26,19/20,2019,L2,11,0,79,VfB Stuttgart,41,Hamburger SV,away,2,6,regularly_terminated,90,30352,in squad,False,,,0,,0,,,,,,,,0
+3245524,2019-10-29T17:30:00+00:00,2019-10-29,19/20,2019,DFB,2,0,79,VfB Stuttgart,41,Hamburger SV,away,2,1,extra_time,120,30352,in squad,False,,,0,,0,,,,,,,,0
+3203874,2019-11-03T12:30:00+00:00,2019-11-03,19/20,2019,L2,12,0,79,VfB Stuttgart,129,SG Dynamo Dresden,home,3,1,regularly_terminated,90,30352,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+3203890,2019-11-09T12:00:00+00:00,2019-11-09,19/20,2019,L2,13,0,79,VfB Stuttgart,81,VfL Osnabrück,away,0,1,regularly_terminated,90,30352,in squad,False,,,0,,0,,,,,,,,0
+3234880,2019-11-14T11:18:00+00:00,2019-11-14,19/20,2019,WMQ1,7,1,3435,Japan,3956,Kyrgyzstan,away,2,0,regularly_terminated,90,21905,played,True,77,0,,0,,0,0,0,0,1,2,0,0
+3264129,2019-11-19T10:25:00+00:00,2019-11-19,19/20,2019,FS,9,1,3435,Japan,3504,Venezuela,home,1,4,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3203892,2019-11-24T12:30:00+00:00,2019-11-24,19/20,2019,L2,14,0,79,VfB Stuttgart,48,Karlsruher SC,home,3,0,regularly_terminated,90,30352,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+3203907,2019-12-01T12:30:00+00:00,2019-12-01,19/20,2019,L2,15,0,79,VfB Stuttgart,254,SV Sandhausen,away,1,2,regularly_terminated,90,30352,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3203917,2019-12-09T19:30:00+00:00,2019-12-09,19/20,2019,L2,16,0,79,VfB Stuttgart,4,1.FC Nuremberg,home,3,1,regularly_terminated,90,30352,played,True,90,0,0,0,0,0,0,0,0,1,3,1,1
+3540481,2019-12-10T10:30:00+00:00,2019-12-10,2019,2018,EAFC,7,1,3435,Japan,5598,China,away,2,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3540483,2019-12-14T10:30:00+00:00,2019-12-14,2019,2018,EAFC,8,1,3435,Japan,15977,Hong Kong,away,5,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3203931,2019-12-16T19:30:00+00:00,2019-12-16,19/20,2019,L2,17,0,79,VfB Stuttgart,105,SV Darmstadt 98,away,1,1,regularly_terminated,90,30352,played,True,90,0,0,0,0,0,0,0,0,1,1,1,1
+3540486,2019-12-18T10:30:00+00:00,2019-12-18,2019,2018,EAFC,9,1,3435,Japan,3589,South Korea,away,0,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3203944,2019-12-21T12:00:00+00:00,2019-12-21,19/20,2019,L2,18,0,79,VfB Stuttgart,42,Hannover 96,away,2,2,regularly_terminated,90,30352,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3291946,2020-01-09T13:15:00+00:00,2020-01-09,2020,2019,23AF,1,1,28642,Japan U23,32240,Saudi Arabia U23,away,1,2,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3291954,2020-01-12T13:15:00+00:00,2020-01-12,2020,2019,23AF,2,1,28642,Japan U23,31150,Syria U23,away,1,2,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3291961,2020-01-15T13:15:00+00:00,2020-01-15,2020,2019,23AF,3,1,28642,Japan U23,10830,Qatar U23,away,1,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3203974,2020-01-29T17:30:00+00:00,2020-01-29,19/20,2019,L2,19,0,79,VfB Stuttgart,2036,1.FC Heidenheim 1846,home,3,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,3,0,1
+3203994,2020-02-01T12:00:00+00:00,2020-02-01,19/20,2019,L2,20,0,79,VfB Stuttgart,35,FC St. Pauli,away,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3279214,2020-02-05T17:30:00+00:00,2020-02-05,19/20,2019,DFB,3,0,79,VfB Stuttgart,15,Bayer 04 Leverkusen,away,1,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3204006,2020-02-08T12:00:00+00:00,2020-02-08,19/20,2019,L2,21,0,79,VfB Stuttgart,94,FC Erzgebirge Aue,home,3,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+3204020,2020-02-17T19:30:00+00:00,2020-02-17,19/20,2019,L2,22,0,79,VfB Stuttgart,80,VfL Bochum,away,1,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3204038,2020-02-22T12:00:00+00:00,2020-02-22,19/20,2019,L2,23,0,79,VfB Stuttgart,109,SSV Jahn Regensburg,home,2,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3204060,2020-02-29T12:00:00+00:00,2020-02-29,19/20,2019,L2,24,0,79,VfB Stuttgart,65,SpVgg Greuther Fürth,away,0,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3204070,2020-03-09T19:30:00+00:00,2020-03-09,19/20,2019,L2,25,0,79,VfB Stuttgart,10,Arminia Bielefeld,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3204094,2020-05-17T11:30:00+00:00,2020-05-17,19/20,2019,L2,26,0,79,VfB Stuttgart,108,SV Wehen Wiesbaden,away,1,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3204104,2020-05-24T11:30:00+00:00,2020-05-24,19/20,2019,L2,27,0,79,VfB Stuttgart,269,Holstein Kiel,away,2,3,regularly_terminated,90,10906,played,True,90,0,0,1,1,0,0,0,0,0,2,3,1
+3204111,2020-05-28T18:30:00+00:00,2020-05-28,19/20,2019,L2,28,0,79,VfB Stuttgart,41,Hamburger SV,home,3,2,regularly_terminated,90,10906,played,True,90,1,1,0,0,0,0,0,0,0,3,2,1
+3204132,2020-05-31T11:30:00+00:00,2020-05-31,19/20,2019,L2,29,0,79,VfB Stuttgart,129,SG Dynamo Dresden,away,2,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,2,0,1
+3204143,2020-06-07T11:30:00+00:00,2020-06-07,19/20,2019,L2,30,0,79,VfB Stuttgart,81,VfL Osnabrück,home,0,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+3204167,2020-06-14T11:30:00+00:00,2020-06-14,19/20,2019,L2,31,0,79,VfB Stuttgart,48,Karlsruher SC,away,1,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,1,2,1
+3204168,2020-06-17T16:30:00+00:00,2020-06-17,19/20,2019,L2,32,0,79,VfB Stuttgart,254,SV Sandhausen,home,5,1,regularly_terminated,90,10906,absent,False,,,,,,,,,,,,,0
+3204177,2020-06-21T13:30:00+00:00,2020-06-21,19/20,2019,L2,33,0,79,VfB Stuttgart,4,1.FC Nuremberg,away,6,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,6,0,1
+3204186,2020-06-28T13:30:00+00:00,2020-06-28,19/20,2019,L2,34,0,79,VfB Stuttgart,105,SV Darmstadt 98,home,1,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3422909,2020-09-13T13:30:00+00:00,2020-09-13,20/21,2020,DFB,1,0,79,VfB Stuttgart,30,FC Hansa Rostock,away,1,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3412891,2020-09-19T13:30:00+00:00,2020-09-19,20/21,2020,L1,1,0,79,VfB Stuttgart,60,SC Freiburg,home,2,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+3412907,2020-09-26T13:30:00+00:00,2020-09-26,20/21,2020,L1,2,0,79,VfB Stuttgart,39,1.FSV Mainz 05,away,4,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,4,1,1
+3412927,2020-10-03T13:30:00+00:00,2020-10-03,20/21,2020,L1,3,0,79,VfB Stuttgart,15,Bayer 04 Leverkusen,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,1,1,1
+3464749,2020-10-09T12:00:00+00:00,2020-10-09,20/21,2020,FS,13,1,3435,Japan,3434,Cameroon,away,0,0,regularly_terminated,90,21905,in squad,False,,,,,,,,,,,,,0
+3464750,2020-10-13T14:45:00+00:00,2020-10-13,20/21,2020,FS,14,1,3435,Japan,3591,Ivory Coast,away,1,0,regularly_terminated,90,21905,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+3412940,2020-10-17T13:30:00+00:00,2020-10-17,20/21,2020,L1,4,0,79,VfB Stuttgart,44,Hertha BSC,away,2,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3412963,2020-10-23T18:30:00+00:00,2020-10-23,20/21,2020,L1,5,0,79,VfB Stuttgart,3,1.FC Köln,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3412978,2020-10-30T19:30:00+00:00,2020-10-30,20/21,2020,L1,6,0,79,VfB Stuttgart,33,FC Schalke 04,away,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3412999,2020-11-07T14:30:00+00:00,2020-11-07,20/21,2020,L1,7,0,79,VfB Stuttgart,24,Eintracht Frankfurt,home,2,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3474653,2020-11-13T14:15:00+00:00,2020-11-13,20/21,2020,FS,11,1,3435,Japan,3577,Panama,away,1,0,regularly_terminated,90,21905,played,False,45,0,,0,,0,0,0,0,0,1,0,0
+3468169,2020-11-17T20:00:00+00:00,2020-11-17,20/21,2020,FS,11,1,3435,Japan,6303,Mexico,away,0,2,regularly_terminated,90,21905,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+3413011,2020-11-21T14:30:00+00:00,2020-11-21,20/21,2020,L1,8,0,79,VfB Stuttgart,533,TSG 1899 Hoffenheim,away,3,3,regularly_terminated,90,10906,played,True,90,0,0,1,1,0,0,0,0,0,3,3,1
+3413026,2020-11-28T14:30:00+00:00,2020-11-28,20/21,2020,L1,9,0,79,VfB Stuttgart,27,FC Bayern Munich,home,1,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3413043,2020-12-06T14:30:00+00:00,2020-12-06,20/21,2020,L1,10,0,79,VfB Stuttgart,86,SV Werder Bremen,away,2,1,regularly_terminated,90,10906,played,True,90,0,0,1,0,0,0,0,0,0,2,1,1
+3413054,2020-12-12T14:30:00+00:00,2020-12-12,20/21,2020,L1,11,0,79,VfB Stuttgart,16,Borussia Dortmund,away,5,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,5,1,1
+3413080,2020-12-15T19:30:00+00:00,2020-12-15,20/21,2020,L1,12,0,79,VfB Stuttgart,89,1.FC Union Berlin,home,2,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3413084,2020-12-20T17:00:00+00:00,2020-12-20,20/21,2020,L1,13,0,79,VfB Stuttgart,82,VfL Wolfsburg,away,0,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3485241,2020-12-23T19:45:00+00:00,2020-12-23,20/21,2020,DFB,2,0,79,VfB Stuttgart,60,SC Freiburg,home,1,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3413107,2021-01-02T19:30:00+00:00,2021-01-02,20/21,2020,L1,14,0,79,VfB Stuttgart,23826,RB Leipzig,home,0,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3413124,2021-01-10T14:30:00+00:00,2021-01-10,20/21,2020,L1,15,0,79,VfB Stuttgart,167,FC Augsburg,away,4,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,4,1,1
+3413143,2021-01-16T17:30:00+00:00,2021-01-16,20/21,2020,L1,16,0,79,VfB Stuttgart,18,Borussia Mönchengladbach,home,2,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3413161,2021-01-20T19:30:00+00:00,2021-01-20,20/21,2020,L1,17,0,79,VfB Stuttgart,10,Arminia Bielefeld,away,0,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,3,1
+3413174,2021-01-23T14:30:00+00:00,2021-01-23,20/21,2020,L1,18,0,79,VfB Stuttgart,60,SC Freiburg,away,1,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3413170,2021-01-29T19:30:00+00:00,2021-01-29,20/21,2020,L1,19,0,79,VfB Stuttgart,39,1.FSV Mainz 05,home,2,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3502337,2021-02-03T19:45:00+00:00,2021-02-03,20/21,2020,DFB,3,0,79,VfB Stuttgart,18,Borussia Mönchengladbach,home,1,2,regularly_terminated,90,10906,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+3413145,2021-02-06T14:30:00+00:00,2021-02-06,20/21,2020,L1,20,0,79,VfB Stuttgart,15,Bayer 04 Leverkusen,away,2,5,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,5,1
+3413134,2021-02-13T14:30:00+00:00,2021-02-13,20/21,2020,L1,21,0,79,VfB Stuttgart,44,Hertha BSC,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3413114,2021-02-20T14:30:00+00:00,2021-02-20,20/21,2020,L1,22,0,79,VfB Stuttgart,3,1.FC Köln,away,1,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3413098,2021-02-27T14:30:00+00:00,2021-02-27,20/21,2020,L1,23,0,79,VfB Stuttgart,33,FC Schalke 04,home,5,1,regularly_terminated,90,10906,played,True,90,2,2,2,2,0,0,0,0,1,5,1,1
+3413067,2021-03-06T14:30:00+00:00,2021-03-06,20/21,2020,L1,24,0,79,VfB Stuttgart,24,Eintracht Frankfurt,away,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3413052,2021-03-14T17:00:00+00:00,2021-03-14,20/21,2020,L1,25,0,79,VfB Stuttgart,533,TSG 1899 Hoffenheim,home,2,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3413027,2021-03-20T14:30:00+00:00,2021-03-20,20/21,2020,L1,26,0,79,VfB Stuttgart,27,FC Bayern Munich,away,0,4,regularly_terminated,90,10906,played,True,77,0,0,0,0,0,0,0,0,0,0,4,1
+3533323,2021-03-25T10:20:00+00:00,2021-03-25,20/21,2020,FS,42,1,3435,Japan,3589,South Korea,home,3,0,regularly_terminated,90,21905,played,True,90,1,,0,,0,0,0,0,0,3,0,0
+3539660,2021-03-26T10:00:00+00:00,2021-03-26,20/21,2020,FS,21,1,28642,Japan U23,52540,Argentina U23,home,0,1,regularly_terminated,90,20015,not in squad,False,,,,,,,,,,,,,0
+3539661,2021-03-29T10:45:00+00:00,2021-03-29,20/21,2020,FS,22,1,28642,Japan U23,52540,Argentina U23,home,3,0,regularly_terminated,90,20015,not in squad,False,,,,,,,,,,,,,0
+3234885,2021-03-30T10:30:00+00:00,2021-03-30,19/20,2019,WMQ1,10,1,3435,Japan,15739,Mongolia,home,14,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,14,0,0
+3413008,2021-04-04T13:30:00+00:00,2021-04-04,20/21,2020,L1,27,0,79,VfB Stuttgart,86,SV Werder Bremen,home,1,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3412990,2021-04-10T16:30:00+00:00,2021-04-10,20/21,2020,L1,28,0,79,VfB Stuttgart,16,Borussia Dortmund,home,2,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+3412970,2021-04-17T13:30:00+00:00,2021-04-17,20/21,2020,L1,29,0,79,VfB Stuttgart,89,1.FC Union Berlin,away,1,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3412954,2021-04-21T18:30:00+00:00,2021-04-21,20/21,2020,L1,30,0,79,VfB Stuttgart,82,VfL Wolfsburg,home,1,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3412928,2021-04-25T13:30:00+00:00,2021-04-25,20/21,2020,L1,31,0,79,VfB Stuttgart,23826,RB Leipzig,away,0,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3412918,2021-05-07T18:30:00+00:00,2021-05-07,20/21,2020,L1,32,0,79,VfB Stuttgart,167,FC Augsburg,home,2,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+3412893,2021-05-15T13:30:00+00:00,2021-05-15,20/21,2020,L1,33,0,79,VfB Stuttgart,18,Borussia Mönchengladbach,away,2,1,regularly_terminated,90,10906,played,True,90,1,1,0,0,0,0,0,0,1,2,1,1
+3412882,2021-05-22T13:30:00+00:00,2021-05-22,20/21,2020,L1,34,0,79,VfB Stuttgart,10,Arminia Bielefeld,home,0,2,regularly_terminated,90,10906,absent,False,,,,,,,,,,,,,0
+3234883,2021-05-28T10:20:00+00:00,2021-05-28,19/20,2019,WMQ1,9,1,3435,Japan,16423,Myanmar,home,10,0,regularly_terminated,90,21905,played,True,69,0,0,0,0,0,0,0,0,1,7,0,0
+3234888,2021-06-07T10:30:00+00:00,2021-06-07,19/20,2019,WMQ1,11,1,3435,Japan,13975,Tajikistan,home,4,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3566726,2021-06-11T10:28:00+00:00,2021-06-11,20/21,2020,FS,44,1,3435,Japan,3438,Serbia,home,1,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3234890,2021-06-15T10:25:00+00:00,2021-06-15,19/20,2019,WMQ1,12,1,3435,Japan,3956,Kyrgyzstan,home,5,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3611959,2021-07-12T10:30:00+00:00,2021-07-12,21/22,2021,FS,9,1,28642,Japan U23,28376,Honduras U23,home,3,1,regularly_terminated,90,20015,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+3618636,2021-07-17T10:20:00+00:00,2021-07-17,21/22,2021,FS,15,1,28642,Japan U23,35742,Spain U23,home,1,1,regularly_terminated,90,21905,played,True,45,0,,0,,0,0,0,0,0,1,0,0
+3586354,2021-07-22T11:00:00+00:00,2021-07-22,2021,2020,OLYM,1,1,53813,Japan Olympic Team,53811,South Africa Olympic team,home,1,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,1,1,0,0
+3586371,2021-07-25T11:00:00+00:00,2021-07-25,2021,2020,OLYM,2,1,53813,Japan Olympic Team,53815,Mexico Olympic Team,home,2,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,1,0
+3586379,2021-07-28T11:30:00+00:00,2021-07-28,2021,2020,OLYM,3,1,53813,Japan Olympic Team,53860,France Olympic Team,home,4,0,regularly_terminated,90,21905,played,True,72,0,0,0,0,0,0,0,0,0,3,0,0
+3628147,2021-07-31T09:00:00+00:00,2021-07-31,2021,2020,OLYM,4,1,53813,Japan Olympic Team,53827,New Zealand Olympic Team,home,4,2,penalty_shootout,120,21905,played,True,120,0,0,0,0,0,0,0,0,0,0,0,0
+3635812,2021-08-03T11:00:00+00:00,2021-08-03,2021,2020,OLYM,5,1,53813,Japan Olympic Team,53824,Spain Olympic Team,home,0,1,extra_time,120,21905,played,True,120,0,0,0,0,0,0,0,0,0,0,1,0
+3639113,2021-08-06T09:00:00+00:00,2021-08-06,2021,2020,OLYM,6,1,53813,Japan Olympic Team,53815,Mexico Olympic Team,home,1,3,regularly_terminated,90,21905,played,True,80,0,0,0,0,0,0,0,0,1,1,3,0
+3601613,2021-08-07T13:30:00+00:00,2021-08-07,21/22,2021,DFB,1,0,79,VfB Stuttgart,222,BFC Dynamo,away,6,0,regularly_terminated,90,10906,absent,False,,,,,,,,,,,,,0
+3588143,2021-08-14T13:30:00+00:00,2021-08-14,21/22,2021,L1,1,0,79,VfB Stuttgart,65,SpVgg Greuther Fürth,home,5,1,regularly_terminated,90,10906,played,True,90,1,1,0,0,0,0,0,0,0,5,1,1
+3588149,2021-08-20T18:30:00+00:00,2021-08-20,21/22,2021,L1,2,0,79,VfB Stuttgart,23826,RB Leipzig,away,0,4,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,4,1
+3588170,2021-08-28T13:30:00+00:00,2021-08-28,21/22,2021,L1,3,0,79,VfB Stuttgart,60,SC Freiburg,home,2,3,regularly_terminated,90,10906,played,True,90,0,0,1,1,0,0,0,0,0,2,3,1
+3625683,2021-09-02T10:14:00+00:00,2021-09-02,19/20,2019,WMQ1,13,1,3435,Japan,14165,Oman,home,0,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,0,1,0
+3625691,2021-09-07T15:00:00+00:00,2021-09-07,19/20,2019,WMQ1,14,1,3435,Japan,5598,China,away,1,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,0,0
+3588176,2021-09-12T13:30:00+00:00,2021-09-12,21/22,2021,L1,4,0,79,VfB Stuttgart,24,Eintracht Frankfurt,away,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3588196,2021-09-19T13:30:00+00:00,2021-09-19,21/22,2021,L1,5,0,79,VfB Stuttgart,15,Bayer 04 Leverkusen,home,1,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3588218,2021-09-26T13:30:00+00:00,2021-09-26,21/22,2021,L1,6,0,79,VfB Stuttgart,80,VfL Bochum,away,0,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,0,0,1
+3588224,2021-10-02T13:30:00+00:00,2021-10-02,21/22,2021,L1,7,0,79,VfB Stuttgart,533,TSG 1899 Hoffenheim,home,3,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+3625696,2021-10-07T17:00:00+00:00,2021-10-07,19/20,2019,WMQ1,15,1,3435,Japan,3807,Saudi Arabia,away,0,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,0,1,0
+3625701,2021-10-12T10:14:00+00:00,2021-10-12,19/20,2019,WMQ1,16,1,3435,Japan,3433,Australia,home,2,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,1,0
+3588242,2021-10-16T16:30:00+00:00,2021-10-16,21/22,2021,L1,8,0,79,VfB Stuttgart,18,Borussia Mönchengladbach,away,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3588259,2021-10-24T15:30:00+00:00,2021-10-24,21/22,2021,L1,9,0,79,VfB Stuttgart,89,1.FC Union Berlin,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3651892,2021-10-27T18:45:00+00:00,2021-10-27,21/22,2021,DFB,2,0,79,VfB Stuttgart,3,1.FC Köln,home,0,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3588281,2021-10-31T14:30:00+00:00,2021-10-31,21/22,2021,L1,10,0,79,VfB Stuttgart,167,FC Augsburg,away,1,4,regularly_terminated,90,10906,played,True,90,0,0,1,1,0,0,0,0,0,1,4,1
+3588286,2021-11-06T14:30:00+00:00,2021-11-06,21/22,2021,L1,11,0,79,VfB Stuttgart,10,Arminia Bielefeld,home,0,1,regularly_terminated,90,10906,played,True,72,0,0,0,0,0,0,0,0,0,0,1,1
+3625715,2021-11-11T12:00:00+00:00,2021-11-11,19/20,2019,WMQ1,17,1,3435,Japan,8778,Vietnam,away,1,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,0,0
+3625720,2021-11-16T16:00:00+00:00,2021-11-16,19/20,2019,WMQ1,18,1,3435,Japan,14165,Oman,away,1,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,1,1,0,0
+3588301,2021-11-20T14:30:00+00:00,2021-11-20,21/22,2021,L1,12,0,79,VfB Stuttgart,16,Borussia Dortmund,away,1,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3588323,2021-11-26T19:30:00+00:00,2021-11-26,21/22,2021,L1,13,0,79,VfB Stuttgart,39,1.FSV Mainz 05,home,2,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+3588341,2021-12-05T14:30:00+00:00,2021-12-05,21/22,2021,L1,14,0,79,VfB Stuttgart,44,Hertha BSC,home,2,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3588348,2021-12-11T17:30:00+00:00,2021-12-11,21/22,2021,L1,15,0,79,VfB Stuttgart,82,VfL Wolfsburg,away,2,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+3588378,2021-12-14T17:30:00+00:00,2021-12-14,21/22,2021,L1,16,0,79,VfB Stuttgart,27,FC Bayern Munich,home,0,5,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,5,1
+3588388,2021-12-19T16:30:00+00:00,2021-12-19,21/22,2021,L1,17,0,79,VfB Stuttgart,3,1.FC Köln,away,0,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3588408,2022-01-08T14:30:00+00:00,2022-01-08,21/22,2021,L1,18,0,79,VfB Stuttgart,65,SpVgg Greuther Fürth,away,0,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+3588422,2022-01-15T14:30:00+00:00,2022-01-15,21/22,2021,L1,19,0,79,VfB Stuttgart,23826,RB Leipzig,home,0,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3588440,2022-01-22T14:30:00+00:00,2022-01-22,21/22,2021,L1,20,0,79,VfB Stuttgart,60,SC Freiburg,away,0,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3625725,2022-01-27T10:00:00+00:00,2022-01-27,19/20,2019,WMQ1,19,1,3435,Japan,5598,China,home,2,0,regularly_terminated,90,21905,played,True,73,0,0,0,0,0,0,0,0,0,2,0,0
+3625731,2022-02-01T10:14:00+00:00,2022-02-01,19/20,2019,WMQ1,20,1,3435,Japan,3807,Saudi Arabia,home,2,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,0,0
+3588457,2022-02-05T14:30:00+00:00,2022-02-05,21/22,2021,L1,21,0,79,VfB Stuttgart,24,Eintracht Frankfurt,home,2,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+3588465,2022-02-12T17:30:00+00:00,2022-02-12,21/22,2021,L1,22,0,79,VfB Stuttgart,15,Bayer 04 Leverkusen,away,2,4,regularly_terminated,90,10906,played,True,71,0,0,0,0,0,0,0,0,1,1,2,1
+3588484,2022-02-19T14:30:00+00:00,2022-02-19,21/22,2021,L1,23,0,79,VfB Stuttgart,80,VfL Bochum,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3588495,2022-02-25T19:30:00+00:00,2022-02-25,21/22,2021,L1,24,0,79,VfB Stuttgart,533,TSG 1899 Hoffenheim,away,1,2,regularly_terminated,90,10906,played,True,90,1,1,0,0,0,0,0,0,0,1,2,1
+3588511,2022-03-05T17:30:00+00:00,2022-03-05,21/22,2021,L1,25,0,79,VfB Stuttgart,18,Borussia Mönchengladbach,home,3,2,regularly_terminated,90,10906,played,True,90,1,1,0,0,0,0,0,0,0,3,2,1
+3588529,2022-03-12T14:30:00+00:00,2022-03-12,21/22,2021,L1,26,0,79,VfB Stuttgart,89,1.FC Union Berlin,away,1,1,regularly_terminated,90,10906,played,True,85,0,0,0,0,0,0,0,0,0,0,1,1
+3588547,2022-03-19T14:30:00+00:00,2022-03-19,21/22,2021,L1,27,0,79,VfB Stuttgart,167,FC Augsburg,home,3,2,regularly_terminated,90,10906,played,True,64,0,0,0,0,0,0,0,0,0,1,2,1
+3625737,2022-03-24T09:10:00+00:00,2022-03-24,19/20,2019,WMQ1,21,1,3435,Japan,3433,Australia,away,2,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,0,0
+3625743,2022-03-29T10:35:00+00:00,2022-03-29,19/20,2019,WMQ1,22,1,3435,Japan,8778,Vietnam,home,1,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3588570,2022-04-02T13:30:00+00:00,2022-04-02,21/22,2021,L1,28,0,79,VfB Stuttgart,10,Arminia Bielefeld,away,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3588584,2022-04-08T18:30:00+00:00,2022-04-08,21/22,2021,L1,29,0,79,VfB Stuttgart,16,Borussia Dortmund,home,0,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3588595,2022-04-16T13:30:00+00:00,2022-04-16,21/22,2021,L1,30,0,79,VfB Stuttgart,39,1.FSV Mainz 05,away,0,0,regularly_terminated,90,10906,injured,False,,,,,,,,,,,,,0
+3588612,2022-04-24T15:30:00+00:00,2022-04-24,21/22,2021,L1,31,0,79,VfB Stuttgart,44,Hertha BSC,away,0,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,0,2,1
+3588629,2022-04-30T13:30:00+00:00,2022-04-30,21/22,2021,L1,32,0,79,VfB Stuttgart,82,VfL Wolfsburg,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,1,1,1
+3588649,2022-05-08T15:30:00+00:00,2022-05-08,21/22,2021,L1,33,0,79,VfB Stuttgart,27,FC Bayern Munich,away,2,2,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,2,2,1
+3588672,2022-05-14T13:30:00+00:00,2022-05-14,21/22,2021,L1,34,0,79,VfB Stuttgart,3,1.FC Köln,home,2,1,regularly_terminated,90,10906,played,True,90,1,1,0,0,0,0,0,0,0,2,1,1
+3815420,2022-06-02T10:00:00+00:00,2022-06-02,21/22,2021,FS,36,1,3435,Japan,3581,Paraguay,home,4,1,regularly_terminated,90,21905,played,True,45,0,0,0,0,0,0,0,0,0,2,0,0
+3815421,2022-06-06T10:20:00+00:00,2022-06-06,21/22,2021,FS,2,1,3435,Japan,3439,Brazil,home,0,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,1,0,1,0
+3815477,2022-06-10T09:55:00+00:00,2022-06-10,21/22,2021,FS,3,1,3435,Japan,3441,Ghana,home,4,1,regularly_terminated,90,21905,played,True,69,0,,0,,0,0,0,0,0,2,1,0
+3834272,2022-06-14T09:55:00+00:00,2022-06-14,21/22,2021,FS,4,1,3435,Japan,3670,Tunisia,home,0,3,regularly_terminated,90,21905,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+3798389,2022-07-19T10:20:00+00:00,2022-07-19,2022,2021,EAFC,1,1,3435,Japan,15977,Hong Kong,home,6,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3798394,2022-07-24T10:20:00+00:00,2022-07-24,2022,2021,EAFC,2,1,3435,Japan,5598,China,home,0,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3885591,2022-07-27T10:20:00+00:00,2022-07-27,2022,2021,EAFC,3,1,3435,Japan,3589,South Korea,home,3,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3825593,2022-07-29T16:01:00+00:00,2022-07-29,22/23,2022,DFB,1,0,79,VfB Stuttgart,129,SG Dynamo Dresden,away,1,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,1,1,0,1
+3839033,2022-08-07T13:30:00+00:00,2022-08-07,22/23,2022,L1,1,0,79,VfB Stuttgart,23826,RB Leipzig,home,1,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3839060,2022-08-13T13:30:00+00:00,2022-08-13,22/23,2022,L1,2,0,79,VfB Stuttgart,86,SV Werder Bremen,away,2,2,regularly_terminated,90,10906,played,True,90,1,1,0,0,0,0,0,0,0,2,2,1
+3839087,2022-08-20T13:30:00+00:00,2022-08-20,22/23,2022,L1,3,0,79,VfB Stuttgart,60,SC Freiburg,home,0,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3839099,2022-08-28T13:30:00+00:00,2022-08-28,22/23,2022,L1,4,0,79,VfB Stuttgart,3,1.FC Köln,away,0,0,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,0,1
+3839113,2022-09-03T13:30:00+00:00,2022-09-03,22/23,2022,L1,5,0,79,VfB Stuttgart,33,FC Schalke 04,home,1,1,regularly_terminated,90,27329,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3839114,2022-09-10T13:30:00+00:00,2022-09-10,22/23,2022,L1,6,0,79,VfB Stuttgart,27,FC Bayern Munich,away,2,2,regularly_terminated,90,10906,played,True,75,0,0,0,0,0,0,0,0,0,1,2,1
+3839140,2022-09-17T13:30:00+00:00,2022-09-17,22/23,2022,L1,7,0,79,VfB Stuttgart,24,Eintracht Frankfurt,home,1,3,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3845675,2022-09-23T12:25:00+00:00,2022-09-23,21/22,2021,FS,5,1,3435,Japan,3505,United States,away,2,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,0,0
+3884450,2022-09-27T11:55:00+00:00,2022-09-27,21/22,2021,FS,6,1,3435,Japan,5750,Ecuador,away,0,0,regularly_terminated,90,21905,played,False,23,0,0,0,0,0,0,0,0,0,0,0,0
+3839155,2022-10-01T13:30:00+00:00,2022-10-01,22/23,2022,L1,8,0,79,VfB Stuttgart,82,VfL Wolfsburg,away,2,3,regularly_terminated,90,10906,played,True,68,0,0,0,0,0,0,0,0,0,2,2,1
+3839166,2022-10-09T17:30:00+00:00,2022-10-09,22/23,2022,L1,9,0,79,VfB Stuttgart,89,1.FC Union Berlin,home,0,1,regularly_terminated,90,10906,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+3839183,2022-10-15T13:30:00+00:00,2022-10-15,22/23,2022,L1,10,0,79,VfB Stuttgart,80,VfL Bochum,home,4,1,regularly_terminated,90,27329,played,True,90,1,1,0,0,0,0,0,0,0,4,1,1
+3918224,2022-10-19T18:45:00+00:00,2022-10-19,22/23,2022,DFB,2,0,79,VfB Stuttgart,10,Arminia Bielefeld,home,6,0,regularly_terminated,90,27329,played,True,70,1,1,0,0,0,0,0,0,0,6,0,1
+3839195,2022-10-22T13:30:00+00:00,2022-10-22,22/23,2022,L1,11,0,79,VfB Stuttgart,16,Borussia Dortmund,away,0,5,regularly_terminated,90,27329,played,True,90,0,0,0,0,0,0,0,0,0,0,5,1
+3839219,2022-10-29T13:30:00+00:00,2022-10-29,22/23,2022,L1,12,0,79,VfB Stuttgart,167,FC Augsburg,home,2,1,regularly_terminated,90,27329,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+3839236,2022-11-04T19:30:00+00:00,2022-11-04,22/23,2022,L1,13,0,79,VfB Stuttgart,18,Borussia Mönchengladbach,away,1,3,regularly_terminated,90,27329,played,True,90,0,0,0,0,0,0,0,0,0,1,3,1
+3839256,2022-11-08T19:30:00+00:00,2022-11-08,22/23,2022,L1,14,0,79,VfB Stuttgart,44,Hertha BSC,home,2,1,regularly_terminated,90,27329,played,True,82,0,0,0,0,0,0,0,0,0,1,1,1
+3839258,2022-11-12T14:30:00+00:00,2022-11-12,22/23,2022,L1,15,0,79,VfB Stuttgart,15,Bayer 04 Leverkusen,away,0,2,regularly_terminated,90,27329,injured,False,,,,,,,,,,,,,0
+3966112,2022-11-17T13:40:00+00:00,2022-11-17,21/22,2021,FS,7,1,3435,Japan,3510,Canada,away,1,2,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+3788843,2022-11-23T13:00:00+00:00,2022-11-23,2022,2021,FIWC,1,1,3435,Japan,3262,Germany,away,2,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,1,0
+3788868,2022-11-27T10:00:00+00:00,2022-11-27,2022,2021,FIWC,2,1,3435,Japan,8497,Costa Rica,away,0,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,1,0,1,0
+3788893,2022-12-01T19:00:00+00:00,2022-12-01,2022,2021,FIWC,3,1,3435,Japan,3375,Spain,away,2,1,regularly_terminated,90,21905,played,False,3,0,0,0,0,0,0,0,0,0,0,0,0
+3970790,2022-12-05T15:00:00+00:00,2022-12-05,2022,2021,FIWC,4,1,3435,Japan,3556,Croatia,away,2,4,penalty_shootout,120,21905,played,True,120,0,0,0,0,0,0,0,0,0,1,1,0
+3839284,2023-01-21T14:30:00+00:00,2023-01-21,22/23,2022,L1,16,0,79,VfB Stuttgart,39,1.FSV Mainz 05,home,1,1,regularly_terminated,90,588,played,True,90,0,0,1,1,0,0,0,0,0,1,1,1
+3839298,2023-01-24T19:30:00+00:00,2023-01-24,22/23,2022,L1,17,0,79,VfB Stuttgart,533,TSG 1899 Hoffenheim,away,2,2,regularly_terminated,90,588,played,True,90,1,1,0,0,0,0,0,0,0,2,2,1
+3839314,2023-01-27T19:30:00+00:00,2023-01-27,22/23,2022,L1,18,0,79,VfB Stuttgart,23826,RB Leipzig,away,1,2,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3949449,2023-01-31T17:00:00+00:00,2023-01-31,22/23,2022,DFB,3,0,79,VfB Stuttgart,127,SC Paderborn 07,away,2,1,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+3839338,2023-02-05T14:30:00+00:00,2023-02-05,22/23,2022,L1,19,0,79,VfB Stuttgart,86,SV Werder Bremen,home,0,2,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,0,2,1
+3839350,2023-02-11T14:30:00+00:00,2023-02-11,22/23,2022,L1,20,0,79,VfB Stuttgart,60,SC Freiburg,away,1,2,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3839374,2023-02-18T14:30:00+00:00,2023-02-18,22/23,2022,L1,21,0,79,VfB Stuttgart,3,1.FC Köln,home,3,0,regularly_terminated,90,588,played,True,90,0,0,1,1,0,0,0,0,0,3,0,1
+3839391,2023-02-25T17:30:00+00:00,2023-02-25,22/23,2022,L1,22,0,79,VfB Stuttgart,33,FC Schalke 04,away,1,2,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3839401,2023-03-04T17:30:00+00:00,2023-03-04,22/23,2022,L1,23,0,79,VfB Stuttgart,27,FC Bayern Munich,home,1,2,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,1,2,1
+3839415,2023-03-11T14:30:00+00:00,2023-03-11,22/23,2022,L1,24,0,79,VfB Stuttgart,24,Eintracht Frankfurt,away,1,1,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+3839437,2023-03-18T14:30:00+00:00,2023-03-18,22/23,2022,L1,25,0,79,VfB Stuttgart,82,VfL Wolfsburg,home,0,1,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+4025316,2023-03-24T10:30:00+00:00,2023-03-24,22/23,2022,FS,12,1,3435,Japan,3449,Uruguay,home,1,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,1,0
+4021636,2023-03-28T10:20:00+00:00,2023-03-28,22/23,2022,FS,7,1,3435,Japan,3816,Colombia,home,1,2,regularly_terminated,90,21905,played,False,45,0,0,0,0,0,0,0,0,0,0,1,0
+3839449,2023-04-01T13:30:00+00:00,2023-04-01,22/23,2022,L1,26,0,79,VfB Stuttgart,89,1.FC Union Berlin,away,0,3,regularly_terminated,90,588,played,True,90,0,0,0,0,0,0,0,0,0,0,3,1
+4027698,2023-04-05T16:30:00+00:00,2023-04-05,22/23,2022,DFB,4,0,79,VfB Stuttgart,4,1.FC Nuremberg,away,1,0,regularly_terminated,90,20940,played,True,90,0,0,0,0,0,0,0,0,0,1,0,1
+3839471,2023-04-09T15:30:00+00:00,2023-04-09,22/23,2022,L1,27,0,79,VfB Stuttgart,80,VfL Bochum,away,3,2,regularly_terminated,90,20940,played,True,90,0,0,0,0,0,0,0,0,0,3,2,1
+3839489,2023-04-15T13:30:00+00:00,2023-04-15,22/23,2022,L1,28,0,79,VfB Stuttgart,16,Borussia Dortmund,home,3,3,regularly_terminated,90,20940,played,True,90,0,0,0,0,0,0,0,0,1,3,3,1
+3839508,2023-04-21T18:30:00+00:00,2023-04-21,22/23,2022,L1,29,0,79,VfB Stuttgart,167,FC Augsburg,away,1,1,regularly_terminated,90,20940,played,True,90,1,1,0,0,0,0,0,0,0,1,1,1
+3839517,2023-04-29T13:30:00+00:00,2023-04-29,22/23,2022,L1,30,0,79,VfB Stuttgart,18,Borussia Mönchengladbach,home,2,1,regularly_terminated,90,20940,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4055298,2023-05-03T18:45:00+00:00,2023-05-03,22/23,2022,DFB,5,0,79,VfB Stuttgart,24,Eintracht Frankfurt,home,2,3,regularly_terminated,90,20940,played,True,78,0,0,0,0,0,0,0,0,0,1,3,1
+3839535,2023-05-06T13:30:00+00:00,2023-05-06,22/23,2022,L1,31,0,79,VfB Stuttgart,44,Hertha BSC,away,1,2,regularly_terminated,90,20940,played,True,90,0,0,0,0,0,0,0,0,1,1,2,1
+3839554,2023-05-14T13:30:00+00:00,2023-05-14,22/23,2022,L1,32,0,79,VfB Stuttgart,15,Bayer 04 Leverkusen,home,1,1,regularly_terminated,90,20940,played,True,90,0,0,1,0,0,0,0,0,0,1,1,1
+3839567,2023-05-21T13:30:00+00:00,2023-05-21,22/23,2022,L1,33,0,79,VfB Stuttgart,39,1.FSV Mainz 05,away,4,1,regularly_terminated,90,20940,played,True,90,1,1,1,1,0,0,0,0,1,4,1,1
+3839590,2023-05-27T13:30:00+00:00,2023-05-27,22/23,2022,L1,34,0,79,VfB Stuttgart,533,TSG 1899 Hoffenheim,home,1,1,regularly_terminated,90,20940,played,True,90,0,0,1,1,0,0,0,0,0,1,1,1
+4081759,2023-06-01T18:45:00+00:00,2023-06-01,22/23,2022,L1PO,1,0,79,VfB Stuttgart,41,Hamburger SV,home,3,0,regularly_terminated,90,20940,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+4081760,2023-06-05T18:45:00+00:00,2023-06-05,22/23,2022,L1PO,2,0,79,VfB Stuttgart,41,Hamburger SV,away,3,1,regularly_terminated,90,20940,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+4074437,2023-06-15T10:10:00+00:00,2023-06-15,22/23,2022,FS,30,1,3435,Japan,13951,El Salvador,home,6,0,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+4074438,2023-06-20T09:55:00+00:00,2023-06-20,22/23,2022,FS,4,1,3435,Japan,3584,Peru,home,4,1,regularly_terminated,90,21905,played,True,81,0,0,1,1,0,0,0,0,0,4,0,0
+4088601,2023-08-12T11:00:00+00:00,2023-08-12,23/24,2023,DFB,1,0,79,VfB Stuttgart,834,TSG Balingen,away,4,0,regularly_terminated,90,20940,played,True,90,1,1,0,0,0,0,0,0,0,4,0,1
+4087937,2023-08-19T14:00:00+00:00,2023-08-19,23/24,2023,GB1,2,0,31,Liverpool FC,989,AFC Bournemouth,home,3,1,regularly_terminated,90,118,played,False,27,0,0,0,0,0,0,0,0,0,0,0,1
+4087952,2023-08-27T15:30:00+00:00,2023-08-27,23/24,2023,GB1,3,0,31,Liverpool FC,762,Newcastle United,away,2,1,regularly_terminated,90,118,played,True,58,0,0,0,0,0,0,0,0,0,0,1,1
+4087960,2023-09-03T13:00:00+00:00,2023-09-03,23/24,2023,GB1,4,0,31,Liverpool FC,405,Aston Villa,home,3,0,regularly_terminated,90,118,played,False,3,0,0,0,0,0,0,0,0,0,0,0,1
+4082538,2023-09-09T18:45:00+00:00,2023-09-09,23/24,2023,FS,21,1,3435,Japan,3262,Germany,away,4,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,4,1,0
+4115027,2023-09-12T12:20:00+00:00,2023-09-12,23/24,2023,FS,21,1,3435,Japan,3381,Turkiye,away,4,2,regularly_terminated,90,21905,played,False,27,0,0,0,0,0,0,0,0,0,1,0,0
+4087972,2023-09-16T11:30:00+00:00,2023-09-16,23/24,2023,GB1,5,0,31,Liverpool FC,543,Wolverhampton Wanderers,away,3,1,regularly_terminated,90,118,in squad,False,,,0,,0,,,,,,,,0
+4172113,2023-09-21T16:45:00+00:00,2023-09-21,23/24,2023,EL,1,0,31,Liverpool FC,413,LASK,away,3,1,regularly_terminated,90,118,played,True,61,0,0,0,0,0,0,0,0,0,1,1,1
+4095068,2023-09-24T13:00:00+00:00,2023-09-24,23/24,2023,GB1,6,0,31,Liverpool FC,379,West Ham United,home,3,1,regularly_terminated,90,118,played,False,2,0,0,0,0,0,0,0,0,0,0,0,1
+4188453,2023-09-27T18:45:00+00:00,2023-09-27,23/24,2023,CGB,3,0,31,Liverpool FC,1003,Leicester City,home,3,1,regularly_terminated,90,118,played,True,90,0,0,1,1,0,0,0,0,1,3,1,1
+4095143,2023-09-30T16:30:00+00:00,2023-09-30,23/24,2023,GB1,7,0,31,Liverpool FC,148,Tottenham Hotspur,away,1,2,regularly_terminated,90,118,played,False,17,0,0,0,0,0,0,0,0,0,0,1,1
+4172111,2023-10-05T19:00:00+00:00,2023-10-05,23/24,2023,EL,2,0,31,Liverpool FC,3948,Union Saint-Gilloise,home,2,0,regularly_terminated,90,118,played,True,45,0,0,0,0,0,0,0,0,0,1,0,1
+4095147,2023-10-08T13:00:00+00:00,2023-10-08,23/24,2023,GB1,8,0,31,Liverpool FC,1237,Brighton & Hove Albion,away,2,2,regularly_terminated,90,118,in squad,False,,,0,,0,,,,,,,,0
+4154970,2023-10-13T10:35:00+00:00,2023-10-13,23/24,2023,FS,23,1,3435,Japan,3510,Canada,home,4,1,regularly_terminated,90,21905,played,True,61,0,0,0,0,0,0,0,0,0,4,0,0
+4155802,2023-10-17T10:10:00+00:00,2023-10-17,23/24,2023,FS,23,1,3435,Japan,3670,Tunisia,home,2,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,0,0
+4095160,2023-10-21T11:30:00+00:00,2023-10-21,23/24,2023,GB1,9,0,31,Liverpool FC,29,Everton FC,home,2,0,regularly_terminated,90,118,in squad,False,,,0,,0,,,,,,,,0
+4172112,2023-10-26T19:00:00+00:00,2023-10-26,23/24,2023,EL,3,0,31,Liverpool FC,415,FC Toulouse,home,5,1,regularly_terminated,90,118,played,True,90,1,1,0,0,0,0,0,0,0,5,1,1
+4095172,2023-10-29T14:00:00+00:00,2023-10-29,23/24,2023,GB1,10,0,31,Liverpool FC,703,Nottingham Forest,home,3,0,regularly_terminated,90,118,played,False,10,0,0,0,0,0,0,0,0,0,0,0,1
+4220940,2023-11-01T19:45:00+00:00,2023-11-01,23/24,2023,CGB,4,0,31,Liverpool FC,989,AFC Bournemouth,away,2,1,regularly_terminated,90,118,played,True,61,0,0,0,0,0,0,0,0,0,1,0,1
+4095180,2023-11-05T16:30:00+00:00,2023-11-05,23/24,2023,GB1,11,0,31,Liverpool FC,1031,Luton Town,away,1,1,regularly_terminated,90,118,in squad,False,,,0,,0,,,,,,,,0
+4172119,2023-11-09T17:45:00+00:00,2023-11-09,23/24,2023,EL,4,0,31,Liverpool FC,415,FC Toulouse,away,2,3,regularly_terminated,90,118,played,True,45,0,0,0,0,0,0,0,0,1,0,1,1
+4095192,2023-11-12T14:00:00+00:00,2023-11-12,23/24,2023,GB1,12,0,31,Liverpool FC,1148,Brentford FC,home,3,0,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,0,3,0,1
+4204132,2023-11-16T10:02:00+00:00,2023-11-16,23/24,2023,WMQ1,3,1,3435,Japan,16423,Myanmar,home,5,0,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+4195034,2023-11-21T14:45:00+00:00,2023-11-21,23/24,2023,WMQ1,4,1,3435,Japan,13674,Syria,away,5,0,regularly_terminated,90,21905,played,True,83,0,0,0,0,0,0,0,0,0,5,0,0
+4095201,2023-11-25T12:30:00+00:00,2023-11-25,23/24,2023,GB1,13,0,31,Liverpool FC,281,Manchester City,away,1,1,regularly_terminated,90,118,played,False,5,0,0,0,0,0,0,0,0,1,0,0,1
+4172110,2023-11-30T20:00:00+00:00,2023-11-30,23/24,2023,EL,5,0,31,Liverpool FC,413,LASK,home,4,0,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,0,4,0,1
+4095211,2023-12-03T14:00:00+00:00,2023-12-03,23/24,2023,GB1,14,0,31,Liverpool FC,931,Fulham FC,home,4,3,regularly_terminated,90,118,played,False,7,1,1,0,0,0,0,0,0,0,2,0,1
+4095221,2023-12-06T19:30:00+00:00,2023-12-06,23/24,2023,GB1,15,0,31,Liverpool FC,350,Sheffield United,away,2,0,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,1,2,0,1
+4095228,2023-12-09T12:30:00+00:00,2023-12-09,23/24,2023,GB1,16,0,31,Liverpool FC,873,Crystal Palace,away,2,1,regularly_terminated,90,118,played,True,45,0,0,0,0,0,0,0,0,0,0,0,1
+4172116,2023-12-14T17:45:00+00:00,2023-12-14,23/24,2023,EL,6,0,31,Liverpool FC,3948,Union Saint-Gilloise,away,1,2,regularly_terminated,90,118,played,True,45,0,0,0,0,0,0,0,0,0,1,2,1
+4095241,2023-12-17T16:30:00+00:00,2023-12-17,23/24,2023,GB1,17,0,31,Liverpool FC,985,Manchester United,home,0,0,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,1,0,0,1
+4221837,2023-12-20T20:00:00+00:00,2023-12-20,23/24,2023,CGB,5,0,31,Liverpool FC,379,West Ham United,home,5,1,regularly_terminated,90,118,played,True,60,0,0,0,0,0,0,0,0,0,2,0,1
+4095249,2023-12-23T17:30:00+00:00,2023-12-23,23/24,2023,GB1,18,0,31,Liverpool FC,11,Arsenal FC,home,1,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,1,1,1,1
+4095260,2023-12-26T17:30:00+00:00,2023-12-26,23/24,2023,GB1,19,0,31,Liverpool FC,1132,Burnley FC,away,2,0,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,0,2,0,1
+4205620,2024-01-01T05:00:00+00:00,2024-01-01,23/24,2023,FS,27,1,3435,Japan,5676,Thailand,home,5,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+4095269,2024-01-01T20:00:00+00:00,2024-01-01,23/24,2023,GB1,20,0,31,Liverpool FC,762,Newcastle United,home,4,2,regularly_terminated,90,118,played,True,75,0,0,0,0,0,0,0,0,1,2,1,1
+4246527,2024-01-07T16:30:00+00:00,2024-01-07,23/24,2023,FAC,5,0,31,Liverpool FC,11,Arsenal FC,away,2,0,regularly_terminated,90,118,absent,False,,,,,,,,,,,,,0
+4246516,2024-01-10T20:00:00+00:00,2024-01-10,23/24,2023,CGB,6,0,31,Liverpool FC,931,Fulham FC,home,2,1,regularly_terminated,90,118,absent,False,,,,,,,,,,,,,0
+4078207,2024-01-14T11:30:00+00:00,2024-01-14,2023,2022,AFAC,1,1,3435,Japan,8778,Vietnam,away,4,2,regularly_terminated,90,21905,played,True,90,0,0,1,1,0,0,0,0,0,4,2,0
+4078209,2024-01-19T11:30:00+00:00,2024-01-19,2023,2022,AFAC,2,1,3435,Japan,3560,Iraq,away,1,2,regularly_terminated,90,21905,played,True,90,1,1,0,0,0,0,0,0,0,1,2,0
+4095276,2024-01-21T16:30:00+00:00,2024-01-21,23/24,2023,GB1,21,0,31,Liverpool FC,989,AFC Bournemouth,away,4,0,regularly_terminated,90,118,absent,False,,,,,,,,,,,,,0
+4078211,2024-01-24T11:30:00+00:00,2024-01-24,2023,2022,AFAC,3,1,3435,Japan,13958,Indonesia,away,3,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,1,3,1,0
+4246518,2024-01-24T20:00:00+00:00,2024-01-24,23/24,2023,CGB,7,0,31,Liverpool FC,931,Fulham FC,away,1,1,regularly_terminated,90,118,absent,False,,,,,,,,,,,,,0
+4269001,2024-01-28T14:30:00+00:00,2024-01-28,23/24,2023,FAC,7,0,31,Liverpool FC,1123,Norwich City,home,5,2,regularly_terminated,90,118,absent,False,,,,,,,,,,,,,0
+4274566,2024-01-31T11:30:00+00:00,2024-01-31,2023,2022,AFAC,4,1,3435,Japan,7214,Bahrain,away,3,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,3,1,0
+4095294,2024-01-31T20:15:00+00:00,2024-01-31,23/24,2023,GB1,22,0,31,Liverpool FC,631,Chelsea FC,home,4,1,regularly_terminated,90,118,absent,False,,,,,,,,,,,,,0
+4280471,2024-02-03T11:30:00+00:00,2024-02-03,2023,2022,AFAC,5,1,3435,Japan,3582,Iran,away,1,2,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,1,2,0
+4095297,2024-02-04T16:30:00+00:00,2024-02-04,23/24,2023,GB1,23,0,31,Liverpool FC,11,Arsenal FC,away,1,3,regularly_terminated,90,118,absent,False,,,,,,,,,,,,,0
+4095313,2024-02-10T15:00:00+00:00,2024-02-10,23/24,2023,GB1,24,0,31,Liverpool FC,1132,Burnley FC,home,3,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,1,3,1,1
+4095320,2024-02-17T12:30:00+00:00,2024-02-17,23/24,2023,GB1,25,0,31,Liverpool FC,1148,Brentford FC,away,4,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,1,4,1,1
+4095336,2024-02-21T19:30:00+00:00,2024-02-21,23/24,2023,GB1,26,0,31,Liverpool FC,1031,Luton Town,home,4,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,0,4,1,1
+4273822,2024-02-25T15:00:00+00:00,2024-02-25,23/24,2023,CGB,8,0,31,Liverpool FC,631,Chelsea FC,neutral,1,0,extra_time,120,118,played,True,120,0,0,0,0,0,0,0,0,0,1,0,1
+4285025,2024-02-28T20:00:00+00:00,2024-02-28,23/24,2023,FAC,9,0,31,Liverpool FC,180,Southampton FC,home,3,0,regularly_terminated,90,118,injured,False,,,,,,,,,,,,,0
+4095347,2024-03-02T15:00:00+00:00,2024-03-02,23/24,2023,GB1,27,0,31,Liverpool FC,703,Nottingham Forest,away,1,0,regularly_terminated,90,118,played,False,30,0,0,0,0,0,0,0,0,0,1,0,1
+4295483,2024-03-07T17:45:00+00:00,2024-03-07,23/24,2023,EL,9,0,31,Liverpool FC,197,AC Sparta Praha,away,5,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,0,5,1,1
+4095356,2024-03-10T15:45:00+00:00,2024-03-10,23/24,2023,GB1,28,0,31,Liverpool FC,281,Manchester City,home,1,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,0,1,1,1
+4295490,2024-03-14T20:00:00+00:00,2024-03-14,23/24,2023,EL,10,0,31,Liverpool FC,197,AC Sparta Praha,home,6,1,regularly_terminated,90,118,played,True,45,0,0,0,0,0,0,0,0,0,4,1,1
+4300788,2024-03-17T15:30:00+00:00,2024-03-17,23/24,2023,FAC,10,0,31,Liverpool FC,985,Manchester United,away,3,4,extra_time,120,118,played,True,120,0,0,0,0,0,0,0,0,0,3,4,1
+4233112,2024-03-21T10:23:00+00:00,2024-03-21,23/24,2023,WMQ1,5,1,3435,Japan,15457,North Korea,home,1,0,regularly_terminated,90,21905,played,False,32,0,0,0,0,0,0,0,0,0,0,0,0
+4233130,2024-03-26T08:00:00+00:00,2024-03-26,23/24,2023,WMQ1,6,1,3435,Japan,15457,North Korea,away,3,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+4095374,2024-03-31T13:00:00+00:00,2024-03-31,23/24,2023,GB1,30,0,31,Liverpool FC,1237,Brighton & Hove Albion,home,2,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,1,2,1,1
+4095388,2024-04-04T18:30:00+00:00,2024-04-04,23/24,2023,GB1,31,0,31,Liverpool FC,350,Sheffield United,home,3,1,regularly_terminated,90,118,injured,False,,,,,,,,,,,,,0
+4095396,2024-04-07T14:30:00+00:00,2024-04-07,23/24,2023,GB1,32,0,31,Liverpool FC,985,Manchester United,away,2,2,regularly_terminated,90,118,played,True,69,0,0,0,0,0,0,0,0,0,1,2,1
+4312040,2024-04-11T19:00:00+00:00,2024-04-11,23/24,2023,EL,11,0,31,Liverpool FC,800,Atalanta BC,home,0,3,regularly_terminated,90,118,played,True,76,0,0,0,0,0,0,0,0,0,0,2,1
+4095405,2024-04-14T13:00:00+00:00,2024-04-14,23/24,2023,GB1,33,0,31,Liverpool FC,873,Crystal Palace,home,0,1,regularly_terminated,90,118,played,True,45,0,0,0,0,0,0,0,0,0,0,1,1
+4312044,2024-04-18T19:00:00+00:00,2024-04-18,23/24,2023,EL,12,0,31,Liverpool FC,800,Atalanta BC,away,1,0,regularly_terminated,90,118,in squad,False,,,0,,0,,,,,,,,0
+4095414,2024-04-21T15:30:00+00:00,2024-04-21,23/24,2023,GB1,34,0,31,Liverpool FC,931,Fulham FC,away,3,1,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,0,3,1,1
+4095364,2024-04-24T19:00:00+00:00,2024-04-24,23/24,2023,GB1,29,0,31,Liverpool FC,29,Everton FC,away,0,2,regularly_terminated,90,118,played,False,27,0,0,0,0,0,0,0,0,0,0,0,1
+4095428,2024-04-27T11:30:00+00:00,2024-04-27,23/24,2023,GB1,35,0,31,Liverpool FC,379,West Ham United,away,2,2,regularly_terminated,90,118,played,True,79,0,0,0,0,0,0,0,0,1,2,2,1
+4095436,2024-05-05T15:30:00+00:00,2024-05-05,23/24,2023,GB1,36,0,31,Liverpool FC,148,Tottenham Hotspur,home,4,2,regularly_terminated,90,118,played,True,65,0,0,0,0,0,0,0,0,0,4,0,1
+4095442,2024-05-13T19:00:00+00:00,2024-05-13,23/24,2023,GB1,37,0,31,Liverpool FC,405,Aston Villa,away,3,3,regularly_terminated,90,118,played,True,76,0,0,0,0,0,0,0,0,0,3,1,1
+4095458,2024-05-19T15:00:00+00:00,2024-05-19,23/24,2023,GB1,38,0,31,Liverpool FC,543,Wolverhampton Wanderers,home,2,0,regularly_terminated,90,118,played,True,90,0,0,0,0,0,0,0,0,1,2,0,1
+4233149,2024-06-06T12:10:00+00:00,2024-06-06,23/24,2023,WMQ1,7,1,3435,Japan,16423,Myanmar,away,5,0,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+4233168,2024-06-11T10:14:00+00:00,2024-06-11,23/24,2023,WMQ1,8,1,3435,Japan,13674,Syria,home,5,0,regularly_terminated,90,21905,played,True,62,0,0,0,0,0,0,0,0,0,3,0,0
+4361262,2024-08-17T11:30:00+00:00,2024-08-17,24/25,2024,GB1,1,0,31,Liverpool FC,677,Ipswich Town,away,2,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4361276,2024-08-25T15:30:00+00:00,2024-08-25,24/25,2024,GB1,2,0,31,Liverpool FC,1148,Brentford FC,home,2,0,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4361296,2024-09-01T15:00:00+00:00,2024-09-01,24/25,2024,GB1,3,0,31,Liverpool FC,985,Manchester United,away,3,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4430657,2024-09-05T10:35:00+00:00,2024-09-05,23/24,2023,WMQ1,9,1,3435,Japan,5598,China,home,7,0,regularly_terminated,90,21905,played,True,71,1,1,0,0,0,0,0,0,0,4,0,0
+4430667,2024-09-10T16:00:00+00:00,2024-09-10,23/24,2023,WMQ1,10,1,3435,Japan,7214,Bahrain,away,5,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,5,0,0
+4361355,2024-09-14T14:00:00+00:00,2024-09-14,24/25,2024,GB1,4,0,31,Liverpool FC,703,Nottingham Forest,home,0,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4445100,2024-09-17T19:00:00+00:00,2024-09-17,24/25,2024,CL,1,0,31,Liverpool FC,5,AC Milan,away,3,1,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4361365,2024-09-21T14:00:00+00:00,2024-09-21,24/25,2024,GB1,5,0,31,Liverpool FC,989,AFC Bournemouth,home,3,0,regularly_terminated,90,34822,not in squad,False,,,,,,,,,,,,,0
+4448983,2024-09-25T19:00:00+00:00,2024-09-25,24/25,2024,CGB,3,0,31,Liverpool FC,379,West Ham United,home,5,1,regularly_terminated,90,34822,played,True,82,0,0,0,0,0,0,0,0,0,3,1,1
+4361379,2024-09-28T16:30:00+00:00,2024-09-28,24/25,2024,GB1,6,0,31,Liverpool FC,543,Wolverhampton Wanderers,away,2,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4445050,2024-10-02T19:00:00+00:00,2024-10-02,24/25,2024,CL,2,0,31,Liverpool FC,1025,Bologna FC 1909,home,2,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4361385,2024-10-05T11:30:00+00:00,2024-10-05,24/25,2024,GB1,7,0,31,Liverpool FC,873,Crystal Palace,away,1,0,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4430718,2024-10-10T18:00:00+00:00,2024-10-10,23/24,2023,WMQ1,11,1,3435,Japan,3807,Saudi Arabia,away,2,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,0,0
+4430723,2024-10-15T10:35:00+00:00,2024-10-15,23/24,2023,WMQ1,12,1,3435,Japan,3433,Australia,home,1,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+4361393,2024-10-20T15:30:00+00:00,2024-10-20,24/25,2024,GB1,8,0,31,Liverpool FC,631,Chelsea FC,home,2,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4445060,2024-10-23T19:00:00+00:00,2024-10-23,24/25,2024,CL,3,0,31,Liverpool FC,23826,RB Leipzig,away,1,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4361400,2024-10-27T16:30:00+00:00,2024-10-27,24/25,2024,GB1,9,0,31,Liverpool FC,11,Arsenal FC,away,2,2,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4468618,2024-10-30T19:30:00+00:00,2024-10-30,24/25,2024,CGB,4,0,31,Liverpool FC,1237,Brighton & Hove Albion,away,3,2,regularly_terminated,90,34822,played,True,64,0,0,0,0,0,0,0,0,1,2,0,1
+4361413,2024-11-02T15:00:00+00:00,2024-11-02,24/25,2024,GB1,10,0,31,Liverpool FC,1237,Brighton & Hove Albion,home,2,1,regularly_terminated,90,34822,played,False,13,0,0,0,0,0,0,0,0,0,0,0,1
+4445048,2024-11-05T20:00:00+00:00,2024-11-05,24/25,2024,CL,4,0,31,Liverpool FC,15,Bayer 04 Leverkusen,home,4,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4361424,2024-11-09T20:00:00+00:00,2024-11-09,24/25,2024,GB1,11,0,31,Liverpool FC,405,Aston Villa,home,2,0,regularly_terminated,90,34822,played,False,3,0,0,0,0,0,0,0,0,0,0,0,1
+4430725,2024-11-15T12:00:00+00:00,2024-11-15,23/24,2023,WMQ1,13,1,3435,Japan,13958,Indonesia,away,4,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,4,0,0
+4430727,2024-11-19T12:00:00+00:00,2024-11-19,23/24,2023,WMQ1,14,1,3435,Japan,5598,China,away,3,1,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,3,1,0
+4361439,2024-11-24T14:00:00+00:00,2024-11-24,24/25,2024,GB1,12,0,31,Liverpool FC,180,Southampton FC,away,3,2,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4445047,2024-11-27T20:00:00+00:00,2024-11-27,24/25,2024,CL,5,0,31,Liverpool FC,418,Real Madrid,home,2,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4361444,2024-12-01T16:00:00+00:00,2024-12-01,24/25,2024,GB1,13,0,31,Liverpool FC,281,Manchester City,home,2,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4361458,2024-12-04T19:30:00+00:00,2024-12-04,24/25,2024,GB1,14,0,31,Liverpool FC,762,Newcastle United,away,3,3,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4445168,2024-12-10T17:45:00+00:00,2024-12-10,24/25,2024,CL,6,0,31,Liverpool FC,12321,Girona FC,away,1,0,regularly_terminated,90,34822,played,False,2,0,0,0,0,0,0,0,0,0,0,0,1
+4361474,2024-12-14T15:00:00+00:00,2024-12-14,24/25,2024,GB1,16,0,31,Liverpool FC,931,Fulham FC,home,2,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4490065,2024-12-18T20:00:00+00:00,2024-12-18,24/25,2024,CGB,5,0,31,Liverpool FC,180,Southampton FC,away,2,1,regularly_terminated,90,34822,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4361488,2024-12-22T16:30:00+00:00,2024-12-22,24/25,2024,GB1,17,0,31,Liverpool FC,148,Tottenham Hotspur,away,6,3,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4361494,2024-12-26T20:00:00+00:00,2024-12-26,24/25,2024,GB1,18,0,31,Liverpool FC,1003,Leicester City,home,3,1,regularly_terminated,90,34822,played,False,3,0,0,0,0,0,0,0,0,0,0,0,1
+4361509,2024-12-29T17:15:00+00:00,2024-12-29,24/25,2024,GB1,19,0,31,Liverpool FC,379,West Ham United,away,5,0,regularly_terminated,90,34822,played,False,33,0,0,0,0,0,0,0,0,0,1,0,1
+4361514,2025-01-05T16:30:00+00:00,2025-01-05,24/25,2024,GB1,20,0,31,Liverpool FC,985,Manchester United,home,2,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4515928,2025-01-08T20:00:00+00:00,2025-01-08,24/25,2024,CGB,6,0,31,Liverpool FC,148,Tottenham Hotspur,away,0,1,regularly_terminated,90,34822,played,False,60,0,0,0,0,0,0,0,0,0,0,1,1
+4502573,2025-01-11T12:15:00+00:00,2025-01-11,24/25,2024,FAC,3,0,31,Liverpool FC,3688,Accrington Stanley,home,4,0,regularly_terminated,90,34822,played,True,79,0,0,0,0,0,0,0,0,0,3,0,1
+4361525,2025-01-14T20:00:00+00:00,2025-01-14,24/25,2024,GB1,21,0,31,Liverpool FC,703,Nottingham Forest,away,1,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4362729,2025-01-18T15:00:00+00:00,2025-01-18,24/25,2024,GB1,22,0,31,Liverpool FC,1148,Brentford FC,away,2,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4445049,2025-01-21T20:00:00+00:00,2025-01-21,24/25,2024,CL,7,0,31,Liverpool FC,1082,LOSC Lille,home,2,1,regularly_terminated,90,34822,played,False,27,0,0,0,0,0,0,0,0,0,1,0,1
+4362743,2025-01-25T15:00:00+00:00,2025-01-25,24/25,2024,GB1,23,0,31,Liverpool FC,677,Ipswich Town,home,4,1,regularly_terminated,90,34822,played,False,22,0,0,0,0,0,0,0,0,0,0,1,1
+4445112,2025-01-29T20:00:00+00:00,2025-01-29,24/25,2024,CL,8,0,31,Liverpool FC,383,PSV Eindhoven,away,2,3,regularly_terminated,90,34822,played,True,90,0,0,0,0,0,0,0,0,0,2,3,1
+4362748,2025-02-01T15:00:00+00:00,2025-02-01,24/25,2024,GB1,24,0,31,Liverpool FC,989,AFC Bournemouth,away,2,0,regularly_terminated,90,34822,played,False,2,0,0,0,0,0,0,0,0,0,0,0,1
+4515930,2025-02-06T20:00:00+00:00,2025-02-06,24/25,2024,CGB,7,0,31,Liverpool FC,148,Tottenham Hotspur,home,4,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4532776,2025-02-09T15:00:00+00:00,2025-02-09,24/25,2024,FAC,4,0,31,Liverpool FC,2262,Plymouth Argyle,away,0,1,regularly_terminated,90,34822,played,True,90,0,0,0,0,0,0,0,0,0,0,1,1
+4361463,2025-02-12T19:30:00+00:00,2025-02-12,24/25,2024,GB1,15,0,31,Liverpool FC,29,Everton FC,away,2,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4362763,2025-02-16T14:00:00+00:00,2025-02-16,24/25,2024,GB1,25,0,31,Liverpool FC,543,Wolverhampton Wanderers,home,2,1,regularly_terminated,90,34822,played,False,19,0,0,0,0,0,0,0,0,0,0,0,1
+4362800,2025-02-19T19:30:00+00:00,2025-02-19,24/25,2024,GB1,29,0,31,Liverpool FC,405,Aston Villa,away,2,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4362775,2025-02-23T16:30:00+00:00,2025-02-23,24/25,2024,GB1,26,0,31,Liverpool FC,281,Manchester City,away,2,0,regularly_terminated,90,34822,played,False,16,0,0,0,0,0,0,0,0,0,0,0,1
+4362786,2025-02-26T20:15:00+00:00,2025-02-26,24/25,2024,GB1,27,0,31,Liverpool FC,762,Newcastle United,home,2,0,regularly_terminated,90,34822,played,False,13,0,0,0,0,0,0,0,0,0,0,0,1
+4547603,2025-03-05T20:00:00+00:00,2025-03-05,24/25,2024,CL,11,0,31,Liverpool FC,583,Paris Saint-Germain,away,1,0,regularly_terminated,90,34822,played,False,11,0,0,0,0,0,0,0,0,0,1,0,1
+4362792,2025-03-08T15:00:00+00:00,2025-03-08,24/25,2024,GB1,28,0,31,Liverpool FC,180,Southampton FC,home,3,1,regularly_terminated,90,34822,played,False,9,0,0,0,0,0,0,0,0,0,1,0,1
+4547604,2025-03-11T20:00:00+00:00,2025-03-11,24/25,2024,CL,12,0,31,Liverpool FC,583,Paris Saint-Germain,home,1,5,penalty_shootout,120,34822,played,False,9,0,0,0,0,0,0,0,0,0,0,0,1
+4560625,2025-03-16T16:30:00+00:00,2025-03-16,24/25,2024,CGB,8,0,31,Liverpool FC,762,Newcastle United,home,1,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4430732,2025-03-20T10:35:00+00:00,2025-03-20,23/24,2023,WMQ1,15,1,3435,Japan,7214,Bahrain,home,2,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,2,0,0
+4430733,2025-03-25T10:35:00+00:00,2025-03-25,23/24,2023,WMQ1,16,1,3435,Japan,3807,Saudi Arabia,home,0,0,regularly_terminated,90,21905,played,True,73,0,0,0,0,0,0,0,0,0,0,0,0
+4362817,2025-04-02T19:00:00+00:00,2025-04-02,24/25,2024,GB1,30,0,31,Liverpool FC,29,Everton FC,home,1,0,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,0,0,0,1
+4362822,2025-04-06T13:00:00+00:00,2025-04-06,24/25,2024,GB1,31,0,31,Liverpool FC,931,Fulham FC,away,2,3,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4362832,2025-04-13T13:00:00+00:00,2025-04-13,24/25,2024,GB1,32,0,31,Liverpool FC,379,West Ham United,home,2,1,regularly_terminated,90,34822,played,False,5,0,0,0,0,0,0,0,0,0,1,1,1
+4362844,2025-04-20T15:30:00+00:00,2025-04-20,24/25,2024,GB1,33,0,31,Liverpool FC,1003,Leicester City,away,1,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4362852,2025-04-27T15:30:00+00:00,2025-04-27,24/25,2024,GB1,34,0,31,Liverpool FC,148,Tottenham Hotspur,home,5,1,regularly_terminated,90,34822,played,False,14,0,0,0,0,0,0,0,0,0,0,0,1
+4362862,2025-05-04T15:30:00+00:00,2025-05-04,24/25,2024,GB1,35,0,31,Liverpool FC,631,Chelsea FC,away,1,3,regularly_terminated,90,34822,played,True,69,0,0,0,0,0,0,0,0,0,0,2,1
+4362871,2025-05-11T15:30:00+00:00,2025-05-11,24/25,2024,GB1,36,0,31,Liverpool FC,11,Arsenal FC,home,2,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4362881,2025-05-19T19:00:00+00:00,2025-05-19,24/25,2024,GB1,37,0,31,Liverpool FC,1237,Brighton & Hove Albion,away,2,3,regularly_terminated,90,34822,played,False,13,0,0,0,0,0,0,0,0,0,0,1,1
+4361533,2025-05-25T15:00:00+00:00,2025-05-25,24/25,2024,GB1,38,0,31,Liverpool FC,873,Crystal Palace,home,1,1,regularly_terminated,90,34822,played,False,21,0,0,0,0,0,0,0,0,0,1,0,1
+4430738,2025-06-05T11:10:00+00:00,2025-06-05,23/24,2023,WMQ1,17,1,3435,Japan,3433,Australia,away,0,1,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+4430740,2025-06-10T10:35:00+00:00,2025-06-10,23/24,2023,WMQ1,18,1,3435,Japan,13958,Indonesia,home,6,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,6,0,0
+4617947,2025-07-08T10:24:00+00:00,2025-07-08,2025,2024,EAFC,5,1,3435,Japan,15977,Hong Kong,neutral,6,1,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+4617949,2025-07-12T10:24:00+00:00,2025-07-12,2025,2024,EAFC,6,1,3435,Japan,5598,China,neutral,2,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+4617951,2025-07-15T10:24:00+00:00,2025-07-15,2025,2024,EAFC,7,1,3435,Japan,3589,South Korea,away,1,0,regularly_terminated,90,21905,not in squad,False,,,,,,,,,,,,,0
+4703996,2025-08-10T14:00:00+00:00,2025-08-10,25/26,2025,GBCS,1,0,31,Liverpool FC,873,Crystal Palace,away,4,5,penalty_shootout,90,34822,played,False,19,0,0,0,0,0,0,0,0,0,0,1,1
+4625774,2025-08-15T19:00:00+00:00,2025-08-15,25/26,2025,GB1,1,0,31,Liverpool FC,989,AFC Bournemouth,home,4,2,regularly_terminated,90,34822,played,False,30,0,0,1,1,0,0,0,0,0,2,2,1
+4625785,2025-08-25T19:00:00+00:00,2025-08-25,25/26,2025,GB1,2,0,31,Liverpool FC,762,Newcastle United,away,3,2,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,0,1,0,1
+4625798,2025-08-31T15:30:00+00:00,2025-08-31,25/26,2025,GB1,3,0,31,Liverpool FC,11,Arsenal FC,home,1,0,regularly_terminated,90,34822,played,False,1,0,0,0,0,0,0,0,0,1,0,0,1
+4623056,2025-09-07T02:00:00+00:00,2025-09-07,25/26,2025,FS,6,1,3435,Japan,6303,Mexico,away,0,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,0,0,0
+4623057,2025-09-09T23:30:00+00:00,2025-09-09,25/26,2025,FS,2,1,3435,Japan,3505,United States,away,0,2,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+4625807,2025-09-14T13:00:00+00:00,2025-09-14,25/26,2025,GB1,4,0,31,Liverpool FC,1132,Burnley FC,away,1,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4717479,2025-09-17T19:00:00+00:00,2025-09-17,25/26,2025,CL,1,0,31,Liverpool FC,13,Atlético de Madrid,home,3,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4625819,2025-09-20T11:30:00+00:00,2025-09-20,25/26,2025,GB1,5,0,31,Liverpool FC,29,Everton FC,home,2,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4715845,2025-09-23T19:00:00+00:00,2025-09-23,25/26,2025,CGB,4,0,31,Liverpool FC,180,Southampton FC,home,2,1,regularly_terminated,90,34822,played,True,90,0,0,0,0,0,0,0,0,0,2,1,1
+4625827,2025-09-27T14:00:00+00:00,2025-09-27,25/26,2025,GB1,6,0,31,Liverpool FC,873,Crystal Palace,away,1,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4715117,2025-09-30T19:00:00+00:00,2025-09-30,25/26,2025,CL,2,0,31,Liverpool FC,141,Galatasaray,away,0,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4625838,2025-10-04T16:30:00+00:00,2025-10-04,25/26,2025,GB1,7,0,31,Liverpool FC,631,Chelsea FC,away,1,2,regularly_terminated,90,34822,played,False,4,0,0,0,0,0,0,0,0,0,0,1,1
+4623058,2025-10-10T10:20:00+00:00,2025-10-10,25/26,2025,FS,5,1,3435,Japan,3581,Paraguay,home,2,2,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+4714612,2025-10-14T10:30:00+00:00,2025-10-14,25/26,2025,FS,7,1,3435,Japan,3439,Brazil,home,3,2,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+4625848,2025-10-19T15:30:00+00:00,2025-10-19,25/26,2025,GB1,8,0,31,Liverpool FC,985,Manchester United,home,1,2,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4715006,2025-10-22T19:00:00+00:00,2025-10-22,25/26,2025,CL,3,0,31,Liverpool FC,24,Eintracht Frankfurt,away,5,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4625857,2025-10-25T19:00:00+00:00,2025-10-25,25/26,2025,GB1,9,0,31,Liverpool FC,1148,Brentford FC,away,2,3,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4740851,2025-10-29T19:45:00+00:00,2025-10-29,25/26,2025,CGB,5,0,31,Liverpool FC,873,Crystal Palace,home,0,3,regularly_terminated,90,34822,played,True,90,0,0,0,0,0,0,0,0,0,0,3,1
+4625868,2025-11-01T20:00:00+00:00,2025-11-01,25/26,2025,GB1,10,0,31,Liverpool FC,405,Aston Villa,home,2,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4714990,2025-11-04T20:00:00+00:00,2025-11-04,25/26,2025,CL,4,0,31,Liverpool FC,418,Real Madrid,home,1,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4625879,2025-11-09T16:30:00+00:00,2025-11-09,25/26,2025,GB1,11,0,31,Liverpool FC,281,Manchester City,away,0,3,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4763188,2025-11-14T10:20:00+00:00,2025-11-14,25/26,2025,FS,5,1,3435,Japan,3441,Ghana,home,2,0,regularly_terminated,90,21905,in squad,False,,,0,,0,,,,,,,,0
+4728532,2025-11-18T10:15:00+00:00,2025-11-18,25/26,2025,FS,8,1,3435,Japan,5233,Bolivia,home,3,0,regularly_terminated,90,21905,played,True,90,0,0,0,0,0,0,0,0,0,3,0,0
+4625890,2025-11-22T15:00:00+00:00,2025-11-22,25/26,2025,GB1,12,0,31,Liverpool FC,703,Nottingham Forest,home,0,3,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4715066,2025-11-26T20:00:00+00:00,2025-11-26,25/26,2025,CL,5,0,31,Liverpool FC,383,PSV Eindhoven,home,1,4,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4625903,2025-11-30T14:05:00+00:00,2025-11-30,25/26,2025,GB1,13,0,31,Liverpool FC,379,West Ham United,away,2,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4625910,2025-12-03T20:00:00+00:00,2025-12-03,25/26,2025,GB1,14,0,31,Liverpool FC,289,Sunderland AFC,home,1,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4625919,2025-12-06T17:30:00+00:00,2025-12-06,25/26,2025,GB1,15,0,31,Liverpool FC,399,Leeds United,away,3,3,regularly_terminated,90,34822,played,False,7,0,0,0,0,0,0,0,0,0,0,1,1
+4715058,2025-12-09T20:00:00+00:00,2025-12-09,25/26,2025,CL,6,0,31,Liverpool FC,46,Inter Milan,away,1,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4625929,2025-12-13T15:00:00+00:00,2025-12-13,25/26,2025,GB1,16,0,31,Liverpool FC,1237,Brighton & Hove Albion,home,2,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4625942,2025-12-20T17:30:00+00:00,2025-12-20,25/26,2025,GB1,17,0,31,Liverpool FC,148,Tottenham Hotspur,away,2,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4625949,2025-12-27T15:00:00+00:00,2025-12-27,25/26,2025,GB1,18,0,31,Liverpool FC,543,Wolverhampton Wanderers,home,2,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4625959,2026-01-01T17:30:00+00:00,2026-01-01,25/26,2025,GB1,19,0,31,Liverpool FC,399,Leeds United,home,0,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4625968,2026-01-04T15:00:00+00:00,2026-01-04,25/26,2025,GB1,20,0,31,Liverpool FC,931,Fulham FC,away,2,2,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4625998,2026-01-08T20:00:00+00:00,2026-01-08,25/26,2025,GB1,21,0,31,Liverpool FC,11,Arsenal FC,away,0,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4788528,2026-01-12T19:45:00+00:00,2026-01-12,25/26,2025,FAC,3,0,31,Liverpool FC,349,Barnsley FC,home,4,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4626012,2026-01-17T15:00:00+00:00,2026-01-17,25/26,2025,GB1,22,0,31,Liverpool FC,1132,Burnley FC,home,1,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4715024,2026-01-21T20:00:00+00:00,2026-01-21,25/26,2025,CL,7,0,31,Liverpool FC,244,Olympique Marseille,away,3,0,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4626019,2026-01-24T17:30:00+00:00,2026-01-24,25/26,2025,GB1,23,0,31,Liverpool FC,989,AFC Bournemouth,away,2,3,regularly_terminated,90,34822,played,False,55,0,0,0,0,0,0,0,0,0,2,1,1
+4715104,2026-01-28T20:00:00+00:00,2026-01-28,25/26,2025,CL,8,0,31,Liverpool FC,10625,Qarabağ FK,home,6,0,regularly_terminated,90,34822,played,False,86,0,0,0,0,0,0,0,0,0,6,0,1
+4626032,2026-01-31T20:00:00+00:00,2026-01-31,25/26,2025,GB1,24,0,31,Liverpool FC,762,Newcastle United,home,4,1,regularly_terminated,90,34822,played,False,3,0,0,0,0,0,0,0,0,0,1,0,1
+4626044,2026-02-08T16:30:00+00:00,2026-02-08,25/26,2025,GB1,25,0,31,Liverpool FC,281,Manchester City,home,1,2,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4626055,2026-02-11T20:15:00+00:00,2026-02-11,25/26,2025,GB1,26,0,31,Liverpool FC,289,Sunderland AFC,away,1,0,regularly_terminated,90,34822,played,True,69,0,0,0,0,0,0,0,0,0,1,0,1
+4808369,2026-02-14T20:00:00+00:00,2026-02-14,25/26,2025,FAC,4,0,31,Liverpool FC,1237,Brighton & Hove Albion,home,3,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626064,2026-02-22T14:00:00+00:00,2026-02-22,25/26,2025,GB1,27,0,31,Liverpool FC,703,Nottingham Forest,away,1,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626074,2026-02-28T15:00:00+00:00,2026-02-28,25/26,2025,GB1,28,0,31,Liverpool FC,379,West Ham United,home,5,2,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626087,2026-03-03T20:15:00+00:00,2026-03-03,25/26,2025,GB1,29,0,31,Liverpool FC,543,Wolverhampton Wanderers,away,1,2,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4827502,2026-03-06T20:00:00+00:00,2026-03-06,25/26,2025,FAC,5,0,31,Liverpool FC,543,Wolverhampton Wanderers,away,3,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4814355,2026-03-10T17:45:00+00:00,2026-03-10,25/26,2025,CL,11,0,31,Liverpool FC,141,Galatasaray,away,0,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626093,2026-03-15T16:30:00+00:00,2026-03-15,25/26,2025,GB1,30,0,31,Liverpool FC,148,Tottenham Hotspur,home,1,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4814363,2026-03-18T20:00:00+00:00,2026-03-18,25/26,2025,CL,12,0,31,Liverpool FC,141,Galatasaray,home,4,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626100,2026-03-21T12:30:00+00:00,2026-03-21,25/26,2025,GB1,31,0,31,Liverpool FC,1237,Brighton & Hove Albion,away,1,2,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4807943,2026-03-28T17:00:00+00:00,2026-03-28,25/26,2025,FS,6,1,3435,Japan,3380,Scotland,away,1,0,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+4783688,2026-03-31T18:45:00+00:00,2026-03-31,25/26,2025,FS,7,1,3435,Japan,3299,England,away,1,0,regularly_terminated,90,21905,injured,False,,,,,,,,,,,,,0
+4844306,2026-04-04T11:45:00+00:00,2026-04-04,25/26,2025,FAC,6,0,31,Liverpool FC,281,Manchester City,away,0,4,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4814370,2026-04-08T19:00:00+00:00,2026-04-08,25/26,2025,CL,13,0,31,Liverpool FC,583,Paris Saint-Germain,away,0,2,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626113,2026-04-11T16:30:00+00:00,2026-04-11,25/26,2025,GB1,32,0,31,Liverpool FC,931,Fulham FC,home,2,0,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4814374,2026-04-14T19:00:00+00:00,2026-04-14,25/26,2025,CL,14,0,31,Liverpool FC,583,Paris Saint-Germain,home,0,2,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626122,2026-04-19T13:00:00+00:00,2026-04-19,25/26,2025,GB1,33,0,31,Liverpool FC,29,Everton FC,away,2,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626133,2026-04-25T14:00:00+00:00,2026-04-25,25/26,2025,GB1,34,0,31,Liverpool FC,873,Crystal Palace,home,3,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626145,2026-05-03T14:30:00+00:00,2026-05-03,25/26,2025,GB1,35,0,31,Liverpool FC,985,Manchester United,away,2,3,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626152,2026-05-09T11:30:00+00:00,2026-05-09,25/26,2025,GB1,36,0,31,Liverpool FC,631,Chelsea FC,home,1,1,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626159,2026-05-15T19:00:00+00:00,2026-05-15,25/26,2025,GB1,37,0,31,Liverpool FC,405,Aston Villa,away,2,4,regularly_terminated,90,34822,injured,False,,,,,,,,,,,,,0
+4626172,2026-05-24T15:00:00+00:00,2026-05-24,25/26,2025,GB1,38,0,31,Liverpool FC,1148,Brentford FC,home,1,1,regularly_terminated,90,34822,in squad,False,,,0,,0,,,,,,,,0
+4845653,2026-05-31T10:25:00+00:00,2026-05-31,25/26,2025,FS,8,1,3435,Japan,3574,Iceland,home,1,0,regularly_terminated,90,21905,played,True,45,0,0,0,0,0,0,0,0,0,0,0,0
+4899190,2026-08-23T15:30:00+00:00,2026-08-23,26/27,2026,GB1,1,0,31,Liverpool FC,762,Newcastle United,away,2,2,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+4899198,2026-08-29T11:30:00+00:00,2026-08-29,26/27,2026,GB1,2,0,31,Liverpool FC,703,Nottingham Forest,home,2,2,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+4899273,2026-09-04T19:00:00+00:00,2026-09-04,26/27,2026,GB1,3,0,31,Liverpool FC,677,Ipswich Town,away,2,0,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+5035868,2026-09-09T19:00:00+00:00,2026-09-09,26/27,2026,CL,1,0,31,Liverpool FC,13,Atlético de Madrid,home,2,1,regularly_terminated,90,60677,absent,False,,,,,,,,,,,,,0
+4899283,2026-09-12T14:00:00+00:00,2026-09-12,26/27,2026,GB1,4,0,31,Liverpool FC,931,Fulham FC,home,0,0,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+5045448,2026-09-15T19:00:00+00:00,2026-09-15,26/27,2026,CGB,4,0,31,Liverpool FC,148,Tottenham Hotspur,home,3,1,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+4899287,2026-09-20T13:00:00+00:00,2026-09-20,26/27,2026,GB1,5,0,31,Liverpool FC,989,AFC Bournemouth,away,1,0,regularly_terminated,90,60677,not in squad,False,,,,,,,,,,,,,0
+4899304,2026-10-11T15:30:00+00:00,2026-10-11,26/27,2026,GB1,6,0,31,Liverpool FC,281,Manchester City,home,0,3,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+5035979,2026-10-14T16:45:00+00:00,2026-10-14,26/27,2026,CL,2,0,31,Liverpool FC,413,LASK,away,6,3,regularly_terminated,90,60677,absent,False,,,,,,,,,,,,,0
+4899308,2026-10-17T14:00:00+00:00,2026-10-17,26/27,2026,GB1,7,0,31,Liverpool FC,1148,Brentford FC,away,2,1,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+5035870,2026-10-20T19:00:00+00:00,2026-10-20,26/27,2026,CL,3,0,31,Liverpool FC,1050,Villarreal CF,home,4,3,regularly_terminated,90,60677,absent,False,,,,,,,,,,,,,0
+4899332,2026-10-25T14:00:00+00:00,2026-10-25,26/27,2026,GB1,8,0,31,Liverpool FC,1237,Brighton & Hove Albion,home,2,0,regularly_terminated,90,60677,in squad,False,,,0,,0,,,,,,,,0
+5056518,2026-10-28T20:00:00+00:00,2026-10-28,26/27,2026,CGB,5,0,31,Liverpool FC,631,Chelsea FC,home,7,6,penalty_shootout,90,60677,in squad,False,,,0,,0,,,,,,,,0
+4899341,2026-11-01T16:30:00+00:00,2026-11-01,26/27,2026,GB1,9,0,31,Liverpool FC,11,Arsenal FC,home,0,1,regularly_terminated,90,60677,in squad,False,,,,,,,,,,,,,0
+5035951,2026-11-04T17:45:00+00:00,2026-11-04,26/27,2026,CL,4,0,31,Liverpool FC,36,Fenerbahce,away,2,3,regularly_terminated,90,60677,absent,False,,,,,,,,,,,,,0
+4899347,2026-11-08T14:00:00+00:00,2026-11-08,26/27,2026,GB1,10,0,31,Liverpool FC,873,Crystal Palace,away,3,1,regularly_terminated,90,60677,in squad,False,,,,,,,,,,,,,0
+4899361,2026-11-22T16:30:00+00:00,2026-11-22,26/27,2026,GB1,11,0,31,Liverpool FC,985,Manchester United,home,4,0,regularly_terminated,90,60677,not in squad,False,,,,,,,,,,,,,0
+5035916,2026-11-25T20:00:00+00:00,2026-11-25,26/27,2026,CL,5,0,31,Liverpool FC,2282,Club Brugge KV,away,3,0,regularly_terminated,90,60677,absent,False,,,,,,,,,,,,,0
+4899368,2026-11-29T12:00:00+00:00,2026-11-29,26/27,2026,GB1,12,0,31,Liverpool FC,29,Everton FC,away,1,1,regularly_terminated,90,60677,not in squad,False,,,,,,,,,,,,,0
+4899389,2026-12-02T19:30:00+00:00,2026-12-02,26/27,2026,GB1,13,0,31,Liverpool FC,289,Sunderland AFC,home,2,1,regularly_terminated,90,60677,not in squad,False,,,,,,,,,,,,,0
+4899396,2026-12-05T12:30:00+00:00,2026-12-05,26/27,2026,GB1,14,0,31,Liverpool FC,631,Chelsea FC,away,0,3,regularly_terminated,90,60677,not in squad,False,,,,,,,,,,,,,0
+5035869,2026-12-09T20:00:00+00:00,2026-12-09,26/27,2026,CL,6,0,31,Liverpool FC,720,FC Porto,home,1,2,regularly_terminated,90,60677,absent,False,,,,,,,,,,,,,0
+4899418,2026-12-12T15:00:00+00:00,2026-12-12,26/27,2026,GB1,15,0,31,Liverpool FC,399,Leeds United,home,0,0,regularly_terminated,90,60677,not in squad,False,,,,,,,,,,,,,0
+5109790,2026-12-16T20:00:00+00:00,2026-12-16,26/27,2026,CGB,6,0,31,Liverpool FC,989,AFC Bournemouth,home,4,2,regularly_terminated,90,60677,not in squad,False,,,,,,,,,,,,,0

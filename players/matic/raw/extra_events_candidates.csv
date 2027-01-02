@@ -1,0 +1,5 @@
+tm_gameId,date_local,comp,opponent,type,minute,score_before_club_opp,scorer,source1,source2_and_issue
+2314666,2013-05-26,POPO,Vitória Guimarães,game missing in TM,,,,,"en.wiki final lineup + RTP: Matić started, 90 min, yellow 33/34"
+(none),2007-04-15,SLO1,Dukla Banská Bystrica,goal (game missing in TM),58,2-0,Matič,,RSSSF slow07 scorer list
+2878403,2017-08-08,USC,Real Madrid,assist candidate (not in TM),62,0-2,Romelu Lukaku,UEFA match API: ASSIST Nemanja Matić 62,"ESPN commentary 62': ""Attempt saved. Nemanja Matic ... left footed shot from outside the box is saved"" then Lukaku goal -> SHOT REBOUND (saved shot), TM no assist, ESPN goal without assister"
+3429739,2021-02-21,GB1,Newcastle United,assist dispute (TM yes),57,1-1,Daniel James,TM: assist Matić (Pass),"ESPN keyEvent/commentary: ""Assisted by Bruno Fernandes""; brf.js (Bruno file) has this assist; search summary (premierleague.com/RTE): Matić ball across box, Fernandes touch/deflection before James finished -> DEFLECTION/second touch"

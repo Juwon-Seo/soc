@@ -1,0 +1,958 @@
+gameId,dateUTC,date,season,seasonId,competitionId,gameDay,isNational,clubId,club,opponentId,opponent,venue,score_club,score_opp,gameState,gameDuration,coachId,participation,isStarting,playedMinutes,goals,goalsOfficial,assists,assistsOfficial,penGoals,penMissed,penAttempts,ownGoals,yellowNet,teamGoalsOnPitch,oppGoalsOnPitch,api_game_json
+1070488,1999-08-04T17:15:00+00:00,1999-08-04,99/00,1999,RWS,1,0,211,Bayer 04 Leverkusen II (- 2014),93,SC Verl,home,2,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070495,1999-08-08T16:00:00+00:00,1999-08-08,99/00,1999,RWS,2,0,211,Bayer 04 Leverkusen II (- 2014),91,Preußen Münster,away,3,3,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070502,1999-08-11T17:00:00+00:00,1999-08-11,99/00,1999,RWS,3,0,211,Bayer 04 Leverkusen II (- 2014),726,FK Pirmasens,away,2,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070510,1999-08-14T13:30:00+00:00,1999-08-14,99/00,1999,RWS,4,0,211,Bayer 04 Leverkusen II (- 2014),1248,SC Idar-Oberstein,home,2,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070524,1999-08-22T13:00:00+00:00,1999-08-22,99/00,1999,RWS,5,0,211,Bayer 04 Leverkusen II (- 2014),56,Rot-Weiss Essen,away,0,3,regularly_terminated,90,1303,played,False,28,0,,0,,0,0,0,0,0,0,1,0
+1070535,1999-08-29T13:00:00+00:00,1999-08-29,99/00,1999,RWS,6,0,211,Bayer 04 Leverkusen II (- 2014),1,1.FC Saarbrücken,home,0,1,regularly_terminated,90,1303,played,False,23,0,,0,,0,0,0,0,0,0,0,0
+1070539,1999-09-05T13:00:00+00:00,1999-09-05,99/00,1999,RWS,7,0,211,Bayer 04 Leverkusen II (- 2014),97,SG Wattenscheid 09,away,1,3,regularly_terminated,90,1303,played,True,45,0,,0,,0,0,0,0,0,0,2,0
+1070552,1999-09-12T13:00:00+00:00,1999-09-12,99/00,1999,RWS,8,0,211,Bayer 04 Leverkusen II (- 2014),63,Sportfreunde Siegen,home,5,3,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070556,1999-09-18T13:00:00+00:00,1999-09-18,99/00,1999,RWS,9,0,211,Bayer 04 Leverkusen II (- 2014),151,1.FC Kaiserslautern II,away,0,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1102164,1999-09-25T13:00:00+00:00,1999-09-25,99/00,1999,RWS,10,0,211,Bayer 04 Leverkusen II (- 2014),132994,FC Gütersloh (1978 - 2000),home,2,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070977,1999-10-03T13:00:00+00:00,1999-10-03,99/00,1999,RWS,11,0,211,Bayer 04 Leverkusen II (- 2014),50,Rot Weiss Ahlen,away,0,0,regularly_terminated,90,1303,played,False,45,0,,0,,0,0,0,0,0,0,0,0
+1070586,1999-10-10T13:00:00+00:00,1999-10-10,99/00,1999,RWS,12,0,211,Bayer 04 Leverkusen II (- 2014),104,SV Eintracht Trier 05,home,1,1,regularly_terminated,90,1303,played,False,6,0,,0,,0,0,0,0,0,0,0,0
+1070594,1999-10-17T13:00:00+00:00,1999-10-17,99/00,1999,RWS,13,0,211,Bayer 04 Leverkusen II (- 2014),127,SC Paderborn 07,away,2,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070604,1999-10-24T13:00:00+00:00,1999-10-24,99/00,1999,RWS,14,0,211,Bayer 04 Leverkusen II (- 2014),64,SV 07 Elversberg,home,0,3,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070615,1999-10-31T14:00:00+00:00,1999-10-31,99/00,1999,RWS,15,0,211,Bayer 04 Leverkusen II (- 2014),17,Borussia Dortmund II,away,0,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070623,1999-11-07T13:30:00+00:00,1999-11-07,99/00,1999,RWS,16,0,211,Bayer 04 Leverkusen II (- 2014),446,VfL Bochum II,home,1,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+3376333,1999-11-10T06:30:00+00:00,1999-11-10,1999,1998,17WC,1,1,25514,United States U17,25510,New Zealand U16/U17,away,2,1,regularly_terminated,90,3236,played,True,90,1,,0,,0,0,0,0,0,2,1,0
+3376342,1999-11-13T03:00:00+00:00,1999-11-13,1999,1998,17WC,2,1,25514,United States U17,23136,Poland U17,away,1,1,regularly_terminated,90,3236,played,True,90,1,,0,,1,0,1,0,0,1,1,0
+1070628,1999-11-14T13:30:00+00:00,1999-11-14,99/00,1999,RWS,17,0,211,Bayer 04 Leverkusen II (- 2014),38,Fortuna Düsseldorf,away,0,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+3376361,1999-11-16T07:15:00+00:00,1999-11-16,1999,1998,17WC,3,1,25514,United States U17,25512,Uruguay U17,away,1,0,regularly_terminated,90,3236,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+3376369,1999-11-20T03:00:00+00:00,1999-11-20,1999,1998,17WC,4,1,25514,United States U17,23134,Mexico U17,away,3,2,regularly_terminated,90,3236,played,True,90,0,,0,,0,0,0,0,1,3,2,0
+3376372,1999-11-24T03:00:00+00:00,1999-11-24,1999,1998,17WC,5,1,25514,United States U17,32269,Australia U17,away,6,7,penalty_shootout,120,3236,played,True,120,1,,0,,0,0,0,0,0,2,2,0
+3376374,1999-11-27T00:15:00+00:00,1999-11-27,1999,1998,17WC,6,1,25514,United States U17,23131,Ghana U17,away,0,2,regularly_terminated,90,3236,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+1070641,1999-11-28T13:30:00+00:00,1999-11-28,99/00,1999,RWS,18,0,211,Bayer 04 Leverkusen II (- 2014),95,KFC Uerdingen 05,home,0,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070651,1999-12-05T13:15:00+00:00,1999-12-05,99/00,1999,RWS,19,0,211,Bayer 04 Leverkusen II (- 2014),442,FSV Salmrohr,away,1,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070657,1999-12-12T13:15:00+00:00,1999-12-12,99/00,1999,RWS,20,0,211,Bayer 04 Leverkusen II (- 2014),93,SC Verl,away,0,0,regularly_terminated,90,1303,played,True,76,0,,0,,0,0,0,0,0,0,0,0
+1070817,1999-12-19T13:15:00+00:00,1999-12-19,99/00,1999,RWS,21,0,211,Bayer 04 Leverkusen II (- 2014),91,Preußen Münster,home,0,1,regularly_terminated,90,1303,played,True,80,0,,0,,0,0,0,0,0,0,1,0
+1070830,2000-02-06T13:30:00+00:00,2000-02-06,99/00,1999,RWS,22,0,211,Bayer 04 Leverkusen II (- 2014),726,FK Pirmasens,home,1,2,regularly_terminated,90,1303,played,False,14,0,,0,,0,0,0,0,0,0,1,0
+1070841,2000-02-13T13:30:00+00:00,2000-02-13,99/00,1999,RWS,23,0,211,Bayer 04 Leverkusen II (- 2014),1248,SC Idar-Oberstein,away,0,1,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1070854,2000-02-27T13:30:00+00:00,2000-02-27,99/00,1999,RWS,25,0,211,Bayer 04 Leverkusen II (- 2014),1,1.FC Saarbrücken,away,0,3,regularly_terminated,90,1303,played,True,45,0,,0,,0,0,0,0,0,0,1,0
+1070861,2000-03-04T14:00:00+00:00,2000-03-04,99/00,1999,RWS,26,0,211,Bayer 04 Leverkusen II (- 2014),97,SG Wattenscheid 09,home,1,1,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1070873,2000-03-12T14:00:00+00:00,2000-03-12,99/00,1999,RWS,27,0,211,Bayer 04 Leverkusen II (- 2014),63,Sportfreunde Siegen,away,3,1,regularly_terminated,90,1303,played,True,89,1,,0,,0,0,0,0,0,3,1,0
+1070848,2000-03-15T18:00:00+00:00,2000-03-15,99/00,1999,RWS,24,0,211,Bayer 04 Leverkusen II (- 2014),56,Rot-Weiss Essen,home,5,2,regularly_terminated,90,1303,played,True,90,3,,0,,0,0,0,0,0,5,2,0
+1070885,2000-03-19T14:00:00+00:00,2000-03-19,99/00,1999,RWS,28,0,211,Bayer 04 Leverkusen II (- 2014),151,1.FC Kaiserslautern II,home,2,2,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,2,2,0
+1070902,2000-04-02T13:00:00+00:00,2000-04-02,99/00,1999,RWS,30,0,211,Bayer 04 Leverkusen II (- 2014),50,Rot Weiss Ahlen,home,1,3,regularly_terminated,90,1303,played,False,30,0,,0,,0,0,0,0,0,1,2,0
+1070906,2000-04-08T17:30:00+00:00,2000-04-08,99/00,1999,RWS,31,0,211,Bayer 04 Leverkusen II (- 2014),104,SV Eintracht Trier 05,away,2,2,regularly_terminated,90,1303,played,True,90,1,,0,,0,0,0,0,0,2,2,0
+1070916,2000-04-15T13:00:00+00:00,2000-04-15,99/00,1999,RWS,32,0,211,Bayer 04 Leverkusen II (- 2014),127,SC Paderborn 07,home,0,3,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070928,2000-04-24T13:00:00+00:00,2000-04-24,99/00,1999,RWS,33,0,211,Bayer 04 Leverkusen II (- 2014),64,SV 07 Elversberg,away,0,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070939,2000-04-30T13:00:00+00:00,2000-04-30,99/00,1999,RWS,34,0,211,Bayer 04 Leverkusen II (- 2014),17,Borussia Dortmund II,home,0,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+1070948,2000-05-07T13:00:00+00:00,2000-05-07,99/00,1999,RWS,35,0,211,Bayer 04 Leverkusen II (- 2014),446,VfL Bochum II,away,3,0,regularly_terminated,90,1303,played,True,72,1,,0,,0,0,0,0,0,2,0,0
+1070956,2000-05-14T13:00:00+00:00,2000-05-14,99/00,1999,RWS,36,0,211,Bayer 04 Leverkusen II (- 2014),38,Fortuna Düsseldorf,home,1,0,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+1070965,2000-05-21T17:00:00+00:00,2000-05-21,99/00,1999,RWS,37,0,211,Bayer 04 Leverkusen II (- 2014),95,KFC Uerdingen 05,away,0,1,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1070974,2000-05-28T13:00:00+00:00,2000-05-28,99/00,1999,RWS,38,0,211,Bayer 04 Leverkusen II (- 2014),442,FSV Salmrohr,home,6,1,regularly_terminated,90,1303,played,False,26,0,,0,,0,0,0,0,1,0,1,0
+4172229,2000-07-02T09:00:00+00:00,2000-07-02,99/00,1999,AJ,5,0,4713,Bayer 04 Leverkusen U19,2491,SV Werder Bremen U19,home,4,2,regularly_terminated,90,350,played,False,27,0,,0,,0,0,0,0,0,0,1,0
+943951,2000-07-29T15:45:00+00:00,2000-07-29,00/01,2000,LPO,2,0,15,Bayer 04 Leverkusen,44,Hertha BSC,home,5,6,penalty_shootout,120,38,not in squad,False,,,,,,,,,,,,,0
+18459,2000-08-12T13:30:00+00:00,2000-08-12,00/01,2000,L1,1,0,15,Bayer 04 Leverkusen,82,VfL Wolfsburg,home,2,0,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2220416,2000-08-18T22:00:00+00:00,2000-08-18,00/01,2000,OL5,2,0,211,Bayer 04 Leverkusen II (- 2014),6873,TSC Euskirchen 1848/1913,away,4,0,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,4,0,0
+18469,2000-08-19T18:15:00+00:00,2000-08-19,00/01,2000,L1,2,0,15,Bayer 04 Leverkusen,79,VfB Stuttgart,away,1,4,regularly_terminated,90,38,played for a different team,False,,,,,,,,,,,,,0
+950551,2000-08-25T17:00:00+00:00,2000-08-25,00/01,2000,DFB,1,0,211,Bayer 04 Leverkusen II (- 2014),35,FC St. Pauli,home,1,2,regularly_terminated,90,569,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+950573,2000-08-27T15:00:00+00:00,2000-08-27,00/01,2000,DFB,1,0,15,Bayer 04 Leverkusen,92,SC Fortuna Köln,away,4,0,regularly_terminated,90,38,played for a different team,False,,,,,,,,,,,,,0
+2220430,2000-08-29T22:00:00+00:00,2000-08-29,00/01,2000,OL5,3,0,211,Bayer 04 Leverkusen II (- 2014),2530,Ratingen 04/19,away,4,1,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+2220441,2000-09-02T22:00:00+00:00,2000-09-02,00/01,2000,OL5,4,0,211,Bayer 04 Leverkusen II (- 2014),662,FC Remscheid,home,2,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+18475,2000-09-05T18:15:00+00:00,2000-09-05,00/01,2000,L1,3,0,15,Bayer 04 Leverkusen,66,SpVgg Unterhaching,home,1,0,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2220414,2000-09-05T22:00:00+00:00,2000-09-05,00/01,2000,OL5,1,0,211,Bayer 04 Leverkusen II (- 2014),438,1.FC Köln II,home,2,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+2220442,2000-09-08T22:00:00+00:00,2000-09-08,00/01,2000,OL5,5,0,211,Bayer 04 Leverkusen II (- 2014),392,1.FC Bocholt,away,6,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+18487,2000-09-09T13:30:00+00:00,2000-09-09,00/01,2000,L1,4,0,15,Bayer 04 Leverkusen,3,1.FC Köln,away,1,1,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+990052,2000-09-12T16:00:00+00:00,2000-09-12,00/01,2000,CL,1,0,15,Bayer 04 Leverkusen,232,Spartak Moscow,away,0,2,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2688781,2000-09-13T18:00:00+00:00,2000-09-13,2000,1999,OLYM,1,1,53846,United States Olympic Team,53857,Czech Olympic Team,away,2,2,regularly_terminated,90,46859,in squad,False,,,,,,,,,,,,,0
+18495,2000-09-16T13:30:00+00:00,2000-09-16,00/01,2000,L1,5,0,15,Bayer 04 Leverkusen,30,FC Hansa Rostock,home,1,2,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2688783,2000-09-16T18:00:00+00:00,2000-09-16,2000,1999,OLYM,2,1,53846,United States Olympic Team,53843,Cameroon Olympic Team,away,1,1,regularly_terminated,90,46859,in squad,False,,,,,,,,,,,,,0
+2220455,2000-09-16T22:00:00+00:00,2000-09-16,00/01,2000,OL5,6,0,211,Bayer 04 Leverkusen II (- 2014),299,Wuppertaler SV,home,0,1,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+2688785,2000-09-19T17:00:00+00:00,2000-09-19,2000,1999,OLYM,3,1,53846,United States Olympic Team,53855,Kuwait Olympic Team,away,3,1,regularly_terminated,90,,played,False,60,1,,0,,0,0,0,0,0,3,1,0
+990077,2000-09-19T22:00:00+00:00,2000-09-19,00/01,2000,CL,2,0,15,Bayer 04 Leverkusen,336,Sporting CP,home,3,2,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2688792,2000-09-23T16:30:00+00:00,2000-09-23,2000,1999,OLYM,4,1,53846,United States Olympic Team,53813,Japan Olympic Team,away,7,6,penalty_shootout,90,46859,played,False,45,0,,0,,0,0,0,0,0,2,1,0
+18504,2000-09-23T18:15:00+00:00,2000-09-23,00/01,2000,L1,6,0,15,Bayer 04 Leverkusen,25,FC Energie Cottbus,away,2,1,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2220467,2000-09-23T22:00:00+00:00,2000-09-23,00/01,2000,OL5,7,0,211,Bayer 04 Leverkusen II (- 2014),138,Adler Osterfeld,away,4,1,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+2688796,2000-09-26T18:00:00+00:00,2000-09-26,2000,1999,OLYM,5,1,53846,United States Olympic Team,53824,Spain Olympic Team,away,1,3,regularly_terminated,90,46859,played,False,51,0,,0,,0,0,0,0,0,1,1,0
+990093,2000-09-27T18:45:00+00:00,2000-09-27,00/01,2000,CL,3,0,15,Bayer 04 Leverkusen,418,Real Madrid,home,2,3,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2220469,2000-09-28T22:00:00+00:00,2000-09-28,00/01,2000,OL5,8,0,211,Bayer 04 Leverkusen II (- 2014),463,Schwarz-Weiß Essen,home,0,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+2688798,2000-09-29T18:00:00+00:00,2000-09-29,2000,1999,OLYM,6,1,53846,United States Olympic Team,53858,Chile Olympic Team,away,0,2,regularly_terminated,90,46859,played,False,8,0,,0,,0,0,0,0,0,0,1,0
+18515,2000-09-30T18:15:00+00:00,2000-09-30,00/01,2000,L1,7,0,15,Bayer 04 Leverkusen,72,TSV 1860 Munich,home,0,0,regularly_terminated,90,38,not in squad,False,,,,,,,,,,,,,0
+2220484,2000-10-07T22:00:00+00:00,2000-10-07,00/01,2000,OL5,9,0,211,Bayer 04 Leverkusen II (- 2014),4690,Fortuna Düsseldorf II,away,7,4,regularly_terminated,90,1303,played,True,71,0,,0,,0,0,0,0,0,4,3,0
+18523,2000-10-14T13:30:00+00:00,2000-10-14,00/01,2000,L1,8,0,15,Bayer 04 Leverkusen,86,SV Werder Bremen,away,3,3,regularly_terminated,90,38,played for a different team,False,,,,,,,,,,,,,0
+2220491,2000-10-14T22:00:00+00:00,2000-10-14,00/01,2000,OL5,10,0,211,Bayer 04 Leverkusen II (- 2014),954,SSVg Velbert 02,home,4,1,regularly_terminated,90,1303,played,True,90,1,,0,,0,0,0,0,0,4,1,0
+990095,2000-10-17T18:45:00+00:00,2000-10-17,00/01,2000,CL,4,0,15,Bayer 04 Leverkusen,418,Real Madrid,away,3,5,regularly_terminated,90,38,played for a different team,False,,,,,,,,,,,,,0
+18531,2000-10-21T18:15:00+00:00,2000-10-21,00/01,2000,L1,9,0,15,Bayer 04 Leverkusen,16,Borussia Dortmund,home,2,0,regularly_terminated,90,680,not in squad,False,,,,,,,,,,,,,0
+2220504,2000-10-21T22:00:00+00:00,2000-10-21,00/01,2000,OL5,11,0,211,Bayer 04 Leverkusen II (- 2014),37751,SCB Viktoria Köln (1994 - 2010),away,1,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+3345991,2000-10-24T22:00:00+00:00,2000-10-24,00/01,2000,FS,20,1,3505,United States,6303,Mexico,home,2,0,regularly_terminated,90,2544,played,False,58,1,,1,,0,0,0,0,0,2,0,0
+990096,2000-10-25T18:45:00+00:00,2000-10-25,00/01,2000,CL,5,0,15,Bayer 04 Leverkusen,232,Spartak Moscow,home,1,0,regularly_terminated,90,680,not in squad,False,,,,,,,,,,,,,0
+18543,2000-10-28T18:15:00+00:00,2000-10-28,00/01,2000,L1,10,0,15,Bayer 04 Leverkusen,33,FC Schalke 04,away,0,0,regularly_terminated,90,680,played for a different team,False,,,,,,,,,,,,,0
+2220508,2000-10-28T22:00:00+00:00,2000-10-28,00/01,2000,OL5,12,0,211,Bayer 04 Leverkusen II (- 2014),1068,SV Straelen,home,5,1,regularly_terminated,90,1303,played,True,90,2,,0,,0,0,0,0,0,5,1,0
+950580,2000-10-31T18:30:00+00:00,2000-10-31,00/01,2000,DFB,2,0,15,Bayer 04 Leverkusen,8,Alemannia Aachen,away,2,1,regularly_terminated,90,680,played for a different team,False,,,,,,,,,,,,,0
+18546,2000-11-03T19:15:00+00:00,2000-11-03,00/01,2000,L1,11,0,15,Bayer 04 Leverkusen,24,Eintracht Frankfurt,home,1,0,regularly_terminated,90,680,played for a different team,False,,,,,,,,,,,,,0
+2220519,2000-11-04T23:00:00+00:00,2000-11-04,00/01,2000,OL5,13,0,211,Bayer 04 Leverkusen II (- 2014),1001,SC Borussia Freialdenhoven,away,3,1,regularly_terminated,90,1303,played,True,43,0,,0,,0,0,0,0,0,0,0,0
+990098,2000-11-07T17:00:00+00:00,2000-11-07,00/01,2000,CL,6,0,15,Bayer 04 Leverkusen,336,Sporting CP,away,0,0,regularly_terminated,90,680,played for a different team,False,,,,,,,,,,,,,0
+18557,2000-11-11T14:30:00+00:00,2000-11-11,00/01,2000,L1,12,0,15,Bayer 04 Leverkusen,60,SC Freiburg,away,1,0,regularly_terminated,90,680,not in squad,False,,,,,,,,,,,,,0
+2220528,2000-11-11T23:00:00+00:00,2000-11-11,00/01,2000,OL5,14,0,211,Bayer 04 Leverkusen II (- 2014),2681,FC Wegberg-Beeck,home,4,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+2575794,2000-11-14T23:00:00+00:00,2000-11-14,00/01,2000,WMQ3,14,1,3505,United States,16030,Barbados,away,4,0,regularly_terminated,90,3210,in squad,False,,,,,,,,,,,,,0
+18570,2000-11-18T19:15:00+00:00,2000-11-18,00/01,2000,L1,13,0,15,Bayer 04 Leverkusen,41,Hamburger SV,away,3,1,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+2220537,2000-11-18T23:00:00+00:00,2000-11-18,00/01,2000,OL5,15,0,211,Bayer 04 Leverkusen II (- 2014),808,MSV Duisburg II,away,0,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+940772,2000-11-23T18:15:00+00:00,2000-11-23,00/01,2000,UEFA,5,0,15,Bayer 04 Leverkusen,2441,AEK Athens,home,4,4,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+18579,2000-11-26T16:30:00+00:00,2000-11-26,00/01,2000,L1,14,0,15,Bayer 04 Leverkusen,2,1.FC Kaiserslautern,home,4,2,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+950594,2000-11-29T18:30:00+00:00,2000-11-29,00/01,2000,DFB,3,0,15,Bayer 04 Leverkusen,60,SC Freiburg,away,2,3,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+18582,2000-12-02T19:15:00+00:00,2000-12-02,00/01,2000,L1,15,0,15,Bayer 04 Leverkusen,27,FC Bayern Munich,away,0,2,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+2220544,2000-12-02T23:00:00+00:00,2000-12-02,00/01,2000,OL5,16,0,211,Bayer 04 Leverkusen II (- 2014),1485,Rheydter SV,home,3,0,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+940778,2000-12-07T13:00:00+00:00,2000-12-07,00/01,2000,UEFA,6,0,15,Bayer 04 Leverkusen,2441,AEK Athens,away,0,2,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+2220550,2000-12-08T23:00:00+00:00,2000-12-08,00/01,2000,OL5,17,0,211,Bayer 04 Leverkusen II (- 2014),1006,Borussia Mönchengladbach II,away,2,2,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+18597,2000-12-10T16:30:00+00:00,2000-12-10,00/01,2000,L1,16,0,15,Bayer 04 Leverkusen,44,Hertha BSC,home,4,0,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+18603,2000-12-13T17:15:00+00:00,2000-12-13,00/01,2000,L1,17,0,15,Bayer 04 Leverkusen,80,VfL Bochum,away,2,3,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+18611,2000-12-16T14:30:00+00:00,2000-12-16,00/01,2000,L1,18,0,15,Bayer 04 Leverkusen,82,VfL Wolfsburg,away,0,2,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+3546489,2001-01-27T13:00:00+00:00,2001-01-27,00/01,2000,FS,33,1,3505,United States,5598,China,home,2,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,1,0
+18626,2001-01-28T16:30:00+00:00,2001-01-28,00/01,2000,L1,19,0,15,Bayer 04 Leverkusen,79,VfB Stuttgart,home,4,0,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+2220571,2001-01-30T23:00:00+00:00,2001-01-30,00/01,2000,OL5,18,0,211,Bayer 04 Leverkusen II (- 2014),438,1.FC Köln II,away,3,1,regularly_terminated,90,1303,not in squad,False,,,,,,,,,,,,,0
+3546488,2001-02-03T13:00:00+00:00,2001-02-03,00/01,2000,FS,34,1,3505,United States,3816,Colombia,home,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+18634,2001-02-04T16:30:00+00:00,2001-02-04,00/01,2000,L1,20,0,15,Bayer 04 Leverkusen,66,SpVgg Unterhaching,away,2,1,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+18642,2001-02-10T19:15:00+00:00,2001-02-10,00/01,2000,L1,21,0,15,Bayer 04 Leverkusen,3,1.FC Köln,home,4,1,regularly_terminated,90,272,played for a different team,False,,,,,,,,,,,,,0
+2220613,2001-02-10T23:00:00+00:00,2001-02-10,00/01,2000,OL5,21,0,211,Bayer 04 Leverkusen II (- 2014),662,FC Remscheid,away,0,0,regularly_terminated,90,1303,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2220594,2001-02-13T23:00:00+00:00,2001-02-13,00/01,2000,OL5,20,0,211,Bayer 04 Leverkusen II (- 2014),2530,Ratingen 04/19,home,0,0,regularly_terminated,90,1303,played,False,29,0,,0,,0,0,0,0,0,0,0,0
+18648,2001-02-17T14:30:00+00:00,2001-02-17,00/01,2000,L1,22,0,15,Bayer 04 Leverkusen,30,FC Hansa Rostock,away,1,2,regularly_terminated,90,272,played for a different team,False,,,,,,,,,,,,,0
+2220621,2001-02-17T23:00:00+00:00,2001-02-17,00/01,2000,OL5,22,0,211,Bayer 04 Leverkusen II (- 2014),392,1.FC Bocholt,home,2,0,regularly_terminated,90,1303,played,True,85,0,,0,,0,0,0,0,0,2,0,0
+18654,2001-02-23T19:15:00+00:00,2001-02-23,00/01,2000,L1,23,0,15,Bayer 04 Leverkusen,25,FC Energie Cottbus,home,1,3,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+2699189,2001-02-27T23:00:00+00:00,2001-02-27,00/01,2000,WMQ3,16,1,3505,United States,6303,Mexico,home,2,0,regularly_terminated,90,2544,in squad,False,,,,,,,,,,,,,0
+3328456,2001-03-03T13:00:00+00:00,2001-03-03,00/01,2000,FS,9,1,3505,United States,3439,Brazil,home,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+18670,2001-03-04T16:30:00+00:00,2001-03-04,00/01,2000,L1,24,0,15,Bayer 04 Leverkusen,72,TSV 1860 Munich,away,0,1,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+18672,2001-03-09T19:15:00+00:00,2001-03-09,00/01,2000,L1,25,0,15,Bayer 04 Leverkusen,86,SV Werder Bremen,home,3,0,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+18685,2001-03-17T14:30:00+00:00,2001-03-17,00/01,2000,L1,26,0,15,Bayer 04 Leverkusen,16,Borussia Dortmund,away,3,1,regularly_terminated,90,272,not in squad,False,,,,,,,,,,,,,0
+2699192,2001-03-24T23:00:00+00:00,2001-03-24,00/01,2000,WMQ3,17,1,3505,United States,3590,Honduras,away,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+3397730,2001-04-07T12:00:00+00:00,2001-04-07,2001,2000,MLS1,1,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,3,2,regularly_terminated,90,3248,played,False,17,0,,0,,0,0,0,0,0,0,2,1
+3397738,2001-04-14T12:00:00+00:00,2001-04-14,2001,2000,MLS1,2,0,218,San Jose Earthquakes,8816,FC Dallas,home,0,1,regularly_terminated,90,3248,played,False,17,0,,0,,0,0,0,0,0,0,0,1
+3397740,2001-04-21T12:00:00+00:00,2001-04-21,2001,2000,MLS1,3,0,218,San Jose Earthquakes,1145,Miami Fusion (1997 - 2002),away,1,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2699195,2001-04-24T22:00:00+00:00,2001-04-24,00/01,2000,WMQ3,18,1,3505,United States,8497,Costa Rica,home,1,0,regularly_terminated,90,2544,in squad,False,,,,,,,,,,,,,0
+3397746,2001-04-28T12:00:00+00:00,2001-04-28,2001,2000,MLS1,4,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,0,0,extra_time,100,3248,played,True,100,0,,0,,0,0,0,0,0,0,0,1
+3409613,2001-05-05T12:00:00+00:00,2001-05-05,2001,2000,MLS1,5,0,218,San Jose Earthquakes,626,New England Revolution,home,3,2,regularly_terminated,90,3248,played,True,87,0,,0,,0,0,0,0,0,3,0,1
+3409621,2001-05-12T12:00:00+00:00,2001-05-12,2001,2000,MLS1,6,0,218,San Jose Earthquakes,2440,D.C. United,away,3,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+3409631,2001-05-19T12:00:00+00:00,2001-05-19,2001,2000,MLS1,7,0,218,San Jose Earthquakes,623,Red Bull New York,home,2,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,1,2,0,1
+3409632,2001-05-23T12:00:00+00:00,2001-05-23,2001,2000,MLS1,8,0,218,San Jose Earthquakes,8816,FC Dallas,away,2,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3409636,2001-05-26T12:00:00+00:00,2001-05-26,2001,2000,MLS1,8,0,218,San Jose Earthquakes,432,Chicago Fire FC,away,1,1,extra_time,100,3248,played,True,100,0,,1,,0,0,0,0,0,1,1,1
+3409640,2001-05-30T12:00:00+00:00,2001-05-30,2001,2000,MLS1,9,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,1,1,extra_time,100,3248,played,True,100,0,,0,,0,0,0,0,0,1,1,1
+3409642,2001-06-02T12:00:00+00:00,2001-06-02,2001,2000,MLS1,9,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,2,1,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+3546487,2001-06-07T12:00:00+00:00,2001-06-07,00/01,2000,FS,35,1,3505,United States,5750,Ecuador,home,0,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+3446547,2001-06-09T12:00:00+00:00,2001-06-09,2001,2000,MLS1,10,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,3,1,regularly_terminated,90,3248,played,True,90,2,,0,,0,0,0,0,0,3,1,1
+2699197,2001-06-15T22:00:00+00:00,2001-06-15,00/01,2000,WMQ3,19,1,3505,United States,3671,Jamaica,away,0,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+3446554,2001-06-16T12:00:00+00:00,2001-06-16,2001,2000,MLS1,11,0,218,San Jose Earthquakes,623,Red Bull New York,away,0,0,extra_time,100,3248,not in squad,False,,,,,,,,,,,,,0
+2388895,2001-06-17T12:00:00+00:00,2001-06-17,2001,2000,20WC,1,1,11946,United States U20,7689,China U20,away,0,1,regularly_terminated,90,47933,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+2699199,2001-06-19T22:00:00+00:00,2001-06-19,00/01,2000,WMQ3,20,1,3505,United States,7149,Trinidad and Tobago,away,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2388898,2001-06-20T19:45:00+00:00,2001-06-20,2001,2000,20WC,2,1,11946,United States U20,23657,Chile U20,away,4,1,regularly_terminated,90,47933,played,True,90,0,,0,,0,0,0,0,0,4,1,0
+3446559,2001-06-23T12:00:00+00:00,2001-06-23,2001,2000,MLS1,12,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,2,0,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2388899,2001-06-23T17:00:00+00:00,2001-06-23,2001,2000,20WC,3,1,11946,United States U20,28381,Ukraine U20,away,1,1,regularly_terminated,90,47933,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+2388919,2001-06-27T17:00:00+00:00,2001-06-27,2001,2000,20WC,4,1,11946,United States U20,16121,Egypt U20,away,0,2,regularly_terminated,90,47933,played,True,90,0,,0,,0,0,0,0,0,0,2,0
+2699203,2001-06-30T22:00:00+00:00,2001-06-30,00/01,2000,WMQ3,21,1,3505,United States,6303,Mexico,away,0,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+3447803,2001-07-04T12:00:00+00:00,2001-07-04,2001,2000,MLS1,14,0,218,San Jose Earthquakes,1145,Miami Fusion (1997 - 2002),home,1,1,extra_time,100,3248,played,False,27,0,,0,,0,0,0,0,0,0,0,1
+3447809,2001-07-07T12:00:00+00:00,2001-07-07,2001,2000,MLS1,14,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,1,3,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,3,1
+3447818,2001-07-14T12:00:00+00:00,2001-07-14,2001,2000,MLS1,15,0,218,San Jose Earthquakes,646,Tampa Bay Mutiny (1994 - 2002),home,2,1,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+3447822,2001-07-18T12:00:00+00:00,2001-07-18,2001,2000,MLS1,16,0,218,San Jose Earthquakes,2440,D.C. United,home,4,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+3462042,2001-07-21T12:00:00+00:00,2001-07-21,2001,2000,MLS1,16,0,218,San Jose Earthquakes,813,Columbus Crew,away,1,2,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,1,1,2,1
+3462202,2001-08-04T12:00:00+00:00,2001-08-04,2001,2000,MLS1,18,0,218,San Jose Earthquakes,646,Tampa Bay Mutiny (1994 - 2002),away,0,2,regularly_terminated,90,3248,played,False,32,0,,0,,0,0,0,0,0,0,0,1
+3462204,2001-08-08T12:00:00+00:00,2001-08-08,2001,2000,MLS1,19,0,218,San Jose Earthquakes,626,New England Revolution,away,5,1,regularly_terminated,90,3248,played,True,90,2,,2,,1,0,1,0,0,5,1,1
+3462206,2001-08-11T12:00:00+00:00,2001-08-11,2001,2000,MLS1,19,0,218,San Jose Earthquakes,813,Columbus Crew,home,2,2,extra_time,100,3248,played,True,100,0,,0,,0,0,0,0,0,2,2,1
+3462217,2001-08-18T12:00:00+00:00,2001-08-18,2001,2000,MLS1,20,0,218,San Jose Earthquakes,432,Chicago Fire FC,home,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3462223,2001-08-25T12:00:00+00:00,2001-08-25,2001,2000,MLS1,21,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,5,2,regularly_terminated,90,3248,played,True,80,1,,1,,0,0,0,0,1,5,2,1
+2699205,2001-08-31T22:00:00+00:00,2001-08-31,00/01,2000,WMQ3,22,1,3505,United States,3590,Honduras,home,2,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,3,0
+3462229,2001-09-01T12:00:00+00:00,2001-09-01,2001,2000,MLS1,22,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,3,0,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2699210,2001-09-04T22:00:00+00:00,2001-09-04,00/01,2000,WMQ3,23,1,3505,United States,8497,Costa Rica,away,0,2,regularly_terminated,90,2544,played,False,28,0,,0,,0,0,0,0,0,0,1,0
+3462235,2001-09-08T12:00:00+00:00,2001-09-08,2001,2000,MLS1,23,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,0,1,regularly_terminated,90,3248,played,False,21,0,,0,,0,0,0,0,0,0,0,1
+2267427,2001-09-21T22:00:00+00:00,2001-09-21,2001,2000,POUS,1,0,218,San Jose Earthquakes,813,Columbus Crew,away,3,1,regularly_terminated,90,3248,played,True,90,2,,0,,0,0,0,0,0,3,1,1
+2267431,2001-09-25T22:00:00+00:00,2001-09-25,2001,2000,POUS,2,0,218,San Jose Earthquakes,813,Columbus Crew,home,3,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+2699213,2001-10-06T22:00:00+00:00,2001-10-06,00/01,2000,WMQ3,24,1,3505,United States,3671,Jamaica,away,2,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2267436,2001-10-09T22:00:00+00:00,2001-10-09,2001,2000,POUS,4,0,218,San Jose Earthquakes,1145,Miami Fusion (1997 - 2002),away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+2267438,2001-10-13T22:00:00+00:00,2001-10-13,2001,2000,POUS,5,0,218,San Jose Earthquakes,1145,Miami Fusion (1997 - 2002),home,4,0,regularly_terminated,90,3248,played,True,75,1,,1,,0,0,0,0,1,3,0,1
+2267440,2001-10-16T22:00:00+00:00,2001-10-16,2001,2000,POUS,6,0,218,San Jose Earthquakes,1145,Miami Fusion (1997 - 2002),away,1,0,extra_time,94,3248,played,True,94,0,,0,,0,0,0,0,0,1,0,1
+2267441,2001-10-20T22:00:00+00:00,2001-10-20,2001,2000,POUS,7,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,2,1,golden_goal,96,3248,played,True,96,1,,0,,0,0,0,0,0,2,1,1
+2699215,2001-11-10T23:00:00+00:00,2001-11-10,00/01,2000,WMQ3,25,1,3505,United States,7149,Trinidad and Tobago,away,0,0,regularly_terminated,90,2544,played,True,65,0,,0,,0,0,0,0,0,0,0,0
+3240288,2001-12-09T08:00:00+00:00,2001-12-09,01/02,2001,FS,42,1,3505,United States,3589,South Korea,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+2977912,2002-01-19T06:00:00+00:00,2002-01-19,2002,2001,GOCU,1,1,3505,United States,3589,South Korea,home,2,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,1,2,1,0
+2977913,2002-01-19T23:00:00+00:00,2002-01-19,2002,2001,GOCU,2,1,3505,United States,3808,Cuba,home,1,0,regularly_terminated,90,2544,played,True,55,0,,0,,0,0,0,0,0,1,0,0
+2977924,2002-01-26T23:00:00+00:00,2002-01-26,2002,2001,GOCU,4,1,3505,United States,13951,El Salvador,home,4,0,regularly_terminated,90,2544,played,True,61,0,,1,,0,0,0,0,0,3,0,0
+2977926,2002-01-29T23:00:00+00:00,2002-01-29,2002,2001,GOCU,5,1,3505,United States,3510,Canada,home,4,2,penalty_shootout,120,2544,played,True,120,0,,0,,0,0,0,0,0,0,0,0
+2977929,2002-02-01T23:00:00+00:00,2002-02-01,2002,2001,GOCU,7,1,3505,United States,8497,Costa Rica,home,2,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2371527,2002-02-12T23:00:00+00:00,2002-02-12,01/02,2001,FS,13,1,3505,United States,3376,Italy,away,0,1,regularly_terminated,90,2544,played,True,65,0,,0,,0,0,0,0,0,0,1,0
+3135787,2002-03-01T23:00:00+00:00,2002-03-01,01/02,2001,FS,6,1,3505,United States,3590,Honduras,home,4,0,regularly_terminated,90,2544,played,True,90,2,,0,,0,0,0,0,1,4,0,0
+3677264,2002-03-10T13:00:00+00:00,2002-03-10,01/02,2001,FS,23,1,3505,United States,5750,Ecuador,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,1,0,0
+5004547,2002-03-13T13:00:00+00:00,2002-03-13,2002,2001,CCL,1,0,218,San Jose Earthquakes,2720,CD Olimpia,away,1,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+5004556,2002-03-16T13:00:00+00:00,2002-03-16,2002,2001,CCL,2,0,218,San Jose Earthquakes,2720,CD Olimpia,home,3,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2456620,2002-03-22T23:00:00+00:00,2002-03-22,2002,2001,MLS1,1,0,218,San Jose Earthquakes,8816,FC Dallas,away,2,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+972912,2002-03-27T19:45:00+00:00,2002-03-27,01/02,2001,FS,3,1,3505,United States,3262,Germany,away,2,4,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,4,0
+2456624,2002-03-29T23:00:00+00:00,2002-03-29,2002,2001,MLS1,2,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3345968,2002-04-02T22:00:00+00:00,2002-04-02,01/02,2001,FS,16,1,3505,United States,6303,Mexico,home,1,0,regularly_terminated,90,2544,played,True,77,0,,0,,0,0,0,0,1,1,0,0
+2456628,2002-04-05T22:00:00+00:00,2002-04-05,2002,2001,MLS1,3,0,218,San Jose Earthquakes,626,New England Revolution,home,2,1,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+2456630,2002-04-12T22:00:00+00:00,2002-04-12,2002,2001,MLS1,4,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,0,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+4355336,2002-04-17T12:00:00+00:00,2002-04-17,2002,2001,CCL,3,0,218,San Jose Earthquakes,4035,CF Pachuca,away,0,3,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+3540809,2002-04-17T18:30:00+00:00,2002-04-17,01/02,2001,FS,3,1,3505,United States,3509,Republic of Ireland,away,1,2,regularly_terminated,90,2544,played,False,45,0,,0,,0,0,0,0,0,0,1,0
+2456637,2002-04-19T22:00:00+00:00,2002-04-19,2002,2001,MLS1,5,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,2,0,regularly_terminated,90,3248,played,True,86,1,,0,,0,0,0,0,0,2,0,1
+4355340,2002-04-24T12:00:00+00:00,2002-04-24,2002,2001,CCL,4,0,218,San Jose Earthquakes,4035,CF Pachuca,home,1,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2456639,2002-04-26T22:00:00+00:00,2002-04-26,2002,2001,MLS1,6,0,218,San Jose Earthquakes,623,Red Bull New York,away,1,1,extra_time,100,3248,not in squad,False,,,,,,,,,,,,,0
+2456643,2002-05-03T22:00:00+00:00,2002-05-03,2002,2001,MLS1,7,0,218,San Jose Earthquakes,813,Columbus Crew,home,3,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2456647,2002-05-10T22:00:00+00:00,2002-05-10,2002,2001,MLS1,8,0,218,San Jose Earthquakes,623,Red Bull New York,home,2,1,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+3677263,2002-05-12T16:00:00+00:00,2002-05-12,01/02,2001,FS,17,1,3505,United States,3449,Uruguay,home,2,1,regularly_terminated,90,2544,played,False,45,0,,0,,0,0,0,0,0,0,1,0
+3677262,2002-05-16T12:00:00+00:00,2002-05-16,01/02,2001,FS,10,1,3505,United States,3671,Jamaica,home,5,0,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,1,5,0,0
+2456654,2002-05-17T22:00:00+00:00,2002-05-17,2002,2001,MLS1,9,0,218,San Jose Earthquakes,813,Columbus Crew,away,0,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+1098038,2002-05-19T18:00:00+00:00,2002-05-19,01/02,2001,FS,5,1,3505,United States,3379,Netherlands,away,0,2,regularly_terminated,90,2544,played,False,34,0,,0,,0,0,0,0,0,0,1,0
+2456661,2002-05-25T22:00:00+00:00,2002-05-25,2002,2001,MLS1,10,0,218,San Jose Earthquakes,432,Chicago Fire FC,away,1,1,extra_time,100,3248,not in squad,False,,,,,,,,,,,,,0
+2456663,2002-05-31T22:00:00+00:00,2002-05-31,2002,2001,MLS1,11,0,218,San Jose Earthquakes,626,New England Revolution,away,2,0,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+987522,2002-06-05T16:00:00+00:00,2002-06-05,2002,2001,FIWC,1,1,3505,United States,3300,Portugal,away,3,2,regularly_terminated,90,2544,played,True,75,0,,1,,0,0,0,0,0,3,2,0
+2456666,2002-06-07T22:00:00+00:00,2002-06-07,2002,2001,MLS1,12,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,3,0,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+987537,2002-06-10T13:30:00+00:00,2002-06-10,2002,2001,FIWC,2,1,3505,United States,3589,South Korea,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+987554,2002-06-14T18:30:00+00:00,2002-06-14,2002,2001,FIWC,3,1,3505,United States,3442,Poland,away,1,3,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,3,0
+2456673,2002-06-14T22:00:00+00:00,2002-06-14,2002,2001,MLS1,13,0,218,San Jose Earthquakes,813,Columbus Crew,away,1,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+987567,2002-06-17T13:30:00+00:00,2002-06-17,2002,2001,FIWC,4,1,3505,United States,6303,Mexico,away,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,0,0
+987572,2002-06-21T18:30:00+00:00,2002-06-21,2002,2001,FIWC,5,1,3505,United States,3262,Germany,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+2456678,2002-06-21T22:00:00+00:00,2002-06-21,2002,2001,MLS1,14,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,4,0,regularly_terminated,90,3248,played,False,5,0,,0,,0,0,0,0,0,1,0,1
+2456683,2002-06-28T22:00:00+00:00,2002-06-28,2002,2001,MLS1,15,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,2,1,regularly_terminated,90,3248,played,False,45,0,,0,,0,0,0,0,0,2,0,1
+2456687,2002-07-03T22:00:00+00:00,2002-07-03,2002,2001,MLS1,16,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,1,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2456696,2002-07-06T22:00:00+00:00,2002-07-06,2002,2001,MLS1,17,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,1,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+2456700,2002-07-12T22:00:00+00:00,2002-07-12,2002,2001,MLS1,18,0,218,San Jose Earthquakes,8816,FC Dallas,away,1,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2456703,2002-07-19T22:00:00+00:00,2002-07-19,2002,2001,MLS1,19,0,218,San Jose Earthquakes,8816,FC Dallas,home,4,0,regularly_terminated,90,3248,played,True,90,1,,1,,0,0,0,0,0,4,0,1
+3538151,2002-07-24T12:00:00+00:00,2002-07-24,2002,2001,MLS1,20,0,218,San Jose Earthquakes,432,Chicago Fire FC,home,1,0,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+3538157,2002-07-27T12:00:00+00:00,2002-07-27,2002,2001,MLS1,20,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,1,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+3538169,2002-08-17T12:00:00+00:00,2002-08-17,2002,2001,MLS1,23,0,218,San Jose Earthquakes,2440,D.C. United,home,2,2,extra_time,100,3248,played,True,100,0,,0,,0,0,0,0,1,2,2,1
+3538172,2002-08-21T12:00:00+00:00,2002-08-21,2002,2001,MLS1,24,0,218,San Jose Earthquakes,8816,FC Dallas,home,3,1,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,1,3,1,1
+3538174,2002-08-24T12:00:00+00:00,2002-08-24,2002,2001,MLS1,24,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,0,3,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+3538180,2002-08-31T12:00:00+00:00,2002-08-31,2002,2001,MLS1,25,0,218,San Jose Earthquakes,2440,D.C. United,away,2,4,regularly_terminated,90,3248,played,True,90,2,,0,,0,0,0,0,1,2,4,1
+3538186,2002-09-07T12:00:00+00:00,2002-09-07,2002,2001,MLS1,26,0,218,San Jose Earthquakes,813,Columbus Crew,home,4,3,extra_time,97,3248,played,True,97,0,,0,,0,0,0,0,0,4,3,1
+3538189,2002-09-14T12:00:00+00:00,2002-09-14,2002,2001,MLS1,27,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3538197,2002-09-21T12:00:00+00:00,2002-09-21,2002,2001,MLS1,28,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2267408,2002-09-25T22:00:00+00:00,2002-09-25,2002,2001,POUS,1,0,218,San Jose Earthquakes,813,Columbus Crew,home,1,2,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+2267413,2002-09-27T22:00:00+00:00,2002-09-27,2002,2001,POUS,2,0,218,San Jose Earthquakes,813,Columbus Crew,away,1,2,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+3331853,2002-11-16T23:00:00+00:00,2002-11-16,02/03,2002,FS,19,1,3505,United States,13951,El Salvador,home,2,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+3672332,2003-01-18T13:00:00+00:00,2003-01-18,02/03,2002,FS,18,1,3505,United States,3510,Canada,home,4,0,regularly_terminated,90,2544,played,True,90,0,,2,,0,0,0,0,0,4,0,0
+3610113,2003-02-08T15:00:00+00:00,2003-02-08,02/03,2002,FS,43,1,3505,United States,3437,Argentina,home,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+3677261,2003-02-12T13:00:00+00:00,2003-02-12,02/03,2002,FS,1,1,3505,United States,3671,Jamaica,away,2,1,regularly_terminated,90,2544,played,True,71,0,,0,,0,0,0,0,0,2,1,0
+4421839,2003-03-16T13:00:00+00:00,2003-03-16,2003,2002,CCL,1,0,218,San Jose Earthquakes,13047,CSD Municipal,away,2,4,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+4421847,2003-03-26T13:00:00+00:00,2003-03-26,2003,2002,CCL,2,0,218,San Jose Earthquakes,13047,CSD Municipal,home,2,1,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+2516518,2003-03-29T15:00:00+00:00,2003-03-29,02/03,2002,FS,1,1,3505,United States,3504,Venezuela,home,2,0,regularly_terminated,90,2544,played,False,30,1,,0,,0,0,0,0,0,1,0,0
+2194338,2003-04-11T22:00:00+00:00,2003-04-11,2003,2002,MLS1,1,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,2,1,regularly_terminated,90,3248,played,True,45,0,,1,,0,0,0,0,0,2,1,1
+2194533,2003-04-18T22:00:00+00:00,2003-04-18,2003,2002,MLS1,2,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,1,1,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+2194538,2003-04-25T22:00:00+00:00,2003-04-25,2003,2002,MLS1,3,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,1,0,regularly_terminated,90,3248,played,True,90,1,,0,,1,0,1,0,0,1,0,1
+2194539,2003-05-02T22:00:00+00:00,2003-05-02,2003,2002,MLS1,4,0,218,San Jose Earthquakes,626,New England Revolution,away,2,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3345962,2003-05-07T22:00:00+00:00,2003-05-07,02/03,2002,FS,8,1,3505,United States,6303,Mexico,home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2194546,2003-05-09T22:00:00+00:00,2003-05-09,2003,2002,MLS1,5,0,218,San Jose Earthquakes,432,Chicago Fire FC,away,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2194553,2003-05-16T22:00:00+00:00,2003-05-16,2003,2002,MLS1,6,0,218,San Jose Earthquakes,813,Columbus Crew,home,4,3,regularly_terminated,90,3248,played,True,90,1,,1,,0,0,0,0,0,4,3,1
+3520259,2003-05-27T02:00:00+00:00,2003-05-27,02/03,2002,FS,1,1,3505,United States,3864,Wales,home,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,2,0,0
+2194558,2003-05-30T22:00:00+00:00,2003-05-30,2003,2002,MLS1,8,0,218,San Jose Earthquakes,432,Chicago Fire FC,home,1,4,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+2194693,2003-06-06T22:00:00+00:00,2003-06-06,2003,2002,MLS1,9,0,218,San Jose Earthquakes,813,Columbus Crew,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2999842,2003-06-07T22:00:00+00:00,2003-06-07,02/03,2002,FS,1,1,3505,United States,9171,New Zealand,away,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2194698,2003-06-13T22:00:00+00:00,2003-06-13,2003,2002,MLS1,10,0,218,San Jose Earthquakes,8816,FC Dallas,away,2,1,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2194702,2003-06-17T22:00:00+00:00,2003-06-17,2003,2002,MLS1,10,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,1,1,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+1052485,2003-06-19T17:00:00+00:00,2003-06-19,2003,2002,CONC,1,1,3505,United States,3381,Turkiye,away,1,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,1,1,2,0
+2194707,2003-06-20T22:00:00+00:00,2003-06-20,2003,2002,MLS1,11,0,218,San Jose Earthquakes,813,Columbus Crew,home,2,1,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+1052488,2003-06-21T19:00:00+00:00,2003-06-21,2003,2002,CONC,2,1,3505,United States,3439,Brazil,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1052490,2003-06-23T19:00:00+00:00,2003-06-23,2003,2002,CONC,3,1,3505,United States,3434,Cameroon,away,0,0,regularly_terminated,90,2544,played,False,35,0,,0,,0,0,0,0,0,0,0,0
+2194713,2003-06-27T22:00:00+00:00,2003-06-27,2003,2002,MLS1,12,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2194714,2003-07-01T22:00:00+00:00,2003-07-01,2003,2002,MLS1,12,0,218,San Jose Earthquakes,623,Red Bull New York,away,4,4,regularly_terminated,90,3248,played,False,21,1,,0,,0,0,0,0,0,2,1,1
+2194720,2003-07-04T22:00:00+00:00,2003-07-04,2003,2002,MLS1,13,0,218,San Jose Earthquakes,432,Chicago Fire FC,home,0,0,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+3677260,2003-07-06T12:00:00+00:00,2003-07-06,03/04,2003,FS,29,1,3505,United States,3581,Paraguay,home,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,0,0
+2194725,2003-07-11T22:00:00+00:00,2003-07-11,2003,2002,MLS1,14,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,0,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2385934,2003-07-11T22:00:00+00:00,2003-07-11,2003,2002,GOCU,1,1,3505,United States,13951,El Salvador,home,2,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2385938,2003-07-13T22:00:00+00:00,2003-07-13,2003,2002,GOCU,2,1,3505,United States,19758,Martinique,home,2,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2194727,2003-07-18T22:00:00+00:00,2003-07-18,2003,2002,MLS1,15,0,218,San Jose Earthquakes,2440,D.C. United,away,2,1,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2385944,2003-07-18T22:00:00+00:00,2003-07-18,2003,2002,GOCU,4,1,3505,United States,3808,Cuba,home,5,0,regularly_terminated,90,2544,played,True,90,4,,0,,0,0,0,0,0,5,0,0
+2385948,2003-07-23T12:00:00+00:00,2003-07-23,2003,2002,GOCU,5,1,3505,United States,3439,Brazil,home,1,2,extra_time,120,2544,played,True,120,0,,0,,0,0,0,0,0,1,2,0
+2194734,2003-07-25T22:00:00+00:00,2003-07-25,2003,2002,MLS1,16,0,218,San Jose Earthquakes,8816,FC Dallas,home,3,0,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2385950,2003-07-25T22:00:00+00:00,2003-07-25,2003,2002,GOCU,6,1,3505,United States,8497,Costa Rica,home,3,2,regularly_terminated,90,2544,played,True,90,0,,2,,0,0,0,0,0,3,2,0
+2194865,2003-08-07T22:00:00+00:00,2003-08-07,2003,2002,MLS1,17,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,1,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,1,1,0,1
+2194872,2003-08-12T22:00:00+00:00,2003-08-12,2003,2002,MLS1,18,0,218,San Jose Earthquakes,8816,FC Dallas,away,3,0,regularly_terminated,90,3248,played,True,86,2,,1,,0,0,0,0,0,3,0,1
+2194874,2003-08-15T22:00:00+00:00,2003-08-15,2003,2002,MLS1,19,0,218,San Jose Earthquakes,626,New England Revolution,away,1,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2194884,2003-08-23T22:00:00+00:00,2003-08-23,2003,2002,MLS1,20,0,218,San Jose Earthquakes,2440,D.C. United,home,1,0,regularly_terminated,90,3248,played,True,84,0,,0,,0,0,0,0,0,1,0,1
+2194887,2003-08-29T22:00:00+00:00,2003-08-29,2003,2002,MLS1,21,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,1,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2195222,2003-09-06T22:00:00+00:00,2003-09-06,2003,2002,MLS1,22,0,218,San Jose Earthquakes,626,New England Revolution,home,2,1,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+2195223,2003-09-12T22:00:00+00:00,2003-09-12,2003,2002,MLS1,23,0,218,San Jose Earthquakes,2440,D.C. United,away,1,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2195230,2003-09-19T22:00:00+00:00,2003-09-19,2003,2002,MLS1,24,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,4,1,regularly_terminated,90,3248,played,True,90,3,,0,,0,0,0,0,1,4,1,1
+2195235,2003-09-26T22:00:00+00:00,2003-09-26,2003,2002,MLS1,25,0,218,San Jose Earthquakes,8816,FC Dallas,home,5,2,regularly_terminated,90,3248,played,True,86,2,,1,,0,0,0,0,0,5,2,1
+2195243,2003-10-04T22:00:00+00:00,2003-10-04,2003,2002,MLS1,26,0,218,San Jose Earthquakes,623,Red Bull New York,home,0,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+2195245,2003-10-09T22:00:00+00:00,2003-10-09,2003,2002,MLS1,27,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2195252,2003-10-17T22:00:00+00:00,2003-10-17,2003,2002,MLS1,28,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,0,3,regularly_terminated,90,3248,played,True,70,0,,0,,0,0,0,0,1,0,3,1
+2195257,2003-10-24T22:00:00+00:00,2003-10-24,2003,2002,MLS1,29,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,1,1,regularly_terminated,90,3248,in squad,False,,,,,,,,,,,,,0
+2266076,2003-10-31T23:00:00+00:00,2003-10-31,2003,2002,POUS,1,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,0,2,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2266080,2003-11-08T23:00:00+00:00,2003-11-08,2003,2002,POUS,2,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,5,2,golden_goal,96,3248,played,True,96,1,,1,,0,0,0,0,0,5,2,1
+2266083,2003-11-14T23:00:00+00:00,2003-11-14,2003,2002,POUS,3,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,3,2,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,3,2,1
+2266084,2003-11-22T23:00:00+00:00,2003-11-22,2003,2002,POUS,4,0,218,San Jose Earthquakes,432,Chicago Fire FC,home,4,2,regularly_terminated,90,3248,played,True,90,2,,0,,0,0,0,0,0,4,2,1
+3677259,2004-01-18T13:00:00+00:00,2004-01-18,03/04,2003,FS,12,1,3505,United States,3436,Denmark,home,1,1,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,1,1,0
+4317409,2004-02-03T13:00:00+00:00,2004-02-03,2004,2003,OLCC,5,1,35707,United States U23,35965,Panama U23,away,4,3,regularly_terminated,90,3320,played,True,90,1,,0,,0,0,0,0,0,4,3,0
+4317413,2004-02-05T13:00:00+00:00,2004-02-05,2004,2003,OLCC,6,1,35707,United States U23,29112,Canada U23,away,2,0,regularly_terminated,90,3320,played,True,85,0,,0,,0,0,0,0,0,2,0,0
+4317417,2004-02-07T13:00:00+00:00,2004-02-07,2004,2003,OLCC,7,1,35707,United States U23,28376,Honduras U23,away,4,3,regularly_terminated,90,3320,not in squad,False,,,,,,,,,,,,,0
+4317421,2004-02-10T13:00:00+00:00,2004-02-10,2004,2003,OLCC,8,1,35707,United States U23,16418,Mexico U23,away,0,4,regularly_terminated,90,3320,played,True,90,0,,0,,0,0,0,0,0,0,4,0
+1097833,2004-02-18T19:30:00+00:00,2004-02-18,03/04,2003,FS,2,1,3505,United States,3379,Netherlands,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+3677258,2004-03-13T13:00:00+00:00,2004-03-13,03/04,2003,FS,13,1,3505,United States,14161,Haiti,home,1,1,regularly_terminated,90,2544,played,True,74,0,,0,,0,0,0,0,0,0,1,0
+4355308,2004-03-17T13:00:00+00:00,2004-03-17,2004,2003,CCL,1,0,218,San Jose Earthquakes,6478,LD Alajuelense,away,0,3,regularly_terminated,90,3237,played,True,79,0,,0,,0,0,0,0,0,0,3,1
+4355312,2004-03-24T13:00:00+00:00,2004-03-24,2004,2003,CCL,2,0,218,San Jose Earthquakes,6478,LD Alajuelense,home,1,0,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+2573597,2004-03-31T18:35:00+00:00,2004-03-31,03/04,2003,FS,10,1,3505,United States,3442,Poland,away,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1140502,2004-04-02T22:00:00+00:00,2004-04-02,2004,2003,MLS1,1,0,218,San Jose Earthquakes,2440,D.C. United,away,1,2,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1140507,2004-04-09T22:00:00+00:00,2004-04-09,2004,2003,MLS1,2,0,218,San Jose Earthquakes,432,Chicago Fire FC,home,0,0,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1140510,2004-04-16T22:00:00+00:00,2004-04-16,2004,2003,MLS1,3,0,218,San Jose Earthquakes,626,New England Revolution,away,3,1,regularly_terminated,90,3237,played,True,90,0,,2,,0,0,0,0,0,3,1,1
+1140516,2004-04-23T22:00:00+00:00,2004-04-23,2004,2003,MLS1,4,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,0,1,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3345948,2004-04-27T22:00:00+00:00,2004-04-27,03/04,2003,FS,28,1,3505,United States,6303,Mexico,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+1140519,2004-04-30T22:00:00+00:00,2004-04-30,2004,2003,MLS1,5,0,218,San Jose Earthquakes,2440,D.C. United,home,1,1,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1140528,2004-05-07T22:00:00+00:00,2004-05-07,2004,2003,MLS1,6,0,218,San Jose Earthquakes,623,Red Bull New York,home,5,5,regularly_terminated,90,3237,played,True,90,1,,2,,0,0,0,0,0,5,5,1
+1140532,2004-05-14T22:00:00+00:00,2004-05-14,2004,2003,MLS1,7,0,218,San Jose Earthquakes,8816,FC Dallas,away,2,1,regularly_terminated,90,3237,played,True,90,1,,0,,0,0,0,0,1,2,1,1
+1140538,2004-05-21T22:00:00+00:00,2004-05-21,2004,2003,MLS1,8,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,4,2,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+1140541,2004-05-28T22:00:00+00:00,2004-05-28,2004,2003,MLS1,9,0,218,San Jose Earthquakes,813,Columbus Crew,away,0,1,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+3135765,2004-06-01T22:00:00+00:00,2004-06-01,03/04,2003,FS,6,1,3505,United States,3590,Honduras,home,4,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,4,0,0
+1140555,2004-06-11T22:00:00+00:00,2004-06-11,2004,2003,MLS1,11,0,218,San Jose Earthquakes,623,Red Bull New York,home,3,1,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+2292714,2004-06-12T22:00:00+00:00,2004-06-12,04/05,2004,WMQ3,3,1,3505,United States,14175,Grenada,home,3,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,3,0,0
+1140559,2004-06-18T22:00:00+00:00,2004-06-18,2004,2003,MLS1,12,0,218,San Jose Earthquakes,432,Chicago Fire FC,away,1,1,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+2292726,2004-06-19T22:00:00+00:00,2004-06-19,04/05,2004,WMQ3,4,1,3505,United States,14175,Grenada,away,3,2,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,0,3,2,0
+1140565,2004-06-25T22:00:00+00:00,2004-06-25,2004,2003,MLS1,13,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,1,1,regularly_terminated,90,3237,played,True,90,0,,1,,0,0,0,0,1,1,1,1
+1140957,2004-07-03T22:00:00+00:00,2004-07-03,2004,2003,MLS1,14,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,1,2,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+1140958,2004-07-06T22:00:00+00:00,2004-07-06,2004,2003,MLS1,15,0,218,San Jose Earthquakes,8816,FC Dallas,home,1,2,regularly_terminated,90,3237,played,True,90,0,,0,,0,1,1,0,0,1,2,1
+1140959,2004-07-09T22:00:00+00:00,2004-07-09,2004,2003,MLS1,15,0,218,San Jose Earthquakes,623,Red Bull New York,away,0,2,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+2368783,2004-07-11T23:00:00+00:00,2004-07-11,04/05,2004,FS,2,1,3505,United States,3442,Poland,home,1,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,1,0
+1141032,2004-07-16T22:00:00+00:00,2004-07-16,2004,2003,MLS1,16,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,3,1,regularly_terminated,90,3237,played,True,84,1,,0,,0,0,0,0,0,3,1,1
+1141041,2004-07-23T22:00:00+00:00,2004-07-23,2004,2003,MLS1,17,0,218,San Jose Earthquakes,626,New England Revolution,home,2,2,regularly_terminated,90,3237,played,True,90,1,,0,,0,0,0,0,1,2,2,1
+1141047,2004-08-06T22:00:00+00:00,2004-08-06,2004,2003,MLS1,19,0,218,San Jose Earthquakes,2440,D.C. United,home,2,0,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+1141051,2004-08-10T22:00:00+00:00,2004-08-10,2004,2003,MLS1,20,0,218,San Jose Earthquakes,432,Chicago Fire FC,away,1,2,regularly_terminated,90,3237,played,False,45,0,,0,,0,0,0,0,0,1,1,1
+1141052,2004-08-13T22:00:00+00:00,2004-08-13,2004,2003,MLS1,21,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,2,0,regularly_terminated,90,3237,played,True,90,2,,0,,0,0,0,0,0,2,0,1
+2292738,2004-08-17T22:00:00+00:00,2004-08-17,04/05,2004,WMQ3,5,1,3505,United States,3671,Jamaica,away,1,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,1,0
+1141062,2004-08-20T22:00:00+00:00,2004-08-20,2004,2003,MLS1,22,0,218,San Jose Earthquakes,8816,FC Dallas,home,3,0,regularly_terminated,90,3237,played,True,89,0,,2,,0,0,0,0,0,3,0,1
+1141065,2004-08-27T22:00:00+00:00,2004-08-27,2004,2003,MLS1,23,0,218,San Jose Earthquakes,1247,Colorado Rapids,home,0,0,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1141072,2004-09-03T22:00:00+00:00,2004-09-03,2004,2003,MLS1,24,0,218,San Jose Earthquakes,626,New England Revolution,home,1,0,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+2292740,2004-09-03T22:00:00+00:00,2004-09-03,04/05,2004,WMQ3,6,1,3505,United States,13951,El Salvador,home,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,0,0
+2193097,2004-09-07T22:00:00+00:00,2004-09-07,2004,2003,MLS1,25,0,218,San Jose Earthquakes,813,Columbus Crew,home,0,1,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+2292743,2004-09-07T22:00:00+00:00,2004-09-07,04/05,2004,WMQ3,7,1,3505,United States,3577,Panama,away,1,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,1,0
+1141077,2004-09-10T22:00:00+00:00,2004-09-10,2004,2003,MLS1,25,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,away,1,2,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1141082,2004-09-17T22:00:00+00:00,2004-09-17,2004,2003,MLS1,26,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,0,1,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+1141087,2004-09-24T22:00:00+00:00,2004-09-24,2004,2003,MLS1,27,0,218,San Jose Earthquakes,1061,Los Angeles Galaxy,home,0,0,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1141091,2004-10-01T22:00:00+00:00,2004-10-01,2004,2003,MLS1,28,0,218,San Jose Earthquakes,1247,Colorado Rapids,away,1,1,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1141097,2004-10-08T22:00:00+00:00,2004-10-08,2004,2003,MLS1,29,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,0,0,regularly_terminated,90,3237,not in squad,False,,,,,,,,,,,,,0
+2292744,2004-10-08T22:00:00+00:00,2004-10-08,04/05,2004,WMQ3,8,1,3505,United States,13951,El Salvador,away,2,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,0,0
+2292747,2004-10-12T22:00:00+00:00,2004-10-12,04/05,2004,WMQ3,9,1,3505,United States,3577,Panama,home,6,0,regularly_terminated,90,2544,played,True,90,2,,0,,0,0,0,0,0,6,0,0
+1141100,2004-10-15T22:00:00+00:00,2004-10-15,2004,2003,MLS1,30,0,218,San Jose Earthquakes,8816,FC Dallas,away,2,2,regularly_terminated,90,3237,played,True,90,0,,1,,0,0,0,0,1,2,2,1
+1062588,2004-10-23T22:00:00+00:00,2004-10-23,2004,2003,POUS,1,0,218,San Jose Earthquakes,4284,Sporting Kansas City,home,2,0,regularly_terminated,90,3237,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+1062590,2004-10-29T22:00:00+00:00,2004-10-29,2004,2003,POUS,2,0,218,San Jose Earthquakes,4284,Sporting Kansas City,away,0,3,regularly_terminated,90,3237,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+2292748,2004-11-16T23:00:00+00:00,2004-11-16,04/05,2004,WMQ3,10,1,3505,United States,3671,Jamaica,home,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+21499,2005-01-23T16:30:00+00:00,2005-01-23,04/05,2004,L1,18,0,15,Bayer 04 Leverkusen,42,Hannover 96,away,3,0,regularly_terminated,90,10,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+21506,2005-01-29T14:30:00+00:00,2005-01-29,04/05,2004,L1,19,0,15,Bayer 04 Leverkusen,80,VfL Bochum,home,4,0,regularly_terminated,90,10,played,False,15,0,,1,,0,0,0,0,0,1,0,1
+21517,2005-02-05T14:30:00+00:00,2005-02-05,04/05,2004,L1,20,0,15,Bayer 04 Leverkusen,27,FC Bayern Munich,away,0,2,regularly_terminated,90,10,played,False,17,0,,0,,0,0,0,0,0,0,0,1
+2292774,2005-02-08T23:00:00+00:00,2005-02-08,04/05,2004,WMQ3,11,1,3505,United States,7149,Trinidad and Tobago,away,2,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,1,0
+21522,2005-02-13T16:30:00+00:00,2005-02-13,04/05,2004,L1,21,0,15,Bayer 04 Leverkusen,39,1.FSV Mainz 05,home,2,0,regularly_terminated,90,10,played,True,74,0,,0,,0,0,0,0,0,2,0,1
+21535,2005-02-19T14:30:00+00:00,2005-02-19,04/05,2004,L1,22,0,15,Bayer 04 Leverkusen,4,1.FC Nuremberg,away,4,2,regularly_terminated,90,10,played,False,5,0,,0,,0,0,0,0,0,0,0,1
+30834,2005-02-22T19:45:00+00:00,2005-02-22,04/05,2004,CL,7,0,15,Bayer 04 Leverkusen,31,Liverpool FC,away,1,3,regularly_terminated,90,10,played,False,22,0,,0,,0,0,0,0,0,1,1,1
+21547,2005-02-27T16:30:00+00:00,2005-02-27,04/05,2004,L1,23,0,15,Bayer 04 Leverkusen,79,VfB Stuttgart,home,1,1,regularly_terminated,90,10,played,False,15,0,,0,,0,0,0,0,0,1,1,1
+21553,2005-03-05T14:30:00+00:00,2005-03-05,04/05,2004,L1,24,0,15,Bayer 04 Leverkusen,41,Hamburger SV,away,0,1,regularly_terminated,90,10,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+2846234,2005-03-08T23:00:00+00:00,2005-03-08,04/05,2004,FS,15,1,3505,United States,3816,Colombia,home,3,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+30850,2005-03-09T19:45:00+00:00,2005-03-09,04/05,2004,CL,8,0,15,Bayer 04 Leverkusen,31,Liverpool FC,home,1,3,regularly_terminated,90,10,played,True,53,0,,0,,0,0,0,0,0,0,2,1
+21563,2005-03-12T14:30:00+00:00,2005-03-12,04/05,2004,L1,25,0,15,Bayer 04 Leverkusen,44,Hertha BSC,home,3,3,regularly_terminated,90,10,in squad,False,,,,,,,,,,,,,0
+2846235,2005-03-18T23:00:00+00:00,2005-03-18,04/05,2004,FS,15,1,3505,United States,3590,Honduras,home,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+21567,2005-03-19T14:30:00+00:00,2005-03-19,04/05,2004,L1,26,0,15,Bayer 04 Leverkusen,2,1.FC Kaiserslautern,home,2,0,regularly_terminated,90,10,in squad,False,,,,,,,,,,,,,0
+2292779,2005-03-26T23:00:00+00:00,2005-03-26,04/05,2004,WMQ3,12,1,3505,United States,6303,Mexico,away,1,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,2,0
+2292781,2005-03-29T22:00:00+00:00,2005-03-29,04/05,2004,WMQ3,13,1,3505,United States,13342,Guatemala,home,2,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,0,0
+999740,2005-04-01T22:00:00+00:00,2005-04-01,2005,2004,MLS1,1,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,0,3,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+999748,2005-04-08T22:00:00+00:00,2005-04-08,2005,2004,MLS1,2,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,3,1,regularly_terminated,90,3215,played,True,90,2,,1,,0,0,0,0,0,3,1,1
+999758,2005-04-22T22:00:00+00:00,2005-04-22,2005,2004,MLS1,4,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,3,1,regularly_terminated,90,3215,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+999765,2005-04-29T22:00:00+00:00,2005-04-29,2005,2004,MLS1,5,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,0,regularly_terminated,90,3215,played,True,87,1,,0,,0,0,0,0,1,2,0,1
+999772,2005-05-07T22:00:00+00:00,2005-05-07,2005,2004,MLS1,6,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,3,2,regularly_terminated,90,3215,played,True,90,2,,1,,2,0,2,0,0,3,2,1
+999774,2005-05-13T22:00:00+00:00,2005-05-13,2005,2004,MLS1,7,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,1,2,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+999785,2005-05-20T22:00:00+00:00,2005-05-20,2005,2004,MLS1,8,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,2,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+999789,2005-05-24T22:00:00+00:00,2005-05-24,2005,2004,MLS1,9,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,0,0,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+999795,2005-05-27T22:00:00+00:00,2005-05-27,2005,2004,MLS1,9,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,2,0,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+1182094,2005-05-27T22:00:00+00:00,2005-05-27,04/05,2004,FS,1,1,3505,United States,3299,England,home,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+999801,2005-06-03T22:00:00+00:00,2005-06-03,2005,2004,MLS1,10,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,2,2,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+2292783,2005-06-03T22:00:00+00:00,2005-06-03,04/05,2004,WMQ3,14,1,3505,United States,8497,Costa Rica,home,3,0,regularly_terminated,90,2544,played,True,90,2,,0,,0,0,0,0,0,3,0,0
+2292788,2005-06-07T22:00:00+00:00,2005-06-07,04/05,2004,WMQ3,15,1,3505,United States,3577,Panama,away,3,0,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,0,3,0,0
+999805,2005-06-10T22:00:00+00:00,2005-06-10,2005,2004,MLS1,11,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,1,0,regularly_terminated,90,3215,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+999810,2005-06-14T22:00:00+00:00,2005-06-14,2005,2004,MLS1,12,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+999814,2005-06-17T22:00:00+00:00,2005-06-17,2005,2004,MLS1,12,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,0,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+999819,2005-06-21T22:00:00+00:00,2005-06-21,2005,2004,MLS1,13,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,1,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+999823,2005-06-24T22:00:00+00:00,2005-06-24,2005,2004,MLS1,13,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,0,3,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+999833,2005-07-03T22:00:00+00:00,2005-07-03,2005,2004,MLS1,14,0,1061,Los Angeles Galaxy,626,New England Revolution,home,1,1,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+2389715,2005-07-06T22:00:00+00:00,2005-07-06,2005,2004,GOCU,1,1,3505,United States,3808,Cuba,home,4,1,regularly_terminated,90,2544,played,False,24,2,,0,,0,0,0,0,0,3,0,0
+999836,2005-07-08T22:00:00+00:00,2005-07-08,2005,2004,MLS1,15,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,1,2,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+2389717,2005-07-08T22:00:00+00:00,2005-07-08,2005,2004,GOCU,2,1,3505,United States,3510,Canada,home,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,1,2,0,0
+2389718,2005-07-11T22:00:00+00:00,2005-07-11,2005,2004,GOCU,3,1,3505,United States,8497,Costa Rica,home,0,0,regularly_terminated,90,2544,played,False,24,0,,0,,0,0,0,0,0,0,0,0
+999844,2005-07-15T22:00:00+00:00,2005-07-15,2005,2004,MLS1,15,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,2,0,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+2389727,2005-07-15T22:00:00+00:00,2005-07-15,2005,2004,GOCU,4,1,3505,United States,3671,Jamaica,home,3,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,1,1,0,0,3,1,0
+2389730,2005-07-20T22:00:00+00:00,2005-07-20,2005,2004,GOCU,5,1,3505,United States,3590,Honduras,home,2,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,1,0
+999849,2005-07-22T22:00:00+00:00,2005-07-22,2005,2004,MLS1,16,0,1061,Los Angeles Galaxy,2440,D.C. United,home,0,1,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+2389732,2005-07-23T22:00:00+00:00,2005-07-23,2005,2004,GOCU,6,1,3505,United States,3577,Panama,home,3,1,penalty_shootout,120,2544,played,True,120,0,,0,,0,0,0,0,0,0,0,0
+999855,2005-07-26T22:00:00+00:00,2005-07-26,2005,2004,MLS1,16,0,1061,Los Angeles Galaxy,626,New England Revolution,away,1,1,regularly_terminated,90,3215,played,True,90,0,,1,,0,0,0,0,1,1,1,1
+999860,2005-08-05T22:00:00+00:00,2005-08-05,2005,2004,MLS1,17,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,2,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+999865,2005-08-09T22:00:00+00:00,2005-08-09,2005,2004,MLS1,18,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,1,0,regularly_terminated,90,3215,played,False,45,1,,0,,1,0,1,0,0,1,0,1
+999867,2005-08-12T22:00:00+00:00,2005-08-12,2005,2004,MLS1,19,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,1,2,regularly_terminated,90,3215,played,False,45,0,,1,,0,0,0,0,0,1,0,1
+2292789,2005-08-16T22:00:00+00:00,2005-08-16,04/05,2004,WMQ3,16,1,3505,United States,7149,Trinidad and Tobago,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+999875,2005-08-19T22:00:00+00:00,2005-08-19,2005,2004,MLS1,20,0,1061,Los Angeles Galaxy,2440,D.C. United,away,3,2,regularly_terminated,90,3215,played,True,90,2,,0,,0,0,0,0,0,3,2,1
+999881,2005-08-26T22:00:00+00:00,2005-08-26,2005,2004,MLS1,21,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,1,2,regularly_terminated,90,3215,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+2292793,2005-09-02T22:00:00+00:00,2005-09-02,04/05,2004,WMQ3,17,1,3505,United States,6303,Mexico,home,2,0,regularly_terminated,90,2544,played,True,72,0,,0,,0,0,0,0,0,2,0,0
+999888,2005-09-03T22:00:00+00:00,2005-09-03,2005,2004,MLS1,22,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,1,2,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+2292796,2005-09-06T22:00:00+00:00,2005-09-06,04/05,2004,WMQ3,18,1,3505,United States,13342,Guatemala,away,0,0,regularly_terminated,90,2544,played,False,26,0,,0,,0,0,0,0,0,0,0,0
+999893,2005-09-09T22:00:00+00:00,2005-09-09,2005,2004,MLS1,23,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,4,1,regularly_terminated,90,3215,played,True,90,1,,0,,0,0,0,0,0,4,1,1
+999897,2005-09-16T22:00:00+00:00,2005-09-16,2005,2004,MLS1,24,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,2,2,regularly_terminated,90,3215,played,True,90,0,,2,,0,0,0,0,0,2,2,1
+999901,2005-09-20T22:00:00+00:00,2005-09-20,2005,2004,MLS1,25,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,4,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+999908,2005-09-24T22:00:00+00:00,2005-09-24,2005,2004,MLS1,26,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,2,1,regularly_terminated,90,3215,played,True,90,0,,2,,0,0,0,0,1,2,1,1
+2254550,2005-09-27T22:00:00+00:00,2005-09-27,2005,2004,MLSP,1,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,1,0,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+999914,2005-09-30T22:00:00+00:00,2005-09-30,2005,2004,MLS1,27,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,1,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+2292798,2005-10-07T22:00:00+00:00,2005-10-07,04/05,2004,WMQ3,19,1,3505,United States,8497,Costa Rica,away,0,3,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2292803,2005-10-11T22:00:00+00:00,2005-10-11,04/05,2004,WMQ3,20,1,3505,United States,3577,Panama,home,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+999928,2005-10-14T22:00:00+00:00,2005-10-14,2005,2004,MLS1,30,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,1,3,regularly_terminated,90,3215,played,True,90,1,,0,,1,0,1,0,0,1,3,1
+999933,2005-10-22T22:00:00+00:00,2005-10-22,2005,2004,POUS,1,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,3,1,regularly_terminated,90,3215,played,True,90,2,,0,,0,0,0,0,0,3,1,1
+999936,2005-10-28T22:00:00+00:00,2005-10-28,2005,2004,POUS,2,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,1,1,regularly_terminated,90,3215,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+999943,2005-11-04T23:00:00+00:00,2005-11-04,2005,2004,POUS,3,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,2,0,regularly_terminated,90,3215,played,True,90,2,,0,,0,0,0,0,0,2,0,1
+2846233,2005-11-11T23:00:00+00:00,2005-11-11,05/06,2005,FS,15,1,3505,United States,3380,Scotland,away,1,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+999945,2005-11-12T23:00:00+00:00,2005-11-12,2005,2004,POUS,4,0,1061,Los Angeles Galaxy,626,New England Revolution,away,1,0,extra_time,120,3215,played,True,120,0,,0,,0,0,0,0,0,1,0,1
+2707893,2006-01-21T23:00:00+00:00,2006-01-21,05/06,2005,FS,18,1,3505,United States,3510,Canada,home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2254221,2006-01-29T22:00:00+00:00,2006-01-29,05/06,2005,FS,5,1,3505,United States,3440,Norway,home,5,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,1,5,0,0
+1149992,2006-02-11T04:00:00+00:00,2006-02-11,05/06,2005,FS,1,1,3505,United States,3435,Japan,home,3,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,3,2,0
+2712073,2006-02-18T23:00:00+00:00,2006-02-18,05/06,2005,FS,18,1,3505,United States,13342,Guatemala,home,4,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+4355281,2006-02-23T13:00:00+00:00,2006-02-23,2006,2005,CCL,1,0,1061,Los Angeles Galaxy,4720,Deportivo Saprissa,home,0,0,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2368776,2006-03-01T19:00:00+00:00,2006-03-01,05/06,2005,FS,13,1,3505,United States,3442,Poland,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+4355283,2006-03-08T13:00:00+00:00,2006-03-08,2006,2005,CCL,2,0,1061,Los Angeles Galaxy,4720,Deportivo Saprissa,away,2,3,extra_time,120,3215,played,True,120,1,,0,,0,0,0,0,0,2,3,1
+52464,2006-03-22T19:30:00+00:00,2006-03-22,05/06,2005,FS,8,1,3505,United States,3262,Germany,away,1,4,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+989427,2006-03-31T22:00:00+00:00,2006-03-31,2006,2005,MLS1,1,0,1061,Los Angeles Galaxy,626,New England Revolution,home,0,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+989436,2006-04-07T22:00:00+00:00,2006-04-07,2006,2005,MLS1,2,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,1,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2702357,2006-04-10T22:00:00+00:00,2006-04-10,05/06,2005,FS,18,1,3505,United States,3671,Jamaica,home,1,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,1,0
+989442,2006-04-14T22:00:00+00:00,2006-04-14,2006,2005,MLS1,3,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,2,1,regularly_terminated,90,3215,played,True,90,0,,2,,0,0,0,0,0,2,1,1
+989445,2006-04-21T22:00:00+00:00,2006-04-21,2006,2005,MLS1,4,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,0,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+989447,2006-04-28T22:00:00+00:00,2006-04-28,2006,2005,MLS1,5,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,3,2,regularly_terminated,90,3215,played,True,90,1,,1,,0,0,0,0,0,3,2,1
+989453,2006-05-05T22:00:00+00:00,2006-05-05,2006,2005,MLS1,6,0,1061,Los Angeles Galaxy,626,New England Revolution,away,0,4,regularly_terminated,90,3215,played,True,78,0,,0,,0,0,0,0,0,0,4,1
+989458,2006-05-09T22:00:00+00:00,2006-05-09,2006,2005,MLS1,6,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,0,1,regularly_terminated,90,3215,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+989464,2006-05-12T22:00:00+00:00,2006-05-12,2006,2005,MLS1,7,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,0,3,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+989470,2006-05-19T22:00:00+00:00,2006-05-19,2006,2005,MLS1,8,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,0,1,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+3548460,2006-05-23T12:00:00+00:00,2006-05-23,05/06,2005,FS,8,1,3505,United States,3575,Morocco,home,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+2517364,2006-05-27T15:00:00+00:00,2006-05-27,06/07,2006,FS,4,1,3505,United States,3504,Venezuela,home,2,0,regularly_terminated,90,2544,played,False,24,0,,0,,0,0,0,0,0,1,0,0
+2834623,2006-05-27T23:00:00+00:00,2006-05-27,05/06,2005,FS,4,1,3505,United States,3555,Latvia,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+989477,2006-05-30T22:00:00+00:00,2006-05-30,2006,2005,MLS1,9,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,1,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+989480,2006-06-02T22:00:00+00:00,2006-06-02,2006,2005,MLS1,10,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,1,2,regularly_terminated,90,3215,not in squad,False,,,,,,,,,,,,,0
+989484,2006-06-07T22:00:00+00:00,2006-06-07,2006,2005,MLS1,11,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,1,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+989490,2006-06-10T22:00:00+00:00,2006-06-10,2006,2005,MLS1,11,0,1061,Los Angeles Galaxy,2440,D.C. United,home,1,1,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+46382,2006-06-12T16:00:00+00:00,2006-06-12,2006,2005,FIWC,1,1,3505,United States,3445,Czechia,away,0,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+989492,2006-06-16T22:00:00+00:00,2006-06-16,2006,2005,MLS1,12,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,1,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+49320,2006-06-17T19:00:00+00:00,2006-06-17,2006,2005,FIWC,2,1,3505,United States,3376,Italy,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+49335,2006-06-22T14:00:00+00:00,2006-06-22,2006,2005,FIWC,3,1,3505,United States,3441,Ghana,away,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,1,2,0
+989508,2006-06-23T22:00:00+00:00,2006-06-23,2006,2005,MLS1,13,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,0,0,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+989516,2006-06-30T22:00:00+00:00,2006-06-30,2006,2005,MLS1,15,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,2,0,regularly_terminated,90,3248,played,True,90,2,,0,,0,0,0,0,0,2,0,1
+989523,2006-07-03T22:00:00+00:00,2006-07-03,2006,2005,MLS1,15,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,1,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+989529,2006-07-07T22:00:00+00:00,2006-07-07,2006,2005,MLS1,16,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,2,0,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+989535,2006-07-14T22:00:00+00:00,2006-07-14,2006,2005,MLS1,17,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+989538,2006-07-21T22:00:00+00:00,2006-07-21,2006,2005,MLS1,18,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,1,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+989552,2006-08-08T22:00:00+00:00,2006-08-08,2006,2005,MLS1,20,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,1,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+989557,2006-08-11T22:00:00+00:00,2006-08-11,2006,2005,MLS1,20,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+989566,2006-08-19T22:00:00+00:00,2006-08-19,2006,2005,MLS1,21,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+989567,2006-08-25T22:00:00+00:00,2006-08-25,2006,2005,MLS1,22,0,1061,Los Angeles Galaxy,2440,D.C. United,away,5,2,regularly_terminated,90,3248,played,True,90,2,,0,,1,0,1,0,1,5,2,1
+989575,2006-08-29T22:00:00+00:00,2006-08-29,2006,2005,MLS1,23,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+989580,2006-09-01T22:00:00+00:00,2006-09-01,2006,2005,MLS1,24,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,2,1,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+989588,2006-09-09T22:00:00+00:00,2006-09-09,2006,2005,MLS1,25,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,1,2,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+989593,2006-09-15T22:00:00+00:00,2006-09-15,2006,2005,MLS1,26,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+989600,2006-09-22T22:00:00+00:00,2006-09-22,2006,2005,MLS1,27,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,1,2,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,1,1,2,1
+2254551,2006-09-26T22:00:00+00:00,2006-09-26,2006,2005,MLSP,1,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,1,3,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+989608,2006-09-29T22:00:00+00:00,2006-09-29,2006,2005,MLS1,28,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,3,0,regularly_terminated,90,3248,played,True,89,0,,0,,0,0,0,0,0,3,0,1
+989612,2006-10-06T22:00:00+00:00,2006-10-06,2006,2005,MLS1,29,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,2,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+989618,2006-10-13T22:00:00+00:00,2006-10-13,2006,2005,MLS1,30,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,5,2,regularly_terminated,90,3248,played,True,90,2,,1,,0,0,0,0,0,5,2,1
+3677656,2007-01-20T13:00:00+00:00,2007-01-20,06/07,2006,FS,21,1,3505,United States,3436,Denmark,home,3,1,regularly_terminated,90,3208,played,True,90,1,,0,,1,0,1,0,0,3,1,0
+1021633,2007-02-08T02:30:00+00:00,2007-02-08,06/07,2006,FS,5,1,3505,United States,6303,Mexico,home,2,0,regularly_terminated,90,3208,played,True,90,1,,1,,0,0,0,0,0,2,0,0
+3677426,2007-03-25T12:00:00+00:00,2007-03-25,06/07,2006,FS,27,1,3505,United States,5750,Ecuador,home,3,1,regularly_terminated,90,3208,played,True,90,3,,0,,0,0,0,0,0,3,1,0
+2707901,2007-03-27T22:00:00+00:00,2007-03-27,06/07,2006,FS,18,1,3505,United States,13342,Guatemala,home,0,0,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+989216,2007-04-07T22:00:00+00:00,2007-04-07,2007,2006,MLS1,1,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+989217,2007-04-11T22:00:00+00:00,2007-04-11,2007,2006,MLS1,2,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,1,2,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+989233,2007-04-27T22:00:00+00:00,2007-04-27,2007,2006,MLS1,4,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,3,1,regularly_terminated,90,3248,played,True,90,1,,2,,0,0,0,0,0,3,1,1
+989247,2007-05-11T22:00:00+00:00,2007-05-11,2007,2006,MLS1,6,0,1061,Los Angeles Galaxy,626,New England Revolution,home,2,3,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,2,3,1
+989255,2007-05-19T22:00:00+00:00,2007-05-19,2007,2006,MLS1,7,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,1,1,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+989261,2007-05-25T22:00:00+00:00,2007-05-25,2007,2006,MLS1,8,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+989267,2007-06-01T22:00:00+00:00,2007-06-01,2007,2006,MLS1,9,0,1061,Los Angeles Galaxy,2440,D.C. United,home,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+3677427,2007-06-02T01:00:00+00:00,2007-06-02,06/07,2006,FS,9,1,3505,United States,5598,China,home,4,1,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+2387039,2007-06-06T22:00:00+00:00,2007-06-06,2007,2006,GOCU,1,1,3505,United States,13342,Guatemala,home,1,0,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+989273,2007-06-08T22:00:00+00:00,2007-06-08,2007,2006,MLS1,10,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,3,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2387046,2007-06-08T22:00:00+00:00,2007-06-08,2007,2006,GOCU,2,1,3505,United States,7149,Trinidad and Tobago,home,2,0,regularly_terminated,90,3208,played,False,45,0,,1,,0,0,0,0,0,1,0,0
+2387051,2007-06-11T22:00:00+00:00,2007-06-11,2007,2006,GOCU,3,1,3505,United States,13951,El Salvador,home,4,0,regularly_terminated,90,3208,played,True,45,1,,0,,1,0,1,0,0,2,0,0
+2387056,2007-06-15T22:00:00+00:00,2007-06-15,2007,2006,GOCU,4,1,3505,United States,3577,Panama,home,2,1,regularly_terminated,90,3208,played,True,89,1,,0,,1,0,1,0,0,2,1,0
+989282,2007-06-16T22:00:00+00:00,2007-06-16,2007,2006,MLS1,11,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,3,2,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2387059,2007-06-20T22:00:00+00:00,2007-06-20,2007,2006,GOCU,5,1,3505,United States,3510,Canada,home,2,1,regularly_terminated,90,3208,played,True,90,1,,1,,0,0,0,0,1,2,1,0
+989288,2007-06-22T22:00:00+00:00,2007-06-22,2007,2006,MLS1,12,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,2,3,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2387061,2007-06-23T22:00:00+00:00,2007-06-23,2007,2006,GOCU,6,1,3505,United States,6303,Mexico,home,2,1,regularly_terminated,90,3208,played,True,90,1,,0,,1,0,1,0,0,2,1,0
+1021914,2007-06-29T00:50:00+00:00,2007-06-29,2007,2006,COPA,1,1,3505,United States,3437,Argentina,away,1,4,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1021934,2007-07-02T22:35:00+00:00,2007-07-02,2007,2006,COPA,2,1,3505,United States,3581,Paraguay,away,1,3,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+989300,2007-07-03T22:00:00+00:00,2007-07-03,2007,2006,MLS1,14,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,2,0,regularly_terminated,90,3248,played,True,90,2,,0,,2,0,2,0,0,2,0,1
+1021955,2007-07-05T22:35:00+00:00,2007-07-05,2007,2006,COPA,3,1,3505,United States,3816,Colombia,away,0,1,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+989305,2007-07-06T22:00:00+00:00,2007-07-06,2007,2006,MLS1,15,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,2,2,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,2,2,1
+1028718,2007-07-25T05:00:00+00:00,2007-07-25,07/08,2007,SL,1,0,1061,Los Angeles Galaxy,4035,CF Pachuca,home,2,1,regularly_terminated,90,3248,played,True,90,1,,1,,0,0,0,0,0,2,1,1
+1028722,2007-07-29T04:00:00+00:00,2007-07-29,07/08,2007,SL,2,0,1061,Los Angeles Galaxy,6711,Deportivo Guadalajara,home,1,2,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+1028725,2007-08-01T01:00:00+00:00,2007-08-01,07/08,2007,SL,3,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,6,5,regularly_terminated,90,3248,played,True,90,1,,3,,0,0,0,0,1,5,5,1
+989335,2007-08-04T22:00:00+00:00,2007-08-04,2007,2006,MLS1,18,0,1061,Los Angeles Galaxy,11141,Toronto FC,away,0,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+989336,2007-08-08T22:00:00+00:00,2007-08-08,2007,2006,MLS1,19,0,1061,Los Angeles Galaxy,2440,D.C. United,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+989340,2007-08-11T22:00:00+00:00,2007-08-11,2007,2006,MLS1,19,0,1061,Los Angeles Galaxy,626,New England Revolution,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1028730,2007-08-16T04:00:00+00:00,2007-08-16,07/08,2007,SL,4,0,1061,Los Angeles Galaxy,2440,D.C. United,home,2,0,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+989344,2007-08-17T22:00:00+00:00,2007-08-17,2007,2006,MLS1,20,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,4,5,regularly_terminated,90,3248,played,True,90,1,,0,,0,0,0,0,0,4,5,1
+3265528,2007-08-22T18:30:00+00:00,2007-08-22,07/08,2007,FS,17,1,3505,United States,3557,Sweden,away,0,1,regularly_terminated,90,3208,played,True,64,0,,0,,0,0,0,0,0,0,1,0
+989350,2007-08-22T22:00:00+00:00,2007-08-22,2007,2006,MLS1,21,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,0,3,regularly_terminated,90,3248,played,False,31,0,,0,,0,0,0,0,0,0,2,1
+989355,2007-08-25T22:00:00+00:00,2007-08-25,2007,2006,MLS1,21,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,3,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+1028731,2007-08-30T02:00:00+00:00,2007-08-30,07/08,2007,SL,5,0,1061,Los Angeles Galaxy,4035,CF Pachuca,home,4,5,penalty_shootout,120,3248,played,True,120,0,,0,,0,0,0,0,0,1,1,1
+989361,2007-08-31T22:00:00+00:00,2007-08-31,2007,2006,MLS1,22,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,1,2,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,1,1,2,1
+989367,2007-09-07T22:00:00+00:00,2007-09-07,2007,2006,MLS1,23,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,3,1,regularly_terminated,90,3248,not in squad,False,,,,,,,,,,,,,0
+2780564,2007-09-09T20:00:00+00:00,2007-09-09,07/08,2007,FS,39,1,3505,United States,3439,Brazil,home,2,4,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,2,4,0
+989371,2007-09-12T22:00:00+00:00,2007-09-12,2007,2006,MLS1,24,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,0,3,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+989377,2007-09-15T22:00:00+00:00,2007-09-15,2007,2006,MLS1,24,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,1,3,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,3,1
+989378,2007-09-18T22:00:00+00:00,2007-09-18,2007,2006,MLS1,25,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,2,2,regularly_terminated,90,3248,played,True,90,1,,1,,1,0,1,0,0,2,2,1
+989385,2007-09-22T22:00:00+00:00,2007-09-22,2007,2006,MLS1,25,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,1,regularly_terminated,90,3248,played,True,90,1,,0,,1,0,1,0,1,2,1,1
+989386,2007-09-26T22:00:00+00:00,2007-09-26,2007,2006,MLS1,26,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,1,0,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+989392,2007-09-29T22:00:00+00:00,2007-09-29,2007,2006,MLS1,26,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,2,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+989398,2007-10-06T22:00:00+00:00,2007-10-06,2007,2006,MLS1,27,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,2,1,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+989404,2007-10-12T22:00:00+00:00,2007-10-12,2007,2006,MLS1,28,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,2,1,regularly_terminated,90,3248,played,True,90,1,,0,,1,0,1,0,0,2,1,1
+1060182,2007-10-17T18:30:00+00:00,2007-10-17,07/08,2007,FS,5,1,3505,United States,3384,Switzerland,away,1,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+989407,2007-10-17T22:00:00+00:00,2007-10-17,2007,2006,MLS1,28,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,1,1,regularly_terminated,90,3248,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+989413,2007-10-20T22:00:00+00:00,2007-10-20,2007,2006,MLS1,28,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,0,1,regularly_terminated,90,3248,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1143475,2007-11-16T23:00:00+00:00,2007-11-16,07/08,2007,FS,4,1,3505,United States,3806,South Africa,away,1,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+2996007,2008-01-20T00:30:00+00:00,2008-01-20,07/08,2007,FS,13,1,3505,United States,3557,Sweden,home,2,0,regularly_terminated,90,3208,played,True,81,1,,0,,1,0,1,0,0,2,0,0
+909224,2008-02-06T19:25:00+00:00,2008-02-06,07/08,2007,FS,13,1,3505,United States,6303,Mexico,home,2,2,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,2,2,0
+909138,2008-03-26T19:30:00+00:00,2008-03-26,07/08,2007,FS,14,1,3505,United States,3442,Poland,away,3,0,regularly_terminated,90,3208,played,True,64,0,,2,,0,0,0,0,0,2,0,0
+974628,2008-03-28T23:00:00+00:00,2008-03-28,2008,2007,MLS1,1,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,4,regularly_terminated,90,1273,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+988968,2008-04-02T22:00:00+00:00,2008-04-02,2008,2007,MLS1,2,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,2,0,regularly_terminated,90,1273,played,True,90,1,,1,,0,0,0,0,0,2,0,1
+988989,2008-04-12T22:00:00+00:00,2008-04-12,2008,2007,MLS1,3,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,2,3,regularly_terminated,90,1273,played,True,90,2,,0,,1,0,1,0,0,2,3,1
+988994,2008-04-18T22:00:00+00:00,2008-04-18,2008,2007,MLS1,4,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,2,2,regularly_terminated,90,1273,played,True,90,2,,0,,0,0,0,0,0,2,2,1
+989002,2008-04-25T22:00:00+00:00,2008-04-25,2008,2007,MLS1,5,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,5,2,regularly_terminated,90,1273,played,True,90,3,,1,,0,0,0,0,1,5,2,1
+989008,2008-05-02T22:00:00+00:00,2008-05-02,2008,2007,MLS1,6,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,2,2,regularly_terminated,90,1273,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+989015,2008-05-09T22:00:00+00:00,2008-05-09,2008,2007,MLS1,7,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,1,2,regularly_terminated,90,1273,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+989023,2008-05-17T22:00:00+00:00,2008-05-17,2008,2007,MLS1,8,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,5,1,regularly_terminated,90,1273,played,True,90,0,,1,,0,0,0,0,0,5,1,1
+989031,2008-05-23T22:00:00+00:00,2008-05-23,2008,2007,MLS1,9,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,3,1,regularly_terminated,90,1273,played,True,84,1,,1,,1,0,1,0,0,2,1,1
+1182103,2008-05-27T22:00:00+00:00,2008-05-27,07/08,2007,FS,1,1,3505,United States,3299,England,away,0,2,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+989035,2008-05-30T22:00:00+00:00,2008-05-30,2008,2007,MLS1,10,0,1061,Los Angeles Galaxy,11141,Toronto FC,away,0,2,regularly_terminated,90,1273,in squad,False,,,,,,,,,,,,,0
+910112,2008-06-04T20:00:00+00:00,2008-06-04,07/08,2007,FS,17,1,3505,United States,3375,Spain,away,0,1,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+989046,2008-06-06T22:00:00+00:00,2008-06-06,2008,2007,MLS1,11,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,3,2,regularly_terminated,90,1273,not in squad,False,,,,,,,,,,,,,0
+1059971,2008-06-08T20:30:00+00:00,2008-06-08,07/08,2007,FS,2,1,3505,United States,3437,Argentina,home,0,0,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+989052,2008-06-13T22:00:00+00:00,2008-06-13,2008,2007,MLS1,12,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,3,0,regularly_terminated,90,1273,not in squad,False,,,,,,,,,,,,,0
+911850,2008-06-15T21:00:00+00:00,2008-06-15,08/09,2008,WMQ3,3,1,3505,United States,16030,Barbados,home,8,0,regularly_terminated,90,3208,played,True,80,1,,0,,0,0,0,0,0,5,0,0
+989062,2008-06-20T22:00:00+00:00,2008-06-20,2008,2007,MLS1,13,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,3,3,regularly_terminated,90,1273,played,True,90,2,,0,,1,0,1,0,0,3,3,1
+911864,2008-06-22T19:00:00+00:00,2008-06-22,08/09,2008,WMQ3,4,1,3505,United States,16030,Barbados,away,1,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+989070,2008-06-28T22:00:00+00:00,2008-06-28,2008,2007,MLS1,14,0,1061,Los Angeles Galaxy,2440,D.C. United,away,1,4,regularly_terminated,90,1273,played,True,90,0,,1,,0,0,0,0,1,1,4,1
+989074,2008-07-03T22:00:00+00:00,2008-07-03,2008,2007,MLS1,15,0,1061,Los Angeles Galaxy,626,New England Revolution,home,1,2,regularly_terminated,90,1273,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+989078,2008-07-09T22:00:00+00:00,2008-07-09,2008,2007,MLS1,16,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,1,1,regularly_terminated,90,1273,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+989084,2008-07-18T22:00:00+00:00,2008-07-18,2008,2007,MLS1,17,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,2,2,regularly_terminated,90,1273,played,True,90,1,,0,,0,0,0,0,0,2,2,1
+989089,2008-07-26T22:00:00+00:00,2008-07-26,2008,2007,MLS1,18,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,0,4,regularly_terminated,90,1273,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+989096,2008-08-02T22:00:00+00:00,2008-08-02,2008,2007,MLS1,19,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,2,3,regularly_terminated,90,1273,played,True,90,1,,0,,0,0,0,0,1,2,3,1
+989102,2008-08-13T22:00:00+00:00,2008-08-13,2008,2007,MLS1,20,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,2,2,regularly_terminated,90,5703,played,True,90,1,,0,,0,0,0,0,0,2,2,1
+989111,2008-08-20T22:00:00+00:00,2008-08-20,2008,2007,MLS1,21,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,0,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+911871,2008-08-21T02:11:00+00:00,2008-08-21,08/09,2008,WMQ3,5,1,3505,United States,13342,Guatemala,away,1,0,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+989119,2008-08-29T22:00:00+00:00,2008-08-29,2008,2007,MLS1,22,0,1061,Los Angeles Galaxy,626,New England Revolution,away,2,2,regularly_terminated,90,2544,played,True,90,2,,0,,0,0,0,0,0,2,2,1
+989130,2008-09-05T22:00:00+00:00,2008-09-05,2008,2007,MLS1,23,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,2,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+911877,2008-09-07T00:11:00+00:00,2008-09-07,08/09,2008,WMQ3,6,1,3505,United States,3808,Cuba,away,1,0,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+911882,2008-09-11T00:11:00+00:00,2008-09-11,08/09,2008,WMQ3,7,1,3505,United States,7149,Trinidad and Tobago,home,3,0,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,3,0,0
+989134,2008-09-12T22:00:00+00:00,2008-09-12,2008,2007,MLS1,24,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,0,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+989144,2008-09-19T22:00:00+00:00,2008-09-19,2008,2007,MLS1,25,0,1061,Los Angeles Galaxy,2440,D.C. United,home,5,2,regularly_terminated,90,2544,played,True,90,3,,1,,0,0,0,0,0,5,2,1
+989146,2008-09-24T22:00:00+00:00,2008-09-24,2008,2007,MLS1,26,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,1,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+989155,2008-10-03T22:00:00+00:00,2008-10-03,2008,2007,MLS1,27,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+989166,2008-10-11T22:00:00+00:00,2008-10-11,2008,2007,MLS1,28,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,3,2,regularly_terminated,90,2544,played,False,27,0,,0,,0,0,0,0,0,2,1,1
+911888,2008-10-11T23:11:00+00:00,2008-10-11,08/09,2008,WMQ3,8,1,3505,United States,3808,Cuba,home,6,1,regularly_terminated,90,3208,played,True,90,1,,1,,0,0,0,0,0,6,1,0
+911894,2008-10-16T00:00:00+00:00,2008-10-16,08/09,2008,WMQ3,9,1,3505,United States,7149,Trinidad and Tobago,away,1,2,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+989173,2008-10-17T22:00:00+00:00,2008-10-17,2008,2007,MLS1,29,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,0,3,regularly_terminated,90,5703,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+989181,2008-10-25T22:00:00+00:00,2008-10-25,2008,2007,MLS1,30,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,2,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,2,2,1
+911901,2008-11-20T01:11:00+00:00,2008-11-20,08/09,2008,WMQ3,10,1,3505,United States,13342,Guatemala,home,2,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1060034,2009-01-22T23:00:00+00:00,2009-01-22,08/09,2008,FS,3,1,3505,United States,3557,Sweden,home,3,2,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+926606,2009-01-27T19:30:00+00:00,2009-01-27,08/09,2008,DFB,3,0,27,FC Bayern Munich,79,VfB Stuttgart,away,5,1,regularly_terminated,90,1427,played,False,23,0,,0,,0,0,0,0,0,0,1,1
+912585,2009-01-30T19:30:00+00:00,2009-01-30,08/09,2008,L1,18,0,27,FC Bayern Munich,41,Hamburger SV,away,0,1,regularly_terminated,90,1427,played,False,13,0,,0,,0,0,0,0,0,0,0,1
+912599,2009-02-08T16:00:00+00:00,2009-02-08,08/09,2008,L1,19,0,27,FC Bayern Munich,16,Borussia Dortmund,home,3,1,regularly_terminated,90,1427,played,False,18,0,,0,,0,0,0,0,0,2,0,1
+930763,2009-02-12T01:14:00+00:00,2009-02-12,08/09,2008,WMQ3,11,1,3505,United States,6303,Mexico,home,2,0,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,2,0,0
+912611,2009-02-14T14:30:00+00:00,2009-02-14,08/09,2008,L1,20,0,27,FC Bayern Munich,44,Hertha BSC,away,1,2,regularly_terminated,90,1427,played,False,55,0,,0,,0,0,0,0,0,1,2,1
+912618,2009-02-21T14:30:00+00:00,2009-02-21,08/09,2008,L1,21,0,27,FC Bayern Munich,3,1.FC Köln,home,1,2,regularly_terminated,90,1427,played,False,45,0,,0,,0,0,0,0,0,1,0,1
+933244,2009-02-25T19:45:00+00:00,2009-02-25,08/09,2008,CL,7,0,27,FC Bayern Munich,336,Sporting CP,away,5,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+912621,2009-03-01T16:00:00+00:00,2009-03-01,08/09,2008,L1,22,0,27,FC Bayern Munich,86,SV Werder Bremen,away,0,0,regularly_terminated,90,1427,played,False,13,0,,0,,0,0,0,0,0,0,0,1
+935802,2009-03-04T19:30:00+00:00,2009-03-04,08/09,2008,DFB,4,0,27,FC Bayern Munich,15,Bayer 04 Leverkusen,away,2,4,regularly_terminated,90,1427,in squad,False,,,,,,,,,,,,,0
+912631,2009-03-07T14:30:00+00:00,2009-03-07,08/09,2008,L1,23,0,27,FC Bayern Munich,42,Hannover 96,home,5,1,regularly_terminated,90,1427,played,False,10,0,,0,,0,0,0,0,0,1,0,1
+943456,2009-03-22T19:00:00+00:00,2009-03-22,2009,2008,MLS1,1,0,1061,Los Angeles Galaxy,2440,D.C. United,home,2,2,regularly_terminated,90,2544,played,True,90,2,,0,,1,0,1,0,0,2,2,1
+930766,2009-03-29T01:11:00+00:00,2009-03-29,08/09,2008,WMQ3,12,1,3505,United States,13951,El Salvador,away,2,2,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,2,2,0
+930768,2009-04-01T23:57:00+00:00,2009-04-01,08/09,2008,WMQ3,13,1,3505,United States,7149,Trinidad and Tobago,home,3,0,regularly_terminated,90,3208,played,True,90,0,,3,,0,0,0,0,0,3,0,0
+943469,2009-04-05T02:30:00+00:00,2009-04-05,2009,2008,MLS1,3,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,2,3,regularly_terminated,90,2544,played,True,90,0,,2,,0,0,0,0,0,2,3,1
+943476,2009-04-12T02:30:00+00:00,2009-04-12,2009,2008,MLS1,4,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+944086,2009-04-19T02:30:00+00:00,2009-04-19,2009,2008,MLS1,5,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,1,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+944093,2009-04-26T01:30:00+00:00,2009-04-26,2009,2008,MLS1,6,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,1,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+944103,2009-05-03T02:30:00+00:00,2009-05-03,2009,2008,MLS1,7,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,1,0,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,1,0,1
+945681,2009-05-07T01:00:00+00:00,2009-05-07,2009,2008,MLS1,8,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,2,2,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,2,2,1
+945688,2009-05-10T20:00:00+00:00,2009-05-10,2009,2008,MLS1,8,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+945695,2009-05-17T20:00:00+00:00,2009-05-17,2009,2008,MLS1,9,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+946820,2009-05-24T00:30:00+00:00,2009-05-24,2009,2008,MLS1,10,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+946829,2009-05-31T02:30:00+00:00,2009-05-31,2009,2008,MLS1,11,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,1,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+930770,2009-06-04T02:00:00+00:00,2009-06-04,08/09,2008,WMQ3,14,1,3505,United States,8497,Costa Rica,away,1,3,regularly_terminated,90,3208,played,True,90,1,,0,,1,0,1,0,0,1,3,0
+948707,2009-06-06T20:00:00+00:00,2009-06-06,2009,2008,MLS1,12,0,1061,Los Angeles Galaxy,11141,Toronto FC,away,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+930773,2009-06-07T00:27:00+00:00,2009-06-07,08/09,2008,WMQ3,15,1,3505,United States,3590,Honduras,home,2,1,regularly_terminated,90,3208,played,True,90,1,,0,,1,0,1,0,1,2,1,0
+949910,2009-06-14T02:30:00+00:00,2009-06-14,2009,2008,MLS1,13,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,0,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+930844,2009-06-15T18:00:00+00:00,2009-06-15,2009,2008,CONC,1,1,3505,United States,3376,Italy,away,1,3,regularly_terminated,90,3208,played,True,90,1,,0,,1,0,1,0,0,1,3,0
+930847,2009-06-18T14:00:00+00:00,2009-06-18,2009,2008,CONC,2,1,3505,United States,3439,Brazil,away,0,3,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+951824,2009-06-20T20:30:00+00:00,2009-06-20,2009,2008,MLS1,14,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,1,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+930851,2009-06-21T18:30:00+00:00,2009-06-21,2009,2008,CONC,3,1,3505,United States,3672,Egypt,away,3,0,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,3,0,0
+952933,2009-06-24T18:30:00+00:00,2009-06-24,2009,2008,CONC,4,1,3505,United States,3375,Spain,away,2,0,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,1,2,0,0
+953305,2009-06-28T18:30:00+00:00,2009-06-28,2009,2008,CONC,6,1,3505,United States,3439,Brazil,away,2,3,regularly_terminated,90,3208,played,True,90,1,,0,,0,0,0,0,0,2,3,0
+952859,2009-06-29T02:00:00+00:00,2009-06-29,2009,2008,MLS1,15,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+948806,2009-07-05T01:00:00+00:00,2009-07-05,2009,2008,GOCU,1,1,3505,United States,14175,Grenada,home,4,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+953361,2009-07-06T03:00:00+00:00,2009-07-06,2009,2008,MLS1,16,0,1061,Los Angeles Galaxy,626,New England Revolution,home,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+948812,2009-07-09T01:00:00+00:00,2009-07-09,2009,2008,GOCU,2,1,3505,United States,3590,Honduras,home,2,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+948823,2009-07-11T23:00:00+00:00,2009-07-11,2009,2008,GOCU,3,1,3505,United States,14161,Haiti,home,2,2,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+954929,2009-07-12T03:00:00+00:00,2009-07-12,2009,2008,MLS1,17,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+954930,2009-07-17T00:00:00+00:00,2009-07-17,2009,2008,MLS1,18,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,3,1,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,0,3,1,1
+956403,2009-07-19T00:00:00+00:00,2009-07-19,2009,2008,GOCU,4,1,3505,United States,3577,Panama,home,2,1,extra_time,120,3208,not in squad,False,,,,,,,,,,,,,0
+958071,2009-07-24T00:00:00+00:00,2009-07-24,2009,2008,GOCU,5,1,3505,United States,3590,Honduras,home,2,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+959017,2009-07-26T01:00:00+00:00,2009-07-26,2009,2008,MLS1,19,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,1,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+960626,2009-07-26T19:00:00+00:00,2009-07-26,2009,2008,GOCU,6,1,3505,United States,6303,Mexico,home,0,5,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+964236,2009-08-08T22:00:00+00:00,2009-08-08,2009,2008,MLS1,21,0,1061,Los Angeles Galaxy,626,New England Revolution,away,2,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+930778,2009-08-12T20:00:00+00:00,2009-08-12,08/09,2008,WMQ3,17,1,3505,United States,6303,Mexico,away,1,2,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,1,2,0
+966437,2009-08-16T03:00:00+00:00,2009-08-16,2009,2008,MLS1,22,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,0,2,regularly_terminated,90,2544,played,False,45,0,,0,,0,0,0,0,0,0,1,1
+967268,2009-08-20T01:00:00+00:00,2009-08-20,2009,2008,MLS1,23,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+967270,2009-08-22T23:30:00+00:00,2009-08-22,2009,2008,MLS1,23,0,1061,Los Angeles Galaxy,2440,D.C. United,away,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+967282,2009-08-30T03:00:00+00:00,2009-08-30,2009,2008,MLS1,24,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+930781,2009-09-06T00:11:00+00:00,2009-09-06,08/09,2008,WMQ3,18,1,3505,United States,13951,El Salvador,home,2,1,regularly_terminated,90,3208,played,True,90,0,,2,,0,0,0,0,0,2,1,0
+930783,2009-09-09T23:11:00+00:00,2009-09-09,08/09,2008,WMQ3,19,1,3505,United States,7149,Trinidad and Tobago,away,1,0,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,1,0,0
+971578,2009-09-13T02:30:00+00:00,2009-09-13,2009,2008,MLS1,25,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,3,6,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,3,6,1
+971586,2009-09-20T02:30:00+00:00,2009-09-20,2009,2008,MLS1,26,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,2,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+971589,2009-09-26T23:30:00+00:00,2009-09-26,2009,2008,MLS1,27,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,0,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+971597,2009-10-03T03:00:00+00:00,2009-10-03,2009,2008,MLS1,28,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,1,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+930787,2009-10-11T02:00:00+00:00,2009-10-11,08/09,2008,WMQ3,20,1,3505,United States,3590,Honduras,away,3,2,regularly_terminated,90,3208,played,True,90,1,,1,,0,0,0,0,0,3,2,0
+930788,2009-10-15T00:05:00+00:00,2009-10-15,08/09,2008,WMQ3,21,1,3505,United States,8497,Costa Rica,home,2,2,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,2,2,0
+971614,2009-10-18T19:00:00+00:00,2009-10-18,2009,2008,MLS1,29,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,0,0,regularly_terminated,90,2544,played,False,37,0,,0,,0,0,0,0,0,0,0,1
+971620,2009-10-25T03:30:00+00:00,2009-10-25,2009,2008,MLS1,30,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,2,0,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,0,2,0,1
+980766,2009-11-01T23:00:00+00:00,2009-11-01,2009,2008,POUS,1,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,2,2,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,2,1
+980770,2009-11-09T01:30:00+00:00,2009-11-09,2009,2008,POUS,2,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,1,0,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,1,0,1
+982406,2009-11-14T05:00:00+00:00,2009-11-14,2009,2008,POUS,3,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,2,0,extra_time,120,2544,played,True,120,1,,0,,1,0,1,0,1,2,0,1
+983173,2009-11-14T15:00:00+00:00,2009-11-14,09/10,2009,FS,5,1,3505,United States,3503,Slovakia,away,0,1,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+983165,2009-11-18T19:30:00+00:00,2009-11-18,09/10,2009,FS,5,1,3505,United States,3436,Denmark,away,1,3,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+983160,2009-11-23T02:30:00+00:00,2009-11-23,2009,2008,POUS,4,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,4,5,penalty_shootout,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+988784,2010-01-02T15:00:00+00:00,2010-01-02,09/10,2009,FAC,5,0,29,Everton FC,1220,Carlisle United,home,3,1,regularly_terminated,90,450,not in squad,False,,,,,,,,,,,,,0
+961055,2010-01-09T15:00:00+00:00,2010-01-09,09/10,2009,GB1,21,0,29,Everton FC,11,Arsenal FC,away,2,2,regularly_terminated,90,450,played,True,68,0,,1,,0,0,0,0,0,1,1,1
+961069,2010-01-16T17:30:00+00:00,2010-01-16,09/10,2009,GB1,22,0,29,Everton FC,281,Manchester City,home,2,0,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2701926,2010-01-22T23:00:00+00:00,2010-01-22,09/10,2009,FS,18,1,3505,United States,3590,Honduras,home,1,3,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+993200,2010-01-23T15:00:00+00:00,2010-01-23,09/10,2009,FAC,7,0,29,Everton FC,337,Birmingham City,home,1,2,regularly_terminated,90,450,played,True,76,0,,0,,0,0,0,0,0,1,2,1
+961084,2010-01-27T20:00:00+00:00,2010-01-27,09/10,2009,GB1,23,0,29,Everton FC,289,Sunderland AFC,home,2,0,regularly_terminated,90,450,played,True,75,1,,0,,0,0,0,0,0,2,0,1
+961094,2010-01-30T15:00:00+00:00,2010-01-30,09/10,2009,GB1,24,0,29,Everton FC,1071,Wigan Athletic,away,1,0,regularly_terminated,90,450,played,True,75,0,,0,,0,0,0,0,0,0,0,1
+961100,2010-02-06T12:45:00+00:00,2010-02-06,09/10,2009,GB1,25,0,29,Everton FC,31,Liverpool FC,away,0,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+961114,2010-02-10T20:00:00+00:00,2010-02-10,09/10,2009,GB1,26,0,29,Everton FC,631,Chelsea FC,home,2,1,regularly_terminated,90,450,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+988822,2010-02-16T17:45:00+00:00,2010-02-16,09/10,2009,EL,7,0,29,Everton FC,336,Sporting CP,home,2,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+961118,2010-02-20T15:00:00+00:00,2010-02-20,09/10,2009,GB1,27,0,29,Everton FC,985,Manchester United,home,3,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+2560911,2010-02-23T23:00:00+00:00,2010-02-23,09/10,2009,FS,23,1,3505,United States,13951,El Salvador,home,2,1,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+988833,2010-02-25T20:05:00+00:00,2010-02-25,09/10,2009,EL,8,0,29,Everton FC,336,Sporting CP,away,0,3,regularly_terminated,90,450,played,True,73,0,,0,,0,0,0,0,0,0,1,1
+961134,2010-02-28T13:00:00+00:00,2010-02-28,09/10,2009,GB1,28,0,29,Everton FC,148,Tottenham Hotspur,away,1,2,regularly_terminated,90,450,played,False,27,0,,0,,0,0,0,0,0,0,0,1
+1001383,2010-03-03T19:45:00+00:00,2010-03-03,09/10,2009,FS,9,1,3505,United States,3379,Netherlands,away,1,2,regularly_terminated,90,3208,played,True,76,0,,0,,0,0,0,0,0,0,2,0
+961138,2010-03-07T16:00:00+00:00,2010-03-07,09/10,2009,GB1,29,0,29,Everton FC,3008,Hull City,home,5,1,regularly_terminated,90,450,played,False,20,1,,1,,0,0,0,0,0,2,0,1
+961145,2010-03-13T15:00:00+00:00,2010-03-13,09/10,2009,GB1,30,0,29,Everton FC,337,Birmingham City,away,2,2,regularly_terminated,90,450,played,False,23,0,,0,,0,0,0,0,0,0,0,1
+997988,2010-03-28T04:00:00+00:00,2010-03-28,2010,2009,MLS1,1,0,1061,Los Angeles Galaxy,626,New England Revolution,home,1,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+997990,2010-04-02T04:00:00+00:00,2010-04-02,2010,2009,MLS1,2,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,2,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+999955,2010-04-11T00:30:00+00:00,2010-04-11,2010,2009,MLS1,3,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,2,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+999965,2010-04-18T03:30:00+00:00,2010-04-18,2010,2009,MLS1,4,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,2,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,1,1
+999972,2010-04-25T01:30:00+00:00,2010-04-25,2010,2009,MLS1,5,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1003767,2010-05-02T02:30:00+00:00,2010-05-02,2010,2009,MLS1,6,0,1061,Los Angeles Galaxy,25467,Philadelphia Union,home,3,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+1003772,2010-05-06T02:30:00+00:00,2010-05-06,2010,2009,MLS1,7,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,1,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+1003773,2010-05-08T21:00:00+00:00,2010-05-08,2010,2009,MLS1,8,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,4,0,regularly_terminated,90,2544,played,True,71,1,,3,,0,0,0,0,0,4,0,1
+1003787,2010-05-16T03:30:00+00:00,2010-05-16,2010,2009,MLS1,9,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1003789,2010-05-21T01:30:00+00:00,2010-05-21,2010,2009,MLS1,10,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1023422,2010-05-26T00:00:00+00:00,2010-05-26,09/10,2009,FS,11,1,3505,United States,3445,Czechia,home,2,4,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1044565,2010-05-29T11:00:00+00:00,2010-05-29,09/10,2009,FS,11,1,3505,United States,3381,Turkiye,home,2,1,regularly_terminated,90,3208,played,True,90,0,,2,,0,0,0,0,0,2,1,0
+1013048,2010-05-30T00:30:00+00:00,2010-05-30,2010,2009,MLS1,11,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+3677428,2010-06-05T12:00:00+00:00,2010-06-05,09/10,2009,FS,19,1,3505,United States,3433,Australia,away,3,1,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,3,1,0
+1013060,2010-06-06T01:00:00+00:00,2010-06-06,2010,2009,MLS1,12,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,4,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1013066,2010-06-10T02:00:00+00:00,2010-06-10,2010,2009,MLS1,13,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,0,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+986783,2010-06-12T18:30:00+00:00,2010-06-12,2010,2009,FIWC,1,1,3505,United States,3299,England,away,1,1,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+986797,2010-06-18T14:00:00+00:00,2010-06-18,2010,2009,FIWC,2,1,3505,United States,3588,Slovenia,away,2,2,regularly_terminated,90,3208,played,True,90,1,,0,,0,0,0,0,0,2,2,0
+986812,2010-06-23T14:00:00+00:00,2010-06-23,2010,2009,FIWC,3,1,3505,United States,3614,Algeria,away,1,0,regularly_terminated,90,3208,played,True,90,1,,0,,0,0,0,0,0,1,0,0
+1027001,2010-06-26T18:30:00+00:00,2010-06-26,2010,2009,FIWC,4,1,3505,United States,3441,Ghana,away,1,2,extra_time,120,3208,played,True,120,1,,0,,1,0,1,0,0,1,2,0
+1013071,2010-06-27T00:30:00+00:00,2010-06-27,2010,2009,MLS1,14,0,1061,Los Angeles Galaxy,11141,Toronto FC,away,0,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1100883,2010-06-30T03:30:00+00:00,2010-06-30,2010,2009,MLSP,3,0,1061,Los Angeles Galaxy,26487,AC St. Louis,home,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1013084,2010-07-05T03:30:00+00:00,2010-07-05,2010,2009,MLS1,15,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,3,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+1028907,2010-07-08T03:30:00+00:00,2010-07-08,2010,2009,MLSP,4,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,0,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1013089,2010-07-11T00:30:00+00:00,2010-07-11,2010,2009,MLS1,16,0,1061,Los Angeles Galaxy,626,New England Revolution,away,0,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1027762,2010-07-19T00:30:00+00:00,2010-07-19,2010,2009,MLS1,17,0,1061,Los Angeles Galaxy,2440,D.C. United,away,2,1,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,2,1,1
+1039006,2010-07-23T03:30:00+00:00,2010-07-23,2010,2009,MLS1,18,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,2,2,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,1,2,2,1
+1025674,2010-07-28T02:00:00+00:00,2010-07-28,10/11,2010,CCL,1,0,1061,Los Angeles Galaxy,9174,Puerto Rico Islanders (- 2012),home,1,4,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+1039018,2010-08-02T00:30:00+00:00,2010-08-02,2010,2009,MLS1,19,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,2,3,regularly_terminated,90,2544,played,True,90,2,,0,,2,0,2,0,0,2,3,1
+1025683,2010-08-05T01:00:00+00:00,2010-08-05,10/11,2010,CCL,2,0,1061,Los Angeles Galaxy,9174,Puerto Rico Islanders (- 2012),away,2,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1043987,2010-08-09T23:00:00+00:00,2010-08-09,10/11,2010,FS,1,1,3505,United States,3439,Brazil,home,0,2,regularly_terminated,90,3208,played,True,61,0,,0,,0,0,0,0,0,0,2,0
+1043608,2010-08-14T22:00:00+00:00,2010-08-14,2010,2009,MLS1,21,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1043616,2010-08-21T20:00:00+00:00,2010-08-21,2010,2009,MLS1,22,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1043627,2010-08-29T02:30:00+00:00,2010-08-29,2010,2009,MLS1,23,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,0,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1050546,2010-09-04T20:00:00+00:00,2010-09-04,2010,2009,MLS1,24,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,1,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,1,1,0,0,1,1,1
+1050569,2010-09-12T02:30:00+00:00,2010-09-12,2010,2009,MLS1,25,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,3,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+1050592,2010-09-19T02:30:00+00:00,2010-09-19,2010,2009,MLS1,26,0,1061,Los Angeles Galaxy,2440,D.C. United,home,2,1,regularly_terminated,90,2544,played,True,90,2,,0,,0,0,0,0,1,2,1,1
+1054974,2010-09-25T03:00:00+00:00,2010-09-25,2010,2009,MLS1,27,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,0,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1055722,2010-10-04T01:00:00+00:00,2010-10-04,2010,2009,MLS1,28,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,2,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1055723,2010-10-08T01:00:00+00:00,2010-10-08,2010,2009,MLS1,28,0,1061,Los Angeles Galaxy,25467,Philadelphia Union,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1042338,2010-10-10T00:00:00+00:00,2010-10-10,10/11,2010,FS,4,1,3505,United States,3442,Poland,home,2,2,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1137654,2010-10-12T22:00:00+00:00,2010-10-12,10/11,2010,FS,4,1,3505,United States,3816,Colombia,home,0,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1055739,2010-10-17T03:30:00+00:00,2010-10-17,2010,2009,MLS1,29,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,1,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+1055748,2010-10-25T01:00:00+00:00,2010-10-25,2010,2009,MLS1,30,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,1,2,1,1
+1060076,2010-11-01T01:00:00+00:00,2010-11-01,2010,2009,POUS,1,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1060080,2010-11-08T02:00:00+00:00,2010-11-08,2010,2009,POUS,2,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,2,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1062109,2010-11-15T02:20:00+00:00,2010-11-15,2010,2009,POUS,3,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,0,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+1061790,2010-11-17T19:00:00+00:00,2010-11-17,10/11,2010,FS,2,1,3505,United States,3806,South Africa,away,1,0,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1069016,2011-01-21T23:00:00+00:00,2011-01-21,10/11,2010,FS,4,1,3505,United States,3700,Chile,home,1,1,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1078672,2011-03-16T02:00:00+00:00,2011-03-16,2011,2010,MLS1,1,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1078681,2011-03-21T00:05:00+00:00,2011-03-21,2011,2010,MLS1,1,0,1061,Los Angeles Galaxy,626,New England Revolution,home,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1078687,2011-03-26T20:00:00+00:00,2011-03-26,2011,2010,MLS1,2,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,1,4,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1090277,2011-03-26T23:10:00+00:00,2011-03-26,10/11,2010,FS,10,1,3505,United States,3437,Argentina,home,1,1,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,1,1,1,0
+1090278,2011-03-28T22:00:00+00:00,2011-03-28,10/11,2010,FS,10,1,3505,United States,3581,Paraguay,home,0,1,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1078696,2011-04-03T02:35:00+00:00,2011-04-03,2011,2010,MLS1,3,0,1061,Los Angeles Galaxy,25467,Philadelphia Union,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+1078703,2011-04-09T23:35:00+00:00,2011-04-09,2011,2010,MLS1,4,0,1061,Los Angeles Galaxy,2440,D.C. United,away,1,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1078708,2011-04-14T00:15:00+00:00,2011-04-14,2011,2010,MLS1,5,0,1061,Los Angeles Galaxy,11141,Toronto FC,away,0,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1078716,2011-04-17T20:00:00+00:00,2011-04-17,2011,2010,MLS1,5,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1078727,2011-04-24T02:30:00+00:00,2011-04-24,2011,2010,MLS1,6,0,1061,Los Angeles Galaxy,4291,Portland Timbers,home,3,0,regularly_terminated,90,2544,played,True,74,2,,1,,1,0,1,0,0,3,0,1
+1078736,2011-05-01T23:05:00+00:00,2011-05-01,2011,2010,MLS1,7,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,2,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+1090203,2011-05-08T03:05:00+00:00,2011-05-08,2011,2010,MLS1,8,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,1,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+1090204,2011-05-11T23:35:00+00:00,2011-05-11,2011,2010,MLS1,9,0,1061,Los Angeles Galaxy,25467,Philadelphia Union,away,1,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+1090213,2011-05-15T02:35:00+00:00,2011-05-15,2011,2010,MLS1,9,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,4,1,regularly_terminated,90,2544,played,True,90,2,,0,,1,0,1,0,0,4,1,1
+1090218,2011-05-22T02:05:00+00:00,2011-05-22,2011,2010,MLS1,10,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1097859,2011-05-26T02:35:00+00:00,2011-05-26,2011,2010,MLS1,11,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,1,0,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,1,0,1
+1097863,2011-05-29T00:05:00+00:00,2011-05-29,2011,2010,MLS1,11,0,1061,Los Angeles Galaxy,626,New England Revolution,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1107656,2011-06-04T03:05:00+00:00,2011-06-04,2011,2010,MLS1,12,0,1061,Los Angeles Galaxy,2440,D.C. United,home,0,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1090134,2011-06-04T20:41:00+00:00,2011-06-04,10/11,2010,FS,11,1,3505,United States,3375,Spain,home,0,4,regularly_terminated,90,3208,not in squad,False,,,,,,,,,,,,,0
+1103462,2011-06-07T22:00:00+00:00,2011-06-07,2011,2010,GOCU,1,1,3505,United States,3510,Canada,home,2,0,regularly_terminated,90,3208,played,True,90,0,,1,,0,0,0,0,0,2,0,0
+1103468,2011-06-12T00:00:00+00:00,2011-06-12,2011,2010,GOCU,2,1,3505,United States,3577,Panama,home,1,2,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+1107673,2011-06-12T02:45:00+00:00,2011-06-12,2011,2010,MLS1,13,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,2,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1103474,2011-06-15T01:00:00+00:00,2011-06-15,2011,2010,GOCU,3,1,3505,United States,19755,Guadeloupe,away,1,0,regularly_terminated,90,3208,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+1107682,2011-06-19T01:05:00+00:00,2011-06-19,2011,2010,MLS1,14,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,3,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1115119,2011-06-19T19:00:00+00:00,2011-06-19,2011,2010,GOCU,4,1,3505,United States,3671,Jamaica,home,2,0,regularly_terminated,90,3208,played,False,25,0,,0,,0,0,0,0,0,1,0,0
+1120903,2011-06-22T23:00:00+00:00,2011-06-22,2011,2010,GOCU,5,1,3505,United States,3577,Panama,home,1,0,regularly_terminated,90,3208,played,False,45,0,,1,,0,0,0,0,0,1,0,0
+1121773,2011-06-25T22:35:00+00:00,2011-06-25,2011,2010,MLS1,15,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,0,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1121867,2011-06-26T01:00:00+00:00,2011-06-26,2011,2010,GOCU,6,1,3505,United States,6303,Mexico,home,2,4,regularly_terminated,90,3208,played,True,90,1,,0,,0,0,0,0,1,2,4,0
+1123313,2011-06-27T22:00:00+00:00,2011-06-27,2011,2010,MLSP,3,0,1061,Los Angeles Galaxy,31068,Orange County SC,home,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1123269,2011-07-05T02:30:00+00:00,2011-07-05,2011,2010,MLS1,16,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+1123279,2011-07-10T02:35:00+00:00,2011-07-10,2011,2010,MLS1,17,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,2,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+1123318,2011-07-13T02:00:00+00:00,2011-07-13,2011,2010,MLSP,4,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,1,3,regularly_terminated,90,2544,played,True,75,0,,0,,0,0,0,0,0,1,3,1
+1128019,2011-07-21T02:35:00+00:00,2011-07-21,2011,2010,MLS1,19,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1130879,2011-07-30T23:30:00+00:00,2011-07-30,2011,2010,MLS1,20,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,away,4,0,regularly_terminated,90,2544,played,True,84,2,,1,,1,0,1,0,0,3,0,1
+1134116,2011-08-04T02:30:00+00:00,2011-08-04,2011,2010,MLS1,21,0,1061,Los Angeles Galaxy,4291,Portland Timbers,away,0,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,3,1
+1134124,2011-08-07T02:30:00+00:00,2011-08-07,2011,2010,MLS1,21,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,3,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1136871,2011-08-11T01:00:00+00:00,2011-08-11,11/12,2011,FS,1,1,3505,United States,6303,Mexico,home,1,1,regularly_terminated,90,1427,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+1135846,2011-08-17T02:00:00+00:00,2011-08-17,11/12,2011,CCL,3,0,1061,Los Angeles Galaxy,9708,CD Motagua Tegucigalpa,home,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+1136152,2011-08-21T02:30:00+00:00,2011-08-21,2011,2010,MLS1,23,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,2,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1135859,2011-08-26T02:00:00+00:00,2011-08-26,11/12,2011,CCL,4,0,1061,Los Angeles Galaxy,6478,LD Alajuelense,home,2,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+1136873,2011-09-03T03:00:00+00:00,2011-09-03,11/12,2011,FS,1,1,3505,United States,8497,Costa Rica,home,0,1,regularly_terminated,90,1427,played,True,90,0,,0,,0,0,0,0,1,0,1,0
+1143369,2011-09-05T16:00:00+00:00,2011-09-05,2011,2010,MLS1,25,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,2,2,regularly_terminated,90,2544,played,False,31,0,,0,,0,0,0,0,1,1,2,1
+1147897,2011-09-06T18:45:00+00:00,2011-09-06,11/12,2011,FS,1,1,3505,United States,3382,Belgium,away,0,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1143370,2011-09-10T03:00:00+00:00,2011-09-10,2011,2010,MLS1,25,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,1,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+1141130,2011-09-14T00:00:00+00:00,2011-09-14,11/12,2011,CCL,5,0,1061,Los Angeles Galaxy,5623,Club Atlético Morelia,away,1,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+1143389,2011-09-18T02:30:00+00:00,2011-09-18,2011,2010,MLS1,26,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,home,3,0,regularly_terminated,90,2544,played,True,78,0,,0,,0,0,0,0,0,3,0,1
+1142345,2011-09-22T02:00:00+00:00,2011-09-22,11/12,2011,CCL,6,0,1061,Los Angeles Galaxy,6478,LD Alajuelense,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1151885,2011-09-24T23:30:00+00:00,2011-09-24,2011,2010,MLS1,27,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,1,0,regularly_terminated,90,2544,played,False,28,0,,0,,0,0,0,0,0,1,0,1
+1150251,2011-09-29T02:00:00+00:00,2011-09-29,11/12,2011,CCL,7,0,1061,Los Angeles Galaxy,5623,Club Atlético Morelia,home,2,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1150331,2011-10-02T02:30:00+00:00,2011-10-02,2011,2010,MLS1,28,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,2,1,regularly_terminated,90,2544,played,True,89,0,,0,,0,0,0,0,0,2,1,1
+1136163,2011-10-05T00:00:00+00:00,2011-10-05,2011,2010,MLS1,24,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,0,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1156709,2011-10-08T22:00:00+00:00,2011-10-08,11/12,2011,FS,1,1,3505,United States,3590,Honduras,home,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1157781,2011-10-11T23:00:00+00:00,2011-10-11,11/12,2011,FS,1,1,3505,United States,5750,Ecuador,home,0,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1152701,2011-10-17T01:00:00+00:00,2011-10-17,2011,2010,MLS1,29,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1150261,2011-10-21T02:00:00+00:00,2011-10-21,11/12,2011,CCL,8,0,1061,Los Angeles Galaxy,9708,CD Motagua Tegucigalpa,away,1,0,regularly_terminated,90,2544,played,False,21,0,,0,,0,0,0,0,0,0,0,1
+1157791,2011-10-23T23:00:00+00:00,2011-10-23,2011,2010,MLS1,30,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,1,3,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1160252,2011-10-30T19:00:00+00:00,2011-10-30,2011,2010,POUS,2,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1160257,2011-11-04T03:00:00+00:00,2011-11-04,2011,2010,POUS,3,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,2,1,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,1,2,1,1
+1164892,2011-11-07T02:00:00+00:00,2011-11-07,2011,2010,POUS,4,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,3,1,regularly_terminated,90,2544,played,True,90,1,,1,,1,0,1,0,0,3,1,1
+1165706,2011-11-11T20:00:00+00:00,2011-11-11,11/12,2011,FS,1,1,3505,United States,3377,France,away,0,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1165054,2011-11-15T17:15:00+00:00,2011-11-15,11/12,2011,FS,1,1,3505,United States,3588,Slovenia,away,3,2,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1165067,2011-11-21T02:00:00+00:00,2011-11-21,2011,2010,POUS,5,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,1,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,1,1,0,1
+1131535,2012-01-01T12:30:00+00:00,2012-01-01,11/12,2011,GB1,19,0,29,Everton FC,984,West Bromwich Albion,away,1,0,regularly_terminated,90,450,not in squad,False,,,,,,,,,,,,,0
+1131538,2012-01-04T20:00:00+00:00,2012-01-04,11/12,2011,GB1,20,0,29,Everton FC,355,Bolton Wanderers,home,1,2,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1174198,2012-01-07T15:00:00+00:00,2012-01-07,11/12,2011,FAC,5,0,29,Everton FC,3539,Tamworth FC,home,2,0,regularly_terminated,90,450,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+1131352,2012-01-11T19:45:00+00:00,2012-01-11,11/12,2011,GB1,1,0,29,Everton FC,148,Tottenham Hotspur,away,0,2,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+1131546,2012-01-14T15:00:00+00:00,2012-01-14,11/12,2011,GB1,21,0,29,Everton FC,405,Aston Villa,away,1,1,regularly_terminated,90,450,played,True,90,0,,1,,0,0,0,0,0,1,1,1
+1131558,2012-01-21T15:00:00+00:00,2012-01-21,11/12,2011,GB1,22,0,29,Everton FC,164,Blackburn Rovers,home,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1179863,2012-01-22T02:00:00+00:00,2012-01-22,11/12,2011,FS,1,1,3505,United States,3504,Venezuela,home,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1182381,2012-01-26T01:30:00+00:00,2012-01-26,11/12,2011,FS,1,1,3505,United States,3577,Panama,away,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1180739,2012-01-27T20:00:00+00:00,2012-01-27,11/12,2011,FAC,7,0,29,Everton FC,931,Fulham FC,home,2,1,regularly_terminated,90,450,played,True,90,0,,2,,0,0,0,0,0,2,1,1
+1131573,2012-01-31T20:00:00+00:00,2012-01-31,11/12,2011,GB1,23,0,29,Everton FC,281,Manchester City,home,1,0,regularly_terminated,90,450,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+1131585,2012-02-04T15:00:00+00:00,2012-02-04,11/12,2011,GB1,24,0,29,Everton FC,1071,Wigan Athletic,away,1,1,regularly_terminated,90,450,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1131589,2012-02-11T15:00:00+00:00,2012-02-11,11/12,2011,GB1,25,0,29,Everton FC,631,Chelsea FC,home,2,0,regularly_terminated,90,450,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+1185264,2012-02-18T15:00:00+00:00,2012-02-18,11/12,2011,FAC,9,0,29,Everton FC,1181,Blackpool FC,home,2,0,regularly_terminated,90,450,not in squad,False,,,,,,,,,,,,,0
+1179879,2012-02-29T19:45:00+00:00,2012-02-29,11/12,2011,FS,16,1,3505,United States,3376,Italy,away,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+1165185,2012-03-08T01:00:00+00:00,2012-03-08,11/12,2011,CCL,9,0,1061,Los Angeles Galaxy,11141,Toronto FC,away,2,2,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,2,1
+1177920,2012-03-11T03:30:00+00:00,2012-03-11,2012,2011,MLS1,1,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,1,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+1165189,2012-03-15T02:00:00+00:00,2012-03-15,11/12,2011,CCL,10,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+1177928,2012-03-18T23:00:00+00:00,2012-03-18,2012,2011,MLS1,2,0,1061,Los Angeles Galaxy,2440,D.C. United,home,3,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,1,3,1,1
+1188247,2012-04-01T03:00:00+00:00,2012-04-01,2012,2011,MLS1,4,0,1061,Los Angeles Galaxy,626,New England Revolution,home,1,3,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1188254,2012-04-07T20:00:00+00:00,2012-04-07,2012,2011,MLS1,5,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+1188266,2012-04-15T02:30:00+00:00,2012-04-15,2012,2011,MLS1,6,0,1061,Los Angeles Galaxy,4291,Portland Timbers,home,3,1,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,0,3,1,1
+2193218,2012-04-22T01:00:00+00:00,2012-04-22,2012,2011,MLS1,7,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,2,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+2193233,2012-04-29T02:30:00+00:00,2012-04-29,2012,2011,MLS1,8,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2208049,2012-05-03T02:00:00+00:00,2012-05-03,2012,2011,MLS1,9,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,0,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2208042,2012-05-06T00:00:00+00:00,2012-05-06,2012,2011,MLS1,9,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2208054,2012-05-12T20:00:00+00:00,2012-05-12,2012,2011,MLS1,10,0,1061,Los Angeles Galaxy,4078,CF Montréal,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2210889,2012-05-20T02:30:00+00:00,2012-05-20,2012,2011,MLS1,11,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+2210895,2012-05-24T02:30:00+00:00,2012-05-24,2012,2011,MLS1,12,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,2,3,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2210896,2012-05-26T18:30:00+00:00,2012-05-26,2012,2011,MLS1,12,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,1,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1189281,2012-05-27T00:00:00+00:00,2012-05-27,11/12,2011,FS,1,1,3505,United States,3380,Scotland,home,5,1,regularly_terminated,90,1427,played,True,90,3,,1,,0,0,0,0,0,5,1,0
+2213064,2012-05-29T23:00:00+00:00,2012-05-29,2012,2011,MLSP,3,0,1061,Los Angeles Galaxy,11228,North Carolina FC,away,1,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1189283,2012-05-31T00:00:00+00:00,2012-05-31,11/12,2011,FS,1,1,3505,United States,3439,Brazil,home,1,4,regularly_terminated,90,1427,played,True,90,0,,0,,0,0,0,0,0,1,4,0
+2218047,2012-06-03T23:00:00+00:00,2012-06-03,11/12,2011,FS,1,1,3505,United States,3510,Canada,away,0,0,regularly_terminated,90,1427,played,True,72,0,,0,,0,0,0,0,0,0,0,0
+1168640,2012-06-08T23:00:00+00:00,2012-06-08,11/12,2011,WMQ3,9,1,3505,United States,16028,Antigua and Barbuda,home,3,1,regularly_terminated,90,1427,played,True,90,0,,1,,0,0,0,0,0,3,1,0
+1168655,2012-06-13T02:00:00+00:00,2012-06-13,11/12,2011,WMQ3,10,1,3505,United States,13342,Guatemala,away,1,1,regularly_terminated,90,1427,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+2214180,2012-06-17T23:00:00+00:00,2012-06-17,2012,2011,MLS1,13,0,1061,Los Angeles Galaxy,4291,Portland Timbers,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2214181,2012-06-21T01:00:00+00:00,2012-06-21,2012,2011,MLS1,14,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,3,2,regularly_terminated,90,2544,played,True,90,2,,1,,0,0,0,0,0,3,2,1
+2214193,2012-06-24T02:30:00+00:00,2012-06-24,2012,2011,MLS1,15,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,home,3,0,regularly_terminated,90,2544,played,True,89,1,,1,,1,0,1,0,0,3,0,1
+2219377,2012-07-01T02:00:00+00:00,2012-07-01,2012,2011,MLS1,16,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,3,4,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,3,4,1
+2219384,2012-07-05T02:30:00+00:00,2012-07-05,2012,2011,MLS1,17,0,1061,Los Angeles Galaxy,25467,Philadelphia Union,home,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2219390,2012-07-08T19:00:00+00:00,2012-07-08,2012,2011,MLS1,18,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,2,0,regularly_terminated,90,2544,played,False,25,0,,1,,0,0,0,0,0,1,0,1
+2219401,2012-07-15T03:00:00+00:00,2012-07-15,2012,2011,MLS1,19,0,1061,Los Angeles Galaxy,4291,Portland Timbers,away,5,3,regularly_terminated,90,2544,played,True,90,1,,1,,1,0,1,0,0,5,3,1
+2219409,2012-07-19T02:00:00+00:00,2012-07-19,2012,2011,MLS1,20,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,away,2,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,1,2,2,1
+2221823,2012-07-22T02:00:00+00:00,2012-07-22,2012,2011,MLS1,21,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,3,1,regularly_terminated,90,2544,played,True,90,2,,0,,0,0,0,0,1,3,1,1
+2221828,2012-07-29T00:00:00+00:00,2012-07-29,2012,2011,MLS1,22,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2221841,2012-08-06T01:00:00+00:00,2012-08-06,2012,2011,MLS1,23,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,0,4,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,4,1
+2247832,2012-08-13T03:00:00+00:00,2012-08-13,2012,2011,MLS1,24,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,4,0,regularly_terminated,90,2544,played,True,89,0,,4,,0,0,0,0,0,4,0,1
+2247838,2012-08-15T23:00:00+00:00,2012-08-15,2012,2011,MLS1,25,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,1,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2221634,2012-08-16T00:00:00+00:00,2012-08-16,12/13,2012,FS,17,1,3505,United States,6303,Mexico,away,1,0,regularly_terminated,90,1427,played,True,45,0,,0,,0,0,0,0,0,0,0,0
+2220592,2012-08-24T03:00:00+00:00,2012-08-24,12/13,2012,CCL,2,0,1061,Los Angeles Galaxy,11167,AD Isidro Metapán,home,5,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2247870,2012-08-26T23:00:00+00:00,2012-08-26,2012,2011,MLS1,26,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2220605,2012-08-30T02:00:00+00:00,2012-08-30,12/13,2012,CCL,3,0,1061,Los Angeles Galaxy,9174,Puerto Rico Islanders (- 2012),home,4,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2256708,2012-09-02T02:00:00+00:00,2012-09-02,2012,2011,MLS1,27,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,home,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+1168661,2012-09-08T00:00:00+00:00,2012-09-08,11/12,2011,WMQ3,11,1,3505,United States,3671,Jamaica,away,1,2,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+3391055,2012-09-10T18:00:00+00:00,2012-09-10,2012,2011,MLSR,14,0,79527,Los Angeles Galaxy Reserves,79536,Portland Timbers Reserves,home,4,0,regularly_terminated,90,6339,played,False,33,1,,1,,0,0,0,0,0,3,0,0
+1168667,2012-09-12T00:00:00+00:00,2012-09-12,11/12,2011,WMQ3,12,1,3505,United States,3671,Jamaica,home,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2256718,2012-09-15T03:00:00+00:00,2012-09-15,2012,2011,MLS1,29,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,2,0,regularly_terminated,90,2544,played,True,78,0,,1,,0,0,0,0,0,2,0,1
+2220640,2012-09-20T00:00:00+00:00,2012-09-20,12/13,2012,CCL,4,0,1061,Los Angeles Galaxy,9174,Puerto Rico Islanders (- 2012),away,0,0,regularly_terminated,90,2544,played,False,30,0,,0,,0,0,0,0,0,0,0,1
+2256735,2012-09-23T02:30:00+00:00,2012-09-23,2012,2011,MLS1,30,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,4,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,4,2,1
+2256755,2012-09-30T23:00:00+00:00,2012-09-30,2012,2011,MLS1,31,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+2256810,2012-10-07T01:00:00+00:00,2012-10-07,2012,2011,MLS1,32,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,1,2,regularly_terminated,90,2544,played,True,85,0,,0,,0,0,0,0,0,1,2,1
+1168674,2012-10-12T23:00:00+00:00,2012-10-12,11/12,2011,WMQ3,13,1,3505,United States,16028,Antigua and Barbuda,away,2,1,regularly_terminated,90,1427,injured,False,,,,,,,,,,,,,0
+1168679,2012-10-16T23:15:00+00:00,2012-10-16,11/12,2011,WMQ3,14,1,3505,United States,13342,Guatemala,home,3,1,regularly_terminated,90,1427,injured,False,,,,,,,,,,,,,0
+2256821,2012-10-21T23:00:00+00:00,2012-10-21,2012,2011,MLS1,33,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,2,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2220687,2012-10-26T03:00:00+00:00,2012-10-26,12/13,2012,CCL,6,0,1061,Los Angeles Galaxy,11167,AD Isidro Metapán,away,3,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2256833,2012-10-29T01:00:00+00:00,2012-10-29,2012,2011,MLS1,34,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2270534,2012-11-02T02:30:00+00:00,2012-11-02,2012,2011,POUS,1,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,home,2,1,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,0,2,1,1
+2270996,2012-11-05T02:00:00+00:00,2012-11-05,2012,2011,POUS,2,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2270997,2012-11-08T04:00:00+00:00,2012-11-08,2012,2011,POUS,3,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,3,1,regularly_terminated,90,2544,played,True,90,0,,2,,0,0,0,0,0,3,1,1
+2273170,2012-11-12T02:00:00+00:00,2012-11-12,2012,2011,POUS,4,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,3,0,regularly_terminated,90,2544,played,True,84,0,,1,,0,0,0,0,0,3,0,1
+2281069,2012-11-14T15:00:00+00:00,2012-11-14,12/13,2012,FS,21,1,3505,United States,3448,Russia,away,2,2,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2273172,2012-11-19T02:00:00+00:00,2012-11-19,2012,2011,POUS,5,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,1,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2281018,2012-12-01T21:30:00+00:00,2012-12-01,2012,2011,POUS,6,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,3,1,regularly_terminated,90,2544,played,True,90,1,,0,,1,0,1,0,1,3,1,1
+2289024,2013-01-29T19:00:00+00:00,2013-01-29,12/13,2012,FS,12,1,3505,United States,3510,Canada,home,0,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2272838,2013-02-06T21:00:00+00:00,2013-02-06,11/12,2011,WMQ3,15,1,3505,United States,3590,Honduras,away,1,2,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2285618,2013-03-03T22:00:00+00:00,2013-03-03,2013,2012,MLS1,1,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,home,4,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2270538,2013-03-08T01:00:00+00:00,2013-03-08,12/13,2012,CCL,7,0,1061,Los Angeles Galaxy,2677,CS Herediano,away,0,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2270542,2013-03-14T02:00:00+00:00,2013-03-14,12/13,2012,CCL,8,0,1061,Los Angeles Galaxy,2677,CS Herediano,home,4,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2286424,2013-03-17T21:00:00+00:00,2013-03-17,2013,2012,MLS1,3,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,1,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2272842,2013-03-23T02:10:00+00:00,2013-03-23,11/12,2011,WMQ3,16,1,3505,United States,8497,Costa Rica,home,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2286430,2013-03-24T02:30:00+00:00,2013-03-24,2013,2012,MLS1,4,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2272843,2013-03-27T02:30:00+00:00,2013-03-27,11/12,2011,WMQ3,17,1,3505,United States,6303,Mexico,away,0,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2286433,2013-03-30T18:00:00+00:00,2013-03-30,2013,2012,MLS1,5,0,1061,Los Angeles Galaxy,11141,Toronto FC,away,2,2,regularly_terminated,90,2544,played,False,29,0,,0,,0,0,0,0,0,1,1,1
+2301633,2013-04-04T02:00:00+00:00,2013-04-04,12/13,2012,CCL,9,0,1061,Los Angeles Galaxy,2407,CF Monterrey,home,1,2,regularly_terminated,90,2544,played,False,27,0,,0,,0,0,0,0,0,0,2,1
+2301635,2013-04-11T02:00:00+00:00,2013-04-11,12/13,2012,CCL,10,0,1061,Los Angeles Galaxy,2407,CF Monterrey,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2309059,2013-04-13T23:30:00+00:00,2013-04-13,2013,2012,MLS1,7,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,1,1,0,0,0,1,1
+2310091,2013-04-21T02:30:00+00:00,2013-04-21,2013,2012,MLS1,8,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,home,2,0,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,0,2,0,1
+2312503,2013-04-28T01:00:00+00:00,2013-04-28,2013,2012,MLS1,9,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2314603,2013-05-06T03:00:00+00:00,2013-05-06,2013,2012,MLS1,10,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,home,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,1,1,0,0,0,1,1
+2315417,2013-05-11T23:00:00+00:00,2013-05-11,2013,2012,MLS1,12,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,away,1,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2315423,2013-05-15T23:30:00+00:00,2013-05-15,2013,2012,MLS1,13,0,1061,Los Angeles Galaxy,25467,Philadelphia Union,away,4,1,regularly_terminated,90,2544,played,True,90,1,,2,,0,0,0,0,0,4,1,1
+2315430,2013-05-19T17:00:00+00:00,2013-05-19,2013,2012,MLS1,13,0,1061,Los Angeles Galaxy,623,Red Bull New York,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2315441,2013-05-27T03:00:00+00:00,2013-05-27,2013,2012,MLS1,14,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,4,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2310907,2013-05-29T00:00:00+00:00,2013-05-29,12/13,2012,FS,17,1,3505,United States,3382,Belgium,home,2,4,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2317443,2013-05-29T23:15:00+00:00,2013-05-29,2013,2012,MLSP,4,0,1061,Los Angeles Galaxy,11228,North Carolina FC,away,0,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2302489,2013-06-02T18:30:00+00:00,2013-06-02,12/13,2012,FS,5,1,3505,United States,3262,Germany,home,4,3,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2318708,2013-06-02T20:30:00+00:00,2013-06-02,2013,2012,MLS1,15,0,1061,Los Angeles Galaxy,626,New England Revolution,away,0,5,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,5,1
+2272846,2013-06-08T01:30:00+00:00,2013-06-08,11/12,2011,WMQ3,18,1,3505,United States,3671,Jamaica,away,2,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2318964,2013-06-09T01:30:00+00:00,2013-06-09,2013,2012,MLS1,16,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,1,3,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,3,1
+2272851,2013-06-12T01:30:00+00:00,2013-06-12,11/12,2011,WMQ3,19,1,3505,United States,3577,Panama,home,2,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2272853,2013-06-19T01:00:00+00:00,2013-06-19,11/12,2011,WMQ3,20,1,3505,United States,3590,Honduras,home,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2320218,2013-06-20T02:30:00+00:00,2013-06-20,2013,2012,MLS1,18,0,1061,Los Angeles Galaxy,4291,Portland Timbers,home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2320226,2013-06-24T03:00:00+00:00,2013-06-24,2013,2012,MLS1,18,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,1,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,1,0,1
+2320924,2013-06-30T02:30:00+00:00,2013-06-30,2013,2012,MLS1,19,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,2,3,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2323341,2013-07-05T02:30:00+00:00,2013-07-05,2013,2012,MLS1,20,0,1061,Los Angeles Galaxy,813,Columbus Crew,home,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2344500,2013-07-06T03:00:00+00:00,2013-07-06,13/14,2013,FS,1,1,3505,United States,13342,Guatemala,home,6,0,regularly_terminated,90,1427,played,True,73,2,,0,,0,0,0,0,0,4,0,0
+2323349,2013-07-08T02:30:00+00:00,2013-07-08,2013,2012,MLS1,21,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2301548,2013-07-10T03:00:00+00:00,2013-07-10,2013,2012,GOCU,1,1,3505,United States,15919,Belize,home,6,1,regularly_terminated,90,1427,played,True,90,1,,2,,1,0,1,0,0,6,1,0
+2301553,2013-07-13T19:30:00+00:00,2013-07-13,2013,2012,GOCU,2,1,3505,United States,3808,Cuba,home,4,1,regularly_terminated,90,1427,played,True,90,1,,0,,1,0,1,0,0,4,1,0
+2328009,2013-07-14T03:00:00+00:00,2013-07-14,2013,2012,MLS1,22,0,1061,Los Angeles Galaxy,4291,Portland Timbers,away,1,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2301566,2013-07-17T00:00:00+00:00,2013-07-17,2013,2012,GOCU,3,1,3505,United States,8497,Costa Rica,home,1,0,regularly_terminated,90,1427,played,True,90,0,,1,,0,0,0,0,0,1,0,0
+2328029,2013-07-21T02:30:00+00:00,2013-07-21,2013,2012,MLS1,23,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,home,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2345946,2013-07-21T20:00:00+00:00,2013-07-21,2013,2012,GOCU,4,1,3505,United States,13951,El Salvador,home,5,1,regularly_terminated,90,1427,played,True,90,1,,3,,0,0,0,0,0,5,1,0
+2348457,2013-07-25T02:00:00+00:00,2013-07-25,2013,2012,GOCU,5,1,3505,United States,3590,Honduras,home,3,1,regularly_terminated,90,1427,played,True,72,2,,1,,0,0,0,0,0,3,1,0
+2328036,2013-07-27T23:00:00+00:00,2013-07-27,2013,2012,MLS1,24,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,2,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2351256,2013-07-28T20:00:00+00:00,2013-07-28,2013,2012,GOCU,6,1,3505,United States,3577,Panama,home,1,0,regularly_terminated,90,1427,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+2349634,2013-08-12T00:00:00+00:00,2013-08-12,2013,2012,MLS1,26,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,3,3,regularly_terminated,90,2544,played,True,90,3,,0,,0,0,0,0,0,3,3,1
+2357580,2013-08-14T18:30:00+00:00,2013-08-14,13/14,2013,FS,1,1,3505,United States,3446,Bosnia-Herzegovina,away,4,3,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2361133,2013-08-18T02:30:00+00:00,2013-08-18,2013,2012,MLS1,27,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,4,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,4,2,1
+2326315,2013-08-21T02:00:00+00:00,2013-08-21,13/14,2013,CCL,2,0,1061,Los Angeles Galaxy,18577,CS Cartaginés,home,2,0,regularly_terminated,90,2544,played,False,29,0,,2,,0,0,0,0,0,2,0,1
+2361161,2013-08-25T01:00:00+00:00,2013-08-25,2013,2012,MLS1,28,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,away,1,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+2366332,2013-09-01T02:30:00+00:00,2013-09-01,2013,2012,MLS1,29,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,3,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+2272857,2013-09-07T02:00:00+00:00,2013-09-07,11/12,2011,WMQ3,21,1,3505,United States,8497,Costa Rica,away,1,3,regularly_terminated,90,1427,played,True,90,0,,0,,0,0,0,0,0,1,3,0
+2366340,2013-09-08T02:30:00+00:00,2013-09-08,2013,2012,MLS1,30,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,0,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2272860,2013-09-11T00:05:00+00:00,2013-09-11,11/12,2011,WMQ3,22,1,3505,United States,6303,Mexico,home,2,0,regularly_terminated,90,1427,played,True,90,1,,1,,0,0,0,0,1,2,0,0
+2367615,2013-09-14T20:00:00+00:00,2013-09-14,2013,2012,MLS1,31,0,1061,Los Angeles Galaxy,2440,D.C. United,away,2,2,regularly_terminated,90,2544,played,True,45,0,,1,,0,0,0,0,0,1,1,1
+2359167,2013-09-19T02:00:00+00:00,2013-09-19,13/14,2013,CCL,4,0,1061,Los Angeles Galaxy,11167,AD Isidro Metapán,home,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2368298,2013-09-22T02:30:00+00:00,2013-09-22,2013,2012,MLS1,32,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,1,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2359182,2013-09-26T02:00:00+00:00,2013-09-26,13/14,2013,CCL,5,0,1061,Los Angeles Galaxy,18577,CS Cartaginés,away,3,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2368305,2013-09-29T19:30:00+00:00,2013-09-29,2013,2012,MLS1,33,0,1061,Los Angeles Galaxy,4291,Portland Timbers,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2368316,2013-10-06T21:00:00+00:00,2013-10-06,2013,2012,MLS1,34,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,5,0,regularly_terminated,90,2544,played,True,90,2,,1,,0,0,0,0,0,5,0,1
+2272863,2013-10-11T22:30:00+00:00,2013-10-11,11/12,2011,WMQ3,23,1,3505,United States,3671,Jamaica,home,2,0,regularly_terminated,90,1427,played,True,45,0,,0,,0,0,0,0,0,0,0,0
+2272865,2013-10-16T01:30:00+00:00,2013-10-16,11/12,2011,WMQ3,24,1,3505,United States,3577,Panama,away,3,2,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2292870,2013-10-17T02:30:00+00:00,2013-10-17,2013,2012,MLS1,6,0,1061,Los Angeles Galaxy,4078,CF Montréal,home,1,0,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2368333,2013-10-21T01:00:00+00:00,2013-10-21,2013,2012,MLS1,36,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2359192,2013-10-25T02:00:00+00:00,2013-10-25,13/14,2013,CCL,6,0,1061,Los Angeles Galaxy,11167,AD Isidro Metapán,away,0,4,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2368343,2013-10-28T01:00:00+00:00,2013-10-28,2013,2012,MLS1,37,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2375521,2013-11-04T02:00:00+00:00,2013-11-04,2013,2012,POUS,2,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2378385,2013-11-08T02:00:00+00:00,2013-11-08,2013,2012,POUS,3,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,0,2,extra_time,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2368775,2013-11-15T20:05:00+00:00,2013-11-15,13/14,2013,FS,2,1,3505,United States,3380,Scotland,away,0,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2372897,2013-11-19T19:45:00+00:00,2013-11-19,13/14,2013,FS,1,1,3505,United States,3383,Austria,away,0,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2422253,2014-02-01T22:00:00+00:00,2014-02-01,13/14,2013,FS,1,1,3505,United States,3589,South Korea,home,2,0,regularly_terminated,90,1427,played,True,90,0,,1,,0,0,0,0,0,2,0,0
+2445412,2014-03-05T19:00:00+00:00,2014-03-05,13/14,2013,FS,11,1,3505,United States,3699,Ukraine,away,0,2,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2389069,2014-03-09T03:30:00+00:00,2014-03-09,2014,2013,MLS1,1,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2378940,2014-03-13T02:00:00+00:00,2014-03-13,13/14,2013,CCL,7,0,1061,Los Angeles Galaxy,13353,Club Tijuana,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2378944,2014-03-19T02:00:00+00:00,2014-03-19,13/14,2013,CCL,8,0,1061,Los Angeles Galaxy,13353,Club Tijuana,away,2,4,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,4,1
+2446323,2014-03-22T20:00:00+00:00,2014-03-22,2014,2013,MLS1,3,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2445368,2014-04-03T03:00:00+00:00,2014-04-03,13/14,2013,FS,18,1,3505,United States,6303,Mexico,home,2,2,regularly_terminated,90,1427,played,False,31,0,,0,,0,0,0,0,0,0,1,0
+2451222,2014-04-06T19:00:00+00:00,2014-04-06,2014,2013,MLS1,5,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,3,0,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,3,0,1
+2452025,2014-04-13T02:30:00+00:00,2014-04-13,2014,2013,MLS1,6,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2452032,2014-04-19T23:00:00+00:00,2014-04-19,2014,2013,MLS1,7,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,away,2,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2455543,2014-05-04T01:00:00+00:00,2014-05-04,2014,2013,MLS1,9,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,0,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2456715,2014-05-11T18:30:00+00:00,2014-05-11,2014,2013,MLS1,10,0,1061,Los Angeles Galaxy,4291,Portland Timbers,away,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2457361,2014-05-18T00:30:00+00:00,2014-05-18,2014,2013,MLS1,11,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,0,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2457542,2014-05-22T02:30:00+00:00,2014-05-22,2014,2013,MLS1,12,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2457550,2014-05-26T01:00:00+00:00,2014-05-26,2014,2013,MLS1,12,0,1061,Los Angeles Galaxy,25467,Philadelphia Union,home,4,1,regularly_terminated,90,2544,played,True,83,2,,1,,0,0,0,0,0,4,0,1
+2458237,2014-05-28T02:00:00+00:00,2014-05-28,13/14,2013,FS,23,1,3505,United States,8605,Azerbaijan,home,2,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2456587,2014-06-01T18:00:00+00:00,2014-06-01,13/14,2013,FS,8,1,3505,United States,3381,Turkiye,home,2,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2457560,2014-06-01T21:00:00+00:00,2014-06-01,2014,2013,MLS1,13,0,1061,Los Angeles Galaxy,432,Chicago Fire FC,away,1,1,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,1,1,1,1
+2458802,2014-06-06T22:00:00+00:00,2014-06-06,13/14,2013,FS,1,1,3505,United States,3444,Nigeria,home,2,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2458395,2014-06-09T03:00:00+00:00,2014-06-09,2014,2013,MLS1,14,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),home,1,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2384341,2014-06-16T22:00:00+00:00,2014-06-16,2014,2013,FIWC,1,1,3505,United States,3441,Ghana,away,2,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2460287,2014-06-19T03:30:00+00:00,2014-06-19,2014,2013,MLSP,4,0,1061,Los Angeles Galaxy,33414,Phoenix Rising FC,away,2,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2384357,2014-06-22T22:00:00+00:00,2014-06-22,2014,2013,FIWC,2,1,3505,United States,3300,Portugal,away,2,2,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2484854,2014-06-24T22:00:00+00:00,2014-06-24,2014,2013,MLSP,5,0,1061,Los Angeles Galaxy,11228,North Carolina FC,away,0,1,extra_time,120,2544,played,False,56,0,,0,,0,0,0,0,0,0,1,1
+2384324,2014-06-26T16:00:00+00:00,2014-06-26,2014,2013,FIWC,3,1,3505,United States,3262,Germany,away,0,1,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2480254,2014-06-29T02:30:00+00:00,2014-06-29,2014,2013,MLS1,15,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2462535,2014-07-01T20:00:00+00:00,2014-07-01,2014,2013,FIWC,4,1,3505,United States,3382,Belgium,away,1,2,extra_time,120,1427,not in squad,False,,,,,,,,,,,,,0
+2480264,2014-07-05T03:00:00+00:00,2014-07-05,2014,2013,MLS1,16,0,1061,Los Angeles Galaxy,4291,Portland Timbers,home,2,2,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,2,2,1
+2480276,2014-07-13T02:30:00+00:00,2014-07-13,2014,2013,MLS1,17,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2480281,2014-07-17T02:30:00+00:00,2014-07-17,2014,2013,MLS1,18,0,1061,Los Angeles Galaxy,626,New England Revolution,home,5,1,regularly_terminated,90,2544,played,False,45,0,,0,,0,0,0,0,0,3,0,1
+2480283,2014-07-19T22:01:00+00:00,2014-07-19,2014,2013,MLS1,18,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2480298,2014-07-29T02:00:00+00:00,2014-07-29,2014,2013,MLS1,19,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,3,0,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,1,3,0,1
+2480304,2014-08-02T18:30:00+00:00,2014-08-02,2014,2013,MLS1,20,0,1061,Los Angeles Galaxy,4291,Portland Timbers,home,3,1,regularly_terminated,90,2544,played,True,90,0,,1,,0,0,0,0,0,3,1,1
+2480312,2014-08-09T02:30:00+00:00,2014-08-09,2014,2013,MLS1,21,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,home,2,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2485882,2014-08-16T23:30:00+00:00,2014-08-16,2014,2013,MLS1,22,0,1061,Los Angeles Galaxy,813,Columbus Crew,away,1,4,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+2486915,2014-08-21T01:00:00+00:00,2014-08-21,2014,2013,MLS1,23,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,4,3,regularly_terminated,90,2544,played,True,90,1,,1,,0,0,0,0,0,4,3,1
+2486923,2014-08-24T02:30:00+00:00,2014-08-24,2014,2013,MLS1,23,0,1061,Los Angeles Galaxy,6321,Vancouver Whitecaps FC,home,2,0,regularly_terminated,90,2544,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+2389077,2014-08-28T02:30:00+00:00,2014-08-28,2014,2013,MLS1,2,0,1061,Los Angeles Galaxy,2440,D.C. United,home,4,1,regularly_terminated,90,2544,played,True,86,1,,1,,1,0,1,0,1,4,1,1
+2490374,2014-09-01T00:00:00+00:00,2014-09-01,2014,2013,MLS1,24,0,1061,Los Angeles Galaxy,6642,CD Chivas USA (2004 - 2014),away,3,0,regularly_terminated,90,2544,played,True,82,0,,2,,0,0,0,0,0,3,0,1
+2493103,2014-09-03T18:15:00+00:00,2014-09-03,14/15,2014,FS,1,1,3505,United States,3445,Czechia,away,1,0,regularly_terminated,90,1427,not in squad,False,,,,,,,,,,,,,0
+2495894,2014-09-06T02:30:00+00:00,2014-09-06,2014,2013,MLS1,25,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,6,0,regularly_terminated,90,2544,played,True,90,2,,2,,2,0,2,0,0,6,0,1
+2496137,2014-09-10T23:30:00+00:00,2014-09-10,2014,2013,MLS1,26,0,1061,Los Angeles Galaxy,4078,CF Montréal,away,2,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+2496148,2014-09-14T19:00:00+00:00,2014-09-14,2014,2013,MLS1,26,0,1061,Los Angeles Galaxy,218,San Jose Earthquakes,away,1,1,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2498736,2014-09-21T02:30:00+00:00,2014-09-21,2014,2013,MLS1,27,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,2,1,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+2500533,2014-09-29T00:30:00+00:00,2014-09-29,2014,2013,MLS1,28,0,1061,Los Angeles Galaxy,623,Red Bull New York,home,4,0,regularly_terminated,90,2544,played,True,90,1,,3,,0,0,0,0,0,4,0,1
+2502404,2014-10-05T02:30:00+00:00,2014-10-05,2014,2013,MLS1,29,0,1061,Los Angeles Galaxy,11141,Toronto FC,home,3,0,regularly_terminated,90,2544,played,True,84,0,,0,,0,0,0,0,0,2,0,1
+2490970,2014-10-10T23:00:00+00:00,2014-10-10,14/15,2014,FS,3,1,3505,United States,5750,Ecuador,home,1,1,regularly_terminated,90,1427,played,True,41,0,,0,,0,0,0,0,0,1,0,0
+2503860,2014-10-12T23:00:00+00:00,2014-10-12,2014,2013,MLS1,30,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2503869,2014-10-20T00:30:00+00:00,2014-10-20,2014,2013,MLS1,31,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,2,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+2506947,2014-10-25T18:30:00+00:00,2014-10-25,2014,2013,MLS1,32,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,0,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+2510774,2014-11-02T00:00:00+00:00,2014-11-02,2014,2013,POUS,2,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2510779,2014-11-10T00:30:00+00:00,2014-11-10,2014,2013,POUS,3,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,5,0,regularly_terminated,90,2544,played,True,83,3,,1,,0,0,0,0,1,5,0,1
+2511577,2014-11-23T22:00:00+00:00,2014-11-23,2014,2013,POUS,4,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2511579,2014-12-01T02:20:00+00:00,2014-12-01,2014,2013,POUS,5,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,away,1,2,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+2515869,2014-12-07T20:00:00+00:00,2014-12-07,2014,2013,POUS,6,0,1061,Los Angeles Galaxy,626,New England Revolution,home,2,1,extra_time,120,2544,played,True,120,0,,0,,0,0,0,0,1,2,1,1
+2667108,2016-09-08T01:30:00+00:00,2016-09-08,2016,2015,MLS1,29,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,away,3,3,regularly_terminated,90,2544,not in squad,False,,,,,,,,,,,,,0
+2667118,2016-09-11T23:00:00+00:00,2016-09-11,2016,2015,MLS1,29,0,1061,Los Angeles Galaxy,45604,Orlando City SC,home,4,2,regularly_terminated,90,2544,played,False,7,0,,0,,0,0,0,0,0,0,1,1
+2667127,2016-09-18T18:00:00+00:00,2016-09-18,2016,2015,MLS1,30,0,1061,Los Angeles Galaxy,4284,Sporting Kansas City,away,2,2,regularly_terminated,90,2544,played,False,16,1,,0,,0,0,0,0,0,1,0,1
+2667137,2016-09-25T20:00:00+00:00,2016-09-25,2016,2015,MLS1,31,0,1061,Los Angeles Galaxy,9636,Seattle Sounders FC,home,2,4,regularly_terminated,90,2544,played,False,23,0,,0,,0,0,0,0,0,1,2,1
+2667148,2016-10-02T01:00:00+00:00,2016-10-02,2016,2015,MLS1,32,0,1061,Los Angeles Galaxy,8816,FC Dallas,away,0,1,regularly_terminated,90,2544,played,False,33,0,,0,,0,0,0,0,0,0,0,1
+2667164,2016-10-16T21:00:00+00:00,2016-10-16,2016,2015,MLS1,33,0,1061,Los Angeles Galaxy,9168,Houston Dynamo FC,away,1,0,regularly_terminated,90,2544,played,True,63,0,,0,,0,0,0,0,0,0,0,1
+2667170,2016-10-23T20:00:00+00:00,2016-10-23,2016,2015,MLS1,34,0,1061,Los Angeles Galaxy,8816,FC Dallas,home,0,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+2769057,2016-10-27T02:30:00+00:00,2016-10-27,2016,2015,POUS,1,0,1061,Los Angeles Galaxy,6643,Real Salt Lake City,home,3,1,regularly_terminated,90,2544,played,True,87,0,,0,,0,0,0,0,0,3,1,1
+2770794,2016-10-30T21:00:00+00:00,2016-10-30,2016,2015,POUS,2,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,home,1,0,regularly_terminated,90,2544,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2770798,2016-11-06T19:00:00+00:00,2016-11-06,2016,2015,POUS,3,0,1061,Los Angeles Galaxy,1247,Colorado Rapids,away,1,4,penalty_shootout,120,2544,played,True,46,0,,0,,0,0,0,0,0,0,1,1
+2986783,2018-01-14T01:06:00+00:00,2018-01-14,17/18,2017,MEX1,2,0,4941,Club León FC,1804,Deportivo Toluca,home,3,1,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+2991354,2018-01-17T01:00:00+00:00,2018-01-17,17/18,2017,MXCC,2,0,4941,Club León FC,49298,Cafetaleros de Chiapas (- 2024),away,1,2,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+2986791,2018-01-20T23:00:00+00:00,2018-01-20,17/18,2017,MEX1,3,0,4941,Club León FC,3711,CD Cruz Azul,away,0,0,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+2990895,2018-01-28T01:06:00+00:00,2018-01-28,17/18,2017,MEX1,4,0,4941,Club León FC,1146,Club Necaxa,home,0,4,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+2990903,2018-02-04T01:00:00+00:00,2018-02-04,17/18,2017,MEX1,5,0,4941,Club León FC,2407,CF Monterrey,away,1,5,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+3133873,2018-02-07T03:00:00+00:00,2018-02-07,17/18,2017,MXCC,4,0,4941,Club León FC,18662,Venados FC Yucatán,away,2,2,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+3007800,2018-02-11T00:06:00+00:00,2018-02-11,17/18,2017,MEX1,6,0,4941,Club León FC,5662,Puebla FC,home,2,1,regularly_terminated,90,22496,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+3007823,2018-02-15T00:00:00+00:00,2018-02-15,17/18,2017,MEX1,7,0,4941,Club León FC,1403,Santos Laguna,away,1,5,regularly_terminated,90,22496,in squad,False,,,,,,,,,,,,,0
+3007848,2018-02-18T00:06:00+00:00,2018-02-18,17/18,2017,MEX1,8,0,4941,Club León FC,4961,Querétaro FC,home,1,1,regularly_terminated,90,22496,in squad,False,,,,,,,,,,,,,0
+3133882,2018-02-21T03:06:00+00:00,2018-02-21,17/18,2017,MXCC,5,0,4941,Club León FC,49298,Cafetaleros de Chiapas (- 2024),home,4,1,regularly_terminated,90,22496,played,False,31,0,,0,,0,0,0,0,0,2,1,1
+3007867,2018-02-25T01:05:00+00:00,2018-02-25,17/18,2017,MEX1,9,0,4941,Club León FC,4035,CF Pachuca,away,1,2,regularly_terminated,90,22496,played,False,9,0,,0,,0,0,0,0,0,0,1,1
+3012295,2018-03-04T01:05:00+00:00,2018-03-04,17/18,2017,MEX1,10,0,4941,Club León FC,7633,UNAM Pumas,home,3,0,regularly_terminated,90,22496,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+3139867,2018-03-08T03:05:00+00:00,2018-03-08,17/18,2017,MXCC,7,0,4941,Club León FC,33203,Celaya FC,home,4,1,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+3013430,2018-03-11T03:00:00+00:00,2018-03-11,17/18,2017,MEX1,11,0,4941,Club León FC,3631,CF América,away,0,2,regularly_terminated,90,22496,played,False,14,0,,0,,0,0,0,0,0,0,0,1
+3140170,2018-03-14T01:06:00+00:00,2018-03-14,17/18,2017,MXCC,8,0,4941,Club León FC,9980,Zacatepec FC,away,7,8,penalty_shootout,90,22496,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+3016575,2018-03-18T01:06:00+00:00,2018-03-18,17/18,2017,MEX1,12,0,4941,Club León FC,13357,Lobos BUAP (- 2019),home,2,2,regularly_terminated,90,22496,in squad,False,,,,,,,,,,,,,0
+3023873,2018-04-01T01:00:00+00:00,2018-04-01,17/18,2017,MEX1,13,0,4941,Club León FC,7055,Tigres UANL,away,1,4,regularly_terminated,90,22496,played,True,61,0,,0,,0,0,0,0,0,0,4,1
+3028008,2018-04-08T00:06:00+00:00,2018-04-08,17/18,2017,MEX1,14,0,4941,Club León FC,5623,Club Atlético Morelia,home,2,3,regularly_terminated,90,22496,in squad,False,,,,,,,,,,,,,0
+3028030,2018-04-15T23:00:00+00:00,2018-04-15,17/18,2017,MEX1,15,0,4941,Club León FC,5138,Tiburones Rojos de Veracruz,away,2,1,regularly_terminated,90,22496,not in squad,False,,,,,,,,,,,,,0
+3075908,2018-04-22T00:06:00+00:00,2018-04-22,17/18,2017,MEX1,16,0,4941,Club León FC,13353,Club Tijuana,home,1,1,regularly_terminated,90,22496,in squad,False,,,,,,,,,,,,,0
+3075927,2018-04-29T02:06:00+00:00,2018-04-29,17/18,2017,MEX1,17,0,4941,Club León FC,6711,Deportivo Guadalajara,away,2,0,regularly_terminated,90,22496,played,False,15,0,,0,,0,0,0,0,1,0,0,1

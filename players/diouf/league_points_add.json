@@ -1,0 +1,219 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: append_tables는 기존 시즌에 표를 덧붙임(목록 끝), map은 기존 시즌에 팀 추가(append_tables를 먼저 넣은 뒤의 [표, 행]). CFA 표 출처 https://www.rsssf.org/tablesf/fran02.html (Groupe A 최종 순위표)",
+ "seasons": {},
+ "append_tables": {
+  "프랑스 4부 2001-02": [
+   {
+    "name": "Groupe A",
+    "rows": [
+     [
+      "Lille OSC (B)",
+      34,
+      19,
+      6,
+      9,
+      54,
+      33
+     ],
+     [
+      "Valenciennes FC",
+      34,
+      16,
+      10,
+      8,
+      51,
+      33
+     ],
+     [
+      "FC Metz (B)",
+      34,
+      15,
+      9,
+      10,
+      47,
+      42
+     ],
+     [
+      "RC Lens (B)",
+      34,
+      16,
+      5,
+      13,
+      53,
+      43
+     ],
+     [
+      "ES Viry-Châtillon",
+      34,
+      13,
+      14,
+      7,
+      36,
+      31
+     ],
+     [
+      "AS Red Star 93 (St-Ouen)",
+      34,
+      12,
+      15,
+      7,
+      44,
+      36
+     ],
+     [
+      "CS Avion Football",
+      34,
+      13,
+      9,
+      12,
+      50,
+      48
+     ],
+     [
+      "FC Les Lilas",
+      34,
+      10,
+      17,
+      7,
+      32,
+      28
+     ],
+     [
+      "FC Mulhouse 2000",
+      34,
+      11,
+      14,
+      9,
+      46,
+      33
+     ],
+     [
+      "RC Strasbourg (B)",
+      34,
+      12,
+      10,
+      12,
+      46,
+      45
+     ],
+     [
+      "USFC Vesoul",
+      34,
+      9,
+      17,
+      8,
+      50,
+      48
+     ],
+     [
+      "US Raon-lEtape",
+      34,
+      11,
+      10,
+      13,
+      40,
+      38
+     ],
+     [
+      "AS Nancy-Lorraine (B)",
+      34,
+      11,
+      9,
+      14,
+      29,
+      38
+     ],
+     [
+      "ES Troyes AC (B)",
+      34,
+      10,
+      11,
+      13,
+      37,
+      44
+     ],
+     [
+      "RSC La Chapelle-Saint-Luc",
+      34,
+      10,
+      9,
+      15,
+      36,
+      47
+     ],
+     [
+      "SC Abbeville Football",
+      34,
+      9,
+      11,
+      14,
+      38,
+      45
+     ],
+     [
+      "USL Dunkerque",
+      34,
+      8,
+      11,
+      15,
+      35,
+      47
+     ],
+     [
+      "SS LHôpital",
+      34,
+      2,
+      11,
+      21,
+      16,
+      61
+     ]
+    ]
+   }
+  ]
+ },
+ "map": {
+  "오스트리아 분데스리가 1999-00": {
+   "SC Austria Lustenau": [
+    0,
+    9
+   ]
+  },
+  "프랑스 4부 2001-02": {
+   "Valenciennes FC": [
+    1,
+    1
+   ]
+  },
+  "챔피언십 2002-03": {
+   "Ipswich Town": [
+    0,
+    6
+   ]
+  },
+  "챔피언십 2008-09": {
+   "Nottingham Forest": [
+    0,
+    18
+   ]
+  },
+  "스코틀랜드 1부 2010-11": {
+   "Dundee United FC": [
+    0,
+    3
+   ]
+  },
+  "잉글랜드 4부 2012-13": {
+   "Oxford United": [
+    0,
+    8
+   ]
+  },
+  "챔피언십 2012-13": {
+   "Ipswich Town": [
+    0,
+    13
+   ]
+  }
+ }
+}

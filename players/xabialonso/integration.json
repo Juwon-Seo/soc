@@ -1,0 +1,36 @@
+{
+ "preset": "xabialonso",
+ "name": "사비 알론소",
+ "prefix": "XAL",
+ "clubs": [
+  {"key": "rsoxal", "name": "레알 소시에다드", "short": "소시에다드", "years": "1999~2004", "until": "2000-09-01"},
+  {"key": "eibxal", "name": "에이바르", "short": "에이바르", "years": "2000", "until": "2001-01-01"},
+  {"key": "rsoxal", "name": "레알 소시에다드", "short": "소시에다드", "years": "1999~2004", "until": "2004-08-20"},
+  {"key": "livxal", "name": "리버풀", "short": "리버풀", "years": "2004~2009", "until": "2009-08-05"},
+  {"key": "rmaxal", "name": "레알 마드리드", "short": "레알 마드리드", "years": "2009~2014", "until": "2014-08-29"},
+  {"key": "bayxal", "name": "바이에른 뮌헨", "short": "바이에른", "years": "2014~2017", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["livxal"], "jul1": []},
+ "pos": "DM",
+ "pos_sub": ["CM"],
+ "flag": "ES",
+ "retired": true,
+ "colors": {
+  "rsoxal": ["#0067B1", "#FFFFFF"],
+  "eibxal": ["#A50034", "#003DA5"],
+  "livxal": ["#C8102E", "#FFFFFF"],
+  "rmaxal": ["#FFFFFF", "#FEBE10", "#00529F"],
+  "bayxal": ["#DC052D", "#FFFFFF", "#0066B2"]
+ },
+ "hon": {
+  "t": {
+   "UCL": ["13/14 레알 마드리드", "04/05 리버풀"],
+   "USC": ["14/15 레알 마드리드", "05/06 리버풀"],
+   "LG": ["16/17 바이에른", "15/16 바이에른", "14/15 바이에른", "11/12 레알 마드리드"],
+   "DC": ["15/16 바이에른", "13/14 레알 마드리드", "10/11 레알 마드리드", "2006 리버풀"],
+   "SC": ["16/17 바이에른", "12/13 레알 마드리드", "06/07 리버풀"]
+  },
+  "o": [],
+  "a": {}
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "preset": "theohernandez",
+ "name": "테오 에르난데스",
+ "prefix": "THH",
+ "clubs": [
+  {"key": "alathh", "name": "데포르티보 알라베스 (임대)", "short": "알라베스", "years": "2016~2017", "until": "2017-07-05"},
+  {"key": "rmathh", "name": "레알 마드리드", "short": "레알", "years": "2017~2018", "until": "2018-08-10"},
+  {"key": "rsothh", "name": "레알 소시에다드 (임대)", "short": "소시에다드", "years": "2018~2019", "until": "2019-07-06"},
+  {"key": "milthh", "name": "AC 밀란", "short": "밀란", "years": "2019~2025", "until": "2025-07-10"},
+  {"key": "hilthh", "name": "알힐랄", "short": "알힐랄", "years": "2025~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["hilthh"], "jul1": []},
+ "pos": "LB",
+ "flag": "FR",
+ "retired": false,
+ "colors": {
+  "alathh": ["#0050A0", "#FFFFFF"],
+  "rmathh": ["#FFFFFF", "#FEBE10", "#00529F"],
+  "rsothh": ["#0067B1", "#FFFFFF"],
+  "milthh": ["#C90C0F", "#000000"],
+  "hilthh": ["#0000DF", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "UCL": ["17/18 레알"],
+   "LG": ["21/22 AC 밀란"],
+   "USC": ["17/18 레알"],
+   "CWC": ["17/18 레알"],
+   "DC": ["25/26 알힐랄(킹스컵)"],
+   "SC": ["24/25 AC 밀란", "17/18 레알"]
+  },
+  "o": [],
+  "a": {
+   "XI": ["22/23 세리에A · AIC(선수협회)", "21/22 세리에A · AIC(선수협회)", "20/21 세리에A · AIC(선수협회)", "19/20 세리에A · AIC(선수협회)"]
+  }
+ }
+}

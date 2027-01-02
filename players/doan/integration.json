@@ -1,0 +1,16 @@
+{
+ "preset": "doan", "name": "도안 리쓰", "prefix": "DOA",
+ "clubs": [
+  {"key": "gamdoa", "name": "감바 오사카", "short": "감바", "years": "2015~2017", "until": "2017-07-01"},
+  {"key": "grodoa", "name": "흐로닝언", "short": "흐로닝언", "years": "2017~2019", "until": "2019-08-27"},
+  {"key": "psvdoa", "name": "PSV 에인트호번", "short": "PSV", "years": "2019~2020, 2021~2022", "until": "2020-09-05"},
+  {"key": "dscdoa", "name": "아르미니아 빌레펠트 (임대)", "short": "빌레펠트", "years": "2020~2021", "until": "2021-07-01"},
+  {"key": "psvdoa", "name": "PSV 에인트호번", "short": "PSV", "years": "2019~2020, 2021~2022", "until": "2022-07-01"},
+  {"key": "scfdoa", "name": "SC 프라이부르크", "short": "프라이부르크", "years": "2022~2025", "until": "2025-07-01"},
+  {"key": "sgedoa", "name": "아인트라흐트 프랑크푸르트", "short": "프랑크푸르트", "years": "2025~", "until": null}
+ ],
+ "season": {"calendar": ["gamdoa"], "jul10": ["scfdoa"], "jul1": []},
+ "pos": "RW", "pos_sub": ["AM", "RM"], "flag": "JP", "retired": false,
+ "colors": {"gamdoa": ["#003287", "#000000"], "grodoa": ["#009B48", "#FFFFFF"], "psvdoa": ["#ED1C24", "#FFFFFF"], "dscdoa": ["#0030FF", "#000000", "#FFFFFF"], "scfdoa": ["#FE0000", "#FFFFFF"], "sgedoa": ["#000000", "#E1000F", "#FFFFFF"]},
+ "hon": {"t": {"DC": ["21/22 PSV"]}, "o": [], "a": {}}
+}

@@ -1,0 +1,11 @@
+{
+ "preset": "matip", "name": "조엘 마티프", "prefix": "MTP",
+ "clubs": [
+  {"key": "s04mtp", "name": "샬케 04", "short": "샬케", "years": "2009~2016", "until": "2016-07-01"},
+  {"key": "livmtp", "name": "리버풀", "short": "리버풀", "years": "2016~2024", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["s04mtp", "livmtp"], "jul1": []},
+ "pos": "CB", "pos_sub": ["DM"], "flag": "CM", "retired": true,
+ "colors": {"s04mtp": ["#004D9D", "#FFFFFF"], "livmtp": ["#C8102E", "#FFFFFF"]},
+ "hon": {"t": {"UCL": ["18/19 리버풀"], "USC": ["19/20 리버풀"], "LG": ["19/20 리버풀"], "DC": ["2022 리버풀", "10/11 샬케"], "LC": ["2024 리버풀", "2022 리버풀"], "SC": ["22/23 리버풀", "11/12 샬케"]}, "o": [], "a": {}}
+}

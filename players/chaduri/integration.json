@@ -1,0 +1,18 @@
+{
+ "preset": "chaduri", "name": "차두리", "prefix": "CDR",
+ "clubs": [
+  {"key": "dsccdr", "name": "아르미니아 빌레펠트 (임대)", "short": "빌레펠트", "years": "2002~2003", "until": "2003-07-01"},
+  {"key": "sgecdr", "name": "아인트라흐트 프랑크푸르트", "short": "프랑크푸르트", "years": "2003~2006", "until": "2006-07-01"},
+  {"key": "m05cdr", "name": "마인츠 05", "short": "마인츠", "years": "2006~2007", "until": "2007-07-01"},
+  {"key": "kobcdr", "name": "TuS 코블렌츠", "short": "코블렌츠", "years": "2007~2009", "until": "2009-07-01"},
+  {"key": "scfcdr", "name": "SC 프라이부르크", "short": "프라이부르크", "years": "2009~2010", "until": "2010-07-01"},
+  {"key": "celcdr", "name": "셀틱", "short": "셀틱", "years": "2010~2012", "until": "2012-07-01"},
+  {"key": "f95cdr", "name": "포르투나 뒤셀도르프", "short": "뒤셀도르프", "years": "2012~2013", "until": "2013-02-01"},
+  {"key": "seocdr", "name": "FC 서울", "short": "서울", "years": "2013~2015", "until": null}],
+ "season": {"calendar": ["seocdr"], "jul10": ["celcdr"], "jul1": []},
+ "pos": "RB", "pos_sub": ["RW", "CF"], "flag": "KR", "retired": true,
+ "colors": {
+  "dsccdr": ["#0030FF", "#000000", "#FFFFFF"], "sgecdr": ["#000000", "#E1000F", "#FFFFFF"], "m05cdr": ["#FF0000", "#FFFFFF"], "kobcdr": ["#0000FF", "#000000"],
+  "scfcdr": ["#FE0000", "#FFFFFF"], "celcdr": ["#018749", "#FFFFFF"], "f95cdr": ["#FF0000", "#FFFFFF"], "seocdr": ["#C70A1C", "#1B1212"]},
+ "hon": {"t": {"LG": ["11/12 셀틱"], "DC": ["2015 서울"]}, "o": [], "a": {"XI": ["2015 K리그1 · 사무국", "2014 K리그1 · 사무국"]}}
+}

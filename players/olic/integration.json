@@ -1,0 +1,31 @@
+{
+ "preset": "olic", "name": "이비차 올리치", "prefix": "IVO",
+ "clubs": [
+  {"key": "herivo", "name": "헤르타 BSC", "short": "헤르타", "years": "1998~1999", "until": "1999-07-01"},
+  {"key": "zagivo", "name": "NK 자그레브", "short": "NK 자그레브", "years": "2001~2002", "until": "2002-07-01"},
+  {"key": "dinivo", "name": "디나모 자그레브", "short": "디나모 자그레브", "years": "2002~2003", "until": "2003-07-01"},
+  {"key": "cskivo", "name": "CSKA 모스크바", "short": "CSKA 모스크바", "years": "2003~2006", "until": "2007-01-15"},
+  {"key": "hsvivo", "name": "함부르크 SV", "short": "함부르크", "years": "2007~2009, 2015~2016", "until": "2009-07-01"},
+  {"key": "bayivo", "name": "바이에른 뮌헨", "short": "바이에른", "years": "2009~2012", "until": "2012-07-01"},
+  {"key": "wobivo", "name": "VfL 볼프스부르크", "short": "볼프스부르크", "years": "2012~2015", "until": "2015-01-30"},
+  {"key": "hsvivo", "name": "함부르크 SV", "short": "함부르크", "years": "2007~2009, 2015~2016", "until": "2016-07-01"},
+  {"key": "munivo", "name": "1860 뮌헨", "short": "1860 뮌헨", "years": "2016~2017", "until": null}
+ ],
+ "season": {"calendar": ["cskivo"], "jul10": ["hsvivo"], "jul1": []},
+ "pos": "CF", "pos_sub": ["LW"], "flag": "HR", "retired": true,
+ "colors": {
+  "herivo": ["#005CA9", "#FFFFFF"], "zagivo": ["#FFFFFF", "#E2001A"], "dinivo": ["#1C388B", "#FFFFFF"], "cskivo": ["#EB2F2D", "#003C8F", "#FFFFFF"],
+  "hsvivo": ["#FFFFFF", "#E2001A", "#0A3F86"], "bayivo": ["#DC052D", "#FFFFFF", "#0066B2"], "wobivo": ["#65B32E", "#FFFFFF"], "munivo": ["#A0C7E5", "#FFFFFF"]
+ },
+ "color_light": "", "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": ["09/10 바이에른", "2006 CSKA", "2005 CSKA", "2003 CSKA", "02/03 디나모 자그레브", "01/02 NK 자그레브"],
+   "DC": ["09/10 바이에른", "05/06 CSKA", "04/05 CSKA"],
+   "UEL": ["04/05 CSKA"],
+   "SC": ["10/11 바이에른", "2006 CSKA", "2004 CSKA"]
+  },
+  "o": [["UEFA 인터토토컵", "07/08 함부르크"]],
+  "a": {"TOP": ["02/03 크로아티아 1부 16골"]}
+ }
+}

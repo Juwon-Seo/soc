@@ -1,0 +1,12 @@
+date,comp,opp,score,espn_status,espn_periods,sub_in,sub_out,min,note
+2012-08-11,CGB,Rochdale AFC,4-3,FT,1/2/3/4,,85,85,연장 경기. 85분 교체 아웃
+2013-08-28,CGB,Stevenage FC,2-1,FT,1/2/3/4,,,120,연장 120분
+2015-01-13,FAC,West Ham United,2-2,FT-Pens,1/2/3/4/5,,,120,"연장 120분 뒤 승부차기(BBC ""finished 2-2 at the end of extra time""). 데이터셋 스코어 10-11은 승부차기 합산"
+2015-08-26,CGB,Barnsley FC,5-3,FT,1/2/3/4,,,120,연장 120분
+2015-10-27,CGB,Norwich City,1-1,SO,1/2/3,,,120,"연장 0-0 뒤 승부차기로 에버턴 진출(ESPN 전·후반+연장, en.wiki aet=yes)"
+2017-10-24,CGB,Wolverhampton Wanderers,0-0,FT-Pens,1/2/3/4/5,90,,30,"연장 뒤 승부차기로 맨시티 진출. 90분(연장 시작 때) 투입(ESPN 90', soccerbase 90) → 연장 30분"
+2018-12-18,CGB,Leicester City,1-1,FT-Pens,1/2,,,90,"연장 없이 바로 승부차기(BBC ""With no extra-time in the competition the tie went straight to penalties"") → 90분"
+2019-08-04,GBCS,Liverpool FC,1-1,FT-Pens,1/2/5,,,90,"커뮤니티 실드, 연장 없이 승부차기(ESPN 기간 1·2·5) → 90분. 데이터셋 6-5는 승부차기 합산"
+2021-10-27,CGB,West Ham United,0-0,FT-Pens,1/2/5,,,90,"연장 없이 바로 승부차기(ESPN 기간 1·2·5) → 90분, 웨스트햄 진출"
+2023-08-06,GBCS,Arsenal FC,1-1,FT-Pens,1/2/5,,,90,"커뮤니티 실드, 연장 없이 승부차기(ESPN 기간 1·2·5) → 90분. 데이터셋 2-5는 승부차기 합산"
+2024-04-17,CL,Real Madrid,1-1,FT-Pens,1/2/3/4/5,112,,8,"연장 120분 뒤 승부차기, 112분 투입 → 8분. 데이터셋 4-5는 승부차기 합산"

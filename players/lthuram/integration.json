@@ -1,0 +1,32 @@
+{
+ "preset": "lthuram",
+ "name": "릴리앙 튀랑",
+ "prefix": "LTH",
+ "clubs": [
+  {"key": "monlth", "name": "AS 모나코", "short": "모나코", "years": "1991~1996", "until": "1996-07-01"},
+  {"key": "parlth", "name": "파르마", "short": "파르마", "years": "1996~2001", "until": "2001-07-01"},
+  {"key": "juvlth", "name": "유벤투스", "short": "유벤투스", "years": "2001~2006", "until": "2006-07-01"},
+  {"key": "fcblth", "name": "바르셀로나", "short": "바르셀로나", "years": "2006~2008", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["monlth"], "jul1": []},
+ "pos": "CB",
+ "pos_sub": ["RB"],
+ "flag": "FR",
+ "retired": true,
+ "colors": {
+  "monlth": ["#E11A22", "#FFFFFF"],
+  "parlth": ["#FFFFFF", "#000000", "#FFD200"],
+  "juvlth": ["#000000", "#FFFFFF"],
+  "fcblth": ["#A50044", "#004D98", "#EDBB00"]
+ },
+ "hon": {
+  "t": {
+   "UEL": ["98/99 파르마"],
+   "LG": ["02/03 유벤투스", "01/02 유벤투스"],
+   "DC": ["98/99 파르마", "90/91 모나코"],
+   "SC": ["06/07 바르셀로나", "03/04 유벤투스", "02/03 유벤투스", "99/00 파르마"]
+  },
+  "o": [],
+  "a": {"FOY": ["1997 파르마"]}
+ }
+}

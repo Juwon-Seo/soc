@@ -1,0 +1,17 @@
+# 직접 라벨(같은 경기·같은 팀×시즌 다른 선수 자료가 없는 상대): man(TM 상대 이름, 시즌(이 선수 시즌 구분), 라벨[, 손 값]). 출처는 judgments.md.
+# 리그2 2013-14 최종 순위(en.wiki 2013–14 Ligue 2 = elo/league_points_other 표)
+man("Nîmes Olympique", "2013-14", "리그2 2013-14 15위/20팀")
+man("Tours FC", "2013-14", "리그2 2013-14 8위/20팀")
+man("AC Arles-Avignon", "2013-14", "리그2 2013-14 13위/20팀")
+# 오스트리아 분데스리가 최종 순위(en.wiki 시즌 문서 = league_points_other 표)
+man("SV Ried", "2014-15", "오스트리아 분데스리가 2014-15 6위/10팀")
+man("SK Sturm Graz", "2014-15", "오스트리아 분데스리가 2014-15 4위/10팀")
+man("Austria Vienna", "2014-15", "오스트리아 분데스리가 2014-15 7위/10팀")
+man("Wiener Neustadt", "2014-15", "오스트리아 분데스리가 2014-15 10위/10팀")
+man("SV Mattersburg", "2015-16", "오스트리아 분데스리가 2015-16 9위/10팀")
+man("SCR Altach", "2015-16", "오스트리아 분데스리가 2015-16 8위/10팀")
+# 헝가리 1부 2025-26 최종 순위(en.wiki 2025–26 Nemzeti Bajnokság I, 시즌 끝): 니레지하저 9위(승점 40, 7~9위 동률 득실차), 커진츠바르치커 12위
+man("Nyíregyháza Spartacus", "2025-26", "헝가리 1부 2025-26 9위/12팀 (Nemzeti Bajnokság I)")
+man("Kazincbarcikai SC", "2025-26", "헝가리 1부 2025-26 12위/12팀 (Nemzeti Bajnokság I)")
+# 진행 중 시즌: 세르비아 1부 2026-27(14팀) en.wiki 순위표 2026-12-10 경기까지 2위(18경기 승점 38, 3위 젤레즈니차르와 동률)
+man("FK Vojvodina Novi Sad", "2026-27", "세르비아 1부 2026-27 2위/14팀 (Serbian SuperLiga, 2026년 12월 10일 현재 순위)")

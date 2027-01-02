@@ -1,0 +1,19 @@
+date,team,comp,opp,minute,score_before_club_opp,scorer,ds_type,n_confirming_sources,source1,confirming,urls,contrary_or_missing,flags
+2010-10-30,VVV-Venlo,NL1,FC Groningen,86,2-5,Michael Uchebo,,2,Sporting Life 문자중계(Opta),"기존 선수 폴더에 저장된 사건 사본(도움 요시다, 헤더)",https://www.sportinglife.com/football/live/72797,구단 사이트·voetbalkrant는 도움 칸 없음/자료 없음,헤더 패스
+2012-08-25,VVV-Venlo,NL1,ADO Den Haag,9,0-0,Marcel Seip,Header,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/18277,,헤더 패스
+2015-02-07,Southampton FC,GB1,Queens Park Rangers,90+3,0-0,Sadio Mané,Pass,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/90582,,
+2016-11-06,Southampton FC,GB1,Hull City,6,0-0,Charlie Austin,(경기표만 1),0,데이터셋 경기표,,https://www.sportinglife.com/football/live/158,"데이터셋 사건표 도움 칸 비어 있음, Sporting Life: 5분 ""Maya Yoshida draws a foul in the penalty area""",넣지 않은 후보: PK 유도
+2017-08-19,Southampton FC,GB1,West Ham United,90+3,2-2,Charlie Austin,Penalty: Fouled player,0,데이터셋 사건표,,https://www.sportinglife.com/football/live/33494,Sporting Life: 90+1 요시다 PK 얻음,넣지 않은 후보: PK 유도
+2019-04-13,Southampton FC,GB1,Wolverhampton Wanderers,71,2-1,Shane Long,,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/57494,,
+2020-07-12,UC Sampdoria,IT1,Udinese Calcio,90+3,2-1,Manolo Gabbiadini,Free kick,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/88981,,
+2020-12-23,UC Sampdoria,IT1,US Sassuolo,55,0-1,Fabio Quagliarella,Pass,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/109880,,
+2021-05-12,UC Sampdoria,IT1,Spezia Calcio,80,1-2,Keita Baldé,Pass,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/109791,,
+2021-11-07,UC Sampdoria,IT1,Bologna Football Club 1909,77,0-1,Morten Thorsby,Pass,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/133096,,헤더 패스
+2022-01-06,UC Sampdoria,IT1,Cagliari Calcio,18,0-0,Manolo Gabbiadini,Pass,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/132856,,
+2022-03-05,UC Sampdoria,IT1,Udinese Calcio,13,0-2,Francesco Caputo,Pass,2,데이터셋 transfermarkt-datasets,Sporting Life 문자중계(Opta),https://www.sportinglife.com/football/live/132835,,
+2023-08-26,LA Galaxy,MLS1,Chicago Fire FC,29,0-0,Tyler Boyd,,1,LA 갤럭시 공식 보고(요시다가 FK를 머리로 떨궈 보이드 하프발리),"voetbalkrant 도움 표시, Fox·AP/CBS 표기(검색 요약만)",https://www.lagalaxy.com/news/match-report-la-galaxy-earn-3-0-shutout-win-over-chicago-fire-fc-at-dignity-heal,"MLS 공식 기록·구단 득점표(""Boyd, 29"")·Sporting Life(Opta) 도움 없음",판정 필요: 마지막 패스로 보이나 공식 도움 없음. all_events·all_games 도움에는 넣지 않음
+2023-09-20,LA Galaxy,MLS1,Minnesota United FC,63,1-3,Billy Sharp,,1,MLS 공식(indirect),Fox·CBS 표기(검색 요약만),https://stats-api.mlssoccer.com/matches/MLS-MAT-0000OU https://www.mnufc.com/news/mnufc-fall-to-resurgent-galaxy-side-in-la,"Sporting Life(Opta)·LA 갤럭시 득점표 도움 없음, mnufc.com ""요시다의 슛을 방향 바꿈""",수비수 맞고 흐른 헤더. 판정 필요
+2023-10-07,LA Galaxy,MLS1,Minnesota United FC,41,0-1,Tyler Boyd,,2,MLS 공식 경기 자료,Sporting Life 문자중계(Opta),https://stats-api.mlssoccer.com/matches/MLS-MAT-0000QD https://www.sportinglife.com/football/live/159660,,
+2024-10-02,LA Galaxy,MLS1,Colorado Rapids,50,0-1,Gabriel Pec,,0,MLS 공식 second_assist,,https://stats-api.mlssoccer.com/matches/MLS-MAT-000523,Sporting Life 도움 델가도,이차 도움
+2024-11-01,LA Galaxy,MLSPO,Colorado Rapids,45+3,1-1,Joseph Paintsil,,2,MLS 공식 경기 자료,Sporting Life 문자중계(Opta),https://stats-api.mlssoccer.com/matches/MLS-MAT-0005RA https://www.sportinglife.com/football/live/200714,,
+2025-07-04,LA Galaxy,MLS1,Vancouver Whitecaps FC,77,2-0,Joseph Paintsil,Penalty: Fouled player,0,데이터셋 사건표(MLS),,,MLS 공식 도움 없음,넣지 않은 후보: PK 유도(밴쿠버전)

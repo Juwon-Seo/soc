@@ -1,0 +1,12 @@
+{
+ "preset": "jmgimenez", "name": "호세 히메네스", "prefix": "JMG",
+ "clubs": [
+  {"key": "danjmg", "name": "다누비오", "short": "다누비오", "years": "2012~2013", "until": "2013-07-01"},
+  {"key": "atmjmg", "name": "아틀레티코 마드리드", "short": "아틀레티코", "years": "2013~2026", "until": "2026-09-01"},
+  {"key": "depjmg", "name": "데포르티보 라코루냐 (임대)", "short": "데포르티보", "years": "2026~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CB", "pos_sub": ["RB", "DM"], "flag": "UY", "retired": false,
+ "colors": {"danjmg": ["#FFFFFF", "#000000"], "atmjmg": ["#CB3524", "#FFFFFF", "#272E61"], "depjmg": ["#094CA1", "#FFFFFF"]},
+ "hon": {"t": {"UEL": ["17/18 아틀레티코"], "USC": ["18/19 아틀레티코"], "LG": ["20/21 아틀레티코", "13/14 아틀레티코"]}, "o": [], "a": {}}
+}

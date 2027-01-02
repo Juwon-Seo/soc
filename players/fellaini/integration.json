@@ -1,0 +1,27 @@
+{
+ "preset": "fellaini",
+ "name": "마루앙 펠라이니",
+ "prefix": "FEL",
+ "clubs": [
+  {"key": "stdfel", "name": "스탕다르 리에주", "short": "스탕다르", "years": "2006~2008", "until": "2008-09-01"},
+  {"key": "evefel", "name": "에버턴", "short": "에버턴", "years": "2008~2013", "until": "2013-09-02"},
+  {"key": "munfel", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2013~2019", "until": "2019-02-01"},
+  {"key": "sdtfel", "name": "산둥 타이산", "short": "산둥", "years": "2019~2023", "until": null}
+ ],
+ "season": {"calendar": ["sdtfel"], "jul10": [], "jul1": []},
+ "pos": "CM",
+ "pos_sub": ["DM", "AM"],
+ "flag": "BE",
+ "retired": true,
+ "colors": {
+  "stdfel": ["#E2001A", "#FFFFFF"],
+  "evefel": ["#003399", "#FFFFFF"],
+  "munfel": ["#DA020E", "#FFFFFF", "#000000"],
+  "sdtfel": ["#F36C21", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {"UEL": ["16/17 맨유"], "LG": ["2021 산둥", "07/08 스탕다르"], "DC": ["2021 산둥", "2020 산둥", "2016 맨유"], "LC": ["2017 맨유"], "SC": ["16/17 맨유"]},
+  "o": [],
+  "a": {"XI": ["2021 중국 슈퍼리그 · 사무국"]}
+ }
+}

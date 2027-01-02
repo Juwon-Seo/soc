@@ -1,0 +1,236 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, map은 기존 시즌에 팀 추가",
+ "seasons": {
+  "스페인 3부 1994-95": {
+   "src": "https://en.wikipedia.org/wiki/1994–95_Segunda_División_B",
+   "tables": [
+    {
+     "name": "Group I",
+     "rows": [
+      [
+       "Racing Ferrol",
+       38,
+       21,
+       12,
+       5,
+       71,
+       27
+      ],
+      [
+       "Mensajero",
+       38,
+       22,
+       8,
+       8,
+       69,
+       42
+      ],
+      [
+       "Las Palmas",
+       38,
+       23,
+       5,
+       10,
+       81,
+       38
+      ],
+      [
+       "Pontevedra",
+       38,
+       20,
+       8,
+       10,
+       51,
+       30
+      ],
+      [
+       "Sporting Gijón B",
+       38,
+       20,
+       5,
+       13,
+       50,
+       43
+      ],
+      [
+       "SS Reyes",
+       38,
+       16,
+       11,
+       11,
+       45,
+       39
+      ],
+      [
+       "Moscardó",
+       38,
+       15,
+       11,
+       12,
+       40,
+       35
+      ],
+      [
+       "Langreo",
+       38,
+       16,
+       8,
+       14,
+       40,
+       43
+      ],
+      [
+       "Atlético Madrid B",
+       38,
+       17,
+       6,
+       15,
+       50,
+       45
+      ],
+      [
+       "Real Avilés",
+       38,
+       14,
+       11,
+       13,
+       54,
+       42
+      ],
+      [
+       "Lugo",
+       38,
+       14,
+       8,
+       16,
+       49,
+       57
+      ],
+      [
+       "Móstoles",
+       38,
+       13,
+       9,
+       16,
+       33,
+       51
+      ],
+      [
+       "Real Madrid C",
+       38,
+       12,
+       10,
+       16,
+       60,
+       57
+      ],
+      [
+       "Aranjuez",
+       38,
+       10,
+       13,
+       15,
+       42,
+       52
+      ],
+      [
+       "Valladolid B",
+       38,
+       10,
+       11,
+       17,
+       54,
+       57
+      ],
+      [
+       "Fuenlabrada",
+       38,
+       14,
+       3,
+       21,
+       52,
+       64
+      ],
+      [
+       "Real Oviedo B",
+       38,
+       9,
+       13,
+       16,
+       50,
+       63
+      ],
+      [
+       "Real Ávila",
+       38,
+       12,
+       6,
+       20,
+       39,
+       66
+      ],
+      [
+       "Corralejo",
+       38,
+       9,
+       8,
+       21,
+       28,
+       64
+      ],
+      [
+       "Realejos",
+       38,
+       7,
+       6,
+       25,
+       32,
+       75
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "UD Las Palmas": [
+     0,
+     2
+    ]
+   },
+   "note": "RSSSF span95 승격 플레이오프 명단(Ferrol, Mensajero, Las Palmas, Pontevedra) 순서와 같음",
+   "check": "rsssf_part",
+   "league": "Spain|3"
+  }
+ },
+ "map": {
+  "루마니아 1부 1996-97": {
+   "Steaua Bucharest": [
+    0,
+    0
+   ]
+  },
+  "엑스트라클라사 1996-97": {
+   "Widzew Lodz": [
+    0,
+    0
+   ]
+  },
+  "세르비아·몬테네그로 2004-05": {
+   "OFK Beograd": [
+    0,
+    3
+   ]
+  },
+  "세리에B 1991-92": {
+   "US Palermo": [
+    0,
+    17
+   ]
+  },
+  "아르헨티나 1부 아페르투라 2005": {
+   "Arsenal de Sarandí": [
+    0,
+    13
+   ]
+  }
+ }
+}

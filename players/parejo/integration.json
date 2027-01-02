@@ -1,0 +1,94 @@
+{
+ "preset": "parejo",
+ "name": "다니 파레호",
+ "prefix": "PRJ",
+ "clubs": [
+  {
+   "key": "qprprj",
+   "name": "퀸스 파크 레인저스",
+   "short": "QPR",
+   "years": "2008",
+   "until": "2009-01-01"
+  },
+  {
+   "key": "rmaprj",
+   "name": "레알 마드리드",
+   "short": "레알 마드리드",
+   "years": "2009",
+   "until": "2009-07-01"
+  },
+  {
+   "key": "getprj",
+   "name": "헤타페",
+   "short": "헤타페",
+   "years": "2009~2011",
+   "until": "2011-07-01"
+  },
+  {
+   "key": "valprj",
+   "name": "발렌시아",
+   "short": "발렌시아",
+   "years": "2011~2020",
+   "until": "2020-08-12"
+  },
+  {
+   "key": "vilprj",
+   "name": "비야레알",
+   "short": "비야레알",
+   "years": "2020~2026",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CM",
+ "pos_sub": [
+  "DM",
+  "AM"
+ ],
+ "flag": "ES",
+ "retired": false,
+ "colors": {
+  "qprprj": [
+   "#0055A5",
+   "#FFFFFF"
+  ],
+  "rmaprj": [
+   "#FFFFFF",
+   "#FEBE10",
+   "#00529F"
+  ],
+  "getprj": [
+   "#005999",
+   "#FFFFFF"
+  ],
+  "valprj": [
+   "#FFFFFF",
+   "#000000",
+   "#EE3524"
+  ],
+  "vilprj": [
+   "#FFE114",
+   "#005187"
+  ]
+ },
+ "hon": {
+  "t": {
+   "UEL": [
+    "20/21 비야레알"
+   ],
+   "DC": [
+    "18/19 발렌시아"
+   ]
+  },
+  "o": [],
+  "a": {
+   "XI": [
+    "20/21 유로파리그 · 사무국"
+   ]
+  }
+ }
+}

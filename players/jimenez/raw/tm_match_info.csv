@@ -1,0 +1,601 @@
+gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,other_leg,other_leg_id,other_leg_score,isGameReport,lineup_jimenez
+4033278,2010-09-26T19:00:00+00:00,True,M20A,,9,CF América U19,25014,Santos Laguna U19,25930,2-2,none,none,RegularlyTerminated,,,,True,1
+4033281,2010-10-02T18:30:00+00:00,True,M20A,,10,CD Cruz Azul U19,25928,CF América U19,25014,2-2,none,none,RegularlyTerminated,,,,True,1
+4033296,2010-10-10T18:30:00+00:00,True,M20A,,11,CF América U19,25014,CF Monterrey U19,18498,6-2,none,none,RegularlyTerminated,,,,True,1
+4033304,2010-10-17T14:00:00+00:00,True,M20A,,12,Puebla FC U19,25129,CF América U19,25014,1-1,none,none,RegularlyTerminated,,,,True,1
+4033314,2010-10-24T17:45:00+00:00,True,M20A,,13,CF América U19,25014,Deportivo Guadalajara U19,14700,2-1,none,none,RegularlyTerminated,,,,True,1
+4033323,2010-10-28T17:30:00+00:00,True,M20A,,14,San Luis FC U20 (- 2013),25052,CF América U19,25014,0-0,none,none,RegularlyTerminated,,,,True,1
+4033332,2010-10-31T18:45:00+00:00,True,M20A,,15,CF América U19,25014,Tecos FC U20,25494,2-1,none,none,RegularlyTerminated,,,,True,1
+4033339,2010-11-06T23:01:00+00:00,True,M20A,,16,CF Atlante U19,23007,CF América U19,25014,0-2,none,none,RegularlyTerminated,,,,True,1
+4033350,2010-11-14T18:45:00+00:00,True,M20A,,17,CF América U19,25014,UNAM Pumas U19,23169,1-0,none,none,RegularlyTerminated,,,,True,1
+4017756,2010-11-17T23:01:00+00:00,True,M2L1,Quarter-Finals 1st Leg,1,Jaguares de Chiapas U20,26079,CF América U19,25014,0-2,none,none,RegularlyTerminated,2nd,4017761,1-1,True,1
+4017761,2010-11-20T18:00:00+00:00,True,M2L1,Quarter-Finals 2nd Leg,2,CF América U19,25014,Jaguares de Chiapas U20,26079,1-1,none,none,RegularlyTerminated,1st,4017756,0-2,True,1
+4017765,2010-11-25T01:00:00+00:00,True,M2L1,Semi-Finals 1st Leg,3,Deportivo Toluca U19,25781,CF América U19,25014,0-1,none,none,RegularlyTerminated,2nd,4017766,1-2,True,1
+4017766,2010-11-27T17:00:00+00:00,True,M2L1,Semi-Finals 2nd Leg,4,CF América U19,25014,Deportivo Toluca U19,25781,1-2,none,none,RegularlyTerminated,1st,4017765,0-1,True,1
+4017768,2010-12-02T17:00:00+00:00,True,M2L1,Final 1st Leg,5,Tigres UANL U19,23019,CF América U19,25014,0-1,none,none,RegularlyTerminated,2nd,4017769,2-1,True,1
+4017769,2010-12-05T22:00:00+00:00,True,M2L1,Final 2nd Leg,6,CF América U19,25014,Tigres UANL U19,23019,2-1,none,none,RegularlyTerminated,1st,4017768,0-1,True,1
+4031729,2011-01-09T18:45:00+00:00,True,M20C,,1,CF América U19,25014,CF Pachuca U19,25929,2-1,none,none,RegularlyTerminated,,,,True,1
+4031731,2011-01-15T16:30:00+00:00,True,M20C,,2,Jaguares de Chiapas U20,26079,CF América U19,25014,2-3,none,none,RegularlyTerminated,,,,True,1
+4031747,2011-01-23T18:45:00+00:00,True,M20C,,3,CF América U19,25014,Tigres UANL U19,23019,0-0,none,none,RegularlyTerminated,,,,True,1
+4031760,2011-01-29T23:01:00+00:00,True,M20C,,4,Atlas Guadalajara U19,23166,CF América U19,25014,2-0,none,none,RegularlyTerminated,,,,True,1
+4031845,2011-02-02T23:30:00+00:00,True,M20C,,14,CF América U19,25014,San Luis FC U20 (- 2013),25052,3-0,none,none,RegularlyTerminated,,,,True,1
+4031772,2011-02-06T18:45:00+00:00,True,M20C,,5,CF América U19,25014,Querétaro FC U19,24999,0-1,none,none,RegularlyTerminated,,,,True,1
+4031773,2011-02-11T22:00:00+00:00,True,M20C,,6,Club Necaxa U19,28850,CF América U19,25014,2-2,none,none,RegularlyTerminated,,,,True,1
+4031790,2011-02-20T18:45:00+00:00,True,M20C,,7,CF América U19,25014,Club Atlético Morelia U20,26080,2-0,none,none,RegularlyTerminated,,,,True,1
+4031799,2011-02-27T18:45:00+00:00,True,M20C,,8,CF América U19,25014,Deportivo Toluca U19,25781,3-2,none,none,RegularlyTerminated,,,,True,1
+4031804,2011-03-05T22:00:00+00:00,True,M20C,,9,Santos Laguna U19,25930,CF América U19,25014,4-2,none,none,RegularlyTerminated,,,,True,1
+4031817,2011-03-13T18:45:00+00:00,True,M20C,,10,CF América U19,25014,CD Cruz Azul U19,25928,2-1,none,none,RegularlyTerminated,,,,True,1
+4031819,2011-03-19T17:00:00+00:00,True,M20C,,11,CF Monterrey U19,18498,CF América U19,25014,0-1,none,none,RegularlyTerminated,,,,True,1
+4031844,2011-04-10T16:30:00+00:00,True,M20C,,13,Deportivo Guadalajara U19,14700,CF América U19,25014,1-1,none,none,RegularlyTerminated,,,,True,1
+4031867,2011-04-17T15:00:00+00:00,True,M20C,,15,Tecos FC U20,25494,CF América U19,25014,2-1,none,none,RegularlyTerminated,,,,True,1
+4031884,2011-05-01T14:00:00+00:00,True,M20C,,17,UNAM Pumas U19,23169,CF América U19,25014,4-0,none,none,RegularlyTerminated,,,,True,1
+4005347,2011-05-05T21:00:00+00:00,True,M2L2,Quarter-Finals 1st Leg,1,CF América U19,25014,Deportivo Guadalajara U19,14700,1-1,none,none,RegularlyTerminated,2nd,4005351,1-2,True,1
+4005351,2011-05-08T23:00:00+00:00,True,M2L2,Quarter-Finals 2nd Leg,2,Deportivo Guadalajara U19,14700,CF América U19,25014,1-2,none,none,RegularlyTerminated,1st,4005347,1-1,True,1
+4005353,2011-05-11T21:00:00+00:00,True,M2L2,Semi-Finals 1st Leg,3,CF América U19,25014,Club Necaxa U19,28850,5-1,none,none,RegularlyTerminated,2nd,4005354,2-0,True,1
+4005354,2011-05-14T15:00:00+00:00,True,M2L2,Semi-Finals 2nd Leg,4,Club Necaxa U19,28850,CF América U19,25014,2-0,none,none,RegularlyTerminated,1st,4005353,5-1,True,1
+4005356,2011-05-18T21:00:00+00:00,True,M2L2,Final 1st Leg,5,CF América U19,25014,Atlas Guadalajara U19,23166,1-1,none,none,RegularlyTerminated,2nd,4005357,2-4,True,1
+4005357,2011-05-22T01:30:00+00:00,True,M2L2,Final 2nd Leg,6,Atlas Guadalajara U19,23166,CF América U19,25014,2-4,n.E.,after_shootout,RegularlyTerminated,1st,4005356,1-1,True,1
+4032933,2011-07-24T17:45:00+00:00,True,M20A,,1,CF América U19,25014,Querétaro FC U19,24999,0-0,none,none,RegularlyTerminated,,,,True,1
+4032940,2011-07-31T14:00:00+00:00,True,M20A,,2,Deportivo Toluca U19,25781,CF América U19,25014,0-1,none,none,RegularlyTerminated,,,,True,1
+4032944,2011-08-03T17:45:00+00:00,True,M20A,,3,CF América U19,25014,Tecos FC U20,25494,0-0,none,none,RegularlyTerminated,,,,True,1
+4033005,2011-08-13T15:00:00+00:00,True,M20A,,5,Tigres UANL U19,23019,CF América U19,25014,0-2,none,none,RegularlyTerminated,,,,True,1
+4033045,2011-08-21T17:45:00+00:00,True,M20A,,6,CF América U19,25014,Atlas Guadalajara U19,23166,0-0,none,none,RegularlyTerminated,,,,True,1
+4033049,2011-08-27T17:45:00+00:00,True,M20A,,7,CF Pachuca U19,25929,CF América U19,25014,2-3,none,none,RegularlyTerminated,,,,True,1
+4033072,2011-09-11T17:45:00+00:00,True,M20A,,8,CF América U19,25014,CF Atlante U19,23007,2-1,none,none,RegularlyTerminated,,,,True,1
+4032968,2011-09-14T17:45:00+00:00,True,M20A,,4,CF América U19,25014,San Luis FC U20 (- 2013),25052,3-1,none,none,RegularlyTerminated,,,,True,1
+1148607,2011-10-09T21:00:00+00:00,True,MEXA,,12,CF América,3631,Club Atlético Morelia,5623,1-1,none,none,RegularlyTerminated,,,,True,1
+1148609,2011-10-15T22:00:00+00:00,True,MEXA,,13,CF Monterrey,2407,CF América,3631,0-3,none,none,RegularlyTerminated,,,,True,1
+1148753,2011-10-23T21:00:00+00:00,True,MEXA,,14,CF América,3631,Deportivo Guadalajara,6711,1-3,none,none,RegularlyTerminated,,,,True,1
+1148758,2011-10-27T02:00:00+00:00,True,MEXA,,15,Santos Laguna,1403,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+1148771,2011-10-30T22:00:00+00:00,True,MEXA,,16,CF América,3631,Puebla FC,5662,2-3,none,none,RegularlyTerminated,,,,True,1
+1148774,2011-11-05T23:00:00+00:00,True,MEXA,,17,CD Cruz Azul,3711,CF América,3631,3-1,none,none,RegularlyTerminated,,,,True,1
+4017744,2011-11-10T18:00:00+00:00,True,M2L1,Quarter-Finals 1st Leg,1,CD Cruz Azul U19,25928,CF América U19,25014,2-3,none,none,RegularlyTerminated,2nd,4017748,0-1,True,1
+4017748,2011-11-13T18:00:00+00:00,True,M2L1,Quarter-Finals 2nd Leg,2,CF América U19,25014,CD Cruz Azul U19,25928,0-1,none,none,RegularlyTerminated,1st,4017744,2-3,True,1
+4017751,2011-11-18T01:00:00+00:00,True,M2L1,Semi-Finals 1st Leg,3,CF Atlante U19,23007,CF América U19,25014,0-1,none,none,RegularlyTerminated,2nd,4017753,1-2,True,1
+4017753,2011-11-20T18:00:00+00:00,True,M2L1,Semi-Finals 2nd Leg,4,CF América U19,25014,CF Atlante U19,23007,1-2,none,none,RegularlyTerminated,1st,4017751,0-1,True,1
+4017754,2011-11-24T22:00:00+00:00,True,M2L1,Final 1st Leg,5,Santos Laguna U19,25930,CF América U19,25014,2-0,none,none,RegularlyTerminated,2nd,4017755,3-0,True,0
+4017755,2011-11-27T18:00:00+00:00,True,M2L1,Final 2nd Leg,6,CF América U19,25014,Santos Laguna U19,25930,3-0,none,none,RegularlyTerminated,1st,4017754,2-0,True,1
+4031558,2012-01-07T18:00:00+00:00,True,M20C,,1,Querétaro FC U19,24999,CF América U19,25014,0-1,none,none,RegularlyTerminated,,,,True,1
+4031577,2012-01-15T18:45:00+00:00,True,M20C,,2,CF América U19,25014,Deportivo Toluca U19,25781,1-1,none,none,RegularlyTerminated,,,,True,1
+4031591,2012-01-28T18:45:00+00:00,True,M20C,,4,San Luis FC U20 (- 2013),25052,CF América U19,25014,1-2,none,none,RegularlyTerminated,,,,True,1
+1173464,2012-02-12T02:45:00+00:00,True,MEX1,,6,Atlas Guadalajara,8590,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+1173476,2012-02-19T22:00:00+00:00,True,MEX1,,7,CF América,3631,CF Pachuca,4035,1-0,none,none,RegularlyTerminated,,,,True,1
+1173494,2012-03-04T22:00:00+00:00,True,MEX1,,9,CF América,3631,Jaguares FC,4774,2-0,none,none,RegularlyTerminated,,,,True,1
+1173503,2012-03-10T02:10:00+00:00,True,MEX1,,10,Club Tijuana,13353,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+1173512,2012-03-18T22:00:00+00:00,True,MEX1,,11,CF América,3631,UNAM Pumas,7633,2-1,none,none,RegularlyTerminated,,,,True,1
+1173513,2012-03-24T01:10:00+00:00,True,MEX1,,12,Club Atlético Morelia,5623,CF América,3631,3-1,none,none,RegularlyTerminated,,,,True,1
+1173530,2012-04-01T21:00:00+00:00,True,MEX1,,13,CF América,3631,CF Monterrey,2407,2-3,none,none,RegularlyTerminated,,,,True,1
+1173535,2012-04-08T23:00:00+00:00,True,MEX1,,14,Deportivo Guadalajara,6711,CF América,3631,0-1,none,none,RegularlyTerminated,,,,True,1
+1173548,2012-04-14T22:00:00+00:00,True,MEX1,,15,CF América,3631,Santos Laguna,1403,3-1,none,none,RegularlyTerminated,,,,True,1
+2210067,2012-05-03T01:30:00+00:00,True,POME,Quarter-Finals 1st Leg,1,CF Pachuca,4035,CF América,3631,1-3,none,none,RegularlyTerminated,2nd,2210070,0-1,True,1
+2210070,2012-05-05T23:00:00+00:00,True,POME,Quarter-Finals 2nd Leg,2,CF América,3631,CF Pachuca,4035,0-1,none,none,RegularlyTerminated,1st,2210067,1-3,True,1
+2210769,2012-05-10T02:00:00+00:00,True,POME,Semi-Finals 1st Leg,3,CF América,3631,CF Monterrey,2407,0-0,none,none,RegularlyTerminated,2nd,2210771,2-0,True,1
+2210771,2012-05-13T02:00:00+00:00,True,POME,Semi-Finals 2nd Leg,4,CF Monterrey,2407,CF América,3631,2-0,none,none,RegularlyTerminated,1st,2210769,0-0,True,1
+2239759,2012-08-18T22:00:00+00:00,True,MEXA,,5,Querétaro FC,4961,CF América,3631,0-4,none,none,RegularlyTerminated,,,,True,1
+2256506,2012-08-23T02:00:00+00:00,True,MXCA,Group 5,4,CF América,3631,Correcaminos de la UAT,13354,6-0,none,none,RegularlyTerminated,,,,True,1
+2239831,2012-08-25T22:00:00+00:00,True,MEXA,,6,CF América,3631,Club Tijuana,13353,0-1,none,none,RegularlyTerminated,,,,True,1
+2256508,2012-08-30T02:00:00+00:00,True,MXCA,Group 5,5,CF América,3631,Querétaro FC,4961,4-1,none,none,RegularlyTerminated,,,,True,1
+2239848,2012-09-02T17:00:00+00:00,True,MEXA,,7,Deportivo Toluca,1804,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+2239847,2012-09-15T22:00:00+00:00,True,MEXA,,8,CF América,3631,Santos Laguna,1403,2-0,none,none,RegularlyTerminated,,,,True,1
+2256510,2012-09-20T00:00:00+00:00,True,MXCA,Group 5,6,Querétaro FC,4961,CF América,3631,1-0,none,none,RegularlyTerminated,,,,True,1
+2239776,2012-09-22T22:00:00+00:00,True,MEXA,,9,CD Cruz Azul,3711,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+2239760,2012-09-29T22:00:00+00:00,True,MEXA,,10,CF América,3631,Club Atlético Morelia,5623,1-1,none,none,RegularlyTerminated,,,,True,1
+2239787,2012-10-03T01:30:00+00:00,True,MEXA,,11,San Luis FC,11693,CF América,3631,1-2,none,none,RegularlyTerminated,,,,True,1
+4032872,2012-10-06T17:45:00+00:00,True,M20A,,12,CF América U19,25014,Deportivo Guadalajara U19,14700,1-1,none,none,RegularlyTerminated,,,,True,1
+2244449,2012-10-20T22:00:00+00:00,True,MEXA,,14,CF América,3631,Club León FC,4941,2-1,none,none,RegularlyTerminated,,,,True,1
+2239794,2012-10-25T02:00:00+00:00,True,MEXA,,13,Puebla FC,5662,CF América,3631,0-1,none,none,RegularlyTerminated,,,,True,1
+2239807,2012-10-28T18:00:00+00:00,True,MEXA,,15,UNAM Pumas,7633,CF América,3631,0-1,none,none,RegularlyTerminated,,,,True,1
+2239823,2012-11-03T23:00:00+00:00,True,MEXA,,16,CF América,3631,CF Pachuca,4035,4-0,none,none,RegularlyTerminated,,,,True,1
+2239820,2012-11-11T01:00:00+00:00,True,MEXA,,17,Tigres UANL,7055,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+2278753,2012-11-15T03:00:00+00:00,True,POMX,Quarter-Finals 1st Leg,1,Club Atlético Morelia,5623,CF América,3631,0-2,none,none,RegularlyTerminated,2nd,2278756,1-2,True,1
+2278756,2012-11-17T23:00:00+00:00,True,POMX,Quarter-Finals 2nd Leg,2,CF América,3631,Club Atlético Morelia,5623,1-2,none,none,RegularlyTerminated,1st,2278753,0-2,True,1
+2281039,2012-11-23T01:00:00+00:00,True,POMX,Semi-Finals 1st Leg,3,CF América,3631,Deportivo Toluca,1804,0-2,none,none,RegularlyTerminated,2nd,2281151,1-2,True,1
+2281151,2012-11-25T18:00:00+00:00,True,POMX,Semi-Finals 2nd Leg,4,Deportivo Toluca,1804,CF América,3631,1-2,none,none,RegularlyTerminated,1st,2281039,0-2,True,1
+2284058,2013-01-05T23:00:00+00:00,True,MEX1,,1,CF América,3631,CF Monterrey,2407,2-1,none,none,RegularlyTerminated,,,,True,1
+2284066,2013-01-12T01:30:00+00:00,True,MEX1,,2,Jaguares FC,4774,CF América,3631,0-2,none,none,RegularlyTerminated,,,,True,1
+2284077,2013-01-19T23:00:00+00:00,True,MEX1,,3,CF América,3631,CF Atlante,6709,4-0,none,none,RegularlyTerminated,,,,True,1
+2284090,2013-01-27T03:00:00+00:00,True,MEX1,,4,Atlas Guadalajara,8590,CF América,3631,2-1,none,none,RegularlyTerminated,,,,True,1
+2284094,2013-02-02T23:00:00+00:00,True,MEX1,,5,CF América,3631,Querétaro FC,4961,3-0,none,none,RegularlyTerminated,,,,True,1
+2284105,2013-02-10T01:00:00+00:00,True,MEX1,,6,Club Tijuana,13353,CF América,3631,1-2,none,none,RegularlyTerminated,,,,True,1
+2284112,2013-02-16T23:00:00+00:00,True,MEX1,,7,CF América,3631,Deportivo Toluca,1804,2-2,none,none,RegularlyTerminated,,,,True,1
+2284121,2013-02-23T03:30:00+00:00,True,MEX1,,8,Santos Laguna,1403,CF América,3631,1-0,none,none,RegularlyTerminated,,,,True,1
+2284130,2013-03-02T23:00:00+00:00,True,MEX1,,9,CF América,3631,CD Cruz Azul,3711,3-0,none,none,RegularlyTerminated,,,,True,1
+2284138,2013-03-09T01:30:00+00:00,True,MEX1,,10,Club Atlético Morelia,5623,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+3383586,2013-03-13T03:15:00+00:00,True,MXCC,Quarter-Finals,7,Tecos FC,4565,CF América,3631,4-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+2284148,2013-03-16T23:00:00+00:00,True,MEX1,,11,CF América,3631,San Luis FC,11693,1-1,none,none,RegularlyTerminated,,,,True,1
+2284164,2013-04-01T02:00:00+00:00,True,MEX1,,12,Deportivo Guadalajara,6711,CF América,3631,0-2,none,none,RegularlyTerminated,,,,True,1
+2303803,2013-04-04T03:15:00+00:00,True,MXCC,Semi-Finals,8,CF América,3631,CD Cruz Azul,3711,4-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+2284166,2013-04-06T23:00:00+00:00,True,MEX1,,13,CF América,3631,Puebla FC,5662,1-1,none,none,RegularlyTerminated,,,,True,1
+2284178,2013-04-14T01:00:00+00:00,True,MEX1,,14,Club León FC,4941,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+2284185,2013-04-21T01:00:00+00:00,True,MEX1,,15,CF América,3631,UNAM Pumas,7633,1-0,none,none,RegularlyTerminated,,,,True,1
+2284194,2013-04-28T00:00:00+00:00,True,MEX1,,16,CF Pachuca,4035,CF América,3631,2-4,none,none,RegularlyTerminated,,,,True,1
+2284203,2013-05-04T22:00:00+00:00,True,MEX1,,17,CF América,3631,Tigres UANL,7055,0-2,none,none,RegularlyTerminated,,,,True,1
+2315516,2013-05-09T02:00:00+00:00,True,POME,Quarter-Finals 1st Leg,1,UNAM Pumas,7633,CF América,3631,0-1,none,none,RegularlyTerminated,2nd,2315519,2-1,True,1
+2315519,2013-05-11T22:00:00+00:00,True,POME,Quarter-Finals 2nd Leg,2,CF América,3631,UNAM Pumas,7633,2-1,none,none,RegularlyTerminated,1st,2315516,0-1,True,1
+2316175,2013-05-16T02:00:00+00:00,True,POME,Semi-Finals 1st Leg,3,CF Monterrey,2407,CF América,3631,2-2,none,none,RegularlyTerminated,2nd,2316177,2-1,True,1
+2316177,2013-05-18T22:00:00+00:00,True,POME,Semi-Finals 2nd Leg,4,CF América,3631,CF Monterrey,2407,2-1,none,none,RegularlyTerminated,1st,2316175,2-2,True,1
+2317857,2013-05-24T02:00:00+00:00,True,POME,Final 1st Leg,5,CD Cruz Azul,3711,CF América,3631,1-0,none,none,RegularlyTerminated,2nd,2317858,6-3,True,1
+2317858,2013-05-27T01:00:00+00:00,True,POME,Final 2nd Leg,6,CF América,3631,CD Cruz Azul,3711,6-3,n.E.,after_shootout,RegularlyTerminated,1st,2317857,1-0,True,1
+2331875,2013-08-01T02:00:00+00:00,True,MEXA,,3,Club León FC,4941,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+2331865,2013-08-03T22:00:00+00:00,True,MEXA,,4,CF América,3631,Atlas Guadalajara,8590,3-0,none,none,RegularlyTerminated,,,,True,1
+2331894,2013-08-11T00:00:00+00:00,True,MEXA,,5,CF Atlante,6709,CF América,3631,2-4,none,none,RegularlyTerminated,,,,True,1
+2331906,2013-08-18T00:00:00+00:00,True,MEXA,,6,CF Pachuca,4035,CF América,3631,0-1,none,none,RegularlyTerminated,,,,True,1
+2331900,2013-08-24T22:00:00+00:00,True,MEXA,,7,CF América,3631,Club Atlético Morelia,5623,3-1,none,none,RegularlyTerminated,,,,True,1
+2331910,2013-09-03T01:30:00+00:00,True,MEXA,,8,UNAM Pumas,7633,CF América,3631,1-4,none,none,RegularlyTerminated,,,,True,1
+2331933,2013-09-14T02:30:00+00:00,True,MEXA,,10,Santos Laguna,1403,CF América,3631,2-1,none,none,RegularlyTerminated,,,,True,1
+2359163,2013-09-18T03:00:00+00:00,True,CCL,Group 4,4,CF América,3631,Sporting San Miguelito,1708,3-0,none,none,RegularlyTerminated,,,,True,1
+2331817,2013-09-21T22:00:00+00:00,True,MEXA,,11,CF América,3631,Jaguares FC,4774,3-1,none,none,RegularlyTerminated,,,,True,1
+2331826,2013-09-28T22:00:00+00:00,True,MEXA,,12,Tiburones Rojos de Veracruz,5138,CF América,3631,0-1,none,none,RegularlyTerminated,,,,True,1
+2331834,2013-10-05T22:00:00+00:00,True,MEXA,,13,CF América,3631,Deportivo Guadalajara,6711,2-0,none,none,RegularlyTerminated,,,,True,1
+2331846,2013-10-19T22:00:00+00:00,True,MEXA,,14,CD Cruz Azul,3711,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+2359185,2013-10-23T00:00:00+00:00,True,CCL,Group 4,6,CF América,3631,LD Alajuelense,6478,0-1,none,none,RegularlyTerminated,,,,True,1
+2331937,2013-11-02T01:30:00+00:00,True,MEXA,,16,Querétaro FC,4961,CF América,3631,0-0,none,none,RegularlyTerminated,,,,True,1
+2381463,2013-11-24T23:00:00+00:00,True,POMX,Quarter-Finals 1st Leg,1,Tigres UANL,7055,CF América,3631,2-2,none,none,RegularlyTerminated,2nd,2381467,1-1,True,1
+2381467,2013-12-01T23:00:00+00:00,True,POMX,Quarter-Finals 2nd Leg,2,CF América,3631,Tigres UANL,7055,1-1,none,none,RegularlyTerminated,1st,2381463,2-2,True,1
+2385018,2013-12-06T01:00:00+00:00,True,POMX,Semi-Finals 1st Leg,3,Deportivo Toluca,1804,CF América,3631,2-1,none,none,RegularlyTerminated,2nd,2385020,2-0,True,1
+2385020,2013-12-08T23:01:00+00:00,True,POMX,Semi-Finals 2nd Leg,4,CF América,3631,Deportivo Toluca,1804,2-0,none,none,RegularlyTerminated,1st,2385018,2-1,True,1
+2385021,2013-12-13T02:00:00+00:00,True,POMX,Final 1st Leg,5,Club León FC,4941,CF América,3631,2-0,none,none,RegularlyTerminated,2nd,2385022,1-3,True,1
+2385022,2013-12-16T00:00:00+00:00,True,POMX,Final 2nd Leg,6,CF América,3631,Club León FC,4941,1-3,none,none,RegularlyTerminated,1st,2385021,2-0,True,1
+2387331,2014-01-04T23:01:00+00:00,True,MEX1,,1,CF América,3631,Tigres UANL,7055,3-0,none,none,RegularlyTerminated,,,,True,1
+2389331,2014-01-11T03:30:00+00:00,True,MEX1,,2,Club Tijuana,13353,CF América,3631,1-0,none,none,RegularlyTerminated,,,,True,1
+2389425,2014-01-18T23:01:00+00:00,True,MEX1,,3,CF América,3631,Club León FC,4941,1-0,none,none,RegularlyTerminated,,,,True,1
+2389451,2014-02-08T23:01:00+00:00,True,MEX1,,6,CF América,3631,CF Pachuca,4035,0-1,none,none,RegularlyTerminated,,,,True,1
+2389459,2014-02-15T01:30:00+00:00,True,MEX1,,7,Club Atlético Morelia,5623,CF América,3631,1-0,none,none,RegularlyTerminated,,,,True,1
+2389590,2014-02-22T23:01:00+00:00,True,MEX1,,8,CF América,3631,UNAM Pumas,7633,1-3,none,none,RegularlyTerminated,,,,True,1
+2389601,2014-03-02T01:00:00+00:00,True,MEX1,,9,CF Monterrey,2407,CF América,3631,1-2,none,none,RegularlyTerminated,,,,True,1
+2389608,2014-03-08T23:01:00+00:00,True,MEX1,,10,CF América,3631,Santos Laguna,1403,2-4,none,none,RegularlyTerminated,,,,True,1
+2389620,2014-03-16T03:00:00+00:00,True,MEX1,,11,Jaguares FC,4774,CF América,3631,2-2,none,none,RegularlyTerminated,,,,True,1
+2410488,2014-03-22T23:00:00+00:00,True,MEX1,,12,CF América,3631,Tiburones Rojos de Veracruz,5138,0-0,none,none,RegularlyTerminated,,,,True,1
+2410502,2014-03-31T01:00:00+00:00,True,MEX1,,13,Deportivo Guadalajara,6711,CF América,3631,0-4,none,none,RegularlyTerminated,,,,True,1
+2410505,2014-04-05T23:00:00+00:00,True,MEX1,,14,CF América,3631,CD Cruz Azul,3711,1-2,none,none,RegularlyTerminated,,,,True,1
+2410519,2014-04-13T17:00:00+00:00,True,MEX1,,15,Puebla FC,5662,CF América,3631,0-1,none,none,RegularlyTerminated,,,,True,1
+2410523,2014-04-19T22:00:00+00:00,True,MEX1,,16,CF América,3631,Querétaro FC,4961,0-0,none,none,RegularlyTerminated,,,,True,1
+2410536,2014-04-27T17:00:00+00:00,True,MEX1,,17,Deportivo Toluca,1804,CF América,3631,1-1,none,none,RegularlyTerminated,,,,True,1
+2456438,2014-05-01T01:00:00+00:00,True,POME,Quarter-Finals 1st Leg,1,CF América,3631,Santos Laguna,1403,5-3,none,none,RegularlyTerminated,2nd,2456443,3-1,True,1
+2456443,2014-05-04T02:00:00+00:00,True,POME,Quarter-Finals 2nd Leg,2,Santos Laguna,1403,CF América,3631,3-1,none,none,RegularlyTerminated,1st,2456438,5-3,True,1
+2467948,2014-07-20T01:06:00+00:00,True,MEXA,,1,Club León FC,4941,CF América,3631,1-2,none,none,RegularlyTerminated,,,,True,1
+2477190,2014-07-26T22:00:00+00:00,True,MEXA,,2,CF América,3631,Club Tijuana,13353,2-1,none,none,RegularlyTerminated,,,,True,1
+2480574,2014-08-02T22:00:00+00:00,True,MEXA,,3,Puebla FC,5662,CF América,3631,0-4,none,none,RegularlyTerminated,,,,True,1
+2480584,2014-08-10T00:00:00+00:00,True,MEXA,,4,Tigres UANL,7055,CF América,3631,0-2,none,none,RegularlyTerminated,,,,True,1
+2481145,2014-08-19T21:00:00+00:00,True,SUC,Final 1st Leg,1,Real Madrid,418,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,2nd,2481146,1-0,True,1
+2481146,2014-08-22T20:30:00+00:00,True,SUC,Final 2nd Leg,2,Atlético de Madrid,13,Real Madrid,418,1-0,none,none,RegularlyTerminated,1st,2481145,1-1,True,1
+2475182,2014-08-25T20:00:00+00:00,True,ES1,,1,Rayo Vallecano,367,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,,True,1
+2475195,2014-08-30T19:00:00+00:00,True,ES1,,2,Atlético de Madrid,13,SD Eibar,1533,2-1,none,none,RegularlyTerminated,,,,True,1
+2475204,2014-09-13T18:00:00+00:00,True,ES1,,3,Real Madrid,418,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,,True,1
+2475214,2014-09-20T18:00:00+00:00,True,ES1,,4,Atlético de Madrid,13,Celta de Vigo,940,2-2,none,none,RegularlyTerminated,,,,True,1
+2475233,2014-09-27T18:00:00+00:00,True,ES1,,6,Atlético de Madrid,13,Sevilla FC,368,4-0,none,none,RegularlyTerminated,,,,True,1
+2475242,2014-10-04T14:00:00+00:00,True,ES1,,7,Valencia CF,1049,Atlético de Madrid,13,3-1,none,none,RegularlyTerminated,,,,True,1
+2475290,2014-11-22T15:00:00+00:00,True,ES1,,12,Atlético de Madrid,13,Málaga CF,1084,3-1,none,none,RegularlyTerminated,,,,True,1
+2495352,2014-11-26T19:45:00+00:00,True,CL,Group A,5,Atlético de Madrid,13,Olympiacos Piraeus,683,4-0,none,none,RegularlyTerminated,,,,True,1
+2475300,2014-11-30T11:00:00+00:00,True,ES1,,13,Atlético de Madrid,13,Deportivo A Coruña,897,2-0,none,none,RegularlyTerminated,,,,True,1
+2505178,2014-12-03T19:00:00+00:00,True,CDR,4th round 1st leg,4,CE L'Hospitalet,9477,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,,True,1
+2475311,2014-12-06T15:00:00+00:00,True,ES1,,14,Elche CF,1531,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,,True,1
+2505203,2014-12-18T19:00:00+00:00,True,CDR,4th round 2nd leg,5,Atlético de Madrid,13,CE L'Hospitalet,9477,2-2,none,none,RegularlyTerminated,,,,True,1
+2475342,2015-01-03T15:00:00+00:00,True,ES1,,17,Atlético de Madrid,13,Levante UD,3368,3-1,none,none,RegularlyTerminated,,,,True,1
+2518524,2015-01-07T20:00:00+00:00,True,CDR,Last 16 1st Leg,6,Atlético de Madrid,13,Real Madrid,418,2-0,none,none,RegularlyTerminated,2nd,2518532,2-2,True,1
+2518532,2015-01-15T19:00:00+00:00,True,CDR,Last 16 2nd Leg,7,Real Madrid,418,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,1st,2518524,2-0,True,1
+2475363,2015-01-18T16:00:00+00:00,True,ES1,,19,Atlético de Madrid,13,Granada CF,16795,2-0,none,none,RegularlyTerminated,,,,True,1
+2528139,2015-01-21T21:00:00+00:00,True,CDR,Quarter-Finals 1st Leg,8,FC Barcelona,131,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,2nd,2528140,2-3,True,1
+2528140,2015-01-28T20:00:00+00:00,True,CDR,Quarter-Finals 2nd Leg,9,Atlético de Madrid,13,FC Barcelona,131,2-3,none,none,RegularlyTerminated,1st,2528139,1-0,True,1
+2475385,2015-01-31T17:00:00+00:00,True,ES1,,21,SD Eibar,1533,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,,,True,1
+2475404,2015-02-15T20:00:00+00:00,True,ES1,,23,Celta de Vigo,940,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,,True,1
+2475432,2015-03-08T20:00:00+00:00,True,ES1,,26,Atlético de Madrid,13,Valencia CF,1049,1-1,none,none,RegularlyTerminated,,,,True,1
+2475442,2015-03-14T15:00:00+00:00,True,ES1,,27,RCD Espanyol Barcelona,714,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,,True,1
+2475451,2015-03-21T15:00:00+00:00,True,ES1,,28,Atlético de Madrid,13,Getafe CF,3709,2-0,none,none,RegularlyTerminated,,,,True,1
+2475470,2015-04-07T18:00:00+00:00,True,ES1,,30,Atlético de Madrid,13,Real Sociedad,681,2-0,none,none,RegularlyTerminated,,,,True,1
+2475480,2015-04-11T16:00:00+00:00,True,ES1,,31,Málaga CF,1084,Atlético de Madrid,13,2-2,none,none,RegularlyTerminated,,,,True,1
+2475490,2015-04-18T16:00:00+00:00,True,ES1,,32,Deportivo A Coruña,897,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,,True,1
+2475501,2015-04-25T16:00:00+00:00,True,ES1,,33,Atlético de Madrid,13,Elche CF,1531,3-0,none,none,RegularlyTerminated,,,,True,1
+2475553,2015-05-23T16:30:00+00:00,True,ES1,,38,Granada CF,16795,Atlético de Madrid,13,0-0,none,none,RegularlyTerminated,,,,True,1
+2596946,2015-08-23T18:15:00+00:00,True,PO1,,2,FC Arouca,8024,SL Benfica,294,1-0,none,none,RegularlyTerminated,,,,True,1
+2609329,2015-08-29T19:45:00+00:00,True,PO1,,3,SL Benfica,294,Moreirense FC,979,3-2,none,none,RegularlyTerminated,,,,True,1
+2609352,2015-09-11T19:30:00+00:00,True,PO1,,4,SL Benfica,294,CF Os Belenenses,68608,6-0,none,none,RegularlyTerminated,,,,True,1
+2618540,2015-09-15T18:45:00+00:00,True,CL,Group C,1,SL Benfica,294,FC Astana,22220,2-0,none,none,RegularlyTerminated,,,,True,1
+2609359,2015-09-20T18:15:00+00:00,True,PO1,,5,FC Porto,720,SL Benfica,294,1-0,none,none,RegularlyTerminated,,,,True,1
+2609364,2015-09-26T17:30:00+00:00,True,PO1,,6,SL Benfica,294,FC Paços de Ferreira,2995,3-0,none,none,RegularlyTerminated,,,,True,1
+2618569,2015-09-30T18:45:00+00:00,True,CL,Group C,2,Atlético de Madrid,13,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,,True,1
+2630681,2015-10-16T19:30:00+00:00,True,POPO,Third Round,3,SC Vianense,7211,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,,True,1
+2618591,2015-10-21T18:45:00+00:00,True,CL,Group C,3,Galatasaray,141,SL Benfica,294,2-1,none,none,RegularlyTerminated,,,,True,1
+2609383,2015-10-25T17:00:00+00:00,True,PO1,,8,SL Benfica,294,Sporting CP,336,0-3,none,none,RegularlyTerminated,,,,True,1
+2609395,2015-10-30T20:30:00+00:00,True,PO1,,9,CD Tondela,7179,SL Benfica,294,0-4,none,none,RegularlyTerminated,,,,True,1
+2618599,2015-11-03T19:45:00+00:00,True,CL,Group C,4,SL Benfica,294,Galatasaray,141,2-1,none,none,RegularlyTerminated,,,,True,1
+2609401,2015-11-08T16:00:00+00:00,True,PO1,,10,SL Benfica,294,Boavista FC,2503,2-0,none,none,RegularlyTerminated,,,,True,1
+2634993,2015-11-21T20:00:00+00:00,True,POPO,Fourth Round,4,Sporting CP,336,SL Benfica,294,2-1,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2618615,2015-11-25T15:00:00+00:00,True,CL,Group C,5,FC Astana,22220,SL Benfica,294,2-2,none,none,RegularlyTerminated,,,,True,1
+2609412,2015-11-30T21:00:00+00:00,True,PO1,,11,SC Braga,1075,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,,True,1
+2618631,2015-12-08T19:45:00+00:00,True,CL,Group C,6,SL Benfica,294,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,,,,True,1
+2609432,2015-12-12T20:45:00+00:00,True,PO1,,13,Vitória Setúbal FC,1085,SL Benfica,294,2-4,none,none,RegularlyTerminated,,,,True,1
+2609376,2015-12-15T21:00:00+00:00,True,PO1,,7,CF União Madeira (-2021),976,SL Benfica,294,0-0,none,none,RegularlyTerminated,,,,True,1
+2609437,2015-12-20T16:00:00+00:00,True,PO1,,14,SL Benfica,294,Rio Ave FC,2425,3-1,none,none,RegularlyTerminated,,,,True,1
+2636384,2015-12-29T19:45:00+00:00,True,POCP,Group B,3,SL Benfica,294,CD Nacional,982,1-0,none,none,RegularlyTerminated,,,,True,1
+2609449,2016-01-02T18:30:00+00:00,True,PO1,,15,Vitória Guimarães SC,2420,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2609455,2016-01-06T19:00:00+00:00,True,PO1,,16,SL Benfica,294,CS Marítimo,1301,6-0,none,none,RegularlyTerminated,,,,True,1
+2609469,2016-01-11T12:00:00+00:00,True,PO1,,17,CD Nacional,982,SL Benfica,294,1-4,none,none,RegularlyTerminated,,,,True,1
+2613531,2016-01-16T20:45:00+00:00,True,PO1,,18,GD Estoril Praia,1465,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,,True,1
+2636388,2016-01-19T15:00:00+00:00,True,POCP,Group B,3,Clube Oriental Lissabon,4864,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2613540,2016-01-23T18:30:00+00:00,True,PO1,,19,SL Benfica,294,FC Arouca,8024,3-1,none,none,RegularlyTerminated,,,,True,1
+2636396,2016-01-25T20:30:00+00:00,True,POCP,Group B,3,Moreirense FC,979,SL Benfica,294,1-6,none,none,RegularlyTerminated,,,,True,1
+2613550,2016-01-31T19:15:00+00:00,True,PO1,,20,Moreirense FC,979,SL Benfica,294,1-4,none,none,RegularlyTerminated,,,,True,1
+2645812,2016-02-16T19:45:00+00:00,True,CL,Last 16 1st Leg,7,SL Benfica,294,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,2nd,2645820,1-2,True,1
+2613576,2016-02-20T18:30:00+00:00,True,PO1,,23,FC Paços de Ferreira,2995,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,,True,1
+2613588,2016-02-29T19:45:00+00:00,True,PO1,,24,SL Benfica,294,CF União Madeira (-2021),976,2-0,none,none,RegularlyTerminated,,,,True,1
+2613595,2016-03-05T20:45:00+00:00,True,PO1,,25,Sporting CP,336,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2645820,2016-03-09T17:00:00+00:00,True,CL,Last 16 2nd Leg,8,Zenit St. Petersburg,964,SL Benfica,294,1-2,none,none,RegularlyTerminated,1st,2645812,1-0,True,1
+2613625,2016-03-20T18:15:00+00:00,True,PO1,,27,Boavista FC,2503,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2675294,2016-04-05T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,FC Bayern Munich,27,SL Benfica,294,1-0,none,none,RegularlyTerminated,2nd,2675298,2-2,True,1
+2613654,2016-04-09T17:30:00+00:00,True,PO1,,29,Académica Coimbra,2990,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,,True,1
+2675298,2016-04-13T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,SL Benfica,294,FC Bayern Munich,27,2-2,none,none,RegularlyTerminated,1st,2675294,1-0,True,1
+2613664,2016-04-18T20:00:00+00:00,True,PO1,,30,SL Benfica,294,Vitória Setúbal FC,1085,2-1,none,none,RegularlyTerminated,,,,True,1
+2613669,2016-04-24T19:30:00+00:00,True,PO1,,31,Rio Ave FC,2425,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2613681,2016-04-29T18:00:00+00:00,True,PO1,,32,SL Benfica,294,Vitória Guimarães SC,2420,1-0,none,none,RegularlyTerminated,,,,True,1
+2663488,2016-05-02T18:45:00+00:00,True,POCP,Semi-Finals,4,SL Benfica,294,SC Braga,1075,2-1,none,none,RegularlyTerminated,,,,True,1
+2613687,2016-05-08T19:30:00+00:00,True,PO1,,33,CS Marítimo,1301,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,,True,1
+2613701,2016-05-15T16:00:00+00:00,True,PO1,,34,SL Benfica,294,CD Nacional,982,4-1,none,none,RegularlyTerminated,,,,True,1
+2688644,2016-05-20T18:45:00+00:00,True,POCP,Final,5,CS Marítimo,1301,SL Benfica,294,2-6,none,none,RegularlyTerminated,,,,True,1
+2697210,2016-08-07T19:45:00+00:00,True,POSU,Final,1,SL Benfica,294,SC Braga,1075,3-0,none,none,RegularlyTerminated,,,,True,1
+2720761,2016-08-21T19:15:00+00:00,True,PO1,,2,SL Benfica,294,Vitória Setúbal FC,1085,1-1,none,none,RegularlyTerminated,,,,True,1
+2720768,2016-08-27T19:30:00+00:00,True,PO1,,3,CD Nacional,982,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,,True,1
+2754917,2016-10-19T18:45:00+00:00,True,CL,Group B,3,Dynamo Kyiv,338,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,,True,1
+2720812,2016-10-23T19:15:00+00:00,True,PO1,,8,CF Os Belenenses,68608,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,,True,1
+2720822,2016-10-28T18:00:00+00:00,True,PO1,,9,SL Benfica,294,FC Paços de Ferreira,2995,3-0,none,none,RegularlyTerminated,,,,True,1
+2755693,2016-11-01T19:45:00+00:00,True,CL,Group B,4,SL Benfica,294,Dynamo Kyiv,338,1-0,none,none,RegularlyTerminated,,,,True,1
+2720835,2016-11-06T18:00:00+00:00,True,PO1,,10,FC Porto,720,SL Benfica,294,1-1,none,none,RegularlyTerminated,,,,True,1
+2768362,2016-11-19T20:15:00+00:00,True,POPO,Fourth Round,4,SL Benfica,294,CS Marítimo,1301,6-0,none,none,RegularlyTerminated,,,,True,1
+2755723,2016-11-23T17:45:00+00:00,True,CL,Group B,5,Beşiktaş JK,114,SL Benfica,294,3-3,none,none,RegularlyTerminated,,,,True,1
+2720841,2016-11-27T18:00:00+00:00,True,PO1,,11,SL Benfica,294,Moreirense FC,979,3-0,none,none,RegularlyTerminated,,,,True,1
+2720852,2016-12-02T20:30:00+00:00,True,PO1,,12,CS Marítimo,1301,SL Benfica,294,2-1,none,none,RegularlyTerminated,,,,True,1
+2755735,2016-12-06T19:45:00+00:00,True,CL,Group B,6,SL Benfica,294,SSC Napoli,6195,1-2,none,none,RegularlyTerminated,,,,True,1
+2720859,2016-12-11T18:00:00+00:00,True,PO1,,13,SL Benfica,294,Sporting CP,336,2-1,none,none,RegularlyTerminated,,,,True,1
+2814309,2016-12-14T19:00:00+00:00,True,POPO,,5,Real SC,11085,SL Benfica,294,0-3,none,none,RegularlyTerminated,,,,True,1
+2720869,2016-12-17T20:30:00+00:00,True,PO1,,14,GD Estoril Praia,1465,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2720877,2016-12-21T18:00:00+00:00,True,PO1,,15,SL Benfica,294,Rio Ave FC,2425,2-0,none,none,RegularlyTerminated,,,,True,1
+2777962,2016-12-29T21:15:00+00:00,True,POCP,Group D,3,SL Benfica,294,FC Paços de Ferreira,2995,1-0,none,none,RegularlyTerminated,,,,True,1
+2814617,2017-01-26T20:45:00+00:00,True,POCP,Semi-Finals,6,Moreirense FC,979,SL Benfica,294,3-1,none,none,RegularlyTerminated,,,,True,1
+2720929,2017-02-10T20:30:00+00:00,True,PO1,,21,SL Benfica,294,FC Arouca,8024,3-0,none,none,RegularlyTerminated,,,,True,1
+2805639,2017-02-14T19:45:00+00:00,True,CL,Last 16 1st Leg,7,SL Benfica,294,Borussia Dortmund,16,1-0,none,none,RegularlyTerminated,2nd,2805647,4-0,True,1
+2720939,2017-02-19T20:15:00+00:00,True,PO1,,22,SC Braga,1075,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2816406,2017-02-28T20:15:00+00:00,True,POPO,Semi-Finals 1st Leg,7,GD Estoril Praia,1465,SL Benfica,294,1-2,none,none,RegularlyTerminated,2nd,2834580,3-3,True,1
+2720957,2017-03-04T20:30:00+00:00,True,PO1,,24,CD Feirense,3349,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2805647,2017-03-08T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,Borussia Dortmund,16,SL Benfica,294,4-0,none,none,RegularlyTerminated,1st,2805639,1-0,True,1
+2720975,2017-03-18T20:30:00+00:00,True,PO1,,26,FC Paços de Ferreira,2995,SL Benfica,294,0-0,none,none,RegularlyTerminated,,,,True,1
+2834580,2017-04-05T19:15:00+00:00,True,POPO,Semi-Finals 2nd Leg,8,SL Benfica,294,GD Estoril Praia,1465,3-3,none,none,RegularlyTerminated,1st,2816406,1-2,True,0
+2721012,2017-04-22T19:30:00+00:00,True,PO1,,30,Sporting CP,336,SL Benfica,294,1-1,none,none,RegularlyTerminated,,,,True,1
+2721022,2017-04-29T17:15:00+00:00,True,PO1,,31,SL Benfica,294,GD Estoril Praia,1465,2-1,none,none,RegularlyTerminated,,,,True,1
+2721030,2017-05-07T19:15:00+00:00,True,PO1,,32,Rio Ave FC,2425,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2721042,2017-05-13T17:15:00+00:00,True,PO1,,33,SL Benfica,294,Vitória Guimarães SC,2420,5-0,none,none,RegularlyTerminated,,,,True,1
+2721048,2017-05-20T19:30:00+00:00,True,PO1,,34,Boavista FC,2503,SL Benfica,294,2-2,none,none,RegularlyTerminated,,,,True,1
+2845366,2017-05-28T16:15:00+00:00,True,POPO,Final,9,SL Benfica,294,Vitória Guimarães SC,2420,2-1,none,none,RegularlyTerminated,,,,True,1
+2863335,2017-08-05T19:45:00+00:00,True,POSU,Final,1,SL Benfica,294,Vitória Guimarães SC,2420,3-1,none,none,RegularlyTerminated,,,,True,1
+2883605,2017-08-09T20:00:00+00:00,True,PO1,,1,SL Benfica,294,SC Braga,1075,3-1,none,none,RegularlyTerminated,,,,True,1
+2883618,2017-08-14T20:00:00+00:00,True,PO1,,2,GD Chaves,3325,SL Benfica,294,0-1,none,none,RegularlyTerminated,,,,True,1
+2883642,2017-08-19T19:30:00+00:00,True,PO1,,3,SL Benfica,294,CF Os Belenenses,68608,5-0,none,none,RegularlyTerminated,,,,True,1
+2883663,2017-08-26T19:30:00+00:00,True,PO1,,4,Rio Ave FC,2425,SL Benfica,294,1-1,none,none,RegularlyTerminated,,,,True,1
+2883676,2017-09-08T20:00:00+00:00,True,PO1,,5,SL Benfica,294,Portimonense SAD,7378,2-1,none,none,RegularlyTerminated,,,,True,1
+2917357,2017-09-12T18:45:00+00:00,True,CL,Group A,1,SL Benfica,294,CSKA Moscow,2410,1-2,none,none,RegularlyTerminated,,,,True,1
+2883699,2017-09-16T17:15:00+00:00,True,PO1,,6,Boavista FC,2503,SL Benfica,294,2-1,none,none,RegularlyTerminated,,,,True,1
+2923627,2017-09-20T20:15:00+00:00,True,POCP,Group A,3,SL Benfica,294,SC Braga,1075,1-1,none,none,RegularlyTerminated,,,,True,1
+2883703,2017-09-23T19:30:00+00:00,True,PO1,,7,SL Benfica,294,FC Paços de Ferreira,2995,2-0,none,none,RegularlyTerminated,,,,True,1
+2917381,2017-09-27T18:45:00+00:00,True,CL,Group A,2,FC Basel 1893,26,SL Benfica,294,5-0,none,none,RegularlyTerminated,,,,True,1
+2883718,2017-10-01T20:30:00+00:00,True,PO1,,8,CS Marítimo,1301,SL Benfica,294,1-1,none,none,RegularlyTerminated,,,,True,1
+2917390,2017-10-18T18:45:00+00:00,True,CL,Group A,3,SL Benfica,294,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+2883720,2017-10-22T17:00:00+00:00,True,PO1,,9,Desportivo Aves (- 2020),3336,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,,True,1
+2883731,2017-10-27T18:00:00+00:00,True,PO1,,10,SL Benfica,294,CD Feirense,3349,1-0,none,none,RegularlyTerminated,,,,True,1
+2917406,2017-10-31T19:45:00+00:00,True,CL,Group A,4,Manchester United,985,SL Benfica,294,2-0,none,none,RegularlyTerminated,,,,True,1
+2883744,2017-11-05T18:00:00+00:00,True,PO1,,11,Vitória Guimarães SC,2420,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,,True,1
+2941728,2017-11-18T18:15:00+00:00,True,POPO,Fourth Round,4,SL Benfica,294,Vitória Setúbal FC,1085,2-0,none,none,RegularlyTerminated,,,,True,1
+2917421,2017-11-22T17:00:00+00:00,True,CL,Group A,5,CSKA Moscow,2410,SL Benfica,294,2-0,none,none,RegularlyTerminated,,,,True,1
+2883760,2017-12-01T20:30:00+00:00,True,PO1,,13,FC Porto,720,SL Benfica,294,0-0,none,none,RegularlyTerminated,,,,True,1
+2883767,2017-12-09T18:15:00+00:00,True,PO1,,14,SL Benfica,294,GD Estoril Praia,1465,3-1,none,none,RegularlyTerminated,,,,True,1
+2975433,2017-12-13T21:00:00+00:00,True,POPO,Round of 16,5,Rio Ave FC,2425,SL Benfica,294,3-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2883778,2017-12-17T20:15:00+00:00,True,PO1,,15,CD Tondela,7179,SL Benfica,294,1-5,none,none,RegularlyTerminated,,,,True,1
+2923570,2017-12-29T21:15:00+00:00,True,POCP,Group A,5,Vitória Setúbal FC,1085,SL Benfica,294,2-2,none,none,RegularlyTerminated,,,,True,1
+2883793,2018-01-03T21:30:00+00:00,True,PO1,,16,SL Benfica,294,Sporting CP,336,1-1,none,none,RegularlyTerminated,,,,True,1
+2883806,2018-01-07T16:00:00+00:00,True,PO1,,17,Moreirense FC,979,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,,True,1
+2884387,2018-01-13T20:30:00+00:00,True,PO1,,18,SC Braga,1075,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,,True,1
+2884400,2018-01-20T18:15:00+00:00,True,PO1,,19,SL Benfica,294,GD Chaves,3325,3-0,none,none,RegularlyTerminated,,,,True,1
+2884407,2018-01-29T21:00:00+00:00,True,PO1,,20,CF Os Belenenses,68608,SL Benfica,294,1-1,none,none,RegularlyTerminated,,,,True,1
+2884419,2018-02-03T18:15:00+00:00,True,PO1,,21,SL Benfica,294,Rio Ave FC,2425,5-1,none,none,RegularlyTerminated,,,,True,1
+2884423,2018-02-10T20:30:00+00:00,True,PO1,,22,Portimonense SAD,7378,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,,True,1
+2884437,2018-02-17T18:15:00+00:00,True,PO1,,23,SL Benfica,294,Boavista FC,2503,4-0,none,none,RegularlyTerminated,,,,True,1
+2884441,2018-02-24T20:30:00+00:00,True,PO1,,24,FC Paços de Ferreira,2995,SL Benfica,294,1-3,none,none,RegularlyTerminated,,,,True,1
+2884456,2018-03-03T18:15:00+00:00,True,PO1,,25,SL Benfica,294,CS Marítimo,1301,5-0,none,none,RegularlyTerminated,,,,True,1
+2884458,2018-03-10T18:15:00+00:00,True,PO1,,26,SL Benfica,294,Desportivo Aves (- 2020),3336,2-0,none,none,RegularlyTerminated,,,,True,1
+2884469,2018-03-17T18:15:00+00:00,True,PO1,,27,CD Feirense,3349,SL Benfica,294,0-2,none,none,RegularlyTerminated,,,,True,1
+2884482,2018-03-31T17:15:00+00:00,True,PO1,,28,SL Benfica,294,Vitória Guimarães SC,2420,2-0,none,none,RegularlyTerminated,,,,True,1
+2884487,2018-04-07T19:30:00+00:00,True,PO1,,29,Vitória Setúbal FC,1085,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,,True,1
+2884498,2018-04-15T17:00:00+00:00,True,PO1,,30,SL Benfica,294,FC Porto,720,0-1,none,none,RegularlyTerminated,,,,True,1
+2884505,2018-04-21T19:30:00+00:00,True,PO1,,31,GD Estoril Praia,1465,SL Benfica,294,1-2,none,none,RegularlyTerminated,,,,True,1
+2884516,2018-04-28T17:15:00+00:00,True,PO1,,32,SL Benfica,294,CD Tondela,7179,2-3,none,none,RegularlyTerminated,,,,True,1
+2884522,2018-05-05T19:30:00+00:00,True,PO1,,33,Sporting CP,336,SL Benfica,294,0-0,none,none,RegularlyTerminated,,,,True,1
+2884535,2018-05-13T17:00:00+00:00,True,PO1,,34,SL Benfica,294,Moreirense FC,979,1-0,none,none,RegularlyTerminated,,,,True,1
+3050176,2018-08-11T16:30:00+00:00,True,GB1,,1,Wolverhampton Wanderers,543,Everton FC,29,2-2,none,none,RegularlyTerminated,,,,True,1
+3050183,2018-08-18T14:00:00+00:00,True,GB1,,2,Leicester City,1003,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3050196,2018-08-25T11:30:00+00:00,True,GB1,,3,Wolverhampton Wanderers,543,Manchester City,281,1-1,none,none,RegularlyTerminated,,,,True,1
+3050206,2018-09-01T14:00:00+00:00,True,GB1,,4,West Ham United,379,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3050216,2018-09-16T12:30:00+00:00,True,GB1,,5,Wolverhampton Wanderers,543,Burnley FC,1132,1-0,none,none,RegularlyTerminated,,,,True,1
+3050225,2018-09-22T14:00:00+00:00,True,GB1,,6,Manchester United,985,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3050236,2018-09-29T14:00:00+00:00,True,GB1,,7,Wolverhampton Wanderers,543,Southampton FC,180,2-0,none,none,RegularlyTerminated,,,,True,1
+3050239,2018-10-06T14:00:00+00:00,True,GB1,,8,Crystal Palace,873,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3050256,2018-10-20T14:00:00+00:00,True,GB1,,9,Wolverhampton Wanderers,543,Watford FC,1010,0-2,none,none,RegularlyTerminated,,,,True,1
+3050257,2018-10-27T14:00:00+00:00,True,GB1,,10,Brighton & Hove Albion,1237,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3050276,2018-11-03T19:45:00+00:00,True,GB1,,11,Wolverhampton Wanderers,543,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,,True,1
+3050277,2018-11-11T16:30:00+00:00,True,GB1,,12,Arsenal FC,11,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3050296,2018-11-25T16:00:00+00:00,True,GB1,,13,Wolverhampton Wanderers,543,Huddersfield Town,1110,0-2,none,none,RegularlyTerminated,,,,True,1
+3050298,2018-11-30T20:00:00+00:00,True,GB1,,14,Cardiff City,603,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+3050313,2018-12-05T19:45:00+00:00,True,GB1,,15,Wolverhampton Wanderers,543,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,,True,1
+3050325,2018-12-09T16:00:00+00:00,True,GB1,,16,Newcastle United,762,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3050336,2018-12-15T15:00:00+00:00,True,GB1,,17,Wolverhampton Wanderers,543,AFC Bournemouth,989,2-0,none,none,RegularlyTerminated,,,,True,1
+3050346,2018-12-21T20:00:00+00:00,True,GB1,,18,Wolverhampton Wanderers,543,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3050420,2018-12-26T12:30:00+00:00,True,GB1,,19,Fulham FC,931,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3050355,2018-12-29T15:00:00+00:00,True,GB1,,20,Tottenham Hotspur,148,Wolverhampton Wanderers,543,1-3,none,none,RegularlyTerminated,,,,True,1
+3050366,2019-01-02T19:45:00+00:00,True,GB1,,21,Wolverhampton Wanderers,543,Crystal Palace,873,0-2,none,none,RegularlyTerminated,,,,True,1
+3136619,2019-01-07T19:45:00+00:00,True,FAC,Third Round,5,Wolverhampton Wanderers,543,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+3050374,2019-01-14T20:00:00+00:00,True,GB1,,22,Manchester City,281,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,,True,1
+3050386,2019-01-19T12:30:00+00:00,True,GB1,,23,Wolverhampton Wanderers,543,Leicester City,1003,4-3,none,none,RegularlyTerminated,,,,True,1
+3147868,2019-01-26T15:00:00+00:00,True,FAC,Fourth Round,7,Shrewsbury Town,3054,Wolverhampton Wanderers,543,2-2,none,none,RegularlyTerminated,,,,True,1
+3050391,2019-01-29T19:45:00+00:00,True,GB1,,24,Wolverhampton Wanderers,543,West Ham United,379,3-0,none,none,RegularlyTerminated,,,,True,1
+3050402,2019-02-02T15:00:00+00:00,True,GB1,,25,Everton FC,29,Wolverhampton Wanderers,543,1-3,none,none,RegularlyTerminated,,,,True,1
+3151384,2019-02-05T19:45:00+00:00,True,FAC,4th round deciders,8,Wolverhampton Wanderers,543,Shrewsbury Town,3054,3-2,none,none,RegularlyTerminated,,,,True,1
+3050416,2019-02-11T20:00:00+00:00,True,GB1,,26,Wolverhampton Wanderers,543,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,,True,1
+3156267,2019-02-17T13:00:00+00:00,True,FAC,Fifth Round,9,Bristol City,698,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3050428,2019-02-23T15:00:00+00:00,True,GB1,,27,AFC Bournemouth,989,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3050439,2019-02-26T19:45:00+00:00,True,GB1,,28,Huddersfield Town,1110,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3050456,2019-03-02T15:00:00+00:00,True,GB1,,29,Wolverhampton Wanderers,543,Cardiff City,603,2-0,none,none,RegularlyTerminated,,,,True,1
+3050459,2019-03-10T14:05:00+00:00,True,GB1,,30,Chelsea FC,631,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3159987,2019-03-16T19:55:00+00:00,True,FAC,Sixth Round,10,Wolverhampton Wanderers,543,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+3050487,2019-03-30T15:00:00+00:00,True,GB1,,32,Burnley FC,1132,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3050504,2019-04-02T18:45:00+00:00,True,GB1,,33,Wolverhampton Wanderers,543,Manchester United,985,2-1,none,none,RegularlyTerminated,,,,True,1
+3168581,2019-04-07T15:00:00+00:00,True,FAC,Semi-Finals,11,Watford FC,1010,Wolverhampton Wanderers,543,3-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+3050520,2019-04-13T14:00:00+00:00,True,GB1,,34,Southampton FC,180,Wolverhampton Wanderers,543,3-1,none,none,RegularlyTerminated,,,,True,1
+3050532,2019-04-20T14:00:00+00:00,True,GB1,,35,Wolverhampton Wanderers,543,Brighton & Hove Albion,1237,0-0,none,none,RegularlyTerminated,,,,True,1
+3050484,2019-04-24T18:45:00+00:00,True,GB1,,31,Wolverhampton Wanderers,543,Arsenal FC,11,3-1,none,none,RegularlyTerminated,,,,True,1
+3050542,2019-04-27T14:00:00+00:00,True,GB1,,36,Watford FC,1010,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3050560,2019-05-04T14:00:00+00:00,True,GB1,,37,Wolverhampton Wanderers,543,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+3050566,2019-05-12T14:00:00+00:00,True,GB1,,38,Liverpool FC,31,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3222997,2019-07-25T18:45:00+00:00,True,ELQ,Second Round 1st leg,5,Wolverhampton Wanderers,543,Crusaders FC,21532,2-0,none,none,RegularlyTerminated,,,,True,1
+3223034,2019-08-01T19:00:00+00:00,True,ELQ,Second Round 2nd leg,6,Crusaders FC,21532,Wolverhampton Wanderers,543,1-4,none,none,RegularlyTerminated,,,,True,1
+3232973,2019-08-08T16:00:00+00:00,True,ELQ,3rd round 1st leg,7,FC Pyunik Yerevan,10301,Wolverhampton Wanderers,543,0-4,none,none,RegularlyTerminated,,,,True,1
+3194826,2019-08-11T13:00:00+00:00,True,GB1,,1,Leicester City,1003,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3232974,2019-08-15T18:45:00+00:00,True,ELQ,3rd round 2nd leg,8,Wolverhampton Wanderers,543,FC Pyunik Yerevan,10301,4-0,none,none,RegularlyTerminated,,,,True,1
+3219094,2019-08-19T19:00:00+00:00,True,GB1,,2,Wolverhampton Wanderers,543,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+3244610,2019-08-22T19:00:00+00:00,True,ELQ,Qualifying Round 1st leg,9,Torino FC,416,Wolverhampton Wanderers,543,2-3,none,none,RegularlyTerminated,,,,True,1
+3219428,2019-08-25T15:30:00+00:00,True,GB1,,3,Wolverhampton Wanderers,543,Burnley FC,1132,1-1,none,none,RegularlyTerminated,,,,True,1
+3244611,2019-08-29T18:45:00+00:00,True,ELQ,Qualifying Round 2nd leg,10,Wolverhampton Wanderers,543,Torino FC,416,2-1,none,none,RegularlyTerminated,,,,True,1
+3219083,2019-09-01T13:00:00+00:00,True,GB1,,4,Everton FC,29,Wolverhampton Wanderers,543,3-2,none,none,RegularlyTerminated,,,,True,1
+3219416,2019-09-14T14:00:00+00:00,True,GB1,,5,Wolverhampton Wanderers,543,Chelsea FC,631,2-5,none,none,RegularlyTerminated,,,,True,1
+3252434,2019-09-19T19:00:00+00:00,True,EL,Group K,1,Wolverhampton Wanderers,543,SC Braga,1075,0-1,none,none,RegularlyTerminated,,,,True,1
+3219413,2019-09-22T13:00:00+00:00,True,GB1,,6,Crystal Palace,873,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3219403,2019-09-28T14:00:00+00:00,True,GB1,,7,Wolverhampton Wanderers,543,Watford FC,1010,2-0,none,none,RegularlyTerminated,,,,True,1
+3252458,2019-10-03T16:55:00+00:00,True,EL,Group K,2,Beşiktaş JK,114,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3219401,2019-10-06T13:00:00+00:00,True,GB1,,8,Manchester City,281,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3219388,2019-10-19T14:00:00+00:00,True,GB1,,9,Wolverhampton Wanderers,543,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,,True,1
+3252483,2019-10-24T16:55:00+00:00,True,EL,Group K,3,Slovan Bratislava,540,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3219380,2019-10-27T14:00:00+00:00,True,GB1,,10,Newcastle United,762,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3219371,2019-11-02T15:00:00+00:00,True,GB1,,11,Arsenal FC,11,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3252506,2019-11-07T20:00:00+00:00,True,EL,Group K,4,Wolverhampton Wanderers,543,Slovan Bratislava,540,1-0,none,none,RegularlyTerminated,,,,True,1
+3219352,2019-11-10T14:00:00+00:00,True,GB1,,12,Wolverhampton Wanderers,543,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,,True,1
+3219358,2019-11-23T15:00:00+00:00,True,GB1,,13,AFC Bournemouth,989,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3252530,2019-11-28T17:55:00+00:00,True,EL,Group K,5,SC Braga,1075,Wolverhampton Wanderers,543,3-3,none,none,RegularlyTerminated,,,,True,1
+3219332,2019-12-01T14:00:00+00:00,True,GB1,,14,Wolverhampton Wanderers,543,Sheffield United,350,1-1,none,none,RegularlyTerminated,,,,True,1
+3219337,2019-12-04T19:30:00+00:00,True,GB1,,15,Wolverhampton Wanderers,543,West Ham United,379,2-0,none,none,RegularlyTerminated,,,,True,1
+3219327,2019-12-08T16:30:00+00:00,True,GB1,,16,Brighton & Hove Albion,1237,Wolverhampton Wanderers,543,2-2,none,none,RegularlyTerminated,,,,True,1
+3219300,2019-12-15T14:00:00+00:00,True,GB1,,17,Wolverhampton Wanderers,543,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,,True,1
+3219289,2019-12-21T15:00:00+00:00,True,GB1,,18,Norwich City,1123,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3219292,2019-12-27T19:45:00+00:00,True,GB1,,19,Wolverhampton Wanderers,543,Manchester City,281,3-2,none,none,RegularlyTerminated,,,,True,1
+3219294,2019-12-29T16:30:00+00:00,True,GB1,,20,Liverpool FC,31,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3219259,2020-01-01T15:00:00+00:00,True,GB1,,21,Watford FC,1010,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+3300781,2020-01-04T17:31:00+00:00,True,FAC,Third Round,5,Wolverhampton Wanderers,543,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+3219250,2020-01-11T15:00:00+00:00,True,GB1,,22,Wolverhampton Wanderers,543,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,,True,1
+3305453,2020-01-15T19:45:00+00:00,True,FAC,Third Round Replay,6,Manchester United,985,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3219247,2020-01-18T15:00:00+00:00,True,GB1,,23,Southampton FC,180,Wolverhampton Wanderers,543,2-3,none,none,RegularlyTerminated,,,,True,1
+3219248,2020-01-23T20:00:00+00:00,True,GB1,,24,Wolverhampton Wanderers,543,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3219242,2020-02-01T17:30:00+00:00,True,GB1,,25,Manchester United,985,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3219187,2020-02-14T20:00:00+00:00,True,GB1,,26,Wolverhampton Wanderers,543,Leicester City,1003,0-0,none,none,RegularlyTerminated,,,,True,1
+3291983,2020-02-20T20:00:00+00:00,True,EL,intermediate stage 1st leg,7,Wolverhampton Wanderers,543,RCD Espanyol Barcelona,714,4-0,none,none,RegularlyTerminated,2nd,3291999,3-2,True,1
+3219212,2020-02-23T14:00:00+00:00,True,GB1,,27,Wolverhampton Wanderers,543,Norwich City,1123,3-0,none,none,RegularlyTerminated,,,,True,1
+3291999,2020-02-27T17:55:00+00:00,True,EL,intermediate stage 2nd leg,8,RCD Espanyol Barcelona,714,Wolverhampton Wanderers,543,3-2,none,none,RegularlyTerminated,1st,3291983,4-0,True,1
+3219202,2020-03-01T14:00:00+00:00,True,GB1,,28,Tottenham Hotspur,148,Wolverhampton Wanderers,543,2-3,none,none,RegularlyTerminated,,,,True,1
+3219145,2020-03-07T15:00:00+00:00,True,GB1,,29,Wolverhampton Wanderers,543,Brighton & Hove Albion,1237,0-0,none,none,RegularlyTerminated,,,,True,1
+3328542,2020-03-12T20:00:00+00:00,True,EL,Last 16 1st Leg,9,Olympiacos Piraeus,683,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,2nd,3328546,1-0,True,1
+3219164,2020-06-20T16:30:00+00:00,True,GB1,,30,West Ham United,379,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3219175,2020-06-24T17:00:00+00:00,True,GB1,,31,Wolverhampton Wanderers,543,AFC Bournemouth,989,1-0,none,none,RegularlyTerminated,,,,True,1
+3219179,2020-06-27T11:30:00+00:00,True,GB1,,32,Aston Villa,405,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3219205,2020-07-04T16:30:00+00:00,True,GB1,,33,Wolverhampton Wanderers,543,Arsenal FC,11,0-2,none,none,RegularlyTerminated,,,,True,1
+3219194,2020-07-08T17:00:00+00:00,True,GB1,,34,Sheffield United,350,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3219111,2020-07-12T11:00:00+00:00,True,GB1,,35,Wolverhampton Wanderers,543,Everton FC,29,3-0,none,none,RegularlyTerminated,,,,True,1
+3219129,2020-07-15T17:00:00+00:00,True,GB1,,36,Burnley FC,1132,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3219147,2020-07-20T19:15:00+00:00,True,GB1,,37,Wolverhampton Wanderers,543,Crystal Palace,873,2-0,none,none,RegularlyTerminated,,,,True,1
+3219105,2020-07-26T15:00:00+00:00,True,GB1,,38,Chelsea FC,631,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3328546,2020-08-06T19:00:00+00:00,True,EL,Last 16 2nd Leg,10,Wolverhampton Wanderers,543,Olympiacos Piraeus,683,1-0,none,none,RegularlyTerminated,1st,3328542,1-1,True,1
+3412696,2020-08-11T19:00:00+00:00,True,EL,Quarter-Finals,11,Wolverhampton Wanderers,543,Sevilla FC,368,0-1,none,none,RegularlyTerminated,,,,True,1
+3420827,2020-09-14T17:00:00+00:00,True,GB1,,1,Sheffield United,350,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3447600,2020-09-17T18:00:00+00:00,True,CGB,Second Round,2,Wolverhampton Wanderers,543,Stoke City,512,0-1,none,none,RegularlyTerminated,,,,True,1
+3420847,2020-09-21T19:15:00+00:00,True,GB1,,2,Wolverhampton Wanderers,543,Manchester City,281,1-3,none,none,RegularlyTerminated,,,,True,1
+3421702,2020-09-27T18:00:00+00:00,True,GB1,,3,West Ham United,379,Wolverhampton Wanderers,543,4-0,none,none,RegularlyTerminated,,,,True,1
+3421712,2020-10-04T13:00:00+00:00,True,GB1,,4,Wolverhampton Wanderers,543,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+3421716,2020-10-19T19:00:00+00:00,True,GB1,,5,Leeds United,399,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3421732,2020-10-25T16:30:00+00:00,True,GB1,,6,Wolverhampton Wanderers,543,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,,True,1
+3421742,2020-10-30T20:00:00+00:00,True,GB1,,7,Wolverhampton Wanderers,543,Crystal Palace,873,2-0,none,none,RegularlyTerminated,,,,True,1
+3421748,2020-11-08T14:00:00+00:00,True,GB1,,8,Leicester City,1003,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3421762,2020-11-23T20:00:00+00:00,True,GB1,,9,Wolverhampton Wanderers,543,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,,True,1
+3421763,2020-11-29T19:15:00+00:00,True,GB1,,10,Arsenal FC,11,Wolverhampton Wanderers,543,1-2,none,none,RegularlyTerminated,,,,True,1
+3583480,2021-08-14T14:00:00+00:00,True,GB1,,1,Leicester City,1003,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3583528,2021-08-22T13:00:00+00:00,True,GB1,,2,Wolverhampton Wanderers,543,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,,True,1
+3592000,2021-08-29T15:30:00+00:00,True,GB1,,3,Wolverhampton Wanderers,543,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+3592030,2021-09-11T14:00:00+00:00,True,GB1,,4,Watford FC,1010,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3591970,2021-09-18T11:30:00+00:00,True,GB1,,5,Wolverhampton Wanderers,543,Brentford FC,1148,0-2,none,none,RegularlyTerminated,,,,True,1
+3591989,2021-09-26T13:00:00+00:00,True,GB1,,6,Southampton FC,180,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3592010,2021-10-02T14:00:00+00:00,True,GB1,,7,Wolverhampton Wanderers,543,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,,True,1
+3592012,2021-10-16T14:00:00+00:00,True,GB1,,8,Aston Villa,405,Wolverhampton Wanderers,543,2-3,none,none,RegularlyTerminated,,,,True,1
+3592047,2021-10-23T14:00:00+00:00,True,GB1,,9,Leeds United,399,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3591980,2021-11-01T20:00:00+00:00,True,GB1,,10,Wolverhampton Wanderers,543,Everton FC,29,2-1,none,none,RegularlyTerminated,,,,True,1
+3591955,2021-11-06T15:00:00+00:00,True,GB1,,11,Crystal Palace,873,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3592040,2021-11-20T15:00:00+00:00,True,GB1,,12,Wolverhampton Wanderers,543,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+3592100,2021-11-27T15:00:00+00:00,True,GB1,,13,Norwich City,1123,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3592137,2021-12-01T19:30:00+00:00,True,GB1,,14,Wolverhampton Wanderers,543,Burnley FC,1132,0-0,none,none,RegularlyTerminated,,,,True,1
+3592070,2021-12-04T15:00:00+00:00,True,GB1,,15,Wolverhampton Wanderers,543,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3592079,2021-12-11T12:30:00+00:00,True,GB1,,16,Manchester City,281,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3592090,2021-12-19T14:00:00+00:00,True,GB1,,18,Wolverhampton Wanderers,543,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,,True,1
+3592308,2022-01-03T17:30:00+00:00,True,GB1,,21,Manchester United,985,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3710357,2022-01-09T14:00:00+00:00,True,FAC,Third Round,5,Wolverhampton Wanderers,543,Sheffield United,350,3-0,none,none,RegularlyTerminated,,,,True,1
+3592120,2022-01-15T15:00:00+00:00,True,GB1,,22,Wolverhampton Wanderers,543,Southampton FC,180,3-1,none,none,RegularlyTerminated,,,,True,1
+3729282,2022-02-05T15:00:00+00:00,True,FAC,Fourth Round,6,Wolverhampton Wanderers,543,Norwich City,1123,0-1,none,none,RegularlyTerminated,,,,True,1
+3592228,2022-02-10T19:45:00+00:00,True,GB1,,24,Wolverhampton Wanderers,543,Arsenal FC,11,0-1,none,none,RegularlyTerminated,,,,True,1
+3592256,2022-02-13T14:00:00+00:00,True,GB1,,25,Tottenham Hotspur,148,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+3592110,2022-02-20T16:30:00+00:00,True,GB1,,26,Wolverhampton Wanderers,543,Leicester City,1003,2-1,none,none,RegularlyTerminated,,,,True,1
+3592158,2022-02-24T19:45:00+00:00,True,GB1,,20,Arsenal FC,11,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+3592293,2022-02-27T14:00:00+00:00,True,GB1,,27,West Ham United,379,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3592150,2022-03-05T15:00:00+00:00,True,GB1,,28,Wolverhampton Wanderers,543,Crystal Palace,873,0-2,none,none,RegularlyTerminated,,,,True,1
+3592279,2022-03-10T19:30:00+00:00,True,GB1,,19,Wolverhampton Wanderers,543,Watford FC,1010,4-0,none,none,RegularlyTerminated,,,,True,1
+3592211,2022-03-13T14:00:00+00:00,True,GB1,,29,Everton FC,29,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+3592271,2022-03-18T20:00:00+00:00,True,GB1,,30,Wolverhampton Wanderers,543,Leeds United,399,2-3,none,none,RegularlyTerminated,,,,True,1
+3592204,2022-04-24T13:00:00+00:00,True,GB1,,34,Burnley FC,1132,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3592281,2022-04-30T14:00:00+00:00,True,GB1,,35,Wolverhampton Wanderers,543,Brighton & Hove Albion,1237,0-3,none,none,RegularlyTerminated,,,,True,1
+3592213,2022-05-07T14:00:00+00:00,True,GB1,,36,Chelsea FC,631,Wolverhampton Wanderers,543,2-2,none,none,RegularlyTerminated,,,,True,1
+3592282,2022-05-11T19:15:00+00:00,True,GB1,,33,Wolverhampton Wanderers,543,Manchester City,281,1-5,none,none,RegularlyTerminated,,,,True,1
+3592278,2022-05-15T13:00:00+00:00,True,GB1,,37,Wolverhampton Wanderers,543,Norwich City,1123,1-1,none,none,RegularlyTerminated,,,,True,1
+3592241,2022-05-22T15:00:00+00:00,True,GB1,,38,Liverpool FC,31,Wolverhampton Wanderers,543,3-1,none,none,RegularlyTerminated,,,,True,1
+3837842,2022-08-20T11:30:00+00:00,True,GB1,,3,Tottenham Hotspur,148,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3903128,2022-08-23T18:45:00+00:00,True,CGB,Second Round,2,Wolverhampton Wanderers,543,Preston North End,466,2-1,none,none,RegularlyTerminated,,,,True,1
+3837853,2022-08-28T13:00:00+00:00,True,GB1,,4,Wolverhampton Wanderers,543,Newcastle United,762,1-1,none,none,RegularlyTerminated,,,,True,1
+3837854,2022-08-31T18:30:00+00:00,True,GB1,,5,AFC Bournemouth,989,Wolverhampton Wanderers,543,0-0,none,none,RegularlyTerminated,,,,True,1
+3959878,2022-12-20T19:45:00+00:00,True,CGB,Fourth Round,4,Wolverhampton Wanderers,543,Gillingham FC,2814,2-0,none,none,RegularlyTerminated,,,,True,1
+3838271,2022-12-31T12:30:00+00:00,True,GB1,,18,Wolverhampton Wanderers,543,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+3974039,2023-01-07T20:00:00+00:00,True,FAC,Third Round,5,Liverpool FC,31,Wolverhampton Wanderers,543,2-2,none,none,RegularlyTerminated,,,,True,1
+3989306,2023-01-11T19:45:00+00:00,True,CGB,Quarter-Finals,5,Nottingham Forest,703,Wolverhampton Wanderers,543,5-4,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3838795,2023-01-14T15:00:00+00:00,True,GB1,,20,Wolverhampton Wanderers,543,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+3999705,2023-01-17T19:45:00+00:00,True,FAC,Third Round Replay,6,Wolverhampton Wanderers,543,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3838785,2023-01-22T14:00:00+00:00,True,GB1,,21,Manchester City,281,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,,True,1
+3838777,2023-02-04T15:00:00+00:00,True,GB1,,22,Wolverhampton Wanderers,543,Liverpool FC,31,3-0,none,none,RegularlyTerminated,,,,True,1
+3838758,2023-02-18T15:00:00+00:00,True,GB1,,24,Wolverhampton Wanderers,543,AFC Bournemouth,989,0-1,none,none,RegularlyTerminated,,,,True,1
+3838744,2023-02-24T20:00:00+00:00,True,GB1,,25,Fulham FC,931,Wolverhampton Wanderers,543,1-1,none,none,RegularlyTerminated,,,,True,1
+3837994,2023-03-01T20:00:00+00:00,True,GB1,,7,Liverpool FC,31,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3838731,2023-03-04T15:00:00+00:00,True,GB1,,26,Wolverhampton Wanderers,543,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,,True,1
+3838728,2023-03-12T16:30:00+00:00,True,GB1,,27,Newcastle United,762,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+3838720,2023-03-18T15:00:00+00:00,True,GB1,,28,Wolverhampton Wanderers,543,Leeds United,399,2-4,none,none,RegularlyTerminated,,,,True,1
+3838621,2023-05-13T14:00:00+00:00,True,GB1,,36,Manchester United,985,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3838593,2023-05-28T15:30:00+00:00,True,GB1,,38,Arsenal FC,11,Wolverhampton Wanderers,543,5-0,none,none,RegularlyTerminated,,,,True,1
+4087928,2023-08-12T14:00:00+00:00,True,GB1,,1,Everton FC,29,Fulham FC,931,0-1,none,none,RegularlyTerminated,,,,True,1
+4087936,2023-08-19T14:00:00+00:00,True,GB1,,2,Fulham FC,931,Brentford FC,1148,0-3,none,none,RegularlyTerminated,,,,True,1
+4087945,2023-08-26T14:00:00+00:00,True,GB1,,3,Arsenal FC,11,Fulham FC,931,2-2,none,none,RegularlyTerminated,,,,True,1
+4164109,2023-08-29T18:45:00+00:00,True,CGB,Second Round,2,Fulham FC,931,Tottenham Hotspur,148,6-4,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+4087962,2023-09-02T14:00:00+00:00,True,GB1,,4,Manchester City,281,Fulham FC,931,5-1,none,none,RegularlyTerminated,,,,True,1
+4087973,2023-09-16T14:00:00+00:00,True,GB1,,5,Fulham FC,931,Luton Town,1031,1-0,none,none,RegularlyTerminated,,,,True,1
+4095067,2023-09-23T14:00:00+00:00,True,GB1,,6,Crystal Palace,873,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+4095139,2023-10-02T19:00:00+00:00,True,GB1,,7,Fulham FC,931,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,,True,1
+4095165,2023-10-23T19:00:00+00:00,True,GB1,,9,Tottenham Hotspur,148,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+4095169,2023-10-29T14:00:00+00:00,True,GB1,,10,Brighton & Hove Albion,1237,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,,True,1
+4220942,2023-11-01T19:45:00+00:00,True,CGB,Fourth Round,4,Ipswich Town,677,Fulham FC,931,1-3,none,none,RegularlyTerminated,,,,True,1
+4095179,2023-11-04T12:30:00+00:00,True,GB1,,11,Fulham FC,931,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+4095188,2023-11-12T14:00:00+00:00,True,GB1,,12,Aston Villa,405,Fulham FC,931,3-1,none,none,RegularlyTerminated,,,,True,1
+4095199,2023-11-27T20:00:00+00:00,True,GB1,,13,Fulham FC,931,Wolverhampton Wanderers,543,3-2,none,none,RegularlyTerminated,,,,True,1
+4095211,2023-12-03T14:00:00+00:00,True,GB1,,14,Liverpool FC,31,Fulham FC,931,4-3,none,none,RegularlyTerminated,,,,True,1
+4095219,2023-12-06T19:30:00+00:00,True,GB1,,15,Fulham FC,931,Nottingham Forest,703,5-0,none,none,RegularlyTerminated,,,,True,1
+4095230,2023-12-10T14:00:00+00:00,True,GB1,,16,Fulham FC,931,West Ham United,379,5-0,none,none,RegularlyTerminated,,,,True,1
+4095243,2023-12-16T15:00:00+00:00,True,GB1,,17,Newcastle United,762,Fulham FC,931,3-0,none,none,RegularlyTerminated,,,,True,1
+4095268,2023-12-31T14:00:00+00:00,True,GB1,,20,Fulham FC,931,Arsenal FC,11,2-1,none,none,RegularlyTerminated,,,,True,1
+4246516,2024-01-10T20:00:00+00:00,True,CGB,Semi-Finals 1st Leg,6,Liverpool FC,31,Fulham FC,931,2-1,none,none,RegularlyTerminated,2nd,4246518,1-1,True,1
+4095281,2024-01-13T12:30:00+00:00,True,GB1,,21,Chelsea FC,631,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+4246518,2024-01-24T20:00:00+00:00,True,CGB,Semi-Finals 2nd Leg,7,Fulham FC,931,Liverpool FC,31,1-1,none,none,RegularlyTerminated,1st,4246516,2-1,True,1
+4268998,2024-01-27T19:00:00+00:00,True,FAC,Fourth Round,7,Fulham FC,931,Newcastle United,762,0-2,none,none,RegularlyTerminated,,,,True,1
+4095287,2024-01-30T19:45:00+00:00,True,GB1,,22,Fulham FC,931,Everton FC,29,0-0,none,none,RegularlyTerminated,,,,True,1
+4095365,2024-03-16T17:30:00+00:00,True,GB1,,29,Fulham FC,931,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,,True,1
+4095378,2024-03-30T15:00:00+00:00,True,GB1,,30,Sheffield United,350,Fulham FC,931,3-3,none,none,RegularlyTerminated,,,,True,1
+4095394,2024-04-06T14:00:00+00:00,True,GB1,,32,Fulham FC,931,Newcastle United,762,0-1,none,none,RegularlyTerminated,,,,True,1
+4095431,2024-05-04T14:00:00+00:00,True,GB1,,36,Brentford FC,1148,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+4095459,2024-05-19T15:00:00+00:00,True,GB1,,38,Luton Town,1031,Fulham FC,931,2-4,none,none,RegularlyTerminated,,,,True,1
+4361261,2024-08-16T19:00:00+00:00,True,GB1,,1,Manchester United,985,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+4361275,2024-08-24T14:00:00+00:00,True,GB1,,2,Fulham FC,931,Leicester City,1003,2-1,none,none,RegularlyTerminated,,,,True,1
+4436227,2024-08-27T19:00:00+00:00,True,CGB,Second Round,2,Birmingham City,337,Fulham FC,931,0-2,none,none,RegularlyTerminated,,,,True,1
+4361294,2024-08-31T14:00:00+00:00,True,GB1,,3,Ipswich Town,677,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,,True,1
+4361354,2024-09-14T14:00:00+00:00,True,GB1,,4,Fulham FC,931,West Ham United,379,1-1,none,none,RegularlyTerminated,,,,True,1
+4448973,2024-09-17T18:45:00+00:00,True,CGB,Third Round,3,Preston North End,466,Fulham FC,931,17-16,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+4361363,2024-09-21T14:00:00+00:00,True,GB1,,5,Fulham FC,931,Newcastle United,762,3-1,none,none,RegularlyTerminated,,,,True,1
+4361378,2024-09-28T14:00:00+00:00,True,GB1,,6,Nottingham Forest,703,Fulham FC,931,0-1,none,none,RegularlyTerminated,,,,True,1
+4361388,2024-10-05T14:00:00+00:00,True,GB1,,7,Manchester City,281,Fulham FC,931,3-2,none,none,RegularlyTerminated,,,,True,1
+4361391,2024-10-19T14:00:00+00:00,True,GB1,,8,Fulham FC,931,Aston Villa,405,1-3,none,none,RegularlyTerminated,,,,True,1
+4361405,2024-10-26T16:30:00+00:00,True,GB1,,9,Everton FC,29,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,,True,1
+4361411,2024-11-04T20:00:00+00:00,True,GB1,,10,Fulham FC,931,Brentford FC,1148,2-1,none,none,RegularlyTerminated,,,,True,1
+4361423,2024-11-09T15:00:00+00:00,True,GB1,,11,Crystal Palace,873,Fulham FC,931,0-2,none,none,RegularlyTerminated,,,,True,1
+4361434,2024-11-23T15:00:00+00:00,True,GB1,,12,Fulham FC,931,Wolverhampton Wanderers,543,1-4,none,none,RegularlyTerminated,,,,True,1
+4361447,2024-12-01T13:30:00+00:00,True,GB1,,13,Tottenham Hotspur,148,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,,True,1
+4361454,2024-12-05T19:30:00+00:00,True,GB1,,14,Fulham FC,931,Brighton & Hove Albion,1237,3-1,none,none,RegularlyTerminated,,,,True,1
+4361464,2024-12-08T14:00:00+00:00,True,GB1,,15,Fulham FC,931,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,,True,1
+4361474,2024-12-14T15:00:00+00:00,True,GB1,,16,Liverpool FC,31,Fulham FC,931,2-2,none,none,RegularlyTerminated,,,,True,1
+4361484,2024-12-22T14:00:00+00:00,True,GB1,,17,Fulham FC,931,Southampton FC,180,0-0,none,none,RegularlyTerminated,,,,True,1
+4361493,2024-12-26T15:00:00+00:00,True,GB1,,18,Chelsea FC,631,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,,True,1
+4361504,2024-12-29T15:00:00+00:00,True,GB1,,19,Fulham FC,931,AFC Bournemouth,989,2-2,none,none,RegularlyTerminated,,,,True,1
+4361513,2025-01-05T14:00:00+00:00,True,GB1,,20,Fulham FC,931,Ipswich Town,677,2-2,none,none,RegularlyTerminated,,,,True,1
+4502596,2025-01-09T19:45:00+00:00,True,FAC,Third Round,3,Fulham FC,931,Watford FC,1010,4-1,none,none,RegularlyTerminated,,,,True,1
+4361526,2025-01-14T19:30:00+00:00,True,GB1,,21,West Ham United,379,Fulham FC,931,3-2,none,none,RegularlyTerminated,,,,True,1
+4362733,2025-01-18T15:00:00+00:00,True,GB1,,22,Leicester City,1003,Fulham FC,931,0-2,none,none,RegularlyTerminated,,,,True,1
+4362742,2025-01-26T19:00:00+00:00,True,GB1,,23,Fulham FC,931,Manchester United,985,0-1,none,none,RegularlyTerminated,,,,True,1
+4362755,2025-02-01T15:00:00+00:00,True,GB1,,24,Newcastle United,762,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,,True,1
+4362761,2025-02-15T15:00:00+00:00,True,GB1,,25,Fulham FC,931,Nottingham Forest,703,2-1,none,none,RegularlyTerminated,,,,True,1
+4362772,2025-02-22T15:00:00+00:00,True,GB1,,26,Fulham FC,931,Crystal Palace,873,0-2,none,none,RegularlyTerminated,,,,True,1
+4362783,2025-02-25T19:30:00+00:00,True,GB1,,27,Wolverhampton Wanderers,543,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,,True,1
+4562599,2025-03-02T16:30:00+00:00,True,FAC,Fifth Round,5,Manchester United,985,Fulham FC,931,4-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+4362789,2025-03-08T15:00:00+00:00,True,GB1,,28,Brighton & Hove Albion,1237,Fulham FC,931,2-1,none,none,RegularlyTerminated,,,,True,1
+4362802,2025-03-16T13:30:00+00:00,True,GB1,,29,Fulham FC,931,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,,True,1
+4572895,2025-03-29T12:15:00+00:00,True,FAC,Quarter-Finals,6,Fulham FC,931,Crystal Palace,873,0-3,none,none,RegularlyTerminated,,,,True,1
+4362809,2025-04-01T18:45:00+00:00,True,GB1,,30,Arsenal FC,11,Fulham FC,931,2-1,none,none,RegularlyTerminated,,,,True,1
+4362822,2025-04-06T13:00:00+00:00,True,GB1,,31,Fulham FC,931,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+4362828,2025-04-14T19:00:00+00:00,True,GB1,,32,AFC Bournemouth,989,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+4362842,2025-04-20T13:00:00+00:00,True,GB1,,33,Fulham FC,931,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,,True,1
+4362856,2025-04-26T14:00:00+00:00,True,GB1,,34,Southampton FC,180,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,,True,1
+4362859,2025-05-03T11:30:00+00:00,True,GB1,,35,Aston Villa,405,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+4362869,2025-05-10T14:00:00+00:00,True,GB1,,36,Fulham FC,931,Everton FC,29,1-3,none,none,RegularlyTerminated,,,,True,1
+4362880,2025-05-18T14:00:00+00:00,True,GB1,,37,Brentford FC,1148,Fulham FC,931,2-3,none,none,RegularlyTerminated,,,,True,1
+4361531,2025-05-25T15:00:00+00:00,True,GB1,,38,Fulham FC,931,Manchester City,281,0-2,none,none,RegularlyTerminated,,,,True,1
+4625777,2025-08-16T14:00:00+00:00,True,GB1,,1,Brighton & Hove Albion,1237,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,,True,1
+4625787,2025-08-24T15:30:00+00:00,True,GB1,,2,Fulham FC,931,Manchester United,985,1-1,none,none,RegularlyTerminated,,,,True,1
+4709800,2025-08-27T18:45:00+00:00,True,CGB,Second Round,3,Fulham FC,931,Bristol City,698,2-0,none,none,RegularlyTerminated,,,,True,1
+4625796,2025-08-30T11:30:00+00:00,True,GB1,,3,Chelsea FC,631,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+4625810,2025-09-13T14:00:00+00:00,True,GB1,,4,Fulham FC,931,Leeds United,399,1-0,none,none,RegularlyTerminated,,,,True,1
+4625818,2025-09-20T19:00:00+00:00,True,GB1,,5,Fulham FC,931,Brentford FC,1148,3-1,none,none,RegularlyTerminated,,,,True,1
+4715844,2025-09-23T18:45:00+00:00,True,CGB,Third Round,4,Fulham FC,931,Cambridge United,986,1-0,none,none,RegularlyTerminated,,,,True,1
+4625824,2025-09-28T13:00:00+00:00,True,GB1,,6,Aston Villa,405,Fulham FC,931,3-1,none,none,RegularlyTerminated,,,,True,1
+4625847,2025-10-18T16:30:00+00:00,True,GB1,,8,Fulham FC,931,Arsenal FC,11,0-1,none,none,RegularlyTerminated,,,,True,1
+4625862,2025-10-25T14:00:00+00:00,True,GB1,,9,Newcastle United,762,Fulham FC,931,2-1,none,none,RegularlyTerminated,,,,True,1
+4740848,2025-10-28T19:45:00+00:00,True,CGB,Fourth Round,5,Wycombe Wanderers,2805,Fulham FC,931,5-6,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+4625867,2025-11-01T15:00:00+00:00,True,GB1,,10,Fulham FC,931,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,,True,1
+4625878,2025-11-08T15:00:00+00:00,True,GB1,,11,Everton FC,29,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+4625888,2025-11-22T15:00:00+00:00,True,GB1,,12,Fulham FC,931,Sunderland AFC,289,1-0,none,none,RegularlyTerminated,,,,True,1
+4625902,2025-11-29T20:00:00+00:00,True,GB1,,13,Tottenham Hotspur,148,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,,True,1
+4625908,2025-12-02T19:30:00+00:00,True,GB1,,14,Fulham FC,931,Manchester City,281,4-5,none,none,RegularlyTerminated,,,,True,1
+4625918,2025-12-07T16:30:00+00:00,True,GB1,,15,Fulham FC,931,Crystal Palace,873,1-2,none,none,RegularlyTerminated,,,,True,1
+4625926,2025-12-13T17:30:00+00:00,True,GB1,,16,Burnley FC,1132,Fulham FC,931,2-3,none,none,RegularlyTerminated,,,,True,1
+4769164,2025-12-17T20:15:00+00:00,True,CGB,Quarter-Finals,6,Newcastle United,762,Fulham FC,931,2-1,none,none,RegularlyTerminated,,,,True,1
+4625938,2025-12-22T20:00:00+00:00,True,GB1,,17,Fulham FC,931,Nottingham Forest,703,1-0,none,none,RegularlyTerminated,,,,True,1
+4625953,2025-12-27T15:00:00+00:00,True,GB1,,18,West Ham United,379,Fulham FC,931,0-1,none,none,RegularlyTerminated,,,,True,1
+4625958,2026-01-01T17:30:00+00:00,True,GB1,,19,Crystal Palace,873,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,,True,1
+4625968,2026-01-04T15:00:00+00:00,True,GB1,,20,Fulham FC,931,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4626004,2026-01-07T19:30:00+00:00,True,GB1,,21,Fulham FC,931,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,,True,1
+4788506,2026-01-10T15:00:00+00:00,True,FAC,Third Round,3,Fulham FC,931,Middlesbrough FC,641,3-1,none,none,RegularlyTerminated,,,,True,1
+4626011,2026-01-17T15:00:00+00:00,True,GB1,,22,Leeds United,399,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+4626024,2026-01-24T15:00:00+00:00,True,GB1,,23,Fulham FC,931,Brighton & Hove Albion,1237,2-1,none,none,RegularlyTerminated,,,,True,1
+4626033,2026-02-01T14:00:00+00:00,True,GB1,,24,Manchester United,985,Fulham FC,931,3-2,none,none,RegularlyTerminated,,,,True,1
+4626042,2026-02-07T15:00:00+00:00,True,GB1,,25,Fulham FC,931,Everton FC,29,1-2,none,none,RegularlyTerminated,,,,True,1
+4626053,2026-02-11T19:30:00+00:00,True,GB1,,26,Manchester City,281,Fulham FC,931,3-0,none,none,RegularlyTerminated,,,,True,1
+4808373,2026-02-15T14:00:00+00:00,True,FAC,Fourth Round,4,Stoke City,512,Fulham FC,931,1-2,none,none,RegularlyTerminated,,,,True,1
+4626065,2026-02-22T14:00:00+00:00,True,GB1,,27,Sunderland AFC,289,Fulham FC,931,1-3,none,none,RegularlyTerminated,,,,True,1
+4626072,2026-03-01T14:00:00+00:00,True,GB1,,28,Fulham FC,931,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+4626082,2026-03-04T19:30:00+00:00,True,GB1,,29,Fulham FC,931,West Ham United,379,0-1,none,none,RegularlyTerminated,,,,True,1
+4827506,2026-03-08T12:00:00+00:00,True,FAC,Round of 16,5,Fulham FC,931,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,,True,1
+4626095,2026-03-15T14:00:00+00:00,True,GB1,,30,Nottingham Forest,703,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+4626102,2026-03-21T15:00:00+00:00,True,GB1,,31,Fulham FC,931,Burnley FC,1132,3-1,none,none,RegularlyTerminated,,,,True,1
+4626113,2026-04-11T16:30:00+00:00,True,GB1,,32,Liverpool FC,31,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+4626119,2026-04-18T11:30:00+00:00,True,GB1,,33,Brentford FC,1148,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+4626132,2026-04-25T11:30:00+00:00,True,GB1,,34,Fulham FC,931,Aston Villa,405,1-0,none,none,RegularlyTerminated,,,,True,1
+4626138,2026-05-02T16:30:00+00:00,True,GB1,,35,Arsenal FC,11,Fulham FC,931,3-0,none,none,RegularlyTerminated,,,,True,1
+4626167,2026-05-17T14:00:00+00:00,True,GB1,,37,Wolverhampton Wanderers,543,Fulham FC,931,1-1,none,none,RegularlyTerminated,,,,True,1
+4626171,2026-05-24T15:00:00+00:00,True,GB1,,38,Fulham FC,931,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,,True,1
+4925993,2026-08-07T18:45:00+00:00,True,CGB,First Round,2,Wolverhampton Wanderers,543,Port Vale FC,1211,3-0,none,none,RegularlyTerminated,,,,True,1
+4911091,2026-08-14T19:00:00+00:00,True,GB2,,1,Wolverhampton Wanderers,543,Blackburn Rovers,164,2-2,none,none,RegularlyTerminated,,,,True,1
+4911084,2026-08-22T14:00:00+00:00,True,GB2,,2,Preston North End,466,Wolverhampton Wanderers,543,1-3,none,none,RegularlyTerminated,,,,True,1
+5016478,2026-08-25T18:45:00+00:00,True,CGB,Second Round,3,Sheffield Wednesday,1035,Wolverhampton Wanderers,543,0-2,none,none,RegularlyTerminated,,,,True,1
+4911113,2026-08-29T11:30:00+00:00,True,GB2,,3,Wolverhampton Wanderers,543,Stoke City,512,4-1,none,none,RegularlyTerminated,,,,True,1
+4911158,2026-09-01T18:45:00+00:00,True,GB2,,4,West Ham United,379,Wolverhampton Wanderers,543,4-2,none,none,RegularlyTerminated,,,,True,1
+4911127,2026-09-06T11:00:00+00:00,True,GB2,,5,Birmingham City,337,Wolverhampton Wanderers,543,2-2,none,none,RegularlyTerminated,,,,True,1
+4911121,2026-09-13T11:00:00+00:00,True,GB2,,7,Sheffield United,350,Wolverhampton Wanderers,543,0-1,none,none,RegularlyTerminated,,,,True,1
+5045449,2026-09-16T18:45:00+00:00,True,CGB,Third Round,4,Everton FC,29,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1

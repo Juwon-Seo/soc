@@ -1,0 +1,999 @@
+gameId,date_utc,comp,minute,score_home_away_after,side,scoring_club,scorer,scorer_id,goal_desc,assist_player,assist_id,assist_type,penalty,own_goal,nun_scorer,nun_own_goal,nun_assist_other,nun_passive_for_opponent,nun_self_assist,api_actionId,api_reasonId
+2905022,2017-11-22T20:00:00+00:00,URUC,41,1-0,home,CA River Plate Montevideo,Gonzalo Vega,225190,Left-footed shot,Diego Rodríguez,74245,Pass,0,0,0,0,0,0,0,201,202
+2905022,2017-11-22T20:00:00+00:00,URUC,64,2-0,home,CA River Plate Montevideo,Facundo Boné,314197,Left-footed shot,Giovanni González,339699,Cross,0,0,0,0,0,0,0,201,203
+2905022,2017-11-22T20:00:00+00:00,URUC,85,2-1,away,CA Peñarol,Cristian Rodríguez,33448,Penalty,Facundo Peraza,227774,Handball (opponent),1,0,0,0,0,0,0,204,206
+3039999,2018-06-07T18:00:00+00:00,URUI,12,0-1,away,CA Peñarol,Cristian Palacios,127271,Left-footed shot,Fabián Estoyanoff,35511,Cross,0,0,0,0,0,0,0,201,203
+3039999,2018-06-07T18:00:00+00:00,URUI,62,0-2,away,CA Peñarol,Ramón Arias,131095,Penalty,Ramón Arias,131095,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3039999,2018-06-07T18:00:00+00:00,URUI,71,1-2,home,Defensor Sporting Club,Gonzalo Maulella,76714,Header,Matías Cabrera,76598,Free kick,0,0,0,0,0,0,0,203,204
+3039999,2018-06-07T18:00:00+00:00,URUI,84,1-3,away,CA Peñarol,Maxi Rodríguez,7895,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+3065331,2018-07-21T21:00:00+00:00,URUC,1,1-0,home,CA Peñarol,Gabriel Fernández,259930,Header,Fabián Estoyanoff,35511,Cross,0,0,0,0,0,0,0,203,203
+3065331,2018-07-21T21:00:00+00:00,URUC,19,1-1,away,Racing Club de Montevideo,Michel Araújo,482144,Penalty,Michel Araújo,482144,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3076688,2018-07-26T22:30:00+00:00,CS,60,1-0,home,Club Athletico Paranaense,Marcelo Cirino,114514,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3076688,2018-07-26T22:30:00+00:00,CS,80,2-0,home,Club Athletico Paranaense,Pablo,148765,Right-footed shot,Jonathan,54149,Pass,0,0,0,0,0,0,0,202,202
+3077447,2018-08-07T22:30:00+00:00,CS,7,0-1,away,Club Athletico Paranaense,Léo Pereira,288431,Left-footed shot,Raphael Veiga,432953,Free kick,0,0,0,0,0,0,0,201,204
+3077447,2018-08-07T22:30:00+00:00,CS,52,0-2,away,Club Athletico Paranaense,Marcinho,514500,Right-footed shot,Pablo,148765,Pass,0,0,0,0,0,0,0,202,202
+3077447,2018-08-07T22:30:00+00:00,CS,62,1-2,home,CA Peñarol,Cristian Rodríguez,33448,Left-footed shot,Lucas Viatri,74693,Pass,0,0,0,0,0,0,0,201,202
+3077447,2018-08-07T22:30:00+00:00,CS,68,1-3,away,Club Athletico Paranaense,Nikão,149572,Left-footed shot,Pablo,148765,Pass,0,0,0,0,0,0,0,201,202
+3077447,2018-08-07T22:30:00+00:00,CS,90+2,1-4,away,Club Athletico Paranaense,Bruno Guimarães,520624,Right-footed shot,Marcinho,514500,,0,0,0,0,0,0,0,202,0
+3065370,2018-08-26T18:00:00+00:00,URUC,56,0-1,away,CA Peñarol,Gabriel Fernández,259930,Right-footed shot,Lucas Viatri,74693,Pass,0,0,0,0,0,0,0,202,202
+3065370,2018-08-26T18:00:00+00:00,URUC,66,1-1,home,CA Boston River,Miguel Amado,76666,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3065370,2018-08-26T18:00:00+00:00,URUC,75,1-2,away,CA Peñarol,Cristian Rodríguez,33448,Penalty,Gabriel Fernández,259930,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3065371,2018-09-02T21:00:00+00:00,URUC,42,0-1,away,CA Cerro,Luis Acevedo,555174,Right-footed shot,Juan Izquierdo,532422,Cross,0,0,0,0,0,0,0,202,203
+3065371,2018-09-02T21:00:00+00:00,URUC,55,1-1,home,CA Peñarol,Carlos Rodríguez,125510,Chest,Lucas Viatri,74693,Header,0,0,0,0,0,0,0,214,207
+3065371,2018-09-02T21:00:00+00:00,URUC,63,1-2,away,CA Cerro,Luis Acevedo,555174,Right-footed shot,Franco López,358708,Pass,0,0,0,0,0,0,0,202,202
+3065371,2018-09-02T21:00:00+00:00,URUC,87,2-2,home,CA Peñarol,Maxi Rodríguez,7895,Right-footed shot,Ignacio Lores Varela,139535,Pass,0,0,0,0,0,0,0,202,202
+3065371,2018-09-02T21:00:00+00:00,URUC,88,3-2,home,CA Peñarol,Lucas Viatri,74693,Header,Lucas Hernández,250144,Cross,0,0,0,0,0,0,0,203,203
+3065398,2018-09-08T19:00:00+00:00,URUC,17,1-0,home,CA Peñarol,Gabriel Fernández,259930,Left-footed shot,Ignacio Lores Varela,139535,Pass,0,0,0,0,0,0,0,201,202
+3065398,2018-09-08T19:00:00+00:00,URUC,82,2-0,home,CA Peñarol,Lucas Hernández,250144,Left-footed shot,Fabián Estoyanoff,35511,Corner,0,0,0,0,0,0,0,201,201
+3065415,2018-10-07T21:00:00+00:00,URUC,45,1-0,home,Rampla Juniors FC,Matías Cóccaro,454625,Header,,,,0,0,0,0,0,0,0,203,0
+3065424,2018-10-13T19:00:00+00:00,URUC,7,1-0,home,CA Peñarol,Darwin Núñez,546543,Right-footed shot,Fabián Estoyanoff,35511,Cross,0,0,1,0,0,0,0,202,203
+3065424,2018-10-13T19:00:00+00:00,URUC,70,2-0,home,CA Peñarol,Giovanni González,339699,Right-footed shot,Cristian Rodríguez,33448,Pass,0,0,0,0,0,0,0,202,202
+3065432,2018-10-20T18:00:00+00:00,URUC,46,1-0,home,Club Nacional,Sebastián Fernández,64545,Left-footed shot,Gonzalo Bergessio,52328,Pass,0,0,0,0,0,0,0,201,202
+3065432,2018-10-20T18:00:00+00:00,URUC,82,1-1,away,CA Peñarol,Lucas Viatri,74693,Header,Gabriel Fernández,259930,Cross,0,0,0,0,0,0,0,203,203
+3065437,2018-10-27T21:30:00+00:00,URUC,90+4,1-0,home,CA Peñarol,Maxi Rodríguez,7895,Right-footed shot,Fabián Estoyanoff,35511,Pass,0,0,0,0,0,0,0,202,202
+3065445,2018-11-04T19:30:00+00:00,URUC,20,1-0,home,Defensor Sporting Club,Martín Correa,144776,Left-footed shot,Mathías Suárez,294895,Pass,0,0,0,0,0,0,0,201,202
+3065445,2018-11-04T19:30:00+00:00,URUC,83,1-1,away,CA Peñarol,Lucas Viatri,74693,Header,Lucas Hernández,250144,Corner,0,0,0,0,0,0,0,203,201
+3065445,2018-11-04T19:30:00+00:00,URUC,90+1,1-2,away,CA Peñarol,Ignacio Lores Varela,139535,Header,Fabián Estoyanoff,35511,Cross,0,0,0,0,0,0,0,203,203
+3123285,2018-11-11T19:30:00+00:00,URUP,48,1-0,home,Club Nacional,Matías Zunino,147699,Right-footed shot,Chory Castro,28171,Shot on goal,0,0,0,0,0,0,0,202,208
+3123285,2018-11-11T19:30:00+00:00,URUP,72,1-1,away,CA Peñarol,Fabricio Formiliano,197231,Tap-in,,,,0,0,0,0,0,0,0,210,0
+3123285,2018-11-11T19:30:00+00:00,URUP,96,1-2,away,CA Peñarol,Cristian Rodríguez,33448,Penalty,Gabriel Fernández,259930,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3162700,2019-03-08T00:00:00+00:00,CLI,25,1-0,home,LDU Quito,Nicolás Freire,266809,Left-footed shot,Carlos Rodríguez,125510,Shot on goal,0,0,0,0,0,0,0,201,208
+3162700,2019-03-08T00:00:00+00:00,CLI,82,2-0,home,LDU Quito,Rodrigo Aguirre,189410,Left-footed shot,José Ayoví,212411,Pass,0,0,0,0,0,0,0,201,202
+3170154,2019-04-04T00:30:00+00:00,CLI,88,0-1,away,CA Peñarol,Lucas Viatri,74693,Header,Lucas Hernández,250144,Cross,0,0,0,0,0,0,0,203,203
+3174259,2019-04-10T00:30:00+00:00,CLI,70,1-0,home,CA Peñarol,Cristian Rodríguez,33448,Left-footed shot,Brian Rodríguez,465818,Pass,0,0,0,0,0,0,0,201,202
+3174275,2019-04-25T00:30:00+00:00,CLI,56,1-0,home,Club Deportivo San José,César Mena,147097,Header,Javier Sanguinetti,313437,Corner,0,0,0,0,0,0,0,203,201
+3174275,2019-04-25T00:30:00+00:00,CLI,73,2-0,home,Club Deportivo San José,Carlos Saucedo,77940,Penalty,César Mena,147097,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3174275,2019-04-25T00:30:00+00:00,CLI,82,2-1,away,CA Peñarol,César Mena,147097,Own-goal,Brian Rodríguez,465818,Shot on goal,0,1,0,0,0,0,0,206,208
+3174275,2019-04-25T00:30:00+00:00,CLI,88,3-1,home,Club Deportivo San José,Javier Sanguinetti,313437,Right-footed shot,Carlos Saucedo,77940,Pass,0,0,0,0,0,0,0,202,202
+3211653,2019-07-14T21:00:00+00:00,URUI,10,1-0,home,CA Peñarol,Brian Rodríguez,465818,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3211653,2019-07-14T21:00:00+00:00,URUI,19,2-0,home,CA Peñarol,Darwin Núñez,546543,Right-footed shot,Walter Gargano,52266,Pass,0,0,1,0,0,0,0,202,202
+3211653,2019-07-14T21:00:00+00:00,URUI,67,3-0,home,CA Peñarol,Darwin Núñez,546543,Right-footed shot,Brian Rodríguez,465818,Pass,0,0,1,0,0,0,0,202,202
+3211653,2019-07-14T21:00:00+00:00,URUI,84,4-0,home,CA Peñarol,Darwin Núñez,546543,Right-footed shot,Guzmán Pereira,160259,Pass,0,0,1,0,0,0,0,202,202
+3215560,2019-07-20T18:00:00+00:00,URUI,43,0-1,away,CA Peñarol,Gastón Rodríguez,199877,Left-footed shot,Ignacio Lores Varela,139535,Pass,0,0,0,0,0,0,0,201,202
+3215560,2019-07-20T18:00:00+00:00,URUI,76,1-1,home,CA Progreso,Rodrigo Viega,188160,Right-footed shot,Esteban González,160705,Pass,0,0,0,0,0,0,0,202,202
+3208971,2019-10-03T17:00:00+00:00,ES2,7,1-0,home,Sporting Gijón,Marc Valiente,53301,Tap-in,Jean-Sylvain Babin,45256,Shot on goal,0,0,0,0,0,0,0,210,208
+3208971,2019-10-03T17:00:00+00:00,ES2,14,2-0,home,Sporting Gijón,Jean-Sylvain Babin,45256,Header,Nacho Méndez,503837,Cross,0,0,0,0,0,0,0,203,203
+3208971,2019-10-03T17:00:00+00:00,ES2,23,2-1,away,UD Almería,Radosav Petrovic,75296,Header,Gaspar Panadero,251883,Free kick,0,0,0,0,0,0,0,203,204
+3208971,2019-10-03T17:00:00+00:00,ES2,39,3-1,home,Sporting Gijón,Aitor García,214468,Right-footed shot,Manu García,277118,Pass,0,0,0,0,0,0,0,202,202
+3208971,2019-10-03T17:00:00+00:00,ES2,45,4-1,home,Sporting Gijón,Aitor García,214468,Right-footed shot,Carlos Carmona,71394,Pass,0,0,0,0,0,0,0,202,202
+3208971,2019-10-03T17:00:00+00:00,ES2,67,4-2,away,UD Almería,Nikola Maras,258475,Header,Ante Coric,96630,Free kick,0,0,0,0,0,0,0,203,204
+3208995,2019-10-19T14:00:00+00:00,ES2,10,1-0,home,AD Alcorcón,Stoichkov,271021,Penalty,,,,1,0,0,0,0,0,0,204,0
+3208995,2019-10-19T14:00:00+00:00,ES2,67,1-1,away,UD Almería,César de la Hoz,226261,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+3208995,2019-10-19T14:00:00+00:00,ES2,86,1-2,away,UD Almería,Nikola Maras,258475,Right-footed shot,Ante Coric,96630,Corner,0,0,0,0,0,0,0,202,201
+3208995,2019-10-19T14:00:00+00:00,ES2,88,2-2,home,AD Alcorcón,Rui Costa,451858,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3209007,2019-10-27T20:00:00+00:00,ES2,64,1-0,home,UD Almería,Darwin Núñez,546543,Penalty,Iván Martos,406773,Penalty: Fouled player,1,0,1,0,0,0,0,204,205
+3209007,2019-10-27T20:00:00+00:00,ES2,77,2-0,home,UD Almería,José Carlos Lazo,282410,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3209007,2019-10-27T20:00:00+00:00,ES2,84,3-0,home,UD Almería,José Carlos Lazo,282410,Right-footed shot,Valentín Vada,225004,Pass,0,0,0,0,0,0,0,202,202
+3209007,2019-10-27T20:00:00+00:00,ES2,90+2,3-1,away,Extremadura UD (- 2022),Nono,152776,Long distance kick,Giovanni Zarfino,208022,Pass,0,0,0,0,0,0,0,209,202
+3209007,2019-10-27T20:00:00+00:00,ES2,90+5,3-2,away,Extremadura UD (- 2022),Airam Cabrera,129149,Left-footed shot,Willy Ledesma,245770,Pass,0,0,0,0,0,0,0,201,202
+3209029,2019-11-10T15:00:00+00:00,ES2,45,1-0,home,UD Almería,Darwin Núñez,546543,Header,Sergio Aguza,246244,Free kick,0,0,1,0,0,0,0,203,204
+3209029,2019-11-10T15:00:00+00:00,ES2,65,1-1,away,Real Zaragoza,Miguel Linares,95504,Left-footed shot,Raúl Guti,330352,Cross,0,0,0,0,0,0,0,201,203
+3209040,2019-11-16T17:30:00+00:00,ES2,53,1-0,home,Elche CF,Nino,29178,Left-footed shot,Juan Cruz,169497,Pass,0,0,0,0,0,0,0,201,202
+3209040,2019-11-16T17:30:00+00:00,ES2,85,1-1,away,UD Almería,Lucien Owona,126647,Left-footed shot,José Corpas,379534,Header,0,0,0,0,0,0,0,201,207
+3209051,2019-11-24T11:00:00+00:00,ES2,4,1-0,home,UD Almería,Dani Barrio,89471,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3209051,2019-11-24T11:00:00+00:00,ES2,31,2-0,home,UD Almería,José Carlos Lazo,282410,Right-footed shot,Iván Balliu,85295,Cross,0,0,0,0,0,0,0,202,203
+3209070,2019-11-30T17:00:00+00:00,ES2,27,0-1,away,UD Almería,José Carlos Lazo,282410,Right-footed shot,Juan Muñoz,268958,Shot on goal,0,0,0,0,0,0,0,202,208
+3209070,2019-11-30T17:00:00+00:00,ES2,32,0-2,away,UD Almería,José Carlos Lazo,282410,Right-footed shot,Juan Muñoz,268958,Pass,0,0,0,0,0,0,0,202,202
+3209070,2019-11-30T17:00:00+00:00,ES2,38,1-2,home,CD Tenerife,Borja Lasso,268949,Header,Suso Santana,51522,Cross,0,0,0,0,0,0,0,203,203
+3209070,2019-11-30T17:00:00+00:00,ES2,90+6,1-3,away,UD Almería,Sergio Aguza,246244,Right-footed shot,Chema Núñez,434660,Pass,0,0,0,0,0,0,0,202,202
+3209074,2019-12-07T19:00:00+00:00,ES2,11,0-1,away,CD Mirandés,Marcos André,481084,Right-footed shot,Álvaro Rey,168856,Pass,0,0,0,0,0,0,0,202,202
+3209074,2019-12-07T19:00:00+00:00,ES2,46,1-1,home,UD Almería,Juan Muñoz,268958,Right-footed shot,Jonathan Vieira,579346,Pass,0,0,0,0,0,0,0,202,202
+3209074,2019-12-07T19:00:00+00:00,ES2,49,2-1,home,UD Almería,Darwin Núñez,546543,Left-footed shot,Iván Balliu,85295,Pass,0,0,1,0,0,0,0,201,202
+3209074,2019-12-07T19:00:00+00:00,ES2,72,3-1,home,UD Almería,José Carlos Lazo,282410,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+3209085,2019-12-15T19:00:00+00:00,ES2,61,1-0,home,CF Fuenlabrada,Antonio Glauder,380365,Header,Mikel Iribas,76276,Corner,0,0,0,0,0,0,0,203,201
+3209085,2019-12-15T19:00:00+00:00,ES2,69,2-0,home,CF Fuenlabrada,Iban Salvador,250358,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3209085,2019-12-15T19:00:00+00:00,ES2,78,2-1,away,UD Almería,Juan Muñoz,268958,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3209085,2019-12-15T19:00:00+00:00,ES2,90+4,2-2,away,UD Almería,Sekou Gassama,337070,Header,Ante Coric,96630,Cross,0,0,0,0,0,0,0,203,203
+3209096,2019-12-22T11:00:00+00:00,ES2,25,1-0,home,UD Almería,Darwin Núñez,546543,Penalty,Darwin Núñez,546543,Penalty: Fouled player,1,0,1,0,0,0,1,204,205
+3209096,2019-12-22T11:00:00+00:00,ES2,56,1-1,away,SD Ponferradina,Nacho Gil,336731,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3209096,2019-12-22T11:00:00+00:00,ES2,61,1-2,away,SD Ponferradina,Fran Manzanara,385084,Left-footed shot,Son,349856,Free kick,0,0,0,0,0,0,0,201,204
+3209096,2019-12-22T11:00:00+00:00,ES2,74,1-3,away,SD Ponferradina,Yuri,22452,Penalty rebound,,,Without assist,0,0,0,0,0,0,0,205,211
+3209096,2019-12-22T11:00:00+00:00,ES2,80,2-3,home,UD Almería,Juan Muñoz,268958,Left-footed shot,Sergio Aguza,246244,Pass,0,0,0,0,0,0,0,201,202
+3209108,2020-01-04T17:00:00+00:00,ES2,11,0-1,away,UD Almería,Darwin Núñez,546543,Right-footed shot,Juan Muñoz,268958,Pass,0,0,1,0,0,0,0,202,202
+3209108,2020-01-04T17:00:00+00:00,ES2,42,0-2,away,UD Almería,Juan Muñoz,268958,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3209108,2020-01-04T17:00:00+00:00,ES2,60,0-3,away,UD Almería,Darwin Núñez,546543,Left-footed shot,Juan Muñoz,268958,Pass,0,0,1,0,0,0,0,201,202
+3209108,2020-01-04T17:00:00+00:00,ES2,67,0-4,away,UD Almería,José Carlos Lazo,282410,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3209118,2020-01-16T20:00:00+00:00,ES2,62,1-0,home,UD Almería,Darwin Núñez,546543,Penalty,José Corpas,379534,Penalty: Fouled player,1,0,1,0,0,0,0,204,205
+3209118,2020-01-16T20:00:00+00:00,ES2,73,2-0,home,UD Almería,Darwin Núñez,546543,Right-footed shot,José Carlos Lazo,282410,Pass,0,0,1,0,0,0,0,202,202
+3209129,2020-01-19T19:30:00+00:00,ES2,38,0-1,away,UD Almería,Darwin Núñez,546543,Penalty,Valentín Vada,225004,Penalty: Fouled player,1,0,1,0,0,0,0,204,205
+3209129,2020-01-19T19:30:00+00:00,ES2,41,1-1,home,Extremadura UD (- 2022),Cristian Rodríguez,442802,,Nono,152776,,0,0,0,0,0,0,0,200,200
+3209129,2020-01-19T19:30:00+00:00,ES2,86,1-2,away,UD Almería,Juan Muñoz,268958,,Darwin Núñez,546543,,0,0,0,0,1,0,0,200,200
+3209140,2020-01-26T15:00:00+00:00,ES2,63,0-1,away,Elche CF,Fidel,149231,,Yacine Qasmi,93747,,0,0,0,0,0,0,0,200,200
+3209140,2020-01-26T15:00:00+00:00,ES2,88,0-2,away,Elche CF,Pere Milla,225593,,Fidel,149231,,0,0,0,0,0,0,0,200,200
+3209162,2020-02-07T20:00:00+00:00,ES2,14,0-1,away,Racing Santander,Álvaro Cejudo,72779,Left-footed shot,Nando García,337977,Pass,0,0,0,0,0,0,0,201,202
+3209175,2020-02-15T15:00:00+00:00,ES2,22,1-0,home,SD Huesca,Shinji Okazaki,79642,,David Ferreiro,71918,,0,0,0,0,0,0,0,200,200
+3209175,2020-02-15T15:00:00+00:00,ES2,26,2-0,home,SD Huesca,Mikel Rico,51474,,,,,0,0,0,0,0,0,0,200,0
+3209175,2020-02-15T15:00:00+00:00,ES2,54,2-1,away,UD Almería,Fran Villalba,311680,,,,,0,0,0,0,0,0,0,200,0
+3209175,2020-02-15T15:00:00+00:00,ES2,61,3-1,home,SD Huesca,Mikel Rico,51474,,Josué Sá,139341,,0,0,0,0,0,0,0,200,200
+3209175,2020-02-15T15:00:00+00:00,ES2,85,3-2,away,UD Almería,Darwin Núñez,546543,,Juan Muñoz,268958,,0,0,1,0,0,0,0,200,200
+3209195,2020-02-29T17:15:00+00:00,ES2,10,0-1,away,UD Almería,José Corpas,379534,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3209195,2020-02-29T17:15:00+00:00,ES2,16,1-1,home,Cádiz CF,Nikola Maras,258475,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3209195,2020-02-29T17:15:00+00:00,ES2,60,2-1,home,Cádiz CF,Álex Fernández,89733,Left-footed shot,Choco Lozano,131275,,0,0,0,0,0,0,0,201,200
+3209206,2020-03-07T20:00:00+00:00,ES2,12,1-0,home,UD Almería,Darwin Núñez,546543,Right-footed shot,,,,0,0,1,0,0,0,0,202,0
+3209206,2020-03-07T20:00:00+00:00,ES2,29,2-0,home,UD Almería,Iván Balliu,85295,Left-footed shot,José Corpas,379534,Pass,0,0,0,0,0,0,0,201,202
+3209206,2020-03-07T20:00:00+00:00,ES2,53,3-0,home,UD Almería,Juan Muñoz,268958,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3209206,2020-03-07T20:00:00+00:00,ES2,90,4-0,home,UD Almería,Darwin Núñez,546543,Right-footed shot,José Corpas,379534,Cross,0,0,1,0,0,0,0,202,203
+3209216,2020-06-14T17:30:00+00:00,ES2,45+5,0-1,away,UD Almería,Darwin Núñez,546543,Penalty,Alberto Benito,263748,Handball (opponent),1,0,1,0,0,0,0,204,206
+3209228,2020-06-17T17:30:00+00:00,ES2,23,0-1,away,UD Las Palmas,Rubén Castro,25316,,Benito Ramírez,282672,Pass,0,0,0,0,0,0,0,200,202
+3209248,2020-06-20T17:30:00+00:00,ES2,12,0-1,away,UD Almería,Arvin Appiah,433257,Left-footed shot,Iván Martos,406773,Pass,0,0,0,0,0,0,0,201,202
+3209248,2020-06-20T17:30:00+00:00,ES2,69,0-2,away,UD Almería,Fran Villalba,311680,Right-footed shot,Iván Balliu,85295,Cross,0,0,0,0,0,0,0,202,203
+3209250,2020-06-25T17:30:00+00:00,ES2,45,0-1,away,AD Alcorcón,Ernesto Gómez,288460,Right-footed shot,Richard Boateng,198400,Pass,0,0,0,0,0,0,0,202,202
+3209265,2020-06-28T15:00:00+00:00,ES2,1,0-1,away,UD Almería,Valentín Vada,225004,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+3209265,2020-06-28T15:00:00+00:00,ES2,23,1-1,home,CD Mirandés,Jon Guridi,289257,Left-footed shot,Martín Merquelanz,289272,Pass,0,0,0,0,0,0,0,201,202
+3209265,2020-06-28T15:00:00+00:00,ES2,45+2,1-2,away,UD Almería,José Corpas,379534,Right-footed shot,Fran Villalba,311680,Pass,0,0,0,0,0,0,0,202,202
+3209265,2020-06-28T15:00:00+00:00,ES2,90+9,2-2,home,CD Mirandés,Martín Merquelanz,289272,Penalty,,,,1,0,0,0,0,0,0,204,0
+3209272,2020-07-01T17:30:00+00:00,ES2,90,1-0,home,UD Almería,César de la Hoz,226261,,Fran Villalba,311680,Pass,0,0,0,0,0,0,0,200,202
+3209283,2020-07-04T17:30:00+00:00,ES2,7,1-0,home,UD Almería,Darwin Núñez,546543,Counter attack goal,José Carlos Lazo,282410,Pass,0,0,1,0,0,0,0,208,202
+3209283,2020-07-04T17:30:00+00:00,ES2,37,1-1,away,CD Tenerife,Luis Milla,281989,Penalty,,,,1,0,0,0,0,0,0,204,0
+3209283,2020-07-04T17:30:00+00:00,ES2,90+2,1-2,away,CD Tenerife,Álex Bermejo,473695,Right-footed shot,Javi Muñoz,282421,Pass,0,0,0,0,0,0,0,202,202
+3209296,2020-07-09T19:45:00+00:00,ES2,77,1-0,home,Girona FC,Cristhian Stuani,59323,Penalty,Valery Fernández,331496,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3209305,2020-07-13T17:30:00+00:00,ES2,9,1-0,home,UD Almería,José Carlos Lazo,282410,Direct free kick,,,,0,0,0,0,0,0,0,207,0
+3209305,2020-07-13T17:30:00+00:00,ES2,20,2-0,home,UD Almería,Darwin Núñez,546543,Right-footed shot,,,,0,0,1,0,0,0,0,202,0
+3209305,2020-07-13T17:30:00+00:00,ES2,30,3-0,home,UD Almería,Juan Muñoz,268958,Right-footed shot,Valentín Vada,225004,Pass,0,0,0,0,0,0,0,202,202
+3209305,2020-07-13T17:30:00+00:00,ES2,51,3-1,away,Rayo Vallecano,Juan Villar,85500,Right-footed shot,Álvaro García,257062,Pass,0,0,0,0,0,0,0,202,202
+3209305,2020-07-13T17:30:00+00:00,ES2,57,3-2,away,Rayo Vallecano,Juan Villar,85500,Header,Joni Montiel,343273,Cross,0,0,0,0,0,0,0,203,203
+3209328,2020-07-17T19:00:00+00:00,ES2,12,1-0,home,SD Ponferradina,Ivi López,282371,Left-footed shot,Manu García,446289,Pass,0,0,0,0,0,0,0,201,202
+3209328,2020-07-17T19:00:00+00:00,ES2,45+4,1-1,away,UD Almería,Darwin Núñez,546543,Right-footed shot,Iván Balliu,85295,Pass,0,0,1,0,0,0,0,202,202
+3209328,2020-07-17T19:00:00+00:00,ES2,64,2-1,home,SD Ponferradina,Yuri,22452,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3414976,2020-08-13T17:30:00+00:00,ES1P,54,1-0,home,Girona FC,Cristhian Stuani,59323,Right-footed shot,Samu Saiz,131506,Pass,0,0,0,0,0,0,0,202,202
+3414978,2020-08-16T17:00:00+00:00,ES1P,4,0-1,away,Girona FC,Samu Saiz,131506,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3414978,2020-08-16T17:00:00+00:00,ES1P,26,1-1,home,UD Almería,José Carlos Lazo,282410,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+3414978,2020-08-16T17:00:00+00:00,ES1P,84,1-2,away,Girona FC,Cristhian Stuani,59323,Left-footed shot,Samu Saiz,131506,Pass,0,0,0,0,0,0,0,201,202
+3431773,2020-09-15T18:00:00+00:00,CLQ,63,1-0,home,PAOK Thessaloniki,Dimitrios Giannoulis,295630,Tap-in,Chuba Akpom,197642,Pass,0,0,0,0,0,0,0,210,202
+3431773,2020-09-15T18:00:00+00:00,CLQ,75,2-0,home,PAOK Thessaloniki,Andrija Živković,206843,Left-footed shot,Dimitrios Giannoulis,295630,Pass,0,0,0,0,0,0,0,201,202
+3431773,2020-09-15T18:00:00+00:00,CLQ,90+4,2-1,away,SL Benfica,Rafa Silva,238055,Header,André Almeida,83466,Cross,0,0,0,0,0,0,0,203,203
+3431959,2020-09-18T18:00:00+00:00,PO1,19,0-1,away,SL Benfica,Luca Waldschmidt,196095,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3431959,2020-09-18T18:00:00+00:00,PO1,21,0-2,away,SL Benfica,Everton,321239,Right-footed shot,André Almeida,83466,Pass,0,0,0,0,0,0,0,202,202
+3431959,2020-09-18T18:00:00+00:00,PO1,42,0-3,away,SL Benfica,Alejandro Grimaldo,193082,Direct free kick,,,Without assist,0,0,0,0,0,0,0,207,211
+3431959,2020-09-18T18:00:00+00:00,PO1,52,0-4,away,SL Benfica,Rafa Silva,238055,Left-footed shot,Everton,321239,Pass,0,0,0,0,0,0,0,201,202
+3431959,2020-09-18T18:00:00+00:00,PO1,66,0-5,away,SL Benfica,Luca Waldschmidt,196095,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3431959,2020-09-18T18:00:00+00:00,PO1,67,1-5,home,FC Famalicão,Guga,258034,Right-footed shot,Rúben Lameiras,264848,Pass,0,0,0,0,0,0,0,202,202
+3431978,2020-09-26T17:30:00+00:00,PO1,20,1-0,home,SL Benfica,Rúben Dias,258004,Header,Everton,321239,Corner,0,0,0,0,0,0,0,203,201
+3431978,2020-09-26T17:30:00+00:00,PO1,80,2-0,home,SL Benfica,Haris Seferovic,109256,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3431985,2020-10-04T17:30:00+00:00,PO1,15,1-0,home,SL Benfica,Pizzi,64339,Counter attack goal,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,208,202
+3431985,2020-10-04T17:30:00+00:00,PO1,54,1-1,away,SC Farense,Jonatan Lucca,232577,Header,Ryan Gauld,193081,Corner,0,0,0,0,0,0,0,203,201
+3431985,2020-10-04T17:30:00+00:00,PO1,79,2-1,home,SL Benfica,Haris Seferovic,109256,Header,Alejandro Grimaldo,193082,Cross,0,0,0,0,0,0,0,203,203
+3431985,2020-10-04T17:30:00+00:00,PO1,87,3-1,home,SL Benfica,Haris Seferovic,109256,Counter attack goal,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,208,202
+3431985,2020-10-04T17:30:00+00:00,PO1,90+5,3-2,away,SC Farense,Patrick,552534,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3432026,2020-10-18T19:00:00+00:00,PO1,6,0-1,away,SL Benfica,Luca Waldschmidt,196095,Left-footed shot,Everton,321239,Pass,0,0,0,0,0,0,0,201,202
+3432026,2020-10-18T19:00:00+00:00,PO1,45+4,0-2,away,SL Benfica,Luca Waldschmidt,196095,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3432026,2020-10-18T19:00:00+00:00,PO1,84,0-3,away,SL Benfica,Gabriel Pires,167291,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3462263,2020-10-22T16:55:00+00:00,EL,9,0-1,away,SL Benfica,Pizzi,64339,Penalty,Tomasz Dejewski,291343,Handball (opponent),1,0,0,0,0,0,0,204,206
+3462263,2020-10-22T16:55:00+00:00,EL,15,1-1,home,Lech Poznań,Mikael Ishak,153637,Left-footed shot,Alan Czerwiński,240756,Pass,0,0,0,0,0,0,0,201,202
+3462263,2020-10-22T16:55:00+00:00,EL,42,1-2,away,SL Benfica,Darwin Núñez,546543,Header,Gilberto,231614,Cross,0,0,1,0,0,0,0,203,203
+3462263,2020-10-22T16:55:00+00:00,EL,48,2-2,home,Lech Poznań,Mikael Ishak,153637,Header,Jakub Kamiński,407098,Shot on goal,0,0,0,0,0,0,0,203,208
+3462263,2020-10-22T16:55:00+00:00,EL,60,2-3,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Everton,321239,Pass,0,0,1,0,0,0,0,202,202
+3462263,2020-10-22T16:55:00+00:00,EL,90,2-4,away,SL Benfica,Darwin Núñez,546543,Header,Rafa Silva,238055,Cross,0,0,1,0,0,0,0,203,203
+3431981,2020-10-26T20:15:00+00:00,PO1,6,1-0,home,SL Benfica,Haris Seferovic,109256,Header,Alejandro Grimaldo,193082,Cross,0,0,0,0,0,0,0,203,203
+3431981,2020-10-26T20:15:00+00:00,PO1,75,2-0,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Luca Waldschmidt,196095,Pass,0,0,1,0,0,0,0,202,202
+3462298,2020-10-29T20:00:00+00:00,EL,49,1-0,home,SL Benfica,Pizzi,64339,Penalty,Luca Waldschmidt,196095,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3462298,2020-10-29T20:00:00+00:00,EL,66,2-0,home,SL Benfica,Luca Waldschmidt,196095,Penalty,Nuno Tavares,535955,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3462298,2020-10-29T20:00:00+00:00,EL,76,3-0,home,SL Benfica,Pizzi,64339,Right-footed shot,Everton,321239,Pass,0,0,0,0,0,0,0,202,202
+3431990,2020-11-02T21:00:00+00:00,PO1,18,1-0,home,Boavista FC,Angel Gomes,392770,Penalty,Angel Gomes,392770,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3431990,2020-11-02T21:00:00+00:00,PO1,38,2-0,home,Boavista FC,Alberth Elis,281319,Left-footed shot,Angel Gomes,392770,Pass,0,0,0,0,0,0,0,201,202
+3431990,2020-11-02T21:00:00+00:00,PO1,76,3-0,home,Boavista FC,Yanis Hamache,629567,Left-footed shot,Paulinho Paula,534473,Pass,0,0,0,0,0,0,0,201,202
+3462309,2020-11-05T17:55:00+00:00,EL,1,1-0,home,SL Benfica,Connor Goldson,163656,Own-goal,Rafa Silva,238055,Pass,0,1,0,0,0,0,0,206,202
+3462309,2020-11-05T17:55:00+00:00,EL,24,1-1,away,Rangers FC,Diogo Gonçalves,258015,Own-goal,James Tavernier,62094,Cross,0,1,0,0,0,0,0,206,203
+3462309,2020-11-05T17:55:00+00:00,EL,25,1-2,away,Rangers FC,Glen Kamara,242632,Right-footed shot,Alfredo Morelos,338962,Pass,0,0,0,0,0,0,0,202,202
+3462309,2020-11-05T17:55:00+00:00,EL,51,1-3,away,Rangers FC,Alfredo Morelos,338962,Right-footed shot,James Tavernier,62094,Pass,0,0,0,0,0,0,0,202,202
+3462309,2020-11-05T17:55:00+00:00,EL,77,2-3,home,SL Benfica,Rafa Silva,238055,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+3462309,2020-11-05T17:55:00+00:00,EL,90+1,3-3,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Luca Waldschmidt,196095,Pass,0,0,1,0,0,0,0,202,202
+3431992,2020-11-08T20:00:00+00:00,PO1,38,0-1,away,SC Braga,Iuri Medeiros,193830,Left-footed shot,Castro,58267,Pass,0,0,0,0,0,0,0,201,202
+3431992,2020-11-08T20:00:00+00:00,PO1,50,0-2,away,SC Braga,Francisco Moura,478365,Left-footed shot,Moatasem Al-Musrati,377641,Pass,0,0,0,0,0,0,0,201,202
+3431992,2020-11-08T20:00:00+00:00,PO1,63,0-3,away,SC Braga,Francisco Moura,478365,Left-footed shot,Moatasem Al-Musrati,377641,Pass,0,0,0,0,0,0,0,201,202
+3431992,2020-11-08T20:00:00+00:00,PO1,68,1-3,home,SL Benfica,Haris Seferovic,109256,Right-footed shot,Rafa Silva,238055,Cross,0,0,0,0,0,0,0,202,203
+3431992,2020-11-08T20:00:00+00:00,PO1,86,2-3,home,SL Benfica,Haris Seferovic,109256,Left-footed shot,Alejandro Grimaldo,193082,Pass,0,0,0,0,0,0,0,201,202
+3462371,2020-12-03T20:00:00+00:00,EL,36,1-0,home,SL Benfica,Jan Vertonghen,43250,Header,Pizzi,64339,Corner,0,0,0,0,0,0,0,203,201
+3462371,2020-12-03T20:00:00+00:00,EL,57,2-0,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Pizzi,64339,Pass,0,0,1,0,0,0,0,202,202
+3462371,2020-12-03T20:00:00+00:00,EL,58,3-0,home,SL Benfica,Pizzi,64339,Left-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,201,202
+3462371,2020-12-03T20:00:00+00:00,EL,89,4-0,home,SL Benfica,Julian Weigl,196792,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3432023,2020-12-06T20:00:00+00:00,PO1,24,0-1,away,FC Paços de Ferreira,Oleg Reabciuk,461512,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3432023,2020-12-06T20:00:00+00:00,PO1,58,1-1,home,SL Benfica,Rafa Silva,238055,Right-footed shot,Gilberto,231614,Pass,0,0,0,0,0,0,0,202,202
+3432023,2020-12-06T20:00:00+00:00,PO1,90+4,2-1,home,SL Benfica,Luca Waldschmidt,196095,Header,Gabriel Pires,167291,Cross,0,0,0,0,0,0,0,203,203
+3462382,2020-12-10T17:55:00+00:00,EL,12,1-0,home,Standard Liège,Nicolas Raskin,422763,Header,Laurent Jans,163724,Cross,0,0,0,0,0,0,0,203,203
+3462382,2020-12-10T17:55:00+00:00,EL,16,1-1,away,SL Benfica,Everton,321239,Header,Adel Taarabt,45287,Cross,0,0,0,0,0,0,0,203,203
+3462382,2020-12-10T17:55:00+00:00,EL,59,2-1,home,Standard Liège,Abdoul Tapsoba,640735,Right-footed shot,Collins Fai,250638,Pass,0,0,0,0,0,0,0,202,202
+3462382,2020-12-10T17:55:00+00:00,EL,67,2-2,away,SL Benfica,Pizzi,64339,Penalty,João Ferreira,481623,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3495635,2020-12-13T20:30:00+00:00,POPO,11,1-0,home,SL Benfica,Gonçalo Ramos,550550,Left-footed shot,Gabriel Pires,167291,Pass,0,0,0,0,0,0,0,201,202
+3495635,2020-12-13T20:30:00+00:00,POPO,14,2-0,home,SL Benfica,Pizzi,64339,Right-footed shot,Nuno Tavares,535955,Pass,0,0,0,0,0,0,0,202,202
+3495635,2020-12-13T20:30:00+00:00,POPO,15,3-0,home,SL Benfica,Haris Seferovic,109256,Left-footed shot,Pedrinho,515208,Pass,0,0,0,0,0,0,0,201,202
+3495635,2020-12-13T20:30:00+00:00,POPO,42,4-0,home,SL Benfica,Haris Seferovic,109256,Right-footed shot,Nuno Tavares,535955,Pass,0,0,0,0,0,0,0,202,202
+3495635,2020-12-13T20:30:00+00:00,POPO,56,5-0,home,SL Benfica,Pedrinho,515208,Long distance kick,Gilberto,231614,Pass,0,0,0,0,0,0,0,209,202
+3492169,2020-12-16T21:00:00+00:00,POCP,16,0-1,away,Vitória Guimarães SC,Óscar Estupiñán,388266,Right-footed shot,Rochinha,290336,Pass,0,0,0,0,0,0,0,202,202
+3492169,2020-12-16T21:00:00+00:00,POCP,83,1-1,home,SL Benfica,Pizzi,64339,Penalty,Pedrinho,515208,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3431987,2020-12-20T17:30:00+00:00,PO1,59,0-1,away,SL Benfica,Rodrigão,510782,Own-goal,Everton,321239,Header,0,1,0,0,0,0,0,206,207
+3431987,2020-12-20T17:30:00+00:00,PO1,65,0-2,away,SL Benfica,Everton,321239,Header,Haris Seferovic,109256,Cross,0,0,0,0,0,0,0,203,203
+3494519,2020-12-23T20:45:00+00:00,POSU,25,1-0,home,FC Porto,Sérgio Oliveira,112465,Penalty,Mehdi Taremi,307058,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3494519,2020-12-23T20:45:00+00:00,POSU,90,2-0,home,FC Porto,Luis Díaz,480692,Left-footed shot,Jesús Corona,125165,Pass,0,0,0,0,0,0,0,201,202
+3432070,2020-12-29T18:00:00+00:00,PO1,13,1-0,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Rafa Silva,238055,Pass,0,0,1,0,0,0,0,202,202
+3432070,2020-12-29T18:00:00+00:00,PO1,23,2-0,home,SL Benfica,Rafa Silva,238055,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3432070,2020-12-29T18:00:00+00:00,PO1,90+2,2-1,away,Portimonense SAD,Gilberto,231614,Own-goal,Fahd Moufi,265589,Cross,0,1,0,0,0,0,0,206,203
+3432071,2021-01-04T17:00:00+00:00,PO1,33,0-1,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Luca Waldschmidt,196095,Pass,0,0,1,0,0,0,0,202,202
+3432071,2021-01-04T17:00:00+00:00,PO1,60,1-1,home,CD Santa Clara,Fábio Cardoso,155025,Header,Cryzan,373300,,0,0,0,0,0,0,0,203,200
+3432111,2021-01-08T19:00:00+00:00,PO1,54,1-0,home,SL Benfica,Haris Seferovic,109256,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3432111,2021-01-08T19:00:00+00:00,PO1,90+4,2-0,home,SL Benfica,Luca Waldschmidt,196095,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3432149,2021-01-15T21:00:00+00:00,PO1,17,0-1,away,SL Benfica,Alejandro Grimaldo,193082,Left-footed shot,Haris Seferovic,109256,Pass,0,0,0,0,0,0,0,201,202
+3432149,2021-01-15T21:00:00+00:00,PO1,25,1-1,home,FC Porto,Moussa Marega,283130,Right-footed shot,Mehdi Taremi,307058,Shot on goal,0,0,0,0,0,0,0,202,208
+3498216,2021-01-20T19:45:00+00:00,POCP,28,1-0,home,SC Braga,Abel Ruiz,340376,Header,Ricardo Horta,261927,Cross,0,0,0,0,0,0,0,203,203
+3498216,2021-01-20T19:45:00+00:00,POCP,45,1-1,away,SL Benfica,Pizzi,64339,Penalty,Darwin Núñez,546543,Penalty: Fouled player,1,0,0,0,1,0,0,204,205
+3498216,2021-01-20T19:45:00+00:00,POCP,59,2-1,home,SC Braga,Vítor Tormena,517300,Header,Ricardo Horta,261927,Cross,0,0,0,0,0,0,0,203,203
+3432106,2021-01-25T17:00:00+00:00,PO1,14,1-0,home,SL Benfica,Chiquinho,334557,Header,Pizzi,64339,Cross,0,0,0,0,0,0,0,203,203
+3432106,2021-01-25T17:00:00+00:00,PO1,48,1-1,away,CD Nacional,Bryan Róchez,333199,Header,Kenji Gorré,374889,Pass,0,0,0,0,0,0,0,203,202
+3510791,2021-01-28T21:15:00+00:00,POPO,32,1-0,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,,,Without assist,0,0,1,0,0,0,0,202,211
+3510791,2021-01-28T21:15:00+00:00,POPO,37,2-0,home,SL Benfica,Rafa Silva,238055,Right-footed shot,Jardel,122946,Header,0,0,0,0,0,0,0,202,207
+3510791,2021-01-28T21:15:00+00:00,POPO,72,3-0,home,SL Benfica,Franco Cervi,341110,Left-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,201,202
+3432244,2021-02-01T21:30:00+00:00,PO1,90+2,1-0,home,Sporting CP,Matheus Nunes,601883,Header,,,,0,0,0,0,0,0,0,203,0
+3432060,2021-02-08T19:00:00+00:00,PO1,3,1-0,home,SL Benfica,Darwin Núñez,546543,Left-footed shot,Everton,321239,Pass,0,0,1,0,0,0,0,201,202
+3432060,2021-02-08T19:00:00+00:00,PO1,7,2-0,home,SL Benfica,Nicolás Otamendi,54781,Tap-in,,,,0,0,0,0,0,0,0,210,0
+3514066,2021-02-11T20:15:00+00:00,POPO,23,1-0,home,GD Estoril Praia,André Vidigal,426624,Left-footed shot,Murilo,442424,Pass,0,0,0,0,0,0,0,201,202
+3514066,2021-02-11T20:15:00+00:00,POPO,44,1-1,away,SL Benfica,Darwin Núñez,546543,Header,Gabriel Pires,167291,Header,0,0,1,0,0,0,0,203,207
+3514066,2021-02-11T20:15:00+00:00,POPO,68,1-2,away,SL Benfica,Haris Seferovic,109256,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3514066,2021-02-11T20:15:00+00:00,POPO,77,1-3,away,SL Benfica,Darwin Núñez,546543,Left-footed shot,Adel Taarabt,45287,Pass,0,0,1,0,0,0,0,201,202
+3432059,2021-02-14T20:15:00+00:00,PO1,25,0-1,away,SL Benfica,Haris Seferovic,109256,Left-footed shot,Adel Taarabt,45287,Pass,0,0,0,0,0,0,0,201,202
+3432059,2021-02-14T20:15:00+00:00,PO1,40,1-1,home,Moreirense FC,Yan Matheus,323945,Penalty,Walterson Silva,516127,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3496471,2021-02-18T20:00:00+00:00,EL,55,1-0,home,SL Benfica,Pizzi,64339,Penalty,Emile Smith Rowe,392765,Handball (opponent),1,0,0,0,0,0,0,204,206
+3496471,2021-02-18T20:00:00+00:00,EL,57,1-1,away,Arsenal FC,Bukayo Saka,433177,Left-footed shot,Cédric Soares,112988,Pass,0,0,0,0,0,0,0,201,202
+3496486,2021-02-25T17:55:00+00:00,EL,21,1-0,home,Arsenal FC,Pierre-Emerick Aubameyang,58864,Right-footed shot,Bukayo Saka,433177,Pass,0,0,0,0,0,0,0,202,202
+3496486,2021-02-25T17:55:00+00:00,EL,43,1-1,away,SL Benfica,Diogo Gonçalves,258015,Direct free kick,,,,0,0,0,0,0,0,0,207,0
+3496486,2021-02-25T17:55:00+00:00,EL,61,1-2,away,SL Benfica,Rafa Silva,238055,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3496486,2021-02-25T17:55:00+00:00,EL,67,2-2,home,Arsenal FC,Kieran Tierney,300716,Left-footed shot,Willian,52769,Pass,0,0,0,0,0,0,0,201,202
+3496486,2021-02-25T17:55:00+00:00,EL,87,3-2,home,Arsenal FC,Pierre-Emerick Aubameyang,58864,Header,Bukayo Saka,433177,Cross,0,0,0,0,0,0,0,203,203
+3514068,2021-03-04T20:15:00+00:00,POPO,43,1-0,home,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,Chiquinho,334557,Pass,0,0,0,0,0,0,0,202,202
+3514068,2021-03-04T20:15:00+00:00,POPO,90,2-0,home,SL Benfica,Luca Waldschmidt,196095,Right-footed shot,Adel Taarabt,45287,Pass,0,0,0,0,0,0,0,202,202
+3432058,2021-03-13T18:00:00+00:00,PO1,42,1-0,home,SL Benfica,Haris Seferovic,109256,Left-footed shot,Diogo Gonçalves,258015,Pass,0,0,0,0,0,0,0,201,202
+3432058,2021-03-13T18:00:00+00:00,PO1,52,2-0,home,SL Benfica,Haris Seferovic,109256,Header,Diogo Gonçalves,258015,Cross,0,0,0,0,0,0,0,203,203
+3432200,2021-04-05T18:00:00+00:00,PO1,21,1-0,home,SL Benfica,Luca Waldschmidt,196095,Penalty,Rafa Silva,238055,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3432150,2021-04-10T19:30:00+00:00,PO1,38,0-1,away,SL Benfica,Diogo Gonçalves,258015,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3432150,2021-04-10T19:30:00+00:00,PO1,45,0-2,away,SL Benfica,Rafa Silva,238055,Counter attack goal,Haris Seferovic,109256,Pass,0,0,0,0,0,0,0,208,202
+3432150,2021-04-10T19:30:00+00:00,PO1,45+8,0-3,away,SL Benfica,Haris Seferovic,109256,Left-footed shot,Adel Taarabt,45287,Pass,0,0,0,0,0,0,0,201,202
+3432150,2021-04-10T19:30:00+00:00,PO1,78,0-4,away,SL Benfica,Haris Seferovic,109256,Left-footed shot,Everton,321239,Pass,0,0,0,0,0,0,0,201,202
+3432150,2021-04-10T19:30:00+00:00,PO1,89,0-5,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Haris Seferovic,109256,Pass,0,0,1,0,0,0,0,202,202
+3432054,2021-04-17T17:00:00+00:00,PO1,35,0-1,away,Gil Vicente FC,Antoine Leautey,467486,Left-footed shot,Pedrinho,197981,Pass,0,0,0,0,0,0,0,201,202
+3432054,2021-04-17T17:00:00+00:00,PO1,81,0-2,away,Gil Vicente FC,Lourency,432960,Left-footed shot,Claude Gonçalves,280178,Pass,0,0,0,0,0,0,0,201,202
+3432054,2021-04-17T17:00:00+00:00,PO1,87,1-2,home,SL Benfica,Vítor Carvalho,553062,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3432155,2021-04-22T18:00:00+00:00,PO1,43,1-0,home,Portimonense SAD,Beto,595809,Right-footed shot,Aylton Boa Morte,352811,Pass,0,0,0,0,0,0,0,202,202
+3432155,2021-04-22T18:00:00+00:00,PO1,45+2,1-1,away,SL Benfica,Pizzi,64339,Right-footed shot,Alejandro Grimaldo,193082,Pass,0,0,0,0,0,0,0,202,202
+3432155,2021-04-22T18:00:00+00:00,PO1,50,1-2,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Adel Taarabt,45287,Pass,0,0,1,0,0,0,0,202,202
+3432155,2021-04-22T18:00:00+00:00,PO1,64,1-3,away,SL Benfica,Haris Seferovic,109256,Right-footed shot,Diogo Gonçalves,258015,Pass,0,0,0,0,0,0,0,202,202
+3432155,2021-04-22T18:00:00+00:00,PO1,73,1-4,away,SL Benfica,Haris Seferovic,109256,Right-footed shot,Alejandro Grimaldo,193082,Pass,0,0,0,0,0,0,0,202,202
+3432155,2021-04-22T18:00:00+00:00,PO1,90+4,1-5,away,SL Benfica,Everton,321239,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3432144,2021-04-26T18:00:00+00:00,PO1,25,1-0,home,SL Benfica,Carlos Júnior,284000,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3432144,2021-04-26T18:00:00+00:00,PO1,62,1-1,away,CD Santa Clara,Anderson Carvalho,176997,Right-footed shot,Cryzan,373300,Pass,0,0,0,0,0,0,0,202,202
+3432144,2021-04-26T18:00:00+00:00,PO1,73,2-1,home,SL Benfica,Chiquinho,334557,Left-footed shot,Diogo Gonçalves,258015,Cross,0,0,0,0,0,0,0,201,203
+3432209,2021-05-06T17:30:00+00:00,PO1,23,1-0,home,SL Benfica,Everton,321239,Right-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,202,202
+3432209,2021-05-06T17:30:00+00:00,PO1,75,1-1,away,FC Porto,Matheus Uribe,214538,Right-footed shot,João Mário,537602,Pass,0,0,0,0,0,0,0,202,202
+3432156,2021-05-11T17:00:00+00:00,PO1,8,1-0,home,CD Nacional,Pedrão,585264,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3432156,2021-05-11T17:00:00+00:00,PO1,78,1-1,away,SL Benfica,Pedrão,585264,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3432156,2021-05-11T17:00:00+00:00,PO1,81,1-2,away,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+3432156,2021-05-11T17:00:00+00:00,PO1,86,1-3,away,SL Benfica,Gonçalo Ramos,550550,Counter attack goal,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,208,202
+3432162,2021-05-15T17:00:00+00:00,PO1,12,1-0,home,SL Benfica,Haris Seferovic,109256,Left-footed shot,Pizzi,64339,Pass,0,0,0,0,0,0,0,201,202
+3432162,2021-05-15T17:00:00+00:00,PO1,29,2-0,home,SL Benfica,Pizzi,64339,Right-footed shot,Everton,321239,Pass,0,0,0,0,0,0,0,202,202
+3432162,2021-05-15T17:00:00+00:00,PO1,37,3-0,home,SL Benfica,Lucas Veríssimo,411662,Header,Pizzi,64339,Corner,0,0,0,0,0,0,0,203,201
+3432162,2021-05-15T17:00:00+00:00,PO1,45+1,3-1,away,Sporting CP,Pedro Gonçalves,426620,Left-footed shot,Matheus Nunes,601883,Pass,0,0,0,0,0,0,0,201,202
+3432162,2021-05-15T17:00:00+00:00,PO1,49,4-1,home,SL Benfica,Haris Seferovic,109256,Penalty,Alejandro Grimaldo,193082,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3432162,2021-05-15T17:00:00+00:00,PO1,62,4-2,away,Sporting CP,Nuno Santos,290391,Left-footed shot,Paulinho,211072,Pass,0,0,0,0,0,0,0,201,202
+3432162,2021-05-15T17:00:00+00:00,PO1,77,4-3,away,Sporting CP,Pedro Gonçalves,426620,Penalty,Pedro Gonçalves,426620,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3432161,2021-05-19T19:00:00+00:00,PO1,48,0-1,away,SL Benfica,Haris Seferovic,109256,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+3432161,2021-05-19T19:00:00+00:00,PO1,58,0-2,away,SL Benfica,Haris Seferovic,109256,Header,Gabriel Pires,167291,Pass,0,0,0,0,0,0,0,203,202
+3432161,2021-05-19T19:00:00+00:00,PO1,63,1-2,home,Vitória Guimarães SC,Jorge Fernandes,344395,Header,Ricardo Quaresma,4188,Corner,0,0,0,0,0,0,0,203,201
+3432161,2021-05-19T19:00:00+00:00,PO1,90+1,1-3,away,SL Benfica,Everton,321239,Right-footed shot,Alejandro Grimaldo,193082,Pass,0,0,0,0,0,0,0,202,202
+3561576,2021-05-23T19:30:00+00:00,POPO,45+3,1-0,home,SC Braga,Lucas Piazón,176485,Long distance kick,,,Without assist,0,0,0,0,0,0,0,209,211
+3561576,2021-05-23T19:30:00+00:00,POPO,85,2-0,home,SC Braga,Ricardo Horta,261927,Left-footed shot,Abel Ruiz,340376,Pass,0,0,0,0,0,0,0,201,202
+3621369,2021-08-21T17:00:00+00:00,PO1,84,0-1,away,SL Benfica,Lucas Veríssimo,411662,Left-footed shot,Pizzi,64339,Shot on goal,0,0,0,0,0,0,0,201,208
+3621369,2021-08-21T17:00:00+00:00,PO1,88,0-2,away,SL Benfica,Alejandro Grimaldo,193082,Left-footed shot,Gonçalo Ramos,550550,Pass,0,0,0,0,0,0,0,201,202
+3621375,2021-08-29T17:00:00+00:00,PO1,22,0-1,away,CD Tondela,Salvador Agra,155395,Right-footed shot,Iker Undabarrena,181113,Pass,0,0,0,0,0,0,0,202,202
+3621375,2021-08-29T17:00:00+00:00,PO1,71,1-1,home,SL Benfica,Rafa Silva,238055,Right-footed shot,Julian Weigl,196792,Header,0,0,0,0,0,0,0,202,207
+3621375,2021-08-29T17:00:00+00:00,PO1,88,2-1,home,SL Benfica,Gilberto,231614,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3621385,2021-09-11T17:00:00+00:00,PO1,42,0-1,away,SL Benfica,Rodrigo Pinho,366278,Left-footed shot,Alejandro Grimaldo,193082,Pass,0,0,0,0,0,0,0,201,202
+3621385,2021-09-11T17:00:00+00:00,PO1,53,0-2,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Everton,321239,Pass,0,0,1,0,0,0,0,202,202
+3621385,2021-09-11T17:00:00+00:00,PO1,58,0-3,away,SL Benfica,Rafa Silva,238055,Right-footed shot,Julian Weigl,196792,Pass,0,0,0,0,0,0,0,202,202
+3621385,2021-09-11T17:00:00+00:00,PO1,62,0-4,away,SL Benfica,Darwin Núñez,546543,Left-footed shot,Lucas Veríssimo,411662,Pass,0,0,1,0,0,0,0,201,202
+3621385,2021-09-11T17:00:00+00:00,PO1,68,0-5,away,SL Benfica,Roman Yaremchuk,221958,Right-footed shot,Alejandro Grimaldo,193082,Cross,0,0,0,0,0,0,0,202,203
+3621402,2021-09-20T18:00:00+00:00,PO1,14,1-0,home,SL Benfica,Darwin Núñez,546543,Header,Diogo Gonçalves,258015,Cross,0,0,1,0,0,0,0,203,203
+3621402,2021-09-20T18:00:00+00:00,PO1,32,1-1,away,Boavista FC,Gustavo Sauer,336158,Left-footed shot,Seba Pérez,182108,,0,0,0,0,0,0,0,201,200
+3621402,2021-09-20T18:00:00+00:00,PO1,34,2-1,home,SL Benfica,Julian Weigl,196792,Header,Nicolás Otamendi,54781,Pass,0,0,0,0,0,0,0,203,202
+3621402,2021-09-20T18:00:00+00:00,PO1,61,3-1,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Rafa Silva,238055,Pass,0,0,1,0,0,0,0,202,202
+3621395,2021-09-25T17:00:00+00:00,PO1,30,0-1,away,SL Benfica,Roman Yaremchuk,221958,Right-footed shot,Jan Vertonghen,43250,Pass,0,0,0,0,0,0,0,202,202
+3621395,2021-09-25T17:00:00+00:00,PO1,41,0-2,away,SL Benfica,Roman Yaremchuk,221958,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3621395,2021-09-25T17:00:00+00:00,PO1,73,0-3,away,SL Benfica,João Mário,149729,Counter attack goal,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,208,202
+3621395,2021-09-25T17:00:00+00:00,PO1,78,1-3,home,Vitória Guimarães SC,Bruno Duarte,598629,Penalty,Rochinha,290336,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3651070,2021-09-29T19:00:00+00:00,CL,3,1-0,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Julian Weigl,196792,Pass,0,0,1,0,0,0,0,202,202
+3651070,2021-09-29T19:00:00+00:00,CL,69,2-0,home,SL Benfica,Rafa Silva,238055,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3651070,2021-09-29T19:00:00+00:00,CL,79,3-0,home,SL Benfica,Darwin Núñez,546543,Penalty,Sergiño Dest,361104,Handball (opponent),1,0,1,0,0,0,0,204,206
+3621420,2021-10-03T17:00:00+00:00,PO1,66,0-1,away,Portimonense SAD,Lucas Possignolo,312123,Header,Lucas Fernandes,430761,Corner,0,0,0,0,0,0,0,203,201
+3651086,2021-10-20T19:00:00+00:00,CL,70,0-1,away,FC Bayern Munich,Leroy Sané,192565,Direct free kick,,,,0,0,0,0,0,0,0,207,0
+3651086,2021-10-20T19:00:00+00:00,CL,80,0-2,away,FC Bayern Munich,Everton,321239,Own-goal,Serge Gnabry,159471,Pass,0,1,0,0,0,0,0,206,202
+3651086,2021-10-20T19:00:00+00:00,CL,82,0-3,away,FC Bayern Munich,Robert Lewandowski,38253,Left-footed shot,Leroy Sané,192565,Pass,0,0,0,0,0,0,0,201,202
+3651086,2021-10-20T19:00:00+00:00,CL,84,0-4,away,FC Bayern Munich,Leroy Sané,192565,Left-footed shot,Josip Stanišić,483046,Pass,0,0,0,0,0,0,0,201,202
+3621436,2021-10-24T17:00:00+00:00,PO1,90+8,0-1,away,SL Benfica,Rafa Silva,238055,Right-footed shot,Pizzi,64339,Cross,0,0,0,0,0,0,0,202,203
+3621417,2021-10-30T18:00:00+00:00,PO1,2,0-1,away,SL Benfica,Lucas Veríssimo,411662,Header,João Mário,149729,Corner,0,0,0,0,0,0,0,203,201
+3621417,2021-10-30T18:00:00+00:00,PO1,90,1-1,home,GD Estoril Praia,Loreintz Rosier,586855,Header,André Franco,448470,Corner,0,0,0,0,0,0,0,203,201
+3651094,2021-11-02T20:00:00+00:00,CL,26,1-0,home,FC Bayern Munich,Robert Lewandowski,38253,Header,Kingsley Coman,243714,Cross,0,0,0,0,0,0,0,203,203
+3651094,2021-11-02T20:00:00+00:00,CL,32,2-0,home,FC Bayern Munich,Serge Gnabry,159471,Right-footed shot,Robert Lewandowski,38253,Pass,0,0,0,0,0,0,0,202,202
+3651094,2021-11-02T20:00:00+00:00,CL,38,2-1,away,SL Benfica,Morato,673492,Header,Alejandro Grimaldo,193082,Cross,0,0,0,0,0,0,0,203,203
+3651094,2021-11-02T20:00:00+00:00,CL,49,3-1,home,FC Bayern Munich,Leroy Sané,192565,Left-footed shot,Alphonso Davies,424204,Header,0,0,0,0,0,0,0,201,207
+3651094,2021-11-02T20:00:00+00:00,CL,61,4-1,home,FC Bayern Munich,Robert Lewandowski,38253,Right-footed shot,Leroy Sané,192565,Pass,0,0,0,0,0,0,0,202,202
+3651094,2021-11-02T20:00:00+00:00,CL,74,4-2,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,João Mário,149729,Pass,0,0,1,0,0,0,0,202,202
+3651094,2021-11-02T20:00:00+00:00,CL,84,5-2,home,FC Bayern Munich,Robert Lewandowski,38253,Right-footed shot,Manuel Neuer,17259,Goal-kick,0,0,0,0,0,0,0,202,210
+3621473,2021-11-07T21:15:00+00:00,PO1,2,1-0,home,SL Benfica,Alejandro Grimaldo,193082,Header,Darwin Núñez,546543,Cross,0,0,0,0,1,0,0,203,203
+3621473,2021-11-07T21:15:00+00:00,PO1,12,1-1,away,SC Braga,Ricardo Horta,261927,Right-footed shot,Castro,58267,Pass,0,0,0,0,0,0,0,202,202
+3621473,2021-11-07T21:15:00+00:00,PO1,37,2-1,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,,,,0,0,1,0,0,0,0,202,0
+3621473,2021-11-07T21:15:00+00:00,PO1,42,3-1,home,SL Benfica,Rafa Silva,238055,Counter attack goal,Everton,321239,Pass,0,0,0,0,0,0,0,208,202
+3621473,2021-11-07T21:15:00+00:00,PO1,45+3,4-1,home,SL Benfica,Rafa Silva,238055,Right-footed shot,Everton,321239,Pass,0,0,0,0,0,0,0,202,202
+3621473,2021-11-07T21:15:00+00:00,PO1,52,5-1,home,SL Benfica,Everton,321239,Right-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,202,202
+3621473,2021-11-07T21:15:00+00:00,PO1,59,6-1,home,SL Benfica,Everton,321239,Right-footed shot,Darwin Núñez,546543,Cross,0,0,0,0,1,0,0,202,203
+3699916,2021-11-19T20:45:00+00:00,POPO,52,0-1,away,FC Paços de Ferreira,Nuno Santos,367468,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+3699916,2021-11-19T20:45:00+00:00,POPO,78,1-1,home,SL Benfica,Alejandro Grimaldo,193082,Direct free kick,,,Without assist,0,0,0,0,0,0,0,207,211
+3699916,2021-11-19T20:45:00+00:00,POPO,81,2-1,home,SL Benfica,Haris Seferovic,109256,Header,Adel Taarabt,45287,Cross,0,0,0,0,0,0,0,203,203
+3699916,2021-11-19T20:45:00+00:00,POPO,87,3-1,home,SL Benfica,Rafa Silva,238055,Right-footed shot,Everton,321239,,0,0,0,0,0,0,0,202,0
+3699916,2021-11-19T20:45:00+00:00,POPO,90+3,4-1,home,SL Benfica,Everton,321239,Right-footed shot,Haris Seferovic,109256,Pass,0,0,0,0,0,0,0,202,202
+3621442,2021-11-27T20:30:00+00:00,PO1,1,0-1,away,SL Benfica,Eduardo Kau,683557,Own-goal,Valentino Lazaro,186368,Cross,0,1,0,0,0,0,0,206,203
+3621442,2021-11-27T20:30:00+00:00,PO1,14,0-2,away,SL Benfica,Haris Seferovic,109256,Right-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,202,202
+3621442,2021-11-27T20:30:00+00:00,PO1,27,0-3,away,SL Benfica,Julian Weigl,196792,Right-footed shot,Valentino Lazaro,186368,Pass,0,0,0,0,0,0,0,202,202
+3621442,2021-11-27T20:30:00+00:00,PO1,32,0-4,away,SL Benfica,Darwin Núñez,546543,Header,Julian Weigl,196792,Pass,0,0,1,0,0,0,0,203,202
+3621442,2021-11-27T20:30:00+00:00,PO1,34,0-5,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Rafa Silva,238055,Pass,0,0,1,0,0,0,0,202,202
+3621442,2021-11-27T20:30:00+00:00,PO1,39,0-6,away,SL Benfica,Haris Seferovic,109256,Penalty,,,,1,0,0,0,0,0,0,204,0
+3621442,2021-11-27T20:30:00+00:00,PO1,45,0-7,away,SL Benfica,Darwin Núñez,546543,Left-footed shot,Alejandro Grimaldo,193082,Pass,0,0,1,0,0,0,0,201,202
+3621482,2021-12-03T21:15:00+00:00,PO1,8,0-1,away,Sporting CP,Pablo Sarabia,74230,Left-footed shot,Pedro Gonçalves,426620,Pass,0,0,0,0,0,0,0,201,202
+3621482,2021-12-03T21:15:00+00:00,PO1,62,0-2,away,Sporting CP,Paulinho,211072,Left-footed shot,Matheus Nunes,601883,Pass,0,0,0,0,0,0,0,201,202
+3621482,2021-12-03T21:15:00+00:00,PO1,68,0-3,away,Sporting CP,Matheus Nunes,601883,Right-footed shot,Ricardo Esgaio,139395,Pass,0,0,0,0,0,0,0,202,202
+3621482,2021-12-03T21:15:00+00:00,PO1,90+6,1-3,home,SL Benfica,Pizzi,64339,Right-footed shot,Adel Taarabt,45287,Pass,0,0,0,0,0,0,0,202,202
+3651133,2021-12-08T20:00:00+00:00,CL,16,1-0,home,SL Benfica,Roman Yaremchuk,221958,Left-footed shot,João Mário,149729,Pass,0,0,0,0,0,0,0,201,202
+3651133,2021-12-08T20:00:00+00:00,CL,22,2-0,home,SL Benfica,Gilberto,231614,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3621460,2021-12-12T18:00:00+00:00,PO1,6,0-1,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Rafa Silva,238055,Pass,0,0,1,0,0,0,0,202,202
+3621460,2021-12-12T18:00:00+00:00,PO1,14,0-2,away,SL Benfica,Darwin Núñez,546543,Left-footed shot,Rafa Silva,238055,,0,0,1,0,0,0,0,201,200
+3621460,2021-12-12T18:00:00+00:00,PO1,25,1-2,home,FC Famalicão,Bruno Rodrigues,406766,Header,Ivo Rodrigues,215122,Cross,0,0,0,0,0,0,0,203,203
+3621460,2021-12-12T18:00:00+00:00,PO1,46,1-3,away,SL Benfica,Rafa Silva,238055,Right-footed shot,Adel Taarabt,45287,Pass,0,0,0,0,0,0,0,202,202
+3621460,2021-12-12T18:00:00+00:00,PO1,56,1-4,away,SL Benfica,Darwin Núñez,546543,Left-footed shot,Rafa Silva,238055,Pass,0,0,1,0,0,0,0,201,202
+3654704,2021-12-15T19:00:00+00:00,POCP,28,1-0,home,SL Benfica,Haris Seferovic,109256,Left-footed shot,Gonçalo Ramos,550550,Pass,0,0,0,0,0,0,0,201,202
+3654704,2021-12-15T19:00:00+00:00,POCP,68,2-0,home,SL Benfica,Darwin Núñez,546543,Penalty,Rafa Silva,238055,Penalty: Fouled player,1,0,1,0,0,0,0,204,205
+3654704,2021-12-15T19:00:00+00:00,POCP,73,3-0,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Paulo Bernardo,504090,Pass,0,0,1,0,0,0,0,202,202
+3621491,2021-12-19T17:00:00+00:00,PO1,3,1-0,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Rafa Silva,238055,Pass,0,0,1,0,0,0,0,202,202
+3621491,2021-12-19T17:00:00+00:00,PO1,18,2-0,home,SL Benfica,Darwin Núñez,546543,Header,João Mário,149729,Cross,0,0,1,0,0,0,0,203,203
+3621491,2021-12-19T17:00:00+00:00,PO1,34,3-0,home,SL Benfica,Gilberto,231614,Right-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,202,202
+3621491,2021-12-19T17:00:00+00:00,PO1,48,4-0,home,SL Benfica,Rafa Silva,238055,Right-footed shot,Roman Yaremchuk,221958,Pass,0,0,0,0,0,0,0,202,202
+3621491,2021-12-19T17:00:00+00:00,PO1,57,5-0,home,SL Benfica,Roman Yaremchuk,221958,Right-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,202,202
+3621491,2021-12-19T17:00:00+00:00,PO1,81,5-1,away,CS Marítimo,Ali Alipour,249360,Header,Pedro Pelágio,606050,Cross,0,0,0,0,0,0,0,203,203
+3621491,2021-12-19T17:00:00+00:00,PO1,86,6-1,home,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,Haris Seferovic,109256,Pass,0,0,0,0,0,0,0,202,202
+3621491,2021-12-19T17:00:00+00:00,PO1,90+1,7-1,home,SL Benfica,Haris Seferovic,109256,Header,Rafa Silva,238055,Cross,0,0,0,0,0,0,0,203,203
+3703885,2021-12-23T20:45:00+00:00,POPO,1,1-0,home,FC Porto,Evanilson,711337,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+3703885,2021-12-23T20:45:00+00:00,POPO,7,2-0,home,FC Porto,Vitinha,487469,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3703885,2021-12-23T20:45:00+00:00,POPO,31,3-0,home,FC Porto,Evanilson,711337,Left-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,201,202
+3621446,2022-01-09T18:00:00+00:00,PO1,45+5,1-0,home,SL Benfica,João Mário,149729,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3621446,2022-01-09T18:00:00+00:00,PO1,75,2-0,home,SL Benfica,Alejandro Grimaldo,193082,Left-footed shot,Haris Seferovic,109256,Pass,0,0,0,0,0,0,0,201,202
+3621504,2022-01-15T18:00:00+00:00,PO1,61,0-1,away,Moreirense FC,Gilberto,231614,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3621504,2022-01-15T18:00:00+00:00,PO1,65,1-1,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,,,,0,0,1,0,0,0,0,202,0
+3621563,2022-01-21T19:00:00+00:00,PO1,32,0-1,away,SL Benfica,Darwin Núñez,546543,Penalty,Darwin Núñez,546543,Penalty: Fouled player,1,0,1,0,0,0,1,204,205
+3621563,2022-01-21T19:00:00+00:00,PO1,90+2,0-2,away,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,Alejandro Grimaldo,193082,Cross,0,0,0,0,0,0,0,202,203
+3621528,2022-02-07T19:00:00+00:00,PO1,23,0-1,away,SL Benfica,Everton,321239,Right-footed shot,Alejandro Grimaldo,193082,Pass,0,0,0,0,0,0,0,202,202
+3621528,2022-02-07T19:00:00+00:00,PO1,34,0-2,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Everton,321239,Pass,0,0,1,0,0,0,0,202,202
+3621528,2022-02-07T19:00:00+00:00,PO1,53,0-3,away,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,Everton,321239,Pass,0,0,0,0,0,0,0,202,202
+3621528,2022-02-07T19:00:00+00:00,PO1,88,1-3,home,CD Tondela,Eduardo Quaresma,504073,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3621520,2022-02-12T18:00:00+00:00,PO1,20,0-1,away,CD Santa Clara,Mohammad Mohebi,603149,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3621520,2022-02-12T18:00:00+00:00,PO1,60,1-1,home,SL Benfica,Darwin Núñez,546543,Penalty,Rafa Silva,238055,Penalty: Fouled player,1,0,1,0,0,0,0,204,205
+3621520,2022-02-12T18:00:00+00:00,PO1,62,2-1,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Roman Yaremchuk,221958,Pass,0,0,1,0,0,0,0,202,202
+3621546,2022-02-18T20:15:00+00:00,PO1,21,0-1,away,SL Benfica,Adel Taarabt,45287,Right-footed shot,Rafa Silva,238055,Pass,0,0,0,0,0,0,0,202,202
+3621546,2022-02-18T20:15:00+00:00,PO1,30,0-2,away,SL Benfica,Alejandro Grimaldo,193082,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3621546,2022-02-18T20:15:00+00:00,PO1,75,1-2,home,Boavista FC,Gustavo Sauer,336158,Left-footed shot,Petar Musa,387110,Pass,0,0,0,0,0,0,0,201,202
+3621546,2022-02-18T20:15:00+00:00,PO1,80,2-2,home,Boavista FC,Gaius Makouta,450173,Right-footed shot,Kenji Gorré,374889,Pass,0,0,0,0,0,0,0,202,202
+3714216,2022-02-23T20:00:00+00:00,CL,18,0-1,away,Ajax Amsterdam,Dušan Tadić,36139,Right-footed shot,Noussair Mazraoui,340456,Cross,0,0,0,0,0,0,0,202,203
+3714216,2022-02-23T20:00:00+00:00,CL,26,1-1,home,SL Benfica,Sébastien Haller,181375,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3714216,2022-02-23T20:00:00+00:00,CL,29,1-2,away,Ajax Amsterdam,Sébastien Haller,181375,Tap-in,,,,0,0,0,0,0,0,0,210,0
+3714216,2022-02-23T20:00:00+00:00,CL,72,2-2,home,SL Benfica,Roman Yaremchuk,221958,Tap-in,,,,0,0,0,0,0,0,0,210,0
+3621595,2022-02-27T18:00:00+00:00,PO1,23,1-0,home,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,Gilberto,231614,Cross,0,0,0,0,0,0,0,202,203
+3621595,2022-02-27T18:00:00+00:00,PO1,37,2-0,home,SL Benfica,Darwin Núñez,546543,Header,Gilberto,231614,Cross,0,0,1,0,0,0,0,203,203
+3621595,2022-02-27T18:00:00+00:00,PO1,52,3-0,home,SL Benfica,Darwin Núñez,546543,Penalty,Gonçalo Ramos,550550,Penalty: Fouled player,1,0,1,0,0,0,0,204,205
+3621573,2022-03-05T18:00:00+00:00,PO1,25,1-0,home,Portimonense SAD,Welinton Junior,262002,Right-footed shot,Carlinhos,226155,Pass,0,0,0,0,0,0,0,202,202
+3621573,2022-03-05T18:00:00+00:00,PO1,45+7,1-1,away,SL Benfica,Alejandro Grimaldo,193082,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3621573,2022-03-05T18:00:00+00:00,PO1,50,1-2,away,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3621631,2022-03-11T20:15:00+00:00,PO1,65,0-1,away,FC Vizela,Cassiano,238367,Right-footed shot,Koffi Kouao,481513,Pass,0,0,0,0,0,0,0,202,202
+3621631,2022-03-11T20:15:00+00:00,PO1,75,1-1,home,SL Benfica,Henrique Araújo,617267,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+3714224,2022-03-15T20:00:00+00:00,CL,77,0-1,away,SL Benfica,Darwin Núñez,546543,Header,Alejandro Grimaldo,193082,Free kick,0,0,1,0,0,0,0,203,204
+3621560,2022-04-01T19:15:00+00:00,PO1,28,1-0,home,SC Braga,Iuri Medeiros,193830,Direct free kick,,,,0,0,0,0,0,0,0,207,0
+3621560,2022-04-01T19:15:00+00:00,PO1,59,2-0,home,SC Braga,André Horta,329722,Right-footed shot,Ricardo Horta,261927,Pass,0,0,0,0,0,0,0,202,202
+3621560,2022-04-01T19:15:00+00:00,PO1,74,2-1,away,SL Benfica,Darwin Núñez,546543,Penalty,André Horta,329722,Handball (opponent),1,0,1,0,0,0,0,204,206
+3621560,2022-04-01T19:15:00+00:00,PO1,77,2-2,away,SL Benfica,João Mário,149729,Right-footed shot,Darwin Núñez,546543,Header,0,0,0,0,1,0,0,202,207
+3621560,2022-04-01T19:15:00+00:00,PO1,79,3-2,home,SC Braga,Vitinha,586853,Left-footed shot,Moatasem Al-Musrati,377641,Corner,0,0,0,0,0,0,0,201,201
+3773447,2022-04-05T19:00:00+00:00,CL,17,0-1,away,Liverpool FC,Ibrahima Konaté,357119,Header,Andrew Robertson,234803,Corner,0,0,0,0,0,0,0,203,201
+3773447,2022-04-05T19:00:00+00:00,CL,34,0-2,away,Liverpool FC,Sadio Mané,200512,Right-footed shot,Luis Díaz,480692,Header,0,0,0,0,0,0,0,202,207
+3773447,2022-04-05T19:00:00+00:00,CL,49,1-2,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Rafa Silva,238055,Cross,0,0,1,0,0,0,0,202,203
+3773447,2022-04-05T19:00:00+00:00,CL,87,1-3,away,Liverpool FC,Luis Díaz,480692,Left-footed shot,Naby Keïta,302215,Pass,0,0,0,0,0,0,0,201,202
+3621611,2022-04-09T17:00:00+00:00,PO1,3,0-1,away,B SAD (2018-2024),Afonso Sousa,375378,Left-footed shot,Rafael Camacho,400831,Pass,0,0,0,0,0,0,0,201,202
+3621611,2022-04-09T17:00:00+00:00,PO1,22,1-1,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Adel Taarabt,45287,Pass,0,0,1,0,0,0,0,202,202
+3621611,2022-04-09T17:00:00+00:00,PO1,54,2-1,home,SL Benfica,Darwin Núñez,546543,Right-footed shot,Adel Taarabt,45287,Pass,0,0,1,0,0,0,0,202,202
+3621611,2022-04-09T17:00:00+00:00,PO1,58,3-1,home,SL Benfica,Darwin Núñez,546543,Left-footed shot,João Mário,149729,Pass,0,0,1,0,0,0,0,201,202
+3773451,2022-04-13T19:00:00+00:00,CL,21,1-0,home,Liverpool FC,Ibrahima Konaté,357119,Header,Konstantinos Tsimikas,338070,Corner,0,0,0,0,0,0,0,203,201
+3773451,2022-04-13T19:00:00+00:00,CL,32,1-1,away,SL Benfica,Gonçalo Ramos,550550,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+3773451,2022-04-13T19:00:00+00:00,CL,55,2-1,home,Liverpool FC,Roberto Firmino,131789,Right-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,202,202
+3773451,2022-04-13T19:00:00+00:00,CL,65,3-1,home,Liverpool FC,Roberto Firmino,131789,Right-footed shot,Konstantinos Tsimikas,338070,Free kick,0,0,0,0,0,0,0,202,204
+3773451,2022-04-13T19:00:00+00:00,CL,73,3-2,away,SL Benfica,Roman Yaremchuk,221958,Left-footed shot,Alejandro Grimaldo,193082,Pass,0,0,0,0,0,0,0,201,202
+3773451,2022-04-13T19:00:00+00:00,CL,82,3-3,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,João Mário,149729,Pass,0,0,1,0,0,0,0,202,202
+3621567,2022-04-17T19:30:00+00:00,PO1,14,0-1,away,SL Benfica,Darwin Núñez,546543,Right-footed shot,Jan Vertonghen,43250,Pass,0,0,1,0,0,0,0,202,202
+3621567,2022-04-17T19:30:00+00:00,PO1,90+2,0-2,away,SL Benfica,Gil Dias,329723,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3621565,2022-04-30T16:00:00+00:00,PO1,2,0-1,away,SL Benfica,Darwin Núñez,546543,Header,,,Without assist,0,0,1,0,0,0,0,203,211
+3621564,2022-05-07T17:00:00+00:00,PO1,90+4,0-1,away,FC Porto,Zaidu,544784,,Pepê,520662,,0,0,0,0,0,0,0,200,200
+3889181,2022-07-30T16:00:00+00:00,GBCS,21,1-0,home,Liverpool FC,Trent Alexander-Arnold,314353,Deflected shot on goal,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,212,202
+3889181,2022-07-30T16:00:00+00:00,GBCS,70,1-1,away,Manchester City,Julián Álvarez,576024,Tap-in,,,,0,0,0,0,0,0,0,210,0
+3889181,2022-07-30T16:00:00+00:00,GBCS,83,2-1,home,Liverpool FC,Mohamed Salah,148455,Penalty,Rúben Dias,258004,Handball (opponent),1,0,0,0,0,0,0,204,206
+3889181,2022-07-30T16:00:00+00:00,GBCS,90+4,3-1,home,Liverpool FC,Darwin Núñez,546543,Header,Andrew Robertson,234803,Header,0,0,1,0,0,0,0,203,207
+3837815,2022-08-06T11:30:00+00:00,GB1,32,1-0,home,Fulham FC,Aleksandar Mitrović,51152,Header,Kenny Tete,206746,Cross,0,0,0,0,0,0,0,203,203
+3837815,2022-08-06T11:30:00+00:00,GB1,64,1-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,,,,0,0,1,0,0,0,0,202,0
+3837815,2022-08-06T11:30:00+00:00,GB1,72,2-1,home,Fulham FC,Aleksandar Mitrović,51152,Penalty,,,,1,0,0,0,0,0,0,204,0
+3837815,2022-08-06T11:30:00+00:00,GB1,80,2-2,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3837828,2022-08-15T19:00:00+00:00,GB1,32,0-1,away,Crystal Palace,Wilfried Zaha,145988,Counter attack goal,Eberechi Eze,479999,Pass,0,0,0,0,0,0,0,208,202
+3837828,2022-08-15T19:00:00+00:00,GB1,61,1-1,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,James Milner,3333,Pass,0,0,0,0,0,0,0,202,202
+3911727,2022-09-07T19:00:00+00:00,CL,5,1-0,home,SSC Napoli,Piotr Zieliński,181136,Penalty,James Milner,3333,Handball (opponent),1,0,0,0,0,0,0,204,206
+3911727,2022-09-07T19:00:00+00:00,CL,31,2-0,home,SSC Napoli,Frank Anguissa,354361,Left-footed shot,Piotr Zieliński,181136,Pass,0,0,0,0,0,0,0,201,202
+3911727,2022-09-07T19:00:00+00:00,CL,44,3-0,home,SSC Napoli,Giovanni Simeone,282388,Right-footed shot,Khvicha Kvaratskhelia,502670,Pass,0,0,0,0,0,0,0,202,202
+3911727,2022-09-07T19:00:00+00:00,CL,47,4-0,home,SSC Napoli,Piotr Zieliński,181136,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3911727,2022-09-07T19:00:00+00:00,CL,49,4-1,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Andrew Robertson,234803,Pass,0,0,0,0,0,0,0,202,202
+3913722,2022-09-13T19:00:00+00:00,CL,17,1-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,201,202
+3913722,2022-09-13T19:00:00+00:00,CL,27,1-1,away,Ajax Amsterdam,Mohammed Kudus,543499,Left-footed shot,Steven Berghuis,129554,Cross,0,0,0,0,0,0,0,201,203
+3913722,2022-09-13T19:00:00+00:00,CL,89,2-1,home,Liverpool FC,Joël Matip,82105,Header,Konstantinos Tsimikas,338070,Corner,0,0,0,0,0,0,0,203,201
+3838014,2022-10-01T14:00:00+00:00,GB1,4,0-1,away,Brighton & Hove Albion,Leandro Trossard,144028,Left-footed shot,Danny Welbeck,67063,Pass,0,0,0,0,0,0,0,201,202
+3838014,2022-10-01T14:00:00+00:00,GB1,17,0-2,away,Brighton & Hove Albion,Leandro Trossard,144028,Left-footed shot,Solly March,209212,Pass,0,0,0,0,0,0,0,201,202
+3838014,2022-10-01T14:00:00+00:00,GB1,33,1-2,home,Liverpool FC,Roberto Firmino,131789,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+3838014,2022-10-01T14:00:00+00:00,GB1,54,2-2,home,Liverpool FC,Roberto Firmino,131789,Left-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,201,202
+3838014,2022-10-01T14:00:00+00:00,GB1,63,3-2,home,Liverpool FC,Adam Webster,212847,Own-goal,Trent Alexander-Arnold,314353,Corner,0,1,0,0,0,0,0,206,201
+3838014,2022-10-01T14:00:00+00:00,GB1,83,3-3,away,Brighton & Hove Albion,Leandro Trossard,144028,Left-footed shot,Kaoru Mitoma,504849,Cross,0,0,0,0,0,0,0,201,203
+3911725,2022-10-04T19:00:00+00:00,CL,7,1-0,home,Liverpool FC,Trent Alexander-Arnold,314353,Direct free kick,,,,0,0,0,0,0,0,0,207,0
+3911725,2022-10-04T19:00:00+00:00,CL,53,2-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Luis Díaz,480692,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3838019,2022-10-09T15:30:00+00:00,GB1,1,1-0,home,Arsenal FC,Gabriel Martinelli,655488,Right-footed shot,Martin Ødegaard,316264,Pass,0,0,0,0,0,0,0,202,202
+3838019,2022-10-09T15:30:00+00:00,GB1,34,1-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Luis Díaz,480692,Pass,0,0,1,0,0,0,0,202,202
+3838019,2022-10-09T15:30:00+00:00,GB1,45+5,2-1,home,Arsenal FC,Bukayo Saka,433177,Counter attack goal,Gabriel Martinelli,655488,Pass,0,0,0,0,0,0,0,208,202
+3838019,2022-10-09T15:30:00+00:00,GB1,53,2-2,away,Liverpool FC,Roberto Firmino,131789,Left-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,201,202
+3838019,2022-10-09T15:30:00+00:00,GB1,76,3-2,home,Arsenal FC,Bukayo Saka,433177,Penalty,Gabriel Jesus,363205,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3911730,2022-10-12T19:00:00+00:00,CL,17,1-0,home,Rangers FC,Scott Arfield,55291,Right-footed shot,Ryan Jack,60793,Pass,0,0,0,0,0,0,0,202,202
+3911730,2022-10-12T19:00:00+00:00,CL,24,1-1,away,Liverpool FC,Roberto Firmino,131789,Header,Konstantinos Tsimikas,338070,Corner,0,0,0,0,0,0,0,203,201
+3911730,2022-10-12T19:00:00+00:00,CL,55,1-2,away,Liverpool FC,Roberto Firmino,131789,Left-footed shot,Joe Gomez,256178,Cross,0,0,0,0,0,0,0,201,203
+3911730,2022-10-12T19:00:00+00:00,CL,66,1-3,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Roberto Firmino,131789,Pass,0,0,1,0,0,0,0,202,202
+3911730,2022-10-12T19:00:00+00:00,CL,76,1-4,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Diogo Jota,340950,,0,0,0,0,0,0,0,201,200
+3911730,2022-10-12T19:00:00+00:00,CL,80,1-5,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,201,202
+3911730,2022-10-12T19:00:00+00:00,CL,81,1-6,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,201,202
+3911730,2022-10-12T19:00:00+00:00,CL,87,1-7,away,Liverpool FC,Harvey Elliott,565822,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3838033,2022-10-16T15:30:00+00:00,GB1,76,1-0,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Alisson,105470,Pass,0,0,0,0,0,0,0,208,202
+3838058,2022-10-19T18:30:00+00:00,GB1,22,1-0,home,Liverpool FC,Darwin Núñez,546543,Header,Konstantinos Tsimikas,338070,Cross,0,0,1,0,0,0,0,203,203
+3911720,2022-10-26T19:00:00+00:00,CL,42,0-1,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Jordan Henderson,61651,Pass,0,0,0,0,0,0,0,201,202
+3911720,2022-10-26T19:00:00+00:00,CL,49,0-2,away,Liverpool FC,Darwin Núñez,546543,Header,Andrew Robertson,234803,Corner,0,0,1,0,0,0,0,203,201
+3911720,2022-10-26T19:00:00+00:00,CL,52,0-3,away,Liverpool FC,Harvey Elliott,565822,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+3838211,2022-10-29T18:45:00+00:00,GB1,4,0-1,away,Leeds United,Rodrigo,131505,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3838211,2022-10-29T18:45:00+00:00,GB1,14,1-1,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Andrew Robertson,234803,Cross,0,0,0,0,0,0,0,201,203
+3838211,2022-10-29T18:45:00+00:00,GB1,89,1-2,away,Leeds United,Crysencio Summerville,474701,Right-footed shot,Patrick Bamford,183334,Pass,0,0,0,0,0,0,0,202,202
+3911724,2022-11-01T20:00:00+00:00,CL,85,1-0,home,Liverpool FC,Mohamed Salah,148455,Tap-in,,,Without assist,0,0,0,0,0,0,0,210,211
+3911724,2022-11-01T20:00:00+00:00,CL,90+8,2-0,home,Liverpool FC,Darwin Núñez,546543,Tap-in,,,Without assist,0,0,1,0,0,0,0,210,211
+3838233,2022-11-06T16:30:00+00:00,GB1,11,0-1,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3838233,2022-11-06T16:30:00+00:00,GB1,40,0-2,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3838233,2022-11-06T16:30:00+00:00,GB1,70,1-2,home,Tottenham Hotspur,Harry Kane,132098,Right-footed shot,Dejan Kulusevski,431755,Pass,0,0,0,0,0,0,0,202,202
+3838239,2022-11-12T15:00:00+00:00,GB1,6,1-0,home,Liverpool FC,Roberto Firmino,131789,Header,Andrew Robertson,234803,Cross,0,0,0,0,0,0,0,203,203
+3838239,2022-11-12T15:00:00+00:00,GB1,9,1-1,away,Southampton FC,Ché Adams,346779,Header,James Ward-Prowse,181579,Cross,0,0,0,0,0,0,0,203,203
+3838239,2022-11-12T15:00:00+00:00,GB1,21,2-1,home,Liverpool FC,Darwin Núñez,546543,Left-footed shot,Harvey Elliott,565822,Pass,0,0,1,0,0,0,0,201,202
+3838239,2022-11-12T15:00:00+00:00,GB1,42,3-1,home,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Andrew Robertson,234803,Cross,0,0,1,0,0,0,0,202,203
+3959873,2022-12-22T20:00:00+00:00,CGB,10,1-0,home,Manchester City,Erling Haaland,418560,Left-footed shot,Kevin De Bruyne,88755,Cross,0,0,0,0,0,0,0,201,203
+3959873,2022-12-22T20:00:00+00:00,CGB,20,1-1,away,Liverpool FC,Fábio Carvalho,559263,Right-footed shot,James Milner,3333,Pass,0,0,0,0,0,0,0,202,202
+3959873,2022-12-22T20:00:00+00:00,CGB,47,2-1,home,Manchester City,Riyad Mahrez,171424,Left-footed shot,Rodri,357565,Pass,0,0,0,0,0,0,0,201,202
+3959873,2022-12-22T20:00:00+00:00,CGB,48,2-2,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+3959873,2022-12-22T20:00:00+00:00,CGB,58,3-2,home,Manchester City,Nathan Aké,177476,Header,Kevin De Bruyne,88755,Cross,0,0,0,0,0,0,0,203,203
+3838253,2022-12-26T17:30:00+00:00,GB1,5,0-1,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Andrew Robertson,234803,Pass,0,0,0,0,0,0,0,201,202
+3838253,2022-12-26T17:30:00+00:00,GB1,37,0-2,away,Liverpool FC,Virgil van Dijk,139208,Left-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,201,202
+3838253,2022-12-26T17:30:00+00:00,GB1,59,1-2,home,Aston Villa,Ollie Watkins,324358,Header,Douglas Luiz,447661,Cross,0,0,0,0,0,0,0,203,203
+3838253,2022-12-26T17:30:00+00:00,GB1,81,1-3,away,Liverpool FC,Stefan Bajčetić,864799,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3838265,2022-12-30T20:00:00+00:00,GB1,4,0-1,away,Leicester City,Kiernan Dewsbury-Hall,475188,Left-footed shot,Patson Daka,365172,Pass,0,0,0,0,0,0,0,201,202
+3838265,2022-12-30T20:00:00+00:00,GB1,38,1-1,home,Liverpool FC,Wout Faes,292808,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3838265,2022-12-30T20:00:00+00:00,GB1,45,2-1,home,Liverpool FC,Wout Faes,292808,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3838274,2023-01-02T17:30:00+00:00,GB1,19,1-0,home,Brentford FC,Ibrahima Konaté,357119,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3838274,2023-01-02T17:30:00+00:00,GB1,42,2-0,home,Brentford FC,Yoane Wissa,388165,Header,Mathias Jensen,319859,Cross,0,0,0,0,0,0,0,203,203
+3838274,2023-01-02T17:30:00+00:00,GB1,50,2-1,away,Liverpool FC,Alex Oxlade-Chamberlain,143424,Header,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,203,203
+3838274,2023-01-02T17:30:00+00:00,GB1,84,3-1,home,Brentford FC,Bryan Mbeumo,413039,Counter attack goal,,,,0,0,0,0,0,0,0,208,0
+3974039,2023-01-07T20:00:00+00:00,FAC,26,0-1,away,Wolverhampton Wanderers,Gonçalo Guedes,225122,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3974039,2023-01-07T20:00:00+00:00,FAC,45,1-1,home,Liverpool FC,Darwin Núñez,546543,Left-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,1,0,0,0,0,201,202
+3974039,2023-01-07T20:00:00+00:00,FAC,52,2-1,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3974039,2023-01-07T20:00:00+00:00,FAC,66,2-2,away,Wolverhampton Wanderers,Hee-chan Hwang,292246,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4013658,2023-01-29T13:30:00+00:00,FAC,30,0-1,away,Liverpool FC,Harvey Elliott,565822,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4013658,2023-01-29T13:30:00+00:00,FAC,39,1-1,home,Brighton & Hove Albion,Lewis Dunk,148153,Deflected shot on goal,,,,0,0,0,0,0,0,0,212,0
+4013658,2023-01-29T13:30:00+00:00,FAC,90+2,2-1,home,Brighton & Hove Albion,Kaoru Mitoma,504849,Right-footed shot,Pervis Estupiñán,349599,Cross,0,0,0,0,0,0,0,202,203
+3838777,2023-02-04T15:00:00+00:00,GB1,5,1-0,home,Wolverhampton Wanderers,Joël Matip,82105,Own-goal,,,,0,1,0,0,0,0,0,206,0
+3838777,2023-02-04T15:00:00+00:00,GB1,12,2-0,home,Wolverhampton Wanderers,Craig Dawson,121477,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3838777,2023-02-04T15:00:00+00:00,GB1,71,3-0,home,Wolverhampton Wanderers,Rúben Neves,225161,Counter attack goal,Adama Traoré,204103,Pass,0,0,0,0,0,0,0,208,202
+3838764,2023-02-13T20:00:00+00:00,GB1,36,1-0,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,208,202
+3838764,2023-02-13T20:00:00+00:00,GB1,49,2-0,home,Liverpool FC,Cody Gakpo,434675,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3838757,2023-02-18T17:30:00+00:00,GB1,10,0-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,1,0,0,0,0,202,202
+3838757,2023-02-18T17:30:00+00:00,GB1,17,0-2,away,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+3956694,2023-02-21T20:00:00+00:00,CL,4,1-0,home,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Mohamed Salah,148455,Pass,0,0,1,0,0,0,0,202,202
+3956694,2023-02-21T20:00:00+00:00,CL,14,2-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3956694,2023-02-21T20:00:00+00:00,CL,21,2-1,away,Real Madrid,Vinicius Junior,371998,Right-footed shot,Karim Benzema,18922,Pass,0,0,0,0,0,0,0,202,202
+3956694,2023-02-21T20:00:00+00:00,CL,36,2-2,away,Real Madrid,Vinicius Junior,371998,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3956694,2023-02-21T20:00:00+00:00,CL,47,2-3,away,Real Madrid,Éder Militão,401530,Header,Luka Modrić,27992,Free kick,0,0,0,0,0,0,0,203,204
+3956694,2023-02-21T20:00:00+00:00,CL,55,2-4,away,Real Madrid,Karim Benzema,18922,Deflected shot on goal,Rodrygo,412363,Pass,0,0,0,0,0,0,0,212,202
+3956694,2023-02-21T20:00:00+00:00,CL,67,2-5,away,Real Madrid,Karim Benzema,18922,Left-footed shot,Vinicius Junior,371998,Pass,0,0,0,0,0,0,0,201,202
+3837994,2023-03-01T20:00:00+00:00,GB1,73,1-0,home,Liverpool FC,Virgil van Dijk,139208,Header,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,203,202
+3837994,2023-03-01T20:00:00+00:00,GB1,77,2-0,home,Liverpool FC,Mohamed Salah,148455,Right-footed shot,Konstantinos Tsimikas,338070,Pass,0,0,0,0,0,0,0,202,202
+3838735,2023-03-05T16:30:00+00:00,GB1,43,1-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Andrew Robertson,234803,Pass,0,0,0,0,0,0,0,202,202
+3838735,2023-03-05T16:30:00+00:00,GB1,47,2-0,home,Liverpool FC,Darwin Núñez,546543,Header,Harvey Elliott,565822,Pass,0,0,1,0,0,0,0,203,202
+3838735,2023-03-05T16:30:00+00:00,GB1,50,3-0,home,Liverpool FC,Cody Gakpo,434675,Counter attack goal,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,208,202
+3838735,2023-03-05T16:30:00+00:00,GB1,66,4-0,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,,,,0,0,0,0,0,0,0,208,0
+3838735,2023-03-05T16:30:00+00:00,GB1,75,5-0,home,Liverpool FC,Darwin Núñez,546543,Header,Jordan Henderson,61651,Cross,0,0,1,0,0,0,0,203,203
+3838735,2023-03-05T16:30:00+00:00,GB1,83,6-0,home,Liverpool FC,Mohamed Salah,148455,Right-footed shot,Roberto Firmino,131789,,0,0,0,0,0,0,0,202,200
+3838735,2023-03-05T16:30:00+00:00,GB1,88,7-0,home,Liverpool FC,Roberto Firmino,131789,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+3838721,2023-03-11T12:30:00+00:00,GB1,28,1-0,home,AFC Bournemouth,Philip Billing,320411,Right-footed shot,Dango Ouattara,823231,Cross,0,0,0,0,0,0,0,202,203
+3956686,2023-03-15T20:00:00+00:00,CL,78,1-0,home,Real Madrid,Karim Benzema,18922,Right-footed shot,Vinicius Junior,371998,Pass,0,0,0,0,0,0,0,202,202
+3838704,2023-04-01T11:30:00+00:00,GB1,17,0-1,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,201,202
+3838704,2023-04-01T11:30:00+00:00,GB1,27,1-1,home,Manchester City,Julián Álvarez,576024,Right-footed shot,Jack Grealish,203460,Pass,0,0,0,0,0,0,0,202,202
+3838704,2023-04-01T11:30:00+00:00,GB1,46,2-1,home,Manchester City,Kevin De Bruyne,88755,Left-footed shot,Riyad Mahrez,171424,Pass,0,0,0,0,0,0,0,201,202
+3838704,2023-04-01T11:30:00+00:00,GB1,53,3-1,home,Manchester City,İlkay Gündoğan,53622,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3838704,2023-04-01T11:30:00+00:00,GB1,74,4-1,home,Manchester City,Jack Grealish,203460,Right-footed shot,Kevin De Bruyne,88755,Pass,0,0,0,0,0,0,0,202,202
+3838695,2023-04-09T15:30:00+00:00,GB1,8,0-1,away,Arsenal FC,Gabriel Martinelli,655488,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3838695,2023-04-09T15:30:00+00:00,GB1,28,0-2,away,Arsenal FC,Gabriel Jesus,363205,Header,Gabriel Martinelli,655488,Cross,0,0,0,0,0,0,0,203,203
+3838695,2023-04-09T15:30:00+00:00,GB1,42,1-2,home,Liverpool FC,Mohamed Salah,148455,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3838695,2023-04-09T15:30:00+00:00,GB1,87,2-2,home,Liverpool FC,Roberto Firmino,131789,Header,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,203,203
+3838682,2023-04-17T19:00:00+00:00,GB1,35,0-1,away,Liverpool FC,Cody Gakpo,434675,Left-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,201,202
+3838682,2023-04-17T19:00:00+00:00,GB1,39,0-2,away,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,208,202
+3838682,2023-04-17T19:00:00+00:00,GB1,47,1-2,home,Leeds United,Luis Sinisterra,512385,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3838682,2023-04-17T19:00:00+00:00,GB1,52,1-3,away,Liverpool FC,Diogo Jota,340950,Right-footed shot,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,202,202
+3838682,2023-04-17T19:00:00+00:00,GB1,64,1-4,away,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,208,202
+3838682,2023-04-17T19:00:00+00:00,GB1,73,1-5,away,Liverpool FC,Diogo Jota,340950,Right-footed shot,Jordan Henderson,61651,Pass,0,0,0,0,0,0,0,202,202
+3838682,2023-04-17T19:00:00+00:00,GB1,90,1-6,away,Liverpool FC,Darwin Núñez,546543,Left-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,1,0,0,0,0,201,202
+3838667,2023-04-22T14:00:00+00:00,GB1,47,1-0,home,Liverpool FC,Diogo Jota,340950,Header,Fabinho,225693,Pass,0,0,0,0,0,0,0,203,202
+3838667,2023-04-22T14:00:00+00:00,GB1,51,1-1,away,Nottingham Forest,Neco Williams,503680,Right-footed shot,Morgan Gibbs-White,429014,Pass,0,0,0,0,0,0,0,202,202
+3838667,2023-04-22T14:00:00+00:00,GB1,55,2-1,home,Liverpool FC,Diogo Jota,340950,Left-footed shot,Andrew Robertson,234803,Cross,0,0,0,0,0,0,0,201,203
+3838667,2023-04-22T14:00:00+00:00,GB1,67,2-2,away,Nottingham Forest,Morgan Gibbs-White,429014,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+3838667,2023-04-22T14:00:00+00:00,GB1,70,3-2,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,201,203
+3838655,2023-04-26T18:45:00+00:00,GB1,12,1-0,home,West Ham United,Lucas Paquetá,444523,Right-footed shot,Michail Antonio,104124,Pass,0,0,0,0,0,0,0,202,202
+3838655,2023-04-26T18:45:00+00:00,GB1,18,1-1,away,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,202,202
+3838655,2023-04-26T18:45:00+00:00,GB1,67,1-2,away,Liverpool FC,Joël Matip,82105,Header,Andrew Robertson,234803,Corner,0,0,0,0,0,0,0,203,201
+3838641,2023-04-30T15:30:00+00:00,GB1,3,1-0,home,Liverpool FC,Curtis Jones,433188,Left-footed shot,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,201,203
+3838641,2023-04-30T15:30:00+00:00,GB1,5,2-0,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,202,202
+3838641,2023-04-30T15:30:00+00:00,GB1,15,3-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Cody Gakpo,434675,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+3838641,2023-04-30T15:30:00+00:00,GB1,39,3-1,away,Tottenham Hotspur,Harry Kane,132098,Right-footed shot,Ivan Perisic,42460,Pass,0,0,0,0,0,0,0,202,202
+3838641,2023-04-30T15:30:00+00:00,GB1,77,3-2,away,Tottenham Hotspur,Heung-min Son,91845,Right-footed shot,Cristian Romero,355915,Pass,0,0,0,0,0,0,0,202,202
+3838641,2023-04-30T15:30:00+00:00,GB1,90+3,3-3,away,Tottenham Hotspur,Richarlison,378710,Header,Heung-min Son,91845,Cross,0,0,0,0,0,0,0,203,203
+3838641,2023-04-30T15:30:00+00:00,GB1,90+4,4-3,home,Liverpool FC,Diogo Jota,340950,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+3838716,2023-05-03T19:00:00+00:00,GB1,39,1-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,,,,1,0,0,0,0,0,0,204,0
+3838626,2023-05-06T16:30:00+00:00,GB1,13,1-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Virgil van Dijk,139208,Pass,0,0,0,0,0,0,0,201,202
+4087932,2023-08-13T15:30:00+00:00,GB1,18,0-1,away,Liverpool FC,Luis Díaz,480692,Left-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,201,202
+4087932,2023-08-13T15:30:00+00:00,GB1,37,1-1,home,Chelsea FC,Axel Disasi,386047,Right-footed shot,Ben Chilwell,316125,Header,0,0,0,0,0,0,0,202,207
+4087937,2023-08-19T14:00:00+00:00,GB1,3,0-1,away,AFC Bournemouth,Antoine Semenyo,583255,Right-footed shot,Dominic Solanke,258889,,0,0,0,0,0,0,0,202,200
+4087937,2023-08-19T14:00:00+00:00,GB1,27,1-1,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4087937,2023-08-19T14:00:00+00:00,GB1,36,2-1,home,Liverpool FC,Mohamed Salah,148455,Penalty rebound,,,,0,0,0,0,0,0,0,205,0
+4087937,2023-08-19T14:00:00+00:00,GB1,62,3-1,home,Liverpool FC,Diogo Jota,340950,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4087952,2023-08-27T15:30:00+00:00,GB1,25,1-0,home,Newcastle United,Anthony Gordon,503733,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4087952,2023-08-27T15:30:00+00:00,GB1,81,1-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,,,,0,0,1,0,0,0,0,202,0
+4087952,2023-08-27T15:30:00+00:00,GB1,90+3,1-2,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Mohamed Salah,148455,Pass,0,0,1,0,0,0,0,202,202
+4087960,2023-09-03T13:00:00+00:00,GB1,3,1-0,home,Liverpool FC,Dominik Szoboszlai,451276,Left-footed shot,Trent Alexander-Arnold,314353,Corner,0,0,0,0,0,0,0,201,201
+4087960,2023-09-03T13:00:00+00:00,GB1,22,2-0,home,Liverpool FC,Matty Cash,425334,Own-goal,Darwin Núñez,546543,Shot on goal,0,1,0,0,1,0,0,206,208
+4087960,2023-09-03T13:00:00+00:00,GB1,55,3-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Header,0,0,0,0,1,0,0,201,207
+4087972,2023-09-16T11:30:00+00:00,GB1,7,1-0,home,Wolverhampton Wanderers,Hee-chan Hwang,292246,Right-footed shot,Pedro Neto,487465,Pass,0,0,0,0,0,0,0,202,202
+4087972,2023-09-16T11:30:00+00:00,GB1,55,1-1,away,Liverpool FC,Cody Gakpo,434675,Left-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,201,202
+4087972,2023-09-16T11:30:00+00:00,GB1,85,1-2,away,Liverpool FC,Andrew Robertson,234803,Left-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,201,202
+4087972,2023-09-16T11:30:00+00:00,GB1,90+1,1-3,away,Liverpool FC,Hugo Bueno,698678,Own-goal,Harvey Elliott,565822,Shot on goal,0,1,0,0,0,0,0,206,208
+4172113,2023-09-21T16:45:00+00:00,EL,14,1-0,home,LASK,Florian Flecker,272159,Long distance kick,Sascha Horvath,186365,Corner,0,0,0,0,0,0,0,209,201
+4172113,2023-09-21T16:45:00+00:00,EL,56,1-1,away,Liverpool FC,Darwin Núñez,546543,Penalty,Luis Díaz,480692,Penalty: Fouled player,1,0,1,0,0,0,0,204,205
+4172113,2023-09-21T16:45:00+00:00,EL,63,1-2,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Ryan Gravenberch,478573,Pass,0,0,0,0,0,0,0,202,202
+4172113,2023-09-21T16:45:00+00:00,EL,88,1-3,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4095068,2023-09-24T13:00:00+00:00,GB1,16,1-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Mohamed Salah,148455,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4095068,2023-09-24T13:00:00+00:00,GB1,42,1-1,away,West Ham United,Jarrod Bowen,314875,Header,Vladimír Coufal,157672,Cross,0,0,0,0,0,0,0,203,203
+4095068,2023-09-24T13:00:00+00:00,GB1,60,2-1,home,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Alexis Mac Allister,534033,Pass,0,0,1,0,0,0,0,202,202
+4095068,2023-09-24T13:00:00+00:00,GB1,85,3-1,home,Liverpool FC,Diogo Jota,340950,Right-footed shot,Virgil van Dijk,139208,Pass,0,0,0,0,0,0,0,202,202
+4188453,2023-09-27T18:45:00+00:00,CGB,3,0-1,away,Leicester City,Kasey McAteer,621193,Counter attack goal,Yunus Akgün,396908,Pass,0,0,0,0,0,0,0,208,202
+4188453,2023-09-27T18:45:00+00:00,CGB,48,1-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Ryan Gravenberch,478573,Pass,0,0,0,0,0,0,0,202,202
+4188453,2023-09-27T18:45:00+00:00,CGB,70,2-1,home,Liverpool FC,Dominik Szoboszlai,451276,Right-footed shot,Wataru Endo,146310,Pass,0,0,0,0,0,0,0,202,202
+4188453,2023-09-27T18:45:00+00:00,CGB,89,3-1,home,Liverpool FC,Diogo Jota,340950,Right-footed shot,Jarell Quansah,632349,Pass,0,0,0,0,0,0,0,202,202
+4172111,2023-10-05T19:00:00+00:00,EL,44,1-0,home,Liverpool FC,Ryan Gravenberch,478573,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4172111,2023-10-05T19:00:00+00:00,EL,90+2,2-0,home,Liverpool FC,Diogo Jota,340950,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4095147,2023-10-08T13:00:00+00:00,GB1,20,1-0,home,Brighton & Hove Albion,Simon Adingra,658536,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095147,2023-10-08T13:00:00+00:00,GB1,40,1-1,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4095147,2023-10-08T13:00:00+00:00,GB1,45+1,1-2,away,Liverpool FC,Mohamed Salah,148455,Penalty,Dominik Szoboszlai,451276,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4095147,2023-10-08T13:00:00+00:00,GB1,78,2-2,home,Brighton & Hove Albion,Lewis Dunk,148153,Right-footed shot,Solly March,209212,Free kick,0,0,0,0,0,0,0,202,204
+4095160,2023-10-21T11:30:00+00:00,GB1,75,1-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Michael Keane,118534,Handball (opponent),1,0,0,0,0,0,0,204,206
+4095160,2023-10-21T11:30:00+00:00,GB1,90+7,2-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4172112,2023-10-26T19:00:00+00:00,EL,9,1-0,home,Liverpool FC,Diogo Jota,340950,Right-footed shot,Joe Gomez,256178,Pass,0,0,0,0,0,0,0,202,202
+4172112,2023-10-26T19:00:00+00:00,EL,16,1-1,away,FC Toulouse,Thijs Dallinga,538964,Right-footed shot,Aron Dønnum,476836,Pass,0,0,0,0,0,0,0,202,202
+4172112,2023-10-26T19:00:00+00:00,EL,30,2-1,home,Liverpool FC,Wataru Endo,146310,Header,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,203,203
+4172112,2023-10-26T19:00:00+00:00,EL,34,3-1,home,Liverpool FC,Darwin Núñez,546543,Left-footed shot,Curtis Jones,433188,Header,0,0,1,0,0,0,0,201,207
+4172112,2023-10-26T19:00:00+00:00,EL,65,4-1,home,Liverpool FC,Ryan Gravenberch,478573,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+4172112,2023-10-26T19:00:00+00:00,EL,90+3,5-1,home,Liverpool FC,Mohamed Salah,148455,Right-footed shot,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,202,202
+4095172,2023-10-29T14:00:00+00:00,GB1,31,1-0,home,Liverpool FC,Diogo Jota,340950,Counter attack goal,,,,0,0,0,0,0,0,0,208,0
+4095172,2023-10-29T14:00:00+00:00,GB1,35,2-0,home,Liverpool FC,Darwin Núñez,546543,Left-footed shot,Dominik Szoboszlai,451276,Pass,0,0,1,0,0,0,0,201,202
+4095172,2023-10-29T14:00:00+00:00,GB1,77,3-0,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,208,202
+4220940,2023-11-01T19:45:00+00:00,CGB,31,0-1,away,Liverpool FC,Cody Gakpo,434675,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4220940,2023-11-01T19:45:00+00:00,CGB,64,1-1,home,AFC Bournemouth,Justin Kluivert,330659,Header,Alex Scott,855256,Corner,0,0,0,0,0,0,0,203,201
+4220940,2023-11-01T19:45:00+00:00,CGB,70,1-2,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,1,0,0,0,0,202,202
+4095180,2023-11-05T16:30:00+00:00,GB1,80,1-0,home,Luton Town,Tahith Chong,344830,Counter attack goal,Issa Kaboré,649452,Pass,0,0,0,0,0,0,0,208,202
+4095180,2023-11-05T16:30:00+00:00,GB1,90+5,1-1,away,Liverpool FC,Luis Díaz,480692,Header,Harvey Elliott,565822,Cross,0,0,0,0,0,0,0,203,203
+4172119,2023-11-09T17:45:00+00:00,EL,36,1-0,home,FC Toulouse,Aron Dønnum,476836,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4172119,2023-11-09T17:45:00+00:00,EL,58,2-0,home,FC Toulouse,Thijs Dallinga,538964,Right-footed shot,Vincent Sierro,280387,Cross,0,0,0,0,0,0,0,202,203
+4172119,2023-11-09T17:45:00+00:00,EL,74,2-1,away,Liverpool FC,Cristian Cásseres Jr.,467632,Own-goal,Joe Gomez,256178,Header,0,1,0,0,0,0,0,206,207
+4172119,2023-11-09T17:45:00+00:00,EL,76,3-1,home,FC Toulouse,Frank Magri,807689,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4172119,2023-11-09T17:45:00+00:00,EL,89,3-2,away,Liverpool FC,Diogo Jota,340950,Left-footed shot,Alexis Mac Allister,534033,Pass,0,0,0,0,0,0,0,201,202
+4095192,2023-11-12T14:00:00+00:00,GB1,39,1-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4095192,2023-11-12T14:00:00+00:00,GB1,62,2-0,home,Liverpool FC,Mohamed Salah,148455,Header,Konstantinos Tsimikas,338070,Pass,0,0,0,0,0,0,0,203,202
+4095192,2023-11-12T14:00:00+00:00,GB1,74,3-0,home,Liverpool FC,Diogo Jota,340950,Right-footed shot,Konstantinos Tsimikas,338070,Pass,0,0,0,0,0,0,0,202,202
+4095201,2023-11-25T12:30:00+00:00,GB1,27,1-0,home,Manchester City,Erling Haaland,418560,Left-footed shot,Nathan Aké,177476,Pass,0,0,0,0,0,0,0,201,202
+4095201,2023-11-25T12:30:00+00:00,GB1,80,1-1,away,Liverpool FC,Trent Alexander-Arnold,314353,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4172110,2023-11-30T20:00:00+00:00,EL,12,1-0,home,Liverpool FC,Luis Díaz,480692,Header,Joe Gomez,256178,Cross,0,0,0,0,0,0,0,203,203
+4172110,2023-11-30T20:00:00+00:00,EL,15,2-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4172110,2023-11-30T20:00:00+00:00,EL,51,3-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Cody Gakpo,434675,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4172110,2023-11-30T20:00:00+00:00,EL,90+2,4-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,202,202
+4095211,2023-12-03T14:00:00+00:00,GB1,20,1-0,home,Liverpool FC,Bernd Leno,72476,Own-goal,Trent Alexander-Arnold,314353,Free kick,0,1,0,0,0,0,0,206,204
+4095211,2023-12-03T14:00:00+00:00,GB1,24,1-1,away,Fulham FC,Harry Wilson,279455,Left-footed shot,Antonee Robinson,349701,Pass,0,0,0,0,0,0,0,201,202
+4095211,2023-12-03T14:00:00+00:00,GB1,38,2-1,home,Liverpool FC,Alexis Mac Allister,534033,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095211,2023-12-03T14:00:00+00:00,GB1,45+3,2-2,away,Fulham FC,Kenny Tete,206746,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095211,2023-12-03T14:00:00+00:00,GB1,80,2-3,away,Fulham FC,Bobby De Cordova-Reid,186186,Header,Tom Cairney,123275,Pass,0,0,0,0,0,0,0,203,202
+4095211,2023-12-03T14:00:00+00:00,GB1,87,3-3,home,Liverpool FC,Wataru Endo,146310,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4095211,2023-12-03T14:00:00+00:00,GB1,88,4-3,home,Liverpool FC,Trent Alexander-Arnold,314353,Right-footed shot,Konstantinos Tsimikas,338070,,0,0,0,0,0,0,0,202,200
+4095221,2023-12-06T19:30:00+00:00,GB1,37,0-1,away,Liverpool FC,Virgil van Dijk,139208,Right-footed shot,Trent Alexander-Arnold,314353,Corner,0,0,0,0,0,0,0,202,201
+4095221,2023-12-06T19:30:00+00:00,GB1,90+4,0-2,away,Liverpool FC,Dominik Szoboszlai,451276,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+4095228,2023-12-09T12:30:00+00:00,GB1,57,1-0,home,Crystal Palace,Jean-Philippe Mateta,420002,Penalty,Jean-Philippe Mateta,420002,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4095228,2023-12-09T12:30:00+00:00,GB1,76,1-1,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,201,202
+4095228,2023-12-09T12:30:00+00:00,GB1,90+1,1-2,away,Liverpool FC,Harvey Elliott,565822,Left-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,201,202
+4172116,2023-12-14T17:45:00+00:00,EL,32,1-0,home,Union Saint-Gilloise,Mohamed Amoura,746910,Right-footed shot,Gustaf Nilsson,320440,Pass,0,0,0,0,0,0,0,202,202
+4172116,2023-12-14T17:45:00+00:00,EL,40,1-1,away,Liverpool FC,Jarell Quansah,632349,Right-footed shot,Curtis Jones,433188,Corner,0,0,0,0,0,0,0,202,201
+4172116,2023-12-14T17:45:00+00:00,EL,43,2-1,home,Union Saint-Gilloise,Cameron Puertas,449592,Right-footed shot,Mohamed Amoura,746910,Pass,0,0,0,0,0,0,0,202,202
+4221837,2023-12-20T20:00:00+00:00,CGB,28,1-0,home,Liverpool FC,Dominik Szoboszlai,451276,Right-footed shot,Jarell Quansah,632349,Pass,0,0,0,0,0,0,0,202,202
+4221837,2023-12-20T20:00:00+00:00,CGB,56,2-0,home,Liverpool FC,Curtis Jones,433188,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4221837,2023-12-20T20:00:00+00:00,CGB,71,3-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Ibrahima Konaté,357119,Pass,0,0,0,0,0,0,0,202,202
+4221837,2023-12-20T20:00:00+00:00,CGB,77,3-1,away,West Ham United,Jarrod Bowen,314875,Right-footed shot,Ben Johnson,468002,Pass,0,0,0,0,0,0,0,202,202
+4221837,2023-12-20T20:00:00+00:00,CGB,82,4-1,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,201,202
+4221837,2023-12-20T20:00:00+00:00,CGB,84,5-1,home,Liverpool FC,Curtis Jones,433188,Right-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,202,202
+4095249,2023-12-23T17:30:00+00:00,GB1,4,0-1,away,Arsenal FC,Gabriel,435338,Header,Martin Ødegaard,316264,Free kick,0,0,0,0,0,0,0,203,204
+4095249,2023-12-23T17:30:00+00:00,GB1,29,1-1,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,201,202
+4095260,2023-12-26T17:30:00+00:00,GB1,6,0-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Cody Gakpo,434675,Pass,0,0,1,0,0,0,0,202,202
+4095260,2023-12-26T17:30:00+00:00,GB1,90,0-2,away,Liverpool FC,Diogo Jota,340950,Left-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,201,202
+4095269,2024-01-01T20:00:00+00:00,GB1,49,1-0,home,Liverpool FC,Mohamed Salah,148455,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+4095269,2024-01-01T20:00:00+00:00,GB1,54,1-1,away,Newcastle United,Alexander Isak,349066,Right-footed shot,Anthony Gordon,503733,Pass,0,0,0,0,0,0,0,202,202
+4095269,2024-01-01T20:00:00+00:00,GB1,74,2-1,home,Liverpool FC,Curtis Jones,433188,Right-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,202,202
+4095269,2024-01-01T20:00:00+00:00,GB1,78,3-1,home,Liverpool FC,Cody Gakpo,434675,Left-footed shot,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,201,203
+4095269,2024-01-01T20:00:00+00:00,GB1,81,3-2,away,Newcastle United,Sven Botman,361093,Header,Sean Longstaff,346707,Corner,0,0,0,0,0,0,0,203,201
+4095269,2024-01-01T20:00:00+00:00,GB1,86,4-2,home,Liverpool FC,Mohamed Salah,148455,Penalty,Diogo Jota,340950,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4246527,2024-01-07T16:30:00+00:00,FAC,80,0-1,away,Liverpool FC,Jakub Kiwior,425918,Own-goal,Trent Alexander-Arnold,314353,Free kick,0,1,0,0,0,0,0,206,204
+4246527,2024-01-07T16:30:00+00:00,FAC,90+5,0-2,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,202,202
+4246516,2024-01-10T20:00:00+00:00,CGB,19,0-1,away,Fulham FC,Willian,52769,Right-footed shot,Andreas Pereira,203394,Pass,0,0,0,0,0,0,0,202,202
+4246516,2024-01-10T20:00:00+00:00,CGB,68,1-1,home,Liverpool FC,Curtis Jones,433188,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4246516,2024-01-10T20:00:00+00:00,CGB,71,2-1,home,Liverpool FC,Cody Gakpo,434675,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4095276,2024-01-21T16:30:00+00:00,GB1,49,0-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Diogo Jota,340950,Pass,0,0,1,0,0,0,0,202,202
+4095276,2024-01-21T16:30:00+00:00,GB1,70,0-2,away,Liverpool FC,Diogo Jota,340950,Right-footed shot,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,202,202
+4095276,2024-01-21T16:30:00+00:00,GB1,79,0-3,away,Liverpool FC,Diogo Jota,340950,Right-footed shot,Conor Bradley,624258,Pass,0,0,0,0,0,0,0,202,202
+4095276,2024-01-21T16:30:00+00:00,GB1,90+3,0-4,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Joe Gomez,256178,Cross,0,0,1,0,0,0,0,202,203
+4246518,2024-01-24T20:00:00+00:00,CGB,11,0-1,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Jarell Quansah,632349,Pass,0,0,0,0,0,0,0,202,202
+4246518,2024-01-24T20:00:00+00:00,CGB,76,1-1,home,Fulham FC,Issa Diop,272622,Right-footed shot,Harry Wilson,279455,Pass,0,0,0,0,0,0,0,202,202
+4269001,2024-01-28T14:30:00+00:00,FAC,16,1-0,home,Liverpool FC,Curtis Jones,433188,Header,James McConnell,845289,Cross,0,0,0,0,0,0,0,203,203
+4269001,2024-01-28T14:30:00+00:00,FAC,22,1-1,away,Norwich City,Ben Gibson,128904,Header,Gabriel Sara,553469,Corner,0,0,0,0,0,0,0,203,201
+4269001,2024-01-28T14:30:00+00:00,FAC,28,2-1,home,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Conor Bradley,624258,Pass,0,0,1,0,0,0,0,202,202
+4269001,2024-01-28T14:30:00+00:00,FAC,53,3-1,home,Liverpool FC,Diogo Jota,340950,Left-footed shot,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,201,202
+4269001,2024-01-28T14:30:00+00:00,FAC,63,4-1,home,Liverpool FC,Virgil van Dijk,139208,Header,Dominik Szoboszlai,451276,Corner,0,0,0,0,0,0,0,203,201
+4269001,2024-01-28T14:30:00+00:00,FAC,69,4-2,away,Norwich City,Borja Sainz,634461,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4269001,2024-01-28T14:30:00+00:00,FAC,90+5,5-2,home,Liverpool FC,Ryan Gravenberch,478573,Header,Conor Bradley,624258,Cross,0,0,0,0,0,0,0,203,203
+4095294,2024-01-31T20:15:00+00:00,GB1,23,1-0,home,Liverpool FC,Diogo Jota,340950,Left-footed shot,Conor Bradley,624258,Pass,0,0,0,0,0,0,0,201,202
+4095294,2024-01-31T20:15:00+00:00,GB1,39,2-0,home,Liverpool FC,Conor Bradley,624258,Right-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,202,202
+4095294,2024-01-31T20:15:00+00:00,GB1,65,3-0,home,Liverpool FC,Dominik Szoboszlai,451276,Header,Conor Bradley,624258,Cross,0,0,0,0,0,0,0,203,203
+4095294,2024-01-31T20:15:00+00:00,GB1,71,3-1,away,Chelsea FC,Christopher Nkunku,344381,Left-footed shot,Carney Chukwuemeka,659459,Pass,0,0,0,0,0,0,0,201,202
+4095294,2024-01-31T20:15:00+00:00,GB1,79,4-1,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,Darwin Núñez,546543,Cross,0,0,0,0,1,0,0,202,203
+4095297,2024-02-04T16:30:00+00:00,GB1,14,1-0,home,Arsenal FC,Bukayo Saka,433177,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4095297,2024-02-04T16:30:00+00:00,GB1,45+3,1-1,away,Liverpool FC,Gabriel,435338,Own-goal,Luis Díaz,480692,Pass,0,1,0,0,0,0,0,206,202
+4095297,2024-02-04T16:30:00+00:00,GB1,67,2-1,home,Arsenal FC,Gabriel Martinelli,655488,Right-footed shot,Gabriel,435338,Cross,0,0,0,0,0,0,0,202,203
+4095297,2024-02-04T16:30:00+00:00,GB1,90+2,3-1,home,Arsenal FC,Leandro Trossard,144028,Left-footed shot,Jakub Kiwior,425918,Pass,0,0,0,0,0,0,0,201,202
+4095313,2024-02-10T15:00:00+00:00,GB1,31,1-0,home,Liverpool FC,Diogo Jota,340950,Header,Trent Alexander-Arnold,314353,Corner,0,0,0,0,0,0,0,203,201
+4095313,2024-02-10T15:00:00+00:00,GB1,45,1-1,away,Burnley FC,Dara O'Shea,401320,Header,Josh Brownhill,293569,Corner,0,0,0,0,0,0,0,203,201
+4095313,2024-02-10T15:00:00+00:00,GB1,52,2-1,home,Liverpool FC,Luis Díaz,480692,Header,,,,0,0,0,0,0,0,0,203,0
+4095313,2024-02-10T15:00:00+00:00,GB1,79,3-1,home,Liverpool FC,Darwin Núñez,546543,Header,Harvey Elliott,565822,Pass,0,0,1,0,0,0,0,203,202
+4095320,2024-02-17T12:30:00+00:00,GB1,35,0-1,away,Liverpool FC,Darwin Núñez,546543,Counter attack goal,Diogo Jota,340950,Pass,0,0,1,0,0,0,0,208,202
+4095320,2024-02-17T12:30:00+00:00,GB1,55,0-2,away,Liverpool FC,Alexis Mac Allister,534033,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4095320,2024-02-17T12:30:00+00:00,GB1,68,0-3,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,201,202
+4095320,2024-02-17T12:30:00+00:00,GB1,75,1-3,home,Brentford FC,Ivan Toney,251664,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095320,2024-02-17T12:30:00+00:00,GB1,86,1-4,away,Liverpool FC,Cody Gakpo,434675,Left-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,201,202
+4095347,2024-03-02T15:00:00+00:00,GB1,90+9,0-1,away,Liverpool FC,Darwin Núñez,546543,Header,Alexis Mac Allister,534033,Cross,0,0,1,0,0,0,0,203,203
+4295483,2024-03-07T17:45:00+00:00,EL,6,0-1,away,Liverpool FC,Alexis Mac Allister,534033,Penalty,Alexis Mac Allister,534033,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4295483,2024-03-07T17:45:00+00:00,EL,25,0-2,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Harvey Elliott,565822,Pass,0,0,1,0,0,0,0,202,202
+4295483,2024-03-07T17:45:00+00:00,EL,45+3,0-3,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Alexis Mac Allister,534033,Pass,0,0,1,0,0,0,0,202,202
+4295483,2024-03-07T17:45:00+00:00,EL,46,1-3,home,AC Sparta Praha,Conor Bradley,624258,Own-goal,Veljko Birmancevic,419648,Cross,0,1,0,0,0,0,0,206,203
+4295483,2024-03-07T17:45:00+00:00,EL,53,1-4,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Harvey Elliott,565822,Pass,0,0,0,0,0,0,0,202,202
+4295483,2024-03-07T17:45:00+00:00,EL,90+4,1-5,away,Liverpool FC,Dominik Szoboszlai,451276,Right-footed shot,Harvey Elliott,565822,Pass,0,0,0,0,0,0,0,202,202
+4095356,2024-03-10T15:45:00+00:00,GB1,23,0-1,away,Manchester City,John Stones,186590,Right-footed shot,Kevin De Bruyne,88755,Corner,0,0,0,0,0,0,0,202,201
+4095356,2024-03-10T15:45:00+00:00,GB1,50,1-1,home,Liverpool FC,Alexis Mac Allister,534033,Penalty,Darwin Núñez,546543,Penalty: Fouled player,1,0,0,0,1,0,0,204,205
+4295490,2024-03-14T20:00:00+00:00,EL,7,1-0,home,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Dominik Szoboszlai,451276,Pass,0,0,1,0,0,0,0,202,202
+4295490,2024-03-14T20:00:00+00:00,EL,8,2-0,home,Liverpool FC,Bobby Clark,712117,Left-footed shot,Mohamed Salah,148455,,0,0,0,0,0,0,0,201,200
+4295490,2024-03-14T20:00:00+00:00,EL,10,3-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Bobby Clark,712117,,0,0,0,0,0,0,0,201,200
+4295490,2024-03-14T20:00:00+00:00,EL,14,4-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4295490,2024-03-14T20:00:00+00:00,EL,42,4-1,away,AC Sparta Praha,Veljko Birmancevic,419648,Left-footed shot,Angelo Preciado,450241,Pass,0,0,0,0,0,0,0,201,202
+4295490,2024-03-14T20:00:00+00:00,EL,48,5-1,home,Liverpool FC,Dominik Szoboszlai,451276,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4295490,2024-03-14T20:00:00+00:00,EL,55,6-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Harvey Elliott,565822,,0,0,0,0,0,0,0,202,200
+4300788,2024-03-17T15:30:00+00:00,FAC,10,1-0,home,Manchester United,Scott McTominay,315969,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4300788,2024-03-17T15:30:00+00:00,FAC,44,1-1,away,Liverpool FC,Alexis Mac Allister,534033,Deflected shot on goal,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,212,202
+4300788,2024-03-17T15:30:00+00:00,FAC,45+2,1-2,away,Liverpool FC,Mohamed Salah,148455,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4300788,2024-03-17T15:30:00+00:00,FAC,87,2-2,home,Manchester United,Antony,602105,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4300788,2024-03-17T15:30:00+00:00,FAC,105,2-3,away,Liverpool FC,Harvey Elliott,565822,Deflected shot on goal,Conor Bradley,624258,Pass,0,0,0,0,0,0,0,212,202
+4300788,2024-03-17T15:30:00+00:00,FAC,112,3-3,home,Manchester United,Marcus Rashford,258923,Right-footed shot,Scott McTominay,315969,Pass,0,0,0,0,0,0,0,202,202
+4300788,2024-03-17T15:30:00+00:00,FAC,120+1,4-3,home,Manchester United,Amad Diallo,536835,Counter attack goal,Alejandro Garnacho,811779,Pass,0,0,0,0,0,0,0,208,202
+4095374,2024-03-31T13:00:00+00:00,GB1,2,0-1,away,Brighton & Hove Albion,Danny Welbeck,67063,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095374,2024-03-31T13:00:00+00:00,GB1,27,1-1,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095374,2024-03-31T13:00:00+00:00,GB1,65,2-1,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Alexis Mac Allister,534033,Pass,0,0,0,0,0,0,0,201,202
+4095388,2024-04-04T18:30:00+00:00,GB1,17,1-0,home,Liverpool FC,Darwin Núñez,546543,Left-footed shot,,,,0,0,1,0,0,0,0,201,0
+4095388,2024-04-04T18:30:00+00:00,GB1,58,1-1,away,Sheffield United,Conor Bradley,624258,Own-goal,Gustavo Hamer,322985,Header,0,1,0,0,0,0,0,206,207
+4095388,2024-04-04T18:30:00+00:00,GB1,76,2-1,home,Liverpool FC,Alexis Mac Allister,534033,Right-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,202,202
+4095388,2024-04-04T18:30:00+00:00,GB1,90,3-1,home,Liverpool FC,Cody Gakpo,434675,Header,Andrew Robertson,234803,Cross,0,0,0,0,0,0,0,203,203
+4095396,2024-04-07T14:30:00+00:00,GB1,23,0-1,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Darwin Núñez,546543,Header,0,0,0,0,1,0,0,202,207
+4095396,2024-04-07T14:30:00+00:00,GB1,50,1-1,home,Manchester United,Bruno Fernandes,240306,Long distance kick,,,,0,0,0,0,0,0,0,209,0
+4095396,2024-04-07T14:30:00+00:00,GB1,67,2-1,home,Manchester United,Kobbie Mainoo,820374,Right-footed shot,Aaron Wan-Bissaka,477758,Pass,0,0,0,0,0,0,0,202,202
+4095396,2024-04-07T14:30:00+00:00,GB1,84,2-2,away,Liverpool FC,Mohamed Salah,148455,Penalty,Harvey Elliott,565822,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4312040,2024-04-11T19:00:00+00:00,EL,38,0-1,away,Atalanta BC,Gianluca Scamacca,315867,Right-footed shot,Davide Zappacosta,173859,Pass,0,0,0,0,0,0,0,202,202
+4312040,2024-04-11T19:00:00+00:00,EL,60,0-2,away,Atalanta BC,Gianluca Scamacca,315867,Left-footed shot,Charles De Ketelaere,435772,Cross,0,0,0,0,0,0,0,201,203
+4312040,2024-04-11T19:00:00+00:00,EL,83,0-3,away,Atalanta BC,Mario Pašalić,205938,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095405,2024-04-14T13:00:00+00:00,GB1,14,0-1,away,Crystal Palace,Eberechi Eze,479999,Right-footed shot,Tyrick Mitchell,730893,Cross,0,0,0,0,0,0,0,202,203
+4312044,2024-04-18T19:00:00+00:00,EL,7,0-1,away,Liverpool FC,Mohamed Salah,148455,Penalty,Matteo Ruggeri,616631,Handball (opponent),1,0,0,0,0,0,0,204,206
+4095414,2024-04-21T15:30:00+00:00,GB1,32,0-1,away,Liverpool FC,Trent Alexander-Arnold,314353,Direct free kick,,,,0,0,0,0,0,0,0,207,0
+4095414,2024-04-21T15:30:00+00:00,GB1,45+2,1-1,home,Fulham FC,Timothy Castagne,262226,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095414,2024-04-21T15:30:00+00:00,GB1,53,1-2,away,Liverpool FC,Ryan Gravenberch,478573,Right-footed shot,Harvey Elliott,565822,Pass,0,0,0,0,0,0,0,202,202
+4095414,2024-04-21T15:30:00+00:00,GB1,72,1-3,away,Liverpool FC,Diogo Jota,340950,Left-footed shot,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,201,202
+4095364,2024-04-24T19:00:00+00:00,GB1,27,1-0,home,Everton FC,Jarrad Branthwaite,661053,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4095364,2024-04-24T19:00:00+00:00,GB1,58,2-0,home,Everton FC,Dominic Calvert-Lewin,306024,Header,Dwight McNeil,584769,Corner,0,0,0,0,0,0,0,203,201
+4095428,2024-04-27T11:30:00+00:00,GB1,43,1-0,home,West Ham United,Jarrod Bowen,314875,Header,Mohammed Kudus,543499,Corner,0,0,0,0,0,0,0,203,201
+4095428,2024-04-27T11:30:00+00:00,GB1,48,1-1,away,Liverpool FC,Andrew Robertson,234803,Left-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,201,202
+4095428,2024-04-27T11:30:00+00:00,GB1,65,1-2,away,Liverpool FC,Alphonse Areola,120629,Own-goal,,,Without assist,0,1,0,0,0,0,0,206,211
+4095428,2024-04-27T11:30:00+00:00,GB1,77,2-2,home,West Ham United,Michail Antonio,104124,Header,Jarrod Bowen,314875,Cross,0,0,0,0,0,0,0,203,203
+4095436,2024-05-05T15:30:00+00:00,GB1,16,1-0,home,Liverpool FC,Mohamed Salah,148455,Header,Cody Gakpo,434675,Cross,0,0,0,0,0,0,0,203,203
+4095436,2024-05-05T15:30:00+00:00,GB1,45,2-0,home,Liverpool FC,Andrew Robertson,234803,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095436,2024-05-05T15:30:00+00:00,GB1,50,3-0,home,Liverpool FC,Cody Gakpo,434675,Header,Harvey Elliott,565822,Cross,0,0,0,0,0,0,0,203,203
+4095436,2024-05-05T15:30:00+00:00,GB1,59,4-0,home,Liverpool FC,Harvey Elliott,565822,Left-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,201,202
+4095436,2024-05-05T15:30:00+00:00,GB1,72,4-1,away,Tottenham Hotspur,Richarlison,378710,Right-footed shot,Brennan Johnson,470607,Cross,0,0,0,0,0,0,0,202,203
+4095436,2024-05-05T15:30:00+00:00,GB1,77,4-2,away,Tottenham Hotspur,Heung-min Son,91845,Right-footed shot,Richarlison,378710,Pass,0,0,0,0,0,0,0,202,202
+4095442,2024-05-13T19:00:00+00:00,GB1,2,0-1,away,Liverpool FC,Emiliano Martínez,111873,Own-goal,Harvey Elliott,565822,Cross,0,1,0,0,0,0,0,206,203
+4095442,2024-05-13T19:00:00+00:00,GB1,12,1-1,home,Aston Villa,Youri Tielemans,249565,Right-footed shot,Ollie Watkins,324358,Pass,0,0,0,0,0,0,0,202,202
+4095442,2024-05-13T19:00:00+00:00,GB1,23,1-2,away,Liverpool FC,Cody Gakpo,434675,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4095442,2024-05-13T19:00:00+00:00,GB1,48,1-3,away,Liverpool FC,Jarell Quansah,632349,Header,Harvey Elliott,565822,Cross,0,0,0,0,0,0,0,203,203
+4095442,2024-05-13T19:00:00+00:00,GB1,85,2-3,home,Aston Villa,Jhon Durán,649317,Left-footed shot,Calum Chambers,215118,Pass,0,0,0,0,0,0,0,201,202
+4095442,2024-05-13T19:00:00+00:00,GB1,88,3-3,home,Aston Villa,Jhon Durán,649317,Left-footed shot,Moussa Diaby,395516,Pass,0,0,0,0,0,0,0,201,202
+4095458,2024-05-19T15:00:00+00:00,GB1,34,1-0,home,Liverpool FC,Alexis Mac Allister,534033,Header,Harvey Elliott,565822,Cross,0,0,0,0,0,0,0,203,203
+4095458,2024-05-19T15:00:00+00:00,GB1,40,2-0,home,Liverpool FC,Jarell Quansah,632349,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4361276,2024-08-25T15:30:00+00:00,GB1,13,1-0,home,Liverpool FC,Luis Díaz,480692,Counter attack goal,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,208,202
+4361276,2024-08-25T15:30:00+00:00,GB1,70,2-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,201,202
+4361296,2024-09-01T15:00:00+00:00,GB1,35,0-1,away,Liverpool FC,Luis Díaz,480692,Header,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,203,202
+4361296,2024-09-01T15:00:00+00:00,GB1,42,0-2,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4361296,2024-09-01T15:00:00+00:00,GB1,56,0-3,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,201,202
+4361355,2024-09-14T14:00:00+00:00,GB1,72,0-1,away,Nottingham Forest,Callum Hudson-Odoi,392768,Right-footed shot,Anthony Elanga,583189,Pass,0,0,0,0,0,0,0,202,202
+4445100,2024-09-17T19:00:00+00:00,CL,3,1-0,home,AC Milan,Christian Pulisic,315779,Right-footed shot,Álvaro Morata,128223,Pass,0,0,0,0,0,0,0,202,202
+4445100,2024-09-17T19:00:00+00:00,CL,23,1-1,away,Liverpool FC,Ibrahima Konaté,357119,Header,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,203,203
+4445100,2024-09-17T19:00:00+00:00,CL,41,1-2,away,Liverpool FC,Virgil van Dijk,139208,Header,Konstantinos Tsimikas,338070,Corner,0,0,0,0,0,0,0,203,201
+4445100,2024-09-17T19:00:00+00:00,CL,67,1-3,away,Liverpool FC,Dominik Szoboszlai,451276,Counter attack goal,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,208,202
+4361365,2024-09-21T14:00:00+00:00,GB1,26,1-0,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,Ibrahima Konaté,357119,Pass,0,0,0,0,0,0,0,202,202
+4361365,2024-09-21T14:00:00+00:00,GB1,28,2-0,home,Liverpool FC,Luis Díaz,480692,Left-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,201,202
+4361365,2024-09-21T14:00:00+00:00,GB1,37,3-0,home,Liverpool FC,Darwin Núñez,546543,Left-footed shot,Mohamed Salah,148455,Pass,0,0,1,0,0,0,0,201,202
+4448983,2024-09-25T19:00:00+00:00,CGB,21,0-1,away,West Ham United,Jarell Quansah,632349,Own-goal,,,,0,1,0,0,0,0,0,206,0
+4448983,2024-09-25T19:00:00+00:00,CGB,25,1-1,home,Liverpool FC,Diogo Jota,340950,Header,Federico Chiesa,341092,,0,0,0,0,0,0,0,203,200
+4448983,2024-09-25T19:00:00+00:00,CGB,49,2-1,home,Liverpool FC,Diogo Jota,340950,Right-footed shot,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,202,202
+4448983,2024-09-25T19:00:00+00:00,CGB,74,3-1,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4448983,2024-09-25T19:00:00+00:00,CGB,90,4-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+4448983,2024-09-25T19:00:00+00:00,CGB,90+3,5-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4445050,2024-10-02T19:00:00+00:00,CL,11,1-0,home,Liverpool FC,Alexis Mac Allister,534033,Left-footed shot,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,201,203
+4445050,2024-10-02T19:00:00+00:00,CL,75,2-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,201,202
+4361393,2024-10-20T15:30:00+00:00,GB1,29,1-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Curtis Jones,433188,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4361393,2024-10-20T15:30:00+00:00,GB1,48,1-1,away,Chelsea FC,Nicolas Jackson,776890,Right-footed shot,Moisés Caicedo,687626,Pass,0,0,0,0,0,0,0,202,202
+4361393,2024-10-20T15:30:00+00:00,GB1,51,2-1,home,Liverpool FC,Curtis Jones,433188,Right-footed shot,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,202,203
+4445060,2024-10-23T19:00:00+00:00,CL,27,0-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Mohamed Salah,148455,Header,0,0,1,0,0,0,0,202,207
+4361400,2024-10-27T16:30:00+00:00,GB1,9,1-0,home,Arsenal FC,Bukayo Saka,433177,Left-footed shot,Ben White,335721,Pass,0,0,0,0,0,0,0,201,202
+4361400,2024-10-27T16:30:00+00:00,GB1,18,1-1,away,Liverpool FC,Virgil van Dijk,139208,Header,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,203,202
+4361400,2024-10-27T16:30:00+00:00,GB1,43,2-1,home,Arsenal FC,Mikel Merino,338424,Header,Declan Rice,357662,Cross,0,0,0,0,0,0,0,203,203
+4361400,2024-10-27T16:30:00+00:00,GB1,81,2-2,away,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,208,202
+4468618,2024-10-30T19:30:00+00:00,CGB,46,0-1,away,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Tyler Morton,618494,Pass,0,0,0,0,0,0,0,202,202
+4468618,2024-10-30T19:30:00+00:00,CGB,63,0-2,away,Liverpool FC,Cody Gakpo,434675,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4468618,2024-10-30T19:30:00+00:00,CGB,81,1-2,home,Brighton & Hove Albion,Simon Adingra,658536,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4468618,2024-10-30T19:30:00+00:00,CGB,85,1-3,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4468618,2024-10-30T19:30:00+00:00,CGB,90,2-3,home,Brighton & Hove Albion,Tariq Lamptey,504148,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4361413,2024-11-02T15:00:00+00:00,GB1,14,0-1,away,Brighton & Hove Albion,Ferdi Kadıoğlu,369316,Right-footed shot,Danny Welbeck,67063,,0,0,0,0,0,0,0,202,200
+4361413,2024-11-02T15:00:00+00:00,GB1,69,1-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Virgil van Dijk,139208,Pass,0,0,0,0,0,0,0,202,202
+4361413,2024-11-02T15:00:00+00:00,GB1,72,2-1,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,208,202
+4445048,2024-11-05T20:00:00+00:00,CL,61,1-0,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,202,202
+4445048,2024-11-05T20:00:00+00:00,CL,63,2-0,home,Liverpool FC,Cody Gakpo,434675,Header,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,203,203
+4445048,2024-11-05T20:00:00+00:00,CL,83,3-0,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,202,203
+4445048,2024-11-05T20:00:00+00:00,CL,90+2,4-0,home,Liverpool FC,Luis Díaz,480692,Counter attack goal,,,Without assist,0,0,0,0,0,0,0,208,211
+4361424,2024-11-09T20:00:00+00:00,GB1,20,1-0,home,Liverpool FC,Darwin Núñez,546543,Counter attack goal,Mohamed Salah,148455,,0,0,1,0,0,0,0,208,200
+4361424,2024-11-09T20:00:00+00:00,GB1,84,2-0,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,,,,0,0,0,0,0,0,0,208,0
+4361439,2024-11-24T14:00:00+00:00,GB1,30,0-1,away,Liverpool FC,Dominik Szoboszlai,451276,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4361439,2024-11-24T14:00:00+00:00,GB1,42,1-1,home,Southampton FC,Adam Armstrong,250426,Penalty rebound,,,,0,0,0,0,0,0,0,205,0
+4361439,2024-11-24T14:00:00+00:00,GB1,56,2-1,home,Southampton FC,Mateus Fernandes,880245,Counter attack goal,Adam Armstrong,250426,Pass,0,0,0,0,0,0,0,208,202
+4361439,2024-11-24T14:00:00+00:00,GB1,65,2-2,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Ryan Gravenberch,478573,Pass,0,0,0,0,0,0,0,201,202
+4361439,2024-11-24T14:00:00+00:00,GB1,83,2-3,away,Liverpool FC,Mohamed Salah,148455,Penalty,Yukinari Sugawara,405385,Handball (opponent),1,0,0,0,0,0,0,204,206
+4445047,2024-11-27T20:00:00+00:00,CL,52,1-0,home,Liverpool FC,Alexis Mac Allister,534033,Right-footed shot,Conor Bradley,624258,Pass,0,0,0,0,0,0,0,202,202
+4445047,2024-11-27T20:00:00+00:00,CL,77,2-0,home,Liverpool FC,Cody Gakpo,434675,Header,Andrew Robertson,234803,Corner,0,0,0,0,0,0,0,203,201
+4361444,2024-12-01T16:00:00+00:00,GB1,12,1-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4361444,2024-12-01T16:00:00+00:00,GB1,78,2-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Luis Díaz,480692,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4361458,2024-12-04T19:30:00+00:00,GB1,35,1-0,home,Newcastle United,Alexander Isak,349066,Right-footed shot,Bruno Guimarães,520624,Pass,0,0,0,0,0,0,0,202,202
+4361458,2024-12-04T19:30:00+00:00,GB1,50,1-1,away,Liverpool FC,Curtis Jones,433188,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4361458,2024-12-04T19:30:00+00:00,GB1,62,2-1,home,Newcastle United,Anthony Gordon,503733,Right-footed shot,Alexander Isak,349066,Pass,0,0,0,0,0,0,0,202,202
+4361458,2024-12-04T19:30:00+00:00,GB1,68,2-2,away,Liverpool FC,Mohamed Salah,148455,Right-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,202,202
+4361458,2024-12-04T19:30:00+00:00,GB1,83,2-3,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,0,0,0,0,0,201,202
+4361458,2024-12-04T19:30:00+00:00,GB1,90,3-3,home,Newcastle United,Fabian Schär,135343,Left-footed shot,Bruno Guimarães,520624,Cross,0,0,0,0,0,0,0,201,203
+4445168,2024-12-10T17:45:00+00:00,CL,63,0-1,away,Liverpool FC,Mohamed Salah,148455,Penalty,Luis Díaz,480692,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4361474,2024-12-14T15:00:00+00:00,GB1,11,0-1,away,Fulham FC,Andreas Pereira,203394,Right-footed shot,Antonee Robinson,349701,Cross,0,0,0,0,0,0,0,202,203
+4361474,2024-12-14T15:00:00+00:00,GB1,47,1-1,home,Liverpool FC,Cody Gakpo,434675,Header,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,203,203
+4361474,2024-12-14T15:00:00+00:00,GB1,76,1-2,away,Fulham FC,Rodrigo Muniz,735571,Right-footed shot,Antonee Robinson,349701,Pass,0,0,0,0,0,0,0,202,202
+4361474,2024-12-14T15:00:00+00:00,GB1,86,2-2,home,Liverpool FC,Diogo Jota,340950,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+4490065,2024-12-18T20:00:00+00:00,CGB,24,0-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,,,,0,0,1,0,0,0,0,202,0
+4490065,2024-12-18T20:00:00+00:00,CGB,32,0-2,away,Liverpool FC,Harvey Elliott,565822,Right-footed shot,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,202,202
+4490065,2024-12-18T20:00:00+00:00,CGB,59,1-2,home,Southampton FC,Cameron Archer,533662,Counter attack goal,,,,0,0,0,0,0,0,0,208,0
+4361488,2024-12-22T16:30:00+00:00,GB1,23,0-1,away,Liverpool FC,Luis Díaz,480692,Header,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,203,203
+4361488,2024-12-22T16:30:00+00:00,GB1,36,0-2,away,Liverpool FC,Alexis Mac Allister,534033,Header,,,,0,0,0,0,0,0,0,203,0
+4361488,2024-12-22T16:30:00+00:00,GB1,41,1-2,home,Tottenham Hotspur,James Maddison,294057,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4361488,2024-12-22T16:30:00+00:00,GB1,45+1,1-3,away,Liverpool FC,Dominik Szoboszlai,451276,Left-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,201,202
+4361488,2024-12-22T16:30:00+00:00,GB1,54,1-4,away,Liverpool FC,Mohamed Salah,148455,Counter attack goal,,,,0,0,0,0,0,0,0,208,0
+4361488,2024-12-22T16:30:00+00:00,GB1,61,1-5,away,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,208,202
+4361488,2024-12-22T16:30:00+00:00,GB1,72,2-5,home,Tottenham Hotspur,Dejan Kulusevski,431755,Left-footed shot,Dominic Solanke,258889,Pass,0,0,0,0,0,0,0,201,202
+4361488,2024-12-22T16:30:00+00:00,GB1,83,3-5,home,Tottenham Hotspur,Dominic Solanke,258889,Left-footed shot,Brennan Johnson,470607,Pass,0,0,0,0,0,0,0,201,202
+4361488,2024-12-22T16:30:00+00:00,GB1,85,3-6,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4361494,2024-12-26T20:00:00+00:00,GB1,6,0-1,away,Leicester City,Jordan Ayew,108354,Right-footed shot,Stephy Mavididi,340328,Cross,0,0,0,0,0,0,0,202,203
+4361494,2024-12-26T20:00:00+00:00,GB1,45+1,1-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Alexis Mac Allister,534033,Pass,0,0,0,0,0,0,0,202,202
+4361494,2024-12-26T20:00:00+00:00,GB1,49,2-1,home,Liverpool FC,Curtis Jones,433188,Left-footed shot,Alexis Mac Allister,534033,Pass,0,0,0,0,0,0,0,201,202
+4361494,2024-12-26T20:00:00+00:00,GB1,82,3-1,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Cody Gakpo,434675,Pass,0,0,0,0,0,0,0,208,202
+4361514,2025-01-05T16:30:00+00:00,GB1,52,0-1,away,Manchester United,Lisandro Martínez,480762,Left-footed shot,Bruno Fernandes,240306,Pass,0,0,0,0,0,0,0,201,202
+4361514,2025-01-05T16:30:00+00:00,GB1,59,1-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Alexis Mac Allister,534033,Pass,0,0,0,0,0,0,0,202,202
+4361514,2025-01-05T16:30:00+00:00,GB1,70,2-1,home,Liverpool FC,Mohamed Salah,148455,Penalty,Matthijs de Ligt,326031,Handball (opponent),1,0,0,0,0,0,0,204,206
+4361514,2025-01-05T16:30:00+00:00,GB1,80,2-2,away,Manchester United,Amad Diallo,536835,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4515928,2025-01-08T20:00:00+00:00,CGB,86,1-0,home,Tottenham Hotspur,Lucas Bergvall,866246,Right-footed shot,Dominic Solanke,258889,Pass,0,0,0,0,0,0,0,202,202
+4502573,2025-01-11T12:15:00+00:00,FAC,29,1-0,home,Liverpool FC,Diogo Jota,340950,Counter attack goal,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,208,202
+4502573,2025-01-11T12:15:00+00:00,FAC,45,2-0,home,Liverpool FC,Trent Alexander-Arnold,314353,Right-footed shot,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,202,202
+4502573,2025-01-11T12:15:00+00:00,FAC,76,3-0,home,Liverpool FC,Jayden Danns,939290,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4502573,2025-01-11T12:15:00+00:00,FAC,90,4-0,home,Liverpool FC,Federico Chiesa,341092,Right-footed shot,Trey Nyoni,1045123,Pass,0,0,0,0,0,0,0,202,202
+4362729,2025-01-18T15:00:00+00:00,GB1,90+1,0-1,away,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Trent Alexander-Arnold,314353,Pass,0,0,1,0,0,0,0,202,202
+4362729,2025-01-18T15:00:00+00:00,GB1,90+3,0-2,away,Liverpool FC,Darwin Núñez,546543,Counter attack goal,Harvey Elliott,565822,Pass,0,0,1,0,0,0,0,208,202
+4445049,2025-01-21T20:00:00+00:00,CL,34,1-0,home,Liverpool FC,Mohamed Salah,148455,Counter attack goal,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,208,202
+4445049,2025-01-21T20:00:00+00:00,CL,62,1-1,away,LOSC Lille,Jonathan David,533738,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4445049,2025-01-21T20:00:00+00:00,CL,67,2-1,home,Liverpool FC,Harvey Elliott,565822,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4362743,2025-01-25T15:00:00+00:00,GB1,11,1-0,home,Liverpool FC,Dominik Szoboszlai,451276,Left-footed shot,Ibrahima Konaté,357119,Pass,0,0,0,0,0,0,0,201,202
+4362743,2025-01-25T15:00:00+00:00,GB1,35,2-0,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Cody Gakpo,434675,Cross,0,0,0,0,0,0,0,201,203
+4362743,2025-01-25T15:00:00+00:00,GB1,44,3-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4362743,2025-01-25T15:00:00+00:00,GB1,66,4-0,home,Liverpool FC,Cody Gakpo,434675,Header,Trent Alexander-Arnold,314353,Cross,0,0,0,0,0,0,0,203,203
+4362743,2025-01-25T15:00:00+00:00,GB1,90,4-1,away,Ipswich Town,Jacob Greaves,693095,Header,Julio Enciso,660867,Corner,0,0,0,0,0,0,0,203,201
+4362748,2025-02-01T15:00:00+00:00,GB1,30,0-1,away,Liverpool FC,Mohamed Salah,148455,Penalty,Cody Gakpo,434675,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4362748,2025-02-01T15:00:00+00:00,GB1,75,0-2,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Curtis Jones,433188,Pass,0,0,0,0,0,0,0,201,202
+4515930,2025-02-06T20:00:00+00:00,CGB,34,1-0,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,202,203
+4515930,2025-02-06T20:00:00+00:00,CGB,51,2-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Darwin Núñez,546543,Penalty: Fouled player,1,0,0,0,1,0,0,204,205
+4515930,2025-02-06T20:00:00+00:00,CGB,75,3-0,home,Liverpool FC,Dominik Szoboszlai,451276,Right-footed shot,Conor Bradley,624258,Pass,0,0,0,0,0,0,0,202,202
+4515930,2025-02-06T20:00:00+00:00,CGB,80,4-0,home,Liverpool FC,Virgil van Dijk,139208,Header,Alexis Mac Allister,534033,Corner,0,0,0,0,0,0,0,203,201
+4532776,2025-02-09T15:00:00+00:00,FAC,53,1-0,home,Plymouth Argyle,Ryan Hardie,249063,Penalty,Harvey Elliott,565822,Handball (opponent),1,0,0,0,0,0,0,204,206
+4361463,2025-02-12T19:30:00+00:00,GB1,11,1-0,home,Everton FC,Beto,595809,Right-footed shot,Jarrad Branthwaite,661053,Pass,0,0,0,0,0,0,0,202,202
+4361463,2025-02-12T19:30:00+00:00,GB1,16,1-1,away,Liverpool FC,Alexis Mac Allister,534033,Header,Mohamed Salah,148455,Cross,0,0,0,0,0,0,0,203,203
+4361463,2025-02-12T19:30:00+00:00,GB1,73,1-2,away,Liverpool FC,Mohamed Salah,148455,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4361463,2025-02-12T19:30:00+00:00,GB1,90+8,2-2,home,Everton FC,James Tarkowski,173504,Right-footed shot,Tim Iroegbunam,696589,Header,0,0,0,0,0,0,0,202,207
+4362763,2025-02-16T14:00:00+00:00,GB1,15,1-0,home,Liverpool FC,Luis Díaz,480692,Counter attack goal,,,,0,0,0,0,0,0,0,208,0
+4362763,2025-02-16T14:00:00+00:00,GB1,37,2-0,home,Liverpool FC,Mohamed Salah,148455,Penalty,Luis Díaz,480692,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4362763,2025-02-16T14:00:00+00:00,GB1,67,2-1,away,Wolverhampton Wanderers,Matheus Cunha,517894,Left-footed shot,Jean-Ricner Bellegarde,450050,Pass,0,0,0,0,0,0,0,201,202
+4362800,2025-02-19T19:30:00+00:00,GB1,29,0-1,away,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Diogo Jota,340950,Pass,0,0,0,0,0,0,0,201,202
+4362800,2025-02-19T19:30:00+00:00,GB1,38,1-1,home,Aston Villa,Youri Tielemans,249565,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4362800,2025-02-19T19:30:00+00:00,GB1,45+3,2-1,home,Aston Villa,Ollie Watkins,324358,Header,Lucas Digne,126664,Cross,0,0,0,0,0,0,0,203,203
+4362800,2025-02-19T19:30:00+00:00,GB1,61,2-2,away,Liverpool FC,Trent Alexander-Arnold,314353,Deflected shot on goal,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,212,202
+4362786,2025-02-26T20:15:00+00:00,GB1,11,1-0,home,Liverpool FC,Dominik Szoboszlai,451276,Left-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,201,202
+4362786,2025-02-26T20:15:00+00:00,GB1,63,2-0,home,Liverpool FC,Alexis Mac Allister,534033,Right-footed shot,Mohamed Salah,148455,Pass,0,0,0,0,0,0,0,202,202
+4547603,2025-03-05T20:00:00+00:00,CL,87,0-1,away,Liverpool FC,Harvey Elliott,565822,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4362792,2025-03-08T15:00:00+00:00,GB1,45+1,0-1,away,Southampton FC,Will Smallbone,444211,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4362792,2025-03-08T15:00:00+00:00,GB1,51,1-1,home,Liverpool FC,Darwin Núñez,546543,Right-footed shot,Luis Díaz,480692,Pass,0,0,1,0,0,0,0,202,202
+4362792,2025-03-08T15:00:00+00:00,GB1,54,2-1,home,Liverpool FC,Mohamed Salah,148455,Penalty,Darwin Núñez,546543,Penalty: Fouled player,1,0,0,0,1,0,0,204,205
+4362792,2025-03-08T15:00:00+00:00,GB1,88,3-1,home,Liverpool FC,Mohamed Salah,148455,Penalty,Yukinari Sugawara,405385,Handball (opponent),1,0,0,0,0,0,0,204,206
+4547604,2025-03-11T20:00:00+00:00,CL,12,0-1,away,Paris Saint-Germain,Ousmane Dembélé,288230,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+4560625,2025-03-16T16:30:00+00:00,CGB,45,0-1,away,Newcastle United,Dan Burn,134270,Header,Kieran Trippier,95810,Corner,0,0,0,0,0,0,0,203,201
+4560625,2025-03-16T16:30:00+00:00,CGB,52,0-2,away,Newcastle United,Alexander Isak,349066,Right-footed shot,Jacob Murphy,199527,Header,0,0,0,0,0,0,0,202,207
+4560625,2025-03-16T16:30:00+00:00,CGB,90+4,1-2,home,Liverpool FC,Federico Chiesa,341092,Left-footed shot,Harvey Elliott,565822,Pass,0,0,0,0,0,0,0,201,202
+4362817,2025-04-02T19:00:00+00:00,GB1,57,1-0,home,Liverpool FC,Diogo Jota,340950,Right-footed shot,Luis Díaz,480692,Pass,0,0,0,0,0,0,0,202,202
+4362822,2025-04-06T13:00:00+00:00,GB1,14,0-1,away,Liverpool FC,Alexis Mac Allister,534033,Right-footed shot,Ryan Gravenberch,478573,,0,0,0,0,0,0,0,202,200
+4362822,2025-04-06T13:00:00+00:00,GB1,23,1-1,home,Fulham FC,Ryan Sessegnon,392775,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4362822,2025-04-06T13:00:00+00:00,GB1,32,2-1,home,Fulham FC,Alex Iwobi,242631,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4362822,2025-04-06T13:00:00+00:00,GB1,37,3-1,home,Fulham FC,Rodrigo Muniz,735571,Right-footed shot,Alex Iwobi,242631,Pass,0,0,0,0,0,0,0,202,202
+4362822,2025-04-06T13:00:00+00:00,GB1,72,3-2,away,Liverpool FC,Luis Díaz,480692,Right-footed shot,Conor Bradley,624258,Pass,0,0,0,0,0,0,0,202,202
+4362852,2025-04-27T15:30:00+00:00,GB1,12,0-1,away,Tottenham Hotspur,Dominic Solanke,258889,Header,James Maddison,294057,Corner,0,0,0,0,0,0,0,203,201
+4362852,2025-04-27T15:30:00+00:00,GB1,16,1-1,home,Liverpool FC,Luis Díaz,480692,Right-footed shot,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,202,202
+4362852,2025-04-27T15:30:00+00:00,GB1,24,2-1,home,Liverpool FC,Alexis Mac Allister,534033,Left-footed shot,Ryan Gravenberch,478573,Pass,0,0,0,0,0,0,0,201,202
+4362852,2025-04-27T15:30:00+00:00,GB1,34,3-1,home,Liverpool FC,Cody Gakpo,434675,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+4362852,2025-04-27T15:30:00+00:00,GB1,63,4-1,home,Liverpool FC,Mohamed Salah,148455,Left-footed shot,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,201,202
+4362852,2025-04-27T15:30:00+00:00,GB1,69,5-1,home,Liverpool FC,Destiny Udogie,556385,Own-goal,Trent Alexander-Arnold,314353,Pass,0,1,0,0,0,0,0,206,202
+4362862,2025-05-04T15:30:00+00:00,GB1,3,1-0,home,Chelsea FC,Enzo Fernández,648195,Right-footed shot,Pedro Neto,487465,Cross,0,0,0,0,0,0,0,202,203
+4362862,2025-05-04T15:30:00+00:00,GB1,56,2-0,home,Chelsea FC,Jarell Quansah,632349,Own-goal,,,Without assist,0,1,0,0,0,0,0,206,211
+4362862,2025-05-04T15:30:00+00:00,GB1,85,2-1,away,Liverpool FC,Virgil van Dijk,139208,Header,Alexis Mac Allister,534033,Corner,0,0,0,0,0,0,0,203,201
+4362862,2025-05-04T15:30:00+00:00,GB1,90+6,3-1,home,Chelsea FC,Cole Palmer,568177,Penalty,Moisés Caicedo,687626,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4362871,2025-05-11T15:30:00+00:00,GB1,20,1-0,home,Liverpool FC,Cody Gakpo,434675,Header,Andrew Robertson,234803,Cross,0,0,0,0,0,0,0,203,203
+4362871,2025-05-11T15:30:00+00:00,GB1,21,2-0,home,Liverpool FC,Luis Díaz,480692,Left-footed shot,Dominik Szoboszlai,451276,Pass,0,0,0,0,0,0,0,201,202
+4362871,2025-05-11T15:30:00+00:00,GB1,47,2-1,away,Arsenal FC,Gabriel Martinelli,655488,Header,Leandro Trossard,144028,Cross,0,0,0,0,0,0,0,203,203
+4362871,2025-05-11T15:30:00+00:00,GB1,70,2-2,away,Arsenal FC,Mikel Merino,338424,Header,,,,0,0,0,0,0,0,0,203,0
+4362881,2025-05-19T19:00:00+00:00,GB1,9,0-1,away,Liverpool FC,Harvey Elliott,565822,Left-footed shot,Conor Bradley,624258,Pass,0,0,0,0,0,0,0,201,202
+4362881,2025-05-19T19:00:00+00:00,GB1,32,1-1,home,Brighton & Hove Albion,Yasin Ayari,667287,Right-footed shot,Brajan Gruda,700106,Pass,0,0,0,0,0,0,0,202,202
+4362881,2025-05-19T19:00:00+00:00,GB1,45+1,1-2,away,Liverpool FC,Dominik Szoboszlai,451276,Right-footed shot,Harvey Elliott,565822,Pass,0,0,0,0,0,0,0,202,202
+4362881,2025-05-19T19:00:00+00:00,GB1,69,2-2,home,Brighton & Hove Albion,Kaoru Mitoma,504849,Left-footed shot,,,,0,0,0,0,0,0,0,201,0
+4362881,2025-05-19T19:00:00+00:00,GB1,85,3-2,home,Brighton & Hove Albion,Jack Hinshelwood,867688,Right-footed shot,Matt O'Riley,406634,Cross,0,0,0,0,0,0,0,202,203
+4361533,2025-05-25T15:00:00+00:00,GB1,9,0-1,away,Crystal Palace,Ismaïla Sarr,410225,Right-footed shot,Tyrick Mitchell,730893,Pass,0,0,0,0,0,0,0,202,202
+4361533,2025-05-25T15:00:00+00:00,GB1,84,1-1,home,Liverpool FC,Mohamed Salah,148455,Deflected shot on goal,Cody Gakpo,434675,Header,0,0,0,0,0,0,0,212,207
+4706131,2025-08-29T15:50:00+00:00,SA1,22,1-0,home,Al-Hilal SFC,Moteb Al-Harbi,869509,Left-footed shot,Salem Al-Dawsari,195332,Pass,0,0,0,0,0,0,0,201,202
+4706131,2025-08-29T15:50:00+00:00,SA1,45+3,2-0,home,Al-Hilal SFC,Malcom,323704,Left-footed shot,Salem Al-Dawsari,195332,Pass,0,0,0,0,0,0,0,201,202
+4706112,2025-09-13T18:00:00+00:00,SA1,6,0-1,away,Al-Qadsiah FC,Christopher Bonsu Baah,1119447,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+4706112,2025-09-13T18:00:00+00:00,SA1,49,1-1,home,Al-Hilal SFC,Darwin Núñez,546543,Left-footed shot,Malcom,323704,Pass,0,0,1,0,0,0,0,201,202
+4706112,2025-09-13T18:00:00+00:00,SA1,50,1-2,away,Al-Qadsiah FC,Julián Quiñones,416090,Right-footed shot,Nahitan Nández,315063,Pass,0,0,0,0,0,0,0,202,202
+4706112,2025-09-13T18:00:00+00:00,SA1,73,2-2,home,Al-Hilal SFC,Rúben Neves,225161,Penalty,Sergej Milinković-Savić,266302,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4707483,2025-09-16T18:15:00+00:00,ACLE,37,0-1,away,Al-Duhail SC,Adil Boulbina,748443,Counter attack goal,Youssouf Sabaly,135492,Pass,0,0,0,0,0,0,0,208,202
+4707483,2025-09-16T18:15:00+00:00,ACLE,57,1-1,home,Al-Hilal SFC,Darwin Núñez,546543,Left-footed shot,Hamad Al-Yami,267967,Pass,0,0,1,0,0,0,0,201,202
+4707483,2025-09-16T18:15:00+00:00,ACLE,67,2-1,home,Al-Hilal SFC,Theo Hernández,339808,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+4706151,2025-09-19T18:00:00+00:00,SA1,12,0-1,away,Al-Hilal SFC,Theo Hernández,339808,Left-footed shot,Malcom,323704,Pass,0,0,0,0,0,0,0,201,202
+4706151,2025-09-19T18:00:00+00:00,SA1,24,0-2,away,Al-Hilal SFC,Malcom,323704,Left-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,201,202
+4706151,2025-09-19T18:00:00+00:00,SA1,41,0-3,away,Al-Hilal SFC,Malcom,323704,Left-footed shot,Salem Al-Dawsari,195332,Pass,0,0,0,0,0,0,0,201,202
+4706151,2025-09-19T18:00:00+00:00,SA1,78,1-3,home,Al-Ahli SFC,Ivan Toney,251664,Right-footed shot,Feras Al-Buraikan,631922,Cross,0,0,0,0,0,0,0,202,203
+4706151,2025-09-19T18:00:00+00:00,SA1,87,2-3,home,Al-Ahli SFC,Ivan Toney,251664,Header,Riyad Mahrez,171424,Pass,0,0,0,0,0,0,0,203,202
+4706151,2025-09-19T18:00:00+00:00,SA1,90+1,3-3,home,Al-Ahli SFC,Merih Demiral,340879,Header,Riyad Mahrez,171424,Corner,0,0,0,0,0,0,0,203,201
+4706121,2025-10-18T14:45:00+00:00,SA1,23,0-1,away,Al-Hilal SFC,Marcos Leonardo,668267,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+4706121,2025-10-18T14:45:00+00:00,SA1,39,0-2,away,Al-Hilal SFC,Darwin Núñez,546543,Right-footed shot,Malcom,323704,Pass,0,0,1,0,0,0,0,202,202
+4706121,2025-10-18T14:45:00+00:00,SA1,48,0-3,away,Al-Hilal SFC,Rúben Neves,225161,Penalty,Jack Hendry,363223,Handball (opponent),1,0,0,0,0,0,0,204,206
+4706121,2025-10-18T14:45:00+00:00,SA1,55,0-4,away,Al-Hilal SFC,Marcos Leonardo,668267,Header,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,203,202
+4706121,2025-10-18T14:45:00+00:00,SA1,74,0-5,away,Al-Hilal SFC,Darwin Núñez,546543,Header,Sergej Milinković-Savić,266302,Pass,0,0,1,0,0,0,0,203,202
+4707507,2025-10-21T18:15:00+00:00,ACLE,25,1-0,home,Al-Hilal SFC,Yusuf Akçiçek,1100642,Left-footed shot,Kalidou Koulibaly,93128,,0,0,0,0,0,0,0,201,200
+4707507,2025-10-21T18:15:00+00:00,ACLE,40,2-0,home,Al-Hilal SFC,Kalidou Koulibaly,93128,,Rúben Neves,225161,Corner,0,0,0,0,0,0,0,200,201
+4707507,2025-10-21T18:15:00+00:00,ACLE,63,2-1,away,Al-Sadd SC,Roberto Firmino,131789,Right-footed shot,Pedro Miguel,228727,Cross,0,0,0,0,0,0,0,202,203
+4707507,2025-10-21T18:15:00+00:00,ACLE,81,3-1,home,Al-Hilal SFC,Sergej Milinković-Savić,266302,Direct free kick,,,Without assist,0,0,0,0,0,0,0,207,211
+4706160,2025-10-24T18:00:00+00:00,SA1,41,0-1,away,Al-Hilal SFC,Mahamadou Doumbia,1033919,Own-goal,,,,0,1,0,0,0,0,0,206,200
+4706160,2025-10-24T18:00:00+00:00,SA1,57,0-2,away,Al-Hilal SFC,Marcos Leonardo,668267,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+4738663,2025-10-28T16:10:00+00:00,SAKC,45+3,0-1,away,Al-Hilal SFC,Marcos Leonardo,668267,Penalty,,,,1,0,0,0,0,0,0,204,0
+4709333,2025-11-22T14:40:00+00:00,SA1,9,0-1,away,Al-Fateh SC,Mourad Batna,234975,Penalty,Mourad Batna,234975,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4709333,2025-11-22T14:40:00+00:00,SA1,26,1-1,home,Al-Hilal SFC,Darwin Núñez,546543,Left-footed shot,Kalidou Koulibaly,93128,Pass,0,0,1,0,0,0,0,201,202
+4709333,2025-11-22T14:40:00+00:00,SA1,88,2-1,home,Al-Hilal SFC,Rúben Neves,225161,Penalty,Salem Al-Dawsari,195332,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4707562,2025-11-25T18:15:00+00:00,ACLE,45,1-0,home,Al-Hilal SFC,Marcos Leonardo,668267,Header,Malcom,323704,Pass,0,0,0,0,0,0,0,203,202
+4707562,2025-11-25T18:15:00+00:00,ACLE,63,2-0,home,Al-Hilal SFC,Sergej Milinković-Savić,266302,Header,João Cancelo,182712,Cross,0,0,0,0,0,0,0,203,203
+4707562,2025-11-25T18:15:00+00:00,ACLE,72,3-0,home,Al-Hilal SFC,Marcos Leonardo,668267,Header,Nasser Al-Dawsari,509911,Cross,0,0,0,0,0,0,0,203,203
+4707562,2025-11-25T18:15:00+00:00,ACLE,90+3,4-0,home,Al-Hilal SFC,João Cancelo,182712,Right-footed shot,Mohamed Kanno,308120,Pass,0,0,0,0,0,0,0,202,202
+4777299,2025-11-29T14:40:00+00:00,SAKC,21,1-0,home,Al-Hilal SFC,Malcom,323704,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+4777299,2025-11-29T14:40:00+00:00,SAKC,23,2-0,home,Al-Hilal SFC,Rúben Neves,225161,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+4777299,2025-11-29T14:40:00+00:00,SAKC,35,3-0,home,Al-Hilal SFC,Hassan Tambakti,509897,Tap-in,,,,0,0,0,0,0,0,0,210,0
+4777299,2025-11-29T14:40:00+00:00,SAKC,49,4-0,home,Al-Hilal SFC,Marcos Leonardo,668267,Left-footed shot,Theo Hernández,339808,Pass,0,0,0,0,0,0,0,201,202
+4777299,2025-11-29T14:40:00+00:00,SAKC,90+2,4-1,away,Al-Fateh SC,Matías Vargas,376211,Right-footed shot,Saad Al-Sharfa,1140944,Pass,0,0,0,0,0,0,0,202,202
+4707569,2025-12-22T16:00:00+00:00,ACLE,81,0-1,away,Al-Hilal SFC,Malcom,323704,Right-footed shot,Darwin Núñez,546543,,0,0,0,0,1,0,0,202,200
+4709360,2025-12-26T17:30:00+00:00,SA1,18,1-0,home,Al-Hilal SFC,Mohamed Kanno,308120,Right-footed shot,Hamad Al-Yami,267967,Pass,0,0,0,0,0,0,0,202,202
+4709360,2025-12-26T17:30:00+00:00,SA1,39,2-0,home,Al-Hilal SFC,Sergej Milinković-Savić,266302,Header,Malcom,323704,Cross,0,0,0,0,0,0,0,203,203
+4709360,2025-12-26T17:30:00+00:00,SA1,57,3-0,home,Al-Hilal SFC,Malcom,323704,Left-footed shot,Salem Al-Dawsari,195332,Pass,0,0,0,0,0,0,0,201,202
+4709360,2025-12-26T17:30:00+00:00,SA1,79,3-1,away,Al-Khaleej FC,Joshua King,91059,Header,Konstantinos Fortounis,157539,Corner,0,0,0,0,0,0,0,203,201
+4709360,2025-12-26T17:30:00+00:00,SA1,84,3-2,away,Al-Khaleej FC,Georgios Masouras,329517,Right-footed shot,Anthony Moris,78570,Pass,0,0,0,0,0,0,0,202,202
+4709369,2025-12-31T17:30:00+00:00,SA1,45,0-1,away,Al-Hilal SFC,Sergej Milinković-Savić,266302,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+4709369,2025-12-31T17:30:00+00:00,SA1,45+5,1-1,home,Al-Kholood Club,Ramiro Enrique,863139,Penalty,Sergej Milinković-Savić,266302,Handball (opponent),1,0,0,0,0,0,0,204,206
+4709369,2025-12-31T17:30:00+00:00,SA1,61,1-2,away,Al-Hilal SFC,Theo Hernández,339808,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+4709369,2025-12-31T17:30:00+00:00,SA1,84,1-3,away,Al-Hilal SFC,Theo Hernández,339808,Direct free kick,Sergej Milinković-Savić,266302,Pass,0,0,0,0,0,0,0,207,202
+4709383,2026-01-04T17:30:00+00:00,SA1,35,0-1,away,Al-Hilal SFC,Darwin Núñez,546543,Left-footed shot,Sergej Milinković-Savić,266302,Cross,0,0,1,0,0,0,0,201,203
+4709383,2026-01-04T17:30:00+00:00,SA1,53,0-2,away,Al-Hilal SFC,Marcos Leonardo,668267,Counter attack goal,,,Without assist,0,0,0,0,0,0,0,208,211
+4709428,2026-01-08T14:55:00+00:00,SA1,29,1-0,home,Al-Hilal SFC,Sergej Milinković-Savić,266302,Header,Rúben Neves,225161,Pass,0,0,0,0,0,0,0,203,202
+4709428,2026-01-08T14:55:00+00:00,SA1,56,2-0,home,Al-Hilal SFC,Rúben Neves,225161,Right-footed shot,Mohamed Kanno,308120,Pass,0,0,0,0,0,0,0,202,202
+4709428,2026-01-08T14:55:00+00:00,SA1,90,3-0,home,Al-Hilal SFC,Darwin Núñez,546543,Counter attack goal,Kaio César,766258,Pass,0,0,1,0,0,0,0,208,202
+4709400,2026-01-12T17:30:00+00:00,SA1,42,0-1,away,Al-Nassr FC,Cristiano  Ronaldo,8198,Right-footed shot,Kingsley Coman,243714,Pass,0,0,0,0,0,0,0,202,202
+4709400,2026-01-12T17:30:00+00:00,SA1,57,1-1,home,Al-Hilal SFC,Salem Al-Dawsari,195332,Penalty,Malcom,323704,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4709400,2026-01-12T17:30:00+00:00,SA1,81,2-1,home,Al-Hilal SFC,Mohamed Kanno,308120,Right-footed shot,Rúben Neves,225161,Corner,0,0,0,0,0,0,0,202,201
+4709400,2026-01-12T17:30:00+00:00,SA1,90+2,3-1,home,Al-Hilal SFC,Rúben Neves,225161,Penalty,Salem Al-Dawsari,195332,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4709406,2026-01-18T17:30:00+00:00,SA1,42,1-0,home,NEOM SC,Mohammed Al-Burayk,379058,Header,Saïd Benrahma,290532,Cross,0,0,0,0,0,0,0,203,203
+4709406,2026-01-18T17:30:00+00:00,SA1,49,1-1,away,Al-Hilal SFC,Hassan Tambakti,509897,Left-footed shot,Rúben Neves,225161,Corner,0,0,0,0,0,0,0,201,201
+4709406,2026-01-18T17:30:00+00:00,SA1,66,1-2,away,Al-Hilal SFC,Rúben Neves,225161,Penalty,Hassan Tambakti,509897,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4709444,2026-01-22T17:30:00+00:00,SA1,14,0-1,away,Al-Fayha FC,Fashion Sakala,485729,Counter attack goal,,,Without assist,0,0,0,0,0,0,0,208,211
+4709444,2026-01-22T17:30:00+00:00,SA1,37,1-1,home,Al-Hilal SFC,Sergej Milinković-Savić,266302,Right-footed shot,Marcos Leonardo,668267,Pass,0,0,0,0,0,0,0,202,202
+4709444,2026-01-22T17:30:00+00:00,SA1,45,2-1,home,Al-Hilal SFC,Orlando Mosquera,402979,Own-goal,,,,0,1,0,0,0,0,0,206,200
+4709444,2026-01-22T17:30:00+00:00,SA1,61,3-1,home,Al-Hilal SFC,Mohamed Kanno,308120,Header,Rúben Neves,225161,Cross,0,0,0,0,0,0,0,203,203
+4709444,2026-01-22T17:30:00+00:00,SA1,90,4-1,home,Al-Hilal SFC,Marcos Leonardo,668267,Header,Rúben Neves,225161,Cross,0,0,0,0,0,0,0,203,203
+4709413,2026-01-25T17:30:00+00:00,SA1,26,0-1,away,Al-Hilal SFC,Marcos Leonardo,668267,Left-footed shot,Darwin Núñez,546543,,0,0,0,0,1,0,0,201,200
+4709413,2026-01-25T17:30:00+00:00,SA1,58,1-1,home,Al-Riyadh SC,Ibrahim Bayesh,560957,Left-footed shot,Tozé,203654,Corner,0,0,0,0,0,0,0,201,201
+4709450,2026-01-29T17:30:00+00:00,SA1,8,0-1,away,Al-Hilal SFC,Rúben Neves,225161,Direct corner,,,,0,0,0,0,0,0,0,211,0
+4709450,2026-01-29T17:30:00+00:00,SA1,10,1-1,home,Al-Qadsiah FC,Nahitan Nández,315063,Right-footed shot,Musab Al-Juwayr,901181,Pass,0,0,0,0,0,0,0,202,202
+4709450,2026-01-29T17:30:00+00:00,SA1,76,2-1,home,Al-Qadsiah FC,Julián Quiñones,416090,Header,Musab Al-Juwayr,901181,Corner,0,0,0,0,0,0,0,203,201
+4709450,2026-01-29T17:30:00+00:00,SA1,90,2-2,away,Al-Hilal SFC,Salem Al-Dawsari,195332,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4707595,2026-02-16T18:15:00+00:00,ACLE,19,1-0,home,Al-Hilal SFC,Darwin Núñez,546543,Header,Rúben Neves,225161,Pass,0,0,1,0,0,0,0,203,202
+4707595,2026-02-16T18:15:00+00:00,ACLE,32,1-1,away,Al-Wahda FC,Brahima Diarra,723667,Header,Omar Khribin,299161,Corner,0,0,0,0,0,0,0,203,201
+4707595,2026-02-16T18:15:00+00:00,ACLE,77,2-1,home,Al-Hilal SFC,Darwin Núñez,546543,Left-footed shot,Sultan Mandash,210349,Pass,0,0,1,0,0,0,0,201,202
+4976883,2026-08-26T18:00:00+00:00,SA1,71,0-1,away,Al-Kholood Club,Abdulaziz Al-Aliwa,748080,Right-footed shot,Iker Kortajarena,625653,Pass,0,0,0,0,0,0,0,202,202
+4976883,2026-08-26T18:00:00+00:00,SA1,83,1-1,home,Al-Diriyah FC,Meshari Al-Nemer,1013848,Header,Abdulaziz Al-Faraj,1020858,Cross,0,0,0,0,0,0,0,203,203
+4976899,2026-08-29T18:00:00+00:00,SA1,8,0-1,away,Al-Diriyah FC,Darwin Núñez,546543,Counter attack goal,Óscar Rodríguez,284884,Pass,0,0,1,0,0,0,0,208,202
+4976899,2026-08-29T18:00:00+00:00,SA1,53,0-2,away,Al-Diriyah FC,Adil Boulbina,748443,Left-footed shot,Óscar Rodríguez,284884,Pass,0,0,0,0,0,0,0,201,202
+4976899,2026-08-29T18:00:00+00:00,SA1,81,0-3,away,Al-Diriyah FC,Darwin Núñez,546543,Right-footed shot,Clayton Diandy,1200313,Pass,0,0,1,0,0,0,0,202,202
+4976905,2026-09-03T18:00:00+00:00,SA1,51,0-1,away,Al-Qadsiah FC,Mateo Retegui,554903,Penalty,,,,1,0,0,0,0,0,0,204,0
+4976905,2026-09-03T18:00:00+00:00,SA1,58,0-2,away,Al-Qadsiah FC,Julián Quiñones,416090,Header,Mohammed Abu Al-Shamat,1181852,Cross,0,0,0,0,0,0,0,203,203
+4976919,2026-09-09T18:00:00+00:00,SA1,28,0-1,away,Al-Diriyah FC,Darwin Núñez,546543,Penalty,,,,1,0,1,0,0,0,0,204,0
+4976919,2026-09-09T18:00:00+00:00,SA1,35,1-1,home,Al-Fateh SC,Faisal Al-Abdulwahed,970671,Header,Mourad Batna,234975,Cross,0,0,0,0,0,0,0,203,203
+4976919,2026-09-09T18:00:00+00:00,SA1,45+6,1-2,away,Al-Diriyah FC,Adil Boulbina,748443,Penalty,,,,1,0,0,0,0,0,0,204,0
+4976946,2026-10-09T18:00:00+00:00,SA1,23,1-0,home,Al-Nassr FC,Cristiano  Ronaldo,8198,Right-footed shot,,,Without assist,0,0,0,0,0,0,0,202,211
+4976946,2026-10-09T18:00:00+00:00,SA1,35,2-0,home,Al-Nassr FC,Samú Costa,657430,Header,João Félix,462250,Corner,0,0,0,0,0,0,0,203,201
+4976946,2026-10-09T18:00:00+00:00,SA1,77,3-0,home,Al-Nassr FC,Kingsley Coman,243714,Counter attack goal,Sadio Mané,200512,Pass,0,0,0,0,0,0,0,208,202
+4976955,2026-10-17T18:00:00+00:00,SA1,50,1-0,home,Al-Diriyah FC,Clayton Diandy,1200313,Left-footed shot,Óscar Rodríguez,284884,Pass,0,0,0,0,0,0,0,201,202
+4976955,2026-10-17T18:00:00+00:00,SA1,65,1-1,away,Al-Taawoun FC,Abderrazak Hamdallah,235052,Counter attack goal,Mohammed Al-Kuwaykibi,264888,Cross,0,0,0,0,0,0,0,208,203
+4976965,2026-10-20T15:00:00+00:00,SA1,13,1-0,home,Al-Diriyah FC,Óscar Rodríguez,284884,Left-footed shot,Hussain Al-Sibyani,947134,Pass,0,0,0,0,0,0,0,201,202
+4976933,2026-10-23T15:30:00+00:00,SA1,30,1-0,home,Al-Ittihad Club,George Ilenikhena,1004834,Left-footed shot,,,Without assist,0,0,0,0,0,0,0,201,211
+4976933,2026-10-23T15:30:00+00:00,SA1,77,2-0,home,Al-Ittihad Club,Georginio Wijnaldum,49499,Penalty,Youssef En-Nesyri,433049,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4977001,2026-10-30T14:50:00+00:00,SA1,17,1-0,home,Al-Diriyah FC,Idrissa Gueye,126665,Right-footed shot,Darwin Núñez,546543,Pass,0,0,0,0,1,0,0,202,202
+4977001,2026-10-30T14:50:00+00:00,SA1,45+5,1-1,away,NEOM SC,Saïd Benrahma,290532,Penalty,Mohannad Abu Taha,883111,Penalty: Fouled player,1,0,0,0,0,0,0,204,205
+4977001,2026-10-30T14:50:00+00:00,SA1,68,1-2,away,NEOM SC,Alexandre Lacazette,93720,Counter attack goal,Saïd Benrahma,290532,Pass,0,0,0,0,0,0,0,208,202
+4976973,2026-11-26T17:30:00+00:00,SA1,8,0-1,away,Al-Diriyah FC,Clayton Diandy,1200313,Right-footed shot,Idrissa Gueye,126665,Pass,0,0,0,0,0,0,0,202,202
+4976973,2026-11-26T17:30:00+00:00,SA1,45+3,0-2,away,Al-Diriyah FC,Clayton Diandy,1200313,Right-footed shot,,,,0,0,0,0,0,0,0,202,0
+4976973,2026-11-26T17:30:00+00:00,SA1,71,1-2,home,Al-Faisaly FC,Alexandre Mendy,290561,Header,Abdulaziz Al-Bishi,153350,Pass,0,0,0,0,0,0,0,203,202
+4976973,2026-11-26T17:30:00+00:00,SA1,89,2-2,home,Al-Faisaly FC,Théo Bongonda,280701,Header,Alexandre Mendy,290561,Cross,0,0,0,0,0,0,0,203,203

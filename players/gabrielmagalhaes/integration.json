@@ -1,0 +1,15 @@
+{
+ "preset": "gabrielmagalhaes", "name": "가브리에우 마갈량이스", "prefix": "GMG",
+ "clubs": [
+  {"key": "avagmg", "name": "아바이", "short": "아바이", "years": "2016", "until": "2017-01-01"},
+  {"key": "lilgmg", "name": "LOSC 릴", "short": "릴", "years": "2017~2020", "until": "2017-07-01"},
+  {"key": "trogmg", "name": "ESTAC 트루아 (임대)", "short": "트루아", "years": "2017~2018", "until": "2018-02-15"},
+  {"key": "dingmg", "name": "디나모 자그레브 (임대)", "short": "디나모", "years": "2018", "until": "2018-07-01"},
+  {"key": "lilgmg", "name": "LOSC 릴", "short": "릴", "years": "2017~2020", "until": "2020-09-01"},
+  {"key": "arsgmg", "name": "아스널", "short": "아스널", "years": "2020~", "until": null}
+ ],
+ "season": {"calendar": ["avagmg"], "jul10": [], "jul1": []},
+ "pos": "CB", "pos_sub": [], "flag": "BR", "retired": false,
+ "colors": {"avagmg": ["#0057A8", "#FFFFFF"], "lilgmg": ["#E83C34", "#24216A", "#FFFFFF"], "trogmg": ["#0055A4", "#FFFFFF"], "dingmg": ["#1C388B", "#FFFFFF"], "arsgmg": ["#EF0107", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["25/26 아스널", "17/18 디나모 자그레브"], "SC": ["26/27 아스널", "23/24 아스널"]}, "o": [], "a": {"XI": ["25/26 프리미어리그 · PFA(선수협회)", "25/26 챔피언스리그 · 사무국", "24/25 프리미어리그 · PFA(선수협회)", "23/24 프리미어리그 · PFA(선수협회)"]}}
+}

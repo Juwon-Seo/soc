@@ -1,0 +1,15 @@
+{
+ "preset": "hamann", "name": "디트마어 하만", "prefix": "DHA",
+ "clubs": [
+  {"key": "baydha", "name": "바이에른 뮌헨", "short": "바이에른", "years": "1994~1998", "until": "1998-07-01"},
+  {"key": "newdha", "name": "뉴캐슬 유나이티드", "short": "뉴캐슬", "years": "1998~1999", "until": "1999-07-01"},
+  {"key": "livdha", "name": "리버풀", "short": "리버풀", "years": "1999~2006", "until": "2006-07-01"},
+  {"key": "mcidha", "name": "맨체스터 시티", "short": "맨시티", "years": "2006~2009", "until": "2010-07-01"},
+  {"key": "mkddha", "name": "MK 돈스", "short": "MK 돈스", "years": "2010~2011", "until": null}],
+ "season": {"calendar": [], "jul10": ["baydha", "livdha", "mcidha"], "jul1": []},
+ "pos": "DM", "pos_sub": ["CM"], "flag": "DE", "retired": true,
+ "colors": {
+  "baydha": ["#DC052D", "#FFFFFF", "#0066B2"], "newdha": ["#000000", "#FFFFFF"], "livdha": ["#C8102E", "#FFFFFF"], "mcidha": ["#6CADDE", "#FFFFFF", "#001B40"], "mkddha": ["#FFFFFF", "#242424"]},
+ "hon": {"t": {"UCL": ["04/05 리버풀"], "UEL": ["00/01 리버풀", "95/96 바이에른"], "USC": ["05/06 리버풀", "01/02 리버풀"], "LG": ["96/97 바이에른", "93/94 바이에른"],
+   "DC": ["2006 리버풀", "2001 리버풀", "97/98 바이에른"], "LC": ["2003 리버풀", "2001 리버풀", "1997 바이에른"], "SC": ["01/02 리버풀"]}, "o": [], "a": {}}
+}

@@ -1,0 +1,23 @@
+# 직접 라벨(같은 경기·같은 팀×시즌 다른 선수 자료가 없는 상대): man(TM 상대 이름, 시즌(이 선수 시즌 구분), 라벨[, 손 값]). 출처는 judgments.md 5절.
+# 포르투갈 하부 리그(en.wiki 시즌 문서의 조별 순위표, RSSSF 타사 드 포르투갈 문서의 (III)/(IV) 표기로 단계 확인)
+man("USC Paredes", "2005-06", "포르투갈 3부 2005-06 4위/14팀 (Segunda Divisão Série B, 리그 수준 추정)")
+man("CF União da Madeira", "2006-07", "포르투갈 3부 2006-07 1위/14팀 (Segunda Divisão Série B, 리그 수준 추정)")
+man("CD Pinhalnovense", "2006-07", "포르투갈 3부 2006-07 6위/14팀 (Segunda Divisão Série D, 리그 수준 추정)")
+man("GD Lagoa", "2007-08", "포르투갈 3부 2007-08 6위/14팀 (Segunda Divisão Série D, 경기 날짜에 진행 중이던 단계 순위, 리그 수준 추정)")
+man("GD Pescadores C. Caparica", "2009-10", "포르투갈 4부 2009-10 4위/12팀 (Terceira Divisão Série F, 승격 조 뒤 최종 순위, 리그 수준 추정)")
+man("Rebordosa AC", "2023-24", "포르투갈 4부 2023-24 5위/14팀 (Campeonato de Portugal Série B, 리그 수준 추정)")
+man("SU 1º Dezembro", "2024-25", "포르투갈 3부 2024-25 2위/10팀 (Liga 3 Série B 1단계, 경기 날짜에 진행 중이던 단계 순위, 리그 수준 추정)")
+# 승점 표가 있는 시즌(elo/league_points_other.json 표 map에 팀 이름 추가)
+man("FC Basel 1893", "2007-08", "스위스 1부 2007-08 1위/10팀")
+man("Rio Ave FC", "2008-09", "포르투갈 1부 2008-09 12위/16팀")
+man("FC Penafiel", "2009-10", "포르투갈 2부 2009-10 7위/16팀")
+man("FC Sochaux-Montbéliard", "2016-17", "리그2 2016-17 13위/20팀")
+man("CD Nacional", "2023-24", "포르투갈 2부 2023-24 2위/18팀")
+man("CFR Cluj", "2025-26", "루마니아 1부 2025-26 3위/16팀 (SuperLiga, 플레이오프·스플릿 뒤 최종 순위)")
+man("CF Estrela Amadora", "2025-26", "포르투갈 1부 2025-26 15위/18팀")
+man("Rio Ave FC", "2025-26", "포르투갈 1부 2025-26 12위/18팀")
+# 쿠프 드 프랑스 2013-14 64강 상대(TM 표기는 합병 뒤 이름 GOAL FC): 당시 몽도르 아제르그(CFA B조 12위/16팀) — 같은 경기 다른 선수 자료 라벨과 같게
+man("Grand Ouest Association Lyonnaise FC", "2013-14", "프랑스 4부 2013-14 12위/16팀 (Championnat de France Amateur (CFA) Groupe B, 리그 수준 추정)")
+# 유럽 대회 예선·조별 상대
+man("JFK Ventspils", "2009-10", "라트비아 1부 2009 2위/9팀 (Virslīga)")
+man("Lincoln Red Imps FC", "2025-26", "지브롤터 1부 2025-26 1위/12팀 (Gibraltar Football League, 챔피언십 그룹 뒤 최종 순위)")

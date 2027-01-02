@@ -1,0 +1,6 @@
+team,season,league (tier),source,games,goals,assists,minutes,note
+FC Barcelona Atlètic (Barcelona B),2008-09,Segunda División B (3rd tier),TM performance-game (tm_games_youth_reserve.csv),2,0,0,110,EXCLUDED (reserve team); TM API has no Barcelona B 2007-08 rows
+FC Barcelona Atlètic (Barcelona B),2007-08,Tercera División (4th tier),en.wiki career table,23,2,,,EXCLUDED (reserve team); not in TM performance-game
+FC Barcelona Atlètic (Barcelona B),2007-08,Tercera División (4th tier),es.wiki career table,30,1,0,,EXCLUDED (reserve team); es.wiki differs from en.wiki
+FC Barcelona Atlètic (Barcelona B),2008-09,Segunda División B (3rd tier),en.wiki / es.wiki,2,0,0,,EXCLUDED
+FC Barcelona C,2006-07,Tercera División (4th tier),es.wiki career table,1,0,0,,EXCLUDED (third team)

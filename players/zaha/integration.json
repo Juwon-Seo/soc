@@ -1,0 +1,116 @@
+{
+ "preset": "zaha",
+ "name": "윌프리드 자하",
+ "prefix": "WZH",
+ "clubs": [
+  {
+   "key": "cpzah",
+   "name": "크리스털 팰리스",
+   "short": "팰리스",
+   "years": "2010~2013",
+   "until": "2013-07-01"
+  },
+  {
+   "key": "munzah",
+   "name": "맨체스터 유나이티드",
+   "short": "맨유",
+   "years": "2013",
+   "until": "2014-01-31"
+  },
+  {
+   "key": "carzah",
+   "name": "카디프 시티 (임대)",
+   "short": "카디프",
+   "years": "2014",
+   "until": "2014-07-01"
+  },
+  {
+   "key": "cpzah",
+   "name": "크리스털 팰리스",
+   "short": "팰리스",
+   "years": "2014~2023",
+   "until": "2023-07-01"
+  },
+  {
+   "key": "galzah",
+   "name": "갈라타사라이",
+   "short": "갈라타사라이",
+   "years": "2023~2024",
+   "until": "2024-08-29"
+  },
+  {
+   "key": "lyozah",
+   "name": "올랭피크 리옹 (임대)",
+   "short": "리옹",
+   "years": "2024",
+   "until": "2025-01-15"
+  },
+  {
+   "key": "chazah",
+   "name": "샬럿 FC (임대)",
+   "short": "샬럿",
+   "years": "2025~2026",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [
+   "chazah"
+  ],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "LW",
+ "pos_sub": [
+  "RW",
+  "CF"
+ ],
+ "flag": "CI",
+ "retired": false,
+ "colors": {
+  "cpzah": [
+   "#1B458F",
+   "#C4122E",
+   "#FFFFFF"
+  ],
+  "munzah": [
+   "#DA020E",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "carzah": [
+   "#0000FF",
+   "#FFFFFF"
+  ],
+  "galzah": [
+   "#A32638",
+   "#FFB300"
+  ],
+  "lyozah": [
+   "#FFFFFF",
+   "#CA0000",
+   "#1112AB"
+  ],
+  "chazah": [
+   "#0085CA",
+   "#000000",
+   "#FFFFFF"
+  ]
+ },
+ "hon": {
+  "t": {
+   "LG": [
+    "23/24 갈라타사라이"
+   ],
+   "SC": [
+    "13/14 맨유"
+   ]
+  },
+  "o": [],
+  "a": {
+   "XI": [
+    "12/13 챔피언십 · PFA(선수협회)"
+   ]
+  }
+ }
+}

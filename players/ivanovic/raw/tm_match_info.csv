@@ -1,0 +1,601 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_ivanovic,stadium,city,home_coach,away_coach
+2232516,2004-07-04T15:30:00+00:00,True,UI,3,OFK Beograd,53,Dinaburg Daugavpils,3810,3-1,none,none,RegularlyTerminated,,,True,start,Omladinski Stadion,Belgrad,4219,1006
+2232517,2004-07-10T15:00:00+00:00,True,UI,4,Dinaburg Daugavpils,3810,OFK Beograd,53,0-2,none,none,RegularlyTerminated,,,True,start,Stadions Celtnieks,Daugavpils,1006,4219
+2232471,2004-07-18T16:00:00+00:00,True,UI,5,Tampere United,8045,OFK Beograd,53,0-0,none,none,RegularlyTerminated,,,True,start,Ratinan Stadion,,9401,4219
+2232472,2004-07-24T15:30:00+00:00,True,UI,6,OFK Beograd,53,Tampere United,8045,1-0,none,none,RegularlyTerminated,,,True,start,Omladinski Stadion,Belgrad,4219,9401
+2232437,2004-07-28T16:00:00+00:00,True,UI,7,OFK Beograd,53,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,,"{""gameId"": ""2232438"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""53"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Omladinski Stadion,Belgrad,4219,1551
+2232438,2004-08-04T19:45:00+00:00,True,UI,8,Atlético de Madrid,13,OFK Beograd,53,2-0,none,none,RegularlyTerminated,"{""gameId"": ""2232437"", ""home"": 1, ""away"": 3, ""homeClubId"": ""53"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,1551,4219
+3142214,2004-08-20T22:00:00+00:00,True,SER1,3,OFK Beograd,53,FK Borac 1926 Cacak,2209,2-0,none,none,RegularlyTerminated,,,True,start,Omladinski Stadion,Belgrad,4219,23450
+3126439,2004-09-22T14:00:00+00:00,True,SER1,2,Red Star Belgrade,159,OFK Beograd,53,4-2,none,none,RegularlyTerminated,,,True,start,Rajko Mitić,Belgrade ,4192,3597
+3150489,2004-10-22T22:00:00+00:00,True,SER1,10,OFK Beograd,53,FK Partizan Belgrade,669,0-2,none,none,RegularlyTerminated,,,True,start,Omladinski Stadion,Belgrad,3597,2490
+3988815,2005-08-11T13:30:00+00:00,True,UEQ,3,OFK Beograd,53,Lokomotiv Plovdiv,2259,2-1,none,none,RegularlyTerminated,,,True,start,Omladinski Stadion,Belgrad,4219,26752
+3988825,2005-08-25T16:00:00+00:00,True,UEQ,4,Lokomotiv Plovdiv,2259,OFK Beograd,53,1-0,none,none,RegularlyTerminated,,,True,start,Lazur,Burgas,26752,4219
+2927772,2005-08-28T17:30:00+00:00,True,SER1,4,FK Partizan Belgrade,669,OFK Beograd,53,0-1,none,none,RegularlyTerminated,,,True,start,Partizan Stadium,Belgrade,2490,4219
+1063776,2006-03-19T15:00:00+00:00,True,RU1,1,Lokomotiv Moscow,932,Krylya Sovetov Samara,2696,0-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,2758
+3319883,2006-03-22T16:00:00+00:00,True,RUP,10,Spartak Moscow,232,Lokomotiv Moscow,932,2-2,none,none,RegularlyTerminated,,"{""gameId"": ""3319888"", ""home"": 1, ""away"": 2, ""homeClubId"": ""932"", ""awayClubId"": ""232"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Luzhniki Stadium,Moscow,2764,1300
+1063940,2006-03-26T06:00:00+00:00,True,RU1,2,Luch Vladivostok,4057,Lokomotiv Moscow,932,1-1,none,none,RegularlyTerminated,,,True,start,Dinamo,Vladivostok,4347,1300
+1063953,2006-04-02T11:00:00+00:00,True,RU1,3,Lokomotiv Moscow,932,Spartak Nalchik,8835,2-3,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,4346
+1064058,2006-04-09T12:00:00+00:00,True,RU1,4,Spartak Moscow,232,Lokomotiv Moscow,932,2-1,none,none,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moscow,2764,1300
+3319888,2006-04-12T16:00:00+00:00,True,RUP,11,Lokomotiv Moscow,932,Spartak Moscow,232,1-2,none,none,RegularlyTerminated,"{""gameId"": ""3319883"", ""home"": 2, ""away"": 2, ""homeClubId"": ""232"", ""awayClubId"": ""932"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,RZD Arena,Moscow,1300,2764
+1064061,2006-04-16T10:00:00+00:00,True,RU1,5,Lokomotiv Moscow,932,CSKA Moscow,2410,3-2,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,1581
+1064074,2006-04-23T12:00:00+00:00,True,RU1,6,Lokomotiv Moscow,932,Rubin Kazan,2698,4-4,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,2754
+1064083,2006-04-30T14:30:00+00:00,True,RU1,7,FC Moscow (-2010),5268,Lokomotiv Moscow,932,0-1,none,none,RegularlyTerminated,,,True,start,Eduard-Streltsov-Stadion,,2763,1300
+1064087,2006-05-06T15:00:00+00:00,True,RU1,8,Lokomotiv Moscow,932,Zenit St. Petersburg,964,3-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,1056
+1064096,2006-05-14T14:00:00+00:00,True,RU1,9,Torpedo Moscow,1186,Lokomotiv Moscow,932,1-4,none,none,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moskau,2761,1300
+3315162,2006-07-02T15:00:00+00:00,True,RUP,6,Lokomotiv Moscow,932,Anzhi Makhachkala,2700,4-2,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,34868
+1064101,2006-07-11T15:00:00+00:00,True,RU1,10,Lokomotiv Moscow,932,Dynamo Moscow,121,2-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,580
+2815175,2006-07-16T14:30:00+00:00,True,RU1,11,Shinnik Yaroslavl,2374,Lokomotiv Moscow,932,1-3,none,none,RegularlyTerminated,,,True,start,Shinnik,Yaroslavl,37907,1300
+1076647,2006-07-22T14:00:00+00:00,True,RU1,12,Lokomotiv Moscow,932,Tom Tomsk (-2023),3691,1-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,4348
+1077618,2006-07-30T10:00:00+00:00,True,RU1,13,Saturn Ramenskoe,2737,Lokomotiv Moscow,932,1-1,none,none,RegularlyTerminated,,,True,start,Saturn,"Ramenskoe, Moskau Oblast",2707,1300
+1077630,2006-08-06T14:00:00+00:00,True,RU1,14,Lokomotiv Moscow,932,Amkar Perm,4128,0-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,2760
+1077650,2006-08-13T15:00:00+00:00,True,RU1,15,FC Rostov,1083,Lokomotiv Moscow,932,1-2,none,none,RegularlyTerminated,,,True,start,Olimp - 2,Rostov,2753,1300
+1077723,2006-08-26T15:00:00+00:00,True,RU1,17,Lokomotiv Moscow,932,Luch Vladivostok,4057,3-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,4347
+1077754,2006-09-10T14:00:00+00:00,True,RU1,18,Spartak Nalchik,8835,Lokomotiv Moscow,932,0-1,none,none,RegularlyTerminated,,,True,start,Republican Stadium Spartak,Nalchik,4346,1300
+66021,2006-09-14T16:15:00+00:00,True,UEFA,1,Lokomotiv Moscow,932,Zulte Waregem,3508,2-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,1848
+1088423,2006-09-17T10:00:00+00:00,True,RU1,19,Lokomotiv Moscow,932,Spartak Moscow,232,0-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,4343
+3315179,2006-09-20T13:00:00+00:00,True,RUP,7,Anzhi Makhachkala,2700,Lokomotiv Moscow,932,1-1,none,none,RegularlyTerminated,,,True,start,Dinamo,Makhachkala,34868,1300
+1088427,2006-09-23T10:00:00+00:00,True,RU1,20,CSKA Moscow,2410,Lokomotiv Moscow,932,1-2,none,none,RegularlyTerminated,,,True,start,VTB-Arena,Moscow,1581,1300
+66061,2006-09-28T19:00:00+00:00,True,UEFA,2,Zulte Waregem,3508,Lokomotiv Moscow,932,2-0,none,none,RegularlyTerminated,,,True,start,Arteveldestadion,,1848,1300
+1088458,2006-10-02T15:00:00+00:00,True,RU1,21,Rubin Kazan,2698,Lokomotiv Moscow,932,2-4,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,1300
+1088464,2006-10-14T15:00:00+00:00,True,RU1,22,Lokomotiv Moscow,932,FC Moscow (-2010),5268,0-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,1300,2763
+1088472,2006-10-22T12:00:00+00:00,True,RU1,23,Zenit St. Petersburg,964,Lokomotiv Moscow,932,4-1,none,none,RegularlyTerminated,,,True,start,Petrovsky,Saint Petersburg,3,37907
+1088481,2006-10-25T16:00:00+00:00,True,RU1,24,Lokomotiv Moscow,932,Torpedo Moscow,1186,0-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,37907,43783
+1088485,2006-10-29T11:00:00+00:00,True,RU1,25,Dynamo Moscow,121,Lokomotiv Moscow,932,2-0,none,none,RegularlyTerminated,,,True,start,VTB-Arena,Moscow,4074,37907
+1106900,2006-11-05T15:00:00+00:00,True,RU1,26,Lokomotiv Moscow,932,Shinnik Yaroslavl,2374,1-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,37907,43782
+1106957,2006-11-08T12:00:00+00:00,True,RU1,27,Tom Tomsk (-2023),3691,Lokomotiv Moscow,932,3-1,none,none,RegularlyTerminated,,,True,start,Trud,Tomsk,4348,37907
+1106976,2006-11-18T11:00:00+00:00,True,RU1,29,Amkar Perm,4128,Lokomotiv Moscow,932,1-3,none,none,RegularlyTerminated,,,True,start,Zvezda,Perm,543,37907
+1107015,2006-11-26T13:00:00+00:00,True,RU1,30,Lokomotiv Moscow,932,FC Rostov,1083,1-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,37907,2753
+67347,2007-03-11T14:00:00+00:00,True,RU1,1,Kuban Krasnodar (-2018),2439,Lokomotiv Moscow,932,0-0,none,none,RegularlyTerminated,,,True,start,Kuban Stadium,Krasnodar,4350,2755
+67352,2007-03-17T15:00:00+00:00,True,RU1,2,Lokomotiv Moscow,932,Rubin Kazan,2698,2-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,2754
+67408,2007-03-31T12:00:00+00:00,True,RU1,3,CSKA Moscow,2410,Lokomotiv Moscow,932,2-0,none,none,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moscow,1581,2755
+3315135,2007-04-04T15:00:00+00:00,True,RUP,10,Dynamo Moscow,121,Lokomotiv Moscow,932,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3315140"", ""home"": 4, ""away"": 0, ""homeClubId"": ""932"", ""awayClubId"": ""121"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,VTB-Arena,Moscow,4074,2755
+67411,2007-04-07T10:00:00+00:00,True,RU1,4,Dynamo Moscow,121,Lokomotiv Moscow,932,2-1,none,none,RegularlyTerminated,,,True,start,VTB-Arena,Moscow,4074,2755
+68098,2007-04-14T14:00:00+00:00,True,RU1,5,Lokomotiv Moscow,932,FC Khimki (-2025),3719,1-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,4345
+3315140,2007-04-18T16:00:00+00:00,True,RUP,11,Lokomotiv Moscow,932,Dynamo Moscow,121,4-0,none,none,RegularlyTerminated,"{""gameId"": ""3315135"", ""home"": 1, ""away"": 0, ""homeClubId"": ""121"", ""awayClubId"": ""932"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,RZD Arena,Moscow,2755,4074
+68139,2007-04-22T15:00:00+00:00,True,RU1,6,Spartak Nalchik,8835,Lokomotiv Moscow,932,0-0,none,none,RegularlyTerminated,,,True,start,Republican Stadium Spartak,Nalchik,4346,2755
+68221,2007-04-28T15:00:00+00:00,True,RU1,7,Lokomotiv Moscow,932,FC Moscow (-2010),5268,1-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,2763
+3315131,2007-05-02T16:00:00+00:00,True,RUP,12,Lokomotiv Moscow,932,Spartak Moscow,232,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""3315133"", ""home"": 1, ""away"": 2, ""homeClubId"": ""232"", ""awayClubId"": ""932"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,RZD Arena,Moscow,2755,4343
+68271,2007-05-05T12:00:00+00:00,True,RU1,8,Saturn Ramenskoe,2737,Lokomotiv Moscow,932,1-1,none,none,RegularlyTerminated,,,True,start,Saturn,"Ramenskoe, Moskau Oblast",2707,2755
+3315133,2007-05-09T11:00:00+00:00,True,RUP,13,Spartak Moscow,232,Lokomotiv Moscow,932,1-2,none,none,RegularlyTerminated,"{""gameId"": ""3315131"", ""home"": 3, ""away"": 0, ""homeClubId"": ""932"", ""awayClubId"": ""232"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Luzhniki Stadium,Moscow,4343,2755
+68527,2007-05-13T14:00:00+00:00,True,RU1,9,Lokomotiv Moscow,932,FC Rostov,1083,2-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,2753
+68542,2007-05-19T10:00:00+00:00,True,RU1,10,Spartak Moscow,232,Lokomotiv Moscow,932,1-2,none,none,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moscow,4343,2755
+2957628,2007-05-27T10:00:00+00:00,True,RUP,14,Lokomotiv Moscow,932,FC Moscow (-2010),5268,1-0,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moscow,2755,2763
+68901,2007-06-30T14:30:00+00:00,True,RU1,15,Lokomotiv Moscow,932,Krylya Sovetov Samara,2696,5-2,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,2760
+73605,2007-07-18T15:00:00+00:00,True,RU1,19,FC Khimki (-2025),3719,Lokomotiv Moscow,932,1-2,none,none,RegularlyTerminated,,,True,start,Stadion Rodina,Khimki,4345,2755
+73594,2007-07-22T14:00:00+00:00,True,RU1,17,Lokomotiv Moscow,932,CSKA Moscow,2410,1-2,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,1581
+68963,2007-07-25T15:00:00+00:00,True,RU1,16,Rubin Kazan,2698,Lokomotiv Moscow,932,3-0,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,2754,2755
+73599,2007-07-28T14:00:00+00:00,True,RU1,18,Lokomotiv Moscow,932,Dynamo Moscow,121,2-2,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,4074
+81929,2007-08-11T15:00:00+00:00,True,RU1,20,Lokomotiv Moscow,932,Spartak Nalchik,8835,3-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,4346
+81940,2007-08-19T14:00:00+00:00,True,RU1,21,FC Moscow (-2010),5268,Lokomotiv Moscow,932,1-2,none,none,RegularlyTerminated,,,True,start,Eduard-Streltsov-Stadion,,2763,2755
+81982,2007-08-25T10:00:00+00:00,True,RU1,22,Lokomotiv Moscow,932,Saturn Ramenskoe,2737,0-2,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,2758
+2815700,2007-09-02T15:00:00+00:00,True,RU1,23,FC Rostov,1083,Lokomotiv Moscow,932,0-2,none,none,RegularlyTerminated,,,True,start,Olimp - 2,Rostov,37907,2755
+84499,2007-09-20T17:00:00+00:00,True,UEFA,1,FC Midtjylland,865,Lokomotiv Moscow,932,1-3,none,none,RegularlyTerminated,,,True,start,MCH Arena,Herning,2883,2755
+84636,2007-09-23T10:00:00+00:00,True,RU1,24,Lokomotiv Moscow,932,Spartak Moscow,232,4-3,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,2073
+85212,2007-09-29T12:30:00+00:00,True,RU1,25,Amkar Perm,4128,Lokomotiv Moscow,932,1-0,none,none,RegularlyTerminated,,,True,start,Zvezda,Perm,543,2755
+84512,2007-10-04T14:00:00+00:00,True,UEFA,2,Lokomotiv Moscow,932,FC Midtjylland,865,2-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,2883
+85445,2007-10-07T10:00:00+00:00,True,RU1,26,Lokomotiv Moscow,932,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,3
+86221,2007-10-20T15:00:00+00:00,True,RU1,27,Lokomotiv Moscow,932,Luch Vladivostok,4057,1-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,4347
+85466,2007-10-25T16:45:00+00:00,True,UEFA,3,Lokomotiv Moscow,932,Atlético de Madrid,13,3-3,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,1548
+86233,2007-10-28T14:15:00+00:00,True,RU1,28,Lokomotiv Moscow,932,Tom Tomsk (-2023),3691,0-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,4348
+86236,2007-11-03T11:00:00+00:00,True,RU1,29,Krylya Sovetov Samara,2696,Lokomotiv Moscow,932,3-1,none,none,RegularlyTerminated,,,True,start,Metalurg,,4767,2755
+85482,2007-11-08T20:00:00+00:00,True,UEFA,4,Aberdeen FC,370,Lokomotiv Moscow,932,1-1,none,none,RegularlyTerminated,,,True,start,Pittodrie Stadium,Aberdeen,657,2755
+86248,2007-11-11T11:00:00+00:00,True,RU1,30,Lokomotiv Moscow,932,Kuban Krasnodar (-2018),2439,2-3,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,2755,4787
+87745,2007-11-29T17:30:00+00:00,True,UEFA,5,Lokomotiv Moscow,932,FC Copenhagen,190,0-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,32899,3419
+88154,2007-12-05T19:45:00+00:00,True,UEFA,6,Panathinaikos,265,Lokomotiv Moscow,932,2-0,none,none,RegularlyTerminated,,,True,start,Apostolos Nikolaidis,Athen,1595,2755
+929545,2008-09-24T18:45:00+00:00,True,CGB,3,Portsmouth FC,1020,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,Fratton Park,Portsmouth,703,1068
+923966,2008-10-05T14:00:00+00:00,True,GB1,7,Chelsea FC,631,Aston Villa,405,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,176
+926266,2008-10-29T19:45:00+00:00,True,GB1,10,Hull City,3008,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,bench,MKM Stadium,Hull,1690,1068
+929562,2008-11-12T19:45:00+00:00,True,CGB,4,Chelsea FC,631,Burnley FC,1132,5-6,n.E.,after_shootout,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,4121
+928553,2008-11-15T17:30:00+00:00,True,GB1,13,West Bromwich Albion,984,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,1584,1068
+928558,2008-11-22T15:00:00+00:00,True,GB1,14,Chelsea FC,631,Newcastle United,762,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,1941
+923904,2008-11-26T19:45:00+00:00,True,CL,5,FC Girondins Bordeaux,40,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Stade Chaban-Delmas,Bordeaux,4589,1068
+930684,2008-11-30T16:00:00+00:00,True,GB1,15,Chelsea FC,631,Arsenal FC,11,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,280
+930691,2008-12-06T15:00:00+00:00,True,GB1,16,Bolton Wanderers,355,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,bench,Toughsheet Community Stadium,Bolton,600,1068
+930718,2008-12-22T20:00:00+00:00,True,GB1,18,Everton FC,29,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,bench,Goodison Park,Liverpool,450,1068
+930720,2008-12-26T13:00:00+00:00,True,GB1,19,Chelsea FC,631,West Bromwich Albion,984,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,1584
+930733,2008-12-28T14:00:00+00:00,True,GB1,20,Fulham FC,931,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,1775,1068
+933443,2009-01-03T15:00:00+00:00,True,FAC,5,Chelsea FC,631,Southend United,2793,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1068,3218
+934684,2009-01-24T15:00:00+00:00,True,FAC,7,Chelsea FC,631,Ipswich Town,677,3-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,1068,3312
+936632,2009-02-14T17:30:00+00:00,True,FAC,9,Watford FC,1010,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,1366,1998
+940296,2009-04-04T14:00:00+00:00,True,GB1,31,Newcastle United,762,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,9633,506
+940382,2009-04-08T18:45:00+00:00,True,CL,9,Liverpool FC,31,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,"{""gameId"": ""940386"", ""home"": 4, ""away"": 4, ""homeClubId"": ""631"", ""awayClubId"": ""31"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Anfield,Liverpool,1522,506
+940344,2009-04-11T14:00:00+00:00,True,GB1,32,Chelsea FC,631,Bolton Wanderers,355,4-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,600
+940386,2009-04-14T18:45:00+00:00,True,CL,10,Chelsea FC,631,Liverpool FC,31,4-4,none,none,RegularlyTerminated,"{""gameId"": ""940382"", ""home"": 1, ""away"": 3, ""homeClubId"": ""31"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,506,1522
+940165,2009-04-18T16:15:00+00:00,True,FAC,12,Arsenal FC,11,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,280,506
+940353,2009-04-22T19:00:00+00:00,True,GB1,33,Chelsea FC,631,Everton FC,29,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,450
+940369,2009-04-25T14:00:00+00:00,True,GB1,34,West Ham United,379,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,6209,506
+945359,2009-04-28T18:45:00+00:00,True,CL,11,FC Barcelona,131,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,"{""gameId"": ""945978"", ""home"": 1, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Spotify Camp Nou,Barcelona,5672,506
+943624,2009-05-02T14:00:00+00:00,True,GB1,35,Chelsea FC,631,Fulham FC,931,3-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,506,1775
+943641,2009-05-10T15:00:00+00:00,True,GB1,36,Arsenal FC,11,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,bench,Emirates Stadium,London,280,506
+943660,2009-05-24T15:00:00+00:00,True,GB1,38,Sunderland AFC,289,Chelsea FC,631,2-3,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,4464,506
+956401,2009-08-09T14:00:00+00:00,True,GBCS,1,Manchester United,985,Chelsea FC,631,3-6,n.E.,after_shootout,RegularlyTerminated,,,True,start,Wembley Stadium,London,4,523
+954266,2009-08-18T18:45:00+00:00,True,GB1,2,Sunderland AFC,289,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,447,523
+954295,2009-09-12T14:00:00+00:00,True,GB1,5,Stoke City,512,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,bet365 Stadium,Stoke-on-Trent,617,523
+972430,2009-09-15T18:45:00+00:00,True,CL,1,Chelsea FC,631,FC Porto,720,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,1572
+971266,2009-09-23T18:45:00+00:00,True,CGB,3,Chelsea FC,631,Queens Park Rangers,1039,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,3312
+972431,2009-09-30T18:45:00+00:00,True,CL,2,APOEL Nicosia,2784,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,GSP Stadium,Nikosia,5125,523
+954538,2009-10-04T15:00:00+00:00,True,GB1,8,Chelsea FC,631,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,1522
+954545,2009-10-17T11:45:00+00:00,True,GB1,9,Aston Villa,405,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,bench,Villa Park,Birmingham,176,523
+971645,2009-10-21T18:45:00+00:00,True,CL,3,Chelsea FC,631,Atlético de Madrid,13,4-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,5085
+954557,2009-10-24T16:30:00+00:00,True,GB1,10,Chelsea FC,631,Blackburn Rovers,164,5-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,445
+974565,2009-10-28T19:45:00+00:00,True,CGB,4,Chelsea FC,631,Bolton Wanderers,355,4-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,600
+960955,2009-10-31T15:00:00+00:00,True,GB1,11,Bolton Wanderers,355,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,Toughsheet Community Stadium,Bolton,600,523
+960972,2009-11-08T16:00:00+00:00,True,GB1,12,Chelsea FC,631,Manchester United,985,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,4
+972434,2009-11-25T19:45:00+00:00,True,CL,5,FC Porto,720,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Estádio do Dragão,Porto,1572,523
+960994,2009-11-29T16:00:00+00:00,True,GB1,14,Arsenal FC,11,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,523
+981627,2009-12-02T20:00:00+00:00,True,CGB,5,Blackburn Rovers,164,Chelsea FC,631,7-6,n.E.,after_shootout,RegularlyTerminated,,,True,start,Ewood Park,Blackburn,445,523
+961000,2009-12-05T17:30:00+00:00,True,GB1,15,Manchester City,281,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1646,523
+961008,2009-12-12T15:00:00+00:00,True,GB1,16,Chelsea FC,631,Everton FC,29,3-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,450
+961023,2009-12-16T19:45:00+00:00,True,GB1,17,Chelsea FC,631,Portsmouth FC,1020,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,5232
+961032,2009-12-20T16:00:00+00:00,True,GB1,18,West Ham United,379,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,6209,523
+961036,2009-12-26T12:45:00+00:00,True,GB1,19,Birmingham City,337,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,645,523
+961049,2009-12-28T15:00:00+00:00,True,GB1,20,Chelsea FC,631,Fulham FC,931,2-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,523,1775
+988776,2010-01-03T15:00:00+00:00,True,FAC,5,Chelsea FC,631,Watford FC,1010,5-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,8268
+961068,2010-01-16T15:00:00+00:00,True,GB1,22,Chelsea FC,631,Sunderland AFC,289,7-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,447
+961082,2010-01-27T19:45:00+00:00,True,GB1,23,Chelsea FC,631,Birmingham City,337,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,645
+961087,2010-01-30T17:30:00+00:00,True,GB1,24,Burnley FC,1132,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,4079,523
+961059,2010-02-02T19:45:00+00:00,True,GB1,21,Hull City,3008,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,MKM Stadium,Hull,1690,523
+961098,2010-02-07T16:00:00+00:00,True,GB1,25,Chelsea FC,631,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,280
+961114,2010-02-10T20:00:00+00:00,True,GB1,26,Everton FC,29,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,523
+961124,2010-02-20T15:00:00+00:00,True,GB1,27,Wolverhampton Wanderers,543,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Molineux Stadium,Wolverhampton,599,523
+988848,2010-02-24T19:45:00+00:00,True,CL,7,Inter Milan,46,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""988853"", ""home"": 0, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""46"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,781,523
+961128,2010-02-27T12:45:00+00:00,True,GB1,28,Chelsea FC,631,Manchester City,281,2-4,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,524
+1000675,2010-03-07T16:00:00+00:00,True,FAC,11,Chelsea FC,631,Stoke City,512,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,617
+961148,2010-03-13T15:00:00+00:00,True,GB1,30,Chelsea FC,631,West Ham United,379,4-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,6209
+988853,2010-03-16T19:45:00+00:00,True,CL,8,Chelsea FC,631,Inter Milan,46,0-1,none,none,RegularlyTerminated,"{""gameId"": ""988848"", ""home"": 2, ""away"": 1, ""homeClubId"": ""46"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,523,781
+961156,2010-03-21T16:00:00+00:00,True,GB1,31,Blackburn Rovers,164,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Ewood Park,Blackburn,445,523
+961203,2010-04-17T16:30:00+00:00,True,GB1,35,Tottenham Hotspur,148,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,bench,White Hart Lane,London,448,523
+961208,2010-04-25T15:00:00+00:00,True,GB1,36,Chelsea FC,631,Stoke City,512,7-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,617
+961218,2010-05-02T12:30:00+00:00,True,GB1,37,Liverpool FC,31,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1522,523
+961229,2010-05-09T15:00:00+00:00,True,GB1,38,Chelsea FC,631,Wigan Athletic,1071,8-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,4328
+1007447,2010-05-15T14:00:00+00:00,True,FAC,14,Chelsea FC,631,Portsmouth FC,1020,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,523,5232
+1043651,2010-08-08T14:00:00+00:00,True,GBCS,1,Chelsea FC,631,Manchester United,985,1-3,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,523,4
+1028913,2010-08-14T16:30:00+00:00,True,GB1,1,Chelsea FC,631,West Bromwich Albion,984,6-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,523,6783
+1028937,2010-08-21T16:15:00+00:00,True,GB1,2,Wigan Athletic,1071,Chelsea FC,631,0-6,none,none,RegularlyTerminated,,,True,start,Brick Community Stadium ,Wigan,4328,523
+1029371,2010-09-11T14:00:00+00:00,True,GB1,4,West Ham United,379,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,5232,523
+1050078,2010-09-15T18:45:00+00:00,True,CL,1,MSK Zilina,1443,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,Štadión pod Dubňom,Žilina,2858,523
+1029375,2010-09-19T15:00:00+00:00,True,GB1,5,Chelsea FC,631,Blackpool FC,1181,4-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,1524
+1029389,2010-09-25T11:45:00+00:00,True,GB1,6,Manchester City,281,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,524,523
+1050086,2010-09-28T18:45:00+00:00,True,CL,2,Chelsea FC,631,Olympique Marseille,244,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,1229
+1029394,2010-10-03T15:00:00+00:00,True,GB1,7,Chelsea FC,631,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,280
+1058880,2010-10-16T16:30:00+00:00,True,GB1,8,Aston Villa,405,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,460,523
+1050102,2010-10-19T16:30:00+00:00,True,CL,3,Spartak Moscow,232,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Luzhniki Stadium,Moscow,9879,523
+1029414,2010-10-23T14:00:00+00:00,True,GB1,9,Chelsea FC,631,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,599
+1029425,2010-10-30T14:00:00+00:00,True,GB1,10,Blackburn Rovers,164,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Ewood Park,Blackburn,445,523
+1050128,2010-11-03T19:45:00+00:00,True,CL,4,Chelsea FC,631,Spartak Moscow,232,4-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,9879
+1029439,2010-11-07T16:00:00+00:00,True,GB1,11,Liverpool FC,31,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1775,523
+1029449,2010-11-10T19:45:00+00:00,True,GB1,12,Chelsea FC,631,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,1646
+1029454,2010-11-14T16:10:00+00:00,True,GB1,13,Chelsea FC,631,Sunderland AFC,289,0-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,447
+1029464,2010-11-20T15:00:00+00:00,True,GB1,14,Birmingham City,337,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,645,523
+1050136,2010-11-23T19:45:00+00:00,True,CL,5,Chelsea FC,631,MSK Zilina,1443,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,2858
+1029478,2010-11-28T13:30:00+00:00,True,GB1,15,Newcastle United,762,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2654,523
+1029487,2010-12-04T15:00:00+00:00,True,GB1,16,Chelsea FC,631,Everton FC,29,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,450
+1050159,2010-12-08T19:45:00+00:00,True,CL,6,Olympique Marseille,244,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,CEPAC Vélodrome,Marseille,1229,523
+1029515,2010-12-12T16:00:00+00:00,True,GB1,17,Tottenham Hotspur,148,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,448,523
+1029529,2010-12-27T20:00:00+00:00,True,GB1,19,Arsenal FC,11,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,523
+1029540,2010-12-29T19:45:00+00:00,True,GB1,20,Chelsea FC,631,Bolton Wanderers,355,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,4121
+1029560,2011-01-05T19:45:00+00:00,True,GB1,22,Wolverhampton Wanderers,543,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Molineux Stadium,Wolverhampton,599,523
+1072070,2011-01-09T15:00:00+00:00,True,FAC,5,Chelsea FC,631,Ipswich Town,677,7-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,3287
+1029570,2011-01-15T15:00:00+00:00,True,GB1,23,Chelsea FC,631,Blackburn Rovers,164,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,1705
+1029583,2011-01-24T20:00:00+00:00,True,GB1,24,Bolton Wanderers,355,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,Toughsheet Community Stadium,Bolton,4121,523
+1074690,2011-01-29T12:30:00+00:00,True,FAC,7,Everton FC,29,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,523
+1029591,2011-02-01T19:45:00+00:00,True,GB1,25,Sunderland AFC,289,Chelsea FC,631,2-4,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,447,523
+1029600,2011-02-06T16:00:00+00:00,True,GB1,26,Chelsea FC,631,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,12320
+1029614,2011-02-14T20:00:00+00:00,True,GB1,27,Fulham FC,931,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,1646,523
+1076762,2011-02-19T12:30:00+00:00,True,FAC,8,Chelsea FC,631,Everton FC,29,3-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,450
+1069438,2011-02-22T19:45:00+00:00,True,CL,7,FC Copenhagen,190,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""1083673"", ""home"": 0, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""190"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Parken - connected by 3,København Ø,3419,523
+1029522,2011-03-01T19:45:00+00:00,True,GB1,18,Chelsea FC,631,Manchester United,985,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,4
+1083673,2011-03-16T19:45:00+00:00,True,CL,8,Chelsea FC,631,FC Copenhagen,190,0-0,none,none,RegularlyTerminated,"{""gameId"": ""1069438"", ""home"": 0, ""away"": 2, ""homeClubId"": ""190"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,523,3419
+1029641,2011-03-20T16:00:00+00:00,True,GB1,30,Chelsea FC,631,Manchester City,281,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,524
+1029655,2011-04-02T14:00:00+00:00,True,GB1,31,Stoke City,512,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,bench,bet365 Stadium,Stoke-on-Trent,617,523
+1088511,2011-04-06T18:45:00+00:00,True,CL,9,Chelsea FC,631,Manchester United,985,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""1088515"", ""home"": 2, ""away"": 1, ""homeClubId"": ""985"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Stamford Bridge,London,523,4
+1029663,2011-04-09T14:00:00+00:00,True,GB1,32,Chelsea FC,631,Wigan Athletic,1071,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,4328
+1088515,2011-04-12T18:45:00+00:00,True,CL,10,Manchester United,985,Chelsea FC,631,2-1,none,none,RegularlyTerminated,"{""gameId"": ""1088511"", ""home"": 0, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""985"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Old Trafford,Manchester,4,523
+1029676,2011-04-16T14:00:00+00:00,True,GB1,33,West Bromwich Albion,984,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,1775,523
+1029683,2011-04-23T16:30:00+00:00,True,GB1,34,Chelsea FC,631,West Ham United,379,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,5232
+1029693,2011-04-30T16:30:00+00:00,True,GB1,35,Chelsea FC,631,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,448
+1029703,2011-05-08T15:00:00+00:00,True,GB1,36,Manchester United,985,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,523
+1029713,2011-05-15T12:30:00+00:00,True,GB1,37,Chelsea FC,631,Newcastle United,762,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,523,1988
+1029721,2011-05-22T15:00:00+00:00,True,GB1,38,Everton FC,29,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,523
+1131358,2011-08-20T16:30:00+00:00,True,GB1,2,Chelsea FC,631,West Bromwich Albion,984,2-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,1696,1775
+1131367,2011-08-27T14:00:00+00:00,True,GB1,3,Chelsea FC,631,Norwich City,1123,3-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,2460
+1131383,2011-09-10T14:00:00+00:00,True,GB1,4,Sunderland AFC,289,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,447,1696
+1141840,2011-09-13T18:45:00+00:00,True,CL,1,Chelsea FC,631,Bayer 04 Leverkusen,15,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,1049
+1131390,2011-09-18T15:00:00+00:00,True,GB1,5,Manchester United,985,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,1696
+1131396,2011-09-24T14:00:00+00:00,True,GB1,6,Chelsea FC,631,Swansea City,2288,4-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,1366
+1131408,2011-10-02T12:30:00+00:00,True,GB1,7,Bolton Wanderers,355,Chelsea FC,631,1-5,none,none,RegularlyTerminated,,,True,bench,Toughsheet Community Stadium,Bolton,4121,1696
+1131417,2011-10-15T16:30:00+00:00,True,GB1,8,Chelsea FC,631,Everton FC,29,3-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,450
+1141881,2011-10-19T18:45:00+00:00,True,CL,3,Chelsea FC,631,KRC Genk,1184,5-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,2285
+1131434,2011-10-23T15:00:00+00:00,True,GB1,9,Queens Park Rangers,1039,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,bench,MATRADE Loftus Road,London,1527,1696
+1158673,2011-10-26T19:00:00+00:00,True,CGB,5,Everton FC,29,Chelsea FC,631,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,1696
+1131436,2011-10-29T11:45:00+00:00,True,GB1,10,Chelsea FC,631,Arsenal FC,11,3-5,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,280
+1141889,2011-11-01T19:45:00+00:00,True,CL,4,KRC Genk,1184,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Christal Arena,,2285,1696
+1131448,2011-11-05T15:00:00+00:00,True,GB1,11,Blackburn Rovers,164,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Ewood Park,Blackburn,1705,1696
+1131456,2011-11-20T16:00:00+00:00,True,GB1,12,Chelsea FC,631,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,12320
+1141918,2011-11-23T19:45:00+00:00,True,CL,5,Bayer 04 Leverkusen,15,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,BayArena,Leverkusen,1049,1696
+1131468,2011-11-26T15:00:00+00:00,True,GB1,13,Chelsea FC,631,Wolverhampton Wanderers,543,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,599
+1131481,2011-12-03T12:45:00+00:00,True,GB1,14,Newcastle United,762,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1988,1696
+1141926,2011-12-06T19:45:00+00:00,True,CL,6,Chelsea FC,631,Valencia CF,1049,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,5075
+1131488,2011-12-12T20:00:00+00:00,True,GB1,15,Chelsea FC,631,Manchester City,281,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,524
+1131504,2011-12-17T17:30:00+00:00,True,GB1,16,Wigan Athletic,1071,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Brick Community Stadium ,Wigan,4328,1696
+1131507,2011-12-22T20:00:00+00:00,True,GB1,17,Tottenham Hotspur,148,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,448,1696
+1180731,2012-01-28T12:00:00+00:00,True,FAC,7,Queens Park Rangers,1039,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,MATRADE Loftus Road,London,1646,1696
+1131569,2012-01-31T19:45:00+00:00,True,GB1,23,Swansea City,2288,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,1366,1696
+1131577,2012-02-05T16:00:00+00:00,True,GB1,24,Chelsea FC,631,Manchester United,985,3-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,4
+1131589,2012-02-11T15:00:00+00:00,True,GB1,25,Everton FC,29,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,1696
+1185265,2012-02-18T12:30:00+00:00,True,FAC,9,Chelsea FC,631,Birmingham City,337,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,2654
+1174218,2012-02-21T19:45:00+00:00,True,CL,7,SSC Napoli,6195,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,"{""gameId"": ""1174219"", ""home"": 4, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""6195"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Diego Armando Maradona,Napoli,1933,1696
+1131597,2012-02-25T15:00:00+00:00,True,GB1,26,Chelsea FC,631,Bolton Wanderers,355,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1696,4121
+1131614,2012-03-03T15:00:00+00:00,True,GB1,27,West Bromwich Albion,984,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,1775,1696
+1185950,2012-03-06T19:45:00+00:00,True,FAC,10,Birmingham City,337,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,2654,6783
+1131620,2012-03-10T15:00:00+00:00,True,GB1,28,Chelsea FC,631,Stoke City,512,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,617
+1174219,2012-03-14T19:45:00+00:00,True,CL,8,Chelsea FC,631,SSC Napoli,6195,4-1,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""1174218"", ""home"": 3, ""away"": 1, ""homeClubId"": ""6195"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,6783,1933
+1192813,2012-03-18T14:05:00+00:00,True,FAC,11,Chelsea FC,631,Leicester City,1003,5-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,2676
+1131631,2012-03-21T19:45:00+00:00,True,GB1,29,Manchester City,281,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,524,6783
+1131647,2012-03-31T14:00:00+00:00,True,GB1,31,Aston Villa,405,Chelsea FC,631,2-4,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,645,6783
+1193026,2012-04-04T18:45:00+00:00,True,CL,10,Chelsea FC,631,SL Benfica,294,2-1,none,none,RegularlyTerminated,"{""gameId"": ""2193022"", ""home"": 0, ""away"": 1, ""homeClubId"": ""294"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,6783,2145
+1131659,2012-04-07T14:00:00+00:00,True,GB1,32,Chelsea FC,631,Wigan Athletic,1071,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,4328
+1131670,2012-04-09T19:00:00+00:00,True,GB1,33,Fulham FC,931,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,500,6783
+2194738,2012-04-18T18:45:00+00:00,True,CL,11,Chelsea FC,631,FC Barcelona,131,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2194739"", ""home"": 2, ""away"": 2, ""homeClubId"": ""131"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Stamford Bridge,London,6783,5672
+2194739,2012-04-24T18:45:00+00:00,True,CL,12,FC Barcelona,131,Chelsea FC,631,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2194738"", ""home"": 1, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""131"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Spotify Camp Nou,Barcelona,5672,6783
+1131679,2012-05-02T18:45:00+00:00,True,GB1,34,Chelsea FC,631,Newcastle United,762,0-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,1988
+2204974,2012-05-05T16:15:00+00:00,True,FAC,14,Chelsea FC,631,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,6783,12320
+1131712,2012-05-08T19:00:00+00:00,True,GB1,37,Liverpool FC,31,Chelsea FC,631,4-1,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,12320,6783
+1131717,2012-05-13T14:00:00+00:00,True,GB1,38,Chelsea FC,631,Blackburn Rovers,164,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,1705
+2236593,2012-08-12T12:30:00+00:00,True,GBCS,1,Chelsea FC,631,Manchester City,281,2-3,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,6783,524
+2230148,2012-08-19T12:30:00+00:00,True,GB1,1,Wigan Athletic,1071,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Brick Community Stadium ,Wigan,4328,6783
+2225459,2012-08-22T18:45:00+00:00,True,GB1,3,Chelsea FC,631,Reading FC,1032,4-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,6245
+2225449,2012-08-25T16:30:00+00:00,True,GB1,2,Chelsea FC,631,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,1988
+2219795,2012-08-31T18:45:00+00:00,True,USC,1,Chelsea FC,631,Atlético de Madrid,13,1-4,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,6783,2868
+2225465,2012-09-15T14:00:00+00:00,True,GB1,4,Queens Park Rangers,1039,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,MATRADE Loftus Road,London,1646,6783
+2262155,2012-09-19T18:45:00+00:00,True,CL,1,Chelsea FC,631,Juventus FC,506,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,3517
+2225461,2012-09-22T14:00:00+00:00,True,GB1,5,Chelsea FC,631,Stoke City,512,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,617
+2225475,2012-09-29T11:45:00+00:00,True,GB1,6,Arsenal FC,11,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,6783
+2262164,2012-10-02T18:45:00+00:00,True,CL,2,FC Nordsjælland,2778,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,Parken,København Ø.,5372,6783
+2225489,2012-10-06T14:00:00+00:00,True,GB1,7,Chelsea FC,631,Norwich City,1123,4-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,2654
+2225506,2012-10-20T11:45:00+00:00,True,GB1,8,Tottenham Hotspur,148,Chelsea FC,631,2-4,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,1696,6783
+2262181,2012-10-23T18:45:00+00:00,True,CL,3,Shakhtar Donetsk,660,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Donbass Arena,,805,6783
+2225526,2012-10-28T16:00:00+00:00,True,GB1,9,Chelsea FC,631,Manchester United,985,2-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,4
+2225538,2012-11-03T15:00:00+00:00,True,GB1,10,Swansea City,2288,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,554,6783
+2262203,2012-11-07T19:45:00+00:00,True,CL,4,Chelsea FC,631,Shakhtar Donetsk,660,3-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,805
+2225524,2012-11-11T16:00:00+00:00,True,GB1,11,Chelsea FC,631,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,6783,1366
+2262212,2012-11-20T19:45:00+00:00,True,CL,5,Juventus FC,506,Chelsea FC,631,3-0,none,none,RegularlyTerminated,,,True,start,Allianz Stadium,Torino,3517,6783
+2225550,2012-11-25T16:00:00+00:00,True,GB1,13,Chelsea FC,631,Manchester City,281,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,524
+2250042,2012-11-28T15:00:00+00:00,True,GB1,14,Chelsea FC,631,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,500
+2250053,2012-12-01T12:45:00+00:00,True,GB1,15,West Ham United,379,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,445,1522
+2262235,2012-12-05T19:45:00+00:00,True,CL,6,Chelsea FC,631,FC Nordsjælland,2778,6-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,5372
+2258921,2012-12-08T15:00:00+00:00,True,GB1,16,Sunderland AFC,289,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,176,1522
+2283258,2012-12-13T10:30:00+00:00,True,KLUB,3,CF Monterrey,2407,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,NISSAN Stadium,"Yokohama, Kanagawa",5106,1522
+2283453,2012-12-16T10:30:00+00:00,True,KLUB,6,Sport Club Corinthians Paulista,199,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,NISSAN Stadium,"Yokohama, Kanagawa",6623,1522
+2270925,2012-12-19T19:45:00+00:00,True,CGB,5,Leeds United,399,Chelsea FC,631,1-5,none,none,RegularlyTerminated,,,True,start,Elland Road,Leeds,1527,1522
+2258936,2012-12-23T16:00:00+00:00,True,GB1,18,Chelsea FC,631,Aston Villa,405,8-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,2460
+2258951,2012-12-26T15:00:00+00:00,True,GB1,19,Norwich City,1123,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Carrow Road,Norwich,2654,1522
+2258958,2012-12-30T13:30:00+00:00,True,GB1,20,Everton FC,29,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,1522
+2258966,2013-01-02T19:45:00+00:00,True,GB1,21,Chelsea FC,631,Queens Park Rangers,1039,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,448
+2285338,2013-01-05T15:00:00+00:00,True,FAC,5,Southampton FC,180,Chelsea FC,631,1-5,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,4152,1522
+2284500,2013-01-09T19:45:00+00:00,True,CGB,6,Chelsea FC,631,Swansea City,2288,0-2,none,none,RegularlyTerminated,,"{""gameId"": ""2284502"", ""home"": 0, ""away"": 0, ""homeClubId"": ""2288"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Stamford Bridge,London,1522,554
+2258984,2013-01-12T15:00:00+00:00,True,GB1,22,Stoke City,512,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,bet365 Stadium,Stoke-on-Trent,617,1522
+2258986,2013-01-20T13:30:00+00:00,True,GB1,23,Chelsea FC,631,Arsenal FC,11,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,280
+2284502,2013-01-23T19:45:00+00:00,True,CGB,7,Swansea City,2288,Chelsea FC,631,0-0,none,none,RegularlyTerminated,"{""gameId"": ""2284500"", ""home"": 0, ""away"": 2, ""homeClubId"": ""631"", ""awayClubId"": ""2288"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Swansea.com Stadium,Swansea,554,1522
+2287208,2013-01-27T12:00:00+00:00,True,FAC,7,Brentford FC,1148,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Griffin Park,"Brentford, Middlesex",1766,1522
+2258998,2013-01-30T20:00:00+00:00,True,GB1,24,Reading FC,1032,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Select Car Leasing Stadium,Reading,6245,1522
+2250146,2013-02-02T15:00:00+00:00,True,GB1,25,Newcastle United,762,Chelsea FC,631,3-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1988,1522
+2250153,2013-02-09T15:00:00+00:00,True,GB1,26,Chelsea FC,631,Wigan Athletic,1071,4-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,4328
+2284491,2013-02-14T18:00:00+00:00,True,EL,9,AC Sparta Praha,197,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""2284492"", ""home"": 1, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""197"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,epet Arena,Praha,2859,1522
+2289522,2013-02-17T12:00:00+00:00,True,FAC,8,Chelsea FC,631,Brentford FC,1148,4-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,1766
+2250165,2013-02-24T13:30:00+00:00,True,GB1,27,Manchester City,281,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,524,1522
+2291650,2013-02-27T19:45:00+00:00,True,FAC,9,Middlesbrough FC,641,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,1584,1522
+2225707,2013-03-02T15:00:00+00:00,True,GB1,28,Chelsea FC,631,West Bromwich Albion,984,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,2638
+2293169,2013-03-07T18:00:00+00:00,True,EL,11,FCSB,301,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2293177"", ""home"": 3, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""301"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Arena Națională,Bucharest,14563,1522
+2225717,2013-03-30T15:00:00+00:00,True,GB1,31,Southampton FC,180,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,9044,1522
+2301614,2013-04-01T11:30:00+00:00,True,FAC,12,Chelsea FC,631,Manchester United,985,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,4
+2225805,2013-04-07T14:00:00+00:00,True,GB1,32,Chelsea FC,631,Sunderland AFC,289,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,7556
+2301911,2013-04-11T16:00:00+00:00,True,EL,14,Rubin Kazan,2698,Chelsea FC,631,3-2,none,none,RegularlyTerminated,"{""gameId"": ""2301907"", ""home"": 3, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""2698"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,Luzhniki Stadium,Moscow,2754,1522
+2305765,2013-04-14T15:00:00+00:00,True,FAC,13,Chelsea FC,631,Manchester City,281,1-2,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,1522,524
+2225736,2013-04-17T19:00:00+00:00,True,GB1,29,Fulham FC,931,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,500,1522
+2225777,2013-04-21T15:00:00+00:00,True,GB1,34,Liverpool FC,31,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1366,1522
+2312113,2013-04-25T19:05:00+00:00,True,EL,15,FC Basel 1893,26,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,"{""gameId"": ""2312115"", ""home"": 3, ""away"": 1, ""homeClubId"": ""631"", ""awayClubId"": ""26"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,St. Jakob-Park,Basel,3240,1522
+2312115,2013-05-02T19:05:00+00:00,True,EL,16,Chelsea FC,631,FC Basel 1893,26,3-1,none,none,RegularlyTerminated,"{""gameId"": ""2312113"", ""home"": 1, ""away"": 2, ""homeClubId"": ""26"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,1522,3240
+2225798,2013-05-05T15:00:00+00:00,True,GB1,36,Manchester United,985,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,1522
+2225748,2013-05-08T18:45:00+00:00,True,GB1,33,Chelsea FC,631,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,1696
+2225803,2013-05-11T11:45:00+00:00,True,GB1,37,Aston Villa,405,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,bench,Villa Park,Birmingham,2460,1522
+2315095,2013-05-15T18:45:00+00:00,True,EL,17,SL Benfica,294,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,2145,1522
+2225762,2013-05-19T15:00:00+00:00,True,GB1,38,Chelsea FC,631,Everton FC,29,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,1522,450
+2350366,2013-08-18T15:00:00+00:00,True,GB1,1,Chelsea FC,631,Hull City,3008,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,447
+2350376,2013-08-21T18:45:00+00:00,True,GB1,3,Chelsea FC,631,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,2460
+2350375,2013-08-26T19:00:00+00:00,True,GB1,2,Manchester United,985,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,450,781
+2366616,2013-08-30T18:45:00+00:00,True,USC,1,FC Bayern Munich,27,Chelsea FC,631,7-6,n.E.,after_shootout,RegularlyTerminated,,,True,start,Fortuna Arena,Praha,5672,781
+2332022,2013-09-14T16:30:00+00:00,True,GB1,4,Everton FC,29,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,4328,781
+2367094,2013-09-18T18:45:00+00:00,True,CL,1,Chelsea FC,631,FC Basel 1893,26,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,3240
+2331999,2013-09-21T16:30:00+00:00,True,GB1,5,Chelsea FC,631,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,500
+2331973,2013-09-28T11:45:00+00:00,True,GB1,6,Tottenham Hotspur,148,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,1696,781
+2367104,2013-10-01T18:45:00+00:00,True,CL,2,FCSB,301,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,Arena Națională,Bucharest,14563,781
+2332107,2013-10-06T12:30:00+00:00,True,GB1,7,Norwich City,1123,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Carrow Road,Norwich,2654,781
+2332122,2013-10-19T14:00:00+00:00,True,GB1,8,Chelsea FC,631,Cardiff City,603,4-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,8268
+2368431,2013-10-22T18:45:00+00:00,True,CL,3,FC Schalke 04,33,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,12312,781
+2332077,2013-10-27T16:00:00+00:00,True,GB1,9,Chelsea FC,631,Manchester City,281,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1558
+2332058,2013-11-02T12:45:00+00:00,True,GB1,10,Newcastle United,762,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1988,781
+2368455,2013-11-06T19:45:00+00:00,True,CL,4,Chelsea FC,631,FC Schalke 04,33,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,12312
+2332067,2013-11-09T15:00:00+00:00,True,GB1,11,Chelsea FC,631,West Bromwich Albion,984,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,2638
+2332060,2013-11-23T17:30:00+00:00,True,GB1,12,West Ham United,379,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,445,781
+2368462,2013-11-26T19:45:00+00:00,True,CL,5,FC Basel 1893,26,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,St. Jakob-Park,Basel,3240,781
+2332061,2013-12-01T16:10:00+00:00,True,GB1,13,Chelsea FC,631,Southampton FC,180,3-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,9044
+2332050,2013-12-04T19:45:00+00:00,True,GB1,14,Sunderland AFC,289,Chelsea FC,631,3-4,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,4078,781
+2332025,2013-12-07T15:00:00+00:00,True,GB1,15,Stoke City,512,Chelsea FC,631,3-2,none,none,RegularlyTerminated,,,True,start,bet365 Stadium,Stoke-on-Trent,1646,781
+2368485,2013-12-11T19:45:00+00:00,True,CL,6,Chelsea FC,631,FCSB,301,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,14563
+2332047,2013-12-14T15:00:00+00:00,True,GB1,16,Chelsea FC,631,Crystal Palace,873,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,617
+2332007,2013-12-23T20:00:00+00:00,True,GB1,17,Arsenal FC,11,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,781
+2332014,2013-12-26T15:00:00+00:00,True,GB1,18,Chelsea FC,631,Swansea City,2288,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,554
+2331968,2013-12-29T16:00:00+00:00,True,GB1,19,Chelsea FC,631,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1366
+2332218,2014-01-19T16:00:00+00:00,True,GB1,22,Chelsea FC,631,Manchester United,985,3-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,450
+2421967,2014-01-26T15:30:00+00:00,True,FAC,7,Chelsea FC,631,Stoke City,512,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1646
+2332211,2014-01-29T19:45:00+00:00,True,GB1,23,Chelsea FC,631,West Ham United,379,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,445
+2332190,2014-02-03T20:00:00+00:00,True,GB1,24,Manchester City,281,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1558,781
+2332205,2014-02-08T15:00:00+00:00,True,GB1,25,Chelsea FC,631,Newcastle United,762,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1988
+2332223,2014-02-11T20:00:00+00:00,True,GB1,26,West Bromwich Albion,984,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,6722,781
+2423908,2014-02-15T17:15:00+00:00,True,FAC,9,Manchester City,281,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1558,781
+2332161,2014-02-22T12:45:00+00:00,True,GB1,27,Chelsea FC,631,Everton FC,29,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,4328
+2385041,2014-02-26T19:45:00+00:00,True,CL,7,Galatasaray,141,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2385049"", ""home"": 2, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""141"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Ali Sami Yen Spor Kompleksi RAMS Park,Şişli/İstanbul,524,781
+2332191,2014-03-01T15:00:00+00:00,True,GB1,28,Fulham FC,931,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,149,781
+2332192,2014-03-08T17:30:00+00:00,True,GB1,29,Chelsea FC,631,Tottenham Hotspur,148,4-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,8259
+2332137,2014-03-15T17:30:00+00:00,True,GB1,30,Aston Villa,405,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,2460,781
+2385049,2014-03-18T19:45:00+00:00,True,CL,8,Chelsea FC,631,Galatasaray,141,2-0,none,none,RegularlyTerminated,"{""gameId"": ""2385041"", ""home"": 1, ""away"": 1, ""homeClubId"": ""141"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,781,524
+2332143,2014-03-22T12:45:00+00:00,True,GB1,31,Chelsea FC,631,Arsenal FC,11,6-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,280
+2332154,2014-03-29T15:00:00+00:00,True,GB1,32,Crystal Palace,873,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,617,781
+2449280,2014-04-02T18:45:00+00:00,True,CL,9,Paris Saint-Germain,583,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,"{""gameId"": ""2449284"", ""home"": 2, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""583"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Parc des Princes,Paris,4589,781
+2332268,2014-04-05T16:30:00+00:00,True,GB1,33,Chelsea FC,631,Stoke City,512,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1646
+2449284,2014-04-08T18:45:00+00:00,True,CL,10,Chelsea FC,631,Paris Saint-Germain,583,2-0,none,none,RegularlyTerminated,"{""gameId"": ""2449280"", ""home"": 3, ""away"": 1, ""homeClubId"": ""583"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,781,4589
+2332278,2014-04-13T15:05:00+00:00,True,GB1,34,Swansea City,2288,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,33665,781
+2332295,2014-04-19T16:30:00+00:00,True,GB1,35,Chelsea FC,631,Sunderland AFC,289,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,4078
+2332251,2014-04-27T13:05:00+00:00,True,GB1,36,Liverpool FC,31,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1366,781
+2452865,2014-04-30T18:45:00+00:00,True,CL,12,Chelsea FC,631,Atlético de Madrid,13,1-3,none,none,RegularlyTerminated,"{""gameId"": ""2452863"", ""home"": 0, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,781,2868
+2332256,2014-05-04T15:00:00+00:00,True,GB1,37,Chelsea FC,631,Norwich City,1123,0-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,33924
+2332262,2014-05-11T14:00:00+00:00,True,GB1,38,Cardiff City,603,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Cardiff City Stadium,Cardiff,7286,781
+2460297,2014-08-18T19:00:00+00:00,True,GB1,1,Burnley FC,1132,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,15856,781
+2478480,2014-08-23T14:00:00+00:00,True,GB1,2,Chelsea FC,631,Leicester City,1003,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,2676
+2486496,2014-08-30T16:30:00+00:00,True,GB1,3,Everton FC,29,Chelsea FC,631,3-6,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,4328,781
+2486500,2014-09-13T14:00:00+00:00,True,GB1,4,Chelsea FC,631,Swansea City,2288,4-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,33665
+2490854,2014-09-17T18:45:00+00:00,True,CL,1,Chelsea FC,631,FC Schalke 04,33,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,12312
+2486518,2014-09-21T15:00:00+00:00,True,GB1,5,Manchester City,281,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1558,781
+2486520,2014-09-27T14:00:00+00:00,True,GB1,6,Chelsea FC,631,Aston Villa,405,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,2460
+2495298,2014-09-30T18:45:00+00:00,True,CL,2,Sporting CP,336,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Estádio José Alvalade,Lisboa,19631,781
+2486537,2014-10-05T13:05:00+00:00,True,GB1,7,Chelsea FC,631,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,280
+2486542,2014-10-18T14:00:00+00:00,True,GB1,8,Crystal Palace,873,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1527,781
+2495315,2014-10-21T18:45:00+00:00,True,CL,3,Chelsea FC,631,NK Maribor,790,6-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,20668
+2486557,2014-10-26T16:00:00+00:00,True,GB1,9,Manchester United,985,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,2029,781
+2486561,2014-11-01T15:00:00+00:00,True,GB1,10,Chelsea FC,631,Queens Park Rangers,1039,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,448
+2495338,2014-11-05T19:45:00+00:00,True,CL,4,NK Maribor,790,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,Ljudski Vrt,Maribor,20668,781
+2486569,2014-11-08T12:45:00+00:00,True,GB1,11,Liverpool FC,31,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1366,781
+2486579,2014-11-22T15:00:00+00:00,True,GB1,12,Chelsea FC,631,West Bromwich Albion,984,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1686
+2495347,2014-11-25T19:45:00+00:00,True,CL,5,FC Schalke 04,33,Chelsea FC,631,0-5,none,none,RegularlyTerminated,,,True,start,Veltins-Arena,Gelsenkirchen,6783,781
+2486596,2014-11-29T17:30:00+00:00,True,GB1,13,Sunderland AFC,289,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,4078,781
+2486606,2014-12-03T19:45:00+00:00,True,GB1,14,Chelsea FC,631,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,9044
+2486613,2014-12-06T12:45:00+00:00,True,GB1,15,Newcastle United,762,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1988,781
+2486621,2014-12-13T15:00:00+00:00,True,GB1,16,Chelsea FC,631,Hull City,3008,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,447
+2508618,2014-12-16T19:45:00+00:00,True,CGB,5,Derby County,22,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,bench,Pride Park Stadium,Derby,458,781
+2486636,2014-12-22T20:00:00+00:00,True,GB1,17,Stoke City,512,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,bet365 Stadium,Stoke-on-Trent,1646,781
+2486641,2014-12-26T12:45:00+00:00,True,GB1,18,Chelsea FC,631,West Ham United,379,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,445
+2486655,2014-12-28T14:05:00+00:00,True,GB1,19,Southampton FC,180,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,781
+2486667,2015-01-01T17:30:00+00:00,True,GB1,20,Tottenham Hotspur,148,Chelsea FC,631,5-3,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,781
+2486671,2015-01-10T15:00:00+00:00,True,GB1,21,Chelsea FC,631,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,3660
+2486686,2015-01-17T15:00:00+00:00,True,GB1,22,Swansea City,2288,Chelsea FC,631,0-5,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,33665,781
+2518463,2015-01-20T19:45:00+00:00,True,CGB,6,Liverpool FC,31,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2518465"", ""home"": 1, ""away"": 0, ""homeClubId"": ""631"", ""awayClubId"": ""31"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Anfield,Liverpool,1366,781
+2518465,2015-01-27T19:45:00+00:00,True,CGB,7,Chelsea FC,631,Liverpool FC,31,1-0,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""2518463"", ""home"": 1, ""away"": 1, ""homeClubId"": ""31"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,781,1366
+2486690,2015-01-31T17:30:00+00:00,True,GB1,23,Chelsea FC,631,Manchester City,281,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1558
+2486699,2015-02-07T15:00:00+00:00,True,GB1,24,Aston Villa,405,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,2460,781
+2486716,2015-02-11T19:45:00+00:00,True,GB1,25,Chelsea FC,631,Everton FC,29,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,4328
+2517512,2015-02-17T19:45:00+00:00,True,CL,7,Paris Saint-Germain,583,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2517520"", ""home"": 2, ""away"": 2, ""homeClubId"": ""631"", ""awayClubId"": ""583"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,Parc des Princes,Paris,4589,781
+2486720,2015-02-21T15:00:00+00:00,True,GB1,26,Chelsea FC,631,Burnley FC,1132,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,15856
+2530978,2015-03-01T16:00:00+00:00,True,CGB,8,Chelsea FC,631,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,781,9044
+2486743,2015-03-04T19:45:00+00:00,True,GB1,28,West Ham United,379,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,445,781
+2517520,2015-03-11T19:45:00+00:00,True,CL,8,Chelsea FC,631,Paris Saint-Germain,583,2-2,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""2517512"", ""home"": 1, ""away"": 1, ""homeClubId"": ""583"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,781,4589
+2486751,2015-03-15T13:30:00+00:00,True,GB1,29,Chelsea FC,631,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,439
+2486760,2015-03-22T16:00:00+00:00,True,GB1,30,Hull City,3008,Chelsea FC,631,2-3,none,none,RegularlyTerminated,,,True,start,MKM Stadium,Hull,447,781
+2486771,2015-04-04T16:30:00+00:00,True,GB1,31,Chelsea FC,631,Stoke City,512,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1646
+2486782,2015-04-12T12:30:00+00:00,True,GB1,32,Queens Park Rangers,1039,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,MATRADE Loftus Road,London,26353,781
+2486791,2015-04-18T16:30:00+00:00,True,GB1,33,Chelsea FC,631,Manchester United,985,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,2029
+2486799,2015-04-26T15:00:00+00:00,True,GB1,34,Arsenal FC,11,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,781
+2486731,2015-04-29T18:45:00+00:00,True,GB1,27,Leicester City,1003,Chelsea FC,631,1-3,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,2676,781
+2486810,2015-05-03T12:30:00+00:00,True,GB1,35,Chelsea FC,631,Crystal Palace,873,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1988
+2486821,2015-05-10T15:00:00+00:00,True,GB1,36,Chelsea FC,631,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1366
+2486837,2015-05-18T19:00:00+00:00,True,GB1,37,West Bromwich Albion,984,Chelsea FC,631,3-0,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,617,781
+2486841,2015-05-24T14:00:00+00:00,True,GB1,38,Chelsea FC,631,Sunderland AFC,289,3-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,3
+2605728,2015-08-02T14:00:00+00:00,True,GBCS,1,Arsenal FC,11,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,280,781
+2577858,2015-08-08T16:30:00+00:00,True,GB1,1,Chelsea FC,631,Swansea City,2288,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,33665
+2577887,2015-08-16T15:00:00+00:00,True,GB1,2,Manchester City,281,Chelsea FC,631,3-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1558,781
+2577894,2015-08-23T12:30:00+00:00,True,GB1,3,West Bromwich Albion,984,Chelsea FC,631,2-3,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,617,781
+2577948,2015-08-29T14:00:00+00:00,True,GB1,4,Chelsea FC,631,Crystal Palace,873,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,1988
+2577950,2015-09-12T11:45:00+00:00,True,GB1,5,Everton FC,29,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,4328,781
+2577960,2015-09-19T11:45:00+00:00,True,GB1,6,Chelsea FC,631,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,280
+2617976,2015-09-23T18:45:00+00:00,True,CGB,3,Walsall FC,899,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,Pallet-Track Bescot Stadium,Walsall,15315,781
+2577967,2015-09-26T16:30:00+00:00,True,GB1,7,Newcastle United,762,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,458,781
+2618561,2015-09-29T18:45:00+00:00,True,CL,2,FC Porto,720,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,Estádio do Dragão,Porto,6615,781
+2577975,2015-10-03T16:30:00+00:00,True,GB1,8,Chelsea FC,631,Southampton FC,180,1-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,439
+2578025,2015-11-21T15:00:00+00:00,True,GB1,13,Chelsea FC,631,Norwich City,1123,1-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,24018
+2578044,2015-11-29T12:00:00+00:00,True,GB1,14,Tottenham Hotspur,148,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,781
+2578053,2015-12-05T17:30:00+00:00,True,GB1,15,Chelsea FC,631,AFC Bournemouth,989,0-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,10976
+2618639,2015-12-09T19:45:00+00:00,True,CL,6,Chelsea FC,631,FC Porto,720,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,6615
+2578065,2015-12-14T20:00:00+00:00,True,GB1,16,Leicester City,1003,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,456,781
+2578070,2015-12-19T15:00:00+00:00,True,GB1,17,Chelsea FC,631,Sunderland AFC,289,3-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,7863,445
+2578080,2015-12-26T15:00:00+00:00,True,GB1,18,Chelsea FC,631,Watford FC,1010,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,1553
+2578236,2015-12-28T17:30:00+00:00,True,GB1,19,Manchester United,985,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,2029,506
+2578223,2016-01-03T13:30:00+00:00,True,GB1,20,Crystal Palace,873,Chelsea FC,631,0-3,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1988,506
+2652087,2016-01-10T14:00:00+00:00,True,FAC,5,Chelsea FC,631,Scunthorpe United,2964,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,1569
+2578084,2016-01-13T19:45:00+00:00,True,GB1,21,Chelsea FC,631,West Bromwich Albion,984,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,617
+2578106,2016-01-16T15:00:00+00:00,True,GB1,22,Chelsea FC,631,Everton FC,29,3-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,4328
+2578111,2016-01-24T16:00:00+00:00,True,GB1,23,Arsenal FC,11,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,506
+2657403,2016-01-31T16:00:00+00:00,True,FAC,7,Milton Keynes Dons,991,Chelsea FC,631,1-5,none,none,RegularlyTerminated,,,True,start,Stadium mk,Milton Keynes,13985,506
+2578131,2016-02-03T19:45:00+00:00,True,GB1,24,Watford FC,1010,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,1553,506
+2578130,2016-02-07T16:00:00+00:00,True,GB1,25,Chelsea FC,631,Manchester United,985,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,2029
+2578135,2016-02-13T17:30:00+00:00,True,GB1,26,Chelsea FC,631,Newcastle United,762,5-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,458
+2645808,2016-02-16T19:45:00+00:00,True,CL,7,Paris Saint-Germain,583,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2645816"", ""home"": 1, ""away"": 2, ""homeClubId"": ""631"", ""awayClubId"": ""583"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Parc des Princes,Paris,4589,506
+2660165,2016-02-21T16:00:00+00:00,True,FAC,9,Chelsea FC,631,Manchester City,281,5-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,1558
+2578148,2016-02-27T15:00:00+00:00,True,GB1,27,Southampton FC,180,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,506
+2578160,2016-03-01T19:45:00+00:00,True,GB1,28,Norwich City,1123,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Carrow Road,Norwich,24018,506
+2578171,2016-03-05T15:00:00+00:00,True,GB1,29,Chelsea FC,631,Stoke City,512,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,1646
+2645816,2016-03-09T19:45:00+00:00,True,CL,8,Chelsea FC,631,Paris Saint-Germain,583,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2645808"", ""home"": 2, ""away"": 1, ""homeClubId"": ""583"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,506,4589
+2666788,2016-03-12T17:30:00+00:00,True,FAC,11,Everton FC,29,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,4328,506
+2578190,2016-03-19T15:00:00+00:00,True,GB1,31,Chelsea FC,631,West Ham United,379,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,3598
+2578195,2016-04-02T11:45:00+00:00,True,GB1,32,Aston Villa,405,Chelsea FC,631,0-4,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,1701,506
+2578212,2016-04-09T14:00:00+00:00,True,GB1,33,Swansea City,2288,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,530,506
+2578271,2016-04-16T16:30:00+00:00,True,GB1,34,Chelsea FC,631,Manchester City,281,0-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,1558
+2578234,2016-04-23T14:00:00+00:00,True,GB1,35,AFC Bournemouth,989,Chelsea FC,631,1-4,none,none,RegularlyTerminated,,,True,start,Vitality Stadium,Bournemouth,10976,506
+2578262,2016-05-02T19:00:00+00:00,True,GB1,36,Chelsea FC,631,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,9044
+2578288,2016-05-07T14:00:00+00:00,True,GB1,37,Sunderland AFC,289,Chelsea FC,631,3-2,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,445,506
+2578264,2016-05-15T14:00:00+00:00,True,GB1,38,Chelsea FC,631,Leicester City,1003,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,456
+2697989,2016-08-15T19:00:00+00:00,True,GB1,1,Chelsea FC,631,West Ham United,379,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,3517,3598
+2698003,2016-08-20T14:00:00+00:00,True,GB1,2,Watford FC,1010,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,1933,3517
+2746794,2016-08-23T18:45:00+00:00,True,CGB,2,Chelsea FC,631,Bristol Rovers,2455,3-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,3517,21829
+2698006,2016-08-27T14:00:00+00:00,True,GB1,3,Chelsea FC,631,Burnley FC,1132,3-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,3517,15856
+2698092,2016-09-11T15:00:00+00:00,True,GB1,4,Swansea City,2288,Chelsea FC,631,2-2,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,530,3517
+2698097,2016-09-16T19:00:00+00:00,True,GB1,5,Chelsea FC,631,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,3517,118
+2698108,2016-09-24T16:30:00+00:00,True,GB1,6,Arsenal FC,11,Chelsea FC,631,3-0,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,3517
+2698146,2016-10-30T16:00:00+00:00,True,GB1,10,Southampton FC,180,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,bench,St Mary's Stadium,Southampton,1240,3517
+2698179,2016-11-20T16:00:00+00:00,True,GB1,12,Middlesbrough FC,641,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,bench,Riverside Stadium,Middlesbrough,7616,3517
+2698188,2016-11-26T17:30:00+00:00,True,GB1,13,Chelsea FC,631,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,3517,9044
+2698200,2016-12-11T12:00:00+00:00,True,GB1,15,Chelsea FC,631,West Bromwich Albion,984,1-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,3517,617
+2698233,2016-12-14T19:45:00+00:00,True,GB1,16,Sunderland AFC,289,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,bench,Stadium of Light,Sunderland,450,3517
+2698211,2016-12-17T12:30:00+00:00,True,GB1,17,Crystal Palace,873,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,bench,Selhurst Park,London,1988,3517
+2698227,2016-12-31T15:00:00+00:00,True,GB1,19,Chelsea FC,631,Stoke City,512,4-2,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,3517,1646
+2809080,2017-01-08T15:00:00+00:00,True,FAC,5,Chelsea FC,631,Peterborough United,1072,4-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,3517,39218
+2814297,2017-01-28T15:00:00+00:00,True,FAC,7,Chelsea FC,631,Brentford FC,1148,4-0,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,3517,15315
+2805655,2017-02-16T20:05:00+00:00,True,EL,7,RSC Anderlecht,58,Zenit St. Petersburg,964,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""2805671"", ""home"": 3, ""away"": 1, ""homeClubId"": ""964"", ""awayClubId"": ""58"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),5311,805
+2813605,2017-03-12T08:30:00+00:00,True,RU1,19,Amkar Perm,4128,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,,,True,bench,Zvezda,Perm,2758,805
+2813612,2017-03-19T16:30:00+00:00,True,RU1,20,Zenit St. Petersburg,964,Arsenal Tula,3729,2-0,none,none,RegularlyTerminated,,,True,start,Petrovsky,Saint Petersburg,805,6226
+2842030,2017-04-02T11:00:00+00:00,True,RU1,21,Rubin Kazan,2698,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Ak Bars Arena,Kazan,10254,805
+2842411,2017-04-08T16:00:00+00:00,True,RU1,22,Zenit St. Petersburg,964,Anzhi Makhachkala,2700,1-1,none,none,RegularlyTerminated,,,True,start,Petrovsky,Saint Petersburg,805,17294
+2842424,2017-04-16T17:00:00+00:00,True,RU1,23,Spartak Moscow,232,Zenit St. Petersburg,964,2-1,none,none,RegularlyTerminated,,,True,start,Otkritye Arena,Moscow,20773,805
+2847866,2017-04-22T11:00:00+00:00,True,RU1,24,Zenit St. Petersburg,964,Ural Yekaterinburg,11127,2-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,805,4767
+2847875,2017-04-26T14:00:00+00:00,True,RU1,25,FC Orenburg,14589,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Gazovik,Orenburg,12230,805
+2847886,2017-05-01T10:00:00+00:00,True,RU1,26,Tom Tomsk (-2023),3691,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Trud,Tomsk,4348,805
+2847894,2017-05-07T16:00:00+00:00,True,RU1,27,Zenit St. Petersburg,964,Akhmat Grozny,3725,0-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,805,543
+2847900,2017-05-13T13:00:00+00:00,True,RU1,28,Krylya Sovetov Samara,2696,Zenit St. Petersburg,964,1-3,none,none,RegularlyTerminated,,,True,start,Metalurg,,17194,805
+2873132,2017-07-16T08:00:00+00:00,True,RU1,1,SKA Khabarovsk,3690,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Lenin Stadion,Khabarovsk,40201,524
+2873139,2017-07-22T14:30:00+00:00,True,RU1,2,Zenit St. Petersburg,964,Rubin Kazan,2698,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,2754
+2894097,2017-07-27T17:30:00+00:00,True,ELQ,5,Bnei Yehuda Tel Aviv,9095,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,HaMoshava Stadium,Petah Tikva,19614,524
+2873151,2017-07-30T17:00:00+00:00,True,RU1,3,FC Tosno (-2018),40426,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Petrovsky,Saint Petersburg,29299,524
+2894098,2017-08-03T17:00:00+00:00,True,ELQ,6,Zenit St. Petersburg,964,Bnei Yehuda Tel Aviv,9095,0-1,none,none,RegularlyTerminated,,,True,bench,Gazprom Arena,St. Petersburg,524,19614
+2873159,2017-08-06T17:00:00+00:00,True,RU1,4,Zenit St. Petersburg,964,Spartak Moscow,232,5-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,20773
+2873175,2017-08-13T17:00:00+00:00,True,RU1,6,Zenit St. Petersburg,964,Akhmat Grozny,3725,4-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,6599
+2904774,2017-08-16T16:00:00+00:00,True,ELQ,7,FC Utrecht,200,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,3816,524
+2873181,2017-08-20T12:00:00+00:00,True,RU1,7,Amkar Perm,4128,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Zvezda,Perm,2758,524
+2905546,2017-08-24T17:00:00+00:00,True,ELQ,8,Zenit St. Petersburg,964,FC Utrecht,200,2-0,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,3816
+2873191,2017-08-27T17:00:00+00:00,True,RU1,8,Zenit St. Petersburg,964,FC Rostov,1083,0-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,10079
+2921336,2017-09-10T11:00:00+00:00,True,RU1,9,Dynamo Moscow,121,Zenit St. Petersburg,964,0-0,none,none,RegularlyTerminated,,,True,start,Arena Khimki,"Khimki, Moskau Region",6648,524
+2919791,2017-09-14T19:05:00+00:00,True,EL,1,Vardar Skopje,77,Zenit St. Petersburg,964,0-5,none,none,RegularlyTerminated,,,True,start,Nacionalna Arena Tose Proeski,Skopje,3740,524
+2921346,2017-09-18T17:00:00+00:00,True,RU1,10,Zenit St. Petersburg,964,FC Ufa,28095,3-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,34354
+2921353,2017-09-24T16:00:00+00:00,True,RU1,11,FC Krasnodar,16704,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,OZON Arena,Krasnodar,41333,524
+2919803,2017-09-28T17:00:00+00:00,True,EL,2,Zenit St. Petersburg,964,Real Sociedad,681,3-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,818
+2921363,2017-10-01T16:00:00+00:00,True,RU1,12,Anzhi Makhachkala,2700,Zenit St. Petersburg,964,2-2,none,none,RegularlyTerminated,,,True,start,Anzhi-Arena,"Kaspiysk, Republic of Dagestan ",17194,524
+2921370,2017-10-15T16:00:00+00:00,True,RU1,13,Zenit St. Petersburg,964,Arsenal Tula,3729,0-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,4955
+2919836,2017-10-19T17:00:00+00:00,True,EL,3,Zenit St. Petersburg,964,Rosenborg BK,195,3-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,5401
+2921385,2017-10-22T13:30:00+00:00,True,RU1,14,CSKA Moscow,2410,Zenit St. Petersburg,964,0-0,none,none,RegularlyTerminated,,,True,start,VEB Arena,Moscow,7484,524
+2921392,2017-10-29T13:30:00+00:00,True,RU1,15,Zenit St. Petersburg,964,Lokomotiv Moscow,932,0-3,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,580
+2921402,2017-11-05T16:00:00+00:00,True,RU1,16,Rubin Kazan,2698,Zenit St. Petersburg,964,0-0,none,none,RegularlyTerminated,,,True,start,Ak Bars Arena,Kazan,2754,524
+2921411,2017-11-19T16:00:00+00:00,True,RU1,17,Zenit St. Petersburg,964,FC Tosno (-2018),40426,5-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,29299
+2921418,2017-11-27T16:30:00+00:00,True,RU1,18,Spartak Moscow,232,Zenit St. Petersburg,964,3-1,none,none,RegularlyTerminated,,,True,start,Otkritye Arena,Moscow,20773,524
+2921424,2017-12-02T11:00:00+00:00,True,RU1,19,Zenit St. Petersburg,964,Ural Yekaterinburg,11127,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,4767
+2919918,2017-12-07T20:05:00+00:00,True,EL,6,Real Sociedad,681,Zenit St. Petersburg,964,1-3,none,none,RegularlyTerminated,,,True,start,Anoeta,Donostia - San Sebastián,818,524
+2921439,2017-12-11T16:30:00+00:00,True,RU1,20,Akhmat Grozny,3725,Zenit St. Petersburg,964,0-0,none,none,RegularlyTerminated,,,True,start,Akhmat-Arena,Grozny,35088,524
+2982093,2018-02-22T18:00:00+00:00,True,EL,8,Zenit St. Petersburg,964,Celtic FC,371,3-0,none,none,RegularlyTerminated,"{""gameId"": ""2982077"", ""home"": 1, ""away"": 0, ""homeClubId"": ""371"", ""awayClubId"": ""964"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Gazprom Arena,St. Petersburg,524,1366
+2982764,2018-03-03T13:30:00+00:00,True,RU1,21,Zenit St. Petersburg,964,Amkar Perm,4128,0-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,29380
+3009814,2018-03-08T20:05:00+00:00,True,EL,9,RB Leipzig,23826,Zenit St. Petersburg,964,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""3009822"", ""home"": 1, ""away"": 1, ""homeClubId"": ""964"", ""awayClubId"": ""23826"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Red Bull Arena,Leipzig,2300,524
+2982777,2018-03-11T16:00:00+00:00,True,RU1,22,FC Rostov,1083,Zenit St. Petersburg,964,0-0,none,none,RegularlyTerminated,,,True,start,Olimp - 2,Rostov,9879,524
+3009822,2018-03-15T18:00:00+00:00,True,EL,10,Zenit St. Petersburg,964,RB Leipzig,23826,1-1,none,none,RegularlyTerminated,"{""gameId"": ""3009814"", ""home"": 2, ""away"": 1, ""homeClubId"": ""23826"", ""awayClubId"": ""964"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Gazprom Arena,St. Petersburg,524,2300
+3016410,2018-04-01T12:30:00+00:00,True,RU1,24,FC Ufa,28095,Zenit St. Petersburg,964,1-2,none,none,RegularlyTerminated,,,True,start,Neftyanik,Ufa,34354,524
+3023532,2018-04-07T12:30:00+00:00,True,RU1,25,Zenit St. Petersburg,964,FC Krasnodar,16704,1-2,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,49366
+3027730,2018-04-14T13:30:00+00:00,True,RU1,26,Zenit St. Petersburg,964,Anzhi Makhachkala,2700,1-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,17194
+2982784,2018-04-18T16:30:00+00:00,True,RU1,23,Zenit St. Petersburg,964,Dynamo Moscow,121,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,17734
+3027738,2018-04-22T11:00:00+00:00,True,RU1,27,Arsenal Tula,3729,Zenit St. Petersburg,964,3-3,none,none,RegularlyTerminated,,,True,start,Arsenal,Tula,4955,524
+3027745,2018-04-29T13:30:00+00:00,True,RU1,28,Zenit St. Petersburg,964,CSKA Moscow,2410,0-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,524,7484
+3059807,2018-07-29T11:00:00+00:00,True,RU1,1,Enisey Krasnoyarsk,3714,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Geolog,Tyumen,17427,34354
+3083053,2018-08-04T13:30:00+00:00,True,RU1,2,Zenit St. Petersburg,964,Arsenal Tula,3729,1-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,6599
+3087309,2018-08-09T17:00:00+00:00,True,ELQ,7,Dinamo Minsk,1180,Zenit St. Petersburg,964,4-0,none,none,RegularlyTerminated,,,True,start,Dinamo-Stadion,Minsk,10969,34354
+3088884,2018-08-13T17:00:00+00:00,True,RU1,3,Rubin Kazan,2698,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Ak Bars Arena,Kazan,2754,34354
+3087310,2018-08-16T17:00:00+00:00,True,ELQ,8,Zenit St. Petersburg,964,Dinamo Minsk,1180,8-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Petrovsky,Saint Petersburg,34354,10969
+3088890,2018-08-19T16:00:00+00:00,True,RU1,4,Zenit St. Petersburg,964,Ural Yekaterinburg,11127,4-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,29299
+3093523,2018-08-23T16:00:00+00:00,True,ELQ,9,Zenit St. Petersburg,964,Molde FK,687,3-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,7286
+3088898,2018-08-26T13:30:00+00:00,True,RU1,5,FC Ufa,28095,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Neftyanik,Ufa,46807,34354
+3093524,2018-08-30T17:00:00+00:00,True,ELQ,10,Molde FK,687,Zenit St. Petersburg,964,2-1,none,none,RegularlyTerminated,,,True,start,Aker Stadion,Molde,7286,34354
+3093426,2018-09-02T16:00:00+00:00,True,RU1,6,Zenit St. Petersburg,964,Spartak Moscow,232,0-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,20773
+3100103,2018-09-16T11:00:00+00:00,True,RU1,7,FC Orenburg,14589,Zenit St. Petersburg,964,1-2,none,none,RegularlyTerminated,,,True,start,Gazovik,Orenburg,12095,34354
+3098664,2018-09-20T19:00:00+00:00,True,EL,1,FC Copenhagen,190,Zenit St. Petersburg,964,1-1,none,none,RegularlyTerminated,,,True,start,Parken - connected by 3,København Ø,3419,34354
+3100173,2018-09-23T13:30:00+00:00,True,RU1,8,Zenit St. Petersburg,964,Lokomotiv Moscow,932,5-3,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,580
+3107621,2018-09-30T11:00:00+00:00,True,RU1,9,Anzhi Makhachkala,2700,Zenit St. Petersburg,964,2-1,none,none,RegularlyTerminated,,,True,start,Anzhi-Arena,"Kaspiysk, Republic of Dagestan ",17565,34354
+3098702,2018-10-04T16:55:00+00:00,True,EL,2,Zenit St. Petersburg,964,SK Slavia Prague,62,1-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,29521
+3110070,2018-10-07T13:30:00+00:00,True,RU1,10,Zenit St. Petersburg,964,FC Krasnodar,16704,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,49366
+3111522,2018-10-21T11:00:00+00:00,True,RU1,11,Dynamo Moscow,121,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,,,True,start,Arena Khimki,"Khimki, Moskau Region",17734,34354
+3098711,2018-10-25T16:55:00+00:00,True,EL,3,Zenit St. Petersburg,964,FC Girondins Bordeaux,40,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,1471
+3118256,2018-10-29T16:00:00+00:00,True,RU1,12,Krylya Sovetov Samara,2696,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Solidarnost Samara Arena,Samara,4955,34354
+3118265,2018-11-01T16:00:00+00:00,True,RUP,6,FC Rostov,1083,Zenit St. Petersburg,964,3-1,none,none,RegularlyTerminated,,,True,start,Rostov Arena, Rostov-on-Don,9879,34354
+3120708,2018-11-04T11:00:00+00:00,True,RU1,13,Zenit St. Petersburg,964,Akhmat Grozny,3725,1-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,543
+3120728,2018-11-11T16:00:00+00:00,True,RU1,14,CSKA Moscow,2410,Zenit St. Petersburg,964,2-0,none,none,RegularlyTerminated,,,True,start,VEB Arena,Moscow,7484,34354
+3122163,2018-11-25T16:00:00+00:00,True,RU1,15,Zenit St. Petersburg,964,FC Rostov,1083,2-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,9879
+3098759,2018-11-29T17:55:00+00:00,True,EL,5,Zenit St. Petersburg,964,FC Copenhagen,190,1-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,3419
+3122171,2018-12-03T16:30:00+00:00,True,RU1,16,Arsenal Tula,3729,Zenit St. Petersburg,964,4-2,none,none,RegularlyTerminated,,,True,start,Arsenal,Tula,36710,34354
+3122178,2018-12-09T16:00:00+00:00,True,RU1,17,Zenit St. Petersburg,964,Rubin Kazan,2698,1-2,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,2754
+3135847,2019-02-12T17:55:00+00:00,True,EL,7,Fenerbahce,36,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3135873"", ""home"": 3, ""away"": 1, ""homeClubId"": ""964"", ""awayClubId"": ""36"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Chobani Stadyumu FB Şükrü Saracoğlu Spor Kompleksi,Kadıköy/İstanbul,811,34354
+3135873,2019-02-21T17:55:00+00:00,True,EL,8,Zenit St. Petersburg,964,Fenerbahce,36,3-1,none,none,RegularlyTerminated,"{""gameId"": ""3135847"", ""home"": 1, ""away"": 0, ""homeClubId"": ""36"", ""awayClubId"": ""964"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Gazprom Arena,St. Petersburg,34354,811
+3133949,2019-03-02T08:30:00+00:00,True,RU1,18,Ural Yekaterinburg,11127,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Yekaterinburg Arena,Yekaterinburg,29299,34354
+3160739,2019-03-07T17:55:00+00:00,True,EL,9,Zenit St. Petersburg,964,Villarreal CF,1050,1-3,none,none,RegularlyTerminated,,"{""gameId"": ""3160740"", ""home"": 2, ""away"": 1, ""homeClubId"": ""1050"", ""awayClubId"": ""964"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Gazprom Arena,St. Petersburg,34354,42706
+3153205,2019-03-10T13:30:00+00:00,True,RU1,19,Zenit St. Petersburg,964,FC Ufa,28095,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,36818
+3160740,2019-03-14T20:00:00+00:00,True,EL,10,Villarreal CF,1050,Zenit St. Petersburg,964,2-1,none,none,RegularlyTerminated,"{""gameId"": ""3160739"", ""home"": 1, ""away"": 3, ""homeClubId"": ""964"", ""awayClubId"": ""1050"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,La Cerámica,Villarreal,42706,34354
+3153217,2019-03-17T16:00:00+00:00,True,RU1,20,Spartak Moscow,232,Zenit St. Petersburg,964,1-1,none,none,RegularlyTerminated,,,True,start,Otkritye Arena,Moscow,6599,34354
+3153223,2019-03-31T10:00:00+00:00,True,RU1,21,Zenit St. Petersburg,964,FC Orenburg,14589,3-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,12095
+3171680,2019-04-07T15:00:00+00:00,True,RU1,22,Lokomotiv Moscow,932,Zenit St. Petersburg,964,1-1,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,580,34354
+3174475,2019-04-14T13:30:00+00:00,True,RU1,23,Zenit St. Petersburg,964,Anzhi Makhachkala,2700,5-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,17565
+3174681,2019-04-20T18:00:00+00:00,True,RU1,24,FC Krasnodar,16704,Zenit St. Petersburg,964,2-3,none,none,RegularlyTerminated,,,True,start,OZON Arena,Krasnodar,49366,34354
+3174965,2019-04-24T18:00:00+00:00,True,RU1,25,Zenit St. Petersburg,964,Dynamo Moscow,121,2-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,17734
+3174991,2019-04-28T13:30:00+00:00,True,RU1,26,Zenit St. Petersburg,964,Krylya Sovetov Samara,2696,4-2,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,4955
+3180403,2019-05-04T13:30:00+00:00,True,RU1,27,Akhmat Grozny,3725,Zenit St. Petersburg,964,1-1,none,none,RegularlyTerminated,,,True,start,Akhmat-Arena,Grozny,543,34354
+3180703,2019-05-12T16:00:00+00:00,True,RU1,28,Zenit St. Petersburg,964,CSKA Moscow,2410,3-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,7484
+3189462,2019-07-06T16:00:00+00:00,True,RUSS,1,Lokomotiv Moscow,932,Zenit St. Petersburg,964,3-2,none,none,RegularlyTerminated,,,True,start,VTB-Arena,Moscow,580,34354
+3194946,2019-07-14T16:00:00+00:00,True,RU1,1,Zenit St. Petersburg,964,PFK Tambov (-2021),41201,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,17294
+3194958,2019-07-21T18:30:00+00:00,True,RU1,2,FC Sochi,41231,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Fisht Olympic Stadium,Sochi,35091,34354
+3224711,2019-07-28T11:00:00+00:00,True,RU1,3,FC Orenburg,14589,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Gazovik,Orenburg,12095,34354
+3224725,2019-08-03T18:30:00+00:00,True,RU1,4,Zenit St. Petersburg,964,FC Krasnodar,16704,1-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,49366
+3234728,2019-08-10T16:00:00+00:00,True,RU1,5,Dynamo Moscow,121,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,VTB-Arena,Moscow,17734,34354
+3234737,2019-08-16T22:00:00+00:00,True,RU1,6,Zenit St. Petersburg,964,Akhmat Grozny,3725,0-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,543
+3234743,2019-08-24T13:30:00+00:00,True,RU1,7,FC Ufa,28095,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,,,True,start,Neftyanik,Ufa,29380,34354
+3234757,2019-09-01T16:00:00+00:00,True,RU1,8,Spartak Moscow,232,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Otkritye Arena,Moscow,6599,34354
+3254691,2019-09-13T17:00:00+00:00,True,RU1,9,Zenit St. Petersburg,964,Arsenal Tula,3729,3-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,36710
+3252158,2019-09-17T16:55:00+00:00,True,CL,1,Olympique Lyon,1041,Zenit St. Petersburg,964,1-1,none,none,RegularlyTerminated,,,True,start,Groupama Stadium,Décines-Charpieu,24104,34354
+3256799,2019-09-21T16:00:00+00:00,True,RU1,10,Zenit St. Petersburg,964,Rubin Kazan,2698,5-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,56828
+3256807,2019-09-28T16:00:00+00:00,True,RU1,11,Lokomotiv Moscow,932,Zenit St. Petersburg,964,1-0,none,none,RegularlyTerminated,,,True,start,RZD Arena,Moscow,580,34354
+3252175,2019-10-02T19:00:00+00:00,True,CL,2,Zenit St. Petersburg,964,SL Benfica,294,3-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,61477
+3264427,2019-10-06T08:30:00+00:00,True,RU1,12,Ural Yekaterinburg,11127,Zenit St. Petersburg,964,1-3,none,none,RegularlyTerminated,,,True,start,Yekaterinburg Arena,Yekaterinburg,29299,34354
+3264943,2019-10-19T16:00:00+00:00,True,RU1,13,Zenit St. Petersburg,964,FC Rostov,1083,6-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,9879
+3252198,2019-10-23T16:55:00+00:00,True,CL,3,RB Leipzig,23826,Zenit St. Petersburg,964,2-1,none,none,RegularlyTerminated,,,True,start,Red Bull Arena,Leipzig,8402,34354
+3266907,2019-10-27T10:00:00+00:00,True,RU1,14,Krylya Sovetov Samara,2696,Zenit St. Petersburg,964,0-2,none,none,RegularlyTerminated,,,True,start,Solidarnost Samara Arena,Samara,4955,34354
+3266927,2019-11-02T17:00:00+00:00,True,RU1,15,Zenit St. Petersburg,964,CSKA Moscow,2410,1-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,7484
+3252206,2019-11-05T17:55:00+00:00,True,CL,4,Zenit St. Petersburg,964,RB Leipzig,23826,0-2,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,8402
+3274530,2019-11-10T12:00:00+00:00,True,RU1,16,Arsenal Tula,3729,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Arsenal,Tula,36710,34354
+3280164,2019-11-23T11:00:00+00:00,True,RU1,17,Rubin Kazan,2698,Zenit St. Petersburg,964,1-2,none,none,RegularlyTerminated,,,True,start,Central Stadium  Kazan,Kazan,56828,34354
+3252230,2019-11-27T17:55:00+00:00,True,CL,5,Zenit St. Petersburg,964,Olympique Lyon,1041,2-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,1537
+3280861,2019-12-01T16:00:00+00:00,True,RU1,18,Zenit St. Petersburg,964,Spartak Moscow,232,1-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,30857
+3280864,2019-12-06T16:30:00+00:00,True,RU1,19,Zenit St. Petersburg,964,Dynamo Moscow,121,3-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,66170
+3252238,2019-12-10T20:00:00+00:00,True,CL,6,SL Benfica,294,Zenit St. Petersburg,964,3-0,none,none,RegularlyTerminated,,,True,start,Estádio da Luz,Lisboa,61477,34354
+3280872,2020-02-29T16:00:00+00:00,True,RU1,20,Zenit St. Petersburg,964,Lokomotiv Moscow,932,0-0,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,580
+3283802,2020-03-04T15:00:00+00:00,True,RUP,7,Akhmat Grozny,3725,Zenit St. Petersburg,964,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Akhmat-Arena,Grozny,41333,34354
+3298472,2020-03-14T13:30:00+00:00,True,RU1,22,Zenit St. Petersburg,964,Ural Yekaterinburg,11127,7-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,29299
+3298484,2020-06-20T16:00:00+00:00,True,RU1,23,CSKA Moscow,2410,Zenit St. Petersburg,964,0-4,none,none,RegularlyTerminated,,,True,start,VEB Arena,Moscow,7484,34354
+3334633,2020-06-26T17:30:00+00:00,True,RU1,24,Zenit St. Petersburg,964,Krylya Sovetov Samara,2696,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,4955
+3334900,2020-07-01T14:30:00+00:00,True,RU1,25,PFK Tambov (-2021),41201,Zenit St. Petersburg,964,1-2,none,none,RegularlyTerminated,,,True,start,Nizhny Novgorod Stadium,Nizhny Novgorod,62399,34354
+3335162,2020-07-05T17:30:00+00:00,True,RU1,26,FC Krasnodar,16704,Zenit St. Petersburg,964,2-4,none,none,RegularlyTerminated,,,True,start,OZON Arena,Krasnodar,49366,34354
+3331415,2020-07-19T15:30:00+00:00,True,RUP,8,Zenit St. Petersburg,964,Spartak Moscow,232,2-1,none,none,RegularlyTerminated,,,True,start,Gazprom Arena,St. Petersburg,34354,30857
+3400379,2020-07-25T14:00:00+00:00,True,RUP,9,FC Khimki (-2025),3719,Zenit St. Petersburg,964,0-1,none,none,RegularlyTerminated,,,True,start,Yekaterinburg Arena,Yekaterinburg,2835,34354
+3451683,2020-09-22T18:00:00+00:00,True,CGB,3,West Bromwich Albion,984,Brentford FC,1148,6-7,n.E.,after_shootout,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,3598,9002
+3421722,2020-10-19T16:30:00+00:00,True,GB1,5,West Bromwich Albion,984,Burnley FC,1132,0-0,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,3598,15856
+3421725,2020-10-26T17:30:00+00:00,True,GB1,6,Brighton & Hove Albion,1237,West Bromwich Albion,984,1-1,none,none,RegularlyTerminated,,,True,start,American Express Stadium,Brighton,23954,3598
+3421735,2020-11-02T17:30:00+00:00,True,GB1,7,Fulham FC,931,West Bromwich Albion,984,2-0,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,54455,3598
+3421758,2020-11-21T20:00:00+00:00,True,GB1,9,Manchester United,985,West Bromwich Albion,984,1-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,7286,3598
+3421771,2020-11-28T20:00:00+00:00,True,GB1,10,West Bromwich Albion,984,Sheffield United,350,1-0,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,3598,15289
+3421781,2020-12-06T12:00:00+00:00,True,GB1,11,West Bromwich Albion,984,Crystal Palace,873,1-5,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,3598,1775
+3421790,2020-12-12T15:00:00+00:00,True,GB1,12,Newcastle United,762,West Bromwich Albion,984,2-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,447,3598
+3421812,2020-12-20T19:15:00+00:00,True,GB1,14,West Bromwich Albion,984,Aston Villa,405,0-3,none,none,RegularlyTerminated,,,True,bench,The Hawthorns,West Bromwich,445,15315
+3421818,2020-12-27T16:30:00+00:00,True,GB1,15,Liverpool FC,31,West Bromwich Albion,984,1-1,none,none,RegularlyTerminated,,,True,bench,Anfield,Liverpool,118,445
+3421832,2020-12-29T18:00:00+00:00,True,GB1,16,West Bromwich Albion,984,Leeds United,399,0-5,none,none,RegularlyTerminated,,,True,bench,The Hawthorns,West Bromwich,445,2553
+3421842,2021-01-02T20:00:00+00:00,True,GB1,17,West Bromwich Albion,984,Arsenal FC,11,0-4,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,445,47620
+3491225,2021-01-09T15:00:00+00:00,True,FAC,3,Blackpool FC,1181,West Bromwich Albion,984,5-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Bloomfield Road,Blackpool,31224,445
+3429752,2021-02-27T15:00:00+00:00,True,GB1,26,West Bromwich Albion,984,Brighton & Hove Albion,1237,1-0,none,none,RegularlyTerminated,,,True,bench,The Hawthorns,West Bromwich,445,23954
+3429785,2021-04-03T11:30:00+00:00,True,GB1,30,Chelsea FC,631,West Bromwich Albion,984,2-5,none,none,RegularlyTerminated,,,True,bench,Stamford Bridge,London,7471,445

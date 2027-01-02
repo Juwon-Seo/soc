@@ -1,0 +1,17 @@
+{
+ "preset": "mount", "name": "메이슨 마운트", "prefix": "MMT",
+ "clubs": [
+  {"key": "vitmmt", "name": "비테서 (임대)", "short": "비테서", "years": "2017~2018", "until": "2018-07-01"},
+  {"key": "dermmt", "name": "더비 카운티 (임대)", "short": "더비", "years": "2018~2019", "until": "2019-07-01"},
+  {"key": "chemmt", "name": "첼시", "short": "첼시", "years": "2019~2023", "until": "2023-07-05"},
+  {"key": "munmmt", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2023~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "AM", "pos_sub": ["CM", "LW"], "flag": "EN", "retired": false,
+ "colors": {"vitmmt": ["#FFDD00", "#000000"], "dermmt": ["#FFFFFF", "#000000"], "chemmt": ["#034694", "#FFFFFF", "#DBA111"], "munmmt": ["#DA020E", "#FFFFFF", "#000000"]},
+ "hon": {
+  "t": {"UCL": ["20/21 첼시"], "USC": ["21/22 첼시"], "CWC": ["21/22 첼시"], "DC": ["2024 맨유"]},
+  "o": [],
+  "a": {"XI": ["20/21 챔피언스리그 · 사무국", "17/18 에레디비시 · 사무국"], "FOY": ["21/22 첼시", "20/21 첼시", "17/18 비테서"]}
+ }
+}

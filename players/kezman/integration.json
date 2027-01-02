@@ -1,0 +1,36 @@
+{
+ "preset": "kezman",
+ "name": "마테야 케주만",
+ "prefix": "MKE",
+ "clubs": [
+  {"key": "parmke", "name": "파르티잔", "short": "파르티잔", "years": "1998~2000", "until": "2000-07-01"},
+  {"key": "psvmke", "name": "PSV", "short": "PSV", "years": "2000~2004", "until": "2004-07-01"},
+  {"key": "chemke", "name": "첼시", "short": "첼시", "years": "2004~2005", "until": "2005-07-01"},
+  {"key": "atmmke", "name": "아틀레티코 마드리드", "short": "아틀레티코", "years": "2005~2006", "until": "2006-08-01"},
+  {"key": "fenmke", "name": "페네르바흐체", "short": "페네르바흐체", "years": "2006~2008", "until": "2008-08-10"},
+  {"key": "psgmke", "name": "PSG", "short": "PSG", "years": "2008~2010", "until": "2009-09-01"},
+  {"key": "zenmke", "name": "제니트 상트페테르부르크 (임대)", "short": "제니트", "years": "2009", "until": "2010-01-01"},
+  {"key": "psgmke", "name": "PSG", "short": "PSG", "years": "2008~2010", "until": "2011-01-01"},
+  {"key": "scamke", "name": "사우스 차이나", "short": "사우스 차이나", "years": "2011", "until": "2011-08-01"},
+  {"key": "batmke", "name": "바테 보리소프", "short": "바테", "years": "2011", "until": null}
+ ],
+ "season": {"calendar": ["zenmke", "batmke"], "jul10": ["parmke", "psgmke"], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "RS",
+ "retired": true,
+ "colors": {
+  "parmke": ["#000000", "#FFFFFF"], "psvmke": ["#ED1C24", "#FFFFFF"], "chemke": ["#034694", "#FFFFFF", "#DBA111"], "atmmke": ["#CB3524", "#FFFFFF", "#272E61"],
+  "fenmke": ["#FFED00", "#163962"], "psgmke": ["#003665", "#D32A31", "#FFFFFF"], "zenmke": ["#0067B1", "#FFFFFF", "#6CACE4"], "scamke": ["#E30613", "#FFFFFF"], "batmke": ["#FFDD00", "#0033A0"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["2011 바테 보리소프", "06/07 페네르바흐체", "04/05 첼시", "02/03 PSV", "00/01 PSV", "98/99 파르티잔"],
+   "DC": ["10/11 사우스 차이나", "09/10 PSG"],
+   "LC": ["2005 첼시"],
+   "SC": ["07/08 페네르바흐체", "03/04 PSV", "01/02 PSV", "00/01 PSV"]
+  },
+  "o": [],
+  "a": {"FOY": ["2003 네덜란드 (선수협회 VVCS 선정, PSV)"], "TOP": ["03/04 에레디비시 31골", "02/03 에레디비시 35골", "00/01 에레디비시 24골", "99/00 유고슬라비아 1부 27골"]}
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "preset": "alexfrei",
+ "name": "알렉산더 프라이",
+ "prefix": "AFR",
+ "clubs": [
+  {"key": "basafr", "name": "FC 바젤", "short": "바젤", "years": "1997~1998, 2009~2013", "until": "1998-07-01"},
+  {"key": "thuafr", "name": "툰", "short": "툰", "years": "1998~1999", "until": "1999-07-01"},
+  {"key": "luzafr", "name": "루체른", "short": "루체른", "years": "1999~2000", "until": "2001-01-01"},
+  {"key": "serafr", "name": "세르베트", "short": "세르베트", "years": "2001~2002", "until": "2003-01-01"},
+  {"key": "renafr", "name": "스타드 렌", "short": "렌", "years": "2003~2006", "until": "2006-07-01"},
+  {"key": "bvbafr", "name": "도르트문트", "short": "도르트문트", "years": "2006~2009", "until": "2009-07-01"},
+  {"key": "basafr", "name": "FC 바젤", "short": "바젤", "years": "1997~1998, 2009~2013", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["basafr", "thuafr", "renafr"], "jul1": ["luzafr", "serafr"]},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "CH",
+ "retired": true,
+ "colors": {
+  "basafr": ["#FF0000", "#0000FF"], "thuafr": ["#E2001A", "#FFFFFF"], "luzafr": ["#0067B1", "#FFFFFF"],
+  "serafr": ["#820013", "#FFFFFF"], "renafr": ["#FF0000", "#000000", "#FFFFFF"], "bvbafr": ["#FDE100", "#000000"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["12/13 바젤", "11/12 바젤", "10/11 바젤", "09/10 바젤"],
+   "DC": ["11/12 바젤", "09/10 바젤", "00/01 세르베트"]
+  },
+  "o": [],
+  "a": {"TOP": ["11/12 스위스 슈퍼리그 24골", "10/11 스위스 슈퍼리그 27골", "04/05 리그1 20골"], "POY": ["11/12 스위스 슈퍼리그 · 사무국", "10/11 스위스 슈퍼리그 · 사무국"], "FOY": ["2007 스위스", "2005 스위스", "2004 스위스"]}
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "preset": "ayala", "name": "로베르토 아얄라", "prefix": "RFA",
+ "clubs": [
+  {"key": "naprfa", "name": "나폴리", "short": "나폴리", "years": "1995~1998", "until": "1998-07-01"},
+  {"key": "acmrfa", "name": "AC 밀란", "short": "밀란", "years": "1998~2000", "until": "2000-07-01"},
+  {"key": "valrfa", "name": "발렌시아", "short": "발렌시아", "years": "2000~2007", "until": "2007-07-01"},
+  {"key": "zarrfa", "name": "레알 사라고사", "short": "사라고사", "years": "2007~2010", "until": "2010-01-25"},
+  {"key": "racrfa", "name": "라싱 클루브", "short": "라싱", "years": "2010", "until": null}],
+ "season": {"calendar": ["racrfa"], "jul10": ["valrfa"], "jul1": []},
+ "pos": "CB", "pos_sub": [], "flag": "AR", "retired": true,
+ "colors": {"naprfa": ["#1E8EC9", "#FFFFFF"], "acmrfa": ["#C90C0F", "#000000"], "valrfa": ["#FFFFFF", "#000000", "#EE3524"], "zarrfa": ["#FFFFFF", "#0000BB"], "racrfa": ["#009DDD", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["03/04 발렌시아", "01/02 발렌시아", "98/99 AC 밀란", "1994 리버 플레이트(아페르투라)"], "UEL": ["03/04 발렌시아"]}, "o": [],
+  "a": {"EPOY": ["00/01 챔피언스리그 · UEFA 클럽 최우수 수비수"]}}
+}

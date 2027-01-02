@@ -1,0 +1,285 @@
+{
+ "pages": {
+  "ca1.txt": {
+   "season": 1964,
+   "year": 1964,
+   "no_section": true,
+   "lines": [
+    246,
+    378
+   ],
+   "season_at": [
+    [
+     246,
+     317,
+     1964
+    ],
+    [
+     318,
+     378,
+     1965
+    ]
+   ]
+  },
+  "cacups62.txt": {
+   "season": 1962,
+   "year": 1962
+  },
+  "cacups63.txt": {
+   "season": 1963,
+   "year": 1963
+  },
+  "cacups67.txt": {
+   "season": 1967,
+   "year": 1967
+  },
+  "cacups68.txt": {
+   "season": 1968,
+   "year": 1968
+  },
+  "cacups69.txt": {
+   "season": 1969,
+   "year": 1969
+  },
+  "cacups70.txt": {
+   "season": 1970,
+   "year": 1970
+  },
+  "cacups71.txt": {
+   "season": 1971,
+   "year": 1971
+  },
+  "cacups72.txt": {
+   "season": 1972,
+   "year": 1972
+  },
+  "cacups73.txt": {
+   "season": 1973,
+   "year": 1973
+  },
+  "cacups74.txt": {
+   "season": 1974,
+   "year": 1974
+  },
+  "cacups75.txt": {
+   "season": 1975,
+   "year": 1975
+  },
+  "cacups76.txt": {
+   "season": 1976,
+   "year": 1976
+  },
+  "cacups77.txt": {
+   "season": 1977,
+   "year": 1977
+  },
+  "cacups78.txt": {
+   "season": 1978,
+   "year": 1978
+  },
+  "cacups79.txt": {
+   "season": 1979,
+   "year": 1979
+  },
+  "cacups80.txt": {
+   "season": 1980,
+   "year": 1980
+  },
+  "cacups81.txt": {
+   "season": 1981,
+   "year": 1981
+  },
+  "cacups82.txt": {
+   "season": 1982,
+   "year": 1982
+  },
+  "cacups83.txt": {
+   "season": 1983,
+   "year": 1983
+  },
+  "cacups84.txt": {
+   "season": 1984,
+   "year": 1984
+  }
+ },
+ "rr_teams": {
+  "cacups67.txt|Regiment (JAM)": "JAM",
+  "cacups67.txt|Regiment (TRI)": "TRI",
+  "cacups67.txt|Jong Colombia": "ANT",
+  "cacups67.txt|Racing Club": "HAI",
+  "cacups67.txt|Somerset": "BER",
+  "cacups71.txt|Rochester": "USA",
+  "cacups71.txt|Transvaal": "SUR",
+  "cacups71.txt|Comunicaciones": "GUA",
+  "cacups71.txt|Estrella": "ANT",
+  "cacups71.txt|Alajuelense": "CRC",
+  "cacups71.txt|Cruz Azul": "MEX",
+  "cacups76.txt|Águila": "SLV",
+  "cacups76.txt|Aurora": "GUA",
+  "cacups76.txt|Alianza": "SLV"
+ },
+ "fix": {
+  "ca1.txt:281": {
+   "venue": "HAI",
+   "_why": "both matches on Haiti"
+  },
+  "ca1.txt:297": {
+   "venue": "HON",
+   "_why": "both matches in Tegucigalpa"
+  },
+  "ca1.txt:304": {
+   "venue": "GUA",
+   "round": "Central Section Semifinal Playoff"
+  },
+  "cacups62.txt:46": {
+   "venue": "GUA"
+  },
+  "cacups63.txt:45": {
+   "venue": "GUA",
+   "legs": {
+    "P": {
+     "date": "1963-07-17"
+    }
+   },
+   "_why": "both legs in Guatemala (Quetzaltenango, then Ciudad de Guatemala incl. playoff)"
+  },
+  "cacups63.txt:54": {
+   "venue": "CRC"
+  },
+  "cacups67.txt:28": {
+   "legs": {
+    "P": {
+     "venue": "GUA",
+     "date": "1967-08-20"
+    }
+   }
+  },
+  "cacups67.txt:35": {
+   "legs": {
+    "P": {
+     "venue": "SLV",
+     "date": "1967-10-15"
+    }
+   }
+  },
+  "cacups67.txt:38": {
+   "zone_venue": "JAM"
+  },
+  "cacups67.txt:70": {
+   "venue": "SLV"
+  },
+  "cacups67.txt:79": {
+   "venue": "SLV",
+   "round": "Final Playoff"
+  },
+  "cacups68.txt:24": {
+   "venue": "USA"
+  },
+  "cacups68.txt:56": {
+   "venue": "SUR"
+  },
+  "cacups69.txt:23": {
+   "venue": "GUA"
+  },
+  "cacups69.txt:25": {
+   "venue": "SLV"
+  },
+  "cacups69.txt:27": {
+   "venue": "BER"
+  },
+  "cacups69.txt:40": {
+   "venue": "CRC"
+  },
+  "cacups71.txt:69": {
+   "zone_venue": "GUA"
+  },
+  "cacups71.txt:121": {
+   "round": "Final Playoff"
+  },
+  "cacups72.txt:43": {
+   "venue": "HON"
+  },
+  "cacups72.txt:49": {
+   "venue": "HON"
+  },
+  "cacups73.txt:85": {
+   "venue": "SUR"
+  },
+  "cacups74.txt:65": {
+   "venue": "SUR"
+  },
+  "cacups74.txt:74": {
+   "venue": "GUA"
+  },
+  "cacups75.txt:88": {
+   "venue": "CRC"
+  },
+  "cacups75.txt:96": {
+   "venue": "SUR"
+  },
+  "cacups76.txt:45": {
+   "zone_venue": "SLV"
+  },
+  "cacups76.txt:95": {
+   "venue": "SLV"
+  },
+  "cacups76.txt:101": {
+   "venue": "SLV"
+  },
+  "cacups77.txt:76": {
+   "venue": "SUR"
+  },
+  "cacups80.txt:20": {
+   "drop": true,
+   "_why": "RSSSF: results only listed by CONCACAF, no evidence the matches were played"
+  },
+  "cacups80.txt:95": {
+   "zone_venue": "HON"
+  },
+  "cacups81.txt:25": {
+   "venue": "HON"
+  },
+  "cacups81.txt:40": {
+   "legs": {
+    "2": {
+     "drop": true
+    }
+   },
+   "_why": "2nd leg not played; awarded score unknown"
+  },
+  "cacups81.txt:85": {
+   "venue": "SUR"
+  },
+  "cacups82.txt:35": {
+   "venue": "USA"
+  },
+  "cacups82.txt:69": {
+   "venue": "MEX"
+  },
+  "cacups83.txt:30": {
+   "venue": "GUA"
+  },
+  "cacups83.txt:46": {
+   "venue": "USA"
+  },
+  "cacups84.txt:50": {
+   "venue": "USA"
+  },
+  "cacups84.txt:59": {
+   "venue": "USA"
+  },
+  "cacups84.txt:91": {
+   "venue": "HAI"
+  },
+  "cacups72.txt:25": {
+   "round": "Northern/Central Section Final Round"
+  },
+  "cacups84.txt:96": {
+   "t1": "ASL Sport Guyanais",
+   "c1": "GUF",
+   "src": "rsssf+wikipedia",
+   "_why": "RSSSF: 'ASL Sports Tri?' (reportedly Trinidad, may be ASL Sport Guyanais); Wikipedia: Sport Guyanais (French Guiana)"
+  }
+ },
+ "_doc": "Manual decisions for ccf_early_parse.py. fix['file:line'] applies to the RSSSF line; 'venue' = country of every leg, legs{'1'|'2'|'0'|'P'} per leg (venue, drop, date, forfeit); zone_venue on a section/round header = host country of a one-venue round (host club at home, other games neutral=1). rr_teams['file|name'] = country of a team in lines without codes."
+}

@@ -1,0 +1,10 @@
+gameId,tm_date_utc,tm_date_local,tm_placeholder,club,comp,opponent,espn_local,enwiki_box,note
+1077762,2007-11-30T23:00:00+00:00,2007-12-01,1,MFK Kosice,SLO1,Slovan Bratislava,,2007-11-28,false positive: en.wiki box 2007-11-28 is Slovak Cup QF 2nd leg Slovan-Košice (other game; TM has no 2007-08 cup games)
+1078294,2008-04-04T22:00:00+00:00,2008-04-05,1,MFK Kosice,SLO1,Spartak Trnava,,2008-04-08,"false positive: en.wiki 2008-04-08 is Slovak Cup SF Košice-Trnava (other game, not in TM)"
+939020,2009-03-15T16:15:00+00:00,2009-03-15,0,MFK Kosice,SLO1,Slovan Bratislava,,2009-03-18,false positive: en.wiki 2009-03-18 is Slovak Cup QF Slovan-Žilina (other game)
+2285758,2013-01-17T20:45:00+00:00,2013-01-17,0,Benfica,POPO,Académica Coimbra,,2013-01-16,"en.wiki 2012-13 Benfica season box 16 Jan; TM 2013-01-17 20:45 local; soccerway match page URL 2013/01/17 (search result); DN (dn.pt arquivo) preview announced 16 Jan. Unresolved, TM/soccerway 17"
+2240128,2013-01-21T20:00:00+00:00,2013-01-21,0,Benfica,PO1,Moreirense FC,2013-01-21,2013-01-20,en.wiki box 20 Jan; TM and ESPN 2013-01-21 (Monday) -> wiki likely wrong
+2240115,2013-01-26T20:15:00+00:00,2013-01-26,0,Benfica,PO1,SC Braga,2013-01-26,2013-01-27,en.wiki box 27 Jan; TM and ESPN 2013-01-26 -> wiki likely wrong
+2314665,2013-04-15T19:00:00+00:00,2013-04-15,0,Benfica,POPO,FC Paços de Ferreira,,2013-04-17,en.wiki box 17 Apr; TM 2013-04-15; aim.js (Aimar) same game 2013-04-15. Taça SF 2nd leg
+2240255,2013-05-11T19:30:00+00:00,2013-05-11,0,Benfica,PO1,FC Porto,2013-05-11,2013-05-12,"en.wiki box 12 May; TM, ESPN, aim.js/jro.js/ota.js 2013-05-11 -> wiki wrong"
+1077415,2007-08-18T22:00:00+00:00,2007-08-19,1,MFK Kosice,SLO1,Artmedia (FC Petrzalka),,,RSSSF slow08 Round 6 [Aug 18] Artmedia 0-0 Košice (Att 3510); TM time undefined stored 22:00 UTC (= CET midnight 08-19). All other 2007-08 placeholder games match RSSSF on the CET date. Unresolved

@@ -1,0 +1,24 @@
+{
+ "preset": "baines",
+ "name": "레이턴 베인스",
+ "prefix": "LBA",
+ "clubs": [
+  {"key": "wiglba", "name": "위건 애슬레틱", "short": "위건", "years": "2002~2007", "until": "2007-08-07"},
+  {"key": "evelba", "name": "에버턴", "short": "에버턴", "years": "2007~2020", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "LB",
+ "flag": "ENG",
+ "retired": true,
+ "hon": {
+  "t": {},
+  "o": [["잉글랜드 3부 우승", "02/03 위건"]],
+  "a": {
+   "XI": ["12/13 프리미어리그 · PFA(선수협회)", "11/12 프리미어리그 · PFA(선수협회)"]
+  }
+ },
+ "colors": {
+  "wiglba": ["#1C5BA5", "#FFFFFF"],
+  "evelba": ["#003399", "#FFFFFF"]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "preset": "umtiti",
+ "name": "사뮈엘 움티티",
+ "prefix": "SUM",
+ "clubs": [
+  {"key": "lyosum", "name": "올랭피크 리옹", "short": "리옹", "years": "2012~2016", "until": "2016-07-01"},
+  {"key": "barsum", "name": "바르셀로나", "short": "바르셀로나", "years": "2016~2022", "until": "2022-08-01"},
+  {"key": "lecsum", "name": "레체 (임대)", "short": "레체", "years": "2022~2023", "until": "2023-07-01"},
+  {"key": "lilsum", "name": "릴", "short": "릴", "years": "2023~2025", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["lyosum"], "jul1": []},
+ "pos": "CB",
+ "pos_sub": ["LB"],
+ "flag": "FR",
+ "retired": true,
+ "colors": {
+  "lyosum": ["#FFFFFF", "#CA0000", "#1112AB"],
+  "barsum": ["#A50044", "#004D98", "#EDBB00"],
+  "lecsum": ["#FFFF00", "#FF0000"],
+  "lilsum": ["#E83C34", "#24216A", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {"LG": ["18/19 바르셀로나", "17/18 바르셀로나"], "DC": ["20/21 바르셀로나", "17/18 바르셀로나", "16/17 바르셀로나", "11/12 리옹"], "SC": ["16/17 바르셀로나"]},
+  "o": [],
+  "a": {}
+ }
+}

@@ -1,0 +1,998 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌 표, append_tables는 기존 시즌에 표를 덧붙임(목록 끝), map은 기존 시즌에 팀 추가(append_tables를 먼저 넣은 뒤의 [표, 행])",
+ "seasons": {
+  "세르비아 1부 2014-15": {
+   "src": "https://www.rsssf.org/tabless/serv2015.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Partizan (Beograd)",
+       30,
+       21,
+       8,
+       1,
+       67,
+       22
+      ],
+      [
+       "Crvena zvezda (Beograd)",
+       30,
+       19,
+       7,
+       4,
+       46,
+       20
+      ],
+      [
+       "Čukarički (Beograd)",
+       30,
+       16,
+       9,
+       5,
+       48,
+       24
+      ],
+      [
+       "Vojvodina (Novi Sad)",
+       30,
+       16,
+       4,
+       10,
+       44,
+       36
+      ],
+      [
+       "Novi Pazar (Novi Pazar)",
+       30,
+       13,
+       8,
+       9,
+       39,
+       28
+      ],
+      [
+       "Rad (Beograd)",
+       30,
+       13,
+       4,
+       13,
+       33,
+       38
+      ],
+      [
+       "Mladost (Lučani)",
+       30,
+       11,
+       7,
+       12,
+       41,
+       47
+      ],
+      [
+       "OFK Beograd (Beograd)",
+       30,
+       10,
+       9,
+       11,
+       35,
+       43
+      ],
+      [
+       "Radnički (Niš)",
+       30,
+       9,
+       10,
+       11,
+       25,
+       31
+      ],
+      [
+       "Jagodina (Jagodina)",
+       30,
+       10,
+       5,
+       15,
+       38,
+       45
+      ],
+      [
+       "Spartak (Subotica)",
+       30,
+       9,
+       7,
+       14,
+       23,
+       33
+      ],
+      [
+       "Voždovac (Beograd)",
+       30,
+       9,
+       7,
+       14,
+       24,
+       37
+      ],
+      [
+       "Borac (Čačak)",
+       30,
+       8,
+       9,
+       13,
+       29,
+       35
+      ],
+      [
+       "Napredak (Kruševac)",
+       30,
+       8,
+       7,
+       15,
+       23,
+       34
+      ],
+      [
+       "Donji Srem (Pećinci)",
+       30,
+       6,
+       8,
+       16,
+       25,
+       42
+      ],
+      [
+       "Radnički 1923 (Kragujevac)",
+       30,
+       4,
+       7,
+       19,
+       17,
+       42
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "FK Partizan Belgrade": [
+     0,
+     0
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "league": "Serbia|1"
+  },
+  "튀르키예 2부 2020-21": {
+   "src": "https://www.tff.org/Default.aspx?hafta=34&pageID=1530",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "ADANA DEMİRSPOR A.Ş.",
+       34,
+       21,
+       7,
+       6,
+       64,
+       27
+      ],
+      [
+       "GZT GİRESUNSPOR",
+       34,
+       21,
+       7,
+       6,
+       54,
+       25
+      ],
+      [
+       "YILPORT SAMSUNSPOR",
+       34,
+       20,
+       10,
+       4,
+       58,
+       30
+      ],
+      [
+       "İSTANBULSPOR A.Ş.",
+       34,
+       19,
+       7,
+       8,
+       62,
+       34
+      ],
+      [
+       "ALTAY",
+       34,
+       20,
+       3,
+       11,
+       66,
+       39
+      ],
+      [
+       "ALTINORDU",
+       34,
+       17,
+       9,
+       8,
+       58,
+       45
+      ],
+      [
+       "ANKARA KEÇİÖRENGÜCÜ",
+       34,
+       17,
+       7,
+       10,
+       49,
+       28
+      ],
+      [
+       "BEREKET SİGORTA ÜMRANİYESPOR",
+       34,
+       14,
+       9,
+       11,
+       46,
+       43
+      ],
+      [
+       "TUZLASPOR A.Ş.",
+       34,
+       14,
+       5,
+       15,
+       46,
+       53
+      ],
+      [
+       "BURSASPOR",
+       34,
+       14,
+       4,
+       16,
+       56,
+       57
+      ],
+      [
+       "ROYAL HASTANESİ BANDIRMASPOR",
+       34,
+       12,
+       6,
+       16,
+       48,
+       51
+      ],
+      [
+       "BEYPİLİÇ BOLUSPOR",
+       34,
+       12,
+       6,
+       16,
+       38,
+       41
+      ],
+      [
+       "AYDENİZ ET BALIKESİRSPOR",
+       34,
+       9,
+       8,
+       17,
+       35,
+       53
+      ],
+      [
+       "ADANASPOR A.Ş.",
+       34,
+       9,
+       7,
+       18,
+       44,
+       55
+      ],
+      [
+       "MENEMENSPOR A.Ş.",
+       34,
+       7,
+       13,
+       14,
+       38,
+       62
+      ],
+      [
+       "AKHİSARSPOR",
+       34,
+       8,
+       6,
+       20,
+       36,
+       59
+      ],
+      [
+       "ANKARASPOR",
+       34,
+       6,
+       8,
+       20,
+       33,
+       61
+      ],
+      [
+       "ESKİŞEHİRSPOR",
+       34,
+       1,
+       8,
+       25,
+       23,
+       91
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Tuzlaspor": [
+     0,
+     8
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "league": "Turkey|2"
+  },
+  "튀르키예 3부 2020-21": {
+   "src": "https://www.tff.org/Default.aspx?pageID=1531&grupID=1888&hafta=38",
+   "tables": [
+    {
+     "name": "Red Group",
+     "rows": [
+      [
+       "EYÜPSPOR",
+       38,
+       28,
+       8,
+       2,
+       82,
+       25
+      ],
+      [
+       "SAKARYASPOR A.Ş.",
+       38,
+       21,
+       12,
+       5,
+       74,
+       35
+      ],
+      [
+       "KIRŞEHİR BELEDİYE SPOR",
+       38,
+       21,
+       9,
+       8,
+       57,
+       32
+      ],
+      [
+       "KIRKLARELİSPOR",
+       38,
+       19,
+       13,
+       6,
+       60,
+       32
+      ],
+      [
+       "SİLAHTAROĞLU VAN SPOR FK",
+       38,
+       21,
+       6,
+       11,
+       59,
+       35
+      ],
+      [
+       "BODRUMSPOR A.Ş.",
+       38,
+       18,
+       9,
+       11,
+       80,
+       48
+      ],
+      [
+       "ETİMESGUT BELEDİYESPOR",
+       38,
+       18,
+       7,
+       13,
+       63,
+       36
+      ],
+      [
+       "KARACABEY BELEDİYE SPOR A.Ş.",
+       38,
+       15,
+       11,
+       12,
+       52,
+       41
+      ],
+      [
+       "TURGUTLUSPOR",
+       38,
+       16,
+       6,
+       16,
+       44,
+       56
+      ],
+      [
+       "SERİK BELEDİYESPOR",
+       38,
+       13,
+       14,
+       11,
+       51,
+       48
+      ],
+      [
+       "PENDİKSPOR",
+       38,
+       15,
+       7,
+       16,
+       66,
+       53
+      ],
+      [
+       "PAZARSPOR",
+       38,
+       15,
+       5,
+       18,
+       60,
+       64
+      ],
+      [
+       "TARSUS İDMAN YURDU",
+       38,
+       13,
+       10,
+       15,
+       56,
+       55
+      ],
+      [
+       "BAYBURT ÖZEL İDARE SPOR",
+       38,
+       14,
+       6,
+       18,
+       52,
+       61
+      ],
+      [
+       "SİVAS BELEDİYE SPOR",
+       38,
+       11,
+       13,
+       14,
+       63,
+       58
+      ],
+      [
+       "KARATAY TERMAL 1922 KONYASPOR",
+       38,
+       11,
+       9,
+       18,
+       47,
+       49
+      ],
+      [
+       "GMG KASTAMONUSPOR",
+       38,
+       8,
+       12,
+       18,
+       31,
+       58
+      ],
+      [
+       "TETİŞ YAPI ELAZIĞSPOR",
+       38,
+       10,
+       6,
+       22,
+       61,
+       90
+      ],
+      [
+       "MAMAK FK",
+       38,
+       6,
+       6,
+       26,
+       32,
+       121
+      ],
+      [
+       "KARDEMİR KARABÜKSPOR",
+       38,
+       1,
+       3,
+       34,
+       16,
+       109
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Turgutluspor": [
+     0,
+     8
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "league": "Turkey|3"
+  }
+ },
+ "append_tables": {
+  "튀르키예 3부 2019-20": [
+   {
+    "name": "White Group",
+    "rows": [
+     [
+      "YILPORT SAMSUNSPOR",
+      28,
+      23,
+      4,
+      1,
+      64,
+      11
+     ],
+     [
+      "MANİSA FUTBOL KULÜBÜ",
+      28,
+      19,
+      6,
+      3,
+      79,
+      31
+     ],
+     [
+      "HEKİMOĞLU TRABZON",
+      28,
+      17,
+      4,
+      7,
+      51,
+      34
+     ],
+     [
+      "SANCAKTEPE FUTBOL KULÜBÜ A.Ş.",
+      28,
+      16,
+      4,
+      8,
+      51,
+      23
+     ],
+     [
+      "İNEGÖLSPOR",
+      28,
+      13,
+      6,
+      9,
+      41,
+      30
+     ],
+     [
+      "AFJET AFYONSPOR",
+      28,
+      13,
+      4,
+      11,
+      47,
+      30
+     ],
+     [
+      "TARSUS İDMAN YURDU",
+      28,
+      14,
+      1,
+      13,
+      45,
+      39
+     ],
+     [
+      "PENDİKSPOR",
+      28,
+      11,
+      7,
+      10,
+      40,
+      39
+     ],
+     [
+      "SARIYER",
+      28,
+      11,
+      7,
+      10,
+      34,
+      33
+     ],
+     [
+      "ZONGULDAK KÖMÜRSPOR A.Ş.",
+      28,
+      9,
+      9,
+      10,
+      35,
+      37
+     ],
+     [
+      "ÇORUM FK",
+      28,
+      11,
+      3,
+      14,
+      36,
+      42
+     ],
+     [
+      "HACETTEPE SPOR",
+      28,
+      11,
+      2,
+      15,
+      37,
+      48
+     ],
+     [
+      "1922 KONYASPOR",
+      28,
+      9,
+      6,
+      13,
+      38,
+      45
+     ],
+     [
+      "GMG KIRKLARELİSPOR",
+      28,
+      8,
+      9,
+      11,
+      25,
+      41
+     ],
+     [
+      "BAŞKENT AKADEMİ FK",
+      28,
+      9,
+      4,
+      15,
+      37,
+      41
+     ],
+     [
+      "AMED SPORTİF FAALİYETLER",
+      28,
+      7,
+      7,
+      14,
+      28,
+      46
+     ],
+     [
+      "GÜMÜŞHANESPOR",
+      28,
+      7,
+      4,
+      17,
+      31,
+      57
+     ],
+     [
+      "ŞANLIURFASPOR",
+      28,
+      0,
+      1,
+      27,
+      10,
+      102
+     ]
+    ]
+   }
+  ],
+  "프랑스 4부 2005-06": [
+   {
+    "name": "Groupe D",
+    "rows": [
+     [
+      "Paris FC",
+      34,
+      19,
+      8,
+      7,
+      42,
+      23
+     ],
+     [
+      "Stade rennais FC",
+      34,
+      17,
+      9,
+      8,
+      53,
+      33
+     ],
+     [
+      "FC Rouen",
+      34,
+      13,
+      16,
+      5,
+      47,
+      33
+     ],
+     [
+      "EA Guingamp",
+      34,
+      13,
+      15,
+      6,
+      46,
+      30
+     ],
+     [
+      "AS Vitré",
+      34,
+      13,
+      14,
+      7,
+      43,
+      28
+     ],
+     [
+      "Villemomble Sports",
+      34,
+      12,
+      13,
+      9,
+      49,
+      38
+     ],
+     [
+      "FUSC Bois-Guillaume",
+      34,
+      11,
+      15,
+      8,
+      35,
+      28
+     ],
+     [
+      "Paris Saint-Germain",
+      34,
+      13,
+      9,
+      12,
+      47,
+      45
+     ],
+     [
+      "AS Poissy",
+      34,
+      9,
+      19,
+      6,
+      44,
+      30
+     ],
+     [
+      "US Sénart-Moissy",
+      34,
+      10,
+      13,
+      11,
+      36,
+      36
+     ],
+     [
+      "FC Dieppois",
+      34,
+      10,
+      11,
+      13,
+      28,
+      41
+     ],
+     [
+      "GSI Pontivy",
+      34,
+      11,
+      8,
+      15,
+      39,
+      51
+     ],
+     [
+      "Pacy VEF",
+      34,
+      9,
+      14,
+      11,
+      31,
+      45
+     ],
+     [
+      "US Quevillaise",
+      34,
+      9,
+      12,
+      13,
+      35,
+      43
+     ],
+     [
+      "Sainte-Geneviève Sports",
+      34,
+      8,
+      13,
+      13,
+      37,
+      44
+     ],
+     [
+      "Noisy-le-Sec OB93",
+      34,
+      6,
+      16,
+      12,
+      22,
+      29
+     ],
+     [
+      "FC Mantois",
+      34,
+      6,
+      10,
+      18,
+      24,
+      46
+     ],
+     [
+      "USON Mondeville",
+      34,
+      4,
+      11,
+      19,
+      25,
+      60
+     ]
+    ]
+   }
+  ]
+ },
+ "map": {
+  "튀르키예 3부 2019-20": {
+   "Hekimoglu Trabzon": [
+    1,
+    2
+   ]
+  },
+  "프랑스 4부 2005-06": {
+   "USON Mondeville": [
+    1,
+    17
+   ],
+   "Paris FC": [
+    1,
+    0
+   ],
+   "Villemomble Sports": [
+    1,
+    5
+   ],
+   "FC Dieppe": [
+    1,
+    10
+   ],
+   "Olympique Noisy-le-Sec": [
+    1,
+    15
+   ],
+   "US Quevilly": [
+    1,
+    13
+   ]
+  },
+  "벨기에 1부 2006-07": {
+   "KAA Gent": [
+    0,
+    3
+   ],
+   "KSC Lokeren (-2020)": [
+    0,
+    15
+   ],
+   "KRC Genk": [
+    0,
+    1
+   ],
+   "Standard Liège": [
+    0,
+    2
+   ]
+  },
+  "2. 분데스리가 2007-08": {
+   "TuS Koblenz": [
+    0,
+    7
+   ]
+  },
+  "2. 분데스리가 2010-11": {
+   "FC Ingolstadt 04": [
+    0,
+    13
+   ]
+  },
+  "튀르키예 2부 2014-15": {
+   "Adana Demirspor": [
+    0,
+    3
+   ]
+  },
+  "중국 슈퍼리그 2015": {
+   "Chongqing Dangdai Lifan": [
+    0,
+    7
+   ]
+  },
+  "중국 슈퍼리그 2016": {
+   "Shijiazhuang Ever Bright": [
+    0,
+    15
+   ],
+   "Tianjin Teda": [
+    0,
+    9
+   ],
+   "Hebei China Fortune": [
+    0,
+    6
+   ],
+   "Hangzhou Greentown": [
+    0,
+    14
+   ],
+   "Shandong Luneng Taishan": [
+    0,
+    13
+   ]
+  },
+  "쉬페르리그 2017-18": {
+   "Ankaraspor": [
+    0,
+    15
+   ]
+  },
+  "쉬페르리그 2020-21": {
+   "Konyaspor": [
+    0,
+    10
+   ]
+  }
+ }
+}

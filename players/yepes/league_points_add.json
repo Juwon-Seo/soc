@@ -1,0 +1,643 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, append_tables는 기존 시즌에 표 추가(그 시즌 tables 맨 뒤), map은 기존 시즌에 팀 추가 [표 번호, 행 번호]",
+ "seasons": {
+  "콜롬비아 1부 1997": {
+   "src": "https://rsssf.org/tablesc/col97.html",
+   "tables": [
+    {
+     "name": "Torneo Adecuación 1997 — 준결승 조까지 22경기 합산",
+     "rows": [
+      [
+       "Deportivo Cali",
+       22,
+       12,
+       5,
+       5,
+       39,
+       26
+      ],
+      [
+       "Millonarios",
+       22,
+       11,
+       6,
+       5,
+       34,
+       22
+      ],
+      [
+       "Atlético Nacional",
+       22,
+       11,
+       4,
+       7,
+       37,
+       29
+      ],
+      [
+       "Atlético Bucaramanga",
+       22,
+       10,
+       6,
+       6,
+       35,
+       28
+      ],
+      [
+       "Junior",
+       22,
+       10,
+       5,
+       7,
+       32,
+       26
+      ],
+      [
+       "Once Caldas",
+       22,
+       6,
+       12,
+       4,
+       31,
+       29
+      ],
+      [
+       "Cortuluá",
+       22,
+       7,
+       9,
+       6,
+       25,
+       25
+      ],
+      [
+       "Deportes Quindío",
+       22,
+       9,
+       6,
+       7,
+       29,
+       27
+      ],
+      [
+       "América de Cali",
+       22,
+       8,
+       7,
+       7,
+       31,
+       28
+      ],
+      [
+       "Unión Magdalena",
+       22,
+       9,
+       4,
+       9,
+       33,
+       31
+      ],
+      [
+       "Deportes Tolima",
+       22,
+       5,
+       10,
+       7,
+       18,
+       25
+      ],
+      [
+       "Independiente Santa Fe",
+       22,
+       6,
+       9,
+       7,
+       27,
+       31
+      ],
+      [
+       "Envigado",
+       22,
+       5,
+       9,
+       8,
+       18,
+       24
+      ],
+      [
+       "Deportivo Pereira",
+       22,
+       5,
+       6,
+       11,
+       25,
+       35
+      ],
+      [
+       "Unicosta",
+       22,
+       4,
+       6,
+       12,
+       24,
+       39
+      ],
+      [
+       "Independiente Medellín",
+       22,
+       3,
+       6,
+       13,
+       26,
+       39
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Envigado FC": [
+     0,
+     12
+    ],
+    "Independiente Medellín": [
+     0,
+     15
+    ]
+   },
+   "note": "무승부 뒤 승부차기 승·패는 무승부로 합침, 보너스 점수 뺌. 밀리오나리오스 패는 원문 4이나 경기 수 22에 맞춰 5. 순위는 승점(승 3·승부차기 승 2·승부차기 패 1), 골득실 순",
+   "check": "rsssf_only",
+   "league": "COL|1"
+  },
+  "콜롬비아 1부 1998": {
+   "src": "https://en.wikipedia.org/wiki/1998_Categoría_Primera_A_season",
+   "tables": [
+    {
+     "name": "1998 — Aggregate table",
+     "rows": [
+      [
+       "Once Caldas",
+       50,
+       29,
+       15,
+       6,
+       94,
+       46
+      ],
+      [
+       "Atlético Nacional",
+       50,
+       25,
+       16,
+       9,
+       93,
+       52
+      ],
+      [
+       "Independiente Medellín",
+       50,
+       23,
+       17,
+       10,
+       80,
+       45
+      ],
+      [
+       "Deportivo Cali",
+       50,
+       21,
+       15,
+       14,
+       77,
+       61
+      ],
+      [
+       "Santa Fe",
+       50,
+       19,
+       16,
+       15,
+       56,
+       49
+      ],
+      [
+       "América de Cali",
+       50,
+       16,
+       19,
+       15,
+       70,
+       59
+      ],
+      [
+       "Deportes Quindío",
+       50,
+       17,
+       17,
+       16,
+       68,
+       65
+      ],
+      [
+       "Millonarios",
+       50,
+       16,
+       19,
+       15,
+       57,
+       59
+      ],
+      [
+       "Atlético Huila",
+       50,
+       17,
+       14,
+       19,
+       74,
+       68
+      ],
+      [
+       "Deportes Tolima",
+       50,
+       12,
+       20,
+       18,
+       57,
+       70
+      ],
+      [
+       "Envigado",
+       50,
+       16,
+       14,
+       20,
+       55,
+       64
+      ],
+      [
+       "Cortuluá",
+       50,
+       14,
+       19,
+       17,
+       64,
+       79
+      ],
+      [
+       "Atlético Bucaramanga",
+       50,
+       14,
+       18,
+       18,
+       59,
+       75
+      ],
+      [
+       "Junior",
+       50,
+       12,
+       19,
+       19,
+       72,
+       88
+      ],
+      [
+       "Unión Magdalena",
+       50,
+       11,
+       12,
+       27,
+       58,
+       96
+      ],
+      [
+       "Unicosta",
+       50,
+       10,
+       6,
+       34,
+       57,
+       115
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Atlético Nacional": [
+     0,
+     1
+    ],
+    "Envigado FC": [
+     0,
+     10
+    ],
+    "Unión Magdalena": [
+     0,
+     14
+    ]
+   },
+   "note": "RSSSF col98 합산표와 같음",
+   "check": "rsssf",
+   "league": "COL|1"
+  },
+  "스위스 1부 2003-04": {
+   "src": "https://en.wikipedia.org/wiki/2003–04_Swiss_Super_League",
+   "tables": [
+    {
+     "name": "2003–04 Swiss Super League",
+     "rows": [
+      [
+       "Basel",
+       36,
+       26,
+       7,
+       3,
+       86,
+       32
+      ],
+      [
+       "Young Boys",
+       36,
+       22,
+       6,
+       8,
+       75,
+       48
+      ],
+      [
+       "Servette",
+       36,
+       15,
+       7,
+       14,
+       61,
+       62
+      ],
+      [
+       "Zürich",
+       36,
+       14,
+       8,
+       14,
+       58,
+       52
+      ],
+      [
+       "St. Gallen",
+       36,
+       14,
+       8,
+       14,
+       54,
+       57
+      ],
+      [
+       "Thun",
+       36,
+       13,
+       10,
+       13,
+       51,
+       57
+      ],
+      [
+       "Grasshopper",
+       36,
+       12,
+       5,
+       19,
+       62,
+       74
+      ],
+      [
+       "Aarau",
+       36,
+       9,
+       11,
+       16,
+       57,
+       69
+      ],
+      [
+       "Neuchâtel Xamax",
+       36,
+       10,
+       6,
+       20,
+       46,
+       63
+      ],
+      [
+       "Wil",
+       36,
+       7,
+       8,
+       21,
+       37,
+       73
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "FC Wil 1900": [
+     0,
+     9
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "league": "Switzerland|1"
+  }
+ },
+ "append_tables": {
+  "프랑스 4부 2003-04": [
+   {
+    "name": "Groupe D",
+    "rows": [
+     [
+      "RC France",
+      34,
+      18,
+      9,
+      7,
+      56,
+      28
+     ],
+     [
+      "SO Châtelleraudais",
+      34,
+      18,
+      9,
+      7,
+      49,
+      31
+     ],
+     [
+      "Stade rennais FC (rés.)",
+      34,
+      17,
+      9,
+      8,
+      69,
+      37
+     ],
+     [
+      "FC Nantes (rés.)",
+      34,
+      15,
+      11,
+      8,
+      51,
+      31
+     ],
+     [
+      "Fontenay VF",
+      34,
+      15,
+      9,
+      10,
+      61,
+      50
+     ],
+     [
+      "Vannes OC",
+      34,
+      14,
+      12,
+      8,
+      48,
+      36
+     ],
+     [
+      "Girondins de Bordeaux (rés.)",
+      34,
+      14,
+      11,
+      9,
+      35,
+      29
+     ],
+     [
+      "Stade Poitevin PEPP",
+      34,
+      13,
+      11,
+      10,
+      41,
+      38
+     ],
+     [
+      "GSI Pontivy",
+      34,
+      11,
+      15,
+      8,
+      35,
+      32
+     ],
+     [
+      "FC Bourges",
+      34,
+      12,
+      7,
+      15,
+      44,
+      45
+     ],
+     [
+      "Paris FC",
+      34,
+      11,
+      8,
+      15,
+      31,
+      40
+     ],
+     [
+      "EA Guingamp (rés.)",
+      34,
+      10,
+      9,
+      15,
+      42,
+      53
+     ],
+     [
+      "ÉSA Briviste",
+      34,
+      9,
+      12,
+      13,
+      40,
+      52
+     ],
+     [
+      "Stade briochin",
+      34,
+      11,
+      5,
+      18,
+      31,
+      55
+     ],
+     [
+      "Trélissac FC",
+      34,
+      9,
+      10,
+      15,
+      33,
+      48
+     ],
+     [
+      "La Roche VF",
+      34,
+      8,
+      10,
+      16,
+      36,
+      47
+     ],
+     [
+      "FC Marmande",
+      34,
+      9,
+      8,
+      17,
+      28,
+      53
+     ],
+     [
+      "US Concarneau",
+      34,
+      4,
+      11,
+      19,
+      31,
+      56
+     ]
+    ]
+   }
+  ]
+ },
+ "map": {
+  "프랑스 4부 2003-04": {
+   "Vendée Fontenay Foot": [
+    1,
+    4
+   ]
+  },
+  "리그2 2003-04": {
+   "Clermont Foot 63": [
+    0,
+    13
+   ]
+  },
+  "칠레 1부 2001": {
+   "Club Universidad de Chile": [
+    0,
+    2
+   ]
+  }
+ }
+}

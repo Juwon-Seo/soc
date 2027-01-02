@@ -1,0 +1,35 @@
+{
+ "preset": "kramaric",
+ "name": "안드레이 크라마리치",
+ "prefix": "AKR",
+ "clubs": [
+  {"key": "dinakr", "name": "디나모 자그레브", "short": "디나모", "years": "2009~2012", "until": "2012-02-10"},
+  {"key": "lokakr", "name": "로코모티바 자그레브 (임대)", "short": "로코모티바", "years": "2012~2013", "until": "2013-07-01"},
+  {"key": "dinakr", "name": "디나모 자그레브", "short": "디나모", "years": "2013", "until": "2013-08-30"},
+  {"key": "rijakr", "name": "리예카", "short": "리예카", "years": "2013~2015", "until": "2015-01-16"},
+  {"key": "leiakr", "name": "레스터 시티", "short": "레스터", "years": "2015~2016", "until": "2016-01-20"},
+  {"key": "hofakr", "name": "호펜하임", "short": "호펜하임", "years": "2016~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["hofakr"], "jul1": ["dinakr", "lokakr", "rijakr"]},
+ "pos": "SS",
+ "flag": "HR",
+ "retired": false,
+ "colors": {
+  "dinakr": ["#1C388B", "#FFFFFF"],
+  "lokakr": ["#0000CD", "#FFFFFF"],
+  "rijakr": ["#FFFFFF", "#004B9B"],
+  "leiakr": ["#003090", "#FFFFFF"],
+  "hofakr": ["#1C63B7", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["15/16 레스터", "13/14 디나모 자그레브", "11/12 디나모 자그레브", "10/11 디나모 자그레브", "09/10 디나모 자그레브", "08/09 디나모 자그레브"],
+   "DC": ["13/14 리예카", "10/11 디나모 자그레브"],
+   "SC": ["14/15 리예카", "13/14 디나모 자그레브"]
+  },
+  "o": [],
+  "a": {
+   "TOP": ["14/15 크로아티아 1부 21골", "13/14 크로아티아 컵 10골"]
+  }
+ }
+}

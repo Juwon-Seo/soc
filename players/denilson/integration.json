@@ -1,0 +1,30 @@
+{
+ "preset": "denilson",
+ "name": "데닐손",
+ "prefix": "DLO",
+ "clubs": [
+  {"key": "spfdlo", "name": "상파울루", "short": "상파울루", "years": "1994~1998", "until": "1998-07-01"},
+  {"key": "betdlo", "name": "레알 베티스", "short": "베티스", "years": "1998~2000, 2001~2005", "until": "2000-08-01"},
+  {"key": "fladlo", "name": "플라멩구 (임대)", "short": "플라멩구", "years": "2000", "until": "2001-01-01"},
+  {"key": "betdlo", "name": "레알 베티스", "short": "베티스", "years": "1998~2000, 2001~2005", "until": "2005-08-01"},
+  {"key": "bordlo", "name": "보르도", "short": "보르도", "years": "2005~2006", "until": "2006-08-01"},
+  {"key": "daldlo", "name": "FC 댈러스", "short": "FC 댈러스", "years": "2007", "until": "2008-01-01"},
+  {"key": "paldlo", "name": "팔메이라스", "short": "팔메이라스", "years": "2008", "until": "2009-01-01"},
+  {"key": "itudlo", "name": "이툼비아라", "short": "이툼비아라", "years": "2009", "until": "2009-05-01"},
+  {"key": "hpdlo", "name": "하이퐁", "short": "하이퐁", "years": "2009", "until": null}
+ ],
+ "season": {"calendar": ["spfdlo", "fladlo", "daldlo", "paldlo", "itudlo", "hpdlo"], "jul10": [], "jul1": []},
+ "pos": "LW",
+ "pos_sub": [],
+ "flag": "BR",
+ "retired": true,
+ "colors": {
+  "spfdlo": ["#FFFFFF", "#ED1C24", "#000000"], "betdlo": ["#00954C", "#FFFFFF"], "fladlo": ["#E30613", "#000000"], "bordlo": ["#101434", "#FFFFFF"], "daldlo": ["#E81F3E", "#2A4076", "#FFFFFF"],
+  "paldlo": ["#035F30", "#FFFFFF"], "itudlo": ["#0057A8", "#FFFFFF", "#E30613"], "hpdlo": ["#E30613", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {"DC": ["04/05 베티스"]},
+  "o": [["캄페오나투 파울리스타", "2008 팔메이라스"], ["캄페오나투 파울리스타", "1998 상파울루"], ["코파 마스터 콘메볼", "1996 상파울루"], ["코파 콘메볼", "1994 상파울루"]],
+  "a": {}
+ }
+}

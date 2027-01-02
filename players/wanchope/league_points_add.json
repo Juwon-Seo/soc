@@ -1,0 +1,168 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것. seasons = 새 시즌 표(그대로 추가), map = 기존 시즌 map에 더할 팀 [표 번호, 행 번호]",
+ "seasons": {
+  "코스타리카 1부 1996-97": {
+   "src": "https://www.rsssf.org/tablesc/cos97.html",
+   "tables": [
+    {
+     "name": "First Stage",
+     "rows": [
+      [
+       "LD Alajuelense",
+       32,
+       21,
+       7,
+       4,
+       72,
+       29
+      ],
+      [
+       "Herediano",
+       32,
+       20,
+       7,
+       5,
+       64,
+       24
+      ],
+      [
+       "CD Saprissa",
+       32,
+       15,
+       11,
+       6,
+       54,
+       34
+      ],
+      [
+       "Cartaginés",
+       32,
+       16,
+       10,
+       6,
+       42,
+       29
+      ],
+      [
+       "AD Belén",
+       32,
+       10,
+       13,
+       9,
+       32,
+       28
+      ],
+      [
+       "Carmelita",
+       32,
+       9,
+       11,
+       12,
+       31,
+       36
+      ],
+      [
+       "Puntarenas",
+       32,
+       8,
+       14,
+       10,
+       33,
+       42
+      ],
+      [
+       "ADM Pérez Zeledón",
+       32,
+       10,
+       7,
+       15,
+       43,
+       46
+      ],
+      [
+       "AD San Carlos",
+       32,
+       6,
+       12,
+       14,
+       29,
+       54
+      ],
+      [
+       "Goicoechea",
+       32,
+       6,
+       9,
+       17,
+       29,
+       55
+      ],
+      [
+       "Ramonense",
+       32,
+       6,
+       9,
+       17,
+       31,
+       61
+      ],
+      [
+       "Turrialba",
+       32,
+       5,
+       10,
+       17,
+       32,
+       54
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "AD Carmelita": [
+     0,
+     5
+    ]
+   },
+   "note": "1차 리그 32경기. 무승부 뒤 승부차기 승·패는 무승부로 셈",
+   "check": "ok",
+   "league": "Costa Rica|1"
+  }
+ },
+ "map": {
+  "잉글랜드 3부 1997-98": {
+   "Southend United": [
+    0,
+    23
+   ]
+  },
+  "잉글랜드 3부 1998-99": {
+   "Manchester City": [
+    0,
+    2
+   ]
+  },
+  "잉글랜드 3부 2001-02": {
+   "Swindon Town": [
+    0,
+    12
+   ]
+  },
+  "아르헨티나 1부 아페르투라 2006": {
+   "CA Independiente": [
+    0,
+    3
+   ],
+   "CA Newell's Old Boys": [
+    0,
+    18
+   ]
+  },
+  "MLS 2007": {
+   "Columbus Crew": [
+    0,
+    8
+   ]
+  }
+ }
+}

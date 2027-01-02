@@ -1,0 +1,22 @@
+{
+ "preset": "sissoko", "name": "모하메드 시소코", "prefix": "SSK",
+ "clubs": [
+  {"key": "valssk", "name": "발렌시아", "short": "발렌시아", "years": "2003~2005", "until": "2005-07-01"},
+  {"key": "livssk", "name": "리버풀", "short": "리버풀", "years": "2005~2008", "until": "2008-01-28"},
+  {"key": "juvssk", "name": "유벤투스", "short": "유벤투스", "years": "2008~2011", "until": "2011-07-20"},
+  {"key": "psgssk", "name": "파리 생제르맹", "short": "PSG", "years": "2011~2013", "until": "2013-01-30"},
+  {"key": "fiossk", "name": "피오렌티나 (임대)", "short": "피오렌티나", "years": "2013", "until": "2013-07-01"},
+  {"key": "levssk", "name": "레반테", "short": "레반테", "years": "2014~2015", "until": "2015-07-01"},
+  {"key": "shsssk", "name": "상하이 선화", "short": "선화", "years": "2015", "until": "2016-01-01"},
+  {"key": "punssk", "name": "FC 푸네 시티", "short": "푸네", "years": "2016", "until": "2017-01-01"},
+  {"key": "terssk", "name": "테르나나", "short": "테르나나", "years": "2017", "until": "2017-04-01"},
+  {"key": "mitssk", "name": "미트라 쿠카르", "short": "쿠카르", "years": "2017", "until": "2018-01-01"},
+  {"key": "aslssk", "name": "아틀레티코 산루이스", "short": "산루이스", "years": "2018", "until": "2018-07-01"},
+  {"key": "kitssk", "name": "킷치", "short": "킷치", "years": "2018", "until": "2019-01-01"},
+  {"key": "socssk", "name": "소쇼", "short": "소쇼", "years": "2019", "until": null}],
+ "season": {"calendar": ["shsssk", "punssk", "mitssk"], "jul10": ["livssk", "juvssk"], "jul1": []},
+ "pos": "DM", "pos_sub": ["CM"], "flag": "ML", "retired": true,
+ "colors": {"valssk": ["#FFFFFF", "#000000", "#EE3524"], "livssk": ["#C8102E", "#FFFFFF"], "juvssk": ["#000000", "#FFFFFF"], "psgssk": ["#003665", "#D32A31", "#FFFFFF"], "fiossk": ["#552A79", "#FFFFFF"], "levssk": ["#0A3A8C", "#A6192E"],
+  "shsssk": ["#0000FF", "#FFFFFF"], "punssk": ["#CC420C", "#5B2C83"], "terssk": ["#008433", "#FF0000"], "mitssk": ["#FFD700", "#000000"], "aslssk": ["#C8102E", "#FFFFFF", "#0B1F41"], "kitssk": ["#052D54", "#FFFFFF"], "socssk": ["#F1C419", "#004998"]},
+ "hon": {"t": {"UEL": ["03/04 발렌시아"], "USC": ["05/06 리버풀"], "LG": ["12/13 PSG", "03/04 발렌시아"], "DC": ["2006 리버풀"], "SC": ["2018 킷치(홍콩 커뮤니티컵)", "06/07 리버풀"]}, "o": [], "a": {}}
+}

@@ -1,0 +1,51 @@
+{
+ "preset": "mbokani",
+ "name": "디외메르시 음보카니",
+ "prefix": "DMB",
+ "clubs": [
+  {"key": "anddmb", "name": "안데를레흐트", "short": "안데를레흐트", "years": "2006~2013", "until": "2007-07-01"},
+  {"key": "stddmb", "name": "스탕다르", "short": "스탕다르", "years": "2007~2010", "until": "2010-07-01"},
+  {"key": "mondmb", "name": "모나코", "short": "모나코", "years": "2010", "until": "2011-01-01"},
+  {"key": "wobdmb", "name": "볼프스부르크 (임대)", "short": "볼프스부르크", "years": "2011", "until": "2011-07-01"},
+  {"key": "anddmb", "name": "안데를레흐트", "short": "안데를레흐트", "years": "2006~2013", "until": "2013-07-01"},
+  {"key": "dyndmb", "name": "디나모 키이우", "short": "디나모 키이우", "years": "2013~2018", "until": "2015-08-15"},
+  {"key": "nordmb", "name": "노리치 (임대)", "short": "노리치", "years": "2015~2016", "until": "2016-07-01"},
+  {"key": "huldmb", "name": "헐 시티 (임대)", "short": "헐", "years": "2016~2017", "until": "2017-07-01"},
+  {"key": "dyndmb", "name": "디나모 키이우", "short": "디나모 키이우", "years": "2013~2018", "until": "2018-07-01"},
+  {"key": "antdmb", "name": "앤트워프", "short": "앤트워프", "years": "2018~2021", "until": "2021-07-01"},
+  {"key": "kuwdmb", "name": "쿠웨이트 SC", "short": "쿠웨이트", "years": "2021~2022", "until": "2022-07-01"},
+  {"key": "bevdmb", "name": "베베런", "short": "베베런", "years": "2022~2023", "until": "2023-07-01"},
+  {"key": "noadmb", "name": "노아", "short": "노아", "years": "2023", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["anddmb", "stddmb", "dyndmb", "antdmb"], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "CD",
+ "retired": true,
+ "colors": {
+  "anddmb": ["#5C2195", "#FFFFFF"],
+  "stddmb": ["#E2001A", "#FFFFFF"],
+  "mondmb": ["#E11A22", "#FFFFFF"],
+  "wobdmb": ["#65B32E", "#FFFFFF"],
+  "dyndmb": ["#FFFFFF", "#176FC1"],
+  "nordmb": ["#FFF200", "#009A40"],
+  "huldmb": ["#F5A12D", "#000000"],
+  "antdmb": ["#FF0000", "#FFFFFF"],
+  "kuwdmb": ["#FFFFFF", "#E30613"],
+  "bevdmb": ["#FCDD09", "#0F47AF"],
+  "noadmb": ["#000000", "#FFFFFF"]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": ["14/15 디나모 키이우", "12/13 안데를레흐트", "11/12 안데를레흐트", "08/09 스탕다르", "07/08 스탕다르", "06/07 안데를레흐트"],
+   "DC": ["20/21 쿠웨이트 SC", "19/20 앤트워프", "14/15 디나모 키이우", "13/14 디나모 키이우"],
+   "SC": ["12/13 안데를레흐트", "09/10 스탕다르"]
+  },
+  "o": [],
+  "a": {
+   "EPOY": ["2012 벨기에 1부 · 황금 신발(Het Laatste Nieuws)"]
+  }
+ }
+}

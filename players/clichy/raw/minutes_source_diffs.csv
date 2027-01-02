@@ -1,0 +1,8 @@
+date_local,comp,opponent,tm,other,delta_if_other
+2004-02-24,CL,Celta de Vigo,TM out 90 (90 min),UEFA API sub out 89,-1
+2011-09-14,CL,SSC Napoli,TM in 76 (14 min),UEFA API sub in 75,+1
+2013-10-23,CL,CSKA Moscow,TM in 88 (2 min),UEFA API sub in 89,-1
+2016-10-19,CL,FC Barcelona,TM in 58 (32 min),UEFA API sub in 57,+1
+2013-02-09,GB1,Southampton FC,TM: Kolarov replaces Clichy 66 (66 min),"ESPN keyEvent 66' Kolarov for Joleon Lescott; ESPN roster Clichy starter, not subbed out; soccerbase match page Clichy starter without sub mark -> 90",+24
+2016-01-30,FAC,Aston Villa,TM out 81,"ESPN roster no subbedOut flag but ESPN commentary 81' ""Angelino replaces Gaël Clichy"" (same as TM)",0
+2018-08-20,TR1,Kasimpasa (not in TM played),"TM participation ""injured""","soccerbase season list has ""Kasimpasa 2-1 Basaksehir"" in Clichy list; ESPN event 520633 Basaksehir roster has no Clichy -> soccerbase error likely",n/a

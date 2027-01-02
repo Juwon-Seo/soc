@@ -1,0 +1,141 @@
+{
+ "preset": "darrenbent",
+ "name": "대런 벤트",
+ "prefix": "DBT",
+ "clubs": [
+  {
+   "key": "ipsdbt",
+   "name": "입스위치 타운",
+   "short": "입스위치",
+   "years": "2001~2005",
+   "until": "2005-07-01"
+  },
+  {
+   "key": "chadbt",
+   "name": "찰턴 애슬레틱",
+   "short": "찰턴",
+   "years": "2005~2007",
+   "until": "2007-07-01"
+  },
+  {
+   "key": "totdbt",
+   "name": "토트넘 홋스퍼",
+   "short": "토트넘",
+   "years": "2007~2009",
+   "until": "2009-08-05"
+  },
+  {
+   "key": "sundbt",
+   "name": "선덜랜드",
+   "short": "선덜랜드",
+   "years": "2009~2011",
+   "until": "2011-01-18"
+  },
+  {
+   "key": "avldbt",
+   "name": "애스턴 빌라",
+   "short": "빌라",
+   "years": "2011~2015",
+   "until": "2013-08-16"
+  },
+  {
+   "key": "fuldbt",
+   "name": "풀럼 (임대)",
+   "short": "풀럼",
+   "years": "2013~2014",
+   "until": "2014-07-01"
+  },
+  {
+   "key": "avldbt",
+   "name": "애스턴 빌라",
+   "short": "빌라",
+   "years": "2011~2015",
+   "until": "2014-11-26"
+  },
+  {
+   "key": "bhadbt",
+   "name": "브라이턴 앤드 호브 앨비언 (임대)",
+   "short": "브라이턴",
+   "years": "2014",
+   "until": "2015-01-08"
+  },
+  {
+   "key": "derdbt",
+   "name": "더비 카운티",
+   "short": "더비",
+   "years": "2015~2018",
+   "until": "2018-01-10"
+  },
+  {
+   "key": "burdbt",
+   "name": "버턴 앨비언 (임대)",
+   "short": "버턴",
+   "years": "2018",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "ENG",
+ "retired": true,
+ "colors": {
+  "ipsdbt": [
+   "#0333A0",
+   "#FFFFFF"
+  ],
+  "chadbt": [
+   "#D4021D",
+   "#FFFFFF"
+  ],
+  "totdbt": [
+   "#FFFFFF",
+   "#132257"
+  ],
+  "sundbt": [
+   "#EB172B",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "avldbt": [
+   "#670E36",
+   "#95BFE5"
+  ],
+  "fuldbt": [
+   "#FFFFFF",
+   "#000000"
+  ],
+  "bhadbt": [
+   "#0057B8",
+   "#FFFFFF"
+  ],
+  "derdbt": [
+   "#FFFFFF",
+   "#000000"
+  ],
+  "burdbt": [
+   "#FDE60F",
+   "#000000"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LC": [
+    "2008 토트넘"
+   ]
+  },
+  "o": [],
+  "a": {
+   "FOY": [
+    "05/06 찰턴",
+    "09/10 선덜랜드"
+   ]
+  }
+ }
+}

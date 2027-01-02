@@ -1,0 +1,20 @@
+{
+ "preset": "inamoto", "name": "이나모토 준이치", "prefix": "JIM",
+ "clubs": [
+  {"key": "gambajim", "name": "감바 오사카", "short": "감바", "years": "1997~2001", "until": "2001-07-25"},
+  {"key": "arsjim", "name": "아스널 (임대)", "short": "아스널", "years": "2001~2002", "until": "2002-07-01"},
+  {"key": "fuljim", "name": "풀럼 (임대)", "short": "풀럼", "years": "2002~2004", "until": "2004-07-01"},
+  {"key": "carjim", "name": "카디프 시티 (임대)", "short": "카디프", "years": "2004~2005", "until": "2005-04-01"},
+  {"key": "wbajim", "name": "웨스트 브로미치 앨비언", "short": "웨스트 브롬", "years": "2005~2006", "until": "2006-08-25"},
+  {"key": "galjim", "name": "갈라타사라이", "short": "갈라타사라이", "years": "2006~2007", "until": "2007-07-01"},
+  {"key": "sgejim", "name": "아인트라흐트 프랑크푸르트", "short": "프랑크푸르트", "years": "2007~2009", "until": "2009-07-01"},
+  {"key": "renjim", "name": "스타드 렌", "short": "렌", "years": "2009~2010", "until": "2010-01-15"},
+  {"key": "kawjim", "name": "가와사키 프론탈레", "short": "가와사키", "years": "2010~2014", "until": "2015-01-15"},
+  {"key": "sapjim", "name": "콘사도레 삿포로", "short": "삿포로", "years": "2015~2018", "until": "2019-01-15"},
+  {"key": "sagjim", "name": "SC 사가미하라", "short": "사가미하라", "years": "2019~2021", "until": null}],
+ "season": {"calendar": ["gambajim", "kawjim", "sapjim", "sagjim"], "jul10": ["fuljim"], "jul1": []},
+ "pos": "CM", "pos_sub": ["DM", "CB"], "flag": "JP", "retired": true,
+ "colors": {"gambajim": ["#003287", "#000000"], "arsjim": ["#EF0107", "#FFFFFF"], "fuljim": ["#FFFFFF", "#000000"], "carjim": ["#0000FF", "#FFFFFF"], "wbajim": ["#122F67", "#FFFFFF"], "galjim": ["#A32638", "#FFB300"],
+            "sgejim": ["#000000", "#E1000F", "#FFFFFF"], "renjim": ["#FF0000", "#000000", "#FFFFFF"], "kawjim": ["#23B1EA", "#000000", "#FFFFFF"], "sapjim": ["#D7000F", "#000000", "#FFFFFF"], "sagjim": ["#008C45", "#000000", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["2016 삿포로(J2)"]}, "o": [["UEFA 인터토토컵", "02/03 풀럼"]], "a": {"XI": ["2000 J리그 · 사무국"]}}
+}

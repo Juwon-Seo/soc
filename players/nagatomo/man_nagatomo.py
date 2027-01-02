@@ -1,0 +1,15 @@
+# 직접 라벨(같은 경기·같은 팀×시즌 다른 선수 자료가 없는 상대): man(TM 상대 이름, 시즌, 라벨). 출처는 judgments.md 5절.
+# J1리그 순위: 영어 위키백과 시즌 순위표(elo/league_points_other.json 원자료와 같음) 최종 순위
+man("RB Omiya Ardija", "2008", "J1리그 2008 12위/18팀")
+man("Kashima Antlers", "2008", "J1리그 2008 1위/18팀")
+man("RB Omiya Ardija", "2009", "J1리그 2009 13위/18팀")
+man("Oita Trinita", "2009", "J1리그 2009 17위/18팀")
+man("RB Omiya Ardija", "2010", "J1리그 2010 12위/18팀")
+man("Yokohama FC", "2023", "J1리그 2023 18위/18팀")
+man("Avispa Fukuoka", "2024", "J1리그 2024 12위/20팀")
+man("Nagoya Grampus", "2024", "J1리그 2024 11위/20팀")
+man("Yokohama F. Marinos", "2024", "J1리그 2024 9위/20팀")
+# J리그컵 2025 2라운드 상대 오미야(J2): J2리그 2025 정규리그 6위(영어 위키 2025 J2 League 순위표, 승격 플레이오프 1회전 탈락)
+man("RB Omiya Ardija", "2025", "J2리그 2025 6위/20팀")
+# 쉬페르리그 2019-20 최종 2위(elo/league_points_other.json 순위표)
+man("Trabzonspor", "2019-20", "쉬페르리그 2019-20 2위/18팀")

@@ -1,0 +1,15 @@
+{"preset":"sagna","name":"바카리 사냐","prefix":"SAG",
+ "clubs":[
+  {"key":"auxsag","name":"오세르","short":"오세르","years":"2004~2007","until":"2007-07-01"},
+  {"key":"arssag","name":"아스널","short":"아스널","years":"2007~2014","until":"2014-07-01"},
+  {"key":"mcisag","name":"맨체스터 시티","short":"맨시티","years":"2014~2017","until":"2017-08-01"},
+  {"key":"bensag","name":"베네벤토","short":"베네벤토","years":"2018","until":"2018-07-01"},
+  {"key":"mtlsag","name":"몬트리올 임팩트","short":"몬트리올","years":"2018~2019","until":null}],
+ "season":{"calendar":["mtlsag"],"jul10":["auxsag"],"jul1":[]},
+ "pos":"RB","pos_sub":["CB"],"flag":"FR","retired":true,
+ "colors":{"auxsag":["#FFFFFF","#0047AB"],"arssag":["#EF0107","#FFFFFF"],"mcisag":["#6CADDE","#FFFFFF","#001B40"],"bensag":["#FFD200","#C8102E"],"mtlsag":["#2B63AD","#000000","#FFFFFF"]},
+ "hon":{"t":{"DC":["13/14 아스널","04/05 오세르"],
+             "LC":["15/16 맨시티"]},
+        "o":[["캐나디안 챔피언십","2019 몬트리올"]],
+        "a":{"FOY":["06/07 오세르"],
+             "XI":["10/11 프리미어리그 · PFA(선수협회)","07/08 프리미어리그 · PFA(선수협회)","06/07 리그1 · UNFP(선수협회)"]}}}

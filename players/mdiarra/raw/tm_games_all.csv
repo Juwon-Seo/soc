@@ -1,0 +1,811 @@
+gameId,dateUTC,date,season,seasonId,competitionId,gameDay,isNational,clubId,club,opponentId,opponent,venue,score_club,score_opp,gameState,gameDuration,coachId,participation,isStarting,playedMinutes,goals,goalsOfficial,assists,assistsOfficial,penGoals,penMissed,penAttempts,ownGoals,yellowNet,teamGoalsOnPitch,oppGoalsOnPitch,api_game_json
+3379362,1997-09-06T15:15:00+00:00,1997-09-06,1997,1996,17WC,1,1,31520,Mali U17,25510,New Zealand U16/U17,away,4,0,regularly_terminated,90,67831,played,True,90,1,,0,,0,0,0,0,0,4,0,0
+3379406,1997-09-08T15:15:00+00:00,1997-09-08,1997,1996,17WC,2,1,31520,Mali U17,12395,Spain U17,away,0,1,regularly_terminated,90,67831,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+3379475,1997-09-11T17:30:00+00:00,1997-09-11,1997,1996,17WC,3,1,31520,Mali U17,23134,Mexico U17,away,3,1,regularly_terminated,90,67831,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+3379493,1997-09-14T17:30:00+00:00,1997-09-14,1997,1996,17WC,4,1,31520,Mali U17,17662,Germany U17,away,3,4,penalty_shootout,120,67831,played,True,120,0,,0,,0,0,0,0,0,0,0,0
+2605807,1998-08-22T22:00:00+00:00,1998-08-22,98/99,1998,GR1,1,0,653,OFI Crete,2670,Ethnikos Piraeus,home,3,0,regularly_terminated,90,18523,played,True,90,1,,0,,0,0,0,0,1,3,0,1
+2605816,1998-08-29T22:00:00+00:00,1998-08-29,98/99,1998,GR1,2,0,653,OFI Crete,47,Iraklis Thessaloniki,away,0,3,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2605826,1998-09-12T22:00:00+00:00,1998-09-12,98/99,1998,GR1,3,0,653,OFI Crete,128,Xanthi FC,home,4,2,regularly_terminated,90,18523,played,True,75,0,,0,,0,0,0,0,0,3,1,1
+2605832,1998-09-19T22:00:00+00:00,1998-09-19,98/99,1998,GR1,4,0,653,OFI Crete,683,Olympiacos Piraeus,away,0,3,regularly_terminated,90,18523,played,False,63,0,,0,,0,0,0,0,0,0,0,1
+2605839,1998-09-24T22:00:00+00:00,1998-09-24,98/99,1998,GR1,5,0,653,OFI Crete,2441,AEK Athens,home,0,1,regularly_terminated,90,18523,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2605850,1998-10-03T22:00:00+00:00,1998-10-03,98/99,1998,GR1,6,0,653,OFI Crete,441,Apollon Smyrni,away,0,1,regularly_terminated,90,18523,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+2605858,1998-10-24T22:00:00+00:00,1998-10-24,98/99,1998,GR1,7,0,653,OFI Crete,3308,Panelefsiniakos,home,3,0,regularly_terminated,90,18523,played,True,66,0,,0,,0,0,0,0,0,2,0,1
+2605874,1998-10-31T23:00:00+00:00,1998-10-31,98/99,1998,GR1,8,0,653,OFI Crete,2079,Veria 1960,away,0,0,regularly_terminated,90,18523,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+2605883,1998-11-09T23:00:00+00:00,1998-11-09,98/99,1998,GR1,9,0,653,OFI Crete,169,Panionios FC,away,1,0,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+3326854,1998-11-11T23:00:00+00:00,1998-11-11,98/99,1998,GRP,1,0,653,OFI Crete,37358,Doxa Vyronas,away,3,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2605887,1998-11-21T23:00:00+00:00,1998-11-21,98/99,1998,GR1,10,0,653,OFI Crete,2726,Paniliakos AS Pyrgos,home,3,1,regularly_terminated,90,18523,played,True,58,0,,0,,0,0,0,0,0,1,0,1
+2605900,1998-11-28T23:00:00+00:00,1998-11-28,98/99,1998,GR1,11,0,653,OFI Crete,2675,Proodeftiki Neolea,away,1,0,regularly_terminated,90,18523,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+2605907,1998-12-05T23:00:00+00:00,1998-12-05,98/99,1998,GR1,12,0,653,OFI Crete,3396,Ethnikos Asteras (-2022),home,1,1,regularly_terminated,90,18523,played,True,59,0,,0,,0,0,0,0,1,1,1,1
+2605914,1998-12-12T23:00:00+00:00,1998-12-12,98/99,1998,GR1,13,0,653,OFI Crete,1091,PAOK Thessaloniki,away,1,3,regularly_terminated,90,18523,played,True,68,0,,0,,0,0,0,0,0,0,2,1
+3326867,1998-12-16T14:30:00+00:00,1998-12-16,98/99,1998,GRP,2,0,653,OFI Crete,553,Ionikos Nikea,home,2,3,extra_time,120,18523,played,True,113,1,,0,,0,0,0,0,0,1,2,1
+2605922,1998-12-19T23:00:00+00:00,1998-12-19,98/99,1998,GR1,14,0,653,OFI Crete,553,Ionikos Nikea,home,2,1,regularly_terminated,90,18523,played,True,82,0,,0,,0,0,0,0,1,1,1,1
+2605929,1999-01-15T23:00:00+00:00,1999-01-15,98/99,1998,GR1,15,0,653,OFI Crete,605,Aris Thessaloniki,away,1,3,regularly_terminated,90,18523,played,True,90,0,,0,,0,0,0,0,0,1,3,1
+2605945,1999-01-23T23:00:00+00:00,1999-01-23,98/99,1998,GR1,16,0,653,OFI Crete,3391,AC Kavala,home,4,0,regularly_terminated,90,18523,played,True,90,1,,0,,0,0,0,0,0,4,0,1
+2605954,1999-01-30T23:00:00+00:00,1999-01-30,98/99,1998,GR1,17,0,653,OFI Crete,265,Panathinaikos,away,0,1,regularly_terminated,90,18523,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+2605962,1999-02-06T23:00:00+00:00,1999-02-06,98/99,1998,GR1,18,0,653,OFI Crete,2670,Ethnikos Piraeus,away,3,1,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2605965,1999-02-12T23:00:00+00:00,1999-02-12,98/99,1998,GR1,19,0,653,OFI Crete,47,Iraklis Thessaloniki,home,3,1,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2605979,1999-02-20T23:00:00+00:00,1999-02-20,98/99,1998,GR1,20,0,653,OFI Crete,128,Xanthi FC,away,1,3,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2605987,1999-02-26T23:00:00+00:00,1999-02-26,98/99,1998,GR1,21,0,653,OFI Crete,683,Olympiacos Piraeus,home,1,2,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2605999,1999-03-06T23:00:00+00:00,1999-03-06,98/99,1998,GR1,22,0,653,OFI Crete,2441,AEK Athens,away,0,2,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2606010,1999-03-13T23:00:00+00:00,1999-03-13,98/99,1998,GR1,23,0,653,OFI Crete,441,Apollon Smyrni,home,0,1,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2606015,1999-03-20T23:00:00+00:00,1999-03-20,98/99,1998,GR1,24,0,653,OFI Crete,3308,Panelefsiniakos,away,2,1,regularly_terminated,90,18523,played,False,19,0,,0,,0,0,0,0,0,2,1,1
+2606032,1999-04-03T22:00:00+00:00,1999-04-03,98/99,1998,GR1,25,0,653,OFI Crete,2079,Veria 1960,home,3,0,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+3158059,1999-04-05T14:00:00+00:00,1999-04-05,1999,1998,20WC,1,1,32441,Mali U20,22989,Uruguay U20,away,2,1,regularly_terminated,90,67831,in squad,False,,,,,,,,,,,,,0
+3158062,1999-04-08T17:00:00+00:00,1999-04-08,1999,1998,20WC,2,1,32441,Mali U20,16373,Portugal U20,away,2,1,regularly_terminated,90,67831,in squad,False,,,,,,,,,,,,,0
+3158064,1999-04-11T17:00:00+00:00,1999-04-11,1999,1998,20WC,3,1,32441,Mali U20,22983,South Korea U20,away,2,4,regularly_terminated,90,67831,played,True,90,0,,0,,0,0,0,0,0,2,4,0
+3158084,1999-04-15T17:00:00+00:00,1999-04-15,1999,1998,20WC,4,1,32441,Mali U20,22980,Cameroon U20,away,5,4,extra_time,120,67831,in squad,False,,,,,,,,,,,,,0
+2606041,1999-04-17T22:00:00+00:00,1999-04-17,98/99,1998,GR1,26,0,653,OFI Crete,169,Panionios FC,home,2,0,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+3158086,1999-04-18T14:00:00+00:00,1999-04-18,1999,1998,20WC,5,1,32441,Mali U20,22981,Nigeria U20,away,3,1,regularly_terminated,90,67831,in squad,False,,,,,,,,,,,,,0
+3158089,1999-04-21T14:00:00+00:00,1999-04-21,1999,1998,20WC,6,1,32441,Mali U20,20911,Spain U20,away,1,3,regularly_terminated,90,67831,in squad,False,,,,,,,,,,,,,0
+2606046,1999-04-23T22:00:00+00:00,1999-04-23,98/99,1998,GR1,27,0,653,OFI Crete,2726,Paniliakos AS Pyrgos,away,2,1,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+3158091,1999-04-24T12:00:00+00:00,1999-04-24,1999,1998,20WC,7,1,32441,Mali U20,22989,Uruguay U20,away,1,0,regularly_terminated,90,67831,in squad,False,,,,,,,,,,,,,0
+2606060,1999-05-01T22:00:00+00:00,1999-05-01,98/99,1998,GR1,28,0,653,OFI Crete,2675,Proodeftiki Neolea,home,0,0,regularly_terminated,90,18523,not in squad,False,,,,,,,,,,,,,0
+2606067,1999-05-08T22:00:00+00:00,1999-05-08,98/99,1998,GR1,29,0,653,OFI Crete,3396,Ethnikos Asteras (-2022),away,0,1,regularly_terminated,90,18523,played,False,30,0,,0,,0,0,0,0,0,0,1,1
+2606077,1999-05-11T22:00:00+00:00,1999-05-11,98/99,1998,GR1,30,0,653,OFI Crete,1091,PAOK Thessaloniki,home,3,2,regularly_terminated,90,18523,played,False,29,0,,0,,0,0,0,0,0,1,1,1
+2606086,1999-05-15T22:00:00+00:00,1999-05-15,98/99,1998,GR1,31,0,653,OFI Crete,553,Ionikos Nikea,away,0,2,regularly_terminated,90,18523,played,False,51,0,,0,,0,0,0,0,1,0,1,1
+2606094,1999-05-18T22:00:00+00:00,1999-05-18,98/99,1998,GR1,32,0,653,OFI Crete,605,Aris Thessaloniki,home,2,4,regularly_terminated,90,18523,played,True,64,0,,0,,0,0,0,0,1,1,3,1
+2606102,1999-05-22T22:00:00+00:00,1999-05-22,98/99,1998,GR1,33,0,653,OFI Crete,3391,AC Kavala,away,2,0,regularly_terminated,90,18523,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2606112,1999-05-29T22:00:00+00:00,1999-05-29,98/99,1998,GR1,34,0,653,OFI Crete,265,Panathinaikos,home,2,3,regularly_terminated,90,18523,played,False,62,0,,1,,0,0,0,0,0,2,0,1
+1016117,1999-08-14T17:30:00+00:00,1999-08-14,99/00,1999,NL1,1,0,499,Vitesse Arnhem,133,SC Cambuur Leeuwarden,away,1,1,regularly_terminated,90,2324,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1016130,1999-08-22T16:00:00+00:00,1999-08-22,99/00,1999,NL1,2,0,499,Vitesse Arnhem,383,PSV Eindhoven,home,1,6,regularly_terminated,90,2324,played,True,63,0,,0,,0,0,0,0,0,1,4,1
+1016135,1999-08-28T18:00:00+00:00,1999-08-28,99/00,1999,NL1,3,0,499,Vitesse Arnhem,384,MVV Maastricht,home,6,2,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016142,1999-09-11T17:30:00+00:00,1999-09-11,99/00,1999,NL1,4,0,499,Vitesse Arnhem,317,FC Twente Enschede,away,0,0,regularly_terminated,90,2324,played,False,32,0,,0,,0,0,0,0,0,0,0,1
+938539,1999-09-16T19:30:00+00:00,1999-09-16,99/00,1999,UEFA,1,0,499,Vitesse Arnhem,1436,SC Beira-Mar,away,2,1,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016155,1999-09-19T12:30:00+00:00,1999-09-19,99/00,1999,NL1,5,0,499,Vitesse Arnhem,468,Sparta Rotterdam,home,2,1,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016158,1999-09-24T18:15:00+00:00,1999-09-24,99/00,1999,NL1,6,0,499,Vitesse Arnhem,610,Ajax Amsterdam,away,1,3,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+938583,1999-09-30T19:00:00+00:00,1999-09-30,99/00,1999,UEFA,2,0,499,Vitesse Arnhem,1436,SC Beira-Mar,home,0,0,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016187,1999-10-03T12:30:00+00:00,1999-10-03,99/00,1999,NL1,7,0,499,Vitesse Arnhem,467,NEC Nijmegen,home,5,1,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016180,1999-10-12T18:00:00+00:00,1999-10-12,99/00,1999,NL1,8,0,499,Vitesse Arnhem,234,Feyenoord Rotterdam,away,0,0,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016458,1999-10-16T18:00:00+00:00,1999-10-16,99/00,1999,NL1,9,0,499,Vitesse Arnhem,133,SC Cambuur Leeuwarden,home,1,0,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016474,1999-10-24T12:30:00+00:00,1999-10-24,99/00,1999,NL1,10,0,499,Vitesse Arnhem,192,Roda JC Kerkrade,away,1,0,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+938612,1999-10-28T18:45:00+00:00,1999-10-28,99/00,1999,UEFA,3,0,499,Vitesse Arnhem,826,RC Lens,away,1,4,regularly_terminated,90,2324,not in squad,False,,,,,,,,,,,,,0
+1016591,1999-10-31T13:30:00+00:00,1999-10-31,99/00,1999,NL1,11,0,499,Vitesse Arnhem,200,FC Utrecht,home,3,1,regularly_terminated,90,597,not in squad,False,,,,,,,,,,,,,0
+938628,1999-11-04T19:00:00+00:00,1999-11-04,99/00,1999,UEFA,4,0,499,Vitesse Arnhem,826,RC Lens,home,1,1,regularly_terminated,90,597,played,False,31,0,,0,,0,0,0,0,0,1,1,1
+1016637,1999-11-20T18:30:00+00:00,1999-11-20,99/00,1999,NL1,13,0,499,Vitesse Arnhem,306,SC Heerenveen,away,3,1,regularly_terminated,90,597,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+1016648,1999-11-28T13:30:00+00:00,1999-11-28,99/00,1999,NL1,14,0,499,Vitesse Arnhem,642,De Graafschap Doetinchem,away,2,2,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1016654,1999-12-01T19:00:00+00:00,1999-12-01,99/00,1999,NL1,15,0,499,Vitesse Arnhem,235,RKC Waalwijk,home,2,1,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1016660,1999-12-04T19:00:00+00:00,1999-12-04,99/00,1999,NL1,15,0,499,Vitesse Arnhem,1090,AZ Alkmaar,home,0,2,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1016670,1999-12-11T23:00:00+00:00,1999-12-11,99/00,1999,NL1,16,0,499,Vitesse Arnhem,404,FC Den Bosch,away,1,2,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1016672,1999-12-14T23:00:00+00:00,1999-12-14,99/00,1999,NL1,17,0,499,Vitesse Arnhem,403,Willem II Tilburg,home,3,1,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1016678,1999-12-17T23:00:00+00:00,1999-12-17,99/00,1999,NL1,17,0,499,Vitesse Arnhem,385,Fortuna Sittard,away,3,3,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1016950,2000-01-25T23:00:00+00:00,2000-01-25,99/00,1999,NL1,18,0,499,Vitesse Arnhem,404,FC Den Bosch,home,1,0,regularly_terminated,90,439,played,False,18,0,,0,,0,0,0,0,0,0,0,1
+1166425,2000-01-28T23:00:00+00:00,2000-01-28,99/00,1999,NLP,7,0,499,Vitesse Arnhem,383,PSV Eindhoven,away,2,0,regularly_terminated,90,439,played,False,13,0,,0,,0,0,0,0,0,0,0,1
+1016956,2000-02-01T23:00:00+00:00,2000-02-01,99/00,1999,NL1,19,0,499,Vitesse Arnhem,642,De Graafschap Doetinchem,home,3,1,regularly_terminated,90,439,played,False,15,1,,0,,0,0,0,0,0,1,0,1
+1016963,2000-02-04T23:00:00+00:00,2000-02-04,99/00,1999,NL1,19,0,499,Vitesse Arnhem,468,Sparta Rotterdam,away,1,1,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1016979,2000-02-12T23:00:00+00:00,2000-02-12,99/00,1999,NL1,21,0,499,Vitesse Arnhem,234,Feyenoord Rotterdam,home,3,3,regularly_terminated,90,439,played,False,22,1,,0,,0,0,0,0,0,1,2,1
+1166430,2000-02-15T23:00:00+00:00,2000-02-15,99/00,1999,NLP,8,0,499,Vitesse Arnhem,235,RKC Waalwijk,away,1,0,regularly_terminated,90,439,played,True,76,0,,0,,0,0,0,0,0,1,0,1
+1016985,2000-02-18T23:00:00+00:00,2000-02-18,99/00,1999,NL1,22,0,499,Vitesse Arnhem,383,PSV Eindhoven,away,2,3,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+1016998,2000-02-26T23:00:00+00:00,2000-02-26,99/00,1999,NL1,23,0,499,Vitesse Arnhem,235,RKC Waalwijk,away,1,1,regularly_terminated,90,439,played,True,73,0,,0,,0,0,0,0,0,1,1,1
+1016174,2000-03-02T23:00:00+00:00,2000-03-02,99/00,1999,NL1,24,0,499,Vitesse Arnhem,192,Roda JC Kerkrade,home,2,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+1017020,2000-03-18T23:00:00+00:00,2000-03-18,99/00,1999,NL1,26,0,499,Vitesse Arnhem,200,FC Utrecht,away,0,2,regularly_terminated,90,439,played,True,61,0,,0,,0,0,0,0,0,0,1,1
+1017026,2000-03-24T23:00:00+00:00,2000-03-24,99/00,1999,NL1,27,0,499,Vitesse Arnhem,306,SC Heerenveen,home,3,1,regularly_terminated,90,439,played,False,5,0,,0,,0,0,0,0,0,1,0,1
+1017035,2000-03-31T22:00:00+00:00,2000-03-31,99/00,1999,NL1,28,0,499,Vitesse Arnhem,384,MVV Maastricht,away,2,0,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1017046,2000-04-07T22:00:00+00:00,2000-04-07,99/00,1999,NL1,29,0,499,Vitesse Arnhem,403,Willem II Tilburg,away,4,0,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+3364085,2000-04-09T18:00:00+00:00,2000-04-09,00/01,2000,WMQ2,1,1,3674,Mali,6602,Libya,away,0,3,regularly_terminated,90,7236,played,True,90,0,,0,,0,0,0,0,0,0,3,0
+1166433,2000-04-11T22:00:00+00:00,2000-04-11,99/00,1999,NLP,9,0,499,Vitesse Arnhem,192,Roda JC Kerkrade,home,0,1,golden_goal,105,439,played,False,25,0,,0,,0,0,0,0,0,0,1,1
+1017051,2000-04-14T22:00:00+00:00,2000-04-14,99/00,1999,NL1,30,0,499,Vitesse Arnhem,317,FC Twente Enschede,home,4,1,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+3542118,2000-04-19T12:00:00+00:00,2000-04-19,99/00,1999,FS,8,1,3674,Mali,5872,Burkina Faso,home,2,1,regularly_terminated,90,7236,not in squad,False,,,,,,,,,,,,,0
+1017156,2000-04-22T22:00:00+00:00,2000-04-22,99/00,1999,NL1,31,0,499,Vitesse Arnhem,467,NEC Nijmegen,away,0,1,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+3364110,2000-04-22T22:00:00+00:00,2000-04-22,00/01,2000,WMQ2,2,1,3674,Mali,6602,Libya,home,3,1,regularly_terminated,90,7236,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+1017165,2000-04-29T22:00:00+00:00,2000-04-29,99/00,1999,NL1,32,0,499,Vitesse Arnhem,610,Ajax Amsterdam,home,3,0,regularly_terminated,90,439,played,False,71,0,,0,,0,0,0,0,0,2,0,1
+1017173,2000-05-06T22:00:00+00:00,2000-05-06,99/00,1999,NL1,33,0,499,Vitesse Arnhem,1090,AZ Alkmaar,away,1,0,regularly_terminated,90,439,played,True,89,0,,0,,0,0,0,0,0,1,0,1
+1017264,2000-05-13T22:00:00+00:00,2000-05-13,99/00,1999,NL1,34,0,499,Vitesse Arnhem,385,Fortuna Sittard,home,2,2,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1015055,2000-08-19T22:00:00+00:00,2000-08-19,00/01,2000,NL1,1,0,499,Vitesse Arnhem,317,FC Twente Enschede,home,3,1,regularly_terminated,90,439,played,True,90,1,,0,,0,0,0,0,1,3,1,1
+1015154,2000-08-26T22:00:00+00:00,2000-08-26,00/01,2000,NL1,2,0,499,Vitesse Arnhem,467,NEC Nijmegen,away,1,4,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,1,4,1
+1015165,2000-09-05T22:00:00+00:00,2000-09-05,00/01,2000,NL1,3,0,499,Vitesse Arnhem,468,Sparta Rotterdam,home,5,1,regularly_terminated,90,439,played,True,40,0,,0,,0,0,0,0,0,0,0,1
+1015171,2000-09-08T22:00:00+00:00,2000-09-08,00/01,2000,NL1,4,0,499,Vitesse Arnhem,403,Willem II Tilburg,away,2,2,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+2264641,2000-09-14T12:00:00+00:00,2000-09-14,00/01,2000,UEFA,1,0,499,Vitesse Arnhem,1064,Maccabi Haifa,home,3,0,regularly_terminated,90,439,played,True,45,0,,0,,0,0,0,0,0,1,0,1
+1015179,2000-09-16T22:00:00+00:00,2000-09-16,00/01,2000,NL1,5,0,499,Vitesse Arnhem,235,RKC Waalwijk,home,1,0,regularly_terminated,90,439,played,True,67,0,,0,,0,0,0,0,1,1,0,1
+1015184,2000-09-22T22:00:00+00:00,2000-09-22,00/01,2000,NL1,6,0,499,Vitesse Arnhem,385,Fortuna Sittard,away,4,1,regularly_terminated,90,439,played,True,76,0,,1,,0,0,0,0,0,4,1,1
+2264642,2000-09-28T12:00:00+00:00,2000-09-28,00/01,2000,UEFA,2,0,499,Vitesse Arnhem,1064,Maccabi Haifa,away,1,2,regularly_terminated,90,439,in squad,False,,,,,,,,,,,,,0
+1015193,2000-09-30T22:00:00+00:00,2000-09-30,00/01,2000,NL1,7,0,499,Vitesse Arnhem,200,FC Utrecht,home,2,1,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1015201,2000-10-14T22:00:00+00:00,2000-10-14,00/01,2000,NL1,8,0,499,Vitesse Arnhem,610,Ajax Amsterdam,home,3,2,regularly_terminated,90,439,played,True,45,0,,0,,0,0,0,0,0,1,1,1
+1015209,2000-10-21T22:00:00+00:00,2000-10-21,00/01,2000,NL1,9,0,499,Vitesse Arnhem,1090,AZ Alkmaar,away,2,0,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+2264719,2000-10-26T18:45:00+00:00,2000-10-26,00/01,2000,UEFA,3,0,499,Vitesse Arnhem,46,Inter Milan,away,0,0,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1015223,2000-10-31T23:00:00+00:00,2000-10-31,00/01,2000,NL1,10,0,499,Vitesse Arnhem,383,PSV Eindhoven,away,0,2,regularly_terminated,90,439,played,False,31,0,,0,,0,0,0,0,0,0,1,1
+1015320,2000-11-04T23:00:00+00:00,2000-11-04,00/01,2000,NL1,11,0,499,Vitesse Arnhem,642,De Graafschap Doetinchem,away,2,1,regularly_terminated,90,439,played,False,11,0,,0,,0,0,0,0,0,0,0,1
+2264720,2000-11-09T19:45:00+00:00,2000-11-09,00/01,2000,UEFA,4,0,499,Vitesse Arnhem,46,Inter Milan,home,1,1,regularly_terminated,90,439,played,True,72,0,,0,,0,0,0,0,0,1,0,1
+1015330,2000-11-11T23:00:00+00:00,2000-11-11,00/01,2000,NL1,12,0,499,Vitesse Arnhem,202,FC Groningen,home,2,2,regularly_terminated,90,439,played,True,35,0,,0,,0,0,0,0,0,0,2,1
+1015335,2000-11-17T23:00:00+00:00,2000-11-17,00/01,2000,NL1,12,0,499,Vitesse Arnhem,1227,RBC Roosendaal,home,2,1,regularly_terminated,90,439,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+1015349,2000-11-27T23:00:00+00:00,2000-11-27,00/01,2000,NL1,14,0,499,Vitesse Arnhem,192,Roda JC Kerkrade,away,3,2,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1015459,2000-12-09T23:00:00+00:00,2000-12-09,00/01,2000,NL1,16,0,499,Vitesse Arnhem,306,SC Heerenveen,home,0,0,regularly_terminated,90,439,played,False,29,0,,0,,0,0,0,0,0,0,0,1
+1015464,2000-12-12T23:00:00+00:00,2000-12-12,00/01,2000,NL1,17,0,499,Vitesse Arnhem,1090,AZ Alkmaar,home,3,2,regularly_terminated,90,439,played,True,90,1,,0,,0,0,0,0,0,3,2,1
+1015466,2000-12-15T23:00:00+00:00,2000-12-15,00/01,2000,NL1,17,0,499,Vitesse Arnhem,132,NAC Breda,away,1,1,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+1015525,2000-12-19T23:00:00+00:00,2000-12-19,00/01,2000,NL1,18,0,499,Vitesse Arnhem,234,Feyenoord Rotterdam,away,0,2,regularly_terminated,90,439,played,True,47,0,,0,,0,0,0,0,0,0,0,1
+3542503,2001-01-20T13:00:00+00:00,2001-01-20,00/01,2000,FS,5,1,3674,Mali,3856,Guinea,home,0,1,regularly_terminated,90,28898,not in squad,False,,,,,,,,,,,,,0
+3542105,2001-01-23T13:00:00+00:00,2001-01-23,00/01,2000,FS,6,1,3674,Mali,5872,Burkina Faso,away,2,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1154576,2001-01-25T23:00:00+00:00,2001-01-25,00/01,2000,NLP,6,0,499,Vitesse Arnhem,610,Ajax Amsterdam,away,2,1,extra_time,120,439,played,True,120,0,,0,,0,0,0,0,0,2,1,1
+1015534,2001-01-30T23:00:00+00:00,2001-01-30,00/01,2000,NL1,19,0,499,Vitesse Arnhem,132,NAC Breda,home,2,4,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,4,1
+1015605,2001-02-03T23:00:00+00:00,2001-02-03,00/01,2000,NL1,20,0,499,Vitesse Arnhem,467,NEC Nijmegen,home,2,2,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+3542504,2001-02-04T13:00:00+00:00,2001-02-04,00/01,2000,FS,7,1,3674,Mali,3499,Senegal,away,0,1,regularly_terminated,90,28898,not in squad,False,,,,,,,,,,,,,0
+1154583,2001-02-07T19:00:00+00:00,2001-02-07,00/01,2000,NLP,7,0,499,Vitesse Arnhem,1090,AZ Alkmaar,home,2,1,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1015614,2001-02-10T23:00:00+00:00,2001-02-10,00/01,2000,NL1,21,0,499,Vitesse Arnhem,235,RKC Waalwijk,away,0,3,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+1015624,2001-02-23T23:00:00+00:00,2001-02-23,00/01,2000,NL1,22,0,499,Vitesse Arnhem,317,FC Twente Enschede,away,1,2,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+1015634,2001-03-03T23:00:00+00:00,2001-03-03,00/01,2000,NL1,23,0,499,Vitesse Arnhem,234,Feyenoord Rotterdam,home,0,0,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1015734,2001-03-10T23:00:00+00:00,2001-03-10,00/01,2000,NL1,24,0,499,Vitesse Arnhem,200,FC Utrecht,away,0,0,regularly_terminated,90,439,played,True,61,0,,0,,0,0,0,0,0,0,0,1
+1015735,2001-03-15T23:00:00+00:00,2001-03-15,00/01,2000,NL1,25,0,499,Vitesse Arnhem,1227,RBC Roosendaal,away,3,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+3542505,2001-03-18T13:00:00+00:00,2001-03-18,00/01,2000,FS,8,1,3674,Mali,5704,Gabon,away,0,2,regularly_terminated,90,28898,not in squad,False,,,,,,,,,,,,,0
+1015752,2001-03-31T22:00:00+00:00,2001-03-31,00/01,2000,NL1,26,0,499,Vitesse Arnhem,202,FC Groningen,away,1,0,regularly_terminated,90,439,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+1015755,2001-04-06T22:00:00+00:00,2001-04-06,00/01,2000,NL1,27,0,499,Vitesse Arnhem,403,Willem II Tilburg,home,1,2,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+3542506,2001-04-07T12:00:00+00:00,2001-04-07,00/01,2000,FS,9,1,3674,Mali,9172,Liberia,home,3,0,regularly_terminated,90,28898,not in squad,False,,,,,,,,,,,,,0
+1154587,2001-04-12T18:30:00+00:00,2001-04-12,00/01,2000,NLP,8,0,499,Vitesse Arnhem,317,FC Twente Enschede,home,3,4,penalty_shootout,90,439,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+1015768,2001-04-14T22:00:00+00:00,2001-04-14,00/01,2000,NL1,28,0,499,Vitesse Arnhem,383,PSV Eindhoven,home,0,0,regularly_terminated,90,439,played,True,75,0,,0,,0,0,0,0,0,0,0,1
+1015872,2001-04-27T22:00:00+00:00,2001-04-27,00/01,2000,NL1,30,0,499,Vitesse Arnhem,642,De Graafschap Doetinchem,home,2,1,regularly_terminated,90,439,played,False,20,0,,0,,0,0,0,0,0,1,0,1
+1015881,2001-05-04T22:00:00+00:00,2001-05-04,00/01,2000,NL1,31,0,499,Vitesse Arnhem,192,Roda JC Kerkrade,home,1,1,regularly_terminated,90,439,played,False,17,0,,0,,0,0,0,0,0,0,0,1
+1015890,2001-05-11T22:00:00+00:00,2001-05-11,00/01,2000,NL1,32,0,499,Vitesse Arnhem,306,SC Heerenveen,away,0,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1015779,2001-05-17T18:45:00+00:00,2001-05-17,00/01,2000,NL1,29,0,499,Vitesse Arnhem,610,Ajax Amsterdam,away,2,1,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1015905,2001-05-19T22:00:00+00:00,2001-05-19,00/01,2000,NL1,33,0,499,Vitesse Arnhem,385,Fortuna Sittard,home,3,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1015906,2001-05-26T22:00:00+00:00,2001-05-26,00/01,2000,NL1,34,0,499,Vitesse Arnhem,468,Sparta Rotterdam,away,2,2,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+1154171,2001-08-06T22:00:00+00:00,2001-08-06,01/02,2001,NLP,1,0,499,Vitesse Arnhem,2848,RKHVV Huissen,away,4,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1154174,2001-08-10T22:00:00+00:00,2001-08-10,01/02,2001,NLP,2,0,499,Vitesse Arnhem,10804,VV Sparta Nijkerk,away,5,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1154175,2001-08-13T22:00:00+00:00,2001-08-13,01/02,2001,NLP,3,0,499,Vitesse Arnhem,10806,VVOG Harderwijk,home,6,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1014322,2001-08-19T12:30:00+00:00,2001-08-19,01/02,2001,NL1,1,0,499,Vitesse Arnhem,385,Fortuna Sittard,away,0,0,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1014367,2001-08-22T18:00:00+00:00,2001-08-22,01/02,2001,NL1,2,0,499,Vitesse Arnhem,1090,AZ Alkmaar,home,1,0,regularly_terminated,90,439,played,False,29,0,,0,,0,0,0,0,0,0,0,1
+1014474,2001-08-25T18:00:00+00:00,2001-08-25,01/02,2001,NL1,3,0,499,Vitesse Arnhem,200,FC Utrecht,home,1,0,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1014570,2001-09-07T18:00:00+00:00,2001-09-07,01/02,2001,NL1,4,0,499,Vitesse Arnhem,306,SC Heerenveen,away,1,1,regularly_terminated,90,439,played,False,45,0,,1,,0,0,0,0,0,1,0,1
+1014649,2001-09-15T18:00:00+00:00,2001-09-15,01/02,2001,NL1,5,0,499,Vitesse Arnhem,468,Sparta Rotterdam,home,1,1,regularly_terminated,90,439,played,False,48,0,,0,,0,0,0,0,0,0,1,1
+1154209,2001-09-17T22:00:00+00:00,2001-09-17,01/02,2001,NLP,4,0,499,Vitesse Arnhem,385,Fortuna Sittard,away,1,2,golden_goal,115,439,played,True,115,0,,0,,0,0,0,0,1,1,2,1
+1014659,2001-09-23T12:30:00+00:00,2001-09-23,01/02,2001,NL1,6,0,499,Vitesse Arnhem,642,De Graafschap Doetinchem,away,2,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+1014677,2001-09-29T17:30:00+00:00,2001-09-29,01/02,2001,NL1,7,0,499,Vitesse Arnhem,383,PSV Eindhoven,away,2,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3542488,2001-10-14T12:00:00+00:00,2001-10-14,01/02,2001,FS,3,1,3674,Mali,3575,Morocco,home,2,1,regularly_terminated,90,3252,played,False,,,,,,,,,,,2,1,0
+1014757,2001-10-14T12:30:00+00:00,2001-10-14,01/02,2001,NL1,9,0,499,Vitesse Arnhem,467,NEC Nijmegen,away,0,1,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1014751,2001-10-17T18:00:00+00:00,2001-10-17,01/02,2001,NL1,8,0,499,Vitesse Arnhem,202,FC Groningen,home,1,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1014764,2001-10-20T18:00:00+00:00,2001-10-20,01/02,2001,NL1,10,0,499,Vitesse Arnhem,132,NAC Breda,home,1,0,regularly_terminated,90,439,played,True,82,0,,0,,0,0,0,0,0,1,0,1
+1014774,2001-10-27T17:30:00+00:00,2001-10-27,01/02,2001,NL1,11,0,499,Vitesse Arnhem,317,FC Twente Enschede,away,0,0,regularly_terminated,90,439,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1014589,2001-11-02T19:00:00+00:00,2001-11-02,01/02,2001,NL1,12,0,499,Vitesse Arnhem,403,Willem II Tilburg,away,1,1,regularly_terminated,90,439,not in squad,False,,,,,,,,,,,,,0
+1014783,2001-11-17T18:30:00+00:00,2001-11-17,01/02,2001,NL1,13,0,499,Vitesse Arnhem,234,Feyenoord Rotterdam,away,2,3,regularly_terminated,90,439,played,True,61,0,,0,,0,0,0,0,0,2,3,1
+1014794,2001-11-24T19:00:00+00:00,2001-11-24,01/02,2001,NL1,14,0,499,Vitesse Arnhem,192,Roda JC Kerkrade,home,2,0,regularly_terminated,90,439,played,False,45,0,,1,,0,0,0,0,0,1,0,1
+1014852,2001-12-02T13:30:00+00:00,2001-12-02,01/02,2001,NL1,16,0,499,Vitesse Arnhem,200,FC Utrecht,away,1,3,regularly_terminated,90,439,played,True,85,1,,0,,0,0,0,0,0,1,3,1
+3542489,2001-12-05T13:00:00+00:00,2001-12-05,01/02,2001,FS,4,1,3674,Mali,3591,Ivory Coast,away,0,3,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1014856,2001-12-07T19:00:00+00:00,2001-12-07,01/02,2001,NL1,17,0,499,Vitesse Arnhem,642,De Graafschap Doetinchem,home,2,1,regularly_terminated,90,597,not in squad,False,,,,,,,,,,,,,0
+3542490,2001-12-12T13:00:00+00:00,2001-12-12,01/02,2001,FS,5,1,3674,Mali,3575,Morocco,away,1,1,regularly_terminated,90,3252,not in squad,False,,,,,,,,,,,,,0
+1014868,2001-12-15T19:00:00+00:00,2001-12-15,01/02,2001,NL1,18,0,499,Vitesse Arnhem,404,FC Den Bosch,away,1,4,regularly_terminated,90,597,played,True,64,0,,0,,0,0,0,0,0,1,2,1
+1014883,2001-12-19T19:15:00+00:00,2001-12-19,01/02,2001,NL1,35,0,499,Vitesse Arnhem,610,Ajax Amsterdam,away,1,5,regularly_terminated,90,597,played,True,45,0,,0,,0,0,0,0,0,1,3,1
+1014876,2001-12-22T19:00:00+00:00,2001-12-22,01/02,2001,NL1,19,0,499,Vitesse Arnhem,235,RKC Waalwijk,home,1,1,regularly_terminated,90,597,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3542491,2001-12-25T13:00:00+00:00,2001-12-25,01/02,2001,FS,6,1,3674,Mali,3441,Ghana,home,1,1,regularly_terminated,90,3252,played,True,65,0,,0,,0,0,0,0,0,1,1,0
+3542103,2001-12-28T13:00:00+00:00,2001-12-28,01/02,2001,FS,6,1,3674,Mali,5872,Burkina Faso,away,2,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+990964,2002-01-05T23:00:00+00:00,2002-01-05,01/02,2001,FS,3,1,3674,Mali,3672,Egypt,away,2,1,regularly_terminated,90,3252,played,True,90,2,,0,,0,0,0,0,1,2,1,0
+3542492,2002-01-10T13:00:00+00:00,2002-01-10,01/02,2001,FS,9,1,3674,Mali,3703,Zambia,away,1,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2385959,2002-01-18T23:00:00+00:00,2002-01-18,2002,2001,AFCN,1,1,3674,Mali,9172,Liberia,home,1,1,regularly_terminated,90,3252,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+2386688,2002-01-24T19:00:00+00:00,2002-01-24,2002,2001,AFCN,2,1,3674,Mali,3444,Nigeria,home,0,0,regularly_terminated,90,3252,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+1014892,2002-01-27T13:30:00+00:00,2002-01-27,01/02,2001,NL1,20,0,499,Vitesse Arnhem,467,NEC Nijmegen,home,2,1,regularly_terminated,90,597,not in squad,False,,,,,,,,,,,,,0
+2386686,2002-01-27T23:00:00+00:00,2002-01-27,2002,2001,AFCN,3,1,3674,Mali,3614,Algeria,home,2,0,regularly_terminated,90,3252,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+1014899,2002-02-02T19:00:00+00:00,2002-02-02,01/02,2001,NL1,21,0,499,Vitesse Arnhem,1090,AZ Alkmaar,away,0,0,regularly_terminated,90,597,not in squad,False,,,,,,,,,,,,,0
+2386694,2002-02-03T16:00:00+00:00,2002-02-03,2002,2001,AFCN,4,1,3674,Mali,3806,South Africa,away,2,0,regularly_terminated,90,3252,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2386699,2002-02-07T18:00:00+00:00,2002-02-07,2002,2001,AFCN,5,1,3674,Mali,3434,Cameroon,home,0,3,regularly_terminated,90,3252,played,True,45,0,,0,,0,0,0,0,0,0,2,0
+2386700,2002-02-09T16:00:00+00:00,2002-02-09,2002,2001,AFCN,6,1,3674,Mali,3444,Nigeria,away,0,1,regularly_terminated,90,3252,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1014914,2002-02-09T19:00:00+00:00,2002-02-09,01/02,2001,NL1,22,0,499,Vitesse Arnhem,385,Fortuna Sittard,home,1,1,regularly_terminated,90,597,not in squad,False,,,,,,,,,,,,,0
+1014925,2002-02-17T12:00:00+00:00,2002-02-17,01/02,2001,NL1,23,0,499,Vitesse Arnhem,234,Feyenoord Rotterdam,home,2,1,regularly_terminated,90,597,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1014929,2002-02-23T19:00:00+00:00,2002-02-23,01/02,2001,NL1,24,0,499,Vitesse Arnhem,404,FC Den Bosch,home,1,1,regularly_terminated,90,597,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+1014943,2002-03-04T19:00:00+00:00,2002-03-04,01/02,2001,NL1,25,0,499,Vitesse Arnhem,192,Roda JC Kerkrade,away,2,0,regularly_terminated,90,597,played,True,63,0,,0,,0,0,0,0,0,1,0,1
+1014950,2002-03-09T19:00:00+00:00,2002-03-09,01/02,2001,NL1,26,0,499,Vitesse Arnhem,317,FC Twente Enschede,home,2,0,regularly_terminated,90,597,not in squad,False,,,,,,,,,,,,,0
+1014959,2002-03-17T13:30:00+00:00,2002-03-17,01/02,2001,NL1,27,0,499,Vitesse Arnhem,383,PSV Eindhoven,home,0,0,regularly_terminated,90,597,not in squad,False,,,,,,,,,,,,,0
+1014965,2002-03-23T18:30:00+00:00,2002-03-23,01/02,2001,NL1,28,0,499,Vitesse Arnhem,132,NAC Breda,away,3,3,regularly_terminated,90,597,played,False,43,0,,0,,0,0,0,0,0,3,2,1
+1014976,2002-03-31T12:30:00+00:00,2002-03-31,01/02,2001,NL1,29,0,499,Vitesse Arnhem,610,Ajax Amsterdam,home,3,1,regularly_terminated,90,597,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1014816,2002-04-06T17:30:00+00:00,2002-04-06,01/02,2001,NL1,30,0,499,Vitesse Arnhem,306,SC Heerenveen,home,0,0,regularly_terminated,90,597,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1014988,2002-04-14T12:30:00+00:00,2002-04-14,01/02,2001,NL1,31,0,499,Vitesse Arnhem,202,FC Groningen,away,1,0,regularly_terminated,90,597,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1014996,2002-04-20T18:00:00+00:00,2002-04-20,01/02,2001,NL1,32,0,499,Vitesse Arnhem,468,Sparta Rotterdam,away,1,0,regularly_terminated,90,597,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1015000,2002-04-28T11:00:00+00:00,2002-04-28,01/02,2001,NL1,33,0,499,Vitesse Arnhem,403,Willem II Tilburg,home,4,2,regularly_terminated,90,597,played,True,90,1,,0,,0,0,0,0,0,4,2,1
+1015015,2002-05-05T11:00:00+00:00,2002-05-05,01/02,2001,NL1,34,0,499,Vitesse Arnhem,235,RKC Waalwijk,away,2,3,regularly_terminated,90,597,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+2689160,2002-07-27T18:45:00+00:00,2002-07-27,02/03,2002,FRCH,1,0,1041,Olympique Lyon,1158,FC Lorient,home,5,1,regularly_terminated,90,1234,played,False,27,0,,0,,0,0,0,0,0,2,0,1
+992389,2002-08-02T18:45:00+00:00,2002-08-02,02/03,2002,FR1,1,0,1041,Olympique Lyon,855,EA Guingamp,away,3,3,regularly_terminated,90,1234,played,False,26,0,,0,,0,0,0,0,0,0,2,1
+1001755,2002-08-10T18:00:00+00:00,2002-08-10,02/03,2002,FR1,2,0,1041,Olympique Lyon,1081,CS Sedan-Ardennes,home,6,1,regularly_terminated,90,1234,in squad,False,,,,,,,,,,,,,0
+1001760,2002-08-16T18:45:00+00:00,2002-08-16,02/03,2002,FR1,3,0,1041,Olympique Lyon,244,Olympique Marseille,away,1,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1001970,2002-08-24T18:00:00+00:00,2002-08-24,02/03,2002,FR1,4,0,1041,Olympique Lyon,595,SC Bastia,home,4,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1001983,2002-08-31T18:00:00+00:00,2002-08-31,02/03,2002,FR1,5,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,away,1,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+3196637,2002-09-07T22:00:00+00:00,2002-09-07,02/03,2002,AFCQ,1,1,3674,Mali,3583,Zimbabwe,away,0,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1001985,2002-09-10T18:45:00+00:00,2002-09-10,02/03,2002,FR1,6,0,1041,Olympique Lyon,826,RC Lens,home,1,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1001999,2002-09-14T18:00:00+00:00,2002-09-14,02/03,2002,FR1,7,0,1041,Olympique Lyon,995,FC Nantes,away,0,1,regularly_terminated,90,1234,played,True,34,0,,0,,0,0,0,0,0,0,1,1
+985064,2002-09-17T18:45:00+00:00,2002-09-17,02/03,2002,CL,1,0,1041,Olympique Lyon,610,Ajax Amsterdam,away,1,2,regularly_terminated,90,1234,played,False,11,0,,0,,0,0,0,0,0,1,0,1
+1002005,2002-09-21T15:15:00+00:00,2002-09-21,02/03,2002,FR1,8,0,1041,Olympique Lyon,162,AS Monaco,home,1,3,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1019516,2002-09-25T18:45:00+00:00,2002-09-25,02/03,2002,CL,2,0,1041,Olympique Lyon,195,Rosenborg BK,home,5,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+1002079,2002-09-28T18:00:00+00:00,2002-09-28,02/03,2002,FR1,9,0,1041,Olympique Lyon,1095,ESTAC Troyes,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3542483,2002-10-02T12:00:00+00:00,2002-10-02,02/03,2002,FS,3,1,3674,Mali,14238,Mauritania,away,2,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1019526,2002-10-02T18:45:00+00:00,2002-10-02,02/03,2002,CL,3,0,1041,Olympique Lyon,46,Inter Milan,away,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+3542484,2002-10-05T12:00:00+00:00,2002-10-05,02/03,2002,FS,4,1,3674,Mali,14238,Mauritania,away,2,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1002085,2002-10-05T18:00:00+00:00,2002-10-05,02/03,2002,FR1,10,0,1041,Olympique Lyon,273,Stade Rennais FC,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+3196657,2002-10-12T22:00:00+00:00,2002-10-12,02/03,2002,AFCQ,2,1,3674,Mali,3562,Seychelles,away,3,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1002091,2002-10-19T15:15:00+00:00,2002-10-19,02/03,2002,FR1,11,0,1041,Olympique Lyon,290,AJ Auxerre,home,3,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+1019536,2002-10-22T18:45:00+00:00,2002-10-22,02/03,2002,CL,4,0,1041,Olympique Lyon,46,Inter Milan,home,3,3,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,3,3,1
+1002103,2002-10-26T18:00:00+00:00,2002-10-26,02/03,2002,FR1,12,0,1041,Olympique Lyon,1147,AC Ajaccio,away,1,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1019555,2002-10-30T19:45:00+00:00,2002-10-30,02/03,2002,CL,5,0,1041,Olympique Lyon,610,Ajax Amsterdam,home,0,2,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1002111,2002-11-02T16:15:00+00:00,2002-11-02,02/03,2002,FR1,13,0,1041,Olympique Lyon,417,OGC Nice,home,2,2,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1002122,2002-11-07T19:00:00+00:00,2002-11-07,02/03,2002,FR1,14,0,1041,Olympique Lyon,738,Le Havre AC,away,2,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1019571,2002-11-12T19:45:00+00:00,2002-11-12,02/03,2002,CL,6,0,1041,Olympique Lyon,195,Rosenborg BK,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1002134,2002-11-16T19:00:00+00:00,2002-11-16,02/03,2002,FR1,15,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,home,4,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+3542485,2002-11-20T13:00:00+00:00,2002-11-20,02/03,2002,FS,5,1,3674,Mali,3575,Morocco,away,3,1,regularly_terminated,90,24619,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+1002145,2002-11-23T19:00:00+00:00,2002-11-23,02/03,2002,FR1,16,0,1041,Olympique Lyon,1082,LOSC Lille,away,1,2,regularly_terminated,90,1234,played,True,90,0,,1,,0,0,0,0,0,1,2,1
+983265,2002-11-28T17:00:00+00:00,2002-11-28,02/03,2002,UEFA,5,0,1041,Olympique Lyon,833,Denizlispor,away,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+1002159,2002-12-01T17:00:00+00:00,2002-12-01,02/03,2002,FR1,17,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,home,2,1,regularly_terminated,90,1234,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+1002162,2002-12-04T17:30:00+00:00,2002-12-04,02/03,2002,FR1,18,0,1041,Olympique Lyon,583,Paris Saint-Germain,away,0,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2690648,2002-12-07T19:45:00+00:00,2002-12-07,02/03,2002,FRL,2,0,1041,Olympique Lyon,595,SC Bastia,home,2,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+983280,2002-12-12T17:00:00+00:00,2002-12-12,02/03,2002,UEFA,6,0,1041,Olympique Lyon,833,Denizlispor,home,0,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1002177,2002-12-15T19:00:00+00:00,2002-12-15,02/03,2002,FR1,19,0,1041,Olympique Lyon,969,Montpellier HSC,home,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+1002187,2002-12-20T19:30:00+00:00,2002-12-20,02/03,2002,FR1,20,0,1041,Olympique Lyon,1081,CS Sedan-Ardennes,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3542486,2002-12-29T13:00:00+00:00,2002-12-29,02/03,2002,FS,6,1,3674,Mali,14163,Niger,away,3,4,penalty_shootout,90,,not in squad,False,,,,,,,,,,,,,0
+2993924,2003-01-03T23:00:00+00:00,2003-01-03,02/03,2002,FRC,3,0,1041,Olympique Lyon,2968,Libourne Football Association 2024,away,0,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1002191,2003-01-10T19:45:00+00:00,2003-01-10,02/03,2002,FR1,21,0,1041,Olympique Lyon,244,Olympique Marseille,home,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1002203,2003-01-15T19:30:00+00:00,2003-01-15,02/03,2002,FR1,22,0,1041,Olympique Lyon,595,SC Bastia,away,0,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+2690654,2003-01-18T16:00:00+00:00,2003-01-18,02/03,2002,FRL,3,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,away,6,8,penalty_shootout,120,1234,played,True,120,0,,0,,0,0,0,0,1,3,3,1
+1002212,2003-01-22T17:00:00+00:00,2003-01-22,02/03,2002,FR1,23,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,home,4,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+1002225,2003-01-29T19:30:00+00:00,2003-01-29,02/03,2002,FR1,24,0,1041,Olympique Lyon,826,RC Lens,away,2,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+1002234,2003-02-01T19:00:00+00:00,2003-02-01,02/03,2002,FR1,25,0,1041,Olympique Lyon,995,FC Nantes,home,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1002241,2003-02-04T19:45:00+00:00,2003-02-04,02/03,2002,FR1,26,0,1041,Olympique Lyon,162,AS Monaco,away,0,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+1002255,2003-02-08T19:00:00+00:00,2003-02-08,02/03,2002,FR1,27,0,1041,Olympique Lyon,1095,ESTAC Troyes,home,0,0,regularly_terminated,90,1234,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+1002264,2003-02-22T19:00:00+00:00,2003-02-22,02/03,2002,FR1,28,0,1041,Olympique Lyon,273,Stade Rennais FC,home,4,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1002280,2003-03-02T19:45:00+00:00,2003-03-02,02/03,2002,FR1,29,0,1041,Olympique Lyon,290,AJ Auxerre,away,2,1,regularly_terminated,90,1234,played,False,12,0,,0,,0,0,0,0,0,0,1,1
+1002284,2003-03-08T19:00:00+00:00,2003-03-08,02/03,2002,FR1,30,0,1041,Olympique Lyon,1147,AC Ajaccio,home,3,1,regularly_terminated,90,1234,played,False,12,0,,0,,0,0,0,0,0,1,0,1
+1002300,2003-03-23T19:45:00+00:00,2003-03-23,02/03,2002,FR1,31,0,1041,Olympique Lyon,417,OGC Nice,away,1,0,regularly_terminated,90,1234,played,False,9,0,,0,,0,0,0,0,0,1,0,1
+3198346,2003-03-29T23:00:00+00:00,2003-03-29,02/03,2002,AFCQ,3,1,3674,Mali,13953,Eritrea,away,2,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1002301,2003-04-05T15:15:00+00:00,2003-04-05,02/03,2002,FR1,32,0,1041,Olympique Lyon,738,Le Havre AC,home,2,1,regularly_terminated,90,1234,played,True,55,0,,0,,0,0,0,0,0,1,1,1
+1002311,2003-04-11T18:45:00+00:00,2003-04-11,02/03,2002,FR1,33,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,away,1,0,regularly_terminated,90,1234,played,False,3,0,,0,,0,0,0,0,0,0,0,1
+1002324,2003-04-19T18:00:00+00:00,2003-04-19,02/03,2002,FR1,34,0,1041,Olympique Lyon,1082,LOSC Lille,home,0,0,regularly_terminated,90,1234,played,False,9,0,,0,,0,0,0,0,0,0,0,1
+1002338,2003-05-03T18:00:00+00:00,2003-05-03,02/03,2002,FR1,35,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,away,4,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1002350,2003-05-11T19:00:00+00:00,2003-05-11,02/03,2002,FR1,36,0,1041,Olympique Lyon,583,Paris Saint-Germain,home,1,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1002356,2003-05-20T18:30:00+00:00,2003-05-20,02/03,2002,FR1,37,0,1041,Olympique Lyon,969,Montpellier HSC,away,1,1,regularly_terminated,90,1234,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+1002366,2003-05-24T18:30:00+00:00,2003-05-24,02/03,2002,FR1,38,0,1041,Olympique Lyon,855,EA Guingamp,home,1,4,regularly_terminated,90,1234,played,False,38,0,,0,,0,0,0,0,0,1,1,1
+3198376,2003-06-06T22:00:00+00:00,2003-06-06,02/03,2002,AFCQ,4,1,3674,Mali,13953,Eritrea,away,1,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+3198396,2003-06-21T22:00:00+00:00,2003-06-21,02/03,2002,AFCQ,5,1,3674,Mali,3583,Zimbabwe,away,0,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+3198415,2003-07-04T22:00:00+00:00,2003-07-04,02/03,2002,AFCQ,6,1,3674,Mali,3562,Seychelles,away,2,0,regularly_terminated,90,24619,played,True,90,0,,0,,0,0,0,0,0,2,0,0
+2689159,2003-07-26T15:45:00+00:00,2003-07-26,03/04,2003,FRCH,1,0,1041,Olympique Lyon,290,AJ Auxerre,home,2,1,regularly_terminated,90,1234,played,True,90,1,,0,,0,0,0,0,0,2,1,1
+338,2003-08-01T18:45:00+00:00,2003-08-01,03/04,2003,FR1,1,0,1041,Olympique Lyon,1082,LOSC Lille,away,0,1,regularly_terminated,90,1234,played,True,78,0,,0,,0,0,0,0,0,0,1,1
+602,2003-08-09T18:00:00+00:00,2003-08-09,03/04,2003,FR1,2,0,1041,Olympique Lyon,162,AS Monaco,home,3,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+793,2003-08-16T18:00:00+00:00,2003-08-16,03/04,2003,FR1,3,0,1041,Olympique Lyon,969,Montpellier HSC,away,2,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+989,2003-08-23T18:00:00+00:00,2003-08-23,03/04,2003,FR1,4,0,1041,Olympique Lyon,415,FC Toulouse,home,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1185,2003-08-30T15:15:00+00:00,2003-08-30,03/04,2003,FR1,5,0,1041,Olympique Lyon,855,EA Guingamp,away,0,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1397,2003-09-13T15:15:00+00:00,2003-09-13,03/04,2003,FR1,6,0,1041,Olympique Lyon,290,AJ Auxerre,home,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2,2003-09-17T18:45:00+00:00,2003-09-17,03/04,2003,CL,1,0,1041,Olympique Lyon,58,RSC Anderlecht,home,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+1613,2003-09-20T22:00:00+00:00,2003-09-20,03/04,2003,FR1,7,0,1041,Olympique Lyon,1164,Le Mans FC,away,2,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1799,2003-09-26T22:00:00+00:00,2003-09-26,03/04,2003,FR1,8,0,1041,Olympique Lyon,826,RC Lens,home,4,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+44,2003-09-30T18:45:00+00:00,2003-09-30,03/04,2003,CL,2,0,1041,Olympique Lyon,371,Celtic FC,away,0,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+2001,2003-10-03T22:00:00+00:00,2003-10-03,03/04,2003,FR1,9,0,1041,Olympique Lyon,1147,AC Ajaccio,away,4,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+2734634,2003-10-10T14:00:00+00:00,2003-10-10,04/05,2004,WMQ2,1,1,3674,Mali,3701,Guinea-Bissau,away,2,1,regularly_terminated,90,18851,played,True,79,0,,0,,0,0,0,0,1,2,1,0
+2216,2003-10-17T22:00:00+00:00,2003-10-17,03/04,2003,FR1,10,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,home,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,1,1,1
+46,2003-10-21T18:45:00+00:00,2003-10-21,03/04,2003,CL,3,0,1041,Olympique Lyon,27,FC Bayern Munich,home,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2411,2003-10-24T22:00:00+00:00,2003-10-24,03/04,2003,FR1,11,0,1041,Olympique Lyon,995,FC Nantes,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2690502,2003-10-28T19:00:00+00:00,2003-10-28,03/04,2003,FRL,2,0,1041,Olympique Lyon,826,RC Lens,away,4,5,penalty_shootout,120,1234,in squad,False,,,,,,,,,,,,,0
+2620,2003-10-31T23:00:00+00:00,2003-10-31,03/04,2003,FR1,12,0,1041,Olympique Lyon,417,OGC Nice,home,5,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+49,2003-11-05T19:45:00+00:00,2003-11-05,03/04,2003,CL,4,0,1041,Olympique Lyon,27,FC Bayern Munich,away,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2836,2003-11-08T23:00:00+00:00,2003-11-08,03/04,2003,FR1,13,0,1041,Olympique Lyon,244,Olympique Marseille,away,4,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+2734654,2003-11-14T19:00:00+00:00,2003-11-14,04/05,2004,WMQ2,2,1,3674,Mali,3701,Guinea-Bissau,home,2,0,regularly_terminated,90,6530,played,True,90,0,,0,,0,0,0,0,1,2,0,0
+3542443,2003-11-19T13:00:00+00:00,2003-11-19,03/04,2003,FS,4,1,3674,Mali,3575,Morocco,away,1,0,regularly_terminated,90,6530,not in squad,False,,,,,,,,,,,,,0
+3026,2003-11-20T23:00:00+00:00,2003-11-20,03/04,2003,FR1,14,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,home,1,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+51,2003-11-25T19:45:00+00:00,2003-11-25,03/04,2003,CL,5,0,1041,Olympique Lyon,58,RSC Anderlecht,away,0,1,regularly_terminated,90,1234,played,True,74,0,,0,,0,0,0,0,0,0,1,1
+3210,2003-11-28T23:00:00+00:00,2003-11-28,03/04,2003,FR1,15,0,1041,Olympique Lyon,273,Stade Rennais FC,away,1,3,regularly_terminated,90,1234,played,True,41,0,,0,,0,0,0,0,0,1,2,1
+3606,2003-12-04T23:00:00+00:00,2003-12-04,03/04,2003,FR1,17,0,1041,Olympique Lyon,347,FC Metz,home,2,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+52,2003-12-10T19:45:00+00:00,2003-12-10,03/04,2003,CL,6,0,1041,Olympique Lyon,371,Celtic FC,home,3,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+3805,2003-12-12T23:00:00+00:00,2003-12-12,03/04,2003,FR1,18,0,1041,Olympique Lyon,595,SC Bastia,away,0,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+3981,2003-12-18T23:00:00+00:00,2003-12-18,03/04,2003,FR1,19,0,1041,Olympique Lyon,583,Paris Saint-Germain,home,1,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+2987392,2004-01-02T23:00:00+00:00,2004-01-02,03/04,2003,FRC,5,0,1041,Olympique Lyon,33451,OS Aire Football,away,4,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+4164,2004-01-08T23:00:00+00:00,2004-01-08,03/04,2003,FR1,20,0,1041,Olympique Lyon,162,AS Monaco,away,0,3,regularly_terminated,90,1234,played,True,79,0,,0,,0,0,0,0,0,0,2,1
+2301268,2004-01-14T23:00:00+00:00,2004-01-14,03/04,2003,FS,5,1,3674,Mali,3614,Algeria,away,2,0,regularly_terminated,90,3951,not in squad,False,,,,,,,,,,,,,0
+4366,2004-01-16T23:00:00+00:00,2004-01-16,03/04,2003,FR1,21,0,1041,Olympique Lyon,969,Montpellier HSC,home,3,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+2987469,2004-01-23T23:00:00+00:00,2004-01-23,03/04,2003,FRC,6,0,1041,Olympique Lyon,2972,Football Bourg-en-Bresse Péronnas 01,away,5,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1060037,2004-01-25T23:00:00+00:00,2004-01-25,2004,2003,AFCN,1,1,3674,Mali,8987,Kenya,away,3,1,regularly_terminated,90,6530,played,True,90,0,,0,,0,0,0,0,0,3,1,0
+3507,2004-01-27T23:00:00+00:00,2004-01-27,03/04,2003,FR1,16,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,home,3,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1060046,2004-01-29T23:00:00+00:00,2004-01-29,2004,2003,AFCN,2,1,3674,Mali,5872,Burkina Faso,away,3,1,regularly_terminated,90,6530,played,True,90,1,,0,,0,0,0,0,0,3,1,0
+4523,2004-01-30T23:00:00+00:00,2004-01-30,03/04,2003,FR1,22,0,1041,Olympique Lyon,415,FC Toulouse,away,1,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1060053,2004-02-01T23:00:00+00:00,2004-02-01,2004,2003,AFCN,3,1,3674,Mali,3499,Senegal,away,1,1,regularly_terminated,90,6530,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+4734,2004-02-06T23:00:00+00:00,2004-02-06,03/04,2003,FR1,23,0,1041,Olympique Lyon,855,EA Guingamp,home,0,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1060059,2004-02-06T23:00:00+00:00,2004-02-06,2004,2003,AFCN,4,1,3674,Mali,3856,Guinea,away,2,1,regularly_terminated,90,6530,played,True,90,1,,0,,0,0,0,0,0,2,1,0
+1060064,2004-02-10T23:00:00+00:00,2004-02-10,2004,2003,AFCN,5,1,3674,Mali,3575,Morocco,away,0,4,regularly_terminated,90,6530,played,True,90,0,,0,,0,0,0,0,1,0,4,0
+2987489,2004-02-10T23:00:00+00:00,2004-02-10,03/04,2003,FRC,7,0,1041,Olympique Lyon,162,AS Monaco,away,1,4,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+1060065,2004-02-12T23:00:00+00:00,2004-02-12,2004,2003,AFCN,6,1,3674,Mali,3444,Nigeria,away,1,2,regularly_terminated,90,6530,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+4942,2004-02-14T23:00:00+00:00,2004-02-14,03/04,2003,FR1,24,0,1041,Olympique Lyon,290,AJ Auxerre,away,2,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+5133,2004-02-20T23:00:00+00:00,2004-02-20,03/04,2003,FR1,25,0,1041,Olympique Lyon,1164,Le Mans FC,home,2,0,regularly_terminated,90,1234,played,False,15,0,,0,,0,0,0,0,0,0,0,1
+270,2004-02-25T19:45:00+00:00,2004-02-25,03/04,2003,CL,7,0,1041,Olympique Lyon,681,Real Sociedad,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+5328,2004-02-27T23:00:00+00:00,2004-02-27,03/04,2003,FR1,26,0,1041,Olympique Lyon,826,RC Lens,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+5534,2004-03-04T23:00:00+00:00,2004-03-04,03/04,2003,FR1,27,0,1041,Olympique Lyon,1147,AC Ajaccio,home,4,0,regularly_terminated,90,1234,played,True,60,0,,0,,0,0,0,0,0,3,0,1
+282,2004-03-09T19:45:00+00:00,2004-03-09,03/04,2003,CL,8,0,1041,Olympique Lyon,681,Real Sociedad,home,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+5734,2004-03-12T23:00:00+00:00,2004-03-12,03/04,2003,FR1,28,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,away,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+5945,2004-03-19T23:00:00+00:00,2004-03-19,03/04,2003,FR1,29,0,1041,Olympique Lyon,995,FC Nantes,home,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+286,2004-03-23T19:45:00+00:00,2004-03-23,03/04,2003,CL,9,0,1041,Olympique Lyon,720,FC Porto,away,0,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+6154,2004-03-26T23:00:00+00:00,2004-03-26,03/04,2003,FR1,30,0,1041,Olympique Lyon,417,OGC Nice,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+6355,2004-04-02T22:00:00+00:00,2004-04-02,03/04,2003,FR1,31,0,1041,Olympique Lyon,244,Olympique Marseille,home,1,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+290,2004-04-06T18:45:00+00:00,2004-04-06,03/04,2003,CL,10,0,1041,Olympique Lyon,720,FC Porto,home,2,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+6584,2004-04-10T22:00:00+00:00,2004-04-10,03/04,2003,FR1,32,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+6792,2004-04-23T22:00:00+00:00,2004-04-23,03/04,2003,FR1,33,0,1041,Olympique Lyon,273,Stade Rennais FC,home,3,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+3200003,2004-04-27T22:00:00+00:00,2004-04-27,03/04,2003,FS,15,1,3674,Mali,3670,Tunisia,away,0,1,regularly_terminated,90,6032,not in squad,False,,,,,,,,,,,,,0
+7006,2004-05-01T22:00:00+00:00,2004-05-01,03/04,2003,FR1,34,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,away,1,1,regularly_terminated,90,1234,played,True,72,0,,0,,0,0,0,0,0,0,1,1
+7206,2004-05-07T22:00:00+00:00,2004-05-07,03/04,2003,FR1,35,0,1041,Olympique Lyon,347,FC Metz,away,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+7252,2004-05-11T22:00:00+00:00,2004-05-11,03/04,2003,FR1,36,0,1041,Olympique Lyon,595,SC Bastia,home,1,0,regularly_terminated,90,1234,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+7282,2004-05-14T22:00:00+00:00,2004-05-14,03/04,2003,FR1,37,0,1041,Olympique Lyon,583,Paris Saint-Germain,away,0,1,regularly_terminated,90,1234,played,True,61,0,,0,,0,0,0,0,1,0,1,1
+7341,2004-05-22T22:00:00+00:00,2004-05-22,03/04,2003,FR1,38,0,1041,Olympique Lyon,1082,LOSC Lille,home,3,0,regularly_terminated,90,1234,played,True,90,1,,0,,1,0,1,0,0,3,0,1
+3542444,2004-05-28T12:00:00+00:00,2004-05-28,03/04,2003,FS,8,1,3674,Mali,3575,Morocco,home,0,0,regularly_terminated,90,6032,not in squad,False,,,,,,,,,,,,,0
+982295,2004-06-04T22:00:00+00:00,2004-06-04,04/05,2004,WMQ2,3,1,3674,Mali,9172,Liberia,away,0,1,regularly_terminated,90,6032,not in squad,False,,,,,,,,,,,,,0
+982296,2004-06-18T22:00:00+00:00,2004-06-18,04/05,2004,WMQ2,4,1,3674,Mali,3703,Zambia,home,1,1,regularly_terminated,90,6032,played,True,90,0,,0,,0,0,0,0,0,1,1,0
+982301,2004-07-03T22:00:00+00:00,2004-07-03,04/05,2004,WMQ2,5,1,3674,Mali,3702,Republic of the Congo,away,0,1,regularly_terminated,90,6032,played,True,53,0,,0,,0,0,0,0,0,0,1,0
+2689158,2004-07-31T18:45:00+00:00,2004-07-31,04/05,2004,FRCH,1,0,1041,Olympique Lyon,583,Paris Saint-Germain,away,8,7,penalty_shootout,120,1234,not in squad,False,,,,,,,,,,,,,0
+24141,2004-08-06T18:45:00+00:00,2004-08-06,04/05,2004,FR1,1,0,1041,Olympique Lyon,417,OGC Nice,away,1,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+24293,2004-08-14T18:00:00+00:00,2004-08-14,04/05,2004,FR1,2,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,home,1,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+3542441,2004-08-18T12:00:00+00:00,2004-08-18,04/05,2004,FS,2,1,3674,Mali,3854,Democratic Republic of the Congo,away,3,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+24104,2004-08-22T16:30:00+00:00,2004-08-22,04/05,2004,FR1,3,0,1041,Olympique Lyon,347,FC Metz,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+24294,2004-08-28T15:15:00+00:00,2004-08-28,04/05,2004,FR1,4,0,1041,Olympique Lyon,1082,LOSC Lille,home,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+982303,2004-09-04T22:00:00+00:00,2004-09-04,04/05,2004,WMQ2,6,1,3674,Mali,3499,Senegal,home,2,2,regularly_terminated,90,18851,not in squad,False,,,,,,,,,,,,,0
+24068,2004-09-11T18:30:00+00:00,2004-09-11,04/05,2004,FR1,5,0,1041,Olympique Lyon,273,Stade Rennais FC,away,2,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+27431,2004-09-15T18:45:00+00:00,2004-09-15,04/05,2004,CL,1,0,1041,Olympique Lyon,985,Manchester United,home,2,2,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+24295,2004-09-18T18:00:00+00:00,2004-09-18,04/05,2004,FR1,6,0,1041,Olympique Lyon,595,SC Bastia,home,0,0,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+24030,2004-09-21T19:00:00+00:00,2004-09-21,04/05,2004,FR1,7,0,1041,Olympique Lyon,415,FC Toulouse,away,2,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+24012,2004-09-25T15:15:00+00:00,2004-09-25,04/05,2004,FR1,8,0,1041,Olympique Lyon,162,AS Monaco,home,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+27433,2004-09-28T18:45:00+00:00,2004-09-28,04/05,2004,CL,2,0,1041,Olympique Lyon,197,AC Sparta Praha,away,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+24372,2004-10-03T19:00:00+00:00,2004-10-03,04/05,2004,FR1,9,0,1041,Olympique Lyon,618,AS Saint-Étienne,away,3,2,regularly_terminated,90,1234,played,True,75,0,,0,,0,0,0,0,0,1,2,1
+982307,2004-10-10T14:00:00+00:00,2004-10-10,04/05,2004,WMQ2,7,1,3674,Mali,3815,Togo,away,0,1,regularly_terminated,90,18851,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+24013,2004-10-15T18:00:00+00:00,2004-10-15,04/05,2004,FR1,10,0,1041,Olympique Lyon,1162,SM Caen,home,4,0,regularly_terminated,90,1234,played,True,90,1,,0,,0,0,0,0,0,4,0,1
+27434,2004-10-19T18:45:00+00:00,2004-10-19,04/05,2004,CL,3,0,1041,Olympique Lyon,36,Fenerbahce,away,3,1,regularly_terminated,90,1234,played,True,90,0,,1,,0,0,0,0,1,3,1,1
+24373,2004-10-23T15:15:00+00:00,2004-10-23,04/05,2004,FR1,11,0,1041,Olympique Lyon,2580,Istres Football Club,away,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+24298,2004-10-30T18:00:00+00:00,2004-10-30,04/05,2004,FR1,12,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,home,1,0,regularly_terminated,90,1234,played,True,65,0,,0,,0,0,0,0,0,0,0,1
+27436,2004-11-03T19:45:00+00:00,2004-11-03,04/05,2004,CL,4,0,1041,Olympique Lyon,36,Fenerbahce,home,4,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+24260,2004-11-06T19:00:00+00:00,2004-11-06,04/05,2004,FR1,13,0,1041,Olympique Lyon,826,RC Lens,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2683717,2004-11-10T18:00:00+00:00,2004-11-10,04/05,2004,FRL,2,0,1041,Olympique Lyon,1082,LOSC Lille,away,2,3,extra_time,120,1234,played,False,57,0,,0,,0,0,0,0,0,2,2,1
+24015,2004-11-13T16:15:00+00:00,2004-11-13,04/05,2004,FR1,14,0,1041,Olympique Lyon,995,FC Nantes,home,2,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+24129,2004-11-19T20:00:00+00:00,2004-11-19,04/05,2004,FR1,15,0,1041,Olympique Lyon,583,Paris Saint-Germain,away,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+27438,2004-11-23T19:45:00+00:00,2004-11-23,04/05,2004,CL,5,0,1041,Olympique Lyon,985,Manchester United,away,1,2,regularly_terminated,90,1234,played,True,90,1,,0,,0,0,0,0,0,1,2,1
+24016,2004-11-27T16:15:00+00:00,2004-11-27,04/05,2004,FR1,16,0,1041,Olympique Lyon,290,AJ Auxerre,home,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+24338,2004-12-04T19:00:00+00:00,2004-12-04,04/05,2004,FR1,17,0,1041,Olympique Lyon,1147,AC Ajaccio,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+27441,2004-12-08T19:45:00+00:00,2004-12-08,04/05,2004,CL,6,0,1041,Olympique Lyon,197,AC Sparta Praha,home,5,0,regularly_terminated,90,1234,played,True,56,0,,0,,0,0,0,0,0,3,0,1
+24056,2004-12-11T19:00:00+00:00,2004-12-11,04/05,2004,FR1,18,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,away,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+24036,2004-12-17T20:00:00+00:00,2004-12-17,04/05,2004,FR1,19,0,1041,Olympique Lyon,244,Olympique Marseille,home,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+2862044,2005-01-07T23:00:00+00:00,2005-01-07,04/05,2004,FRC,3,0,1041,Olympique Lyon,6372,ES Viry-Châtillon,away,2,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+24246,2005-01-12T19:30:00+00:00,2005-01-12,04/05,2004,FR1,20,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,away,2,0,regularly_terminated,90,1234,played,True,90,1,,0,,0,0,0,0,0,2,0,1
+24302,2005-01-15T19:00:00+00:00,2005-01-15,04/05,2004,FR1,21,0,1041,Olympique Lyon,347,FC Metz,home,2,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+24323,2005-01-23T20:00:00+00:00,2005-01-23,04/05,2004,FR1,22,0,1041,Olympique Lyon,1082,LOSC Lille,away,1,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,1,1,2,1
+24303,2005-01-26T17:00:00+00:00,2005-01-26,04/05,2004,FR1,23,0,1041,Olympique Lyon,273,Stade Rennais FC,home,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+24191,2005-02-01T16:00:00+00:00,2005-02-01,04/05,2004,FR1,24,0,1041,Olympique Lyon,595,SC Bastia,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+24304,2005-02-05T19:00:00+00:00,2005-02-05,04/05,2004,FR1,25,0,1041,Olympique Lyon,415,FC Toulouse,home,4,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+3542442,2005-02-09T13:00:00+00:00,2005-02-09,04/05,2004,FS,5,1,3674,Mali,3856,Guinea,away,2,2,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2859250,2005-02-12T23:00:00+00:00,2005-02-12,04/05,2004,FRC,4,0,1041,Olympique Lyon,415,FC Toulouse,away,2,1,regularly_terminated,90,1234,played,True,90,1,,0,,1,0,1,0,0,2,1,1
+24040,2005-02-18T20:00:00+00:00,2005-02-18,04/05,2004,FR1,26,0,1041,Olympique Lyon,162,AS Monaco,away,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+30833,2005-02-23T19:45:00+00:00,2005-02-23,04/05,2004,CL,7,0,1041,Olympique Lyon,86,SV Werder Bremen,away,3,0,regularly_terminated,90,1234,played,True,90,1,,0,,0,0,0,0,0,3,0,1
+24305,2005-02-26T16:15:00+00:00,2005-02-26,04/05,2004,FR1,27,0,1041,Olympique Lyon,618,AS Saint-Étienne,home,3,2,regularly_terminated,90,1234,played,True,88,0,,0,,0,0,0,0,1,3,1,1
+2856223,2005-02-28T23:00:00+00:00,2005-02-28,04/05,2004,FRC,5,0,1041,Olympique Lyon,3524,Clermont Foot 63,away,4,5,penalty_shootout,120,1234,played,True,120,0,,0,,0,0,0,0,0,1,1,1
+24364,2005-03-04T19:00:00+00:00,2005-03-04,04/05,2004,FR1,28,0,1041,Olympique Lyon,1162,SM Caen,away,0,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+30849,2005-03-08T19:45:00+00:00,2005-03-08,04/05,2004,CL,8,0,1041,Olympique Lyon,86,SV Werder Bremen,home,7,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,7,2,1
+24306,2005-03-12T16:15:00+00:00,2005-03-12,04/05,2004,FR1,29,0,1041,Olympique Lyon,2580,Istres Football Club,home,2,1,regularly_terminated,90,1234,not in squad,False,,,,,,,,,,,,,0
+24231,2005-03-19T19:00:00+00:00,2005-03-19,04/05,2004,FR1,30,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+982310,2005-03-25T23:00:00+00:00,2005-03-25,04/05,2004,WMQ2,8,1,3674,Mali,3815,Togo,home,1,2,regularly_terminated,90,12099,played,True,90,0,,0,,0,0,0,0,0,1,2,0
+24307,2005-04-02T18:00:00+00:00,2005-04-02,04/05,2004,FR1,31,0,1041,Olympique Lyon,826,RC Lens,home,1,0,regularly_terminated,90,1234,played,True,90,0,,1,,0,0,0,0,1,1,0,1
+31088,2005-04-05T18:45:00+00:00,2005-04-05,04/05,2004,CL,9,0,1041,Olympique Lyon,383,PSV Eindhoven,home,1,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+24289,2005-04-09T15:15:00+00:00,2005-04-09,04/05,2004,FR1,32,0,1041,Olympique Lyon,995,FC Nantes,away,2,2,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+31092,2005-04-13T18:45:00+00:00,2005-04-13,04/05,2004,CL,10,0,1041,Olympique Lyon,383,PSV Eindhoven,away,2,4,penalty_shootout,120,1234,played,True,120,0,,0,,0,0,0,0,1,1,1,1
+24308,2005-04-17T19:00:00+00:00,2005-04-17,04/05,2004,FR1,33,0,1041,Olympique Lyon,583,Paris Saint-Germain,home,0,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+24100,2005-04-24T19:00:00+00:00,2005-04-24,04/05,2004,FR1,34,0,1041,Olympique Lyon,290,AJ Auxerre,away,3,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,3,0,1
+24309,2005-05-08T19:00:00+00:00,2005-05-08,04/05,2004,FR1,35,0,1041,Olympique Lyon,1147,AC Ajaccio,home,2,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+24310,2005-05-15T19:00:00+00:00,2005-05-15,04/05,2004,FR1,36,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,home,5,1,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+24065,2005-05-21T18:45:00+00:00,2005-05-21,04/05,2004,FR1,37,0,1041,Olympique Lyon,244,Olympique Marseille,away,1,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+24311,2005-05-28T18:00:00+00:00,2005-05-28,04/05,2004,FR1,38,0,1041,Olympique Lyon,417,OGC Nice,home,0,0,regularly_terminated,90,1234,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+982311,2005-06-04T22:00:00+00:00,2005-06-04,04/05,2004,WMQ2,9,1,3674,Mali,9172,Liberia,home,4,1,regularly_terminated,90,12099,played,True,81,1,,0,,0,0,0,0,0,4,1,0
+2301264,2005-06-11T22:00:00+00:00,2005-06-11,04/05,2004,FS,4,1,3674,Mali,3614,Algeria,away,3,0,regularly_terminated,90,12099,not in squad,False,,,,,,,,,,,,,0
+982314,2005-06-17T22:00:00+00:00,2005-06-17,04/05,2004,WMQ2,10,1,3674,Mali,3703,Zambia,away,1,2,regularly_terminated,90,12099,played,True,90,0,,0,,0,0,0,0,1,1,2,0
+2689157,2005-07-27T18:00:00+00:00,2005-07-27,05/06,2005,FRCH,1,0,1041,Olympique Lyon,290,AJ Auxerre,away,4,1,regularly_terminated,90,460,played,False,30,0,,0,,0,0,0,0,0,2,0,1
+39211,2005-07-31T16:00:00+00:00,2005-07-31,05/06,2005,FR1,1,0,1041,Olympique Lyon,1164,Le Mans FC,away,2,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+39221,2005-08-07T18:45:00+00:00,2005-08-07,05/06,2005,FR1,2,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,home,1,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+39231,2005-08-14T18:45:00+00:00,2005-08-14,05/06,2005,FR1,3,0,1041,Olympique Lyon,244,Olympique Marseille,away,1,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+39238,2005-08-20T18:00:00+00:00,2005-08-20,05/06,2005,FR1,4,0,1041,Olympique Lyon,1159,AS Nancy-Lorraine,home,1,0,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+39251,2005-08-28T18:45:00+00:00,2005-08-28,05/06,2005,FR1,5,0,1041,Olympique Lyon,290,AJ Auxerre,away,2,0,regularly_terminated,90,460,played,True,90,1,,0,,0,0,0,0,1,2,0,1
+982318,2005-09-02T22:00:00+00:00,2005-09-02,04/05,2004,WMQ2,11,1,3674,Mali,3702,Republic of the Congo,home,2,0,regularly_terminated,90,12099,not in squad,False,,,,,,,,,,,,,0
+39252,2005-09-10T15:15:00+00:00,2005-09-10,05/06,2005,FR1,6,0,1041,Olympique Lyon,162,AS Monaco,home,2,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+35585,2005-09-13T18:45:00+00:00,2005-09-13,05/06,2005,CL,1,0,1041,Olympique Lyon,418,Real Madrid,home,3,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,3,0,1
+39262,2005-09-17T15:15:00+00:00,2005-09-17,05/06,2005,FR1,7,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,away,1,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+39281,2005-09-22T18:45:00+00:00,2005-09-22,05/06,2005,FR1,8,0,1041,Olympique Lyon,826,RC Lens,home,1,1,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+39291,2005-09-25T16:00:00+00:00,2005-09-25,05/06,2005,FR1,9,0,1041,Olympique Lyon,995,FC Nantes,away,1,0,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+35642,2005-09-28T18:45:00+00:00,2005-09-28,05/06,2005,CL,2,0,1041,Olympique Lyon,195,Rosenborg BK,away,1,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+39294,2005-10-02T16:00:00+00:00,2005-10-02,05/06,2005,FR1,10,0,1041,Olympique Lyon,273,Stade Rennais FC,away,3,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,3,1,1
+982321,2005-10-07T22:00:00+00:00,2005-10-07,04/05,2004,WMQ2,12,1,3674,Mali,3499,Senegal,away,0,3,regularly_terminated,90,12099,not in squad,False,,,,,,,,,,,,,0
+39305,2005-10-16T16:00:00+00:00,2005-10-16,05/06,2005,FR1,11,0,1041,Olympique Lyon,1147,AC Ajaccio,home,3,2,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+35644,2005-10-19T18:45:00+00:00,2005-10-19,05/06,2005,CL,3,0,1041,Olympique Lyon,683,Olympiacos Piraeus,home,2,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+39315,2005-10-22T15:15:00+00:00,2005-10-22,05/06,2005,FR1,12,0,1041,Olympique Lyon,347,FC Metz,away,4,0,regularly_terminated,90,460,played,True,71,0,,0,,0,0,0,0,0,4,0,1
+2683572,2005-10-25T19:00:00+00:00,2005-10-25,05/06,2005,FRL,2,0,1041,Olympique Lyon,995,FC Nantes,away,4,5,penalty_shootout,120,460,played,True,120,0,,0,,0,0,0,0,1,1,1,1
+39325,2005-10-29T18:00:00+00:00,2005-10-29,05/06,2005,FR1,13,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,home,1,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+35645,2005-11-01T19:45:00+00:00,2005-11-01,05/06,2005,CL,4,0,1041,Olympique Lyon,683,Olympiacos Piraeus,away,4,1,regularly_terminated,90,460,played,True,90,1,,0,,0,0,0,0,0,4,1,1
+39340,2005-11-05T17:15:00+00:00,2005-11-05,05/06,2005,FR1,14,0,1041,Olympique Lyon,415,FC Toulouse,away,1,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+39346,2005-11-19T20:00:00+00:00,2005-11-19,05/06,2005,FR1,15,0,1041,Olympique Lyon,1095,ESTAC Troyes,home,2,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+35647,2005-11-23T19:45:00+00:00,2005-11-23,05/06,2005,CL,5,0,1041,Olympique Lyon,418,Real Madrid,away,1,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+39356,2005-11-26T20:00:00+00:00,2005-11-26,05/06,2005,FR1,16,0,1041,Olympique Lyon,417,OGC Nice,away,1,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+39366,2005-12-03T17:15:00+00:00,2005-12-03,05/06,2005,FR1,17,0,1041,Olympique Lyon,583,Paris Saint-Germain,home,2,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+35649,2005-12-06T19:45:00+00:00,2005-12-06,05/06,2005,CL,6,0,1041,Olympique Lyon,195,Rosenborg BK,home,2,1,regularly_terminated,90,460,in squad,False,,,,,,,,,,,,,0
+39380,2005-12-11T21:00:00+00:00,2005-12-11,05/06,2005,FR1,18,0,1041,Olympique Lyon,618,AS Saint-Étienne,away,0,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+39386,2005-12-16T20:45:00+00:00,2005-12-16,05/06,2005,FR1,19,0,1041,Olympique Lyon,1082,LOSC Lille,home,1,3,regularly_terminated,90,460,played,True,45,0,,0,,0,0,0,0,0,0,1,1
+39401,2006-01-04T18:15:00+00:00,2006-01-04,05/06,2005,FR1,20,0,1041,Olympique Lyon,667,RC Strasbourg Alsace,away,4,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+2855529,2006-01-08T14:45:00+00:00,2006-01-08,05/06,2005,FRC,3,0,1041,Olympique Lyon,1290,Grenoble Foot 38,away,4,0,regularly_terminated,90,460,played,True,90,1,,0,,0,0,0,0,0,4,0,1
+39405,2006-01-11T21:00:00+00:00,2006-01-11,05/06,2005,FR1,21,0,1041,Olympique Lyon,244,Olympique Marseille,home,2,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+39417,2006-01-14T17:15:00+00:00,2006-01-14,05/06,2005,FR1,22,0,1041,Olympique Lyon,1159,AS Nancy-Lorraine,away,2,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,2,0,1
+39425,2006-01-22T20:45:00+00:00,2006-01-22,05/06,2005,FR1,23,0,1041,Olympique Lyon,290,AJ Auxerre,home,1,1,regularly_terminated,90,460,played,True,90,1,,0,,0,0,0,0,0,1,1,1
+2855541,2006-02-01T17:00:00+00:00,2006-02-01,05/06,2005,FRC,4,0,1041,Olympique Lyon,1147,AC Ajaccio,away,2,1,extra_time,120,460,not in squad,False,,,,,,,,,,,,,0
+39444,2006-02-05T21:00:00+00:00,2006-02-05,05/06,2005,FR1,25,0,1041,Olympique Lyon,40,FC Girondins Bordeaux,home,0,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+39455,2006-02-11T17:15:00+00:00,2006-02-11,05/06,2005,FR1,26,0,1041,Olympique Lyon,826,RC Lens,away,1,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+39463,2006-02-17T20:45:00+00:00,2006-02-17,05/06,2005,FR1,27,0,1041,Olympique Lyon,995,FC Nantes,home,3,1,regularly_terminated,90,460,played,True,90,1,,0,,0,0,0,0,0,3,1,1
+49845,2006-02-21T19:45:00+00:00,2006-02-21,05/06,2005,CL,7,0,1041,Olympique Lyon,383,PSV Eindhoven,away,1,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+39476,2006-02-25T20:00:00+00:00,2006-02-25,05/06,2005,FR1,28,0,1041,Olympique Lyon,273,Stade Rennais FC,home,1,4,regularly_terminated,90,460,played,False,45,0,,0,,0,0,0,0,0,0,2,1
+39482,2006-03-04T20:00:00+00:00,2006-03-04,05/06,2005,FR1,29,0,1041,Olympique Lyon,1147,AC Ajaccio,away,3,1,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+49853,2006-03-08T19:45:00+00:00,2006-03-08,05/06,2005,CL,8,0,1041,Olympique Lyon,383,PSV Eindhoven,home,4,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+39495,2006-03-11T20:00:00+00:00,2006-03-11,05/06,2005,FR1,30,0,1041,Olympique Lyon,347,FC Metz,home,4,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+39508,2006-03-18T19:00:00+00:00,2006-03-18,05/06,2005,FR1,31,0,1041,Olympique Lyon,750,FC Sochaux-Montbéliard,away,4,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,4,0,1
+2855550,2006-03-20T23:00:00+00:00,2006-03-20,05/06,2005,FRC,5,0,1041,Olympique Lyon,595,SC Bastia,home,1,0,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+39516,2006-03-25T16:15:00+00:00,2006-03-25,05/06,2005,FR1,32,0,1041,Olympique Lyon,415,FC Toulouse,home,1,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+53420,2006-03-29T18:45:00+00:00,2006-03-29,05/06,2005,CL,9,0,1041,Olympique Lyon,5,AC Milan,home,0,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+39531,2006-04-01T18:00:00+00:00,2006-04-01,05/06,2005,FR1,33,0,1041,Olympique Lyon,1095,ESTAC Troyes,away,1,0,regularly_terminated,90,460,played,True,74,0,,0,,0,0,0,0,0,0,0,1
+53424,2006-04-04T18:45:00+00:00,2006-04-04,05/06,2005,CL,10,0,1041,Olympique Lyon,5,AC Milan,away,1,3,regularly_terminated,90,460,played,True,90,1,,0,,0,0,0,0,0,1,3,1
+39536,2006-04-08T18:00:00+00:00,2006-04-08,05/06,2005,FR1,34,0,1041,Olympique Lyon,417,OGC Nice,home,2,1,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+2855557,2006-04-10T22:00:00+00:00,2006-04-10,05/06,2005,FRC,6,0,1041,Olympique Lyon,244,Olympique Marseille,home,1,2,regularly_terminated,90,460,played,True,70,0,,0,,0,0,0,0,0,1,2,1
+39547,2006-04-15T18:00:00+00:00,2006-04-15,05/06,2005,FR1,35,0,1041,Olympique Lyon,583,Paris Saint-Germain,away,1,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+39437,2006-04-23T18:00:00+00:00,2006-04-23,05/06,2005,FR1,24,0,1041,Olympique Lyon,162,AS Monaco,away,1,2,regularly_terminated,90,460,played,True,68,0,,0,,0,0,0,0,1,0,2,1
+39556,2006-04-30T19:00:00+00:00,2006-04-30,05/06,2005,FR1,36,0,1041,Olympique Lyon,618,AS Saint-Étienne,home,4,0,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,4,0,1
+39588,2006-05-06T18:00:00+00:00,2006-05-06,05/06,2005,FR1,37,0,1041,Olympique Lyon,1082,LOSC Lille,away,0,4,regularly_terminated,90,460,not in squad,False,,,,,,,,,,,,,0
+39603,2006-05-13T18:00:00+00:00,2006-05-13,05/06,2005,FR1,38,0,1041,Olympique Lyon,1164,Le Mans FC,home,8,1,regularly_terminated,90,460,played,True,90,0,,2,,0,0,0,0,0,8,1,1
+3542440,2006-05-28T12:00:00+00:00,2006-05-28,05/06,2005,FS,7,1,3674,Mali,3575,Morocco,away,1,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2676855,2006-07-30T15:45:00+00:00,2006-07-30,06/07,2006,FRCH,1,0,1041,Olympique Lyon,583,Paris Saint-Germain,home,6,5,penalty_shootout,120,460,played,True,120,0,,0,,0,0,0,0,0,1,1,1
+57656,2006-08-04T19:00:00+00:00,2006-08-04,06/07,2006,FR1,1,0,1041,Olympique Lyon,995,FC Nantes,away,3,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+57667,2006-08-12T18:00:00+00:00,2006-08-12,06/07,2006,FR1,2,0,1041,Olympique Lyon,415,FC Toulouse,home,1,1,regularly_terminated,90,460,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3201461,2006-08-15T22:00:00+00:00,2006-08-15,06/07,2006,FS,48,1,3674,Mali,3670,Tunisia,home,1,0,regularly_terminated,90,5811,not in squad,False,,,,,,,,,,,,,0
+58421,2006-08-27T17:00:00+00:00,2006-08-27,06/07,2006,ES1,1,0,418,Real Madrid,1050,Villarreal CF,home,0,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1168416,2006-09-02T22:00:00+00:00,2006-09-02,06/07,2006,AFCQ,1,1,3674,Mali,6187,Sierra Leone,away,0,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+58431,2006-09-10T17:00:00+00:00,2006-09-10,06/07,2006,ES1,2,0,418,Real Madrid,3368,Levante UD,away,4,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+64824,2006-09-13T18:45:00+00:00,2006-09-13,06/07,2006,CL,1,0,418,Real Madrid,1041,Olympique Lyon,away,0,2,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+58443,2006-09-17T19:00:00+00:00,2006-09-17,06/07,2006,ES1,3,0,418,Real Madrid,681,Real Sociedad,home,2,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+58447,2006-09-23T20:00:00+00:00,2006-09-23,06/07,2006,ES1,4,0,418,Real Madrid,150,Real Betis Balompié,away,1,0,regularly_terminated,90,518,played,True,90,1,,0,,0,0,0,0,0,1,0,1
+64839,2006-09-26T18:45:00+00:00,2006-09-26,06/07,2006,CL,2,0,418,Real Madrid,338,Dynamo Kyiv,home,5,1,regularly_terminated,90,518,played,True,90,0,,1,,0,0,0,0,0,5,1,1
+58459,2006-10-01T16:00:00+00:00,2006-10-01,06/07,2006,ES1,5,0,418,Real Madrid,13,Atlético de Madrid,home,1,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+3152367,2006-10-07T22:00:00+00:00,2006-10-07,06/07,2006,AFCQ,2,1,3674,Mali,3815,Togo,away,1,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+58469,2006-10-14T18:00:00+00:00,2006-10-14,06/07,2006,ES1,6,0,418,Real Madrid,3709,Getafe CF,away,0,1,regularly_terminated,90,518,played,True,45,0,,0,,0,0,0,0,1,0,0,1
+66352,2006-10-17T18:45:00+00:00,2006-10-17,06/07,2006,CL,3,0,418,Real Madrid,301,FCSB,away,4,1,regularly_terminated,90,518,played,True,90,0,,1,,0,0,0,0,0,4,1,1
+58485,2006-10-22T19:00:00+00:00,2006-10-22,06/07,2006,ES1,7,0,418,Real Madrid,131,FC Barcelona,home,2,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+2283303,2006-10-25T18:00:00+00:00,2006-10-25,06/07,2006,CDR,4,0,418,Real Madrid,4050,Écija Balompié,away,1,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+58490,2006-10-28T20:00:00+00:00,2006-10-28,06/07,2006,ES1,8,0,418,Real Madrid,5648,Gimnàstic de Tarragona,away,3,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+66353,2006-11-01T20:45:00+00:00,2006-11-01,06/07,2006,CL,4,0,418,Real Madrid,301,FCSB,home,1,0,regularly_terminated,90,518,played,True,59,0,,0,,0,0,0,0,0,0,0,1
+58501,2006-11-05T19:00:00+00:00,2006-11-05,06/07,2006,ES1,9,0,418,Real Madrid,940,Celta de Vigo,home,1,2,regularly_terminated,90,518,played,True,45,0,,0,,0,0,0,0,1,1,1,1
+2283287,2006-11-09T20:00:00+00:00,2006-11-09,06/07,2006,CDR,5,0,418,Real Madrid,4050,Écija Balompié,home,5,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+58512,2006-11-12T19:00:00+00:00,2006-11-12,06/07,2006,ES1,10,0,418,Real Madrid,331,CA Osasuna,away,4,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+3542425,2006-11-14T13:00:00+00:00,2006-11-14,06/07,2006,FS,3,1,3674,Mali,3702,Republic of the Congo,away,1,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+58520,2006-11-18T20:00:00+00:00,2006-11-18,06/07,2006,ES1,11,0,418,Real Madrid,630,Racing Santander,home,3,1,regularly_terminated,90,518,played,True,90,1,,0,,0,0,0,0,1,3,1,1
+66355,2006-11-21T20:45:00+00:00,2006-11-21,06/07,2006,CL,5,0,418,Real Madrid,1041,Olympique Lyon,home,2,2,regularly_terminated,90,518,played,True,90,1,,0,,0,0,0,0,0,2,2,1
+58535,2006-11-26T18:00:00+00:00,2006-11-26,06/07,2006,ES1,12,0,418,Real Madrid,1049,Valencia CF,away,1,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+58541,2006-12-03T18:00:00+00:00,2006-12-03,06/07,2006,ES1,13,0,418,Real Madrid,621,Athletic Bilbao,home,2,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+66357,2006-12-06T20:45:00+00:00,2006-12-06,06/07,2006,CL,6,0,418,Real Madrid,338,Dynamo Kyiv,away,2,2,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+58554,2006-12-10T18:00:00+00:00,2006-12-10,06/07,2006,ES1,14,0,418,Real Madrid,368,Sevilla FC,away,1,2,regularly_terminated,90,518,not in squad,False,,,,,,,,,,,,,0
+58558,2006-12-17T18:00:00+00:00,2006-12-17,06/07,2006,ES1,15,0,418,Real Madrid,714,RCD Espanyol Barcelona,away,1,0,regularly_terminated,90,518,played,False,19,0,,0,,0,0,0,0,0,0,0,1
+58572,2006-12-20T18:00:00+00:00,2006-12-20,06/07,2006,ES1,16,0,418,Real Madrid,2867,Recreativo Huelva,home,0,3,regularly_terminated,90,518,not in squad,False,,,,,,,,,,,,,0
+58580,2007-01-07T18:00:00+00:00,2007-01-07,06/07,2006,ES1,17,0,418,Real Madrid,897,Deportivo A Coruña,away,0,2,regularly_terminated,90,518,in squad,False,,,,,,,,,,,,,0
+2283286,2007-01-11T20:00:00+00:00,2007-01-11,06/07,2006,CDR,6,0,418,Real Madrid,150,Real Betis Balompié,away,0,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+58591,2007-01-14T18:00:00+00:00,2007-01-14,06/07,2006,ES1,18,0,418,Real Madrid,142,Real Zaragoza,home,1,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+2283278,2007-01-18T20:00:00+00:00,2007-01-18,06/07,2006,CDR,7,0,418,Real Madrid,150,Real Betis Balompié,home,1,1,regularly_terminated,90,518,played,True,84,0,,0,,0,0,0,0,0,1,1,1
+58602,2007-01-21T18:00:00+00:00,2007-01-21,06/07,2006,ES1,19,0,418,Real Madrid,237,RCD Mallorca,away,1,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+58614,2007-01-28T18:00:00+00:00,2007-01-28,06/07,2006,ES1,20,0,418,Real Madrid,1050,Villarreal CF,away,0,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+58621,2007-02-04T18:00:00+00:00,2007-02-04,06/07,2006,ES1,21,0,418,Real Madrid,3368,Levante UD,home,0,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+3542426,2007-02-06T18:00:00+00:00,2007-02-06,06/07,2006,FS,5,1,3674,Mali,3851,Lithuania,away,3,1,regularly_terminated,90,5811,played,True,90,1,,0,,0,0,0,0,0,3,1,0
+58634,2007-02-10T19:00:00+00:00,2007-02-10,06/07,2006,ES1,22,0,418,Real Madrid,681,Real Sociedad,away,2,1,regularly_terminated,90,518,played,False,24,0,,0,,0,0,0,0,0,0,0,1
+58640,2007-02-17T19:00:00+00:00,2007-02-17,06/07,2006,ES1,23,0,418,Real Madrid,150,Real Betis Balompié,home,0,0,regularly_terminated,90,518,not in squad,False,,,,,,,,,,,,,0
+66500,2007-02-20T20:45:00+00:00,2007-02-20,06/07,2006,CL,7,0,418,Real Madrid,27,FC Bayern Munich,home,3,2,regularly_terminated,90,518,not in squad,False,,,,,,,,,,,,,0
+58646,2007-02-25T18:00:00+00:00,2007-02-25,06/07,2006,ES1,24,0,418,Real Madrid,13,Atlético de Madrid,away,1,1,regularly_terminated,90,518,played,False,36,0,,0,,0,0,0,0,1,1,0,1
+58660,2007-03-04T18:00:00+00:00,2007-03-04,06/07,2006,ES1,25,0,418,Real Madrid,3709,Getafe CF,home,1,1,regularly_terminated,90,518,not in squad,False,,,,,,,,,,,,,0
+67337,2007-03-07T20:45:00+00:00,2007-03-07,06/07,2006,CL,8,0,418,Real Madrid,27,FC Bayern Munich,away,1,2,regularly_terminated,90,518,played,True,82,0,,0,,0,0,0,0,0,0,2,1
+58667,2007-03-10T21:00:00+00:00,2007-03-10,06/07,2006,ES1,26,0,418,Real Madrid,131,FC Barcelona,away,3,3,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,3,3,1
+58680,2007-03-18T18:00:00+00:00,2007-03-18,06/07,2006,ES1,27,0,418,Real Madrid,5648,Gimnàstic de Tarragona,home,2,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3152369,2007-03-24T23:00:00+00:00,2007-03-24,06/07,2006,AFCQ,3,1,3674,Mali,3955,Benin,away,1,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+58689,2007-04-01T17:00:00+00:00,2007-04-01,06/07,2006,ES1,28,0,418,Real Madrid,940,Celta de Vigo,away,2,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+58701,2007-04-08T17:00:00+00:00,2007-04-08,06/07,2006,ES1,29,0,418,Real Madrid,331,CA Osasuna,home,2,0,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+58714,2007-04-14T18:00:00+00:00,2007-04-14,06/07,2006,ES1,30,0,418,Real Madrid,630,Racing Santander,away,1,2,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+58720,2007-04-21T20:00:00+00:00,2007-04-21,06/07,2006,ES1,31,0,418,Real Madrid,1049,Valencia CF,home,2,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+58726,2007-04-29T19:00:00+00:00,2007-04-29,06/07,2006,ES1,32,0,418,Real Madrid,621,Athletic Bilbao,away,4,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,4,1,1
+58741,2007-05-06T19:00:00+00:00,2007-05-06,06/07,2006,ES1,33,0,418,Real Madrid,368,Sevilla FC,home,3,2,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+58752,2007-05-12T18:00:00+00:00,2007-05-12,06/07,2006,ES1,34,0,418,Real Madrid,714,RCD Espanyol Barcelona,home,4,3,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,4,3,1
+58762,2007-05-20T17:00:00+00:00,2007-05-20,06/07,2006,ES1,35,0,418,Real Madrid,2867,Recreativo Huelva,away,3,2,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+58771,2007-05-26T18:00:00+00:00,2007-05-26,06/07,2006,ES1,36,0,418,Real Madrid,897,Deportivo A Coruña,home,3,1,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+3152371,2007-06-02T22:00:00+00:00,2007-06-02,06/07,2006,AFCQ,4,1,3674,Mali,3955,Benin,away,0,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+3542052,2007-06-09T12:00:00+00:00,2007-06-09,06/07,2006,FS,6,1,3674,Mali,5872,Burkina Faso,away,1,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+58785,2007-06-09T19:00:00+00:00,2007-06-09,06/07,2006,ES1,37,0,418,Real Madrid,142,Real Zaragoza,away,2,2,regularly_terminated,90,518,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+3152373,2007-06-16T22:00:00+00:00,2007-06-16,06/07,2006,AFCQ,5,1,3674,Mali,6187,Sierra Leone,away,6,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+58791,2007-06-17T19:00:00+00:00,2007-06-17,06/07,2006,ES1,38,0,418,Real Madrid,237,RCD Mallorca,home,3,1,regularly_terminated,90,518,played,True,90,1,,0,,0,0,0,0,0,3,1,1
+1059339,2007-08-11T20:00:00+00:00,2007-08-11,07/08,2007,SUC,1,0,418,Real Madrid,368,Sevilla FC,away,0,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+1059341,2007-08-19T20:00:00+00:00,2007-08-19,07/08,2007,SUC,2,0,418,Real Madrid,368,Sevilla FC,home,3,5,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,3,5,1
+3542048,2007-08-22T12:00:00+00:00,2007-08-22,07/08,2007,FS,1,1,3674,Mali,5872,Burkina Faso,away,3,2,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+78789,2007-08-25T18:00:00+00:00,2007-08-25,07/08,2007,ES1,1,0,418,Real Madrid,13,Atlético de Madrid,home,2,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+78802,2007-09-02T18:00:00+00:00,2007-09-02,07/08,2007,ES1,2,0,418,Real Madrid,1050,Villarreal CF,away,5,0,regularly_terminated,90,555,played,True,75,0,,0,,0,0,0,0,0,4,0,1
+78810,2007-09-15T18:00:00+00:00,2007-09-15,07/08,2007,ES1,3,0,418,Real Madrid,3302,UD Almería,home,3,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+83324,2007-09-18T17:45:00+00:00,2007-09-18,07/08,2007,CL,1,0,418,Real Madrid,86,SV Werder Bremen,home,2,1,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+78821,2007-09-23T19:00:00+00:00,2007-09-23,07/08,2007,ES1,4,0,418,Real Madrid,366,Real Valladolid CF,away,1,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+78830,2007-09-27T20:00:00+00:00,2007-09-27,07/08,2007,ES1,5,0,418,Real Madrid,150,Real Betis Balompié,home,2,0,regularly_terminated,90,555,played,True,90,0,,1,,0,0,0,0,0,2,0,1
+78838,2007-09-30T17:00:00+00:00,2007-09-30,07/08,2007,ES1,6,0,418,Real Madrid,3709,Getafe CF,away,1,0,regularly_terminated,90,555,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+83349,2007-10-03T17:45:00+00:00,2007-10-03,07/08,2007,CL,2,0,418,Real Madrid,398,SS Lazio,away,2,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+78849,2007-10-07T15:00:00+00:00,2007-10-07,07/08,2007,ES1,7,0,418,Real Madrid,2867,Recreativo Huelva,home,2,0,regularly_terminated,90,555,played,True,67,0,,0,,0,0,0,0,0,0,0,1
+3152375,2007-10-11T22:00:00+00:00,2007-10-11,06/07,2006,AFCQ,6,1,3674,Mali,3815,Togo,away,2,0,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+78858,2007-10-20T20:00:00+00:00,2007-10-20,07/08,2007,ES1,8,0,418,Real Madrid,714,RCD Espanyol Barcelona,away,1,2,regularly_terminated,90,555,played,True,84,0,,0,,0,0,0,0,0,0,2,1
+83360,2007-10-24T17:45:00+00:00,2007-10-24,07/08,2007,CL,3,0,418,Real Madrid,683,Olympiacos Piraeus,home,4,2,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+78870,2007-10-28T16:00:00+00:00,2007-10-28,07/08,2007,ES1,9,0,418,Real Madrid,897,Deportivo A Coruña,home,3,1,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+78881,2007-10-31T20:00:00+00:00,2007-10-31,07/08,2007,ES1,10,0,418,Real Madrid,1049,Valencia CF,away,5,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,5,1,1
+78892,2007-11-03T21:00:00+00:00,2007-11-03,07/08,2007,ES1,11,0,418,Real Madrid,368,Sevilla FC,away,0,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,1,0,2,1
+83367,2007-11-06T19:45:00+00:00,2007-11-06,07/08,2007,CL,4,0,418,Real Madrid,683,Olympiacos Piraeus,away,0,0,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+78899,2007-11-11T18:00:00+00:00,2007-11-11,07/08,2007,ES1,12,0,418,Real Madrid,237,RCD Mallorca,home,4,3,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,1,4,3,1
+3542423,2007-11-17T13:00:00+00:00,2007-11-17,07/08,2007,FS,3,1,3674,Mali,3499,Senegal,away,2,3,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+2301255,2007-11-19T23:00:00+00:00,2007-11-19,07/08,2007,FS,2,1,3674,Mali,3614,Algeria,away,2,3,regularly_terminated,90,5811,played,True,90,0,,0,,0,0,0,0,0,2,3,0
+78908,2007-11-24T21:00:00+00:00,2007-11-24,07/08,2007,ES1,13,0,418,Real Madrid,171,Real Murcia CF,away,1,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+83388,2007-11-28T19:45:00+00:00,2007-11-28,07/08,2007,CL,5,0,418,Real Madrid,86,SV Werder Bremen,away,2,3,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,1,2,3,1
+78920,2007-12-01T19:00:00+00:00,2007-12-01,07/08,2007,ES1,14,0,418,Real Madrid,630,Racing Santander,home,3,1,regularly_terminated,90,555,played,True,70,0,,0,,0,0,0,0,0,3,0,1
+78926,2007-12-08T21:00:00+00:00,2007-12-08,07/08,2007,ES1,15,0,418,Real Madrid,621,Athletic Bilbao,away,1,0,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+83394,2007-12-11T19:45:00+00:00,2007-12-11,07/08,2007,CL,6,0,418,Real Madrid,398,SS Lazio,home,3,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+78940,2007-12-16T20:00:00+00:00,2007-12-16,07/08,2007,ES1,16,0,418,Real Madrid,331,CA Osasuna,home,2,0,regularly_terminated,90,555,played,True,74,0,,0,,0,0,0,0,0,1,0,1
+86915,2007-12-19T19:45:00+00:00,2007-12-19,07/08,2007,CDR,4,0,418,Real Madrid,12502,Alicante CF (- 2014),away,1,1,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+78947,2007-12-23T18:00:00+00:00,2007-12-23,07/08,2007,ES1,17,0,418,Real Madrid,131,FC Barcelona,away,1,0,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,1,0,1
+87622,2008-01-02T19:00:00+00:00,2008-01-02,07/08,2007,CDR,5,0,418,Real Madrid,12502,Alicante CF (- 2014),home,2,1,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+78959,2008-01-06T18:00:00+00:00,2008-01-06,07/08,2007,ES1,18,0,418,Real Madrid,142,Real Zaragoza,home,2,0,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+3542424,2008-01-10T13:00:00+00:00,2008-01-10,07/08,2007,FS,5,1,3674,Mali,3672,Egypt,away,0,1,regularly_terminated,90,5811,played,False,19,0,,0,,0,0,0,0,0,0,0,0
+88425,2008-01-10T21:00:00+00:00,2008-01-10,07/08,2007,CDR,6,0,418,Real Madrid,237,RCD Mallorca,away,1,2,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+78969,2008-01-13T18:00:00+00:00,2008-01-13,07/08,2007,ES1,19,0,418,Real Madrid,3368,Levante UD,away,2,0,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+88433,2008-01-16T20:00:00+00:00,2008-01-16,07/08,2007,CDR,7,0,418,Real Madrid,237,RCD Mallorca,home,0,1,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+78975,2008-01-20T18:00:00+00:00,2008-01-20,07/08,2007,ES1,20,0,418,Real Madrid,13,Atlético de Madrid,away,2,0,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+87341,2008-01-21T19:30:00+00:00,2008-01-21,2008,2007,AFCN,1,1,3674,Mali,3955,Benin,away,1,0,regularly_terminated,90,5811,played,True,90,0,,0,,0,0,0,0,1,1,0,0
+87349,2008-01-25T19:30:00+00:00,2008-01-25,2008,2007,AFCN,2,1,3674,Mali,3444,Nigeria,away,0,0,regularly_terminated,90,5811,played,True,90,0,,0,,0,0,0,0,1,0,0,0
+78989,2008-01-27T20:00:00+00:00,2008-01-27,07/08,2007,ES1,21,0,418,Real Madrid,1050,Villarreal CF,home,3,2,regularly_terminated,90,555,not in squad,False,,,,,,,,,,,,,0
+87357,2008-01-29T17:00:00+00:00,2008-01-29,2008,2007,AFCN,3,1,3674,Mali,3591,Ivory Coast,away,0,3,regularly_terminated,90,5811,in squad,False,,,,,,,,,,,,,0
+78994,2008-02-02T19:00:00+00:00,2008-02-02,07/08,2007,ES1,22,0,418,Real Madrid,3302,UD Almería,away,0,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+79010,2008-02-10T18:00:00+00:00,2008-02-10,07/08,2007,ES1,23,0,418,Real Madrid,366,Real Valladolid CF,home,7,0,regularly_terminated,90,555,played,False,33,0,,0,,0,0,0,0,0,2,0,1
+79016,2008-02-16T19:00:00+00:00,2008-02-16,07/08,2007,ES1,24,0,418,Real Madrid,150,Real Betis Balompié,away,1,2,regularly_terminated,90,555,in squad,False,,,,,,,,,,,,,0
+88390,2008-02-19T19:45:00+00:00,2008-02-19,07/08,2007,CL,7,0,418,Real Madrid,12,AS Roma,away,1,2,regularly_terminated,90,555,played,True,78,0,,0,,0,0,0,0,1,1,2,1
+79030,2008-02-24T20:00:00+00:00,2008-02-24,07/08,2007,ES1,25,0,418,Real Madrid,3709,Getafe CF,home,0,1,regularly_terminated,90,555,in squad,False,,,,,,,,,,,,,0
+79041,2008-03-01T19:00:00+00:00,2008-03-01,07/08,2007,ES1,26,0,418,Real Madrid,2867,Recreativo Huelva,away,3,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,3,2,1
+88398,2008-03-05T19:45:00+00:00,2008-03-05,07/08,2007,CL,8,0,418,Real Madrid,12,AS Roma,home,1,2,regularly_terminated,90,555,played,True,61,0,,0,,0,0,0,0,0,0,0,1
+79049,2008-03-08T19:00:00+00:00,2008-03-08,07/08,2007,ES1,27,0,418,Real Madrid,714,RCD Espanyol Barcelona,home,2,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+79057,2008-03-15T19:00:00+00:00,2008-03-15,07/08,2007,ES1,28,0,418,Real Madrid,897,Deportivo A Coruña,away,0,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+79070,2008-03-23T18:00:00+00:00,2008-03-23,07/08,2007,ES1,29,0,418,Real Madrid,1049,Valencia CF,home,2,3,regularly_terminated,90,555,in squad,False,,,,,,,,,,,,,0
+79079,2008-03-30T19:00:00+00:00,2008-03-30,07/08,2007,ES1,30,0,418,Real Madrid,368,Sevilla FC,home,3,1,regularly_terminated,90,555,played,False,16,0,,0,,0,0,0,0,1,0,0,1
+79088,2008-04-05T20:00:00+00:00,2008-04-05,07/08,2007,ES1,31,0,418,Real Madrid,237,RCD Mallorca,away,1,1,regularly_terminated,90,555,played,False,21,0,,0,,0,0,0,0,0,0,1,1
+79100,2008-04-13T17:00:00+00:00,2008-04-13,07/08,2007,ES1,32,0,418,Real Madrid,171,Real Murcia CF,home,1,0,regularly_terminated,90,555,played,False,2,0,,0,,0,0,0,0,0,0,0,1
+79110,2008-04-20T17:00:00+00:00,2008-04-20,07/08,2007,ES1,33,0,418,Real Madrid,630,Racing Santander,away,2,0,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+79120,2008-04-27T19:00:00+00:00,2008-04-27,07/08,2007,ES1,34,0,418,Real Madrid,621,Athletic Bilbao,home,3,0,regularly_terminated,90,555,in squad,False,,,,,,,,,,,,,0
+79124,2008-05-04T19:00:00+00:00,2008-05-04,07/08,2007,ES1,35,0,418,Real Madrid,331,CA Osasuna,away,2,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+79140,2008-05-07T20:00:00+00:00,2008-05-07,07/08,2007,ES1,36,0,418,Real Madrid,131,FC Barcelona,home,4,1,regularly_terminated,90,555,played,True,90,0,,1,,0,0,0,0,0,4,1,1
+79153,2008-05-11T19:00:00+00:00,2008-05-11,07/08,2007,ES1,37,0,418,Real Madrid,142,Real Zaragoza,away,2,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,2,1
+79159,2008-05-18T19:00:00+00:00,2008-05-18,07/08,2007,ES1,38,0,418,Real Madrid,3368,Levante UD,home,5,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,5,2,1
+914340,2008-06-01T18:00:00+00:00,2008-06-01,08/09,2008,WMQ2,1,1,3674,Mali,3702,Republic of the Congo,away,4,2,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,0,4,2,0
+914365,2008-06-07T15:00:00+00:00,2008-06-07,08/09,2008,WMQ2,2,1,3674,Mali,13978,Chad,away,2,1,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,1,2,1,0
+914387,2008-06-14T17:00:00+00:00,2008-06-14,08/09,2008,WMQ2,3,1,3674,Mali,13313,Sudan,away,2,3,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,0,2,3,0
+914410,2008-06-22T18:00:00+00:00,2008-06-22,08/09,2008,WMQ2,4,1,3674,Mali,13313,Sudan,home,3,0,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,0,3,0,0
+923058,2008-08-17T20:00:00+00:00,2008-08-17,08/09,2008,SUC,1,0,418,Real Madrid,1049,Valencia CF,away,2,3,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+3542421,2008-08-19T12:00:00+00:00,2008-08-19,08/09,2008,FS,2,1,3674,Mali,5704,Gabon,away,0,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+923059,2008-08-24T20:00:00+00:00,2008-08-24,08/09,2008,SUC,2,0,418,Real Madrid,1049,Valencia CF,home,4,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,4,2,1
+920346,2008-08-31T19:00:00+00:00,2008-08-31,08/09,2008,ES1,1,0,418,Real Madrid,897,Deportivo A Coruña,away,1,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,1,2,1
+914432,2008-09-07T14:30:00+00:00,2008-09-07,08/09,2008,WMQ2,5,1,3674,Mali,3702,Republic of the Congo,away,0,1,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+920354,2008-09-14T17:00:00+00:00,2008-09-14,08/09,2008,ES1,2,0,418,Real Madrid,2296,CD Numancia,home,4,3,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,4,3,1
+923743,2008-09-17T18:45:00+00:00,2008-09-17,08/09,2008,CL,1,0,418,Real Madrid,713,BATE Borisov,home,2,0,regularly_terminated,90,555,played,False,55,0,,0,,0,0,0,0,0,1,0,1
+920363,2008-09-21T17:00:00+00:00,2008-09-21,08/09,2008,ES1,3,0,418,Real Madrid,630,Racing Santander,away,2,0,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+920373,2008-09-24T20:00:00+00:00,2008-09-24,08/09,2008,ES1,4,0,418,Real Madrid,2448,Sporting Gijón,home,7,1,regularly_terminated,90,555,played,True,53,0,,0,,0,0,0,0,0,5,1,1
+920382,2008-09-27T18:00:00+00:00,2008-09-27,08/09,2008,ES1,5,0,418,Real Madrid,150,Real Betis Balompié,away,2,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,1,2,1,1
+923854,2008-09-30T16:30:00+00:00,2008-09-30,08/09,2008,CL,2,0,418,Real Madrid,964,Zenit St. Petersburg,away,2,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+920392,2008-10-05T19:00:00+00:00,2008-10-05,08/09,2008,ES1,6,0,418,Real Madrid,714,RCD Espanyol Barcelona,home,2,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+914456,2008-10-11T18:00:00+00:00,2008-10-11,08/09,2008,WMQ2,6,1,3674,Mali,13978,Chad,away,2,1,regularly_terminated,90,2550,played,True,28,0,,0,,0,0,0,0,0,0,0,0
+920401,2008-10-18T18:00:00+00:00,2008-10-18,08/09,2008,ES1,7,0,418,Real Madrid,13,Atlético de Madrid,away,2,1,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+923870,2008-10-21T18:45:00+00:00,2008-10-21,08/09,2008,CL,3,0,418,Real Madrid,506,Juventus FC,away,1,2,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+920411,2008-10-26T21:00:00+00:00,2008-10-26,08/09,2008,ES1,8,0,418,Real Madrid,621,Athletic Bilbao,home,3,2,regularly_terminated,90,555,played,False,13,0,,0,,0,0,0,0,0,0,0,1
+926958,2008-10-30T20:00:00+00:00,2008-10-30,08/09,2008,CDR,4,0,418,Real Madrid,12405,Real Unión Club,away,2,3,regularly_terminated,90,555,played,True,70,0,,0,,0,0,0,0,0,2,3,1
+920420,2008-11-02T19:00:00+00:00,2008-11-02,08/09,2008,ES1,9,0,418,Real Madrid,3302,UD Almería,away,1,1,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,1,1,1
+923894,2008-11-05T19:45:00+00:00,2008-11-05,08/09,2008,CL,4,0,418,Real Madrid,506,Juventus FC,home,0,2,regularly_terminated,90,555,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+920430,2008-11-08T20:00:00+00:00,2008-11-08,08/09,2008,ES1,10,0,418,Real Madrid,1084,Málaga CF,home,4,3,regularly_terminated,90,555,played,False,8,0,,0,,0,0,0,0,0,0,0,1
+926974,2008-11-11T20:00:00+00:00,2008-11-11,08/09,2008,CDR,5,0,418,Real Madrid,12405,Real Unión Club,home,4,3,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+920439,2008-11-15T19:00:00+00:00,2008-11-15,08/09,2008,ES1,11,0,418,Real Madrid,366,Real Valladolid CF,away,0,1,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+928762,2008-11-18T19:00:00+00:00,2008-11-18,08/09,2008,FS,2,1,3674,Mali,3614,Algeria,away,1,1,regularly_terminated,90,2550,injured,False,,,,,,,,,,,,,0
+920449,2008-11-22T19:00:00+00:00,2008-11-22,08/09,2008,ES1,12,0,418,Real Madrid,2867,Recreativo Huelva,home,1,0,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+923903,2008-11-25T19:45:00+00:00,2008-11-25,08/09,2008,CL,5,0,418,Real Madrid,713,BATE Borisov,away,1,0,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+920458,2008-11-29T19:00:00+00:00,2008-11-29,08/09,2008,ES1,13,0,418,Real Madrid,3709,Getafe CF,away,1,3,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+920468,2008-12-07T20:00:00+00:00,2008-12-07,08/09,2008,ES1,14,0,418,Real Madrid,368,Sevilla FC,home,3,4,regularly_terminated,90,555,injured,False,,,,,,,,,,,,,0
+923926,2008-12-10T19:45:00+00:00,2008-12-10,08/09,2008,CL,6,0,418,Real Madrid,964,Zenit St. Petersburg,home,3,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920477,2008-12-13T21:00:00+00:00,2008-12-13,08/09,2008,ES1,15,0,418,Real Madrid,131,FC Barcelona,away,0,2,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920487,2008-12-20T19:00:00+00:00,2008-12-20,08/09,2008,ES1,16,0,418,Real Madrid,1049,Valencia CF,home,1,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920500,2009-01-04T16:00:00+00:00,2009-01-04,08/09,2008,ES1,17,0,418,Real Madrid,1050,Villarreal CF,home,1,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920508,2009-01-11T16:00:00+00:00,2009-01-11,08/09,2008,ES1,18,0,418,Real Madrid,237,RCD Mallorca,away,3,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920518,2009-01-18T16:00:00+00:00,2009-01-18,08/09,2008,ES1,19,0,418,Real Madrid,331,CA Osasuna,home,3,1,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920534,2009-01-25T20:00:00+00:00,2009-01-25,08/09,2008,ES1,20,0,418,Real Madrid,897,Deportivo A Coruña,home,1,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920544,2009-01-31T21:00:00+00:00,2009-01-31,08/09,2008,ES1,21,0,418,Real Madrid,2296,CD Numancia,away,2,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920553,2009-02-07T19:00:00+00:00,2009-02-07,08/09,2008,ES1,22,0,418,Real Madrid,630,Racing Santander,home,1,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+3541272,2009-02-10T23:00:00+00:00,2009-02-10,09/10,2009,FS,1,1,3674,Mali,3585,Angola,away,4,0,regularly_terminated,90,,injured,False,,,,,,,,,,,,,0
+920563,2009-02-15T16:00:00+00:00,2009-02-15,08/09,2008,ES1,23,0,418,Real Madrid,2448,Sporting Gijón,away,4,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920572,2009-02-21T19:00:00+00:00,2009-02-21,08/09,2008,ES1,24,0,418,Real Madrid,150,Real Betis Balompié,home,6,1,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+933245,2009-02-25T19:45:00+00:00,2009-02-25,08/09,2008,CL,7,0,418,Real Madrid,31,Liverpool FC,home,0,1,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920582,2009-02-28T21:00:00+00:00,2009-02-28,08/09,2008,ES1,25,0,418,Real Madrid,714,RCD Espanyol Barcelona,away,2,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920591,2009-03-07T19:00:00+00:00,2009-03-07,08/09,2008,ES1,26,0,418,Real Madrid,13,Atlético de Madrid,home,1,1,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+933253,2009-03-10T19:45:00+00:00,2009-03-10,08/09,2008,CL,8,0,418,Real Madrid,31,Liverpool FC,away,0,4,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920601,2009-03-14T21:00:00+00:00,2009-03-14,08/09,2008,ES1,27,0,418,Real Madrid,621,Athletic Bilbao,away,5,2,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920610,2009-03-22T16:00:00+00:00,2009-03-22,08/09,2008,ES1,28,0,418,Real Madrid,3302,UD Almería,home,3,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+927817,2009-03-28T17:00:00+00:00,2009-03-28,08/09,2008,WMQ2,7,1,3674,Mali,13313,Sudan,away,1,1,regularly_terminated,90,2550,injured,False,,,,,,,,,,,,,0
+920620,2009-04-04T20:00:00+00:00,2009-04-04,08/09,2008,ES1,29,0,418,Real Madrid,1084,Málaga CF,away,1,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920629,2009-04-12T15:00:00+00:00,2009-04-12,08/09,2008,ES1,30,0,418,Real Madrid,366,Real Valladolid CF,home,2,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920639,2009-04-18T20:00:00+00:00,2009-04-18,08/09,2008,ES1,31,0,418,Real Madrid,2867,Recreativo Huelva,away,1,0,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920648,2009-04-21T19:00:00+00:00,2009-04-21,08/09,2008,ES1,32,0,418,Real Madrid,3709,Getafe CF,home,3,2,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+3542422,2009-04-25T12:00:00+00:00,2009-04-25,08/09,2008,FS,6,1,3674,Mali,13485,Equatorial Guinea,away,3,0,regularly_terminated,90,,injured,False,,,,,,,,,,,,,0
+920658,2009-04-26T17:00:00+00:00,2009-04-26,08/09,2008,ES1,33,0,418,Real Madrid,368,Sevilla FC,away,4,2,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920667,2009-05-02T18:00:00+00:00,2009-05-02,08/09,2008,ES1,34,0,418,Real Madrid,131,FC Barcelona,home,2,6,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920677,2009-05-09T20:00:00+00:00,2009-05-09,08/09,2008,ES1,35,0,418,Real Madrid,1049,Valencia CF,away,0,3,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920687,2009-05-16T20:00:00+00:00,2009-05-16,08/09,2008,ES1,36,0,418,Real Madrid,1050,Villarreal CF,away,2,3,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920698,2009-05-24T19:00:00+00:00,2009-05-24,08/09,2008,ES1,37,0,418,Real Madrid,237,RCD Mallorca,home,1,3,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+920708,2009-05-31T17:00:00+00:00,2009-05-31,08/09,2008,ES1,38,0,418,Real Madrid,331,CA Osasuna,away,1,2,regularly_terminated,90,2317,injured,False,,,,,,,,,,,,,0
+927835,2009-06-07T19:00:00+00:00,2009-06-07,08/09,2008,WMQ2,8,1,3674,Mali,3441,Ghana,home,0,2,regularly_terminated,90,2550,not in squad,False,,,,,,,,,,,,,0
+927877,2009-06-21T19:00:00+00:00,2009-06-21,08/09,2008,WMQ2,9,1,3674,Mali,3955,Benin,away,3,1,regularly_terminated,90,2550,not in squad,False,,,,,,,,,,,,,0
+1059998,2009-08-10T22:00:00+00:00,2009-08-10,09/10,2009,FS,2,1,3674,Mali,5872,Burkina Faso,away,3,0,regularly_terminated,90,2550,not in squad,False,,,,,,,,,,,,,0
+955779,2009-08-29T18:00:00+00:00,2009-08-29,09/10,2009,ES1,1,0,418,Real Madrid,897,Deportivo A Coruña,home,3,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+927887,2009-09-06T15:00:00+00:00,2009-09-06,08/09,2008,WMQ2,10,1,3674,Mali,3955,Benin,away,1,1,regularly_terminated,90,2550,not in squad,False,,,,,,,,,,,,,0
+955801,2009-09-12T18:00:00+00:00,2009-09-12,09/10,2009,ES1,2,0,418,Real Madrid,714,RCD Espanyol Barcelona,away,3,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+971637,2009-09-15T18:45:00+00:00,2009-09-15,09/10,2009,CL,1,0,418,Real Madrid,260,FC Zürich,away,5,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+955810,2009-09-20T17:00:00+00:00,2009-09-20,09/10,2009,ES1,3,0,418,Real Madrid,134,Xerez CD,home,5,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+955830,2009-09-23T18:00:00+00:00,2009-09-23,09/10,2009,ES1,4,0,418,Real Madrid,1050,Villarreal CF,away,2,0,regularly_terminated,90,1558,played,False,9,0,,0,,0,0,0,0,0,0,0,1
+955858,2009-09-26T16:00:00+00:00,2009-09-26,09/10,2009,ES1,5,0,418,Real Madrid,648,CD Tenerife,home,3,0,regularly_terminated,90,1558,played,False,12,0,,0,,0,0,0,0,0,0,0,1
+971638,2009-09-30T18:45:00+00:00,2009-09-30,09/10,2009,CL,2,0,418,Real Madrid,244,Olympique Marseille,home,3,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+955869,2009-10-04T19:00:00+00:00,2009-10-04,09/10,2009,ES1,6,0,418,Real Madrid,368,Sevilla FC,away,1,2,regularly_terminated,90,1558,played,True,77,0,,0,,0,0,0,0,0,1,2,1
+927898,2009-10-11T18:00:00+00:00,2009-10-11,08/09,2008,WMQ2,11,1,3674,Mali,13313,Sudan,home,1,0,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,1,1,0,0
+955879,2009-10-17T18:00:00+00:00,2009-10-17,09/10,2009,ES1,7,0,418,Real Madrid,366,Real Valladolid CF,home,4,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+971639,2009-10-21T18:45:00+00:00,2009-10-21,09/10,2009,CL,3,0,418,Real Madrid,5,AC Milan,home,2,3,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+955888,2009-10-24T18:00:00+00:00,2009-10-24,09/10,2009,ES1,8,0,418,Real Madrid,2448,Sporting Gijón,away,0,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+976415,2009-10-27T21:00:00+00:00,2009-10-27,09/10,2009,CDR,4,0,418,Real Madrid,11596,AD Alcorcón,away,0,4,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,1,0,4,1
+955902,2009-10-31T17:00:00+00:00,2009-10-31,09/10,2009,ES1,9,0,418,Real Madrid,3709,Getafe CF,home,2,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+971640,2009-11-03T19:45:00+00:00,2009-11-03,09/10,2009,CL,4,0,418,Real Madrid,5,AC Milan,away,1,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+955914,2009-11-07T21:00:00+00:00,2009-11-07,09/10,2009,ES1,10,0,418,Real Madrid,13,Atlético de Madrid,away,3,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+976431,2009-11-10T19:00:00+00:00,2009-11-10,09/10,2009,CDR,5,0,418,Real Madrid,11596,AD Alcorcón,home,1,0,regularly_terminated,90,1558,played,True,45,0,,0,,0,0,0,0,0,0,0,1
+927908,2009-11-15T17:00:00+00:00,2009-11-15,08/09,2008,WMQ2,12,1,3674,Mali,3441,Ghana,away,2,2,regularly_terminated,90,2550,not in squad,False,,,,,,,,,,,,,0
+957250,2009-11-21T19:00:00+00:00,2009-11-21,09/10,2009,ES1,11,0,418,Real Madrid,630,Racing Santander,home,1,0,regularly_terminated,90,1558,played,False,4,0,,0,,0,0,0,0,0,0,0,1
+971641,2009-11-25T19:45:00+00:00,2009-11-25,09/10,2009,CL,5,0,418,Real Madrid,260,FC Zürich,home,1,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957261,2009-11-29T18:00:00+00:00,2009-11-29,09/10,2009,ES1,12,0,418,Real Madrid,131,FC Barcelona,away,0,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957307,2009-12-05T19:00:00+00:00,2009-12-05,09/10,2009,ES1,13,0,418,Real Madrid,3302,UD Almería,home,4,2,regularly_terminated,90,1558,played,False,7,0,,0,,0,0,0,0,0,1,0,1
+971642,2009-12-08T19:45:00+00:00,2009-12-08,09/10,2009,CL,6,0,418,Real Madrid,244,Olympique Marseille,away,3,1,regularly_terminated,90,1558,played,False,13,0,,0,,0,0,0,0,0,1,0,1
+957318,2009-12-12T21:00:00+00:00,2009-12-12,09/10,2009,ES1,14,0,418,Real Madrid,1049,Valencia CF,away,3,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957328,2009-12-19T21:00:00+00:00,2009-12-19,09/10,2009,ES1,15,0,418,Real Madrid,142,Real Zaragoza,home,6,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,6,0,1
+3324111,2009-12-26T23:00:00+00:00,2009-12-26,09/10,2009,FS,41,1,3674,Mali,15457,North Korea,home,0,1,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+3542419,2009-12-30T13:00:00+00:00,2009-12-30,09/10,2009,FS,6,1,3674,Mali,3582,Iran,away,2,1,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+3542420,2010-01-02T11:00:00+00:00,2010-01-02,09/10,2009,FS,7,1,3674,Mali,14162,Qatar,away,0,0,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+957339,2010-01-03T20:00:00+00:00,2010-01-03,09/10,2009,ES1,16,0,418,Real Madrid,331,CA Osasuna,away,0,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+991223,2010-01-04T16:00:00+00:00,2010-01-04,09/10,2009,FS,7,1,3674,Mali,3672,Egypt,away,0,1,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,1,0,1,0
+957349,2010-01-10T18:00:00+00:00,2010-01-10,09/10,2009,ES1,17,0,418,Real Madrid,237,RCD Mallorca,home,2,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+987137,2010-01-10T19:00:00+00:00,2010-01-10,2010,2009,AFCN,1,1,3674,Mali,3585,Angola,away,4,4,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,1,4,4,0
+987161,2010-01-14T16:00:00+00:00,2010-01-14,2010,2009,AFCN,2,1,3674,Mali,3614,Algeria,away,0,1,regularly_terminated,90,2550,played,True,90,0,,0,,0,0,0,0,1,0,1,0
+957360,2010-01-16T19:00:00+00:00,2010-01-16,09/10,2009,ES1,18,0,418,Real Madrid,621,Athletic Bilbao,away,0,1,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+987185,2010-01-18T16:00:00+00:00,2010-01-18,2010,2009,AFCN,3,1,3674,Mali,8988,Malawi,away,3,1,regularly_terminated,90,2550,not in squad,False,,,,,,,,,,,,,0
+957370,2010-01-24T20:00:00+00:00,2010-01-24,09/10,2009,ES1,19,0,418,Real Madrid,1084,Málaga CF,home,2,0,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+957371,2010-01-30T21:00:00+00:00,2010-01-30,09/10,2009,ES1,20,0,418,Real Madrid,897,Deportivo A Coruña,away,3,1,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+957383,2010-02-06T21:00:00+00:00,2010-02-06,09/10,2009,ES1,21,0,418,Real Madrid,714,RCD Espanyol Barcelona,home,3,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957392,2010-02-13T19:00:00+00:00,2010-02-13,09/10,2009,ES1,22,0,418,Real Madrid,134,Xerez CD,away,3,0,regularly_terminated,90,1558,played,False,17,0,,0,,0,0,0,0,0,0,0,1
+988800,2010-02-16T19:45:00+00:00,2010-02-16,09/10,2009,CL,7,0,418,Real Madrid,1041,Olympique Lyon,away,0,1,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,0,1,1
+957403,2010-02-21T20:00:00+00:00,2010-02-21,09/10,2009,ES1,23,0,418,Real Madrid,1050,Villarreal CF,home,6,2,regularly_terminated,90,1558,played,False,5,0,,0,,0,0,0,0,0,1,0,1
+957413,2010-02-27T19:00:00+00:00,2010-02-27,09/10,2009,ES1,24,0,418,Real Madrid,648,CD Tenerife,away,5,1,regularly_terminated,90,1558,played,False,8,0,,0,,0,0,0,0,0,1,0,1
+957431,2010-03-06T21:00:00+00:00,2010-03-06,09/10,2009,ES1,25,0,418,Real Madrid,368,Sevilla FC,home,3,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+988803,2010-03-10T19:45:00+00:00,2010-03-10,09/10,2009,CL,8,0,418,Real Madrid,1041,Olympique Lyon,home,1,1,regularly_terminated,90,1558,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+957441,2010-03-14T20:00:00+00:00,2010-03-14,09/10,2009,ES1,26,0,418,Real Madrid,366,Real Valladolid CF,away,4,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957450,2010-03-20T19:00:00+00:00,2010-03-20,09/10,2009,ES1,27,0,418,Real Madrid,2448,Sporting Gijón,home,3,1,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+957464,2010-03-25T19:00:00+00:00,2010-03-25,09/10,2009,ES1,28,0,418,Real Madrid,3709,Getafe CF,away,4,2,regularly_terminated,90,1558,not in squad,False,,,,,,,,,,,,,0
+957505,2010-03-28T19:00:00+00:00,2010-03-28,09/10,2009,ES1,29,0,418,Real Madrid,13,Atlético de Madrid,home,3,2,regularly_terminated,90,1558,played,False,1,0,,0,,0,0,0,0,0,0,0,1
+957596,2010-04-04T17:00:00+00:00,2010-04-04,09/10,2009,ES1,30,0,418,Real Madrid,630,Racing Santander,away,2,0,regularly_terminated,90,1558,played,True,90,0,,0,,0,0,0,0,0,2,0,1
+957612,2010-04-10T20:00:00+00:00,2010-04-10,09/10,2009,ES1,31,0,418,Real Madrid,131,FC Barcelona,home,0,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957628,2010-04-15T18:00:00+00:00,2010-04-15,09/10,2009,ES1,32,0,418,Real Madrid,3302,UD Almería,away,2,1,regularly_terminated,90,1558,played,False,45,0,,0,,0,0,0,0,1,1,0,1
+957646,2010-04-18T19:00:00+00:00,2010-04-18,09/10,2009,ES1,33,0,418,Real Madrid,1049,Valencia CF,home,2,0,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957656,2010-04-24T18:00:00+00:00,2010-04-24,09/10,2009,ES1,34,0,418,Real Madrid,142,Real Zaragoza,away,2,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957667,2010-05-02T17:00:00+00:00,2010-05-02,09/10,2009,ES1,35,0,418,Real Madrid,331,CA Osasuna,home,3,2,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+957677,2010-05-05T20:00:00+00:00,2010-05-05,09/10,2009,ES1,36,0,418,Real Madrid,237,RCD Mallorca,away,4,1,regularly_terminated,90,1558,played,False,15,0,,0,,0,0,0,0,0,1,0,1
+957688,2010-05-08T19:00:00+00:00,2010-05-08,09/10,2009,ES1,37,0,418,Real Madrid,621,Athletic Bilbao,home,5,1,regularly_terminated,90,1558,played,False,9,0,,0,,0,0,0,0,0,2,0,1
+957698,2010-05-16T17:00:00+00:00,2010-05-16,09/10,2009,ES1,38,0,418,Real Madrid,1084,Málaga CF,away,1,1,regularly_terminated,90,1558,in squad,False,,,,,,,,,,,,,0
+1036042,2010-08-29T19:00:00+00:00,2010-08-29,10/11,2010,ES1,1,0,418,Real Madrid,237,RCD Mallorca,away,0,0,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1028540,2010-09-04T17:00:00+00:00,2010-09-04,10/11,2010,AFCQ,4,1,3674,Mali,4311,Cape Verde,away,0,1,regularly_terminated,90,642,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1036076,2010-09-11T18:00:00+00:00,2010-09-11,10/11,2010,ES1,2,0,418,Real Madrid,331,CA Osasuna,home,1,0,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1050080,2010-09-15T18:45:00+00:00,2010-09-15,10/11,2010,CL,1,0,418,Real Madrid,610,Ajax Amsterdam,home,2,0,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1036090,2010-09-18T20:00:00+00:00,2010-09-18,10/11,2010,ES1,3,0,418,Real Madrid,681,Real Sociedad,away,2,1,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1036092,2010-09-21T20:00:00+00:00,2010-09-21,10/11,2010,ES1,4,0,418,Real Madrid,714,RCD Espanyol Barcelona,home,3,0,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1036107,2010-09-25T18:00:00+00:00,2010-09-25,10/11,2010,ES1,5,0,418,Real Madrid,3368,Levante UD,away,0,0,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1050089,2010-09-28T18:45:00+00:00,2010-09-28,10/11,2010,CL,2,0,418,Real Madrid,290,AJ Auxerre,away,1,0,regularly_terminated,90,781,played,False,4,0,,0,,0,0,0,0,0,0,0,1
+1036120,2010-10-03T19:00:00+00:00,2010-10-03,10/11,2010,ES1,6,0,418,Real Madrid,897,Deportivo A Coruña,home,6,1,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1028542,2010-10-09T19:00:00+00:00,2010-10-09,10/11,2010,AFCQ,5,1,3674,Mali,9172,Liberia,home,2,1,regularly_terminated,90,642,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+1036138,2010-10-16T20:00:00+00:00,2010-10-16,10/11,2010,ES1,7,0,418,Real Madrid,1084,Málaga CF,away,4,1,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1050104,2010-10-19T18:45:00+00:00,2010-10-19,10/11,2010,CL,3,0,418,Real Madrid,5,AC Milan,home,2,0,regularly_terminated,90,781,played,False,7,0,,0,,0,0,0,0,0,0,0,1
+1036148,2010-10-23T18:00:00+00:00,2010-10-23,10/11,2010,ES1,8,0,418,Real Madrid,630,Racing Santander,home,6,1,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1055145,2010-10-26T18:00:00+00:00,2010-10-26,10/11,2010,CDR,4,0,418,Real Madrid,171,Real Murcia CF,away,0,0,regularly_terminated,90,781,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+1036157,2010-10-30T18:00:00+00:00,2010-10-30,10/11,2010,ES1,9,0,418,Real Madrid,7971,Hércules CF,away,3,1,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1050129,2010-11-03T19:45:00+00:00,2010-11-03,10/11,2010,CL,4,0,418,Real Madrid,5,AC Milan,away,2,2,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1036167,2010-11-07T20:00:00+00:00,2010-11-07,10/11,2010,ES1,10,0,418,Real Madrid,13,Atlético de Madrid,home,2,0,regularly_terminated,90,781,played,False,7,0,,0,,0,0,0,0,0,0,0,1
+1055161,2010-11-10T19:00:00+00:00,2010-11-10,10/11,2010,CDR,5,0,418,Real Madrid,171,Real Murcia CF,home,5,1,regularly_terminated,90,781,played,True,90,0,,0,,0,0,0,0,1,5,1,1
+1036175,2010-11-14T18:00:00+00:00,2010-11-14,10/11,2010,ES1,11,0,418,Real Madrid,2448,Sporting Gijón,away,1,0,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1063972,2010-11-16T23:00:00+00:00,2010-11-16,10/11,2010,FS,6,1,3674,Mali,3854,Democratic Republic of the Congo,away,3,1,regularly_terminated,90,642,played,True,45,0,,0,,0,0,0,0,0,0,1,0
+1036186,2010-11-20T21:00:00+00:00,2010-11-20,10/11,2010,ES1,12,0,418,Real Madrid,621,Athletic Bilbao,home,5,1,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1050138,2010-11-23T19:45:00+00:00,2010-11-23,10/11,2010,CL,5,0,418,Real Madrid,610,Ajax Amsterdam,away,4,0,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1036195,2010-11-29T20:00:00+00:00,2010-11-29,10/11,2010,ES1,13,0,418,Real Madrid,131,FC Barcelona,away,0,5,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1036205,2010-12-04T21:00:00+00:00,2010-12-04,10/11,2010,ES1,14,0,418,Real Madrid,1049,Valencia CF,home,2,0,regularly_terminated,90,781,played,False,8,0,,0,,0,0,0,0,0,1,0,1
+1050162,2010-12-08T19:45:00+00:00,2010-12-08,10/11,2010,CL,6,0,418,Real Madrid,290,AJ Auxerre,home,4,0,regularly_terminated,90,781,played,True,90,0,,0,,0,0,0,0,1,4,0,1
+1036212,2010-12-12T18:00:00+00:00,2010-12-12,10/11,2010,ES1,15,0,418,Real Madrid,142,Real Zaragoza,away,3,1,regularly_terminated,90,781,played,False,6,0,,0,,0,0,0,0,0,0,0,1
+1036224,2010-12-19T20:00:00+00:00,2010-12-19,10/11,2010,ES1,16,0,418,Real Madrid,368,Sevilla FC,home,1,0,regularly_terminated,90,781,in squad,False,,,,,,,,,,,,,0
+1064193,2010-12-22T21:00:00+00:00,2010-12-22,10/11,2010,CDR,6,0,418,Real Madrid,3368,Levante UD,home,8,0,regularly_terminated,90,781,played,False,16,0,,0,,0,0,0,0,0,1,0,1
+1036233,2011-01-03T21:00:00+00:00,2011-01-03,10/11,2010,ES1,17,0,418,Real Madrid,3709,Getafe CF,away,3,2,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1064209,2011-01-06T21:00:00+00:00,2011-01-06,10/11,2010,CDR,7,0,418,Real Madrid,3368,Levante UD,away,0,2,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1036243,2011-01-09T18:00:00+00:00,2011-01-09,10/11,2010,ES1,18,0,418,Real Madrid,1050,Villarreal CF,home,4,2,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1072027,2011-01-13T21:00:00+00:00,2011-01-13,10/11,2010,CDR,8,0,418,Real Madrid,13,Atlético de Madrid,home,3,1,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1036256,2011-01-16T18:00:00+00:00,2011-01-16,10/11,2010,ES1,19,0,418,Real Madrid,3302,UD Almería,away,1,1,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1072031,2011-01-20T21:00:00+00:00,2011-01-20,10/11,2010,CDR,9,0,418,Real Madrid,13,Atlético de Madrid,away,1,0,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1036263,2011-01-23T18:00:00+00:00,2011-01-23,10/11,2010,ES1,20,0,418,Real Madrid,237,RCD Mallorca,home,1,0,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1074399,2011-01-26T19:00:00+00:00,2011-01-26,10/11,2010,CDR,10,0,418,Real Madrid,368,Sevilla FC,away,1,0,regularly_terminated,90,781,not in squad,False,,,,,,,,,,,,,0
+1043159,2011-01-30T20:00:00+00:00,2011-01-30,10/11,2010,FR1,21,0,162,AS Monaco,244,Olympique Marseille,home,0,0,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,1,0,0,1
+1043194,2011-02-06T16:00:00+00:00,2011-02-06,10/11,2010,FR1,22,0,162,AS Monaco,415,FC Toulouse,away,0,2,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1077584,2011-02-08T18:00:00+00:00,2011-02-08,10/11,2010,FS,2,1,3674,Mali,3591,Ivory Coast,away,0,1,regularly_terminated,90,642,played,True,90,0,,0,,0,0,0,0,0,0,1,0
+1043443,2011-02-12T18:00:00+00:00,2011-02-12,10/11,2010,FR1,23,0,162,AS Monaco,1158,FC Lorient,home,3,1,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,0,3,1,1
+1043451,2011-02-19T18:00:00+00:00,2011-02-19,10/11,2010,FR1,24,0,162,AS Monaco,3911,Stade Brestois 29,away,0,2,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1043463,2011-02-26T18:00:00+00:00,2011-02-26,10/11,2010,FR1,25,0,162,AS Monaco,1162,SM Caen,home,2,2,regularly_terminated,90,3733,played,True,90,0,,1,,0,0,0,0,0,2,2,1
+1043479,2011-03-05T18:00:00+00:00,2011-03-05,10/11,2010,FR1,26,0,162,AS Monaco,1423,Valenciennes FC,away,0,0,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,0,0,0,1
+1043481,2011-03-13T16:00:00+00:00,2011-03-13,10/11,2010,FR1,27,0,162,AS Monaco,40,FC Girondins Bordeaux,away,1,0,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,1,1,0,1
+1043496,2011-03-20T16:00:00+00:00,2011-03-20,10/11,2010,FR1,28,0,162,AS Monaco,1159,AS Nancy-Lorraine,home,0,1,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,1,0,1,1
+1028545,2011-03-26T19:00:00+00:00,2011-03-26,10/11,2010,AFCQ,7,1,3674,Mali,3583,Zimbabwe,home,1,0,regularly_terminated,90,642,played,True,90,0,,0,,0,0,0,0,0,1,0,0
+1043500,2011-04-02T17:00:00+00:00,2011-04-02,10/11,2010,FR1,29,0,162,AS Monaco,11300,Athlétic Club Arlésien,away,2,0,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043517,2011-04-09T17:00:00+00:00,2011-04-09,10/11,2010,FR1,30,0,162,AS Monaco,1082,LOSC Lille,home,1,0,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043524,2011-04-16T17:00:00+00:00,2011-04-16,10/11,2010,FR1,31,0,162,AS Monaco,417,OGC Nice,away,2,3,regularly_terminated,90,3733,played,True,90,0,,0,,0,0,0,0,0,2,3,1
+1043537,2011-04-24T15:00:00+00:00,2011-04-24,10/11,2010,FR1,32,0,162,AS Monaco,273,Stade Rennais FC,home,1,0,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043547,2011-05-01T19:00:00+00:00,2011-05-01,10/11,2010,FR1,33,0,162,AS Monaco,618,AS Saint-Étienne,away,1,1,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043557,2011-05-07T17:00:00+00:00,2011-05-07,10/11,2010,FR1,34,0,162,AS Monaco,583,Paris Saint-Germain,home,1,1,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043908,2011-05-11T17:00:00+00:00,2011-05-11,10/11,2010,FR1,35,0,162,AS Monaco,750,FC Sochaux-Montbéliard,away,0,3,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043916,2011-05-15T15:00:00+00:00,2011-05-15,10/11,2010,FR1,36,0,162,AS Monaco,826,RC Lens,home,1,1,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043924,2011-05-21T19:00:00+00:00,2011-05-21,10/11,2010,FR1,37,0,162,AS Monaco,969,Montpellier HSC,away,1,0,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1043936,2011-05-29T19:00:00+00:00,2011-05-29,10/11,2010,FR1,38,0,162,AS Monaco,1041,Olympique Lyon,home,0,2,regularly_terminated,90,3733,not in squad,False,,,,,,,,,,,,,0
+1028547,2011-06-05T13:00:00+00:00,2011-06-05,10/11,2010,AFCQ,8,1,3674,Mali,3583,Zimbabwe,away,1,2,regularly_terminated,90,642,played,False,28,0,,0,,0,0,0,0,0,0,0,0
+1137689,2011-08-09T22:00:00+00:00,2011-08-09,11/12,2011,FS,1,1,3674,Mali,3670,Tunisia,away,2,4,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+1028548,2011-09-03T19:00:00+00:00,2011-09-03,10/11,2010,AFCQ,9,1,3674,Mali,4311,Cape Verde,home,3,0,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+1028550,2011-10-08T15:00:00+00:00,2011-10-08,10/11,2010,AFCQ,10,1,3674,Mali,9172,Liberia,away,2,2,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+3542040,2011-11-11T13:00:00+00:00,2011-11-11,11/12,2011,FS,3,1,3674,Mali,5872,Burkina Faso,away,1,1,regularly_terminated,90,,not in squad,False,,,,,,,,,,,,,0
+1161103,2012-01-24T19:00:00+00:00,2012-01-24,2012,2011,AFCN,1,1,3674,Mali,3856,Guinea,away,1,0,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+1161111,2012-01-28T19:00:00+00:00,2012-01-28,2012,2011,AFCN,2,1,3674,Mali,3441,Ghana,away,0,2,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+1161119,2012-02-01T18:00:00+00:00,2012-02-01,2012,2011,AFCN,3,1,3674,Mali,15229,Botswana,away,2,1,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+1183027,2012-02-05T16:00:00+00:00,2012-02-05,2012,2011,AFCN,4,1,3674,Mali,5704,Gabon,away,6,5,penalty_shootout,120,642,not in squad,False,,,,,,,,,,,,,0
+1183906,2012-02-08T19:00:00+00:00,2012-02-08,2012,2011,AFCN,5,1,3674,Mali,3591,Ivory Coast,away,0,1,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+1184473,2012-02-11T19:00:00+00:00,2012-02-11,2012,2011,AFCN,6,1,3674,Mali,3441,Ghana,away,2,0,regularly_terminated,90,642,not in squad,False,,,,,,,,,,,,,0
+1131607,2012-03-04T14:05:00+00:00,2012-03-04,11/12,2011,GB1,27,0,931,Fulham FC,543,Wolverhampton Wanderers,home,5,0,regularly_terminated,90,500,played,False,22,0,,1,,0,0,0,0,0,1,0,1
+1131618,2012-03-10T15:00:00+00:00,2012-03-10,11/12,2011,GB1,28,0,931,Fulham FC,405,Aston Villa,away,0,1,regularly_terminated,90,500,played,False,45,0,,0,,0,0,0,0,0,0,1,1
+1131630,2012-03-17T15:00:00+00:00,2012-03-17,11/12,2011,GB1,29,0,931,Fulham FC,2288,Swansea City,home,0,3,regularly_terminated,90,500,played,True,72,0,,0,,0,0,0,0,0,0,2,1
+1131641,2012-03-26T19:00:00+00:00,2012-03-26,11/12,2011,GB1,30,0,931,Fulham FC,985,Manchester United,away,0,1,regularly_terminated,90,500,played,True,71,0,,0,,0,0,0,0,0,0,1,1
+1131650,2012-03-31T14:00:00+00:00,2012-03-31,11/12,2011,GB1,31,0,931,Fulham FC,1123,Norwich City,home,2,1,regularly_terminated,90,500,played,False,19,0,,0,,0,0,0,0,0,0,1,1
+1131658,2012-04-07T14:00:00+00:00,2012-04-07,11/12,2011,GB1,32,0,931,Fulham FC,355,Bolton Wanderers,away,3,0,regularly_terminated,90,500,played,True,90,1,,1,,0,0,0,0,0,3,0,1
+1131670,2012-04-09T19:00:00+00:00,2012-04-09,11/12,2011,GB1,33,0,931,Fulham FC,631,Chelsea FC,home,1,1,regularly_terminated,90,500,played,True,81,0,,0,,0,0,0,0,0,0,1,1
+1131691,2012-04-21T14:00:00+00:00,2012-04-21,11/12,2011,GB1,35,0,931,Fulham FC,1071,Wigan Athletic,home,2,1,regularly_terminated,90,500,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1131698,2012-04-28T14:00:00+00:00,2012-04-28,11/12,2011,GB1,36,0,931,Fulham FC,29,Everton FC,away,0,4,regularly_terminated,90,500,played,True,82,0,,0,,0,0,0,0,1,0,4,1
+1131680,2012-05-01T18:45:00+00:00,2012-05-01,11/12,2011,GB1,34,0,931,Fulham FC,31,Liverpool FC,away,1,0,regularly_terminated,90,500,not in squad,False,,,,,,,,,,,,,0
+1131711,2012-05-06T13:00:00+00:00,2012-05-06,11/12,2011,GB1,37,0,931,Fulham FC,289,Sunderland AFC,home,2,1,regularly_terminated,90,500,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+1131724,2012-05-13T14:00:00+00:00,2012-05-13,11/12,2011,GB1,38,0,931,Fulham FC,148,Tottenham Hotspur,away,0,2,regularly_terminated,90,500,played,True,90,0,,0,,0,0,0,0,0,0,2,1
+1167402,2012-06-03T15:00:00+00:00,2012-06-03,11/12,2011,WMQ2,3,1,3674,Mali,3955,Benin,away,0,1,regularly_terminated,90,24403,not in squad,False,,,,,,,,,,,,,0
+2212019,2012-06-10T19:00:00+00:00,2012-06-10,11/12,2011,WMQ2,4,1,3674,Mali,3614,Algeria,away,2,1,regularly_terminated,90,18823,not in squad,False,,,,,,,,,,,,,0
+2230147,2012-08-18T14:00:00+00:00,2012-08-18,12/13,2012,GB1,1,0,931,Fulham FC,1123,Norwich City,home,5,0,regularly_terminated,90,500,played,True,90,0,,0,,0,0,0,0,0,5,0,1
+2225447,2012-08-25T14:00:00+00:00,2012-08-25,12/13,2012,GB1,2,0,931,Fulham FC,985,Manchester United,away,2,3,regularly_terminated,90,500,played,True,82,0,,0,,0,0,0,0,0,2,3,1
+2256465,2012-08-28T18:45:00+00:00,2012-08-28,12/13,2012,CGB,2,0,931,Fulham FC,1035,Sheffield Wednesday,away,0,1,regularly_terminated,90,500,in squad,False,,,,,,,,,,,,,0
+2225473,2012-09-01T11:45:00+00:00,2012-09-01,12/13,2012,GB1,3,0,931,Fulham FC,379,West Ham United,away,0,3,regularly_terminated,90,500,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2256622,2012-09-08T17:00:00+00:00,2012-09-08,11/12,2011,AFCQ,5,1,3674,Mali,15229,Botswana,home,3,0,regularly_terminated,90,10574,played,True,90,0,,0,,0,0,0,0,0,0,0,0
+2225468,2012-09-15T14:00:00+00:00,2012-09-15,12/13,2012,GB1,4,0,931,Fulham FC,984,West Bromwich Albion,home,3,0,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225480,2012-09-22T14:00:00+00:00,2012-09-22,12/13,2012,GB1,5,0,931,Fulham FC,1071,Wigan Athletic,away,2,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225496,2012-09-29T14:00:00+00:00,2012-09-29,12/13,2012,GB1,6,0,931,Fulham FC,281,Manchester City,home,1,2,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225487,2012-10-07T12:30:00+00:00,2012-10-07,12/13,2012,GB1,7,0,931,Fulham FC,180,Southampton FC,away,2,2,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225510,2012-10-20T14:00:00+00:00,2012-10-20,12/13,2012,GB1,8,0,931,Fulham FC,405,Aston Villa,home,1,0,regularly_terminated,90,500,played,False,26,0,,0,,0,0,0,0,0,1,0,1
+2225516,2012-10-27T14:00:00+00:00,2012-10-27,12/13,2012,GB1,9,0,931,Fulham FC,1032,Reading FC,away,3,3,regularly_terminated,90,500,played,True,90,0,,0,,0,0,0,0,0,3,3,1
+2225515,2012-11-03T15:00:00+00:00,2012-11-03,12/13,2012,GB1,10,0,931,Fulham FC,29,Everton FC,home,2,2,regularly_terminated,90,500,played,True,75,0,,0,,0,0,0,0,1,1,2,1
+2225537,2012-11-10T15:00:00+00:00,2012-11-10,12/13,2012,GB1,11,0,931,Fulham FC,11,Arsenal FC,away,3,3,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225547,2012-11-18T16:00:00+00:00,2012-11-18,12/13,2012,GB1,12,0,931,Fulham FC,289,Sunderland AFC,home,1,3,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225561,2012-11-24T15:00:00+00:00,2012-11-24,12/13,2012,GB1,13,0,931,Fulham FC,512,Stoke City,away,0,1,regularly_terminated,90,500,in squad,False,,,,,,,,,,,,,0
+2250042,2012-11-28T15:00:00+00:00,2012-11-28,12/13,2012,GB1,14,0,931,Fulham FC,631,Chelsea FC,away,0,0,regularly_terminated,90,500,played,True,64,0,,0,,0,0,0,0,0,0,0,1
+2250045,2012-12-01T15:00:00+00:00,2012-12-01,12/13,2012,GB1,15,0,931,Fulham FC,148,Tottenham Hotspur,home,0,3,regularly_terminated,90,500,played,True,90,0,,0,,0,0,0,0,0,0,3,1
+2258918,2012-12-10T20:00:00+00:00,2012-12-10,12/13,2012,GB1,16,0,931,Fulham FC,762,Newcastle United,home,2,1,regularly_terminated,90,500,in squad,False,,,,,,,,,,,,,0
+2258931,2012-12-15T15:00:00+00:00,2012-12-15,12/13,2012,GB1,17,0,931,Fulham FC,1039,Queens Park Rangers,away,1,2,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2258937,2012-12-22T17:30:00+00:00,2012-12-22,12/13,2012,GB1,18,0,931,Fulham FC,31,Liverpool FC,away,0,4,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2258949,2012-12-26T15:00:00+00:00,2012-12-26,12/13,2012,GB1,19,0,931,Fulham FC,180,Southampton FC,home,1,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2258959,2012-12-29T15:00:00+00:00,2012-12-29,12/13,2012,GB1,20,0,931,Fulham FC,2288,Swansea City,home,1,2,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2258973,2013-01-01T12:45:00+00:00,2013-01-01,12/13,2012,GB1,21,0,931,Fulham FC,984,West Bromwich Albion,away,2,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2285323,2013-01-05T15:00:00+00:00,2013-01-05,12/13,2012,FAC,5,0,931,Fulham FC,1181,Blackpool FC,home,1,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2258979,2013-01-12T15:00:00+00:00,2013-01-12,12/13,2012,GB1,22,0,931,Fulham FC,1071,Wigan Athletic,home,1,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2286399,2013-01-15T20:00:00+00:00,2013-01-15,12/13,2012,FAC,6,0,931,Fulham FC,1181,Blackpool FC,away,2,1,extra_time,120,500,injured,False,,,,,,,,,,,,,0
+2258988,2013-01-19T15:00:00+00:00,2013-01-19,12/13,2012,GB1,23,0,931,Fulham FC,281,Manchester City,away,0,2,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2287207,2013-01-26T17:30:00+00:00,2013-01-26,12/13,2012,FAC,7,0,931,Fulham FC,985,Manchester United,away,1,4,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2259004,2013-01-30T20:00:00+00:00,2013-01-30,12/13,2012,GB1,24,0,931,Fulham FC,379,West Ham United,home,3,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2250144,2013-02-02T17:30:00+00:00,2013-02-02,12/13,2012,GB1,25,0,931,Fulham FC,985,Manchester United,home,0,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2250156,2013-02-09T15:00:00+00:00,2013-02-09,12/13,2012,GB1,26,0,931,Fulham FC,1123,Norwich City,away,0,0,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2250163,2013-02-23T12:45:00+00:00,2013-02-23,12/13,2012,GB1,27,0,931,Fulham FC,512,Stoke City,home,1,0,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225726,2013-03-02T15:00:00+00:00,2013-03-02,12/13,2012,GB1,28,0,931,Fulham FC,289,Sunderland AFC,away,2,2,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225700,2013-03-17T15:00:00+00:00,2013-03-17,12/13,2012,GB1,30,0,931,Fulham FC,148,Tottenham Hotspur,away,1,0,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225719,2013-04-01T19:00:00+00:00,2013-04-01,12/13,2012,GB1,31,0,931,Fulham FC,1039,Queens Park Rangers,home,3,2,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225806,2013-04-07T14:00:00+00:00,2013-04-07,12/13,2012,GB1,32,0,931,Fulham FC,762,Newcastle United,away,0,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225745,2013-04-13T14:00:00+00:00,2013-04-13,12/13,2012,GB1,33,0,931,Fulham FC,405,Aston Villa,away,1,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225736,2013-04-17T19:00:00+00:00,2013-04-17,12/13,2012,GB1,29,0,931,Fulham FC,631,Chelsea FC,home,0,3,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225767,2013-04-20T14:00:00+00:00,2013-04-20,12/13,2012,GB1,34,0,931,Fulham FC,11,Arsenal FC,home,0,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225785,2013-04-27T14:00:00+00:00,2013-04-27,12/13,2012,GB1,35,0,931,Fulham FC,29,Everton FC,away,0,1,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225758,2013-05-04T14:00:00+00:00,2013-05-04,12/13,2012,GB1,36,0,931,Fulham FC,1032,Reading FC,home,2,4,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225769,2013-05-12T14:00:00+00:00,2013-05-12,12/13,2012,GB1,37,0,931,Fulham FC,31,Liverpool FC,home,1,3,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2225749,2013-05-19T15:00:00+00:00,2013-05-19,12/13,2012,GB1,38,0,931,Fulham FC,2288,Swansea City,away,3,0,regularly_terminated,90,500,injured,False,,,,,,,,,,,,,0
+2350311,2013-09-16T12:00:00+00:00,2013-09-16,13/14,2013,GB21,5,0,9262,Fulham FC U21,36123,Reading FC U21,away,2,1,regularly_terminated,90,1709,played,True,90,0,,0,,0,0,0,0,0,2,1,0
+2332146,2014-03-30T12:30:00+00:00,2014-03-30,13/14,2013,GB1,32,0,931,Fulham FC,29,Everton FC,home,1,3,regularly_terminated,90,149,in squad,False,,,,,,,,,,,,,0
+2332291,2014-04-05T14:00:00+00:00,2014-04-05,13/14,2013,GB1,33,0,931,Fulham FC,405,Aston Villa,away,2,1,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,0,2,1,1
+2332284,2014-04-12T14:05:00+00:00,2014-04-12,13/14,2013,GB1,34,0,931,Fulham FC,1123,Norwich City,home,1,0,regularly_terminated,90,149,played,True,85,0,,0,,0,0,0,0,0,1,0,1
+2332301,2014-04-19T11:45:00+00:00,2014-04-19,13/14,2013,GB1,35,0,931,Fulham FC,148,Tottenham Hotspur,away,1,3,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0
+2332257,2014-04-26T14:00:00+00:00,2014-04-26,13/14,2013,GB1,36,0,931,Fulham FC,3008,Hull City,home,2,2,regularly_terminated,90,149,played,True,90,0,,0,,0,0,0,0,1,2,2,1
+2332265,2014-05-03T14:00:00+00:00,2014-05-03,13/14,2013,GB1,37,0,931,Fulham FC,512,Stoke City,away,1,4,regularly_terminated,90,149,played,True,73,0,,0,,0,0,0,0,0,0,3,1
+2332290,2014-05-11T14:00:00+00:00,2014-05-11,13/14,2013,GB1,38,0,931,Fulham FC,873,Crystal Palace,home,2,2,regularly_terminated,90,149,not in squad,False,,,,,,,,,,,,,0

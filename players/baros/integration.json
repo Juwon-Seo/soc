@@ -1,0 +1,23 @@
+{
+ "preset": "baros", "name": "밀란 바로시", "prefix": "MBK",
+ "clubs": [
+  {"key": "banmbk", "name": "바니크 오스트라바", "short": "바니크", "years": "1998~2001", "until": "2002-01-15"},
+  {"key": "livmbk", "name": "리버풀", "short": "리버풀", "years": "2002~2005", "until": "2005-08-25"},
+  {"key": "avlmbk", "name": "애스턴 빌라", "short": "빌라", "years": "2005~2007", "until": "2007-01-22"},
+  {"key": "lyombk", "name": "리옹", "short": "리옹", "years": "2007~2008", "until": "2008-01-27"},
+  {"key": "pormbk", "name": "포츠머스", "short": "포츠머스", "years": "2008", "until": "2008-07-01"},
+  {"key": "lyombk", "name": "리옹", "short": "리옹", "years": "2008", "until": "2008-08-26"},
+  {"key": "galmbk", "name": "갈라타사라이", "short": "갈라타사라이", "years": "2008~2012", "until": "2013-02-01"},
+  {"key": "banmbk", "name": "바니크 오스트라바", "short": "바니크", "years": "2013", "until": "2013-07-01"},
+  {"key": "antmbk", "name": "안탈리아스포르", "short": "안탈리아", "years": "2013", "until": "2014-07-01"},
+  {"key": "banmbk", "name": "바니크 오스트라바", "short": "바니크", "years": "2014~2015", "until": "2015-07-01"},
+  {"key": "mlbmbk", "name": "믈라다 볼레슬라프", "short": "볼레슬라프", "years": "2015~2016", "until": "2016-07-01"},
+  {"key": "libmbk", "name": "슬로반 리베레츠", "short": "리베레츠", "years": "2016~2017", "until": "2017-07-01"},
+  {"key": "banmbk", "name": "바니크 오스트라바", "short": "바니크", "years": "2017~2020", "until": null}],
+ "season": {"calendar": [], "jul10": ["banmbk", "livmbk", "lyombk", "galmbk", "mlbmbk", "libmbk"], "jul1": []},
+ "pos": "CF", "pos_sub": [], "flag": "CZ", "retired": true,
+ "colors": {
+  "banmbk": ["#0000FF", "#FFFFFF"], "livmbk": ["#C8102E", "#FFFFFF"], "avlmbk": ["#670E36", "#95BFE5"], "lyombk": ["#FFFFFF", "#CA0000", "#1112AB"], "pormbk": ["#001489", "#FFFFFF", "#C8102E"],
+  "galmbk": ["#A32638", "#FFB300"], "antmbk": ["#E30A17", "#FFFFFF"], "mlbmbk": ["#0042FF", "#FFFFFF"], "libmbk": ["#0065BD", "#FFFFFF"]},
+ "hon": {"t": {"UCL": ["04/05 리버풀"], "LG": ["11/12 갈라타사라이", "07/08 리옹", "06/07 리옹"], "DC": ["15/16 믈라다 볼레슬라프", "2008 포츠머스"], "LC": ["2003 리버풀"], "SC": ["07/08 리옹"]}, "o": [], "a": {"TOP": ["08/09 쉬페르리그 20골"]}}
+}

@@ -1,0 +1,1039 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, append_tables는 기존 시즌에 표 추가, map은 기존 시즌에 팀 추가 [표 번호, 행 번호]",
+ "seasons": {
+  "크로아티아 1부 2001-02": {
+   "src": "https://www.rsssf.org/tablesk/kroa02.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Zagreb",
+       30,
+       20,
+       7,
+       3,
+       71,
+       24
+      ],
+      [
+       "Hajduk",
+       30,
+       20,
+       5,
+       5,
+       61,
+       28
+      ],
+      [
+       "Dinamo",
+       30,
+       18,
+       5,
+       7,
+       58,
+       30
+      ],
+      [
+       "Varteks",
+       30,
+       17,
+       6,
+       7,
+       58,
+       40
+      ],
+      [
+       "Rijeka",
+       30,
+       15,
+       6,
+       9,
+       46,
+       37
+      ],
+      [
+       "Slaven Belupo",
+       30,
+       11,
+       9,
+       10,
+       34,
+       36
+      ],
+      [
+       "Pomorac",
+       30,
+       12,
+       4,
+       14,
+       36,
+       41
+      ],
+      [
+       "Osijek",
+       30,
+       11,
+       4,
+       15,
+       45,
+       48
+      ],
+      [
+       "Zadar",
+       30,
+       9,
+       9,
+       12,
+       43,
+       47
+      ],
+      [
+       "Cibalia",
+       30,
+       9,
+       9,
+       12,
+       34,
+       37
+      ],
+      [
+       "Sibenik",
+       30,
+       10,
+       6,
+       14,
+       33,
+       36
+      ],
+      [
+       "Kamen Ingrad",
+       30,
+       9,
+       8,
+       13,
+       28,
+       46
+      ],
+      [
+       "Hrvatski dragovoljac",
+       30,
+       9,
+       7,
+       14,
+       34,
+       45
+      ],
+      [
+       "Cakovec",
+       30,
+       9,
+       5,
+       16,
+       31,
+       44
+      ],
+      [
+       "Marsonia",
+       30,
+       8,
+       6,
+       16,
+       37,
+       46
+      ],
+      [
+       "TSK",
+       30,
+       4,
+       2,
+       24,
+       31,
+       95
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "NK Kamen Ingrad Velika": [
+     0,
+     11
+    ]
+   },
+   "note": "",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tablesk/kroa02.html"
+  },
+  "크로아티아 1부 2002-03": {
+   "src": "https://www.rsssf.org/tablesk/kroa03.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Dinamo",
+       32,
+       25,
+       3,
+       4,
+       76,
+       27
+      ],
+      [
+       "Hajduk",
+       32,
+       22,
+       4,
+       6,
+       56,
+       22
+      ],
+      [
+       "Varteks",
+       32,
+       18,
+       3,
+       11,
+       52,
+       38
+      ],
+      [
+       "Kamen Ingrad",
+       32,
+       11,
+       11,
+       10,
+       34,
+       34
+      ],
+      [
+       "Cibalia",
+       32,
+       12,
+       7,
+       13,
+       39,
+       44
+      ],
+      [
+       "Zagreb",
+       32,
+       9,
+       9,
+       14,
+       40,
+       52
+      ],
+      [
+       "Slaven Belupo",
+       32,
+       12,
+       4,
+       16,
+       37,
+       36
+      ],
+      [
+       "Osijek",
+       32,
+       10,
+       9,
+       13,
+       32,
+       51
+      ],
+      [
+       "Rijeka",
+       32,
+       9,
+       6,
+       17,
+       40,
+       41
+      ],
+      [
+       "Zadar",
+       32,
+       9,
+       6,
+       17,
+       36,
+       71
+      ],
+      [
+       "Pomorac",
+       32,
+       7,
+       11,
+       14,
+       42,
+       52
+      ],
+      [
+       "Sibenik",
+       32,
+       8,
+       7,
+       17,
+       37,
+       53
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "NK Varteks Varazdin": [
+     0,
+     2
+    ],
+    "NK Kamen Ingrad Velika": [
+     0,
+     3
+    ],
+    "HNK Cibalia Vinkovci": [
+     0,
+     4
+    ],
+    "NK Zagreb": [
+     0,
+     5
+    ],
+    "NK Osijek": [
+     0,
+     7
+    ],
+    "HNK Zadar": [
+     0,
+     9
+    ],
+    "HNK Sibenik": [
+     0,
+     11
+    ]
+   },
+   "note": "챔피언·강등 풀까지 32경기 합계",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tablesk/kroa03.html"
+  },
+  "슬로바키아 1부 2006-07": {
+   "src": "https://www.rsssf.org/tabless/slow07.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Žilina",
+       22,
+       16,
+       4,
+       2,
+       53,
+       13
+      ],
+      [
+       "Artmedia Bratislava",
+       22,
+       13,
+       3,
+       6,
+       40,
+       28
+      ],
+      [
+       "Košice",
+       22,
+       10,
+       4,
+       8,
+       29,
+       29
+      ],
+      [
+       "Ružomberok",
+       22,
+       8,
+       7,
+       7,
+       26,
+       18
+      ],
+      [
+       "Dukla Banská Bystrica",
+       22,
+       8,
+       7,
+       7,
+       24,
+       26
+      ],
+      [
+       "FC Senec",
+       22,
+       9,
+       4,
+       9,
+       22,
+       30
+      ],
+      [
+       "FC Nitra",
+       22,
+       9,
+       3,
+       10,
+       16,
+       21
+      ],
+      [
+       "Slovan Bratislava",
+       22,
+       7,
+       5,
+       10,
+       24,
+       32
+      ],
+      [
+       "Inter Bratislava",
+       22,
+       6,
+       7,
+       9,
+       25,
+       25
+      ],
+      [
+       "Dubnica",
+       22,
+       6,
+       7,
+       9,
+       24,
+       35
+      ],
+      [
+       "Spartak Trnava",
+       22,
+       6,
+       6,
+       10,
+       22,
+       33
+      ],
+      [
+       "Trenčín",
+       22,
+       3,
+       5,
+       14,
+       18,
+       33
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "MFK Ruzomberok": [
+     0,
+     3
+    ]
+   },
+   "note": "정규 22라운드 12팀 표. 루좀베로크는 정규 라운드와 챔피언 풀 뒤 최종 순위가 모두 4위",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tabless/slow07.html"
+  },
+  "몰도바 1부 2007-08": {
+   "src": "https://www.rsssf.org/tablesm/mold08.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "FC Sheriff Tiraspol",
+       30,
+       26,
+       3,
+       1,
+       68,
+       8
+      ],
+      [
+       "FC Dacia Chișinău",
+       30,
+       19,
+       5,
+       6,
+       60,
+       28
+      ],
+      [
+       "FC Nistru Otaci",
+       30,
+       17,
+       8,
+       5,
+       34,
+       17
+      ],
+      [
+       "FC Tiraspol",
+       30,
+       16,
+       7,
+       7,
+       36,
+       21
+      ],
+      [
+       "FC Zimbru Chișinău",
+       30,
+       13,
+       13,
+       4,
+       43,
+       21
+      ],
+      [
+       "Iskra-Stal Rîbnița",
+       30,
+       9,
+       8,
+       13,
+       23,
+       34
+      ],
+      [
+       "CS Tiligul-Tiras Tiraspol",
+       30,
+       7,
+       8,
+       15,
+       16,
+       36
+      ],
+      [
+       "FC Olimpia Bălți",
+       30,
+       7,
+       6,
+       17,
+       24,
+       46
+      ],
+      [
+       "FC Dinamo Bender",
+       30,
+       7,
+       5,
+       18,
+       30,
+       57
+      ],
+      [
+       "CSCA-Steaua Chișinău",
+       30,
+       5,
+       3,
+       22,
+       21,
+       55
+      ],
+      [
+       "FC Politehnica Chișinău",
+       30,
+       3,
+       6,
+       21,
+       7,
+       39
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Dacia Chisinau": [
+     0,
+     1
+    ]
+   },
+   "note": "라피드 기디기치 철수(기록 무효) 뒤 11팀",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tablesm/mold08.html"
+  },
+  "러시아 2부 2005": {
+   "src": "https://www.rsssf.org/tablesr/rus05.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Luch-Energiya Vladivostok",
+       42,
+       27,
+       11,
+       4,
+       81,
+       32
+      ],
+      [
+       "Spartak Nalchik",
+       42,
+       25,
+       11,
+       6,
+       67,
+       36
+      ],
+      [
+       "KamAZ Naberezhnyye Chelny",
+       42,
+       26,
+       6,
+       10,
+       80,
+       32
+      ],
+      [
+       "FK Khimki",
+       42,
+       23,
+       13,
+       6,
+       75,
+       36
+      ],
+      [
+       "Kuban Krasnodar",
+       42,
+       23,
+       12,
+       7,
+       55,
+       25
+      ],
+      [
+       "Dinamo Makhachkala",
+       42,
+       23,
+       7,
+       12,
+       64,
+       41
+      ],
+      [
+       "Ural Yekaterinburg",
+       42,
+       21,
+       10,
+       11,
+       51,
+       34
+      ],
+      [
+       "FK Oryol",
+       42,
+       17,
+       12,
+       13,
+       55,
+       48
+      ],
+      [
+       "Spartak Chelyabinsk",
+       42,
+       16,
+       13,
+       13,
+       60,
+       53
+      ],
+      [
+       "Chkalovets-1936 Novosibirsk",
+       42,
+       15,
+       11,
+       16,
+       51,
+       53
+      ],
+      [
+       "Anzhi Makhachkala",
+       42,
+       14,
+       13,
+       15,
+       47,
+       48
+      ],
+      [
+       "SKA-Energiya Khabarovsk",
+       42,
+       15,
+       9,
+       18,
+       40,
+       43
+      ],
+      [
+       "Dinamo Bryansk",
+       42,
+       13,
+       13,
+       16,
+       44,
+       49
+      ],
+      [
+       "Volgar GazProm Astrakhan",
+       42,
+       14,
+       9,
+       19,
+       50,
+       56
+      ],
+      [
+       "Lokomotiv Chita",
+       42,
+       14,
+       8,
+       20,
+       57,
+       67
+      ],
+      [
+       "Avangard Kursk",
+       42,
+       11,
+       15,
+       16,
+       36,
+       45
+      ],
+      [
+       "Fakel Voronezh",
+       42,
+       13,
+       7,
+       22,
+       39,
+       60
+      ],
+      [
+       "Metallurg-Kuzbass Novokuznetsk",
+       42,
+       10,
+       15,
+       17,
+       48,
+       61
+      ],
+      [
+       "Amur Blagoveshchensk",
+       42,
+       10,
+       7,
+       25,
+       44,
+       70
+      ],
+      [
+       "Metallurg Lipetsk",
+       42,
+       7,
+       5,
+       30,
+       40,
+       78
+      ],
+      [
+       "PetroTrust Sankt-Peterburg",
+       42,
+       7,
+       5,
+       30,
+       37,
+       107
+      ],
+      [
+       "Sokol Saratov",
+       42,
+       7,
+       10,
+       25,
+       37,
+       84
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "FC Khimki": [
+     0,
+     3
+    ]
+   },
+   "note": "소콜 사라토프 승점 6 감점은 하위권 순위에만 영향",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tablesr/rus05.html"
+  },
+  "러시아 3부 2006": {
+   "src": "https://www.rsssf.org/tablesr/rus3-06.html",
+   "tables": [
+    {
+     "name": "",
+     "rows": [
+      [
+       "Tekstilshchik-TeleCom Ivanovo",
+       34,
+       18,
+       12,
+       4,
+       40,
+       20
+      ],
+      [
+       "Sheksna Cherepovets",
+       34,
+       18,
+       6,
+       10,
+       52,
+       37
+      ],
+      [
+       "Spartak Kostroma",
+       34,
+       17,
+       9,
+       8,
+       50,
+       33
+      ],
+      [
+       "FK Reutov",
+       34,
+       17,
+       6,
+       11,
+       51,
+       35
+      ],
+      [
+       "Torpedo Vladimir",
+       34,
+       16,
+       9,
+       9,
+       53,
+       36
+      ],
+      [
+       "Volga Tver",
+       34,
+       18,
+       2,
+       14,
+       46,
+       39
+      ],
+      [
+       "Torpedo-RG Moskva",
+       34,
+       16,
+       4,
+       14,
+       43,
+       39
+      ],
+      [
+       "Nara-Desna Naro-Fominsk",
+       34,
+       14,
+       10,
+       10,
+       50,
+       38
+      ],
+      [
+       "Volochanin-Ratmir Vyshniy Volochek",
+       34,
+       13,
+       12,
+       9,
+       34,
+       26
+      ],
+      [
+       "Dinamo Vologda",
+       34,
+       14,
+       7,
+       13,
+       49,
+       50
+      ],
+      [
+       "Spartak Shcholkovo",
+       34,
+       12,
+       10,
+       12,
+       41,
+       36
+      ],
+      [
+       "Fortuna Mytishchi",
+       34,
+       12,
+       10,
+       12,
+       34,
+       34
+      ],
+      [
+       "Zenit-2 Sankt-Peterburg",
+       34,
+       9,
+       10,
+       15,
+       46,
+       59
+      ],
+      [
+       "SportAcademClub Moskva",
+       34,
+       9,
+       9,
+       16,
+       35,
+       51
+      ],
+      [
+       "PetroTrust Sankt-Peterburg",
+       34,
+       10,
+       4,
+       20,
+       47,
+       60
+      ],
+      [
+       "Baltika-2 Kaliningrad",
+       34,
+       8,
+       8,
+       18,
+       39,
+       58
+      ],
+      [
+       "FK Smolensk",
+       34,
+       8,
+       8,
+       18,
+       24,
+       51
+      ],
+      [
+       "Arsenal Tula",
+       34,
+       7,
+       4,
+       23,
+       26,
+       58
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Spartak Kostroma": [
+     0,
+     2
+    ]
+   },
+   "note": "서부 지구. 프레스냐 모스크바는 10라운드 뒤 철수(기록 무효)",
+   "check": "ok",
+   "rsssf": "https://www.rsssf.org/tablesr/rus3-06.html"
+  }
+ },
+ "append_tables": {},
+ "map": {
+  "러시아 1부 2003": {
+   "Shinnik Yaroslavl": [
+    0,
+    4
+   ],
+   "Spartak Vladikavkaz": [
+    0,
+    12
+   ],
+   "Chernomorets Novorossijsk": [
+    0,
+    15
+   ],
+   "FC Rostov": [
+    0,
+    10
+   ],
+   "Dynamo Moscow": [
+    0,
+    5
+   ]
+  },
+  "러시아 1부 2005": {
+   "FC Moscow": [
+    0,
+    4
+   ],
+   "Saturn Ramenskoe": [
+    0,
+    10
+   ]
+  },
+  "러시아 1부 2006": {
+   "Rubin Kazan": [
+    0,
+    4
+   ],
+   "Dynamo Moscow": [
+    0,
+    13
+   ],
+   "Shinnik Yaroslavl": [
+    0,
+    15
+   ],
+   "Tom Tomsk": [
+    0,
+    7
+   ]
+  },
+  "2. 분데스리가 2016-17": {
+   "SV Sandhausen": [
+    0,
+    9
+   ],
+   "1.FC Kaiserslautern": [
+    0,
+    12
+   ],
+   "Karlsruher SC": [
+    0,
+    17
+   ],
+   "FC Erzgebirge Aue": [
+    0,
+    13
+   ]
+  },
+  "2. 분데스리가 2008-09": {
+   "TSV 1860 Munich": [
+    0,
+    12
+   ]
+  }
+ }
+}

@@ -1,0 +1,655 @@
+gameId,date_utc,date,season,competitionId,competition,round,clubId,venue,opponent,opponentId,score_insigne_team_opp,tm_schedule_result_home_away,gameState,isStarting,playedMinutes,goals,assists,penGoals,penMissed,ownGoals,yellow,red,gameDuration,teamGoalsOnPitch,oppGoalsOnPitch,reportFetched,fotmobMatchId,date_local,local_tz,timeDefined
+2672356,2008-10-10T22:00:00+00:00,2008-10-10,08/09,ITJ3,Campionato Primavera Girone C,1. Matchday,12819,H,Ascoli Picchio Primavera,14909,2-3,2:3,regular,False,35,1,0,0,0,0,,,90,1,2,1,,2008-10-11,Europe/Rome,True
+2672361,2008-10-17T22:00:00+00:00,2008-10-17,08/09,ITJ3,Campionato Primavera Girone C,2,12819,A,Catania Primavera,14843,1-2,2:1,regular,True,90,0,0,0,0,0,,,90,1,2,0,,2008-10-18,Europe/Rome,True
+2672372,2008-10-24T22:00:00+00:00,2008-10-24,08/09,ITJ3,Campionato Primavera Girone C,3,12819,A,Salernitana Primavera,14968,3-2,2:3,regular,True,48,0,0,0,0,0,,,90,2,2,0,,2008-10-25,Europe/Rome,True
+2672378,2008-10-31T23:00:00+00:00,2008-10-31,08/09,ITJ3,Campionato Primavera Girone C,4,12819,H,Lazio U19,12816,0-2,0:2,regular,False,56,0,0,0,0,0,,,90,0,1,0,,2008-11-01,Europe/Rome,True
+2672382,2008-11-07T23:00:00+00:00,2008-11-07,08/09,ITJ3,Campionato Primavera Girone C,5,12819,A,Bari Primavera,14907,2-2,2:2,regular,True,52,0,0,0,0,0,,,90,1,1,0,,2008-11-08,Europe/Rome,True
+2672390,2008-11-14T23:00:00+00:00,2008-11-14,08/09,ITJ3,Campionato Primavera Girone C,6,12819,H,Fiorentina Primavera,8505,1-1,1:1,regular,False,13,0,0,0,0,0,,,90,0,0,0,,2008-11-15,Europe/Rome,True
+2672404,2008-11-28T23:00:00+00:00,2008-11-28,08/09,ITJ3,Campionato Primavera Girone C,8. Matchday,12819,H,Ancona Primavera,52631,1-0,1:0,regular,True,75,1,0,0,0,0,,,90,1,0,1,,2008-11-29,Europe/Rome,True
+2672414,2008-12-02T23:00:00+00:00,2008-12-02,08/09,ITJ3,Campionato Primavera Girone C,9,12819,A,Reggina Primavera,12000,1-6,6:1,regular,False,23,0,0,0,0,0,,,90,0,4,0,,2008-12-03,Europe/Rome,True
+2672420,2008-12-05T23:00:00+00:00,2008-12-05,08/09,ITJ3,Campionato Primavera Girone C,10,12819,H,Roma U19,11997,0-0,0:0,regular,False,15,0,0,0,0,0,,,90,0,0,0,,2008-12-06,Europe/Rome,True
+2672434,2008-12-19T23:00:00+00:00,2008-12-19,08/09,ITJ3,Campionato Primavera Girone C,12,12819,H,Lecce Primavera,5618,2-3,2:3,regular,False,5,0,0,0,0,0,,,90,0,0,0,,2008-12-20,Europe/Rome,True
+2672447,2009-01-16T23:00:00+00:00,2009-01-16,08/09,ITJ3,Campionato Primavera Girone C,14,12819,A,Ascoli Picchio Primavera,14909,2-2,2:2,regular,False,10,0,0,0,0,0,,,90,0,0,0,,2009-01-17,Europe/Rome,True
+2672452,2009-01-23T23:00:00+00:00,2009-01-23,08/09,ITJ3,Campionato Primavera Girone C,15,12819,H,Catania Primavera,14843,1-1,1:1,regular,True,62,0,0,0,0,0,,,90,1,0,0,,2009-01-24,Europe/Rome,True
+2672463,2009-01-30T23:00:00+00:00,2009-01-30,08/09,ITJ3,Campionato Primavera Girone C,16,12819,H,Salernitana Primavera,14968,2-0,2:0,regular,False,20,0,0,0,0,0,,,90,0,0,0,,2009-01-31,Europe/Rome,True
+2672473,2009-02-27T23:00:00+00:00,2009-02-27,08/09,ITJ3,Campionato Primavera Girone C,18. Matchday,12819,H,Bari Primavera,14907,3-2,3:2,regular,True,68,2,0,0,0,0,,,90,3,1,1,,2009-02-28,Europe/Rome,True
+2672481,2009-03-06T23:00:00+00:00,2009-03-06,08/09,ITJ3,Campionato Primavera Girone C,19,12819,A,Fiorentina Primavera,8505,0-0,0:0,regular,True,78,0,0,0,0,0,,,90,0,0,0,,2009-03-07,Europe/Rome,True
+2672489,2009-03-15T11:00:00+00:00,2009-03-15,08/09,ITJ3,Campionato Primavera Girone C,20. Matchday,12819,H,Frosinone Primavera,17664,1-0,1:0,regular,True,90,1,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 307}",,90,1,0,1,,2009-03-15,Europe/Rome,True
+2672495,2009-03-21T14:00:00+00:00,2009-03-21,08/09,ITJ3,Campionato Primavera Girone C,21. Matchday,12819,A,Ancona Primavera,52631,5-0,0:5,regular,True,90,1,0,0,0,0,,,90,5,0,1,,2009-03-21,Europe/Rome,True
+2672505,2009-03-27T23:00:00+00:00,2009-03-27,08/09,ITJ3,Campionato Primavera Girone C,22,12819,H,Reggina Primavera,12000,1-0,1:0,regular,True,80,0,0,0,0,0,,,90,1,0,0,,2009-03-28,Europe/Rome,True
+2672511,2009-04-03T22:00:00+00:00,2009-04-03,08/09,ITJ3,Campionato Primavera Girone C,23,12819,A,Roma U19,11997,1-0,0:1,regular,True,74,0,0,0,0,0,,,90,1,0,0,,2009-04-04,Europe/Rome,True
+2672517,2009-04-17T22:00:00+00:00,2009-04-17,08/09,ITJ3,Campionato Primavera Girone C,24,12819,H,Palermo Primavera,11493,2-1,2:1,regular,True,63,0,0,0,0,0,,,90,2,0,0,,2009-04-18,Europe/Rome,True
+2672525,2009-04-24T22:00:00+00:00,2009-04-24,08/09,ITJ3,Campionato Primavera Girone C,25,12819,A,Lecce Primavera,5618,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,0,,2009-04-25,Europe/Rome,True
+2672528,2009-05-01T22:00:00+00:00,2009-05-01,08/09,ITJ3,Campionato Primavera Girone C,26. Matchday,12819,H,Avellino Berretti,14902,3-0,3:0,regular,True,70,1,0,0,0,0,,,90,3,0,1,,2009-05-02,Europe/Rome,True
+2751279,2009-05-15T22:00:00+00:00,2009-05-15,08/09,ITJE,Campionato Primavera Fase Finale,Last 16 1st Leg,12819,H,Genoa U19,8517,3-1,3:1,regular,True,87,1,0,0,0,0,,,90,3,1,1,,2009-05-16,Europe/Rome,True
+2751287,2009-05-22T22:00:00+00:00,2009-05-22,08/09,ITJE,Campionato Primavera Fase Finale,Last 16 2nd Leg,12819,A,Genoa U19,8517,2-6,6:2,regular,True,65,0,0,0,0,0,,,90,2,3,1,,2009-05-23,Europe/Rome,True
+2640525,2009-09-11T22:00:00+00:00,2009-09-11,09/10,ITJ3,Campionato Primavera Girone C,1. Matchday,12819,H,Gallipoli Primavera,25966,5-0,5:0,regular,True,65,2,0,1,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,90,3,0,1,,2009-09-12,Europe/Rome,True
+2664095,2009-09-18T22:00:00+00:00,2009-09-18,09/10,ITJ3,Campionato Primavera Girone C,2. Matchday,12819,A,Crotone Primavera,25964,2-1,1:2,regular,True,90,2,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,90,2,1,1,,2009-09-19,Europe/Rome,True
+2667846,2009-10-09T22:00:00+00:00,2009-10-09,09/10,ITJ3,Campionato Primavera Girone C,3,12819,H,Ascoli Picchio Primavera,14909,1-1,1:1,regular,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': None}",,90,1,1,0,,2009-10-10,Europe/Rome,True
+2668060,2009-10-16T22:00:00+00:00,2009-10-16,09/10,ITJ3,Campionato Primavera Girone C,4. Matchday,12819,A,Reggina Primavera,12000,3-1,1:3,regular,True,90,1,0,0,0,0,,,90,3,1,1,,2009-10-17,Europe/Rome,True
+2668067,2009-10-23T22:00:00+00:00,2009-10-23,09/10,ITJ3,Campionato Primavera Girone C,5. Matchday,12819,H,Lazio U19,12816,5-2,5:2,regular,True,90,2,0,0,0,0,,,90,5,2,1,,2009-10-24,Europe/Rome,True
+2668074,2009-10-30T23:00:00+00:00,2009-10-30,09/10,ITJ3,Campionato Primavera Girone C,6,12819,H,Ancona Primavera,52631,1-3,1:3,regular,True,90,0,0,0,0,0,,,90,1,3,0,,2009-10-31,Europe/Rome,True
+2668083,2009-11-06T23:00:00+00:00,2009-11-06,09/10,ITJ3,Campionato Primavera Girone C,7,12819,A,Salernitana Primavera,14968,1-2,2:1,regular,True,90,0,0,0,0,0,,,90,1,2,0,,2009-11-07,Europe/Rome,True
+2668089,2009-11-13T23:00:00+00:00,2009-11-13,09/10,ITJ3,Campionato Primavera Girone C,8. Matchday,12819,H,Lecce Primavera,5618,2-1,2:1,regular,True,90,1,0,0,0,0,,,90,2,1,1,,2009-11-14,Europe/Rome,True
+2668096,2009-11-20T23:00:00+00:00,2009-11-20,09/10,ITJ3,Campionato Primavera Girone C,9. Matchday,12819,A,Palermo Primavera,11493,1-2,2:1,regular,True,90,1,0,0,0,0,,,90,1,2,1,,2009-11-21,Europe/Rome,True
+2668098,2009-11-27T23:00:00+00:00,2009-11-27,09/10,ITJ3,Campionato Primavera Girone C,10,12819,A,Bari Primavera,14907,0-3,3:0,regular,True,66,0,0,0,0,0,,,90,0,3,0,,2009-11-28,Europe/Rome,True
+2668108,2009-12-04T23:00:00+00:00,2009-12-04,09/10,ITJ3,Campionato Primavera Girone C,11,12819,H,Catania Primavera,14843,0-0,0:0,regular,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,90,0,0,0,,2009-12-05,Europe/Rome,True
+2668122,2010-01-08T23:00:00+00:00,2010-01-08,09/10,ITJ3,Campionato Primavera Girone C,13. Matchday,12819,H,Frosinone Primavera,17664,3-2,3:2,regular,True,90,1,0,0,0,0,,,90,3,2,1,,2010-01-09,Europe/Rome,True
+964480,2010-01-24T14:00:00+00:00,2010-01-24,09/10,IT1,Serie A,21,6195,A,AS Livorno,1210,2-0,0:2,regular,False,1,0,0,0,0,0,,,90,1,0,0,,2010-01-24,Europe/Rome,True
+3360884,2010-02-02T14:00:00+00:00,2010-02-02,09/10,TDV,Viareggio Cup,Group 12,12819,H,Kallon FC U19,53710,3-2,3:2,regular,True,87,1,0,1,0,0,,,90,3,2,1,,2010-02-02,Europe/Rome,True
+3360883,2010-02-04T14:00:00+00:00,2010-02-04,09/10,TDV,Viareggio Cup,Group 12,12819,H,Parma Primavera,5243,2-0,2:0,regular,True,90,1,0,0,0,0,,,90,2,0,1,,2010-02-04,Europe/Rome,True
+3360910,2010-02-06T14:00:00+00:00,2010-02-06,09/10,TDV,Viareggio Cup,Group 12,12819,H,Deportivo Guadalajara U20,14700,1-1,1:1,regular,True,90,0,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,90,1,1,0,,2010-02-06,Europe/Rome,True
+3360919,2010-02-09T14:00:00+00:00,2010-02-09,09/10,TDV,Viareggio Cup,Round of 16,12819,H,Sassuolo Primavera,19114,4-5,4:5 on pens,penalties,True,90,0,0,0,0,0,,,90,1,1,0,,2010-02-09,Europe/Rome,True
+1013536,2010-02-20T23:00:00+00:00,2010-02-20,09/10,IT3B,Serie C - Girone B,24. Matchday,6266,A,Ravenna Calcio,1105,2-2,2:2,regular,False,45,0,0,0,0,0,,,90,2,1,1,,2010-02-21,Europe/Rome,True
+1013547,2010-02-27T23:00:00+00:00,2010-02-27,09/10,IT3B,Serie C - Girone B,25. Matchday,6266,H,Real Marcianise Calcio,10672,1-0,1:0,regular,True,74,0,0,0,0,0,,,90,1,0,1,,2010-02-28,Europe/Rome,True
+1013554,2010-03-06T23:00:00+00:00,2010-03-06,09/10,IT3B,Serie C - Girone B,26. Matchday,6266,A,Ternana Calcio,1103,1-1,1:1,regular,True,45,0,0,0,0,0,,,90,0,0,1,,2010-03-07,Europe/Rome,True
+1013563,2010-03-13T23:00:00+00:00,2010-03-13,09/10,IT3B,Serie C - Girone B,27. Matchday,6266,H,Calcio Portogruaro-Summaga,15374,1-2,1:2,regular,False,45,0,0,0,0,0,,,90,1,0,1,,2010-03-14,Europe/Rome,True
+1013572,2010-03-20T23:00:00+00:00,2010-03-20,09/10,IT3B,Serie C - Girone B,28. Matchday,6266,A,Cosenza Calcio 1914,4031,0-0,0:0,regular,True,62,0,0,0,0,0,,,90,0,0,1,,2010-03-21,Europe/Rome,True
+1013586,2010-04-02T22:00:00+00:00,2010-04-02,09/10,IT3B,Serie C - Girone B,29. Matchday,6266,H,Taranto SS,4093,1-0,1:0,regular,True,88,0,0,0,0,0,,,90,0,0,1,,2010-04-03,Europe/Rome,True
+1013589,2010-04-10T22:00:00+00:00,2010-04-10,09/10,IT3B,Serie C - Girone B,30. Matchday,6266,A,Potenza Sport Club,7197,0-1,1:0,regular,False,28,0,0,0,0,0,,,90,0,0,1,,2010-04-11,Europe/Rome,True
+1013598,2010-04-17T22:00:00+00:00,2010-04-17,09/10,IT3B,Serie C - Girone B,31. Matchday,6266,H,AS Andria BAT,4085,1-1,1:1,regular,True,45,0,0,0,0,0,,,90,0,0,1,,2010-04-18,Europe/Rome,True
+1013618,2010-05-02T13:00:00+00:00,2010-05-02,09/10,IT3B,Serie C - Girone B,33. Matchday,6266,H,US Foggia,704,0-0,0:0,regular,False,33,0,0,0,0,0,,,90,0,0,1,,2010-05-02,Europe/Rome,True
+1013625,2010-05-09T13:00:00+00:00,2010-05-09,09/10,IT3B,Serie C - Girone B,34. Matchday,6266,A,SS Virtus Lanciano,4718,0-0,0:0,regular,False,1,0,0,0,0,0,,,90,0,0,1,,2010-05-09,Europe/Rome,True
+4570416,2010-08-14T15:30:00+00:00,2010-08-14,10/11,CILP,Coppa Italia Serie C,Group 8,704,A,L'Aquila 1927,4153,2-1,1:2,regular,True,90,1,0,0,0,0,,,90,2,1,1,,2010-08-14,Europe/Rome,True
+4570419,2010-08-18T18:30:00+00:00,2010-08-18,10/11,CILP,Coppa Italia Serie C,Group 8,704,H,Giulianova Calcio,4254,2-0,2:0,regular,True,90,1,0,0,0,0,,,90,2,0,1,,2010-08-18,Europe/Rome,True
+1046824,2010-08-22T14:00:00+00:00,2010-08-22,10/11,IT3B,Serie C - Girone B,1. Matchday,704,A,Cavese 1919,6266,3-0,0:3,regular,True,62,0,1,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,90,3,0,1,,2010-08-22,Europe/Rome,True
+1046833,2010-08-29T14:00:00+00:00,2010-08-29,10/11,IT3B,Serie C - Girone B,2. Matchday,704,H,AS Lucchese Libertas,1253,2-3,2:3,regular,True,90,1,0,0,0,0,,,90,2,3,1,,2010-08-29,Europe/Rome,True
+1046848,2010-09-05T13:00:00+00:00,2010-09-05,10/11,IT3B,Serie C - Girone B,3. Matchday,704,A,SS Virtus Lanciano,4718,3-5,5:3,regular,True,90,0,0,0,0,0,,,90,3,5,1,,2010-09-05,Europe/Rome,True
+4570433,2010-09-08T12:00:00+00:00,2010-09-08,10/11,CILP,Coppa Italia Serie C,Group 8,704,H,Celano FC Olimpia,10686,2-1,2:1,regular,False,45,0,0,0,0,0,,,90,2,1,1,,2010-09-08,Europe/Rome,True
+1046852,2010-09-12T13:00:00+00:00,2010-09-12,10/11,IT3B,Serie C - Girone B,4. Matchday,704,H,Foligno Calcio,11337,4-4,4:4,regular,True,72,0,0,0,0,0,,,90,2,4,1,,2010-09-12,Europe/Rome,True
+1046858,2010-09-19T13:00:00+00:00,2010-09-19,10/11,IT3B,Serie C - Girone B,5. Matchday,704,A,SS Barletta Calcio,5585,2-1,1:2,regular,True,90,1,0,0,0,0,,,90,2,1,1,,2010-09-19,Europe/Rome,True
+1046871,2010-09-26T13:00:00+00:00,2010-09-26,10/11,IT3B,Serie C - Girone B,6. Matchday,704,A,SS Juve Stabia ,5587,2-0,0:2,regular,True,90,1,1,0,0,0,,,90,2,0,1,,2010-09-26,Europe/Rome,True
+1046879,2010-10-03T13:00:00+00:00,2010-10-03,10/11,IT3B,Serie C - Girone B,7. Matchday,704,H,FC Esperia Viareggio,4104,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,1,,2010-10-03,Europe/Rome,True
+1046888,2010-10-10T13:00:00+00:00,2010-10-10,10/11,IT3B,Serie C - Girone B,8. Matchday,704,A,Gela Calcio,8304,1-2,2:1,regular,True,90,0,0,0,0,0,,,90,1,2,1,,2010-10-10,Europe/Rome,True
+4570531,2010-10-13T13:00:00+00:00,2010-10-13,10/11,CILP,Coppa Italia Serie C,First Round,704,H,Sorrento Calcio,10118,5-0,5:0,regular,True,75,3,0,0,0,0,,,90,4,0,1,,2010-10-13,Europe/Rome,True
+1046896,2010-10-17T13:00:00+00:00,2010-10-17,10/11,IT3B,Serie C - Girone B,9. Matchday,704,H,AS Andria BAT,4085,2-1,2:1,regular,True,18,0,0,0,0,0,,,90,0,0,1,,2010-10-17,Europe/Rome,True
+1046914,2010-10-31T13:30:00+00:00,2010-10-31,10/11,IT3B,Serie C - Girone B,11. Matchday,704,H,Unione Sportiva Siracusa,8373,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,1,,2010-10-31,Europe/Rome,True
+1046926,2010-11-07T13:30:00+00:00,2010-11-07,10/11,IT3B,Serie C - Girone B,12. Matchday,704,A,AC Pisa 1909,4172,2-1,1:2,regular,True,90,1,0,0,0,0,,,90,2,1,1,,2010-11-07,Europe/Rome,True
+1046932,2010-11-14T13:30:00+00:00,2010-11-14,10/11,IT3B,Serie C - Girone B,13. Matchday,704,H,Ternana Calcio,1103,4-0,4:0,regular,True,75,1,0,1,0,0,,,90,3,0,1,,2010-11-14,Europe/Rome,True
+1046944,2010-11-21T13:30:00+00:00,2010-11-21,10/11,IT3B,Serie C - Girone B,14. Matchday,704,A,ASG Nocerina,4114,1-3,3:1,regular,True,90,0,0,0,0,0,,,90,1,3,1,,2010-11-21,Europe/Rome,True
+1046950,2010-11-28T13:30:00+00:00,2010-11-28,10/11,IT3B,Serie C - Girone B,15. Matchday,704,H,Benevento Calcio,4171,2-1,2:1,regular,True,90,0,0,0,1,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,90,2,1,1,,2010-11-28,Europe/Rome,True
+4570567,2010-12-01T13:30:00+00:00,2010-12-01,10/11,CILP,Coppa Italia Serie C,Group D,704,H,SS Juve Stabia ,5587,1-1,1:1,regular,True,90,0,1,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,90,1,1,1,,2010-12-01,Europe/Rome,True
+1046964,2010-12-06T19:45:00+00:00,2010-12-06,10/11,IT3B,Serie C - Girone B,16. Matchday,704,A,Taranto SS,4093,1-2,2:1,regular,True,90,1,0,1,0,0,,,90,1,2,1,,2010-12-06,Europe/Rome,True
+1046968,2010-12-12T13:30:00+00:00,2010-12-12,10/11,IT3B,Serie C - Girone B,17. Matchday,704,H,Cosenza Calcio 1914,4031,1-2,1:2,regular,True,90,0,0,0,0,0,,,90,1,2,1,,2010-12-12,Europe/Rome,True
+1048683,2010-12-19T13:30:00+00:00,2010-12-19,10/11,IT3B,Serie C - Girone B,18. Matchday,704,H,Cavese 1919,6266,2-1,2:1,regular,True,90,2,0,0,0,0,,,90,2,1,1,,2010-12-19,Europe/Rome,True
+1048692,2011-01-09T13:30:00+00:00,2011-01-09,10/11,IT3B,Serie C - Girone B,19. Matchday,704,A,AS Lucchese Libertas,1253,2-4,4:2,regular,True,90,0,0,0,0,0,,,90,2,4,1,,2011-01-09,Europe/Rome,True
+1048707,2011-01-16T13:30:00+00:00,2011-01-16,10/11,IT3B,Serie C - Girone B,20. Matchday,704,H,SS Virtus Lanciano,4718,5-2,5:2,regular,True,90,3,0,0,0,0,,,90,5,2,1,,2011-01-16,Europe/Rome,True
+1048711,2011-01-23T13:30:00+00:00,2011-01-23,10/11,IT3B,Serie C - Girone B,21. Matchday,704,A,Foligno Calcio,11337,1-2,2:1,regular,True,90,1,0,0,0,0,,,90,1,2,1,,2011-01-23,Europe/Rome,True
+1048717,2011-02-06T13:30:00+00:00,2011-02-06,10/11,IT3B,Serie C - Girone B,22. Matchday,704,H,SS Barletta Calcio,5585,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,1,,2011-02-06,Europe/Rome,True
+1048730,2011-02-13T13:30:00+00:00,2011-02-13,10/11,IT3B,Serie C - Girone B,23. Matchday,704,H,SS Juve Stabia ,5587,4-1,4:1,regular,True,90,2,0,1,0,0,,,90,4,1,1,,2011-02-13,Europe/Rome,True
+1048738,2011-02-19T13:30:00+00:00,2011-02-19,10/11,IT3B,Serie C - Girone B,24. Matchday,704,A,FC Esperia Viareggio,4104,4-0,0:4,regular,True,90,0,1,0,0,0,,,90,4,0,1,,2011-02-19,Europe/Rome,True
+1048747,2011-02-27T13:30:00+00:00,2011-02-27,10/11,IT3B,Serie C - Girone B,25. Matchday,704,H,Gela Calcio,8304,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,1,,2011-02-27,Europe/Rome,True
+1048755,2011-03-13T13:30:00+00:00,2011-03-13,10/11,IT3B,Serie C - Girone B,26. Matchday,704,A,AS Andria BAT,4085,1-0,0:1,regular,True,90,1,0,0,0,0,,,90,1,0,1,,2011-03-13,Europe/Rome,True
+1048772,2011-03-20T13:30:00+00:00,2011-03-20,10/11,IT3B,Serie C - Girone B,27. Matchday,704,H,Atletico Roma,9353,3-1,3:1,regular,True,90,1,0,0,0,0,,,90,3,1,1,,2011-03-20,Europe/Rome,True
+1048791,2011-04-03T13:00:00+00:00,2011-04-03,10/11,IT3B,Serie C - Girone B,28. Matchday,704,A,Unione Sportiva Siracusa,8373,0-1,1:0,regular,True,85,0,0,0,0,0,,,90,0,1,1,,2011-04-03,Europe/Rome,True
+1048803,2011-04-10T13:00:00+00:00,2011-04-10,10/11,IT3B,Serie C - Girone B,29. Matchday,704,H,AC Pisa 1909,4172,3-1,3:1,regular,True,90,2,1,2,0,0,,,90,3,1,1,,2011-04-10,Europe/Rome,True
+1048818,2011-04-17T13:00:00+00:00,2011-04-17,10/11,IT3B,Serie C - Girone B,30. Matchday,704,A,Ternana Calcio,1103,2-3,3:2,regular,True,90,1,0,1,0,0,,,90,2,3,1,,2011-04-17,Europe/Rome,True
+1048839,2011-04-23T13:00:00+00:00,2011-04-23,10/11,IT3B,Serie C - Girone B,31. Matchday,704,H,ASG Nocerina,4114,0-1,0:1,regular,True,90,0,0,0,0,0,,,90,0,1,1,,2011-04-23,Europe/Rome,True
+1048845,2011-05-01T13:00:00+00:00,2011-05-01,10/11,IT3B,Serie C - Girone B,32. Matchday,704,A,Benevento Calcio,4171,3-4,4:3,regular,True,90,0,0,0,0,0,,,90,3,4,1,,2011-05-01,Europe/Rome,True
+1048859,2011-05-08T13:00:00+00:00,2011-05-08,10/11,IT3B,Serie C - Girone B,33. Matchday,704,H,Taranto SS,4093,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,1,,2011-05-08,Europe/Rome,True
+1048863,2011-05-15T13:00:00+00:00,2011-05-15,10/11,IT3B,Serie C - Girone B,34. Matchday,704,A,Cosenza Calcio 1914,4031,0-1,1:0,regular,True,60,0,0,0,0,0,,,90,0,1,1,,2011-05-15,Europe/Rome,True
+1137874,2011-08-14T15:30:00+00:00,2011-08-14,11/12,CIT,Italy Cup,Second Round,2921,H,US Triestina,4271,11-12,11:12 on pens,penalties,True,120,2,0,0,0,0,"{'minute': 0, 'minuteOvertime': 0, 'actionId': 300}",,120,2,2,1,1092087,2011-08-14,Europe/Rome,True
+1139129,2011-08-26T17:00:00+00:00,2011-08-26,11/12,IT2,Serie B,1. Matchday,2921,A,Hellas Verona,276,2-1,1:2,regular,True,90,0,0,0,0,0,,,90,2,1,1,1088672,2011-08-26,Europe/Rome,True
+1139147,2011-09-04T13:00:00+00:00,2011-09-04,11/12,IT2,Serie B,3. Matchday,2921,A,Modena FC,1385,2-3,3:2,regular,True,90,1,0,0,0,0,,,90,2,3,1,1088690,2011-09-04,Europe/Rome,True
+1139159,2011-09-10T13:00:00+00:00,2011-09-10,11/12,IT2,Serie B,4. Matchday,2921,H,FC Crotone,4083,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,1,1088702,2011-09-10,Europe/Rome,True
+1139168,2011-09-17T13:00:00+00:00,2011-09-17,11/12,IT2,Serie B,5. Matchday,2921,A,Reggina Calcio,1386,2-4,4:2,regular,True,90,0,0,0,0,0,,,90,2,4,1,1088712,2011-09-17,Europe/Rome,True
+1139179,2011-09-24T13:00:00+00:00,2011-09-24,11/12,IT2,Serie B,6. Matchday,2921,A,SS Juve Stabia ,5587,2-3,3:2,regular,True,90,0,1,0,0,0,,,90,2,3,1,1088724,2011-09-24,Europe/Rome,True
+1139191,2011-10-01T13:00:00+00:00,2011-10-01,11/12,IT2,Serie B,7. Matchday,2921,H,UC AlbinoLeffe,4541,5-3,5:3,regular,True,90,1,2,0,0,0,"{'minute': 35, 'minuteOvertime': 0, 'actionId': 300}",,90,5,3,1,1088736,2011-10-01,Europe/Rome,True
+1139219,2011-10-17T18:45:00+00:00,2011-10-17,11/12,IT2,Serie B,10. Matchday,2921,A,Brescia Calcio (- 2025),19,3-0,0:3,regular,True,90,1,0,0,0,0,,,90,3,0,1,1088764,2011-10-17,Europe/Rome,True
+1139235,2011-10-22T13:00:00+00:00,2011-10-22,11/12,IT2,Serie B,11. Matchday,2921,H,Ascoli Calcio 1898,408,4-1,4:1,regular,True,90,1,1,0,0,0,,,90,4,1,1,1088780,2011-10-22,Europe/Rome,True
+1139240,2011-10-28T19:00:00+00:00,2011-10-28,11/12,IT2,Serie B,12. Matchday,2921,A,AS Bari,332,2-0,0:2,regular,True,90,2,0,0,0,0,,,90,2,0,1,1088785,2011-10-28,Europe/Rome,True
+1139257,2011-11-01T14:00:00+00:00,2011-11-01,11/12,IT2,Serie B,13. Matchday,2921,H,Varese 1910,4361,3-1,3:1,regular,True,90,0,1,0,0,0,"{'minute': 32, 'minuteOvertime': 0, 'actionId': 301}",,90,3,1,1,1088802,2011-11-01,Europe/Rome,True
+1139266,2011-11-05T14:00:00+00:00,2011-11-05,11/12,IT2,Serie B,14. Matchday,2921,A,AS Livorno,1210,1-3,3:1,regular,True,90,0,0,0,0,0,,,90,1,3,1,1088947,2011-11-05,Europe/Rome,True
+1139278,2011-11-12T19:45:00+00:00,2011-11-12,11/12,IT2,Serie B,15. Matchday,2921,H,Calcio Padova,3037,1-1,1:1,regular,True,90,1,0,0,0,0,,,90,1,1,1,1088960,2011-11-12,Europe/Rome,True
+1139291,2011-11-19T14:00:00+00:00,2011-11-19,11/12,IT2,Serie B,16. Matchday,2921,H,AS Gubbio 1910,4326,2-1,2:1,regular,True,90,0,0,0,0,0,,,90,2,1,1,1088973,2011-11-19,Europe/Rome,True
+1139304,2011-11-27T11:30:00+00:00,2011-11-27,11/12,IT2,Serie B,17. Matchday,2921,A,Vicenza Calcio,2655,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,1,1088986,2011-11-27,Europe/Rome,True
+1139313,2011-12-03T14:00:00+00:00,2011-12-03,11/12,IT2,Serie B,18. Matchday,2921,H,US Grosseto FC,4333,1-2,1:2,regular,True,90,0,0,0,0,0,,,90,1,2,1,1088995,2011-12-03,Europe/Rome,True
+1139323,2011-12-10T14:00:00+00:00,2011-12-10,11/12,IT2,Serie B,19. Matchday,2921,A,Torino FC,416,2-4,4:2,regular,True,90,0,0,0,0,0,,,90,2,4,1,1089006,2011-12-10,Europe/Rome,True
+1139334,2011-12-19T19:45:00+00:00,2011-12-19,11/12,IT2,Serie B,20. Matchday,2921,H,UC Sampdoria,1038,1-0,1:0,regular,True,90,0,0,0,0,0,,,90,1,0,1,1089017,2011-12-19,Europe/Rome,True
+1139342,2012-01-06T14:00:00+00:00,2012-01-06,11/12,IT2,Serie B,21. Matchday,2921,A,ASG Nocerina,4114,4-2,2:4,regular,True,90,0,0,0,0,0,,,90,4,2,1,1089025,2012-01-06,Europe/Rome,True
+1139358,2012-01-16T19:45:00+00:00,2012-01-16,11/12,IT2,Serie B,22. Matchday,2921,H,Hellas Verona,276,3-1,3:1,regular,True,80,0,2,0,0,0,,,90,3,1,1,1089052,2012-01-16,Europe/Rome,True
+1139366,2012-01-21T14:00:00+00:00,2012-01-21,11/12,IT2,Serie B,23. Matchday,2921,A,FC Empoli,749,2-0,0:2,regular,True,90,1,1,0,0,0,,,90,2,0,1,1089066,2012-01-21,Europe/Rome,True
+1139376,2012-01-27T20:00:00+00:00,2012-01-27,11/12,IT2,Serie B,24. Matchday,2921,H,Modena FC,1385,3-1,3:1,regular,True,90,1,0,0,0,0,,,90,3,1,1,1089082,2012-01-27,Europe/Rome,True
+1139398,2012-02-24T19:45:00+00:00,2012-02-24,11/12,IT2,Serie B,26. Matchday,2921,H,Reggina Calcio,1386,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,1,1089126,2012-02-24,Europe/Rome,True
+1139432,2012-03-03T14:00:00+00:00,2012-03-03,11/12,IT2,Serie B,29. Matchday,2921,H,US Sassuolo,6574,3-2,3:2,regular,True,87,1,0,0,0,0,,,90,3,2,1,1089190,2012-03-03,Europe/Rome,True
+1139409,2012-03-06T17:30:00+00:00,2012-03-06,11/12,IT2,Serie B,27. Matchday,2921,H,SS Juve Stabia ,5587,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,1,1089146,2012-03-06,Europe/Rome,True
+1139443,2012-03-10T14:00:00+00:00,2012-03-10,11/12,IT2,Serie B,30. Matchday,2921,A,AS Cittadella,4084,2-1,1:2,regular,True,90,1,1,0,0,0,,,90,2,1,1,1089213,2012-03-10,Europe/Rome,True
+1139449,2012-03-19T19:45:00+00:00,2012-03-19,11/12,IT2,Serie B,31. Matchday,2921,H,Brescia Calcio (- 2025),19,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,1,1089222,2012-03-19,Europe/Rome,True
+1139465,2012-03-24T14:00:00+00:00,2012-03-24,11/12,IT2,Serie B,32. Matchday,2921,A,Ascoli Calcio 1898,408,0-3,3:0,regular,True,90,0,0,0,0,0,"{'minute': 33, 'minuteOvertime': 0, 'actionId': 301}",,90,0,3,1,1089249,2012-03-24,Europe/Rome,True
+1139470,2012-03-31T13:00:00+00:00,2012-03-31,11/12,IT2,Serie B,33. Matchday,2921,H,AS Bari,332,1-2,1:2,regular,True,90,0,1,0,0,0,,,90,1,2,1,1089252,2012-03-31,Europe/Rome,True
+1139487,2012-04-05T18:45:00+00:00,2012-04-05,11/12,IT2,Serie B,34. Matchday,2921,A,Varese 1910,4361,1-2,2:1,regular,True,90,0,0,0,0,0,,,90,1,2,1,1089238,2012-04-05,Europe/Rome,True
+2204973,2012-04-14T18:45:00+00:00,2012-04-14,11/12,IT2,Serie B,35. Matchday,2921,H,AS Livorno,1210,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,1,,2012-04-14,Europe/Rome,True
+1139508,2012-04-20T18:45:00+00:00,2012-04-20,11/12,IT2,Serie B,36. Matchday,2921,A,Calcio Padova,3037,6-0,0:6,regular,True,74,2,0,0,0,0,,,90,4,0,1,1089187,2012-04-20,Europe/Rome,True
+1139521,2012-04-28T13:00:00+00:00,2012-04-28,11/12,IT2,Serie B,37. Matchday,2921,A,AS Gubbio 1910,4326,2-0,0:2,regular,True,90,1,0,0,0,0,,,90,2,0,1,1089171,2012-04-28,Europe/Rome,True
+1139533,2012-05-01T13:00:00+00:00,2012-05-01,11/12,IT2,Serie B,38. Matchday,2921,H,Vicenza Calcio,2655,6-0,6:0,regular,True,90,2,2,0,0,0,,,90,6,0,1,1089149,2012-05-01,Europe/Rome,True
+1139542,2012-05-05T13:00:00+00:00,2012-05-05,11/12,IT2,Serie B,39. Matchday,2921,A,US Grosseto FC,4333,4-2,2:4,regular,True,68,1,0,0,0,0,,,90,4,0,1,1089117,2012-05-05,Europe/Rome,True
+1139553,2012-05-12T16:00:00+00:00,2012-05-12,11/12,IT2,Serie B,40. Matchday,2921,H,Torino FC,416,2-0,2:0,regular,True,90,1,0,0,0,0,,,90,2,0,1,1089096,2012-05-12,Europe/Rome,True
+1139564,2012-05-20T16:00:00+00:00,2012-05-20,11/12,IT2,Serie B,41. Matchday,2921,A,UC Sampdoria,1038,3-1,1:3,regular,True,85,0,1,0,0,0,,,90,3,1,1,1089072,2012-05-20,Europe/Rome,True
+1139572,2012-05-26T18:45:00+00:00,2012-05-26,11/12,IT2,Serie B,42. Matchday,2921,H,ASG Nocerina,4114,1-0,1:0,regular,True,90,0,0,0,0,0,,,90,1,0,1,1089036,2012-05-26,Europe/Rome,True
+2251272,2012-08-26T18:45:00+00:00,2012-08-26,12/13,IT1,Serie A,1,6195,A,US Palermo,458,3-0,0:3,regular,True,61,0,0,0,0,0,,,90,1,0,0,1286972,2012-08-26,Europe/Rome,True
+2251278,2012-09-02T18:45:00+00:00,2012-09-02,12/13,IT1,Serie A,2. Matchday,6195,H,ACF Fiorentina,430,2-1,2:1,regular,True,81,0,1,0,0,0,,,90,2,0,1,1286982,2012-09-02,Europe/Rome,True
+2251287,2012-09-16T13:00:00+00:00,2012-09-16,12/13,IT1,Serie A,3. Matchday,6195,H,Parma FC,130,3-1,3:1,regular,False,14,1,0,0,0,0,,,90,1,0,1,1286991,2012-09-16,Europe/Rome,True
+2262391,2012-09-20T17:00:00+00:00,2012-09-20,12/13,EL,UEFA Europa League,Group F,6195,H,AIK,272,4-0,4:0,regular,True,90,0,2,0,0,0,,,90,4,0,1,1323776,2012-09-20,Europe/Rome,True
+2251296,2012-09-23T13:00:00+00:00,2012-09-23,12/13,IT1,Serie A,4,6195,A,Calcio Catania,1627,0-0,0:0,regular,False,45,0,0,0,0,0,,,90,0,0,0,1287000,2012-09-23,Europe/Rome,True
+2251308,2012-09-26T18:45:00+00:00,2012-09-26,12/13,IT1,Serie A,5,6195,H,SS Lazio,398,3-0,3:0,regular,False,21,0,0,0,0,0,,,90,0,0,0,1287012,2012-09-26,Europe/Rome,True
+2251321,2012-09-30T13:00:00+00:00,2012-09-30,12/13,IT1,Serie A,6,6195,A,UC Sampdoria,1038,1-0,0:1,regular,False,25,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 300}",,90,1,0,0,1287025,2012-09-30,Europe/Rome,True
+2262426,2012-10-04T19:05:00+00:00,2012-10-04,12/13,EL,UEFA Europa League,Group F,6195,A,PSV Eindhoven,383,0-3,3:0,regular,True,62,0,0,0,0,0,,,90,0,3,1,1323780,2012-10-04,Europe/Rome,True
+2251328,2012-10-07T18:45:00+00:00,2012-10-07,12/13,IT1,Serie A,7,6195,H,Udinese Calcio,410,2-1,2:1,regular,False,35,0,0,0,0,0,,,90,0,0,0,1287032,2012-10-07,Europe/Rome,True
+2251338,2012-10-20T16:00:00+00:00,2012-10-20,12/13,IT1,Serie A,8,6195,A,Juventus FC,506,0-2,2:0,regular,False,5,0,0,0,0,0,,,90,0,0,0,1287042,2012-10-20,Europe/Rome,True
+2262450,2012-10-25T19:05:00+00:00,2012-10-25,12/13,EL,UEFA Europa League,Group F,6195,A,Dnipro Dnipropetrovsk (- 2020),339,1-3,3:1,regular,True,90,0,0,0,0,0,,,90,1,3,1,1323783,2012-10-25,Europe/Rome,True
+2251347,2012-10-28T19:45:00+00:00,2012-10-28,12/13,IT1,Serie A,9,6195,H,Chievo Verona,862,1-0,1:0,regular,True,84,0,0,0,0,0,,,90,1,0,0,1287051,2012-10-28,Europe/Rome,True
+2251353,2012-10-31T19:45:00+00:00,2012-10-31,12/13,IT1,Serie A,10,6195,A,Atalanta BC,800,0-1,1:0,regular,True,90,0,0,0,0,0,,,90,0,1,0,1287057,2012-10-31,Europe/Rome,True
+2251368,2012-11-04T14:00:00+00:00,2012-11-04,12/13,IT1,Serie A,11,6195,H,Torino FC,416,1-1,1:1,regular,False,28,0,0,0,0,0,,,90,0,1,0,1287072,2012-11-04,Europe/Rome,True
+2262463,2012-11-08T18:00:00+00:00,2012-11-08,12/13,EL,UEFA Europa League,Group F,6195,H,Dnipro Dnipropetrovsk (- 2020),339,4-2,4:2,regular,False,34,0,0,0,0,0,,,90,3,0,1,1323787,2012-11-08,Europe/Rome,True
+2251376,2012-11-11T14:00:00+00:00,2012-11-11,12/13,IT1,Serie A,12. Matchday,6195,A,Genoa CFC,252,4-2,2:4,regular,False,52,1,1,0,0,0,,,90,4,1,1,1287080,2012-11-11,Europe/Rome,True
+2251388,2012-11-17T19:45:00+00:00,2012-11-17,12/13,IT1,Serie A,13. Matchday,6195,H,AC Milan,5,2-2,2:2,regular,True,66,1,0,0,0,0,,,90,2,1,1,1287092,2012-11-17,Europe/Rome,True
+2251394,2012-11-26T18:00:00+00:00,2012-11-26,12/13,IT1,Serie A,14,6195,A,Cagliari Calcio,1390,1-0,0:1,regular,True,83,0,0,0,0,0,,,90,1,0,0,1287098,2012-11-26,Europe/Rome,True
+2251410,2012-12-02T11:30:00+00:00,2012-12-02,12/13,IT1,Serie A,15. Matchday,6195,H,Delfino Pescara 1936,2921,5-1,5:1,regular,True,76,0,1,0,0,0,,,90,4,1,1,1287114,2012-12-02,Europe/Rome,True
+2251416,2012-12-09T19:45:00+00:00,2012-12-09,12/13,IT1,Serie A,16,6195,A,Inter Milan,46,1-2,2:1,regular,True,90,0,0,0,0,0,,,90,1,2,0,1287120,2012-12-09,Europe/Rome,True
+2251430,2012-12-16T19:45:00+00:00,2012-12-16,12/13,IT1,Serie A,17. Matchday,6195,H,Bologna FC 1909,1025,2-3,2:3,regular,True,72,0,1,0,0,0,,,90,2,1,1,1287134,2012-12-16,Europe/Rome,True
+2283364,2012-12-19T20:00:00+00:00,2012-12-19,12/13,CIT,Italy Cup,Round of 16,6195,H,Bologna FC 1909,1025,1-2,1:2,regular,False,8,0,0,0,0,0,,,90,0,1,1,1372621,2012-12-19,Europe/Rome,True
+2251441,2012-12-22T14:00:00+00:00,2012-12-22,12/13,IT1,Serie A,18,6195,A,AC Siena,1387,2-0,0:2,regular,True,85,0,0,0,0,0,,,90,0,0,0,1287145,2012-12-22,Europe/Rome,True
+2252317,2013-01-06T19:45:00+00:00,2013-01-06,12/13,IT1,Serie A,19,6195,H,AS Roma,12,4-1,4:1,regular,False,3,0,0,0,0,0,,,90,1,0,0,1287154,2013-01-06,Europe/Rome,True
+2251449,2013-01-13T14:00:00+00:00,2013-01-13,12/13,IT1,Serie A,20. Matchday,6195,H,US Palermo,458,3-0,3:0,regular,False,22,1,0,0,0,0,,,90,1,0,1,1287163,2013-01-13,Europe/Rome,True
+2251458,2013-01-20T11:30:00+00:00,2013-01-20,12/13,IT1,Serie A,21,6195,A,ACF Fiorentina,430,1-1,1:1,regular,False,20,0,0,0,0,0,,,90,0,0,0,1287172,2013-01-20,Europe/Rome,True
+2251467,2013-01-27T14:00:00+00:00,2013-01-27,12/13,IT1,Serie A,22. Matchday,6195,A,Parma FC,130,2-1,1:2,regular,False,23,0,1,0,0,0,,,90,1,1,1,1287181,2013-01-27,Europe/Rome,True
+2251476,2013-02-02T19:45:00+00:00,2013-02-02,12/13,IT1,Serie A,23,6195,H,Calcio Catania,1627,2-0,2:0,regular,False,14,0,0,0,0,0,,,90,0,0,0,1287190,2013-02-02,Europe/Rome,True
+2251488,2013-02-09T19:45:00+00:00,2013-02-09,12/13,IT1,Serie A,24,6195,A,SS Lazio,398,1-1,1:1,regular,False,45,0,0,0,0,0,"{'minute': 46, 'minuteOvertime': 0, 'actionId': 300}",,90,1,0,0,1287202,2013-02-09,Europe/Rome,True
+2251501,2013-02-17T14:00:00+00:00,2013-02-17,12/13,IT1,Serie A,25,6195,H,UC Sampdoria,1038,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,0,1287215,2013-02-17,Europe/Rome,True
+2284498,2013-02-21T20:05:00+00:00,2013-02-21,12/13,EL,UEFA Europa League,intermediate stage 2nd leg,6195,A,FC Viktoria Plzen,941,0-2,2:0,regular,True,90,0,0,0,0,0,,,90,0,2,1,1382447,2013-02-21,Europe/Rome,True
+2251508,2013-02-25T18:00:00+00:00,2013-02-25,12/13,IT1,Serie A,26,6195,A,Udinese Calcio,410,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,0,1287222,2013-02-25,Europe/Rome,True
+2251518,2013-03-01T19:45:00+00:00,2013-03-01,12/13,IT1,Serie A,27,6195,H,Juventus FC,506,1-1,1:1,regular,False,24,0,0,0,0,0,,,90,0,0,0,1287232,2013-03-01,Europe/Rome,True
+2251527,2013-03-10T14:00:00+00:00,2013-03-10,12/13,IT1,Serie A,28,6195,A,Chievo Verona,862,0-2,2:0,regular,True,90,0,0,0,0,0,,,90,0,2,0,1287241,2013-03-10,Europe/Rome,True
+2251533,2013-03-17T14:00:00+00:00,2013-03-17,12/13,IT1,Serie A,29,6195,H,Atalanta BC,800,3-2,3:2,regular,False,12,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 4, 'actionId': 300}",,90,1,0,0,1287247,2013-03-17,Europe/Rome,True
+2251548,2013-03-30T20:00:00+00:00,2013-03-30,12/13,IT1,Serie A,30. Matchday,6195,A,Torino FC,416,5-3,3:5,regular,True,65,0,1,0,0,0,,,90,2,1,1,1287262,2013-03-30,Europe/Rome,True
+2251556,2013-04-07T18:45:00+00:00,2013-04-07,12/13,IT1,Serie A,31,6195,H,Genoa CFC,252,2-0,2:0,regular,False,12,0,0,0,0,0,,,90,0,0,0,1287270,2013-04-07,Europe/Rome,True
+2251568,2013-04-14T18:45:00+00:00,2013-04-14,12/13,IT1,Serie A,32,6195,A,AC Milan,5,1-1,1:1,regular,False,23,0,0,0,0,0,,,90,0,0,0,1287282,2013-04-14,Europe/Rome,True
+2251574,2013-04-21T13:00:00+00:00,2013-04-21,12/13,IT1,Serie A,33. Matchday,6195,H,Cagliari Calcio,1390,3-2,3:2,regular,False,12,1,0,0,0,0,,,90,1,0,1,1287288,2013-04-21,Europe/Rome,True
+2251590,2013-04-27T18:45:00+00:00,2013-04-27,12/13,IT1,Serie A,34. Matchday,6195,A,Delfino Pescara 1936,2921,3-0,0:3,regular,True,90,0,1,0,0,0,,,90,3,0,1,1287304,2013-04-27,Europe/Rome,True
+2251596,2013-05-05T18:45:00+00:00,2013-05-05,12/13,IT1,Serie A,35,6195,H,Inter Milan,46,3-1,3:1,regular,False,5,0,0,0,0,0,,,90,0,0,0,1287310,2013-05-05,Europe/Rome,True
+2251610,2013-05-08T18:45:00+00:00,2013-05-08,12/13,IT1,Serie A,36,6195,A,Bologna FC 1909,1025,3-0,0:3,regular,True,69,0,0,0,0,0,,,90,3,0,0,1287324,2013-05-08,Europe/Rome,True
+2251621,2013-05-12T13:00:00+00:00,2013-05-12,12/13,IT1,Serie A,37,6195,H,AC Siena,1387,2-1,2:1,regular,False,34,0,0,0,0,0,"{'minute': 77, 'minuteOvertime': 0, 'actionId': 300}",,90,2,0,0,1287335,2013-05-12,Europe/Rome,True
+2355584,2013-08-25T18:45:00+00:00,2013-08-25,13/14,IT1,Serie A,1,6195,H,Bologna FC 1909,1025,3-0,3:0,regular,False,23,0,0,0,0,0,,,90,0,0,0,1536520,2013-08-25,Europe/Rome,True
+2359218,2013-08-31T16:00:00+00:00,2013-08-31,13/14,IT1,Serie A,2. Matchday,6195,A,Chievo Verona,862,4-2,2:4,regular,True,90,0,2,0,0,0,,,90,4,2,1,1536533,2013-08-31,Europe/Rome,True
+2359230,2013-09-14T18:45:00+00:00,2013-09-14,13/14,IT1,Serie A,3,6195,H,Atalanta BC,800,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,1536545,2013-09-14,Europe/Rome,True
+2367096,2013-09-18T18:45:00+00:00,2013-09-18,13/14,CL,UEFA Champions League,Group F,6195,H,Borussia Dortmund,16,2-1,2:1,regular,True,73,1,0,0,0,0,"{'minute': 68, 'minuteOvertime': 0, 'actionId': 303}",,90,2,0,1,1573719,2013-09-18,Europe/Rome,True
+2359242,2013-09-22T18:45:00+00:00,2013-09-22,13/14,IT1,Serie A,4,6195,A,AC Milan,5,2-1,1:2,regular,True,84,0,0,0,0,0,,,90,2,0,0,1536557,2013-09-22,Europe/Rome,True
+2359250,2013-09-25T18:45:00+00:00,2013-09-25,13/14,IT1,Serie A,5,6195,H,US Sassuolo,6574,1-1,1:1,regular,False,15,0,0,0,0,0,,,90,0,0,0,1536565,2013-09-25,Europe/Rome,True
+2359259,2013-09-28T16:00:00+00:00,2013-09-28,13/14,IT1,Serie A,6. Matchday,6195,A,Genoa CFC,252,2-0,0:2,regular,True,90,0,2,0,0,0,,,90,2,0,1,1536574,2013-09-28,Europe/Rome,True
+2367106,2013-10-01T18:45:00+00:00,2013-10-01,13/14,CL,UEFA Champions League,Group F,6195,A,Arsenal FC,11,0-2,2:0,regular,True,90,0,0,0,0,0,,,90,0,2,1,1573721,2013-10-01,Europe/Rome,True
+2359271,2013-10-06T13:00:00+00:00,2013-10-06,13/14,IT1,Serie A,7,6195,H,AS Livorno,1210,4-0,4:0,regular,False,23,0,0,0,0,0,,,90,1,0,0,1536586,2013-10-06,Europe/Rome,True
+2359282,2013-10-18T18:45:00+00:00,2013-10-18,13/14,IT1,Serie A,8,6195,A,AS Roma,12,0-2,2:0,regular,True,90,0,0,0,0,0,,,90,0,2,0,1536597,2013-10-18,Europe/Rome,True
+2368434,2013-10-22T18:45:00+00:00,2013-10-22,13/14,CL,UEFA Champions League,Group F,6195,A,Olympique Marseille,244,2-1,1:2,regular,False,7,0,0,0,0,0,,,90,0,1,1,1573748,2013-10-22,Europe/Rome,True
+2359291,2013-10-27T11:30:00+00:00,2013-10-27,13/14,IT1,Serie A,9,6195,H,Torino FC,416,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,1536606,2013-10-27,Europe/Rome,True
+2359297,2013-10-30T19:45:00+00:00,2013-10-30,13/14,IT1,Serie A,10,6195,A,ACF Fiorentina,430,2-1,1:2,regular,False,24,0,0,0,0,0,,,90,0,0,0,1536612,2013-10-30,Europe/Rome,True
+2359310,2013-11-02T19:45:00+00:00,2013-11-02,13/14,IT1,Serie A,11. Matchday,6195,H,Calcio Catania,1627,2-1,2:1,regular,True,90,0,1,0,0,0,,,90,2,1,1,1536625,2013-11-02,Europe/Rome,True
+2368458,2013-11-06T19:45:00+00:00,2013-11-06,13/14,CL,UEFA Champions League,Group F,6195,H,Olympique Marseille,244,3-2,3:2,regular,False,8,0,0,0,0,0,,,90,0,0,1,1573750,2013-11-06,Europe/Rome,True
+2359322,2013-11-10T19:45:00+00:00,2013-11-10,13/14,IT1,Serie A,12,6195,A,Juventus FC,506,0-3,3:0,regular,True,90,0,0,0,0,0,,,90,0,3,0,1536637,2013-11-10,Europe/Rome,True
+2359329,2013-11-23T19:45:00+00:00,2013-11-23,13/14,IT1,Serie A,13,6195,H,Parma FC,130,0-1,0:1,regular,True,90,0,0,0,0,0,,,90,0,1,0,1536644,2013-11-23,Europe/Rome,True
+2368465,2013-11-26T19:45:00+00:00,2013-11-26,13/14,CL,UEFA Champions League,Group F,6195,A,Borussia Dortmund,16,1-3,3:1,regular,False,24,1,0,0,0,0,,,90,1,1,1,1573753,2013-11-26,Europe/Rome,True
+2359343,2013-12-02T20:00:00+00:00,2013-12-02,13/14,IT1,Serie A,14,6195,A,SS Lazio,398,4-2,2:4,regular,True,90,0,0,0,0,0,,,90,4,2,0,1536658,2013-12-02,Europe/Rome,True
+2359350,2013-12-07T19:45:00+00:00,2013-12-07,13/14,IT1,Serie A,15,6195,H,Udinese Calcio,410,3-3,3:3,regular,True,90,0,0,0,0,0,,,90,3,3,0,1536665,2013-12-07,Europe/Rome,True
+2368486,2013-12-11T19:45:00+00:00,2013-12-11,13/14,CL,UEFA Champions League,Group F,6195,H,Arsenal FC,11,2-0,2:0,regular,False,33,0,1,0,0,0,,,90,2,0,1,1573755,2013-12-11,Europe/Rome,True
+2359362,2013-12-15T19:45:00+00:00,2013-12-15,13/14,IT1,Serie A,16. Matchday,6195,H,Inter Milan,46,4-2,4:2,regular,True,90,0,1,0,0,0,"{'minute': 29, 'minuteOvertime': 0, 'actionId': 300}",,90,4,2,1,1536677,2013-12-15,Europe/Rome,True
+2359367,2013-12-21T19:45:00+00:00,2013-12-21,13/14,IT1,Serie A,17,6195,A,Cagliari Calcio,1390,1-1,1:1,regular,True,71,0,0,0,0,0,,,90,1,1,0,1536682,2013-12-21,Europe/Rome,True
+2359382,2014-01-06T11:30:00+00:00,2014-01-06,13/14,IT1,Serie A,18,6195,H,UC Sampdoria,1038,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,1536697,2014-01-06,Europe/Rome,True
+2359388,2014-01-12T14:00:00+00:00,2014-01-12,13/14,IT1,Serie A,19. Matchday,6195,A,Hellas Verona,276,3-0,0:3,regular,False,23,1,0,0,0,0,,,90,2,0,1,1536703,2014-01-12,Europe/Rome,True
+2383888,2014-01-15T20:00:00+00:00,2014-01-15,13/14,CIT,Italy Cup,Round of 16,6195,H,Atalanta BC,800,3-1,3:1,regular,True,90,1,0,0,0,0,,,90,3,1,1,1621442,2014-01-15,Europe/Rome,True
+2359401,2014-01-19T14:00:00+00:00,2014-01-19,13/14,IT1,Serie A,20,6195,A,Bologna FC 1909,1025,2-2,2:2,regular,False,11,0,0,0,0,0,,,90,1,1,0,1536716,2014-01-19,Europe/Rome,True
+2359408,2014-01-25T17:00:00+00:00,2014-01-25,13/14,IT1,Serie A,21,6195,H,Chievo Verona,862,1-1,1:1,regular,False,12,0,0,0,0,0,,,90,1,0,0,1536723,2014-01-25,Europe/Rome,True
+2398372,2014-01-29T19:45:00+00:00,2014-01-29,13/14,CIT,Italy Cup,Quarter-Finals,6195,H,SS Lazio,398,1-0,1:0,regular,True,68,0,0,0,0,0,,,90,0,0,1,1623085,2014-01-29,Europe/Rome,True
+2423328,2014-02-05T19:45:00+00:00,2014-02-05,13/14,CIT,Italy Cup,Semi-Finals 1st Leg,6195,A,AS Roma,12,2-3,3:2,regular,True,90,0,0,0,0,0,,,90,2,3,1,1652132,2014-02-05,Europe/Rome,True
+2359432,2014-02-08T19:45:00+00:00,2014-02-08,13/14,IT1,Serie A,23,6195,H,AC Milan,5,3-1,3:1,regular,True,78,0,0,0,0,0,,,90,2,1,0,1536747,2014-02-08,Europe/Rome,True
+2423329,2014-02-12T19:45:00+00:00,2014-02-12,13/14,CIT,Italy Cup,Semi-Finals 2nd Leg,6195,H,AS Roma,12,3-0,3:0,regular,False,8,0,0,0,0,0,,,90,0,0,1,1652133,2014-02-12,Europe/Rome,True
+2359440,2014-02-16T14:00:00+00:00,2014-02-16,13/14,IT1,Serie A,24. Matchday,6195,A,US Sassuolo,6574,2-0,0:2,regular,True,90,1,0,0,0,0,"{'minute': 43, 'minuteOvertime': 0, 'actionId': 301}",,90,2,0,1,1536755,2014-02-16,Europe/Rome,True
+2385096,2014-02-20T20:05:00+00:00,2014-02-20,13/14,EL,UEFA Europa League,Second Round 1st leg,6195,A,Swansea City,2288,0-0,0:0,regular,True,74,0,0,0,0,0,"{'minute': 59, 'minuteOvertime': 0, 'actionId': 300}",,90,0,0,1,1625235,2014-02-20,Europe/Rome,True
+2359449,2014-02-24T20:00:00+00:00,2014-02-24,13/14,IT1,Serie A,25,6195,H,Genoa CFC,252,1-1,1:1,regular,False,18,0,0,0,0,0,,,90,0,1,0,1536764,2014-02-24,Europe/Rome,True
+2385099,2014-02-27T18:00:00+00:00,2014-02-27,13/14,EL,UEFA Europa League,Second Round 2nd leg,6195,H,Swansea City,2288,3-1,3:1,regular,True,68,1,0,0,0,0,,,90,1,1,1,1625275,2014-02-27,Europe/Rome,True
+2359461,2014-03-02T17:30:00+00:00,2014-03-02,13/14,IT1,Serie A,26,6195,A,AS Livorno,1210,1-1,1:1,regular,False,20,0,0,0,0,0,,,90,0,0,0,1536776,2014-03-02,Europe/Rome,True
+2359472,2014-03-09T19:45:00+00:00,2014-03-09,13/14,IT1,Serie A,27,6195,H,AS Roma,12,1-0,1:0,regular,False,17,0,0,0,0,0,,,90,1,0,0,1536787,2014-03-09,Europe/Rome,True
+2437596,2014-03-13T18:00:00+00:00,2014-03-13,13/14,EL,UEFA Europa League,Last 16 1st Leg,6195,A,FC Porto,720,0-1,1:0,regular,True,90,0,0,0,0,0,,,90,0,1,1,1625291,2014-03-13,Europe/Rome,True
+2359481,2014-03-17T18:00:00+00:00,2014-03-17,13/14,IT1,Serie A,28,6195,A,Torino FC,416,1-0,0:1,regular,False,10,0,0,0,0,0,,,90,1,0,0,1536796,2014-03-17,Europe/Rome,True
+2437604,2014-03-20T20:05:00+00:00,2014-03-20,13/14,EL,UEFA Europa League,Last 16 2nd Leg,6195,H,FC Porto,720,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,1,1625299,2014-03-20,Europe/Rome,True
+2359487,2014-03-23T17:30:00+00:00,2014-03-23,13/14,IT1,Serie A,29,6195,H,ACF Fiorentina,430,0-1,0:1,regular,True,75,0,0,0,0,0,,,90,0,0,0,1536802,2014-03-23,Europe/Rome,True
+2359500,2014-03-26T19:45:00+00:00,2014-03-26,13/14,IT1,Serie A,30. Matchday,6195,A,Calcio Catania,1627,4-2,2:4,regular,True,90,0,1,0,0,0,,,90,4,2,1,1536815,2014-03-26,Europe/Rome,True
+2359512,2014-03-30T18:45:00+00:00,2014-03-30,13/14,IT1,Serie A,31. Matchday,6195,H,Juventus FC,506,2-0,2:0,regular,True,90,0,1,0,0,0,,,90,2,0,1,1536827,2014-03-30,Europe/Rome,True
+2359519,2014-04-06T18:45:00+00:00,2014-04-06,13/14,IT1,Serie A,32,6195,A,Parma FC,130,0-1,1:0,regular,True,90,0,0,0,0,0,,,90,0,1,0,1536834,2014-04-06,Europe/Rome,True
+2359533,2014-04-13T13:00:00+00:00,2014-04-13,13/14,IT1,Serie A,33. Matchday,6195,H,SS Lazio,398,4-2,4:2,regular,True,90,0,1,0,0,0,,,90,4,2,1,1536848,2014-04-13,Europe/Rome,True
+2359540,2014-04-19T13:00:00+00:00,2014-04-19,13/14,IT1,Serie A,34,6195,A,Udinese Calcio,410,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,1536855,2014-04-19,Europe/Rome,True
+2359552,2014-04-26T18:45:00+00:00,2014-04-26,13/14,IT1,Serie A,35,6195,A,Inter Milan,46,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,0,1536867,2014-04-26,Europe/Rome,True
+2425887,2014-05-03T19:45:00+00:00,2014-05-03,13/14,CIT,Italy Cup,Final,6195,A,ACF Fiorentina,430,3-1,1:3,regular,True,81,2,0,0,0,0,,,90,2,1,1,1660685,2014-05-03,Europe/Rome,True
+2359572,2014-05-11T13:00:00+00:00,2014-05-11,13/14,IT1,Serie A,37. Matchday,6195,A,UC Sampdoria,1038,5-2,2:5,regular,True,90,1,0,0,0,0,,,90,5,2,1,1536887,2014-05-11,Europe/Rome,True
+2359578,2014-05-18T18:45:00+00:00,2014-05-18,13/14,IT1,Serie A,38. Matchday,6195,H,Hellas Verona,276,5-1,5:1,regular,True,90,0,1,0,0,0,,,90,5,1,1,1536893,2014-05-18,Europe/Rome,True
+2483332,2014-08-19T18:45:00+00:00,2014-08-19,14/15,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,6195,H,Athletic Bilbao,621,1-1,1:1,regular,True,60,0,0,0,0,0,,,90,0,1,1,1801445,2014-08-19,Europe/Rome,True
+2483342,2014-08-27T18:45:00+00:00,2014-08-27,14/15,CLQ,UEFA Champions League Qualifying,Qualifying Round 2nd leg,6195,A,Athletic Bilbao,621,1-3,3:1,regular,False,20,0,0,0,0,0,,,90,0,1,1,1801446,2014-08-27,Europe/Rome,True
+2478591,2014-08-31T18:45:00+00:00,2014-08-31,14/15,IT1,Serie A,1,6195,A,Genoa CFC,252,2-1,1:2,regular,True,86,0,0,0,0,0,,,90,1,1,0,1785973,2014-08-31,Europe/Rome,True
+2478605,2014-09-14T13:00:00+00:00,2014-09-14,14/15,IT1,Serie A,2,6195,H,Chievo Verona,862,0-1,0:1,regular,True,58,0,0,0,0,0,,,90,0,1,0,1785988,2014-09-14,Europe/Rome,True
+2478617,2014-09-21T16:00:00+00:00,2014-09-21,14/15,IT1,Serie A,3,6195,A,Udinese Calcio,410,0-1,1:0,regular,True,75,0,0,0,0,0,,,90,0,1,0,1786000,2014-09-21,Europe/Rome,True
+2478625,2014-09-24T18:45:00+00:00,2014-09-24,14/15,IT1,Serie A,4,6195,H,US Palermo,458,3-3,3:3,regular,False,6,0,0,0,0,0,,,90,0,0,0,1786009,2014-09-24,Europe/Rome,True
+2478635,2014-09-28T10:30:00+00:00,2014-09-28,14/15,IT1,Serie A,5,6195,A,US Sassuolo,6574,1-0,0:1,regular,True,90,0,0,0,0,0,,,90,1,0,0,1786019,2014-09-28,Europe/Rome,True
+2478644,2014-10-05T18:45:00+00:00,2014-10-05,14/15,IT1,Serie A,6. Matchday,6195,H,Torino FC,416,2-1,2:1,regular,True,90,1,1,0,0,0,,,90,2,1,1,1786028,2014-10-05,Europe/Rome,True
+2478653,2014-10-19T18:45:00+00:00,2014-10-19,14/15,IT1,Serie A,7,6195,A,Inter Milan,46,2-2,2:2,regular,True,69,0,0,0,0,0,,,90,0,0,0,1786037,2014-10-19,Europe/Rome,True
+2478664,2014-10-26T17:00:00+00:00,2014-10-26,14/15,IT1,Serie A,8,6195,H,Hellas Verona,276,6-2,6:2,regular,True,78,0,0,0,0,0,,,90,4,2,0,1786049,2014-10-26,Europe/Rome,True
+2478668,2014-10-29T19:45:00+00:00,2014-10-29,14/15,IT1,Serie A,9. Matchday,6195,A,Atalanta BC,800,1-1,1:1,regular,False,25,0,1,0,0,0,,,90,1,0,1,1786053,2014-10-29,Europe/Rome,True
+2478683,2014-11-01T14:00:00+00:00,2014-11-01,14/15,IT1,Serie A,10,6195,H,AS Roma,12,2-0,2:0,regular,True,72,0,0,0,0,0,,,90,1,0,0,1786068,2014-11-01,Europe/Rome,True
+2492486,2014-11-06T20:05:00+00:00,2014-11-06,14/15,EL,UEFA Europa League,Group I,6195,H,BSC Young Boys,452,3-0,3:0,regular,True,73,0,1,0,0,0,,,90,2,0,1,1821606,2014-11-06,Europe/Rome,True
+2478691,2014-11-09T17:00:00+00:00,2014-11-09,14/15,IT1,Serie A,11,6195,A,ACF Fiorentina,430,1-0,0:1,regular,True,24,0,0,0,0,0,,,90,0,0,0,1786076,2014-11-09,Europe/Rome,True
+2478873,2015-04-04T10:30:00+00:00,2015-04-04,14/15,IT1,Serie A,29,6195,A,AS Roma,12,0-1,1:0,regular,False,9,0,0,0,0,0,,,90,0,0,0,1786296,2015-04-04,Europe/Rome,True
+2532970,2015-04-08T18:45:00+00:00,2015-04-08,14/15,CIT,Italy Cup,Semi-Finals 2nd Leg,6195,H,SS Lazio,398,0-1,0:1,regular,False,5,0,0,0,0,0,,,90,0,0,1,1915821,2015-04-08,Europe/Rome,True
+2478881,2015-04-12T13:00:00+00:00,2015-04-12,14/15,IT1,Serie A,30. Matchday,6195,H,ACF Fiorentina,430,3-0,3:0,regular,False,15,0,1,0,0,0,,,90,1,0,1,1786304,2015-04-12,Europe/Rome,True
+2547356,2015-04-16T19:05:00+00:00,2015-04-16,14/15,EL,UEFA Europa League,Quarter-Finals 1st Leg,6195,A,VfL Wolfsburg,82,4-1,1:4,regular,False,30,0,1,0,0,0,,,90,2,1,1,1942920,2015-04-16,Europe/Rome,True
+2478894,2015-04-19T16:00:00+00:00,2015-04-19,14/15,IT1,Serie A,31,6195,A,Cagliari Calcio,1390,3-0,0:3,regular,True,90,0,0,0,0,0,,,90,3,0,0,1786317,2015-04-19,Europe/Rome,True
+2547388,2015-04-23T19:05:00+00:00,2015-04-23,14/15,EL,UEFA Europa League,Quarter-Finals 2nd Leg,6195,H,VfL Wolfsburg,82,2-2,2:2,regular,False,30,0,0,0,0,0,,,90,1,2,1,1942921,2015-04-23,Europe/Rome,True
+2478906,2015-04-26T18:45:00+00:00,2015-04-26,14/15,IT1,Serie A,32. Matchday,6195,H,UC Sampdoria,1038,4-2,4:2,regular,True,90,1,0,0,0,0,,,90,4,2,1,1786329,2015-04-26,Europe/Rome,True
+2478914,2015-04-30T18:45:00+00:00,2015-04-30,14/15,IT1,Serie A,33,6195,A,FC Empoli,749,2-4,4:2,regular,False,30,0,0,0,0,0,,,90,2,1,0,1786337,2015-04-30,Europe/Rome,True
+2478924,2015-05-03T18:45:00+00:00,2015-05-03,14/15,IT1,Serie A,34,6195,H,AC Milan,5,3-0,3:0,regular,True,69,0,0,0,0,0,,,90,0,0,0,1786347,2015-05-03,Europe/Rome,True
+2560695,2015-05-07T19:05:00+00:00,2015-05-07,14/15,EL,UEFA Europa League,Semi-Finals 1st Leg,6195,H,Dnipro Dnipropetrovsk (- 2020),339,1-1,1:1,regular,True,82,0,1,0,0,0,,,90,1,1,1,1958864,2015-05-07,Europe/Rome,True
+2560697,2015-05-14T19:05:00+00:00,2015-05-14,14/15,EL,UEFA Europa League,Semi-Finals 2nd Leg,6195,A,Dnipro Dnipropetrovsk (- 2020),339,0-1,1:0,regular,True,61,0,0,0,0,0,,,90,0,1,1,1958865,2015-05-14,Europe/Rome,True
+2478938,2015-05-18T19:00:00+00:00,2015-05-18,14/15,IT1,Serie A,36,6195,H,AC Cesena,1429,3-2,3:2,regular,False,7,0,0,0,0,0,,,90,0,0,0,1786361,2015-05-18,Europe/Rome,True
+2478953,2015-05-23T16:00:00+00:00,2015-05-23,14/15,IT1,Serie A,37,6195,A,Juventus FC,506,1-3,3:1,regular,True,68,0,0,0,1,0,,,90,1,1,0,1786376,2015-05-23,Europe/Rome,True
+2478963,2015-05-31T18:45:00+00:00,2015-05-31,14/15,IT1,Serie A,38,6195,H,SS Lazio,398,2-4,2:4,regular,False,13,0,0,0,0,0,,,90,0,2,0,1786386,2015-05-31,Europe/Rome,True
+2603983,2015-08-23T18:45:00+00:00,2015-08-23,15/16,IT1,Serie A,1,6195,A,US Sassuolo,6574,1-2,2:1,regular,True,73,0,0,0,0,0,,,90,1,1,0,2060264,2015-08-23,Europe/Rome,True
+2603990,2015-08-30T18:45:00+00:00,2015-08-30,15/16,IT1,Serie A,2. Matchday,6195,H,UC Sampdoria,1038,2-2,2:2,regular,True,90,0,1,0,0,0,,,90,2,2,1,2060272,2015-08-30,Europe/Rome,True
+2603994,2015-09-13T13:00:00+00:00,2015-09-13,15/16,IT1,Serie A,3. Matchday,6195,A,FC Empoli,749,2-2,2:2,regular,True,72,1,0,0,0,0,,,90,2,2,1,2060276,2015-09-13,Europe/Rome,True
+2618728,2015-09-17T17:00:00+00:00,2015-09-17,15/16,EL,UEFA Europa League,Group D,6195,H,Club Brugge KV,2282,5-0,5:0,regular,False,15,0,0,0,0,0,,,90,1,0,1,2089425,2015-09-17,Europe/Rome,True
+2604010,2015-09-20T18:45:00+00:00,2015-09-20,15/16,IT1,Serie A,4. Matchday,6195,H,SS Lazio,398,5-0,5:0,regular,True,74,1,1,0,0,0,,,90,4,0,1,2060322,2015-09-20,Europe/Rome,True
+2604014,2015-09-23T18:45:00+00:00,2015-09-23,15/16,IT1,Serie A,5,6195,A,Carpi FC 1909,4102,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,0,2060336,2015-09-23,Europe/Rome,True
+2604030,2015-09-26T18:45:00+00:00,2015-09-26,15/16,IT1,Serie A,6. Matchday,6195,H,Juventus FC,506,2-1,2:1,regular,True,39,1,0,0,0,0,,,90,1,0,1,2060370,2015-09-26,Europe/Rome,True
+2604040,2015-10-04T18:45:00+00:00,2015-10-04,15/16,IT1,Serie A,7. Matchday,6195,A,AC Milan,5,4-0,0:4,regular,True,73,2,1,0,0,0,,,90,3,0,1,2060390,2015-10-04,Europe/Rome,True
+2604050,2015-10-18T13:00:00+00:00,2015-10-18,15/16,IT1,Serie A,8. Matchday,6195,H,ACF Fiorentina,430,2-1,2:1,regular,True,61,1,0,0,0,0,,,90,1,0,1,2060410,2015-10-18,Europe/Rome,True
+2604055,2015-10-25T19:45:00+00:00,2015-10-25,15/16,IT1,Serie A,9,6195,A,Chievo Verona,862,1-0,0:1,regular,True,69,0,0,0,0,0,,,90,1,0,0,2060425,2015-10-25,Europe/Rome,True
+2604069,2015-10-28T19:45:00+00:00,2015-10-28,15/16,IT1,Serie A,10,6195,H,US Palermo,458,2-0,2:0,regular,True,65,0,0,0,0,0,,,90,1,0,0,2060449,2015-10-28,Europe/Rome,True
+2604078,2015-11-01T14:00:00+00:00,2015-11-01,15/16,IT1,Serie A,11,6195,A,Genoa CFC,252,0-0,0:0,regular,False,34,0,0,0,0,0,,,90,0,0,0,2060468,2015-11-01,Europe/Rome,True
+2618812,2015-11-05T18:00:00+00:00,2015-11-05,15/16,EL,UEFA Europa League,Group D,6195,H,FC Midtjylland,865,5-0,5:0,regular,True,57,0,1,0,0,0,,,90,4,0,1,2089431,2015-11-05,Europe/Rome,True
+2604088,2015-11-08T17:00:00+00:00,2015-11-08,15/16,IT1,Serie A,12,6195,H,Udinese Calcio,410,1-0,1:0,regular,True,68,0,0,0,0,0,,,90,1,0,0,2060488,2015-11-08,Europe/Rome,True
+2604099,2015-11-22T11:30:00+00:00,2015-11-22,15/16,IT1,Serie A,13. Matchday,6195,A,Hellas Verona,276,2-0,0:2,regular,True,88,1,1,0,0,0,"{'minute': 59, 'minuteOvertime': 0, 'actionId': 311}",,90,2,0,1,2060509,2015-11-22,Europe/Rome,True
+2604109,2015-11-30T20:00:00+00:00,2015-11-30,15/16,IT1,Serie A,14,6195,H,Inter Milan,46,2-1,2:1,regular,True,70,0,0,0,0,0,,,90,2,1,0,2060529,2015-11-30,Europe/Rome,True
+2604115,2015-12-06T11:30:00+00:00,2015-12-06,15/16,IT1,Serie A,15. Matchday,6195,A,Bologna FC 1909,1025,2-3,3:2,regular,True,90,0,1,0,0,0,,,90,2,3,1,2060545,2015-12-06,Europe/Rome,True
+2618814,2015-12-10T18:00:00+00:00,2015-12-10,15/16,EL,UEFA Europa League,Group D,6195,H,Legia Warszawa,255,5-2,5:2,regular,True,55,1,0,0,0,0,,,90,2,0,1,2089435,2015-12-10,Europe/Rome,True
+2604130,2015-12-13T17:00:00+00:00,2015-12-13,15/16,IT1,Serie A,16,6195,H,AS Roma,12,0-0,0:0,regular,True,88,0,0,0,0,0,,,90,0,0,0,2060570,2015-12-13,Europe/Rome,True
+2604134,2015-12-20T14:00:00+00:00,2015-12-20,15/16,IT1,Serie A,17,6195,A,Atalanta BC,800,3-1,1:3,regular,True,72,0,0,0,0,0,,,90,2,1,0,2060584,2015-12-20,Europe/Rome,True
+2604150,2016-01-06T19:45:00+00:00,2016-01-06,15/16,IT1,Serie A,18. Matchday,6195,H,Torino FC,416,2-1,2:1,regular,True,68,1,1,0,0,0,,,90,2,1,1,2060611,2016-01-06,Europe/Rome,True
+2604173,2016-01-16T19:45:00+00:00,2016-01-16,15/16,IT1,Serie A,20. Matchday,6195,H,US Sassuolo,6574,3-1,3:1,regular,True,77,0,1,0,0,0,,,90,2,1,1,2060295,2016-01-16,Europe/Rome,True
+2604180,2016-01-24T14:00:00+00:00,2016-01-24,15/16,IT1,Serie A,21. Matchday,6195,A,UC Sampdoria,1038,4-2,2:4,regular,True,75,1,1,1,0,0,,,90,3,2,1,2060302,2016-01-24,Europe/Rome,True
+2604184,2016-01-31T14:00:00+00:00,2016-01-31,15/16,IT1,Serie A,22. Matchday,6195,H,FC Empoli,749,5-1,5:1,regular,True,75,1,1,0,0,0,,,90,3,1,1,2060306,2016-01-31,Europe/Rome,True
+2604200,2016-02-03T19:45:00+00:00,2016-02-03,15/16,IT1,Serie A,23. Matchday,6195,A,SS Lazio,398,2-0,0:2,regular,True,65,0,1,0,0,0,,,90,2,0,1,2060332,2016-02-03,Europe/Rome,True
+2604204,2016-02-07T14:00:00+00:00,2016-02-07,15/16,IT1,Serie A,24,6195,H,Carpi FC 1909,4102,1-0,1:0,regular,True,84,0,0,0,0,0,,,90,1,0,0,2060346,2016-02-07,Europe/Rome,True
+2604220,2016-02-13T19:45:00+00:00,2016-02-13,15/16,IT1,Serie A,25,6195,A,Juventus FC,506,0-1,1:0,regular,True,77,0,0,0,0,0,,,90,0,0,0,2060380,2016-02-13,Europe/Rome,True
+2646016,2016-02-18T18:00:00+00:00,2016-02-18,15/16,EL,UEFA Europa League,intermediate stage 1st leg,6195,A,Villarreal CF,1050,0-1,1:0,regular,False,17,0,0,0,0,0,"{'minute': 83, 'minuteOvertime': 0, 'actionId': 300}",,90,0,1,1,2148519,2016-02-18,Europe/Rome,True
+2604230,2016-02-22T20:00:00+00:00,2016-02-22,15/16,IT1,Serie A,26. Matchday,6195,H,AC Milan,5,1-1,1:1,regular,True,89,1,0,0,0,0,,,90,1,1,1,2060400,2016-02-22,Europe/Rome,True
+2646031,2016-02-25T20:05:00+00:00,2016-02-25,15/16,EL,UEFA Europa League,intermediate stage 2nd leg,6195,H,Villarreal CF,1050,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,1,2148535,2016-02-25,Europe/Rome,True
+2604240,2016-02-29T20:00:00+00:00,2016-02-29,15/16,IT1,Serie A,27,6195,A,ACF Fiorentina,430,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,2060420,2016-02-29,Europe/Rome,True
+2604245,2016-03-05T19:45:00+00:00,2016-03-05,15/16,IT1,Serie A,28,6195,H,Chievo Verona,862,3-1,3:1,regular,True,71,0,0,0,0,0,,,90,3,1,0,2060435,2016-03-05,Europe/Rome,True
+2604259,2016-03-13T19:45:00+00:00,2016-03-13,15/16,IT1,Serie A,29,6195,A,US Palermo,458,1-0,0:1,regular,True,89,0,0,0,0,0,,,90,1,0,0,2060459,2016-03-13,Europe/Rome,True
+2604264,2016-03-20T17:00:00+00:00,2016-03-20,15/16,IT1,Serie A,30,6195,H,Genoa CFC,252,3-1,3:1,regular,True,74,0,0,0,0,0,"{'minute': 45, 'minuteOvertime': 2, 'actionId': 311}",,90,1,1,0,2060478,2016-03-20,Europe/Rome,True
+2604278,2016-04-03T10:30:00+00:00,2016-04-03,15/16,IT1,Serie A,31,6195,A,Udinese Calcio,410,1-3,3:1,regular,True,72,0,0,0,0,0,,,90,1,3,0,2060498,2016-04-03,Europe/Rome,True
+2604289,2016-04-10T13:00:00+00:00,2016-04-10,15/16,IT1,Serie A,32. Matchday,6195,H,Hellas Verona,276,3-0,3:0,regular,True,90,1,0,1,0,0,,,90,3,0,1,2060519,2016-04-10,Europe/Rome,True
+2604299,2016-04-16T18:45:00+00:00,2016-04-16,15/16,IT1,Serie A,33,6195,A,Inter Milan,46,0-2,2:0,regular,True,51,0,0,0,0,0,,,90,0,2,0,2060539,2016-04-16,Europe/Rome,True
+2604305,2016-04-19T18:45:00+00:00,2016-04-19,15/16,IT1,Serie A,34,6195,H,Bologna FC 1909,1025,6-0,6:0,regular,False,17,0,0,0,0,0,,,90,3,0,0,2060555,2016-04-19,Europe/Rome,True
+2604320,2016-04-25T13:00:00+00:00,2016-04-25,15/16,IT1,Serie A,35,6195,A,AS Roma,12,0-1,1:0,regular,False,15,0,0,0,0,0,,,90,0,1,0,2060580,2016-04-25,Europe/Rome,True
+2604324,2016-05-02T19:00:00+00:00,2016-05-02,15/16,IT1,Serie A,36,6195,H,Atalanta BC,800,2-1,2:1,regular,True,64,0,0,0,0,0,,,90,1,0,0,2060594,2016-05-02,Europe/Rome,True
+2604340,2016-05-08T18:45:00+00:00,2016-05-08,15/16,IT1,Serie A,37,6195,A,Torino FC,416,2-1,1:2,regular,True,73,0,0,0,0,0,,,90,2,1,0,2060621,2016-05-08,Europe/Rome,True
+2604348,2016-05-14T18:45:00+00:00,2016-05-14,15/16,IT1,Serie A,38,6195,H,Frosinone Calcio,8970,4-0,4:0,regular,True,90,0,0,0,0,0,,,90,4,0,0,2060640,2016-05-14,Europe/Rome,True
+2725479,2016-08-21T18:45:00+00:00,2016-08-21,16/17,IT1,Serie A,1,6195,A,Delfino Pescara 1936,2921,2-2,2:2,regular,True,53,0,0,0,0,0,,,90,0,2,0,2319482,2016-08-21,Europe/Rome,True
+2725486,2016-08-27T18:45:00+00:00,2016-08-27,16/17,IT1,Serie A,2,6195,H,AC Milan,5,4-2,4:2,regular,False,13,0,0,0,0,0,,,90,1,0,0,2319499,2016-08-27,Europe/Rome,True
+2725498,2016-09-10T18:45:00+00:00,2016-09-10,16/17,IT1,Serie A,3. Matchday,6195,A,US Palermo,458,3-0,0:3,regular,True,90,0,1,0,0,0,,,90,3,0,1,2319738,2016-09-10,Europe/Rome,True
+2754180,2016-09-13T18:45:00+00:00,2016-09-13,16/17,CL,UEFA Champions League,Group B,6195,A,Dynamo Kyiv,338,2-1,1:2,regular,False,17,0,0,0,0,0,,,90,0,0,1,2363682,2016-09-13,Europe/Rome,True
+2726508,2016-09-17T18:45:00+00:00,2016-09-17,16/17,IT1,Serie A,4. Matchday,6195,H,Bologna FC 1909,1025,3-1,3:1,regular,True,90,0,1,0,0,0,,,90,3,1,1,2319756,2016-09-17,Europe/Rome,True
+2726517,2016-09-21T18:45:00+00:00,2016-09-21,16/17,IT1,Serie A,5,6195,A,Genoa CFC,252,0-0,0:0,regular,False,22,0,0,0,0,0,,,90,0,0,0,2319775,2016-09-21,Europe/Rome,True
+2726529,2016-09-24T18:45:00+00:00,2016-09-24,16/17,IT1,Serie A,6. Matchday,6195,H,Chievo Verona,862,2-0,2:0,regular,True,81,0,1,0,0,0,,,90,2,0,1,2319797,2016-09-24,Europe/Rome,True
+2754909,2016-09-28T18:45:00+00:00,2016-09-28,16/17,CL,UEFA Champions League,Group B,6195,H,SL Benfica,294,4-2,4:2,regular,False,21,0,0,0,0,0,,,90,0,2,1,2363685,2016-09-28,Europe/Rome,True
+2726533,2016-10-02T13:00:00+00:00,2016-10-02,16/17,IT1,Serie A,7,6195,A,Atalanta BC,800,0-1,1:0,regular,True,79,0,0,0,0,0,,,90,0,1,0,2319811,2016-10-02,Europe/Rome,True
+2726549,2016-10-15T13:00:00+00:00,2016-10-15,16/17,IT1,Serie A,8,6195,H,AS Roma,12,1-3,1:3,regular,True,90,0,0,0,0,0,,,90,1,3,0,2319839,2016-10-15,Europe/Rome,True
+2754916,2016-10-19T18:45:00+00:00,2016-10-19,16/17,CL,UEFA Champions League,Group B,6195,H,Beşiktaş JK,114,2-3,2:3,regular,True,65,0,0,0,1,0,,,90,1,2,1,2363686,2016-10-19,Europe/Rome,True
+2726569,2016-10-26T18:45:00+00:00,2016-10-26,16/17,IT1,Serie A,10,6195,H,FC Empoli,749,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,2319881,2016-10-26,Europe/Rome,True
+2726578,2016-10-29T18:45:00+00:00,2016-10-29,16/17,IT1,Serie A,11. Matchday,6195,A,Juventus FC,506,1-2,2:1,regular,True,62,0,1,0,0,0,"{'minute': 30, 'minuteOvertime': 0, 'actionId': 301}",,90,1,1,1,2319900,2016-10-29,Europe/Rome,True
+2755699,2016-11-01T17:45:00+00:00,2016-11-01,16/17,CL,UEFA Champions League,Group B,6195,A,Beşiktaş JK,114,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,1,2363688,2016-11-01,Europe/Rome,True
+2726587,2016-11-05T19:45:00+00:00,2016-11-05,16/17,IT1,Serie A,12,6195,H,SS Lazio,398,1-1,1:1,regular,True,67,0,0,0,0,0,,,90,1,1,0,2319919,2016-11-05,Europe/Rome,True
+2726602,2016-11-19T17:00:00+00:00,2016-11-19,16/17,IT1,Serie A,13. Matchday,6195,A,Udinese Calcio,410,2-1,1:2,regular,True,79,2,0,0,0,0,,,90,2,1,1,2319944,2016-11-19,Europe/Rome,True
+2755722,2016-11-23T19:45:00+00:00,2016-11-23,16/17,CL,UEFA Champions League,Group B,6195,H,Dynamo Kyiv,338,0-0,0:0,regular,True,66,0,0,0,0,0,,,90,0,0,1,2363690,2016-11-23,Europe/Rome,True
+2726609,2016-11-28T18:00:00+00:00,2016-11-28,16/17,IT1,Serie A,14. Matchday,6195,H,US Sassuolo,6574,1-1,1:1,regular,True,86,1,0,0,0,0,,,90,1,1,1,2319961,2016-11-28,Europe/Rome,True
+2726618,2016-12-02T19:45:00+00:00,2016-12-02,16/17,IT1,Serie A,15. Matchday,6195,H,Inter Milan,46,3-0,3:0,regular,True,58,1,0,0,0,0,,,90,3,0,1,2319980,2016-12-02,Europe/Rome,True
+2755735,2016-12-06T19:45:00+00:00,2016-12-06,16/17,CL,UEFA Champions League,Group B,6195,A,SL Benfica,294,2-1,1:2,regular,True,80,0,0,0,0,0,,,90,2,0,1,2363693,2016-12-06,Europe/Rome,True
+2726625,2016-12-11T11:30:00+00:00,2016-12-11,16/17,IT1,Serie A,16. Matchday,6195,A,Cagliari Calcio,1390,5-0,0:5,regular,True,90,0,1,0,0,0,,,90,5,0,1,2319997,2016-12-11,Europe/Rome,True
+2726639,2016-12-18T14:00:00+00:00,2016-12-18,16/17,IT1,Serie A,17,6195,H,Torino FC,416,5-3,5:3,regular,True,81,0,0,0,0,0,,,90,5,2,0,2320022,2016-12-18,Europe/Rome,True
+2726647,2016-12-22T19:45:00+00:00,2016-12-22,16/17,IT1,Serie A,18. Matchday,6195,A,ACF Fiorentina,430,3-3,3:3,regular,True,90,1,0,0,0,0,,,90,3,3,1,2320040,2016-12-22,Europe/Rome,True
+2726659,2017-01-07T19:45:00+00:00,2017-01-07,16/17,IT1,Serie A,19,6195,H,UC Sampdoria,1038,2-1,2:1,regular,True,90,0,0,0,0,0,,,90,2,1,0,2320062,2017-01-07,Europe/Rome,True
+2800302,2017-01-10T20:00:00+00:00,2017-01-10,16/17,CIT,Italy Cup,Round of 16,6195,H,Spezia Calcio,3522,3-1,3:1,regular,True,61,0,2,0,0,0,,,90,3,1,1,2362453,2017-01-10,Europe/Rome,True
+2726671,2017-01-15T14:00:00+00:00,2017-01-15,16/17,IT1,Serie A,20,6195,H,Delfino Pescara 1936,2921,3-1,3:1,regular,True,80,0,0,0,0,0,,,90,2,0,0,2319492,2017-01-15,Europe/Rome,True
+2726678,2017-01-21T19:45:00+00:00,2017-01-21,16/17,IT1,Serie A,21. Matchday,6195,A,AC Milan,5,2-1,1:2,regular,True,90,1,0,0,0,0,,,90,2,1,1,2319509,2017-01-21,Europe/Rome,True
+2814762,2017-01-24T19:45:00+00:00,2017-01-24,16/17,CIT,Italy Cup,Quarter-Finals,6195,H,ACF Fiorentina,430,1-0,1:0,regular,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 302}",,90,1,0,1,2441688,2017-01-24,Europe/Rome,True
+2726690,2017-01-29T19:45:00+00:00,2017-01-29,16/17,IT1,Serie A,22,6195,H,US Palermo,458,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,2319748,2017-01-29,Europe/Rome,True
+2726698,2017-02-04T19:45:00+00:00,2017-02-04,16/17,IT1,Serie A,23. Matchday,6195,A,Bologna FC 1909,1025,7-1,1:7,regular,True,80,1,0,0,0,0,,,90,6,1,1,2319766,2017-02-04,Europe/Rome,True
+2726707,2017-02-10T19:45:00+00:00,2017-02-10,16/17,IT1,Serie A,24,6195,H,Genoa CFC,252,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,2319785,2017-02-10,Europe/Rome,True
+2805638,2017-02-15T19:45:00+00:00,2017-02-15,16/17,CL,UEFA Champions League,Last 16 1st Leg,6195,A,Real Madrid,418,1-3,3:1,regular,True,90,1,0,0,0,0,,,90,1,3,1,2422869,2017-02-15,Europe/Rome,True
+2726719,2017-02-19T14:00:00+00:00,2017-02-19,16/17,IT1,Serie A,25. Matchday,6195,A,Chievo Verona,862,3-1,1:3,regular,True,79,1,1,0,0,0,,,90,3,1,1,2319810,2017-02-19,Europe/Rome,True
+2726723,2017-02-25T17:00:00+00:00,2017-02-25,16/17,IT1,Serie A,26,6195,H,Atalanta BC,800,0-2,0:2,regular,True,79,0,0,0,0,0,,,90,0,2,0,2319821,2017-02-25,Europe/Rome,True
+2820739,2017-02-28T19:45:00+00:00,2017-02-28,16/17,CIT,Italy Cup,Semi-Finals 1st Leg,6195,A,Juventus FC,506,1-3,3:1,regular,True,90,0,1,0,0,0,,,90,1,3,1,2449187,2017-02-28,Europe/Rome,True
+2726739,2017-03-04T14:00:00+00:00,2017-03-04,16/17,IT1,Serie A,27. Matchday,6195,A,AS Roma,12,2-1,1:2,regular,True,90,0,1,0,0,0,,,90,2,1,1,2319849,2017-03-04,Europe/Rome,True
+2805646,2017-03-07T19:45:00+00:00,2017-03-07,16/17,CL,UEFA Champions League,Last 16 2nd Leg,6195,H,Real Madrid,418,1-3,1:3,regular,True,70,0,0,0,0,0,,,90,1,2,1,2422877,2017-03-07,Europe/Rome,True
+2726746,2017-03-12T14:00:00+00:00,2017-03-12,16/17,IT1,Serie A,28. Matchday,6195,H,FC Crotone,4083,3-0,3:0,regular,True,72,2,0,1,0,0,,,90,3,0,1,2319868,2017-03-12,Europe/Rome,True
+2726759,2017-03-19T11:30:00+00:00,2017-03-19,16/17,IT1,Serie A,29. Matchday,6195,A,FC Empoli,749,3-2,2:3,regular,True,77,2,0,1,0,0,,,90,3,1,1,2319891,2017-03-19,Europe/Rome,True
+2726768,2017-04-02T18:45:00+00:00,2017-04-02,16/17,IT1,Serie A,30,6195,H,Juventus FC,506,1-1,1:1,regular,True,90,0,0,0,0,0,"{'minute': 37, 'minuteOvertime': 0, 'actionId': 302}",,90,1,1,0,2319910,2017-04-02,Europe/Rome,True
+2820740,2017-04-05T18:45:00+00:00,2017-04-05,16/17,CIT,Italy Cup,Semi-Finals 2nd Leg,6195,H,Juventus FC,506,3-2,3:2,regular,True,90,1,0,0,0,0,,,90,3,2,1,2449186,2017-04-05,Europe/Rome,True
+2726777,2017-04-09T18:45:00+00:00,2017-04-09,16/17,IT1,Serie A,31. Matchday,6195,A,SS Lazio,398,3-0,0:3,regular,True,90,2,0,0,0,0,,,90,3,0,1,2319929,2017-04-09,Europe/Rome,True
+2726792,2017-04-15T18:45:00+00:00,2017-04-15,16/17,IT1,Serie A,32,6195,H,Udinese Calcio,410,3-0,3:0,regular,True,90,0,0,0,0,0,,,90,3,0,0,2319954,2017-04-15,Europe/Rome,True
+2726799,2017-04-23T10:30:00+00:00,2017-04-23,16/17,IT1,Serie A,33,6195,A,US Sassuolo,6574,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,0,2319971,2017-04-23,Europe/Rome,True
+2726808,2017-04-30T18:45:00+00:00,2017-04-30,16/17,IT1,Serie A,34,6195,A,Inter Milan,46,1-0,0:1,regular,True,90,0,0,0,0,0,,,90,1,0,0,2319990,2017-04-30,Europe/Rome,True
+2726815,2017-05-06T16:00:00+00:00,2017-05-06,16/17,IT1,Serie A,35. Matchday,6195,H,Cagliari Calcio,1390,3-1,3:1,regular,True,79,1,0,0,0,0,,,90,3,0,1,2320007,2017-05-06,Europe/Rome,True
+2726829,2017-05-14T13:00:00+00:00,2017-05-14,16/17,IT1,Serie A,36. Matchday,6195,A,Torino FC,416,5-0,0:5,regular,True,90,1,1,0,0,0,,,90,5,0,1,2320032,2017-05-14,Europe/Rome,True
+2726837,2017-05-20T18:45:00+00:00,2017-05-20,16/17,IT1,Serie A,37. Matchday,6195,H,ACF Fiorentina,430,4-1,4:1,regular,True,90,1,0,0,0,0,,,90,4,1,1,2320050,2017-05-20,Europe/Rome,True
+2726849,2017-05-28T16:00:00+00:00,2017-05-28,16/17,IT1,Serie A,38. Matchday,6195,A,UC Sampdoria,1038,4-2,2:4,regular,True,90,1,1,0,0,0,,,90,4,2,1,2320072,2017-05-28,Europe/Rome,True
+2904739,2017-08-16T18:45:00+00:00,2017-08-16,17/18,CLQ,UEFA Champions League Qualifying,Qualifying Round 1st leg,6195,H,OGC Nice,417,2-0,2:0,regular,True,90,0,1,0,0,0,"{'minute': 63, 'minuteOvertime': 0, 'actionId': 301}",,90,2,0,1,2600448,2017-08-16,Europe/Rome,True
+2897161,2017-08-19T18:45:00+00:00,2017-08-19,17/18,IT1,Serie A,1. Matchday,6195,A,Hellas Verona,276,3-1,1:3,regular,True,90,0,1,0,0,0,,,90,3,1,1,2588319,2017-08-19,Europe/Rome,True
+2905727,2017-08-22T18:45:00+00:00,2017-08-22,17/18,CLQ,UEFA Champions League Qualifying,Qualifying Round 2nd leg,6195,A,OGC Nice,417,2-0,0:2,regular,True,90,1,0,0,0,0,,,90,2,0,1,2600458,2017-08-22,Europe/Rome,True
+2897174,2017-08-27T18:45:00+00:00,2017-08-27,17/18,IT1,Serie A,2. Matchday,6195,H,Atalanta BC,800,3-1,3:1,regular,True,90,0,1,0,0,0,,,90,3,1,1,2588332,2017-08-27,Europe/Rome,True
+2897180,2017-09-10T18:45:00+00:00,2017-09-10,17/18,IT1,Serie A,3. Matchday,6195,A,Bologna FC 1909,1025,3-0,0:3,regular,True,90,0,1,0,0,0,,,90,3,0,1,2588338,2017-09-10,Europe/Rome,True
+2917368,2017-09-13T18:45:00+00:00,2017-09-13,17/18,CL,UEFA Champions League,Group F,6195,A,Shakhtar Donetsk,660,1-2,2:1,regular,True,90,0,0,0,0,0,"{'minute': 69, 'minuteOvertime': 0, 'actionId': 316}",,90,1,2,1,2620486,2017-09-13,Europe/Rome,True
+2897193,2017-09-17T13:00:00+00:00,2017-09-17,17/18,IT1,Serie A,4. Matchday,6195,H,Benevento Calcio,4171,6-0,6:0,regular,True,57,1,1,0,0,0,,,90,4,0,1,2588352,2017-09-17,Europe/Rome,True
+2897205,2017-09-20T18:45:00+00:00,2017-09-20,17/18,IT1,Serie A,5,6195,A,SS Lazio,398,4-1,1:4,regular,True,90,0,0,0,0,0,,,90,4,1,0,2588364,2017-09-20,Europe/Rome,True
+2897217,2017-09-23T16:00:00+00:00,2017-09-23,17/18,IT1,Serie A,6. Matchday,6195,A,SPAL 2013,2722,3-2,2:3,regular,True,90,1,0,0,0,0,"{'minute': 9, 'minuteOvertime': 0, 'actionId': 306}",,90,3,2,1,2588376,2017-09-23,Europe/Rome,True
+2917375,2017-09-26T18:45:00+00:00,2017-09-26,17/18,CL,UEFA Champions League,Group F,6195,H,Feyenoord Rotterdam,234,3-1,3:1,regular,True,90,1,0,0,0,0,,,90,3,1,1,2620487,2017-09-26,Europe/Rome,True
+2897224,2017-10-01T10:30:00+00:00,2017-10-01,17/18,IT1,Serie A,7,6195,H,Cagliari Calcio,1390,3-0,3:0,regular,True,90,0,0,0,0,0,,,90,3,0,0,2588383,2017-10-01,Europe/Rome,True
+2897235,2017-10-14T18:45:00+00:00,2017-10-14,17/18,IT1,Serie A,8. Matchday,6195,A,AS Roma,12,1-0,0:1,regular,True,90,1,0,0,0,0,,,90,1,0,1,2588394,2017-10-14,Europe/Rome,True
+2917399,2017-10-17T18:45:00+00:00,2017-10-17,17/18,CL,UEFA Champions League,Group F,6195,A,Manchester City,281,1-2,2:1,regular,True,56,0,0,0,0,0,,,90,0,2,1,2620489,2017-10-17,Europe/Rome,True
+2897243,2017-10-21T18:45:00+00:00,2017-10-21,17/18,IT1,Serie A,9,6195,H,Inter Milan,46,0-0,0:0,regular,True,80,0,0,0,0,0,,,90,0,0,0,2588402,2017-10-21,Europe/Rome,True
+2897253,2017-10-25T18:45:00+00:00,2017-10-25,17/18,IT1,Serie A,10,6195,A,Genoa CFC,252,3-2,2:3,regular,True,90,0,0,0,0,0,,,90,3,2,0,2588412,2017-10-25,Europe/Rome,True
+2897262,2017-10-29T14:00:00+00:00,2017-10-29,17/18,IT1,Serie A,11,6195,H,US Sassuolo,6574,3-1,3:1,regular,True,80,0,0,0,0,0,,,90,3,1,0,2588421,2017-10-29,Europe/Rome,True
+2917415,2017-11-01T19:45:00+00:00,2017-11-01,17/18,CL,UEFA Champions League,Group F,6195,H,Manchester City,281,2-4,2:4,regular,True,90,1,0,0,0,0,,,90,2,4,1,2620491,2017-11-01,Europe/Rome,True
+2897271,2017-11-05T14:00:00+00:00,2017-11-05,17/18,IT1,Serie A,12,6195,A,Chievo Verona,862,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,0,2588430,2017-11-05,Europe/Rome,True
+2897282,2017-11-18T19:45:00+00:00,2017-11-18,17/18,IT1,Serie A,13. Matchday,6195,H,AC Milan,5,2-1,2:1,regular,True,90,1,0,0,0,0,,,90,2,1,1,2588441,2017-11-18,Europe/Rome,True
+2917432,2017-11-21T19:45:00+00:00,2017-11-21,17/18,CL,UEFA Champions League,Group F,6195,H,Shakhtar Donetsk,660,3-0,3:0,regular,True,65,1,0,0,0,0,,,90,1,0,1,2620494,2017-11-21,Europe/Rome,True
+2897564,2017-11-26T14:00:00+00:00,2017-11-26,17/18,IT1,Serie A,14,6195,A,Udinese Calcio,410,1-0,0:1,regular,True,78,0,0,0,0,0,,,90,1,0,0,2588457,2017-11-26,Europe/Rome,True
+2897442,2017-12-01T19:45:00+00:00,2017-12-01,17/18,IT1,Serie A,15,6195,H,Juventus FC,506,0-1,0:1,regular,True,76,0,0,0,0,0,,,90,0,1,0,2588464,2017-12-01,Europe/Rome,True
+2897465,2017-12-16T17:00:00+00:00,2017-12-16,17/18,IT1,Serie A,17,6195,A,Torino FC,416,3-1,1:3,regular,False,20,0,0,0,0,0,,,90,0,0,0,2588487,2017-12-16,Europe/Rome,True
+2977437,2017-12-19T20:00:00+00:00,2017-12-19,17/18,CIT,Italy Cup,Round of 16,6195,H,Udinese Calcio,410,1-0,1:0,regular,False,32,1,0,0,0,0,,,90,1,0,1,2666287,2017-12-19,Europe/Rome,True
+2897472,2017-12-23T14:00:00+00:00,2017-12-23,17/18,IT1,Serie A,18. Matchday,6195,H,UC Sampdoria,1038,3-2,3:2,regular,True,79,1,0,0,0,0,,,90,3,2,1,2588495,2017-12-23,Europe/Rome,True
+2897479,2017-12-29T19:45:00+00:00,2017-12-29,17/18,IT1,Serie A,19,6195,A,FC Crotone,4083,1-0,0:1,regular,True,67,0,0,0,0,0,,,90,1,0,0,2588502,2017-12-29,Europe/Rome,True
+2985406,2018-01-02T19:45:00+00:00,2018-01-02,17/18,CIT,Italy Cup,Quarter-Finals,6195,H,Atalanta BC,800,1-2,1:2,regular,False,34,0,1,0,0,0,,,90,1,1,1,2685455,2018-01-02,Europe/Rome,True
+2897291,2018-01-06T14:00:00+00:00,2018-01-06,17/18,IT1,Serie A,20. Matchday,6195,H,Hellas Verona,276,2-0,2:0,regular,True,86,0,1,0,0,0,,,90,2,0,1,2588517,2018-01-06,Europe/Rome,True
+2897304,2018-01-21T11:30:00+00:00,2018-01-21,17/18,IT1,Serie A,21,6195,A,Atalanta BC,800,1-0,0:1,regular,True,74,0,0,0,0,0,,,90,1,0,0,2588530,2018-01-21,Europe/Rome,True
+2897310,2018-01-28T14:00:00+00:00,2018-01-28,17/18,IT1,Serie A,22. Matchday,6195,H,Bologna FC 1909,1025,3-1,3:1,regular,True,80,0,1,0,0,0,,,90,3,1,1,2588536,2018-01-28,Europe/Rome,True
+2897323,2018-02-04T19:45:00+00:00,2018-02-04,17/18,IT1,Serie A,23,6195,A,Benevento Calcio,4171,2-0,0:2,regular,True,90,0,0,0,0,0,,,90,2,0,0,2588549,2018-02-04,Europe/Rome,True
+2897335,2018-02-10T19:45:00+00:00,2018-02-10,17/18,IT1,Serie A,24,6195,H,SS Lazio,398,4-1,4:1,regular,True,90,0,0,0,0,0,,,90,4,1,0,2588561,2018-02-10,Europe/Rome,True
+2982078,2018-02-15T20:05:00+00:00,2018-02-15,17/18,EL,UEFA Europa League,intermediate stage 1st leg,6195,H,RB Leipzig,23826,1-3,1:3,regular,False,36,0,0,0,0,0,,,90,0,3,1,2680987,2018-02-15,Europe/Rome,True
+2897347,2018-02-18T14:00:00+00:00,2018-02-18,17/18,IT1,Serie A,25,6195,H,SPAL 2013,2722,1-0,1:0,regular,True,90,0,0,0,0,0,,,90,1,0,0,2588573,2018-02-18,Europe/Rome,True
+2982094,2018-02-22T18:00:00+00:00,2018-02-22,17/18,EL,UEFA Europa League,intermediate stage 2nd leg,6195,A,RB Leipzig,23826,2-0,0:2,regular,True,90,1,0,0,0,0,,,90,2,0,1,2681003,2018-02-22,Europe/Rome,True
+2897354,2018-02-26T19:45:00+00:00,2018-02-26,17/18,IT1,Serie A,26. Matchday,6195,A,Cagliari Calcio,1390,5-0,0:5,regular,True,90,1,1,1,0,0,,,90,5,0,1,2588580,2018-02-26,Europe/Rome,True
+2897365,2018-03-03T19:45:00+00:00,2018-03-03,17/18,IT1,Serie A,27. Matchday,6195,H,AS Roma,12,2-4,2:4,regular,True,90,1,1,0,0,0,,,90,2,4,1,2588591,2018-03-03,Europe/Rome,True
+2897373,2018-03-11T19:45:00+00:00,2018-03-11,17/18,IT1,Serie A,28,6195,A,Inter Milan,46,0-0,0:0,regular,True,90,0,0,0,0,0,"{'minute': 61, 'minuteOvertime': 0, 'actionId': 301}",,90,0,0,0,2588599,2018-03-11,Europe/Rome,True
+2897383,2018-03-18T19:45:00+00:00,2018-03-18,17/18,IT1,Serie A,29,6195,H,Genoa CFC,252,1-0,1:0,regular,True,90,0,0,0,0,0,,,90,1,0,0,2588609,2018-03-18,Europe/Rome,True
+2897392,2018-03-31T16:00:00+00:00,2018-03-31,17/18,IT1,Serie A,30,6195,A,US Sassuolo,6574,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,2588618,2018-03-31,Europe/Rome,True
+2897401,2018-04-08T13:00:00+00:00,2018-04-08,17/18,IT1,Serie A,31. Matchday,6195,H,Chievo Verona,862,2-1,2:1,regular,True,90,0,1,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 302}",,90,2,1,1,2588627,2018-04-08,Europe/Rome,True
+2897412,2018-04-15T13:00:00+00:00,2018-04-15,17/18,IT1,Serie A,32,6195,A,AC Milan,5,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,0,2588638,2018-04-15,Europe/Rome,True
+2897495,2018-04-18T18:45:00+00:00,2018-04-18,17/18,IT1,Serie A,33. Matchday,6195,H,Udinese Calcio,410,4-2,4:2,regular,True,90,1,0,0,0,0,,,90,4,2,1,2588653,2018-04-18,Europe/Rome,True
+2897502,2018-04-22T18:45:00+00:00,2018-04-22,17/18,IT1,Serie A,34,6195,A,Juventus FC,506,1-0,0:1,regular,True,90,0,0,0,0,0,,,90,1,0,0,2588660,2018-04-22,Europe/Rome,True
+2897512,2018-04-29T16:00:00+00:00,2018-04-29,17/18,IT1,Serie A,35,6195,A,ACF Fiorentina,430,0-3,3:0,regular,True,90,0,0,0,0,0,"{'minute': 76, 'minuteOvertime': 0, 'actionId': 302}",,90,0,3,0,2588670,2018-04-29,Europe/Rome,True
+2897525,2018-05-06T13:00:00+00:00,2018-05-06,17/18,IT1,Serie A,36,6195,H,Torino FC,416,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,0,2588683,2018-05-06,Europe/Rome,True
+2897532,2018-05-13T18:45:00+00:00,2018-05-13,17/18,IT1,Serie A,37,6195,A,UC Sampdoria,1038,2-0,0:2,regular,True,90,0,0,0,0,0,,,90,2,0,0,2588690,2018-05-13,Europe/Rome,True
+2897539,2018-05-20T16:00:00+00:00,2018-05-20,17/18,IT1,Serie A,38. Matchday,6195,H,FC Crotone,4083,2-1,2:1,regular,True,75,0,2,0,0,0,,,90,2,0,1,2588697,2018-05-20,Europe/Rome,True
+3080906,2018-08-18T18:30:00+00:00,2018-08-18,18/19,IT1,Serie A,1. Matchday,6195,A,SS Lazio,398,2-1,1:2,regular,True,76,1,0,0,0,0,,,90,2,1,1,2846845,2018-08-18,Europe/Rome,True
+3080918,2018-08-25T18:30:00+00:00,2018-08-25,18/19,IT1,Serie A,2,6195,H,AC Milan,5,3-2,3:2,regular,True,90,0,0,0,0,0,"{'minute': 30, 'minuteOvertime': 0, 'actionId': 316}",,90,3,2,0,2846857,2018-08-25,Europe/Rome,True
+3080929,2018-09-02T18:30:00+00:00,2018-09-02,18/19,IT1,Serie A,3,6195,A,UC Sampdoria,1038,0-3,3:0,regular,True,45,0,0,0,0,0,,,90,0,2,0,2846868,2018-09-02,Europe/Rome,True
+3080938,2018-09-15T16:00:00+00:00,2018-09-15,18/19,IT1,Serie A,4. Matchday,6195,H,ACF Fiorentina,430,1-0,1:0,regular,True,82,1,0,0,0,0,,,90,1,0,1,2846877,2018-09-15,Europe/Rome,True
+3097959,2018-09-18T19:00:00+00:00,2018-09-18,18/19,CL,UEFA Champions League,Group C,6195,A,Red Star Belgrade,159,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,1,2876512,2018-09-18,Europe/Rome,True
+3080962,2018-09-23T10:30:00+00:00,2018-09-23,18/19,IT1,Serie A,5. Matchday,6195,A,Torino FC,416,3-1,1:3,regular,True,90,2,0,0,0,0,,,90,3,1,1,2846890,2018-09-23,Europe/Rome,True
+3080982,2018-09-26T19:00:00+00:00,2018-09-26,18/19,IT1,Serie A,6. Matchday,6195,H,Parma Calcio 1913,130,3-0,3:0,regular,True,68,1,1,0,0,0,,,90,2,0,1,2846898,2018-09-26,Europe/Rome,True
+3080991,2018-09-29T16:00:00+00:00,2018-09-29,18/19,IT1,Serie A,7,6195,A,Juventus FC,506,1-3,3:1,regular,True,90,0,0,0,0,0,"{'minute': 60, 'minuteOvertime': 0, 'actionId': 316}",,90,1,3,0,2846908,2018-09-29,Europe/Rome,True
+3097984,2018-10-03T19:00:00+00:00,2018-10-03,18/19,CL,UEFA Champions League,Group C,6195,H,Liverpool FC,31,1-0,1:0,regular,True,90,1,0,0,0,0,,,90,1,0,1,2876513,2018-10-03,Europe/Rome,True
+3081038,2018-10-07T16:00:00+00:00,2018-10-07,18/19,IT1,Serie A,8. Matchday,6195,H,US Sassuolo,6574,2-0,2:0,regular,False,39,1,0,0,0,0,,,90,1,0,1,2846918,2018-10-07,Europe/Rome,True
+3097999,2018-10-24T19:00:00+00:00,2018-10-24,18/19,CL,UEFA Champions League,Group C,6195,A,Paris Saint-Germain,583,2-2,2:2,regular,True,53,1,0,0,0,0,,,90,1,0,1,2876516,2018-10-24,Europe/Rome,True
+3081058,2018-10-28T19:30:00+00:00,2018-10-28,18/19,IT1,Serie A,10,6195,H,AS Roma,12,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,2846938,2018-10-28,Europe/Rome,True
+3081137,2018-11-02T19:30:00+00:00,2018-11-02,18/19,IT1,Serie A,11. Matchday,6195,H,FC Empoli,749,5-1,5:1,regular,True,90,1,2,0,0,0,,,90,5,1,1,2846948,2018-11-02,Europe/Rome,True
+3098016,2018-11-06T20:00:00+00:00,2018-11-06,18/19,CL,UEFA Champions League,Group C,6195,H,Paris Saint-Germain,583,1-1,1:1,regular,True,90,1,0,1,0,0,,,90,1,1,1,2876517,2018-11-06,Europe/Rome,True
+3081145,2018-11-10T19:30:00+00:00,2018-11-10,18/19,IT1,Serie A,12,6195,A,Genoa CFC,252,2-1,1:2,regular,True,90,0,0,0,0,0,"{'minute': 45, 'minuteOvertime': 1, 'actionId': 302}",,90,2,1,0,2846956,2018-11-10,Europe/Rome,True
+3081158,2018-11-25T14:00:00+00:00,2018-11-25,18/19,IT1,Serie A,13,6195,H,Chievo Verona,862,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,0,2846969,2018-11-25,Europe/Rome,True
+3098032,2018-11-28T20:00:00+00:00,2018-11-28,18/19,CL,UEFA Champions League,Group C,6195,H,Red Star Belgrade,159,3-1,3:1,regular,True,77,0,0,0,0,0,,,90,3,1,1,2876520,2018-11-28,Europe/Rome,True
+3081162,2018-12-03T19:30:00+00:00,2018-12-03,18/19,IT1,Serie A,14. Matchday,6195,A,Atalanta BC,800,2-1,1:2,regular,True,90,0,1,0,0,0,,,90,2,1,1,2846974,2018-12-03,Europe/Rome,True
+3081178,2018-12-08T14:00:00+00:00,2018-12-08,18/19,IT1,Serie A,15. Matchday,6195,H,Frosinone Calcio,8970,4-0,4:0,regular,True,75,0,1,0,0,0,,,90,3,0,1,2846990,2018-12-08,Europe/Rome,True
+3098048,2018-12-11T20:00:00+00:00,2018-12-11,18/19,CL,UEFA Champions League,Group C,6195,A,Liverpool FC,31,0-1,1:0,regular,True,90,0,0,0,0,0,,,90,0,1,1,2876521,2018-12-11,Europe/Rome,True
+3081184,2018-12-16T17:00:00+00:00,2018-12-16,18/19,IT1,Serie A,16,6195,A,Cagliari Calcio,1390,1-0,0:1,regular,False,19,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': 0, 'actionId': 0}",,90,1,0,0,2846996,2018-12-16,Europe/Rome,True
+3081198,2018-12-22T14:00:00+00:00,2018-12-22,18/19,IT1,Serie A,17,6195,H,SPAL,2722,1-0,1:0,regular,True,90,0,0,0,0,0,,,90,1,0,0,2847010,2018-12-22,Europe/Rome,True
+3081207,2018-12-26T19:30:00+00:00,2018-12-26,18/19,IT1,Serie A,18,6195,A,Inter Milan,46,0-1,1:0,regular,True,90,0,0,0,0,0,,"{'minute': 90, 'minuteOvertime': 5, 'actionId': 309}",90,0,1,0,2847019,2018-12-26,Europe/Rome,True
+3132935,2019-01-13T19:45:00+00:00,2019-01-13,18/19,CIT,Italy Cup,Round of 16,6195,H,US Sassuolo,6574,2-0,2:0,regular,True,90,0,1,0,0,0,,,90,2,0,1,2865983,2019-01-13,Europe/Rome,True
+3081238,2019-01-26T19:30:00+00:00,2019-01-26,18/19,IT1,Serie A,21,6195,A,AC Milan,5,0-0,0:0,regular,True,88,0,0,0,0,0,,,90,0,0,0,2847230,2019-01-26,Europe/Rome,True
+3147776,2019-01-29T19:45:00+00:00,2019-01-29,18/19,CIT,Italy Cup,Quarter-Finals,6195,A,AC Milan,5,0-2,2:0,regular,True,90,0,0,0,0,0,,,90,0,2,1,2943951,2019-01-29,Europe/Rome,True
+3081249,2019-02-02T17:00:00+00:00,2019-02-02,18/19,IT1,Serie A,22. Matchday,6195,H,UC Sampdoria,1038,3-0,3:0,regular,True,83,1,0,0,0,0,,,90,2,0,1,2847276,2019-02-02,Europe/Rome,True
+3081258,2019-02-09T17:00:00+00:00,2019-02-09,18/19,IT1,Serie A,23,6195,A,ACF Fiorentina,430,0-0,0:0,regular,True,77,0,0,0,0,0,,,90,0,0,0,2847283,2019-02-09,Europe/Rome,True
+3135840,2019-02-14T20:00:00+00:00,2019-02-14,18/19,EL,UEFA Europa League,intermediate stage 1st leg,6195,A,FC Zürich,260,3-1,1:3,regular,True,68,1,0,0,0,0,,,90,2,0,1,2947633,2019-02-14,Europe/Rome,True
+3081271,2019-02-17T19:30:00+00:00,2019-02-17,18/19,IT1,Serie A,24,6195,H,Torino FC,416,0-0,0:0,regular,True,90,0,0,0,0,0,"{'minute': 45, 'minuteOvertime': 3, 'actionId': 300}",,90,0,0,0,2847296,2019-02-17,Europe/Rome,True
+3135866,2019-02-21T17:55:00+00:00,2019-02-21,18/19,EL,UEFA Europa League,intermediate stage 2nd leg,6195,H,FC Zürich,260,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,1,2947649,2019-02-21,Europe/Rome,True
+3081287,2019-03-03T19:30:00+00:00,2019-03-03,18/19,IT1,Serie A,26. Matchday,6195,H,Juventus FC,506,1-2,1:2,regular,True,90,0,1,0,1,0,,,90,1,2,1,2847750,2019-03-03,Europe/Rome,True
+3160731,2019-03-07T20:00:00+00:00,2019-03-07,18/19,EL,UEFA Europa League,Last 16 1st Leg,6195,H,Red Bull Salzburg,409,3-0,3:0,regular,False,18,0,0,0,0,0,,,90,0,0,1,2997306,2019-03-07,Europe/Rome,True
+3081298,2019-03-10T17:00:00+00:00,2019-03-10,18/19,IT1,Serie A,27. Matchday,6195,A,US Sassuolo,6574,1-1,1:1,regular,True,90,1,0,0,0,0,,,90,1,1,1,2847763,2019-03-10,Europe/Rome,True
+3081336,2019-04-07T18:30:00+00:00,2019-04-07,18/19,IT1,Serie A,31,6195,H,Genoa CFC,252,1-1,1:1,regular,False,23,0,0,0,0,0,,,90,0,0,0,2848033,2019-04-07,Europe/Rome,True
+3167769,2019-04-11T19:00:00+00:00,2019-04-11,18/19,EL,UEFA Europa League,Quarter-Finals 1st Leg,6195,A,Arsenal FC,11,0-2,2:0,regular,True,83,0,0,0,0,0,,,90,0,2,1,3010111,2019-04-11,Europe/Rome,True
+3081349,2019-04-14T16:00:00+00:00,2019-04-14,18/19,IT1,Serie A,32,6195,A,Chievo Verona,862,3-1,1:3,regular,True,67,0,0,0,0,0,,,90,2,0,0,2848038,2019-04-14,Europe/Rome,True
+3167770,2019-04-18T19:00:00+00:00,2019-04-18,18/19,EL,UEFA Europa League,Quarter-Finals 2nd Leg,6195,H,Arsenal FC,11,0-1,0:1,regular,True,60,0,0,0,0,0,"{'minute': 43, 'minuteOvertime': 0, 'actionId': 313}",,90,0,1,1,3010112,2019-04-18,Europe/Rome,True
+3081374,2019-05-05T18:30:00+00:00,2019-05-05,18/19,IT1,Serie A,35. Matchday,6195,H,Cagliari Calcio,1390,2-1,2:1,regular,True,90,1,0,1,0,0,"{'minute': 90, 'minuteOvertime': 8, 'actionId': 303}",,90,2,1,1,2848073,2019-05-05,Europe/Rome,True
+3081397,2019-05-19T18:30:00+00:00,2019-05-19,18/19,IT1,Serie A,37,6195,H,Inter Milan,46,4-1,4:1,regular,False,14,0,0,0,0,0,,,90,1,1,0,2848093,2019-05-19,Europe/Rome,True
+3081408,2019-05-25T18:30:00+00:00,2019-05-25,18/19,IT1,Serie A,38,6195,A,Bologna FC 1909,1025,2-3,3:2,regular,True,63,0,0,0,0,0,,,90,1,2,0,2848098,2019-05-25,Europe/Rome,True
+3229167,2019-08-24T18:45:00+00:00,2019-08-24,19/20,IT1,Serie A,1. Matchday,6195,A,ACF Fiorentina,430,4-3,3:4,regular,True,90,2,2,1,0,0,,,90,4,3,1,3135427,2019-08-24,Europe/Rome,True
+3229180,2019-08-31T18:45:00+00:00,2019-08-31,19/20,IT1,Serie A,2,6195,A,Juventus FC,506,3-4,4:3,regular,True,45,0,0,0,0,0,,,90,0,2,0,3135440,2019-08-31,Europe/Rome,True
+3229191,2019-09-14T16:00:00+00:00,2019-09-14,19/20,IT1,Serie A,3,6195,H,UC Sampdoria,1038,2-0,2:0,regular,False,14,0,0,0,0,0,,,90,0,0,0,3135451,2019-09-14,Europe/Rome,True
+3252155,2019-09-17T19:00:00+00:00,2019-09-17,19/20,CL,UEFA Champions League,Group E,6195,H,Liverpool FC,31,2-0,2:0,regular,True,67,0,0,0,0,0,,,90,0,0,1,3170171,2019-09-17,Europe/Rome,True
+3229201,2019-09-22T13:00:00+00:00,2019-09-22,19/20,IT1,Serie A,4. Matchday,6195,A,US Lecce,1005,4-1,1:4,regular,True,90,1,1,1,0,0,,,90,4,1,1,3135461,2019-09-22,Europe/Rome,True
+3229211,2019-09-25T19:00:00+00:00,2019-09-25,19/20,IT1,Serie A,5,6195,H,Cagliari Calcio,1390,0-1,0:1,regular,True,74,0,0,0,0,0,,,90,0,0,0,3135471,2019-09-25,Europe/Rome,True
+3229235,2019-10-06T16:00:00+00:00,2019-10-06,19/20,IT1,Serie A,7,6195,A,Torino FC,416,0-0,0:0,regular,True,67,0,0,0,0,0,,,90,0,0,0,3135496,2019-10-06,Europe/Rome,True
+3229241,2019-10-19T16:00:00+00:00,2019-10-19,19/20,IT1,Serie A,8. Matchday,6195,H,Hellas Verona,276,2-0,2:0,regular,True,76,0,1,0,0,0,,,90,2,0,1,3135502,2019-10-19,Europe/Rome,True
+3252194,2019-10-23T19:00:00+00:00,2019-10-23,19/20,CL,UEFA Champions League,Group E,6195,A,Red Bull Salzburg,409,3-2,2:3,regular,False,25,1,0,0,0,0,,,90,1,1,1,3170176,2019-10-23,Europe/Rome,True
+3229254,2019-10-27T14:00:00+00:00,2019-10-27,19/20,IT1,Serie A,9,6195,A,SPAL,2722,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,3135515,2019-10-27,Europe/Rome,True
+3229261,2019-10-30T18:00:00+00:00,2019-10-30,19/20,IT1,Serie A,10,6195,H,Atalanta BC,800,2-2,2:2,regular,True,90,0,0,0,0,0,"{'minute': 88, 'minuteOvertime': 0, 'actionId': 302}",,90,2,2,0,3135524,2019-10-30,Europe/Rome,True
+3229273,2019-11-02T14:00:00+00:00,2019-11-02,19/20,IT1,Serie A,11,6195,A,AS Roma,12,1-2,2:1,regular,True,83,0,0,0,0,0,,,90,1,2,0,3135536,2019-11-02,Europe/Rome,True
+3252203,2019-11-05T20:00:00+00:00,2019-11-05,19/20,CL,UEFA Champions League,Group E,6195,H,Red Bull Salzburg,409,1-1,1:1,regular,True,90,0,1,0,0,0,,,90,1,1,1,3170168,2019-11-05,Europe/Rome,True
+3229281,2019-11-09T19:45:00+00:00,2019-11-09,19/20,IT1,Serie A,12,6195,H,Genoa CFC,252,0-0,0:0,regular,True,66,0,0,0,0,0,,,90,0,0,0,3135544,2019-11-09,Europe/Rome,True
+3229290,2019-11-23T17:00:00+00:00,2019-11-23,19/20,IT1,Serie A,13,6195,A,AC Milan,5,1-1,1:1,regular,True,65,0,0,0,0,0,,,90,1,1,0,3135553,2019-11-23,Europe/Rome,True
+3229304,2019-12-01T17:00:00+00:00,2019-12-01,19/20,IT1,Serie A,14,6195,H,Bologna FC 1909,1025,1-2,1:2,regular,True,90,0,0,0,0,0,,,90,1,2,0,3135567,2019-12-01,Europe/Rome,True
+3229315,2019-12-07T17:00:00+00:00,2019-12-07,19/20,IT1,Serie A,15,6195,A,Udinese Calcio,410,1-1,1:1,regular,True,45,0,0,0,0,0,,,90,0,1,0,3135580,2019-12-07,Europe/Rome,True
+3229324,2019-12-14T17:30:00+00:00,2019-12-14,19/20,IT1,Serie A,16,6195,H,Parma Calcio 1913,130,1-2,1:2,regular,True,79,0,0,0,0,0,,,90,1,1,0,3135589,2019-12-14,Europe/Rome,True
+3229333,2019-12-22T19:45:00+00:00,2019-12-22,19/20,IT1,Serie A,17,6195,A,US Sassuolo,6574,2-1,1:2,regular,True,90,0,0,0,0,0,,,90,2,1,0,3135598,2019-12-22,Europe/Rome,True
+3229343,2020-01-06T19:45:00+00:00,2020-01-06,19/20,IT1,Serie A,18,6195,H,Inter Milan,46,1-3,1:3,regular,True,90,0,0,0,0,0,,,90,1,3,0,3135608,2020-01-06,Europe/Rome,True
+3229350,2020-01-11T17:00:00+00:00,2020-01-11,19/20,IT1,Serie A,19,6195,A,SS Lazio,398,0-1,1:0,regular,True,90,0,0,0,0,0,,,90,0,1,0,3135615,2020-01-11,Europe/Rome,True
+3289605,2020-01-14T14:00:00+00:00,2020-01-14,19/20,CIT,Italy Cup,Round of 16,6195,H,AC Perugia Calcio,839,2-0,2:0,regular,True,90,2,0,2,0,0,,,90,2,0,1,3158144,2020-01-14,Europe/Rome,True
+3229357,2020-01-18T19:45:00+00:00,2020-01-18,19/20,IT1,Serie A,20,6195,H,ACF Fiorentina,430,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,0,3135661,2020-01-18,Europe/Rome,True
+3305601,2020-01-21T19:45:00+00:00,2020-01-21,19/20,CIT,Italy Cup,Quarter-Finals,6195,H,SS Lazio,398,1-0,1:0,regular,True,77,1,0,0,0,0,,,90,1,0,1,3232011,2020-01-21,Europe/Rome,True
+3229370,2020-01-26T19:45:00+00:00,2020-01-26,19/20,IT1,Serie A,21. Matchday,6195,H,Juventus FC,506,2-1,2:1,regular,True,90,1,0,0,0,0,,,90,2,1,1,3135666,2020-01-26,Europe/Rome,True
+3229381,2020-02-03T19:45:00+00:00,2020-02-03,19/20,IT1,Serie A,22,6195,A,UC Sampdoria,1038,4-2,2:4,regular,True,90,0,0,0,0,0,,,90,4,2,0,3135680,2020-02-03,Europe/Rome,True
+3229391,2020-02-09T14:00:00+00:00,2020-02-09,19/20,IT1,Serie A,23,6195,H,US Lecce,1005,2-3,2:3,regular,True,76,0,0,0,0,0,,,90,1,2,0,3135687,2020-02-09,Europe/Rome,True
+3229401,2020-02-16T17:00:00+00:00,2020-02-16,19/20,IT1,Serie A,24,6195,A,Cagliari Calcio,1390,1-0,0:1,regular,False,29,0,0,0,0,0,,,90,1,0,0,3135695,2020-02-16,Europe/Rome,True
+3229411,2020-02-21T19:45:00+00:00,2020-02-21,19/20,IT1,Serie A,25. Matchday,6195,A,Brescia Calcio (- 2025),19,2-1,1:2,regular,True,90,1,0,1,0,0,,,90,2,1,1,3135705,2020-02-21,Europe/Rome,True
+3291934,2020-02-25T20:00:00+00:00,2020-02-25,19/20,CL,UEFA Champions League,Last 16 1st Leg,6195,H,FC Barcelona,131,1-1,1:1,regular,True,90,0,0,0,0,0,"{'minute': 61, 'minuteOvertime': 0, 'actionId': 302}",,90,1,1,1,3236260,2020-02-25,Europe/Rome,True
+3229425,2020-02-29T19:45:00+00:00,2020-02-29,19/20,IT1,Serie A,26. Matchday,6195,H,Torino FC,416,2-1,2:1,regular,True,90,0,1,0,0,0,,,90,2,1,1,3135718,2020-02-29,Europe/Rome,True
+3312133,2020-06-13T19:00:00+00:00,2020-06-13,19/20,CIT,Italy Cup,Semi-Finals 2nd Leg,6195,H,Inter Milan,46,1-1,1:1,regular,True,84,0,1,0,0,0,,,90,1,1,1,3259667,2020-06-13,Europe/Rome,True
+3384650,2020-06-17T19:00:00+00:00,2020-06-17,19/20,CIT,Italy Cup,Final,6195,H,Juventus FC,506,4-2,4:2 on pens,penalties,True,90,0,0,0,0,0,,,90,0,0,1,3269425,2020-06-17,Europe/Rome,True
+3229431,2020-06-23T17:30:00+00:00,2020-06-23,19/20,IT1,Serie A,27,6195,A,Hellas Verona,276,2-0,0:2,regular,True,90,0,0,0,0,0,,,90,2,0,0,3135732,2020-06-23,Europe/Rome,True
+3229444,2020-06-28T17:30:00+00:00,2020-06-28,19/20,IT1,Serie A,28,6195,H,SPAL,2722,3-1,3:1,regular,True,65,0,0,0,0,0,,,90,2,1,0,3135738,2020-06-28,Europe/Rome,True
+3229451,2020-07-02T17:30:00+00:00,2020-07-02,19/20,IT1,Serie A,29,6195,A,Atalanta BC,800,0-2,2:0,regular,True,58,0,0,0,0,0,,,90,0,2,0,3135743,2020-07-02,Europe/Rome,True
+3229463,2020-07-05T19:45:00+00:00,2020-07-05,19/20,IT1,Serie A,30. Matchday,6195,H,AS Roma,12,2-1,2:1,regular,True,90,1,0,0,0,0,,,90,2,1,1,3135758,2020-07-05,Europe/Rome,True
+3229471,2020-07-08T17:30:00+00:00,2020-07-08,19/20,IT1,Serie A,31. Matchday,6195,A,Genoa CFC,252,2-1,1:2,regular,True,82,0,1,0,0,0,,,90,2,1,1,3135766,2020-07-08,Europe/Rome,True
+3229480,2020-07-12T19:45:00+00:00,2020-07-12,19/20,IT1,Serie A,32,6195,H,AC Milan,5,2-2,2:2,regular,True,74,0,0,0,0,0,,,90,2,2,0,3135780,2020-07-12,Europe/Rome,True
+3229494,2020-07-15T17:30:00+00:00,2020-07-15,19/20,IT1,Serie A,33,6195,A,Bologna FC 1909,1025,1-1,1:1,regular,False,29,0,0,0,0,0,,,90,0,1,0,3135784,2020-07-15,Europe/Rome,True
+3229505,2020-07-19T17:30:00+00:00,2020-07-19,19/20,IT1,Serie A,34,6195,H,Udinese Calcio,410,2-1,2:1,regular,True,90,0,0,0,0,0,,,90,2,1,0,3135799,2020-07-19,Europe/Rome,True
+3229514,2020-07-22T17:30:00+00:00,2020-07-22,19/20,IT1,Serie A,35. Matchday,6195,A,Parma Calcio 1913,130,1-2,2:1,regular,True,90,1,0,1,0,0,,,90,1,2,1,3135807,2020-07-22,Europe/Rome,True
+3229523,2020-07-25T19:45:00+00:00,2020-07-25,19/20,IT1,Serie A,36,6195,H,US Sassuolo,6574,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,3135819,2020-07-25,Europe/Rome,True
+3229533,2020-07-28T19:45:00+00:00,2020-07-28,19/20,IT1,Serie A,37,6195,A,Inter Milan,46,0-2,2:0,regular,True,90,0,0,0,0,0,,,90,0,2,0,3135825,2020-07-28,Europe/Rome,True
+3229540,2020-08-01T18:45:00+00:00,2020-08-01,19/20,IT1,Serie A,38. Matchday,6195,H,SS Lazio,398,3-1,3:1,regular,True,84,1,0,1,0,0,,,90,2,1,1,3135840,2020-08-01,Europe/Rome,True
+3291942,2020-08-08T19:00:00+00:00,2020-08-08,19/20,CL,UEFA Champions League,Last 16 2nd Leg,6195,A,FC Barcelona,131,1-3,3:1,regular,True,79,1,0,1,0,0,,,90,1,3,1,3236268,2020-08-08,Europe/Rome,True
+3433191,2020-09-20T10:30:00+00:00,2020-09-20,20/21,IT1,Serie A,1. Matchday,6195,A,Parma Calcio 1913,130,2-0,0:2,regular,True,90,1,0,0,0,0,,,90,2,0,1,3428772,2020-09-20,Europe/Rome,True
+3433199,2020-09-27T16:00:00+00:00,2020-09-27,20/21,IT1,Serie A,2,6195,H,Genoa CFC,252,6-0,6:0,regular,True,23,0,0,0,0,0,,,90,1,0,0,3428830,2020-09-27,Europe/Rome,True
+3462266,2020-10-22T16:55:00+00:00,2020-10-22,20/21,EL,UEFA Europa League,Group F,6195,H,AZ Alkmaar,1090,0-1,0:1,regular,False,31,0,0,0,0,0,,,90,0,0,1,3462310,2020-10-22,Europe/Rome,True
+3433226,2020-10-25T14:00:00+00:00,2020-10-25,20/21,IT1,Serie A,5. Matchday,6195,A,Benevento Calcio,4171,2-1,1:2,regular,True,88,1,0,0,0,0,,,90,2,1,1,3428968,2020-10-25,Europe/Rome,True
+3462302,2020-10-29T20:00:00+00:00,2020-10-29,20/21,EL,UEFA Europa League,Group F,6195,A,Real Sociedad,681,1-0,0:1,regular,True,22,0,0,0,0,0,,,90,0,0,1,3462312,2020-10-29,Europe/Rome,True
+3462312,2020-11-05T17:55:00+00:00,2020-11-05,20/21,EL,UEFA Europa League,Group F,6195,A,HNK Rijeka,144,2-1,1:2,regular,False,31,0,0,0,0,0,,,90,1,0,1,3462315,2020-11-05,Europe/Rome,True
+3433247,2020-11-08T17:00:00+00:00,2020-11-08,20/21,IT1,Serie A,7,6195,A,Bologna FC 1909,1025,1-0,0:1,regular,True,83,0,0,0,0,0,,,90,1,0,0,3429019,2020-11-08,Europe/Rome,True
+3433259,2020-11-22T19:45:00+00:00,2020-11-22,20/21,IT1,Serie A,8,6195,H,AC Milan,5,1-3,1:3,regular,True,90,0,0,0,0,0,,,90,1,3,0,3429031,2020-11-22,Europe/Rome,True
+3462349,2020-11-26T20:00:00+00:00,2020-11-26,20/21,EL,UEFA Europa League,Group F,6195,H,HNK Rijeka,144,2-0,2:0,regular,False,26,0,1,0,0,0,,,90,1,0,1,3462316,2020-11-26,Europe/Rome,True
+3433272,2020-11-29T19:45:00+00:00,2020-11-29,20/21,IT1,Serie A,9. Matchday,6195,H,AS Roma,12,4-0,4:0,regular,True,90,1,1,0,0,0,,,90,4,0,1,3429044,2020-11-29,Europe/Rome,True
+3462374,2020-12-03T20:00:00+00:00,2020-12-03,20/21,EL,UEFA Europa League,Group F,6195,A,AZ Alkmaar,1090,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,1,3462318,2020-12-03,Europe/Rome,True
+3433275,2020-12-06T17:00:00+00:00,2020-12-06,20/21,IT1,Serie A,10. Matchday,6195,A,FC Crotone,4083,4-0,0:4,regular,True,78,1,1,0,0,0,,,90,3,0,1,3429047,2020-12-06,Europe/Rome,True
+3462386,2020-12-10T17:55:00+00:00,2020-12-10,20/21,EL,UEFA Europa League,Group F,6195,H,Real Sociedad,681,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,1,3462320,2020-12-10,Europe/Rome,True
+3433292,2020-12-13T14:00:00+00:00,2020-12-13,20/21,IT1,Serie A,11,6195,H,UC Sampdoria,1038,2-1,2:1,regular,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 2, 'actionId': 300}",,90,2,1,0,3428813,2020-12-13,Europe/Rome,True
+3433298,2020-12-16T19:45:00+00:00,2020-12-16,20/21,IT1,Serie A,12,6195,A,Inter Milan,46,0-1,1:0,regular,True,71,0,0,0,0,0,,"{'minute': 71, 'minuteOvertime': 0, 'actionId': 310}",90,0,0,0,3428869,2020-12-16,Europe/Rome,True
+3433319,2020-12-23T19:45:00+00:00,2020-12-23,20/21,IT1,Serie A,14. Matchday,6195,H,Torino FC,416,1-1,1:1,regular,True,90,1,0,0,0,0,,,90,1,1,1,3429111,2020-12-23,Europe/Rome,True
+3433327,2021-01-03T14:00:00+00:00,2021-01-03,20/21,IT1,Serie A,15. Matchday,6195,A,Cagliari Calcio,1390,4-1,1:4,regular,True,90,1,0,1,0,0,,,90,4,1,1,3428788,2021-01-03,Europe/Rome,True
+3433341,2021-01-06T17:00:00+00:00,2021-01-06,20/21,IT1,Serie A,16,6195,H,Spezia Calcio,3522,1-2,1:2,regular,True,90,0,0,0,0,0,,,90,1,2,0,3428852,2021-01-06,Europe/Rome,True
+3433353,2021-01-10T14:00:00+00:00,2021-01-10,20/21,IT1,Serie A,17. Matchday,6195,A,Udinese Calcio,410,2-1,1:2,regular,True,90,1,0,1,0,0,,,90,2,1,1,3428934,2021-01-10,Europe/Rome,True
+3490471,2021-01-13T16:45:00+00:00,2021-01-13,20/21,CIT,Italy Cup,Round of 16,6195,H,Empoli FC ,749,3-2,3:2,regular,False,29,0,0,0,0,0,,,90,1,1,1,3475235,2021-01-13,Europe/Rome,True
+3433361,2021-01-17T11:30:00+00:00,2021-01-17,20/21,IT1,Serie A,18. Matchday,6195,H,ACF Fiorentina,430,6-0,6:0,regular,True,79,2,1,1,0,0,"{'minute': 51, 'minuteOvertime': 0, 'actionId': 306}",,90,5,0,1,3428993,2021-01-17,Europe/Rome,True
+3488720,2021-01-20T20:00:00+00:00,2021-01-20,20/21,SCI,Supercoppa Italiana,Final,6195,A,Juventus FC,506,0-2,2:0,regular,True,90,0,0,0,1,0,,,90,0,2,1,3488997,2021-01-20,Europe/Rome,True
+3433374,2021-01-24T14:00:00+00:00,2021-01-24,20/21,IT1,Serie A,19,6195,A,Hellas Verona,276,1-3,3:1,regular,True,60,0,0,0,0,0,,,90,1,1,0,3429136,2021-01-24,Europe/Rome,True
+3507999,2021-01-28T20:00:00+00:00,2021-01-28,20/21,CIT,Italy Cup,Quarter-Finals,6195,H,Spezia Calcio,3522,4-2,4:2,regular,True,90,0,1,0,0,0,,,90,4,2,1,3510914,2021-01-28,Europe/Rome,True
+3433381,2021-01-31T17:00:00+00:00,2021-01-31,20/21,IT1,Serie A,20,6195,H,Parma Calcio 1913,130,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,3428782,2021-01-31,Europe/Rome,True
+3512278,2021-02-03T19:45:00+00:00,2021-02-03,20/21,CIT,Italy Cup,Semi-Finals 1st Leg,6195,H,Atalanta BC,800,0-0,0:0,regular,True,69,0,0,0,0,0,,,90,0,0,1,3520271,2021-02-03,Europe/Rome,True
+3433389,2021-02-06T19:45:00+00:00,2021-02-06,20/21,IT1,Serie A,21,6195,A,Genoa CFC,252,1-2,2:1,regular,False,36,0,0,0,0,0,,,90,1,0,0,3428840,2021-02-06,Europe/Rome,True
+3512280,2021-02-10T19:45:00+00:00,2021-02-10,20/21,CIT,Italy Cup,Semi-Finals 2nd Leg,6195,A,Atalanta BC,800,1-3,3:1,regular,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 2, 'actionId': 313}",,90,1,3,1,3520273,2021-02-10,Europe/Rome,True
+3433399,2021-02-13T17:00:00+00:00,2021-02-13,20/21,IT1,Serie A,22. Matchday,6195,H,Juventus FC,506,1-0,1:0,regular,True,88,1,0,1,0,0,,,90,1,0,1,3428900,2021-02-13,Europe/Rome,True
+3496480,2021-02-18T20:00:00+00:00,2021-02-18,20/21,EL,UEFA Europa League,intermediate stage 1st leg,6195,A,Granada CF,16795,0-2,2:0,regular,True,90,0,0,0,0,0,"{'minute': 79, 'minuteOvertime': None, 'actionId': 301}",,90,0,2,1,3497201,2021-02-18,Europe/Rome,True
+3433408,2021-02-21T17:00:00+00:00,2021-02-21,20/21,IT1,Serie A,23,6195,A,Atalanta BC,800,2-4,4:2,regular,False,37,0,0,0,0,0,,,90,2,3,0,3428919,2021-02-21,Europe/Rome,True
+3496495,2021-02-25T17:55:00+00:00,2021-02-25,20/21,EL,UEFA Europa League,intermediate stage 2nd leg,6195,H,Granada CF,16795,2-1,2:1,regular,True,90,0,2,0,0,0,"{'minute': 41, 'minuteOvertime': None, 'actionId': 300}",,90,2,1,1,3497202,2021-02-25,Europe/Rome,True
+3433416,2021-02-28T17:00:00+00:00,2021-02-28,20/21,IT1,Serie A,24,6195,H,Benevento Calcio,4171,2-0,2:0,regular,True,90,0,0,0,0,0,,,90,2,0,0,3428978,2021-02-28,Europe/Rome,True
+3433428,2021-03-03T17:30:00+00:00,2021-03-03,20/21,IT1,Serie A,25. Matchday,6195,A,US Sassuolo,6574,3-3,3:3,regular,True,90,1,1,1,0,0,,,90,3,3,1,3429060,2021-03-03,Europe/Rome,True
+3433437,2021-03-07T19:45:00+00:00,2021-03-07,20/21,IT1,Serie A,26. Matchday,6195,H,Bologna FC 1909,1025,3-1,3:1,regular,True,79,2,0,0,0,0,,,90,3,1,1,3429069,2021-03-07,Europe/Rome,True
+3433449,2021-03-14T19:45:00+00:00,2021-03-14,20/21,IT1,Serie A,27,6195,A,AC Milan,5,1-0,0:1,regular,True,90,0,0,0,0,0,,,90,1,0,0,3429081,2021-03-14,Europe/Rome,True
+3433462,2021-03-21T19:45:00+00:00,2021-03-21,20/21,IT1,Serie A,28,6195,A,AS Roma,12,2-0,0:2,regular,True,86,0,0,0,0,0,,,90,2,0,0,3429093,2021-03-21,Europe/Rome,True
+3433465,2021-04-03T13:00:00+00:00,2021-04-03,20/21,IT1,Serie A,29. Matchday,6195,H,FC Crotone,4083,4-3,4:3,regular,True,90,1,1,0,0,0,,,90,4,3,1,3429097,2021-04-03,Europe/Rome,True
+3433209,2021-04-07T16:45:00+00:00,2021-04-07,20/21,IT1,Serie A,3. Matchday,6195,A,Juventus FC,506,1-2,2:1,regular,True,90,1,0,1,0,0,,,90,1,2,1,3428890,2021-04-07,Europe/Rome,True
+3433482,2021-04-11T13:00:00+00:00,2021-04-11,20/21,IT1,Serie A,30,6195,A,UC Sampdoria,1038,2-0,0:2,regular,True,90,0,0,0,0,0,,,90,2,0,0,3428823,2021-04-11,Europe/Rome,True
+3433488,2021-04-18T18:45:00+00:00,2021-04-18,20/21,IT1,Serie A,31,6195,H,Inter Milan,46,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,3428879,2021-04-18,Europe/Rome,True
+3433500,2021-04-22T18:45:00+00:00,2021-04-22,20/21,IT1,Serie A,32. Matchday,6195,H,SS Lazio,398,5-2,5:2,regular,True,90,2,0,1,0,0,,,90,5,2,1,3428961,2021-04-22,Europe/Rome,True
+3433509,2021-04-26T16:30:00+00:00,2021-04-26,20/21,IT1,Serie A,33,6195,A,Torino FC,416,2-0,0:2,regular,True,85,0,0,0,0,0,,,90,2,0,0,3429121,2021-04-26,Europe/Rome,True
+3433517,2021-05-02T13:00:00+00:00,2021-05-02,20/21,IT1,Serie A,34. Matchday,6195,H,Cagliari Calcio,1390,1-1,1:1,regular,True,90,0,1,0,0,0,,,90,1,1,1,3428798,2021-05-02,Europe/Rome,True
+3433531,2021-05-08T13:00:00+00:00,2021-05-08,20/21,IT1,Serie A,35. Matchday,6195,A,Spezia Calcio,3522,4-1,1:4,regular,True,90,0,1,0,0,0,,,90,4,1,1,3428862,2021-05-08,Europe/Rome,True
+3433543,2021-05-11T18:45:00+00:00,2021-05-11,20/21,IT1,Serie A,36. Matchday,6195,H,Udinese Calcio,410,5-1,5:1,regular,True,90,1,0,0,0,0,,,90,5,1,1,3428944,2021-05-11,Europe/Rome,True
+3433551,2021-05-16T10:30:00+00:00,2021-05-16,20/21,IT1,Serie A,37. Matchday,6195,A,ACF Fiorentina,430,2-0,0:2,regular,True,90,1,0,0,1,0,,,90,2,0,1,3429003,2021-05-16,Europe/Rome,True
+3433564,2021-05-23T18:45:00+00:00,2021-05-23,20/21,IT1,Serie A,38,6195,H,Hellas Verona,276,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,3429146,2021-05-23,Europe/Rome,True
+3614510,2021-08-22T18:45:00+00:00,2021-08-22,21/22,IT1,Serie A,1. Matchday,6195,H,Venezia FC,607,2-0,2:0,regular,True,85,1,0,1,1,0,,,90,2,0,1,3656996,2021-08-22,Europe/Rome,True
+3614533,2021-08-29T16:30:00+00:00,2021-08-29,21/22,IT1,Serie A,2,6195,A,Genoa CFC,252,2-1,1:2,regular,True,90,0,0,0,0,0,,,90,2,1,0,3657003,2021-08-29,Europe/Rome,True
+3614546,2021-09-11T16:00:00+00:00,2021-09-11,21/22,IT1,Serie A,3,6195,H,Juventus FC,506,2-1,2:1,regular,True,73,0,0,0,0,0,,,90,1,1,0,3657016,2021-09-11,Europe/Rome,True
+3651680,2021-09-16T19:00:00+00:00,2021-09-16,21/22,EL,UEFA Europa League,Group C,6195,A,Leicester City,1003,2-2,2:2,regular,True,74,0,0,0,0,0,,,90,1,2,1,3714221,2021-09-16,Europe/Rome,True
+3614559,2021-09-20T18:45:00+00:00,2021-09-20,21/22,IT1,Serie A,4. Matchday,6195,A,Udinese Calcio,410,4-0,0:4,regular,True,71,0,1,0,0,0,,,90,3,0,1,3657029,2021-09-20,Europe/Rome,True
+3614568,2021-09-23T16:30:00+00:00,2021-09-23,21/22,IT1,Serie A,5. Matchday,6195,A,UC Sampdoria,1038,4-0,0:4,regular,True,68,0,2,0,0,0,,,90,4,0,1,3657041,2021-09-23,Europe/Rome,True
+3614578,2021-09-26T18:45:00+00:00,2021-09-26,21/22,IT1,Serie A,6. Matchday,6195,H,Cagliari Calcio,1390,2-0,2:0,regular,True,77,1,0,1,0,0,,,90,2,0,1,3657063,2021-09-26,Europe/Rome,True
+3651686,2021-09-30T16:45:00+00:00,2021-09-30,21/22,EL,UEFA Europa League,Group C,6195,H,Spartak Moscow,232,2-3,2:3,regular,True,41,0,0,0,0,0,,,90,1,0,1,3714224,2021-09-30,Europe/Rome,True
+3614586,2021-10-03T16:00:00+00:00,2021-10-03,21/22,IT1,Serie A,7,6195,A,ACF Fiorentina,430,2-1,1:2,regular,True,70,0,0,0,1,0,,,90,2,1,0,3657047,2021-10-03,Europe/Rome,True
+3614599,2021-10-17T16:00:00+00:00,2021-10-17,21/22,IT1,Serie A,8,6195,H,Torino FC,416,1-0,1:0,regular,True,71,0,0,0,1,0,,,90,0,0,0,3657070,2021-10-17,Europe/Rome,True
+3651939,2021-10-21T19:00:00+00:00,2021-10-21,21/22,EL,UEFA Europa League,Group C,6195,H,Legia Warszawa,255,3-0,3:0,regular,True,81,1,1,0,0,0,,,90,2,0,1,3714226,2021-10-21,Europe/Rome,True
+3614611,2021-10-24T16:00:00+00:00,2021-10-24,21/22,IT1,Serie A,9,6195,A,AS Roma,12,0-0,0:0,regular,True,81,0,0,0,0,0,,,90,0,0,0,3657079,2021-10-24,Europe/Rome,True
+3614621,2021-10-28T18:45:00+00:00,2021-10-28,21/22,IT1,Serie A,10. Matchday,6195,H,Bologna FC 1909,1025,3-0,3:0,regular,True,65,2,0,2,0,0,,,90,3,0,1,3657089,2021-10-28,Europe/Rome,True
+3615121,2021-11-07T17:00:00+00:00,2021-11-07,21/22,IT1,Serie A,12,6195,H,Hellas Verona,276,1-1,1:1,regular,True,86,0,0,0,0,0,,,90,1,1,0,3657110,2021-11-07,Europe/Rome,True
+3614662,2021-11-21T17:00:00+00:00,2021-11-21,21/22,IT1,Serie A,13. Matchday,6195,A,Inter Milan,46,2-3,3:2,regular,True,75,0,1,0,0,0,,,90,1,3,1,3657120,2021-11-21,Europe/Rome,True
+3614671,2021-11-28T19:45:00+00:00,2021-11-28,21/22,IT1,Serie A,14. Matchday,6195,H,SS Lazio,398,4-0,4:0,regular,True,90,0,1,0,0,0,,,90,4,0,1,3657129,2021-11-28,Europe/Rome,True
+3614685,2021-12-01T19:45:00+00:00,2021-12-01,21/22,IT1,Serie A,15,6195,A,US Sassuolo,6574,2-2,2:2,regular,True,45,0,0,0,0,0,,,90,0,0,0,3657143,2021-12-01,Europe/Rome,True
+3614702,2021-12-12T17:00:00+00:00,2021-12-12,21/22,IT1,Serie A,17,6195,H,FC Empoli,749,0-1,0:1,regular,False,68,0,0,0,0,0,,,90,0,1,0,3657166,2021-12-12,Europe/Rome,True
+3614521,2022-01-06T19:45:00+00:00,2022-01-06,21/22,IT1,Serie A,20,6195,A,Juventus FC,506,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,0,3657205,2022-01-06,Europe/Rome,True
+3614733,2022-01-09T15:30:00+00:00,2022-01-09,21/22,IT1,Serie A,21,6195,H,UC Sampdoria,1038,1-0,1:0,regular,True,30,0,0,0,0,0,,,90,0,0,0,3657217,2022-01-09,Europe/Rome,True
+3614755,2022-01-23T14:00:00+00:00,2022-01-23,21/22,IT1,Serie A,23. Matchday,6195,H,US Salernitana 1919,380,4-1,4:1,regular,False,45,1,0,1,0,0,,,90,2,0,1,3657240,2022-01-23,Europe/Rome,True
+3614767,2022-02-06T14:00:00+00:00,2022-02-06,21/22,IT1,Serie A,24,6195,A,Venezia FC,607,2-0,0:2,regular,True,79,0,0,0,0,0,,,90,1,0,0,3657252,2022-02-06,Europe/Rome,True
+3614775,2022-02-12T17:00:00+00:00,2022-02-12,21/22,IT1,Serie A,25. Matchday,6195,H,Inter Milan,46,1-1,1:1,regular,True,84,1,0,1,0,0,"{'minute': 37, 'minuteOvertime': 0, 'actionId': 302}",,90,1,1,1,3657259,2022-02-12,Europe/Rome,True
+3714015,2022-02-17T17:45:00+00:00,2022-02-17,21/22,EL,UEFA Europa League,intermediate stage 1st leg,6195,A,FC Barcelona,131,1-1,1:1,regular,True,72,0,0,0,0,0,,,90,1,1,1,3780884,2022-02-17,Europe/Rome,True
+3714023,2022-02-24T20:00:00+00:00,2022-02-24,21/22,EL,UEFA Europa League,intermediate stage 2nd leg,6195,H,FC Barcelona,131,2-4,2:4,regular,True,82,1,0,1,0,0,,,90,1,4,1,3780885,2022-02-24,Europe/Rome,True
+3614792,2022-02-27T19:45:00+00:00,2022-02-27,21/22,IT1,Serie A,27. Matchday,6195,A,SS Lazio,398,2-1,1:2,regular,True,90,1,1,0,0,0,,,90,2,1,1,3657317,2022-02-27,Europe/Rome,True
+3614804,2022-03-06T19:45:00+00:00,2022-03-06,21/22,IT1,Serie A,28,6195,H,AC Milan,5,0-1,0:1,regular,True,67,0,0,0,0,0,,,90,0,1,0,3657329,2022-03-06,Europe/Rome,True
+3614810,2022-03-13T14:00:00+00:00,2022-03-13,21/22,IT1,Serie A,29,6195,A,Hellas Verona,276,2-1,1:2,regular,False,27,0,0,0,0,0,,,90,1,1,0,3657335,2022-03-13,Europe/Rome,True
+3614824,2022-03-19T14:00:00+00:00,2022-03-19,21/22,IT1,Serie A,30,6195,H,Udinese Calcio,410,2-1,2:1,regular,True,88,0,0,0,0,0,,,90,2,1,0,3657198,2022-03-19,Europe/Rome,True
+3614828,2022-04-03T13:00:00+00:00,2022-04-03,21/22,IT1,Serie A,31. Matchday,6195,A,Atalanta BC,800,3-1,1:3,regular,True,69,1,1,1,0,0,,,90,2,1,1,3657263,2022-04-03,Europe/Rome,True
+3614843,2022-04-10T13:00:00+00:00,2022-04-10,21/22,IT1,Serie A,32,6195,H,ACF Fiorentina,430,2-3,2:3,regular,True,80,0,0,0,0,0,,,90,1,3,0,3657278,2022-04-10,Europe/Rome,True
+3614864,2022-04-18T17:00:00+00:00,2022-04-18,21/22,IT1,Serie A,33. Matchday,6195,H,AS Roma,12,1-1,1:1,regular,True,82,1,0,1,0,0,"{'minute': 64, 'minuteOvertime': 0, 'actionId': 302}",,90,1,0,1,3657299,2022-04-18,Europe/Rome,True
+3614869,2022-04-24T13:00:00+00:00,2022-04-24,21/22,IT1,Serie A,34. Matchday,6195,A,FC Empoli,749,2-3,3:2,regular,True,85,1,0,0,0,0,,,90,2,2,1,3657284,2022-04-24,Europe/Rome,True
+3614883,2022-04-30T13:00:00+00:00,2022-04-30,21/22,IT1,Serie A,35. Matchday,6195,H,US Sassuolo,6574,6-1,6:1,regular,True,90,0,2,0,0,0,,,90,6,1,1,3657348,2022-04-30,Europe/Rome,True
+3614896,2022-05-07T13:00:00+00:00,2022-05-07,21/22,IT1,Serie A,36,6195,A,Torino FC,416,1-0,0:1,regular,True,77,0,0,0,1,0,,,90,1,0,0,3657361,2022-05-07,Europe/Rome,True
+3614904,2022-05-15T13:00:00+00:00,2022-05-15,21/22,IT1,Serie A,37. Matchday,6195,H,Genoa CFC,252,3-0,3:0,regular,True,88,1,0,1,0,0,,,90,3,0,1,3657369,2022-05-15,Europe/Rome,True
+3614915,2022-05-22T10:30:00+00:00,2022-05-22,21/22,IT1,Serie A,38,6195,A,Spezia Calcio,3522,3-0,0:3,regular,False,23,0,0,0,0,0,,,90,0,0,0,3657380,2022-05-22,Europe/Rome,True
+3821452,2022-07-23T23:30:00+00:00,2022-07-23,2022,MLS1,Major League Soccer,24. Matchday,11141,H,Charlotte FC,78435,4-0,4:0,regular,True,45,0,1,0,0,0,,,90,4,0,1,3787673,2022-07-23,America/Toronto,True
+3846362,2022-07-27T02:30:00+00:00,2022-07-27,2022,CAN,Canadian Championship,Final,11141,A,Vancouver Whitecaps FC,6321,4-6,6:4 on pens,penalties,True,88,0,0,0,0,0,,,90,1,1,1,3922460,2022-07-26,America/Toronto,True
+3821471,2022-07-31T00:00:00+00:00,2022-07-31,2022,MLS1,Major League Soccer,25. Matchday,11141,A,New England Revolution,626,0-0,0:0,regular,True,90,0,0,0,1,0,,,90,0,0,1,3787701,2022-07-30,America/Toronto,True
+3821491,2022-08-07T00:00:00+00:00,2022-08-07,2022,MLS1,Major League Soccer,27. Matchday,11141,A,Nashville SC,63966,4-3,3:4,regular,True,90,1,0,0,0,0,,,90,4,3,1,3787697,2022-08-06,America/Toronto,True
+3821501,2022-08-13T23:30:00+00:00,2022-08-13,2022,MLS1,Major League Soccer,28. Matchday,11141,H,Portland Timbers,4291,3-1,3:1,regular,True,90,1,0,0,0,0,,,90,3,1,1,3787696,2022-08-13,America/Toronto,True
+3897574,2022-08-17T23:30:00+00:00,2022-08-17,2022,MLS1,Major League Soccer,29. Matchday,11141,H,New England Revolution,626,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,1,3787721,2022-08-17,America/Toronto,True
+3897583,2022-08-21T00:00:00+00:00,2022-08-21,2022,MLS1,Major League Soccer,30. Matchday,11141,A,Inter Miami CF,69261,1-2,2:1,regular,True,90,1,0,0,0,0,,,90,1,2,1,3787724,2022-08-20,America/Toronto,True
+3897596,2022-08-27T23:00:00+00:00,2022-08-27,2022,MLS1,Major League Soccer,31. Matchday,11141,A,Charlotte FC,78435,2-0,0:2,regular,True,90,1,1,0,0,0,,,90,2,0,1,3787728,2022-08-27,America/Toronto,True
+3897611,2022-08-31T23:30:00+00:00,2022-08-31,2022,MLS1,Major League Soccer,32. Matchday,11141,H,Los Angeles Galaxy,1061,2-2,2:2,regular,True,90,0,0,0,0,0,,,90,2,2,1,3787730,2022-08-31,America/Toronto,True
+3913781,2022-09-04T23:30:00+00:00,2022-09-04,2022,MLS1,Major League Soccer,33. Matchday,11141,H,CF Montréal,4078,3-4,3:4,regular,True,90,2,0,0,0,0,,,90,3,4,1,3787731,2022-09-04,America/Toronto,True
+3913814,2022-09-17T23:30:00+00:00,2022-09-17,2022,MLS1,Major League Soccer,36. Matchday,11141,A,Orlando City SC,45604,0-4,4:0,regular,True,90,0,0,0,0,0,,,90,0,4,1,3787710,2022-09-17,America/Toronto,True
+3926872,2022-09-30T23:30:00+00:00,2022-09-30,2022,MLS1,Major League Soccer,37. Matchday,11141,H,Inter Miami CF,69261,0-1,0:1,regular,True,72,0,0,0,0,0,"{'minute': 45, 'minuteOvertime': 3, 'actionId': 316}",,90,0,0,1,3787712,2022-09-30,America/Toronto,True
+3992520,2023-02-26T00:30:00+00:00,2023-02-26,2023,MLS1,Major League Soccer,1. Matchday,11141,A,D.C. United,2440,2-3,3:2,regular,True,34,0,0,0,0,0,,,90,0,1,1,4084804,2023-02-25,America/Toronto,True
+3993732,2023-04-15T23:30:00+00:00,2023-04-15,2023,MLS1,Major League Soccer,8. Matchday,11141,H,Atlanta United FC,51663,2-2,2:2,regular,False,13,0,0,0,0,0,,,90,1,0,1,4084868,2023-04-15,America/Toronto,True
+3993748,2023-04-22T23:30:00+00:00,2023-04-22,2023,MLS1,Major League Soccer,9. Matchday,11141,A,Philadelphia Union,25467,2-4,4:2,regular,True,85,1,0,0,0,0,"{'minute': 45, 'minuteOvertime': 1, 'actionId': 302}",,90,1,4,1,4084865,2023-04-22,America/Toronto,True
+3994067,2023-04-29T23:30:00+00:00,2023-04-29,2023,MLS1,Major League Soccer,10. Matchday,11141,H,New York City FC,40058,1-0,1:0,regular,True,90,0,0,0,0,0,,,90,1,0,1,4084864,2023-04-29,America/Toronto,True
+3994082,2023-05-06T23:30:00+00:00,2023-05-06,2023,MLS1,Major League Soccer,11. Matchday,11141,H,New England Revolution,626,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,1,4084850,2023-05-06,America/Toronto,True
+4063362,2023-05-09T23:00:00+00:00,2023-05-09,2023,CAN,Canadian Championship,Quarter-Finals,11141,H,CF Montréal,4078,1-2,1:2,regular,True,90,1,0,0,0,0,,,90,1,2,1,4159584,2023-05-09,America/Toronto,True
+3994095,2023-05-13T23:30:00+00:00,2023-05-13,2023,MLS1,Major League Soccer,12. Matchday,11141,A,CF Montréal,4078,0-2,2:0,regular,True,81,0,0,0,0,0,,,90,0,2,1,4084838,2023-05-13,America/Toronto,True
+3994109,2023-05-17T23:30:00+00:00,2023-05-17,2023,MLS1,Major League Soccer,13. Matchday,11141,H,New York Red Bulls,623,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,1,4084835,2023-05-17,America/Toronto,True
+3994134,2023-05-27T23:30:00+00:00,2023-05-27,2023,MLS1,Major League Soccer,15. Matchday,11141,H,D.C. United,2440,2-1,2:1,regular,True,90,0,2,0,0,0,,,90,2,1,1,4085052,2023-05-27,America/Toronto,True
+3994146,2023-05-31T23:30:00+00:00,2023-05-31,2023,MLS1,Major League Soccer,16. Matchday,11141,H,Chicago Fire FC,432,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,1,4085044,2023-05-31,America/Toronto,True
+3996061,2023-06-04T00:30:00+00:00,2023-06-04,2023,MLS1,Major League Soccer,17. Matchday,11141,A,Minnesota United FC,56089,1-1,1:1,regular,True,90,1,0,0,0,0,,,90,1,1,1,4085035,2023-06-03,America/Toronto,True
+3996080,2023-06-10T23:30:00+00:00,2023-06-10,2023,MLS1,Major League Soccer,18. Matchday,11141,H,Nashville SC,63966,1-1,1:1,regular,True,90,1,0,0,0,0,,,90,1,1,1,4085038,2023-06-10,America/Toronto,True
+3996132,2023-06-21T23:30:00+00:00,2023-06-21,2023,MLS1,Major League Soccer,20. Matchday,11141,A,FC Cincinnati,51772,0-3,3:0,regular,True,90,0,0,0,0,0,,,90,0,3,1,4085040,2023-06-21,America/Toronto,True
+3996156,2023-06-24T23:30:00+00:00,2023-06-24,2023,MLS1,Major League Soccer,21. Matchday,11141,A,New England Revolution,626,1-2,2:1,regular,True,90,0,0,0,0,0,,,90,1,2,1,4085091,2023-06-24,America/Toronto,True
+3996172,2023-07-01T23:30:00+00:00,2023-07-01,2023,MLS1,Major League Soccer,22. Matchday,11141,H,Real Salt Lake City,6643,0-1,0:1,regular,True,45,0,0,0,0,0,,,90,0,0,1,4085088,2023-07-01,America/Toronto,True
+3996228,2023-08-20T23:30:00+00:00,2023-08-20,2023,MLS1,Major League Soccer,27. Matchday,11141,H,CF Montréal,4078,2-3,2:3,regular,False,30,0,1,0,0,0,,,90,2,1,1,4085110,2023-08-20,America/Toronto,True
+3996249,2023-08-26T23:30:00+00:00,2023-08-26,2023,MLS1,Major League Soccer,28. Matchday,11141,A,Columbus Crew,813,0-2,2:0,regular,True,64,0,0,0,0,0,,,90,0,1,1,4085112,2023-08-26,America/Toronto,True
+3996292,2023-08-30T23:30:00+00:00,2023-08-30,2023,MLS1,Major League Soccer,29. Matchday,11141,H,Philadelphia Union,25467,3-1,3:1,regular,True,90,1,0,0,0,0,"{'minute': 90, 'minuteOvertime': 3, 'actionId': 316}",,90,3,1,1,4085116,2023-08-30,America/Toronto,True
+3996360,2023-09-16T23:30:00+00:00,2023-09-16,2023,MLS1,Major League Soccer,32. Matchday,11141,H,Vancouver Whitecaps FC,6321,1-2,1:2,regular,True,90,0,1,0,0,0,,,90,1,2,1,4085200,2023-09-16,America/Toronto,True
+3996380,2023-09-20T23:30:00+00:00,2023-09-20,2023,MLS1,Major League Soccer,33. Matchday,11141,A,Inter Miami CF,69261,0-4,4:0,regular,True,90,0,0,0,0,0,,,90,0,4,1,4085201,2023-09-20,America/Toronto,True
+3996463,2023-10-21T22:00:00+00:00,2023-10-21,2023,MLS1,Major League Soccer,38. Matchday,11141,H,Orlando City SC,45604,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,1,4085186,2023-10-21,America/Toronto,True
+4248409,2024-02-25T19:30:00+00:00,2024-02-25,2024,MLS1,Major League Soccer,1. Matchday,11141,A,FC Cincinnati,51772,0-0,0:0,regular,True,62,0,0,0,0,0,,,90,0,0,1,4386768,2024-02-25,America/Toronto,True
+4248425,2024-03-03T19:00:00+00:00,2024-03-03,2024,MLS1,Major League Soccer,2. Matchday,11141,A,New England Revolution,626,1-0,0:1,regular,True,45,1,0,0,0,0,,,90,1,0,1,4386787,2024-03-03,America/Toronto,True
+4248427,2024-03-09T19:00:00+00:00,2024-03-09,2024,MLS1,Major League Soccer,3. Matchday,11141,H,Charlotte FC,78435,1-0,1:0,regular,True,87,1,0,0,0,0,"{'minute': 26, 'minuteOvertime': 0, 'actionId': 309}",,90,1,0,1,4386788,2024-03-09,America/Toronto,True
+4248934,2024-03-16T23:30:00+00:00,2024-03-16,2024,MLS1,Major League Soccer,4. Matchday,11141,A,New York City FC,40058,1-2,2:1,regular,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 7, 'actionId': 302}",,90,1,2,1,4386792,2024-03-16,America/Toronto,True
+4248950,2024-03-23T23:30:00+00:00,2024-03-23,2024,MLS1,Major League Soccer,5. Matchday,11141,H,Atlanta United FC,51663,2-0,2:0,regular,True,45,0,0,0,0,0,,,90,1,0,1,4386827,2024-03-23,America/Toronto,True
+4318302,2024-05-11T23:30:00+00:00,2024-05-11,2024,MLS1,Major League Soccer,12. Matchday,11141,H,New York City FC,40058,2-3,2:3,regular,False,14,0,0,0,0,0,,,90,1,1,1,4386835,2024-05-11,America/Toronto,True
+4318318,2024-05-16T00:30:00+00:00,2024-05-16,2024,MLS1,Major League Soccer,13. Matchday,11141,A,Nashville SC,63966,0-2,2:0,regular,False,28,0,0,0,0,0,,,90,0,2,1,4386796,2024-05-15,America/Toronto,True
+4318329,2024-05-18T23:30:00+00:00,2024-05-18,2024,MLS1,Major League Soccer,14. Matchday,11141,H,CF Montréal,4078,5-1,5:1,regular,True,59,0,1,0,0,0,,,90,5,0,1,4386798,2024-05-18,America/Toronto,True
+4341557,2024-05-21T23:00:00+00:00,2024-05-21,2024,CAN,Canadian Championship,Quarter-Finals 2nd Leg,11141,H,CS Saint-Laurent,92448,8-1,8:1,regular,True,33,0,0,0,0,0,,,90,2,0,1,4473456,2024-05-21,America/Toronto,True
+4318346,2024-05-25T23:30:00+00:00,2024-05-25,2024,MLS1,Major League Soccer,15. Matchday,11141,H,FC Cincinnati,51772,3-4,3:4,regular,True,90,1,2,1,0,0,"{'minute': 90, 'minuteOvertime': 8, 'actionId': 301}",,90,3,4,1,4386802,2024-05-25,America/Toronto,True
+4326341,2024-06-15T23:30:00+00:00,2024-06-15,2024,MLS1,Major League Soccer,19. Matchday,11141,H,Chicago Fire FC,432,1-4,1:4,regular,True,90,1,0,0,0,0,,,90,1,4,1,4387027,2024-06-15,America/Toronto,True
+4326352,2024-06-19T23:30:00+00:00,2024-06-19,2024,MLS1,Major League Soccer,20. Matchday,11141,H,Nashville SC,63966,1-2,1:2,regular,True,62,0,0,0,0,0,,,90,1,0,1,4387039,2024-06-19,America/Toronto,True
+4326363,2024-06-22T23:30:00+00:00,2024-06-22,2024,MLS1,Major League Soccer,21. Matchday,11141,A,New York Red Bulls,623,0-3,3:0,regular,True,71,0,0,0,0,0,,,90,0,2,1,4387040,2024-06-22,America/Toronto,True
+4326375,2024-06-29T23:30:00+00:00,2024-06-29,2024,MLS1,Major League Soccer,22. Matchday,11141,A,Atlanta United FC,51663,1-2,2:1,regular,True,76,0,1,0,0,0,,,90,1,1,1,4387044,2024-06-29,America/Toronto,True
+4326393,2024-07-03T23:30:00+00:00,2024-07-03,2024,MLS1,Major League Soccer,23. Matchday,11141,H,Orlando City SC,45604,1-2,1:2,regular,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 5, 'actionId': 302}",,90,1,2,1,4387017,2024-07-03,America/Toronto,True
+4326405,2024-07-06T23:30:00+00:00,2024-07-06,2024,MLS1,Major League Soccer,24. Matchday,11141,A,Columbus Crew,813,0-4,4:0,regular,False,30,0,0,0,0,0,,,90,0,2,1,4387009,2024-07-06,America/Toronto,True
+4366590,2024-07-10T23:00:00+00:00,2024-07-10,2024,CAN,Canadian Championship,Semi-Finals 1st Leg,11141,A,Forge FC,68029,1-2,2:1,regular,True,90,0,0,0,0,0,"{'minute': 66, 'minuteOvertime': 0, 'actionId': 300}",,90,1,2,1,4488820,2024-07-10,America/Toronto,True
+4327723,2024-07-13T23:30:00+00:00,2024-07-13,2024,MLS1,Major League Soccer,25. Matchday,11141,H,Philadelphia Union,25467,2-1,2:1,regular,False,45,0,1,0,0,0,,,90,2,0,1,4387012,2024-07-13,America/Toronto,True
+4327736,2024-07-17T23:30:00+00:00,2024-07-17,2024,MLS1,Major League Soccer,26. Matchday,11141,A,Inter Miami CF,69261,1-3,3:1,regular,True,70,0,0,0,0,0,,,90,0,3,1,4387014,2024-07-17,America/Toronto,True
+4327749,2024-07-20T23:30:00+00:00,2024-07-20,2024,MLS1,Major League Soccer,27. Matchday,11141,A,CF Montréal,4078,1-0,0:1,regular,True,87,0,1,0,0,0,,,90,1,0,1,4387018,2024-07-20,America/Toronto,True
+4390803,2024-07-28T00:00:00+00:00,2024-07-28,2024,USMX,Leagues Cup,Group 6,11141,A,New York Red Bulls,623,5-4,4:5 on pens,penalties,True,90,0,0,0,0,0,,,90,0,0,1,4446197,2024-07-27,America/Toronto,True
+4391283,2024-08-05T00:00:00+00:00,2024-08-05,2024,USMX,Leagues Cup,Group 6,11141,A,CF Pachuca,4035,2-1,1:2,regular,True,71,0,1,0,0,0,,,90,1,1,1,4446203,2024-08-04,America/Toronto,True
+4425895,2024-08-08T23:30:00+00:00,2024-08-08,2024,USMX,Leagues Cup,First Round,11141,A,Inter Miami CF,69261,3-4,4:3,regular,True,90,2,0,2,0,0,,,90,3,4,1,4591764,2024-08-08,America/Toronto,True
+4366592,2024-08-27T23:00:00+00:00,2024-08-27,2024,CAN,Canadian Championship,Semi-Finals 2nd Leg,11141,H,Forge FC,68029,1-0,1:0,regular,True,61,1,0,0,0,0,"{'minute': 38, 'minuteOvertime': 0, 'actionId': 300}",,90,1,0,1,4488821,2024-08-27,America/Toronto,True
+4327780,2024-08-31T23:30:00+00:00,2024-08-31,2024,MLS1,Major League Soccer,29. Matchday,11141,H,D.C. United,2440,1-3,1:3,regular,True,75,0,0,0,0,0,,,90,0,1,1,4387023,2024-08-31,America/Toronto,True
+4327799,2024-09-14T23:30:00+00:00,2024-09-14,2024,MLS1,Major League Soccer,31. Matchday,11141,H,Austin FC,72309,2-1,2:1,regular,True,59,0,0,0,0,0,,,90,2,0,1,4387063,2024-09-14,America/Toronto,True
+4327813,2024-09-18T23:30:00+00:00,2024-09-18,2024,MLS1,Major League Soccer,32. Matchday,11141,H,Columbus Crew,813,0-2,0:2,regular,True,70,0,0,0,0,0,,,90,0,2,1,4387061,2024-09-18,America/Toronto,True
+4444843,2024-09-26T02:00:00+00:00,2024-09-26,2024,CAN,Canadian Championship,Final,11141,A,Vancouver Whitecaps FC,6321,2-4,4:2 on pens,penalties,True,68,0,0,0,0,0,,,90,0,0,1,4619335,2024-09-25,America/Toronto,True
+4327850,2024-09-29T00:30:00+00:00,2024-09-29,2024,MLS1,Major League Soccer,34. Matchday,11141,A,Chicago Fire FC,432,1-1,1:1,regular,False,3,0,0,0,0,0,,,90,0,0,1,4387054,2024-09-28,America/Toronto,True
+4327882,2024-10-05T20:00:00+00:00,2024-10-05,2024,MLS1,Major League Soccer,36. Matchday,11141,H,Inter Miami CF,69261,0-1,0:1,regular,False,10,0,0,0,0,0,,,90,0,1,1,4387048,2024-10-05,America/Toronto,True
+4514043,2025-03-22T23:30:00+00:00,2025-03-22,2025,MLS1,Major League Soccer,5. Matchday,11141,A,New York Red Bulls,623,1-2,2:1,regular,True,90,0,0,0,0,0,,,90,1,2,1,4694309,2025-03-22,America/Toronto,True
+4514400,2025-03-29T18:30:00+00:00,2025-03-29,2025,MLS1,Major League Soccer,6. Matchday,11141,H,Vancouver Whitecaps FC,6321,0-0,0:0,regular,True,90,0,0,0,0,0,,,90,0,0,1,4694320,2025-03-29,America/Toronto,True
+4514427,2025-04-06T23:00:00+00:00,2025-04-06,2025,MLS1,Major League Soccer,7. Matchday,11141,A,Inter Miami CF,69261,1-1,1:1,regular,True,90,0,1,0,0,0,,,90,1,1,1,4694348,2025-04-06,America/Toronto,True
+4514430,2025-04-12T18:30:00+00:00,2025-04-12,2025,MLS1,Major League Soccer,8. Matchday,11141,H,Minnesota United FC,56089,0-0,0:0,regular,True,80,0,0,0,0,0,"{'minute': 32, 'minuteOvertime': 0, 'actionId': 302}",,90,0,0,1,4694350,2025-04-12,America/Toronto,True
+4514456,2025-04-20T01:30:00+00:00,2025-04-20,2025,MLS1,Major League Soccer,9. Matchday,11141,A,Real Salt Lake City,6643,1-0,0:1,regular,True,58,0,0,0,0,0,,,90,1,0,1,4694376,2025-04-19,America/Toronto,True
+4514462,2025-04-26T18:30:00+00:00,2025-04-26,2025,MLS1,Major League Soccer,10. Matchday,11141,H,New York City FC,40058,0-1,0:1,regular,False,23,0,0,0,0,0,,,90,0,0,1,4694380,2025-04-26,America/Toronto,True
+4576414,2025-04-30T23:00:00+00:00,2025-04-30,2025,CAN,Canadian Championship,First Round,11141,H,CF Montréal,4078,4-5,4:5 on pens,penalties,True,64,0,0,0,0,0,,,90,1,0,1,4737190,2025-04-30,America/Toronto,True
+4514477,2025-05-03T20:30:00+00:00,2025-05-03,2025,MLS1,Major League Soccer,11. Matchday,11141,H,New England Revolution,626,0-2,0:2,regular,False,33,0,0,0,0,0,,,90,0,0,1,4694395,2025-05-03,America/Toronto,True
+4514497,2025-05-10T20:30:00+00:00,2025-05-10,2025,MLS1,Major League Soccer,12. Matchday,11141,H,D.C. United,2440,2-0,2:0,regular,True,81,1,1,0,0,0,,,90,2,0,1,4694411,2025-05-10,America/Toronto,True
+4514514,2025-05-14T23:30:00+00:00,2025-05-14,2025,MLS1,Major League Soccer,13. Matchday,11141,H,FC Cincinnati,51772,0-1,0:1,regular,True,69,0,0,0,0,0,,,90,0,1,1,4694428,2025-05-14,America/Toronto,True
+4514526,2025-05-17T18:30:00+00:00,2025-05-17,2025,MLS1,Major League Soccer,14. Matchday,11141,A,CF Montréal,4078,6-1,1:6,regular,True,70,0,1,0,0,0,,,90,5,1,1,4694437,2025-05-17,America/Toronto,True
+4514548,2025-05-24T23:30:00+00:00,2025-05-24,2025,MLS1,Major League Soccer,15. Matchday,11141,H,Nashville SC,63966,1-2,1:2,regular,True,90,0,0,0,0,0,,,90,1,2,1,4694459,2025-05-24,America/Toronto,True
+4514577,2025-05-31T23:30:00+00:00,2025-05-31,2025,MLS1,Major League Soccer,17. Matchday,11141,H,Charlotte FC,78435,0-2,0:2,regular,True,90,0,0,0,0,0,,,90,0,2,1,4694488,2025-05-31,America/Toronto,True
+4692439,2026-02-10T19:00:00+00:00,2026-02-10,25/26,IT2,Serie B,24. Matchday,2921,H,US Catanzaro,4097,0-2,0:2,regular,False,10,0,0,0,0,0,,,90,0,0,1,4906221,2026-02-10,Europe/Rome,True
+4692463,2026-02-21T14:00:00+00:00,2026-02-21,25/26,IT2,Serie B,26. Matchday,2921,A,Venezia FC,607,2-3,3:2,regular,False,11,0,0,0,0,0,,,90,0,0,1,4906245,2026-02-21,Europe/Rome,True
+4692471,2026-03-01T14:00:00+00:00,2026-03-01,25/26,IT2,Serie B,27. Matchday,2921,H,Palermo FC,458,2-1,2:1,regular,True,68,1,0,0,0,0,,,90,1,1,1,4906252,2026-03-01,Europe/Rome,True
+4692491,2026-03-08T18:30:00+00:00,2026-03-08,25/26,IT2,Serie B,29. Matchday,2921,H,SSC Bari,332,4-0,4:0,regular,True,74,1,0,1,0,0,,,90,4,0,1,4906272,2026-03-08,Europe/Rome,True
+4692503,2026-03-15T16:15:00+00:00,2026-03-15,25/26,IT2,Serie B,30. Matchday,2921,A,FC Südtirol,4554,0-0,0:0,regular,True,67,0,0,0,0,0,,,90,0,0,1,4906285,2026-03-15,Europe/Rome,True
+4692511,2026-03-18T19:00:00+00:00,2026-03-18,25/26,IT2,Serie B,31. Matchday,2921,H,Virtus Entella,20519,3-0,3:0,regular,True,90,1,2,0,0,0,,,90,3,0,1,4906292,2026-03-18,Europe/Rome,True
+4692517,2026-03-22T14:00:00+00:00,2026-03-22,25/26,IT2,Serie B,32. Matchday,2921,A,FC Empoli,749,2-4,4:2,regular,True,90,0,0,0,0,0,,,90,2,4,1,4906298,2026-03-22,Europe/Rome,True
+4692532,2026-04-06T13:00:00+00:00,2026-04-06,25/26,IT2,Serie B,33. Matchday,2921,A,AC Reggiana 1919,5621,3-1,1:3,regular,True,89,1,0,0,0,0,"{'minute': 63, 'minuteOvertime': 0, 'actionId': 309}",,90,3,1,1,4906313,2026-04-06,Europe/Rome,True
+4692540,2026-04-11T13:00:00+00:00,2026-04-11,25/26,IT2,Serie B,34. Matchday,2921,H,UC Sampdoria,1038,1-2,1:2,regular,True,90,0,0,0,0,0,,,90,1,2,1,4906322,2026-04-11,Europe/Rome,True
+4692546,2026-04-19T13:00:00+00:00,2026-04-19,25/26,IT2,Serie B,35. Matchday,2921,A,Carrarese Calcio 1908,4159,2-2,2:2,regular,True,90,0,1,0,0,0,,,90,2,2,1,4906327,2026-04-19,Europe/Rome,True
+4692568,2026-04-25T13:00:00+00:00,2026-04-25,25/26,IT2,Serie B,36. Matchday,2921,H,SS Juve Stabia,5587,1-1,1:1,regular,True,90,1,0,0,0,0,,,90,1,1,1,4906342,2026-04-25,Europe/Rome,True
+4692579,2026-05-01T13:00:00+00:00,2026-05-01,25/26,IT2,Serie B,37. Matchday,2921,A,Calcio Padova,3037,0-1,1:0,regular,True,90,0,0,0,0,0,"{'minute': 90, 'minuteOvertime': 0, 'actionId': 301}",,90,0,1,1,4906352,2026-05-01,Europe/Rome,True
+4692588,2026-05-08T18:30:00+00:00,2026-05-08,25/26,IT2,Serie B,38. Matchday,2921,H,Spezia Calcio,3522,1-1,1:1,regular,True,90,0,0,0,0,0,,,90,1,1,1,4906362,2026-05-08,Europe/Rome,True
+4968044,2026-08-29T17:00:00+00:00,2026-08-29,26/27,IT2,Serie B,2. Matchday,1038,H,SS Juve Stabia,5587,1-2,1:2,regular,False,3,0,0,0,0,0,,,90,0,0,1,5967058,2026-08-29,Europe/Rome,True
+4968145,2026-09-07T18:30:00+00:00,2026-09-07,26/27,IT2,Serie B,3. Matchday,1038,A,Palermo FC,458,1-3,3:1,regular,True,70,1,0,0,0,0,"{'minute': 18, 'minuteOvertime': 0, 'actionId': 302}",,90,1,2,1,5967066,2026-09-07,Europe/Rome,True
+4968154,2026-09-13T15:15:00+00:00,2026-09-13,26/27,IT2,Serie B,4. Matchday,1038,A,Mantova 1911,2581,0-2,2:0,regular,True,72,0,0,0,0,0,"{'minute': 28, 'minuteOvertime': 0, 'actionId': 302}",,90,0,2,1,5967075,2026-09-13,Europe/Rome,True
+4968167,2026-09-19T15:15:00+00:00,2026-09-19,26/27,IT2,Serie B,5. Matchday,1038,H,US Catanzaro,4097,2-1,2:1,regular,True,70,1,0,0,0,0,,,90,1,1,1,5967087,2026-09-19,Europe/Rome,True
+4968169,2026-10-09T18:30:00+00:00,2026-10-09,26/27,IT2,Serie B,6. Matchday,1038,A,US Avellino 1912,2331,1-4,4:1,regular,True,90,1,0,0,0,0,,,90,1,4,1,5967090,2026-10-09,Europe/Rome,True

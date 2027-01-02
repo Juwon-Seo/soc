@@ -1,0 +1,660 @@
+gameId,date_utc,time_defined,comp,round,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,other_leg,other_leg_id,other_leg_score,isGameReport,lineup_vvd
+1039451,2011-05-01T12:30:00+00:00,True,NL1,,33,ADO Den Haag,1268,FC Groningen,202,2-4,none,none,RegularlyTerminated,,,,True,1
+1039470,2011-05-15T12:30:00+00:00,True,NL1,,34,FC Groningen,202,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,,True,1
+1102287,2011-05-19T18:45:00+00:00,True,PONL,First Round 1st leg,1,Heracles Almelo,1304,FC Groningen,202,3-2,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1102289,2-1,True,1
+1102289,2011-05-22T12:30:00+00:00,True,PONL,First Round 2nd leg,2,FC Groningen,202,Heracles Almelo,1304,2-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1102287,3-2,True,1
+1104881,2011-05-26T18:00:00+00:00,True,PONL,Second Round 1st leg,3,ADO Den Haag,1268,FC Groningen,202,5-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),1104882,8-5,True,1
+1104882,2011-05-29T12:30:00+00:00,True,PONL,Second Round 2nd leg,4,FC Groningen,202,ADO Den Haag,1268,8-5,n.E.,after_shootout,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),1104881,5-1,True,1
+1124577,2011-08-28T12:30:00+00:00,True,NL1,,4,FC Groningen,202,AZ Alkmaar,1090,0-3,none,none,RegularlyTerminated,,,,True,1
+1124586,2011-09-11T10:30:00+00:00,True,NL1,,5,SC Heerenveen,306,FC Groningen,202,3-0,none,none,RegularlyTerminated,,,,True,1
+1124594,2011-09-17T16:45:00+00:00,True,NL1,,6,FC Groningen,202,Excelsior Rotterdam,798,2-0,none,none,RegularlyTerminated,,,,True,1
+1125874,2011-09-22T18:45:00+00:00,True,NLP,Second Round,2,AZ Alkmaar,1090,FC Groningen,202,4-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+1124607,2011-09-25T12:30:00+00:00,True,NL1,,7,De Graafschap Doetinchem,642,FC Groningen,202,2-3,none,none,RegularlyTerminated,,,,True,1
+1124615,2011-10-02T12:30:00+00:00,True,NL1,,8,FC Groningen,202,Ajax Amsterdam,610,1-0,none,none,RegularlyTerminated,,,,True,1
+1124619,2011-10-15T17:45:00+00:00,True,NL1,,9,Heracles Almelo,1304,FC Groningen,202,2-1,none,none,RegularlyTerminated,,,,True,1
+1124633,2011-10-23T12:30:00+00:00,True,NL1,,10,FC Groningen,202,FC Twente Enschede,317,1-1,none,none,RegularlyTerminated,,,,True,1
+1124640,2011-10-30T13:30:00+00:00,True,NL1,,11,FC Groningen,202,Feyenoord Rotterdam,234,6-0,none,none,RegularlyTerminated,,,,True,1
+1124647,2011-11-05T18:45:00+00:00,True,NL1,,12,RKC Waalwijk,235,FC Groningen,202,1-1,none,none,RegularlyTerminated,,,,True,1
+1124658,2011-11-20T13:30:00+00:00,True,NL1,,13,FC Groningen,202,VVV-Venlo,1426,2-1,none,none,RegularlyTerminated,,,,True,1
+1124666,2011-11-26T19:45:00+00:00,True,NL1,,14,PSV Eindhoven,383,FC Groningen,202,6-1,none,none,RegularlyTerminated,,,,True,1
+1124673,2011-12-03T17:45:00+00:00,True,NL1,,15,FC Groningen,202,NEC Nijmegen,467,3-3,none,none,RegularlyTerminated,,,,True,1
+1124688,2011-12-11T15:30:00+00:00,True,NL1,,16,Vitesse Arnhem,499,FC Groningen,202,0-0,none,none,RegularlyTerminated,,,,True,1
+1124691,2011-12-17T19:45:00+00:00,True,NL1,,17,FC Groningen,202,FC Utrecht,200,1-0,none,none,RegularlyTerminated,,,,True,1
+1124702,2012-01-22T13:30:00+00:00,True,NL1,,18,FC Groningen,202,Heracles Almelo,1304,2-1,none,none,RegularlyTerminated,,,,True,1
+1124714,2012-01-29T13:30:00+00:00,True,NL1,,19,FC Twente Enschede,317,FC Groningen,202,4-1,none,none,RegularlyTerminated,,,,True,1
+1124723,2012-02-05T15:30:00+00:00,True,NL1,,20,FC Groningen,202,RKC Waalwijk,235,0-3,none,none,RegularlyTerminated,,,,True,1
+1124729,2012-02-11T18:45:00+00:00,True,NL1,,21,VVV-Venlo,1426,FC Groningen,202,2-0,none,none,RegularlyTerminated,,,,True,1
+1124751,2012-02-25T19:45:00+00:00,True,NL1,,23,NEC Nijmegen,467,FC Groningen,202,4-0,none,none,RegularlyTerminated,,,,True,1
+1124756,2012-03-04T13:30:00+00:00,True,NL1,,24,Feyenoord Rotterdam,234,FC Groningen,202,1-0,none,none,RegularlyTerminated,,,,True,1
+1124767,2012-03-10T17:45:00+00:00,True,NL1,,25,FC Groningen,202,Vitesse Arnhem,499,1-3,none,none,RegularlyTerminated,,,,True,1
+1124775,2012-03-18T13:30:00+00:00,True,NL1,,26,FC Utrecht,200,FC Groningen,202,3-1,none,none,RegularlyTerminated,,,,True,1
+1124785,2012-03-23T19:00:00+00:00,True,NL1,,27,Excelsior Rotterdam,798,FC Groningen,202,0-1,none,none,RegularlyTerminated,,,,True,1
+2250173,2012-08-12T12:30:00+00:00,True,NL1,,1,FC Twente Enschede,317,FC Groningen,202,4-1,none,none,RegularlyTerminated,,,,True,1
+2250182,2012-08-19T10:30:00+00:00,True,NL1,,2,FC Groningen,202,Willem II Tilburg,403,1-1,none,none,RegularlyTerminated,,,,True,1
+2250194,2012-08-26T14:30:00+00:00,True,NL1,,3,FC Groningen,202,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,,True,1
+2250195,2012-08-31T18:00:00+00:00,True,NL1,,4,ADO Den Haag,1268,FC Groningen,202,0-1,none,none,RegularlyTerminated,,,,True,1
+2250212,2012-09-16T14:30:00+00:00,True,NL1,,5,FC Groningen,202,Vitesse Arnhem,499,0-3,none,none,RegularlyTerminated,,,,True,1
+2250214,2012-09-22T16:45:00+00:00,True,NL1,,6,PEC Zwolle,1269,FC Groningen,202,1-2,none,none,RegularlyTerminated,,,,True,1
+2258365,2012-09-26T18:00:00+00:00,True,NLP,Second Round,2,GVVV Veenendaal,19964,FC Groningen,202,1-2,none,none,RegularlyTerminated,,,,True,1
+2250229,2012-09-30T12:30:00+00:00,True,NL1,,7,FC Groningen,202,Roda JC Kerkrade,192,3-2,none,none,RegularlyTerminated,,,,True,1
+2250238,2012-10-07T12:30:00+00:00,True,NL1,,8,FC Groningen,202,Feyenoord Rotterdam,234,2-2,none,none,RegularlyTerminated,,,,True,1
+2250246,2012-10-21T12:30:00+00:00,True,NL1,,9,SC Heerenveen,306,FC Groningen,202,3-0,none,none,RegularlyTerminated,,,,True,1
+2250249,2012-10-26T18:00:00+00:00,True,NL1,,10,FC Utrecht,200,FC Groningen,202,1-0,none,none,RegularlyTerminated,,,,True,1
+2266641,2012-10-30T19:45:00+00:00,True,NLP,Third Round,3,FC Groningen,202,ADO Den Haag,1268,1-0,none,none,RegularlyTerminated,,,,True,1
+2250263,2012-11-04T11:30:00+00:00,True,NL1,,11,FC Groningen,202,NEC Nijmegen,467,1-2,none,none,RegularlyTerminated,,,,True,1
+2250267,2012-11-09T19:00:00+00:00,True,NL1,,12,NAC Breda,132,FC Groningen,202,0-1,none,none,RegularlyTerminated,,,,True,1
+2250280,2012-11-17T19:45:00+00:00,True,NL1,,13,FC Groningen,202,AZ Alkmaar,1090,1-1,none,none,RegularlyTerminated,,,,True,1
+2250287,2012-11-24T18:45:00+00:00,True,NL1,,14,RKC Waalwijk,235,FC Groningen,202,1-1,none,none,RegularlyTerminated,,,,True,1
+2250300,2012-12-02T13:30:00+00:00,True,NL1,,15,FC Groningen,202,Heracles Almelo,1304,2-0,none,none,RegularlyTerminated,,,,True,1
+2250306,2012-12-08T19:45:00+00:00,True,NL1,,16,Ajax Amsterdam,610,FC Groningen,202,2-0,none,none,RegularlyTerminated,,,,True,1
+2250314,2012-12-15T18:45:00+00:00,True,NL1,,17,FC Groningen,202,VVV-Venlo,1426,0-0,none,none,RegularlyTerminated,,,,True,1
+2271009,2012-12-20T19:00:00+00:00,True,NLP,Round of 16,4,FC Groningen,202,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,,True,1
+2250328,2012-12-23T13:30:00+00:00,True,NL1,,18,Feyenoord Rotterdam,234,FC Groningen,202,2-1,none,none,RegularlyTerminated,,,,True,1
+2250335,2013-01-20T11:30:00+00:00,True,NL1,,19,FC Groningen,202,FC Utrecht,200,0-2,none,none,RegularlyTerminated,,,,True,1
+2250346,2013-01-27T15:30:00+00:00,True,NL1,,20,NEC Nijmegen,467,FC Groningen,202,2-1,none,none,RegularlyTerminated,,,,True,1
+2250352,2013-02-02T17:45:00+00:00,True,NL1,,21,AZ Alkmaar,1090,FC Groningen,202,0-1,none,none,RegularlyTerminated,,,,True,1
+2250358,2013-02-09T18:45:00+00:00,True,NL1,,22,FC Groningen,202,RKC Waalwijk,235,2-1,none,none,RegularlyTerminated,,,,True,1
+2250373,2013-02-17T11:30:00+00:00,True,NL1,,23,Vitesse Arnhem,499,FC Groningen,202,2-0,none,none,RegularlyTerminated,,,,True,1
+2250377,2013-02-23T18:45:00+00:00,True,NL1,,24,FC Groningen,202,PEC Zwolle,1269,1-0,none,none,RegularlyTerminated,,,,True,1
+2250390,2013-03-03T13:30:00+00:00,True,NL1,,25,Roda JC Kerkrade,192,FC Groningen,202,4-1,none,none,RegularlyTerminated,,,,True,1
+2250393,2013-03-08T19:00:00+00:00,True,NL1,,26,FC Groningen,202,NAC Breda,132,1-1,none,none,RegularlyTerminated,,,,True,1
+2250409,2013-03-17T15:30:00+00:00,True,NL1,,27,FC Groningen,202,FC Twente Enschede,317,0-3,none,none,RegularlyTerminated,,,,True,1
+2250412,2013-03-30T18:45:00+00:00,True,NL1,,28,Willem II Tilburg,403,FC Groningen,202,1-2,none,none,RegularlyTerminated,,,,True,1
+2250428,2013-04-07T12:30:00+00:00,True,NL1,,29,FC Groningen,202,SC Heerenveen,306,3-1,none,none,RegularlyTerminated,,,,True,1
+2250440,2013-04-20T16:45:00+00:00,True,NL1,,31,FC Groningen,202,ADO Den Haag,1268,2-1,none,none,RegularlyTerminated,,,,True,1
+2250461,2013-05-05T10:30:00+00:00,True,NL1,,33,VVV-Venlo,1426,FC Groningen,202,0-0,none,none,RegularlyTerminated,,,,True,1
+2250470,2013-05-12T12:30:00+00:00,True,NL1,,34,FC Groningen,202,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,,True,1
+2315973,2013-05-16T16:45:00+00:00,True,PONL,Semi-Finals 1st Leg,1,FC Groningen,202,FC Twente Enschede,317,0-1,none,none,RegularlyTerminated,2nd,2315975,3-2,True,1
+2315975,2013-05-19T10:30:00+00:00,True,PONL,Semi-Finals 2nd Leg,2,FC Twente Enschede,317,FC Groningen,202,3-2,none,none,RegularlyTerminated,1st,2315973,0-1,True,1
+2334889,2013-08-17T11:30:00+00:00,True,SC1,,3,Aberdeen FC,370,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2360888,2013-08-20T15:00:00+00:00,True,CLQ,Qualifying Round 1st leg,7,Shakhter Karaganda,10480,Celtic FC,371,2-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2360900,3-0,True,1
+2334882,2013-08-24T14:00:00+00:00,True,SC1,,4,Celtic FC,371,Inverness Caledonian Thistle FC,2451,2-2,none,none,RegularlyTerminated,,,,True,1
+2360900,2013-08-28T18:45:00+00:00,True,CLQ,Qualifying Round 2nd leg,8,Celtic FC,371,Shakhter Karaganda,10480,3-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2360888,2-0,True,1
+2334894,2013-08-31T11:45:00+00:00,True,SC1,,5,Dundee United FC,1519,Celtic FC,371,0-1,none,none,RegularlyTerminated,,,,True,1
+2334913,2013-09-14T11:30:00+00:00,True,SC1,,6,Heart of Midlothian FC,43,Celtic FC,371,1-3,none,none,RegularlyTerminated,,,,True,1
+2367098,2013-09-18T18:45:00+00:00,True,CL,Group H,1,AC Milan,5,Celtic FC,371,2-0,none,none,RegularlyTerminated,,,,True,1
+2334934,2013-09-21T14:00:00+00:00,True,SC1,,7,Celtic FC,371,St. Johnstone FC,2578,2-1,none,none,RegularlyTerminated,,,,True,1
+2366972,2013-09-24T18:45:00+00:00,True,SCP,Round of 16,3,Celtic FC,371,Greenock Morton FC,3026,0-1,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2334935,2013-09-28T11:45:00+00:00,True,SC1,,8,Kilmarnock FC,2553,Celtic FC,371,2-5,none,none,RegularlyTerminated,,,,True,1
+2367102,2013-10-01T18:45:00+00:00,True,CL,Group H,2,Celtic FC,371,FC Barcelona,131,0-1,none,none,RegularlyTerminated,,,,True,1
+2334936,2013-10-05T14:00:00+00:00,True,SC1,,9,Celtic FC,371,Motherwell FC,987,2-0,none,none,RegularlyTerminated,,,,True,1
+2334949,2013-10-19T11:30:00+00:00,True,SC1,,10,Hibernian FC,903,Celtic FC,371,1-1,none,none,RegularlyTerminated,,,,True,1
+2368436,2013-10-22T18:45:00+00:00,True,CL,Group H,3,Celtic FC,371,Ajax Amsterdam,610,2-1,none,none,RegularlyTerminated,,,,True,1
+2335047,2013-10-27T12:45:00+00:00,True,SC1,,11,Partick Thistle FC,2760,Celtic FC,371,1-2,none,none,RegularlyTerminated,,,,True,1
+2334941,2013-11-02T15:00:00+00:00,True,SC1,,12,Celtic FC,371,Dundee United FC,1519,1-1,none,none,RegularlyTerminated,,,,True,1
+2368460,2013-11-06T19:45:00+00:00,True,CL,Group H,4,Ajax Amsterdam,610,Celtic FC,371,1-0,none,none,RegularlyTerminated,,,,True,1
+2334914,2013-11-09T12:45:00+00:00,True,SC1,,13,Ross County FC,2759,Celtic FC,371,1-4,none,none,RegularlyTerminated,,,,True,1
+2334906,2013-11-23T15:00:00+00:00,True,SC1,,14,Celtic FC,371,Aberdeen FC,370,3-1,none,none,RegularlyTerminated,,,,True,1
+2368466,2013-11-26T19:45:00+00:00,True,CL,Group H,5,Celtic FC,371,AC Milan,5,0-3,none,none,RegularlyTerminated,,,,True,1
+2379562,2013-12-01T15:00:00+00:00,True,SFA,Fourth Round,7,Heart of Midlothian FC,43,Celtic FC,371,0-7,none,none,RegularlyTerminated,,,,True,1
+2334908,2013-12-06T19:45:00+00:00,True,SC1,,15,Motherwell FC,987,Celtic FC,371,0-5,none,none,RegularlyTerminated,,,,True,1
+2368490,2013-12-11T19:45:00+00:00,True,CL,Group H,6,FC Barcelona,131,Celtic FC,371,6-1,none,none,RegularlyTerminated,,,,True,1
+2334910,2013-12-14T15:00:00+00:00,True,SC1,,16,Celtic FC,371,Hibernian FC,903,1-0,none,none,RegularlyTerminated,,,,True,1
+2334916,2013-12-21T12:15:00+00:00,True,SC1,,17,Celtic FC,371,Heart of Midlothian FC,43,2-0,none,none,RegularlyTerminated,,,,True,1
+2334980,2013-12-26T15:00:00+00:00,True,SC1,,18,St. Johnstone FC,2578,Celtic FC,371,0-1,none,none,RegularlyTerminated,,,,True,1
+2334985,2013-12-29T12:30:00+00:00,True,SC1,,19,Inverness Caledonian Thistle FC,2451,Celtic FC,371,0-1,none,none,RegularlyTerminated,,,,True,1
+2335056,2014-01-01T15:00:00+00:00,True,SC1,,20,Celtic FC,371,Partick Thistle FC,2760,1-0,none,none,RegularlyTerminated,,,,True,1
+2334989,2014-01-05T12:45:00+00:00,True,SC1,,21,St. Mirren FC,465,Celtic FC,371,0-4,none,none,RegularlyTerminated,,,,True,1
+2335012,2014-01-18T15:00:00+00:00,True,SC1,,23,Celtic FC,371,Motherwell FC,987,3-0,none,none,RegularlyTerminated,,,,True,1
+2335014,2014-01-26T12:45:00+00:00,True,SC1,,24,Hibernian FC,903,Celtic FC,371,0-4,none,none,RegularlyTerminated,,,,True,1
+2335009,2014-01-29T19:45:00+00:00,True,SC1,,22,Celtic FC,371,Kilmarnock FC,2553,4-0,none,none,RegularlyTerminated,,,,True,1
+2334879,2014-02-02T15:00:00+00:00,True,SC1,,2,Celtic FC,371,St. Mirren FC,465,1-0,none,none,RegularlyTerminated,,,,True,1
+2384215,2014-02-08T12:45:00+00:00,True,SFA,Round of 16,9,Celtic FC,371,Aberdeen FC,370,1-2,none,none,RegularlyTerminated,,,,True,1
+2334962,2014-02-16T12:45:00+00:00,True,SC1,,26,Celtic FC,371,St. Johnstone FC,2578,3-0,none,none,RegularlyTerminated,,,,True,1
+2334960,2014-02-22T12:45:00+00:00,True,SC1,,27,Heart of Midlothian FC,43,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2335008,2014-02-25T19:45:00+00:00,True,SC1,,25,Aberdeen FC,370,Celtic FC,371,2-1,none,none,RegularlyTerminated,,,,True,1
+2334968,2014-03-01T15:00:00+00:00,True,SC1,,28,Celtic FC,371,Inverness Caledonian Thistle FC,2451,5-0,none,none,RegularlyTerminated,,,,True,1
+2335018,2014-03-22T15:00:00+00:00,True,SC1,,30,Celtic FC,371,St. Mirren FC,465,3-0,none,none,RegularlyTerminated,,,,True,1
+2335067,2014-03-26T19:45:00+00:00,True,SC1,,31,Partick Thistle FC,2760,Celtic FC,371,1-5,none,none,RegularlyTerminated,,,,True,1
+2335028,2014-03-29T15:00:00+00:00,True,SC1,,32,Celtic FC,371,Ross County FC,2759,1-1,none,none,RegularlyTerminated,,,,True,1
+2335024,2014-04-05T11:45:00+00:00,True,SC1,,33,Dundee United FC,1519,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2451917,2014-04-19T11:45:00+00:00,True,SC1,,34,Motherwell FC,987,Celtic FC,371,3-3,none,none,RegularlyTerminated,,,,True,1
+2451927,2014-04-27T14:00:00+00:00,True,SC1,,35,Celtic FC,371,Inverness Caledonian Thistle FC,2451,6-0,none,none,RegularlyTerminated,,,,True,1
+2452074,2014-05-03T14:00:00+00:00,True,SC1,,36,Celtic FC,371,Aberdeen FC,370,5-2,none,none,RegularlyTerminated,,,,True,1
+2452085,2014-05-07T18:45:00+00:00,True,SC1,,37,St. Johnstone FC,2578,Celtic FC,371,3-3,none,none,RegularlyTerminated,,,,True,1
+2452090,2014-05-11T11:15:00+00:00,True,SC1,,38,Celtic FC,371,Dundee United FC,1519,3-1,none,none,RegularlyTerminated,,,,True,1
+2460618,2014-07-15T19:00:00+00:00,True,CLQ,Second Round 1st leg,3,KR Reykjavík,3237,Celtic FC,371,0-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2460604,4-0,True,1
+2460604,2014-07-22T18:45:00+00:00,True,CLQ,Second Round 2nd leg,4,Celtic FC,371,KR Reykjavík,3237,4-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2460618,0-1,True,1
+2478433,2014-07-30T18:45:00+00:00,True,CLQ,3rd round 1st leg,5,Legia Warszawa,255,Celtic FC,371,4-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2478447,3-0,True,1
+2478447,2014-08-06T18:45:00+00:00,True,CLQ,3rd round 2nd leg,6,Celtic FC,371,Legia Warszawa,255,3-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2478433,4-1,True,1
+2481021,2014-08-13T18:45:00+00:00,True,SC1,,2,St. Johnstone FC,2578,Celtic FC,371,0-3,none,none,RegularlyTerminated,,,,True,1
+2481027,2014-08-16T11:45:00+00:00,True,SC1,,3,Celtic FC,371,Dundee United FC,1519,6-1,none,none,RegularlyTerminated,,,,True,1
+2483323,2014-08-20T18:45:00+00:00,True,CLQ,Qualifying Round 1st leg,7,NK Maribor,790,Celtic FC,371,1-1,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2483333,0-1,True,1
+2483333,2014-08-26T18:45:00+00:00,True,CLQ,Qualifying Round 2nd leg,8,Celtic FC,371,NK Maribor,790,0-1,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2483323,1-1,True,1
+2481039,2014-09-13T11:45:00+00:00,True,SC1,,6,Celtic FC,371,Aberdeen FC,370,2-1,none,none,RegularlyTerminated,,,,True,1
+2492396,2014-09-18T17:00:00+00:00,True,EL,Group D,3,Red Bull Salzburg,409,Celtic FC,371,2-2,none,none,RegularlyTerminated,,,,True,1
+2481047,2014-09-21T14:00:00+00:00,True,SC1,,7,Celtic FC,371,Motherwell FC,987,1-1,none,none,RegularlyTerminated,,,,True,1
+2490036,2014-09-24T18:15:00+00:00,True,SCP,Round of 16,3,Celtic FC,371,Heart of Midlothian FC,43,3-0,none,none,RegularlyTerminated,,,,True,1
+2481051,2014-09-27T11:45:00+00:00,True,SC1,,8,St. Mirren FC,465,Celtic FC,371,1-2,none,none,RegularlyTerminated,,,,True,1
+2492399,2014-10-02T19:05:00+00:00,True,EL,Group D,4,Celtic FC,371,GNK Dinamo Zagreb,419,1-0,none,none,RegularlyTerminated,,,,True,1
+2481057,2014-10-05T12:00:00+00:00,True,SC1,,9,Celtic FC,371,Hamilton Academical FC,2999,0-1,none,none,RegularlyTerminated,,,,True,1
+2481066,2014-10-18T11:45:00+00:00,True,SC1,,10,Ross County FC,2759,Celtic FC,371,0-5,none,none,RegularlyTerminated,,,,True,1
+2492401,2014-10-23T19:05:00+00:00,True,EL,Group D,5,Celtic FC,371,Astra Giurgiu (- 2024),13499,2-1,none,none,RegularlyTerminated,,,,True,1
+2481070,2014-10-26T13:00:00+00:00,True,SC1,,11,Celtic FC,371,Kilmarnock FC,2553,2-0,none,none,RegularlyTerminated,,,,True,1
+2500602,2014-10-29T19:45:00+00:00,True,SCP,Quarter-Finals,4,Celtic FC,371,Partick Thistle FC,2760,6-0,none,none,RegularlyTerminated,,,,True,1
+2481079,2014-11-01T15:00:00+00:00,True,SC1,,12,Celtic FC,371,Inverness Caledonian Thistle FC,2451,1-0,none,none,RegularlyTerminated,,,,True,1
+2492403,2014-11-06T18:00:00+00:00,True,EL,Group D,6,Astra Giurgiu (- 2024),13499,Celtic FC,371,1-1,none,none,RegularlyTerminated,,,,True,1
+2488256,2014-11-09T12:30:00+00:00,True,SC1,,13,Aberdeen FC,370,Celtic FC,371,1-2,none,none,RegularlyTerminated,,,,True,1
+2488263,2014-11-22T15:00:00+00:00,True,SC1,,14,Celtic FC,371,Dundee FC,511,2-1,none,none,RegularlyTerminated,,,,True,1
+2492404,2014-11-27T20:05:00+00:00,True,EL,Group D,7,Celtic FC,371,Red Bull Salzburg,409,1-3,none,none,RegularlyTerminated,,,,True,1
+2508689,2014-11-30T15:15:00+00:00,True,SFA,Fourth Round,9,Heart of Midlothian FC,43,Celtic FC,371,0-4,none,none,RegularlyTerminated,,,,True,1
+2481015,2014-12-03T19:45:00+00:00,True,SC1,,1,Celtic FC,371,Partick Thistle FC,2760,1-0,none,none,RegularlyTerminated,,,,True,1
+2505040,2014-12-06T12:45:00+00:00,True,SC1,,15,Motherwell FC,987,Celtic FC,371,0-1,none,none,RegularlyTerminated,,,,True,1
+2492406,2014-12-11T18:00:00+00:00,True,EL,Group D,8,GNK Dinamo Zagreb,419,Celtic FC,371,4-3,none,none,RegularlyTerminated,,,,True,1
+2505049,2014-12-14T13:00:00+00:00,True,SC1,,16,Celtic FC,371,St. Mirren FC,465,4-1,none,none,RegularlyTerminated,,,,True,1
+2505051,2014-12-21T12:15:00+00:00,True,SC1,,17,Dundee United FC,1519,Celtic FC,371,2-1,none,none,RegularlyTerminated,,,,True,1
+2505056,2014-12-27T15:00:00+00:00,True,SC1,,18,Celtic FC,371,Ross County FC,2759,0-0,none,none,RegularlyTerminated,,,,True,1
+2505071,2015-01-05T20:00:00+00:00,True,SC1,,20,Kilmarnock FC,2553,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2505082,2015-01-17T12:45:00+00:00,True,SC1,,22,Hamilton Academical FC,2999,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2505087,2015-01-21T19:45:00+00:00,True,SC1,,23,Celtic FC,371,Motherwell FC,987,4-0,none,none,RegularlyTerminated,,,,True,1
+2505095,2015-01-24T15:00:00+00:00,True,SC1,,24,Ross County FC,2759,Celtic FC,371,0-1,none,none,RegularlyTerminated,,,,True,1
+2508622,2015-02-01T13:30:00+00:00,True,SCP,Semi-Finals,5,Celtic FC,371,Rangers FC,124,2-0,none,none,RegularlyTerminated,,,,True,1
+2514885,2015-02-07T12:30:00+00:00,True,SFA,Round of 16,11,Dundee FC,511,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2505065,2015-02-11T19:45:00+00:00,True,SC1,,19,Partick Thistle FC,2760,Celtic FC,371,0-3,none,none,RegularlyTerminated,,,,True,1
+2505108,2015-02-14T12:45:00+00:00,True,SC1,,26,St. Johnstone FC,2578,Celtic FC,371,1-2,none,none,RegularlyTerminated,,,,True,1
+2517543,2015-02-19T20:05:00+00:00,True,EL,intermediate stage 1st leg,9,Celtic FC,371,Inter Milan,46,3-3,none,none,RegularlyTerminated,2nd,2531142,1-0,True,1
+2505111,2015-02-22T13:00:00+00:00,True,SC1,,27,Celtic FC,371,Hamilton Academical FC,2999,4-0,none,none,RegularlyTerminated,,,,True,1
+2531142,2015-02-26T18:00:00+00:00,True,EL,intermediate stage 2nd leg,10,Inter Milan,46,Celtic FC,371,1-0,none,none,RegularlyTerminated,1st,2517543,3-3,True,1
+2505114,2015-03-01T12:00:00+00:00,True,SC1,,28,Celtic FC,371,Aberdeen FC,370,4-0,none,none,RegularlyTerminated,,,,True,1
+2505074,2015-03-04T19:45:00+00:00,True,SC1,,21,Celtic FC,371,St. Johnstone FC,2578,0-1,none,none,RegularlyTerminated,,,,True,1
+2534014,2015-03-08T15:30:00+00:00,True,SFA,Quarter-Finals,13,Dundee United FC,1519,Celtic FC,371,1-1,none,none,RegularlyTerminated,,,,True,1
+2532131,2015-03-15T15:00:00+00:00,True,SCP,Final,6,Dundee United FC,1519,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2544479,2015-03-18T19:45:00+00:00,True,SFA,Quarter-Finals Deciders,14,Celtic FC,371,Dundee United FC,1519,4-0,none,none,RegularlyTerminated,,,,True,1
+2529638,2015-03-21T15:00:00+00:00,True,SC1,,30,Celtic FC,371,Dundee United FC,1519,3-0,none,none,RegularlyTerminated,,,,True,1
+2529649,2015-04-03T18:45:00+00:00,True,SC1,,31,St. Mirren FC,465,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2529651,2015-04-08T18:45:00+00:00,True,SC1,,32,Celtic FC,371,Partick Thistle FC,2760,2-0,none,none,RegularlyTerminated,,,,True,1
+2529657,2015-04-11T11:45:00+00:00,True,SC1,,33,Inverness Caledonian Thistle FC,2451,Celtic FC,371,1-1,none,none,RegularlyTerminated,,,,True,1
+2505099,2015-04-15T18:45:00+00:00,True,SC1,,25,Celtic FC,371,Kilmarnock FC,2553,4-1,none,none,RegularlyTerminated,,,,True,1
+2552955,2015-04-19T11:15:00+00:00,True,SFA,Semi-Finals,15,Inverness Caledonian Thistle FC,2451,Celtic FC,371,3-2,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+2552233,2015-04-22T18:45:00+00:00,True,SC1,,29,Dundee FC,511,Celtic FC,371,1-2,none,none,RegularlyTerminated,,,,True,1
+2557597,2015-04-26T11:30:00+00:00,True,SC1,,34,Dundee United FC,1519,Celtic FC,371,0-3,none,none,RegularlyTerminated,,,,True,1
+2557598,2015-05-01T18:45:00+00:00,True,SC1,,35,Celtic FC,371,Dundee FC,511,5-0,none,none,RegularlyTerminated,,,,True,1
+2557609,2015-05-10T13:30:00+00:00,True,SC1,,36,Aberdeen FC,370,Celtic FC,371,0-1,none,none,RegularlyTerminated,,,,True,1
+2557620,2015-05-24T11:30:00+00:00,True,SC1,,38,Celtic FC,371,Inverness Caledonian Thistle FC,2451,5-0,none,none,RegularlyTerminated,,,,True,1
+2587339,2015-07-22T19:15:00+00:00,True,CLQ,Second Round 2nd leg,4,Stjarnan Gardabaer,21875,Celtic FC,371,1-4,none,none,RegularlyTerminated,,,,True,1
+2604378,2015-07-29T18:45:00+00:00,True,CLQ,3rd round 1st leg,5,Celtic FC,371,Qarabağ FK,10625,1-0,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2604379,0-0,True,1
+2579876,2015-08-01T11:45:00+00:00,True,SC1,,1,Celtic FC,371,Ross County FC,2759,2-0,none,none,RegularlyTerminated,,,,True,1
+2604379,2015-08-05T16:30:00+00:00,True,CLQ,3rd round 2nd leg,6,Qarabağ FK,10625,Celtic FC,371,0-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2604378,1-0,True,1
+2579887,2015-08-09T11:30:00+00:00,True,SC1,,2,Partick Thistle FC,2760,Celtic FC,371,0-2,none,none,RegularlyTerminated,,,,True,1
+2579894,2015-08-12T18:45:00+00:00,True,SC1,,3,Kilmarnock FC,2553,Celtic FC,371,2-2,none,none,RegularlyTerminated,,,,True,1
+2579896,2015-08-15T14:00:00+00:00,True,SC1,,4,Celtic FC,371,Inverness Caledonian Thistle FC,2451,4-2,none,none,RegularlyTerminated,,,,True,1
+2609558,2015-08-19T18:45:00+00:00,True,CLQ,Qualifying Round 1st leg,7,Celtic FC,371,Malmö FF,496,3-2,none,none,RegularlyTerminated,2nd (paired manually: TM JSON has no leg link),2613767,2-0,True,1
+2613767,2015-08-25T18:45:00+00:00,True,CLQ,Qualifying Round 2nd leg,8,Malmö FF,496,Celtic FC,371,2-0,none,none,RegularlyTerminated,1st (paired manually: TM JSON has no leg link),2609558,3-2,True,1
+2579908,2015-08-29T14:00:00+00:00,True,SC1,,6,Celtic FC,371,St. Johnstone FC,2578,3-1,none,none,RegularlyTerminated,,,,True,1
+2577957,2015-09-12T14:00:00+00:00,True,GB1,,5,West Bromwich Albion,984,Southampton FC,180,0-0,none,none,RegularlyTerminated,,,,True,1
+2577966,2015-09-20T15:00:00+00:00,True,GB1,,6,Southampton FC,180,Manchester United,985,2-3,none,none,RegularlyTerminated,,,,True,1
+2617977,2015-09-23T18:45:00+00:00,True,CGB,Third Round,3,Milton Keynes Dons,991,Southampton FC,180,0-6,none,none,RegularlyTerminated,,,,True,1
+2577976,2015-09-26T14:00:00+00:00,True,GB1,,7,Southampton FC,180,Swansea City,2288,3-1,none,none,RegularlyTerminated,,,,True,1
+2577975,2015-10-03T16:30:00+00:00,True,GB1,,8,Chelsea FC,631,Southampton FC,180,1-3,none,none,RegularlyTerminated,,,,True,1
+2577983,2015-10-17T14:00:00+00:00,True,GB1,,9,Southampton FC,180,Leicester City,1003,2-2,none,none,RegularlyTerminated,,,,True,1
+2578000,2015-10-25T16:15:00+00:00,True,GB1,,10,Liverpool FC,31,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,,True,1
+2628868,2015-10-28T19:45:00+00:00,True,CGB,Fourth Round,4,Southampton FC,180,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,,True,1
+2578017,2015-11-01T16:00:00+00:00,True,GB1,,11,Southampton FC,180,AFC Bournemouth,989,2-0,none,none,RegularlyTerminated,,,,True,1
+2578027,2015-11-07T15:00:00+00:00,True,GB1,,12,Sunderland AFC,289,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,,True,1
+2578029,2015-11-21T15:00:00+00:00,True,GB1,,13,Southampton FC,180,Stoke City,512,0-1,none,none,RegularlyTerminated,,,,True,1
+2578041,2015-11-28T15:00:00+00:00,True,GB1,,14,Manchester City,281,Southampton FC,180,3-1,none,none,RegularlyTerminated,,,,True,1
+2636345,2015-12-02T19:45:00+00:00,True,CGB,Quarter-Finals,5,Southampton FC,180,Liverpool FC,31,1-6,none,none,RegularlyTerminated,,,,True,1
+2578049,2015-12-05T15:00:00+00:00,True,GB1,,15,Southampton FC,180,Aston Villa,405,1-1,none,none,RegularlyTerminated,,,,True,1
+2578063,2015-12-12T15:00:00+00:00,True,GB1,,16,Crystal Palace,873,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,,True,1
+2578082,2015-12-19T15:00:00+00:00,True,GB1,,17,Southampton FC,180,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,,True,1
+2578083,2015-12-26T19:45:00+00:00,True,GB1,,18,Southampton FC,180,Arsenal FC,11,4-0,none,none,RegularlyTerminated,,,,True,1
+2578276,2015-12-28T17:30:00+00:00,True,GB1,,19,West Ham United,379,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2578220,2016-01-02T15:00:00+00:00,True,GB1,,20,Norwich City,1123,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,,True,1
+2646163,2016-01-09T15:00:00+00:00,True,FAC,Third Round,5,Southampton FC,180,Crystal Palace,873,1-2,none,none,RegularlyTerminated,,,,True,1
+2578098,2016-01-13T19:45:00+00:00,True,GB1,,21,Southampton FC,180,Watford FC,1010,2-0,none,none,RegularlyTerminated,,,,True,1
+2578100,2016-01-16T15:00:00+00:00,True,GB1,,22,Southampton FC,180,West Bromwich Albion,984,3-0,none,none,RegularlyTerminated,,,,True,1
+2578118,2016-01-23T15:00:00+00:00,True,GB1,,23,Manchester United,985,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,,True,1
+2578116,2016-02-02T19:45:00+00:00,True,GB1,,24,Arsenal FC,11,Southampton FC,180,0-0,none,none,RegularlyTerminated,,,,True,1
+2578132,2016-02-06T17:30:00+00:00,True,GB1,,25,Southampton FC,180,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+2578137,2016-02-13T15:00:00+00:00,True,GB1,,26,Swansea City,2288,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,,True,1
+2578148,2016-02-27T15:00:00+00:00,True,GB1,,27,Southampton FC,180,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,,True,1
+2578156,2016-03-01T19:45:00+00:00,True,GB1,,28,AFC Bournemouth,989,Southampton FC,180,2-0,none,none,RegularlyTerminated,,,,True,1
+2578168,2016-03-05T15:00:00+00:00,True,GB1,,29,Southampton FC,180,Sunderland AFC,289,1-1,none,none,RegularlyTerminated,,,,True,1
+2578180,2016-03-12T15:00:00+00:00,True,GB1,,30,Stoke City,512,Southampton FC,180,1-2,none,none,RegularlyTerminated,,,,True,1
+2578196,2016-03-20T13:30:00+00:00,True,GB1,,31,Southampton FC,180,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+2578198,2016-04-03T12:30:00+00:00,True,GB1,,32,Leicester City,1003,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,,True,1
+2578208,2016-04-09T14:00:00+00:00,True,GB1,,33,Southampton FC,180,Newcastle United,762,3-1,none,none,RegularlyTerminated,,,,True,1
+2578226,2016-04-16T14:00:00+00:00,True,GB1,,34,Everton FC,29,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,,True,1
+2578278,2016-04-23T14:00:00+00:00,True,GB1,,35,Aston Villa,405,Southampton FC,180,2-4,none,none,RegularlyTerminated,,,,True,1
+2578285,2016-05-01T15:30:00+00:00,True,GB1,,36,Southampton FC,180,Manchester City,281,4-2,none,none,RegularlyTerminated,,,,True,1
+2578286,2016-05-08T12:30:00+00:00,True,GB1,,37,Tottenham Hotspur,148,Southampton FC,180,1-2,none,none,RegularlyTerminated,,,,True,1
+2578272,2016-05-15T14:00:00+00:00,True,GB1,,38,Southampton FC,180,Crystal Palace,873,4-1,none,none,RegularlyTerminated,,,,True,1
+2697995,2016-08-13T14:00:00+00:00,True,GB1,,1,Southampton FC,180,Watford FC,1010,1-1,none,none,RegularlyTerminated,,,,True,1
+2697998,2016-08-19T19:00:00+00:00,True,GB1,,2,Manchester United,985,Southampton FC,180,2-0,none,none,RegularlyTerminated,,,,True,1
+2698012,2016-08-27T14:00:00+00:00,True,GB1,,3,Southampton FC,180,Sunderland AFC,289,1-1,none,none,RegularlyTerminated,,,,True,1
+2698095,2016-09-10T14:00:00+00:00,True,GB1,,4,Arsenal FC,11,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2754303,2016-09-15T19:05:00+00:00,True,EL,Group K,1,Southampton FC,180,AC Sparta Praha,197,3-0,none,none,RegularlyTerminated,,,,True,1
+2698101,2016-09-18T13:15:00+00:00,True,GB1,,5,Southampton FC,180,Swansea City,2288,1-0,none,none,RegularlyTerminated,,,,True,1
+2698106,2016-09-25T15:00:00+00:00,True,GB1,,6,West Ham United,379,Southampton FC,180,0-3,none,none,RegularlyTerminated,,,,True,1
+2754328,2016-09-29T17:00:00+00:00,True,EL,Group K,2,Hapoel Beer Sheva,2976,Southampton FC,180,0-0,none,none,RegularlyTerminated,,,,True,1
+2698122,2016-10-02T13:15:00+00:00,True,GB1,,7,Leicester City,1003,Southampton FC,180,0-0,none,none,RegularlyTerminated,,,,True,1
+2698130,2016-10-16T15:00:00+00:00,True,GB1,,8,Southampton FC,180,Burnley FC,1132,3-1,none,none,RegularlyTerminated,,,,True,1
+2758703,2016-10-20T17:00:00+00:00,True,EL,Group K,3,Inter Milan,46,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,,True,1
+2698140,2016-10-23T12:30:00+00:00,True,GB1,,9,Manchester City,281,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,,True,1
+2698146,2016-10-30T16:00:00+00:00,True,GB1,,10,Southampton FC,180,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,,True,1
+2758745,2016-11-03T20:05:00+00:00,True,EL,Group K,4,Southampton FC,180,Inter Milan,46,2-1,none,none,RegularlyTerminated,,,,True,1
+2698160,2016-11-06T14:15:00+00:00,True,GB1,,11,Hull City,3008,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2698182,2016-11-19T15:00:00+00:00,True,GB1,,12,Southampton FC,180,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+2765902,2016-11-24T18:00:00+00:00,True,EL,Group K,5,AC Sparta Praha,197,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,,True,1
+2698192,2016-11-27T16:30:00+00:00,True,GB1,,13,Southampton FC,180,Everton FC,29,1-0,none,none,RegularlyTerminated,,,,True,1
+2770141,2016-11-30T19:45:00+00:00,True,CGB,Quarter-Finals,5,Arsenal FC,11,Southampton FC,180,0-2,none,none,RegularlyTerminated,,,,True,1
+2698166,2016-12-03T15:00:00+00:00,True,GB1,,14,Crystal Palace,873,Southampton FC,180,3-0,none,none,RegularlyTerminated,,,,True,1
+2765936,2016-12-08T20:05:00+00:00,True,EL,Group K,6,Southampton FC,180,Hapoel Beer Sheva,2976,1-1,none,none,RegularlyTerminated,,,,True,1
+2698193,2016-12-11T14:15:00+00:00,True,GB1,,15,Southampton FC,180,Middlesbrough FC,641,1-0,none,none,RegularlyTerminated,,,,True,1
+2698209,2016-12-14T20:00:00+00:00,True,GB1,,16,Stoke City,512,Southampton FC,180,0-0,none,none,RegularlyTerminated,,,,True,1
+2698228,2016-12-18T13:30:00+00:00,True,GB1,,17,AFC Bournemouth,989,Southampton FC,180,1-3,none,none,RegularlyTerminated,,,,True,1
+2698240,2016-12-28T19:45:00+00:00,True,GB1,,18,Southampton FC,180,Tottenham Hotspur,148,1-4,none,none,RegularlyTerminated,,,,True,1
+2698271,2016-12-31T15:00:00+00:00,True,GB1,,19,Southampton FC,180,West Bromwich Albion,984,1-2,none,none,RegularlyTerminated,,,,True,1
+2808926,2017-01-07T15:00:00+00:00,True,FAC,Third Round,5,Norwich City,1123,Southampton FC,180,2-2,none,none,RegularlyTerminated,,,,True,1
+2800374,2017-01-11T19:45:00+00:00,True,CGB,Semi-Finals 1st Leg,6,Southampton FC,180,Liverpool FC,31,1-0,none,none,RegularlyTerminated,2nd,2800376,0-1,True,1
+2698282,2017-01-14T15:00:00+00:00,True,GB1,,21,Burnley FC,1132,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,,True,1
+2698281,2017-01-22T12:00:00+00:00,True,GB1,,22,Southampton FC,180,Leicester City,1003,3-0,none,none,RegularlyTerminated,,,,True,1
+2800376,2017-01-25T20:00:00+00:00,True,CGB,Semi-Finals 2nd Leg,7,Liverpool FC,31,Southampton FC,180,0-1,none,none,RegularlyTerminated,1st,2800374,1-0,True,0
+2872157,2017-09-16T11:30:00+00:00,True,GB1,,5,Crystal Palace,873,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,,True,1
+2872182,2017-09-30T14:00:00+00:00,True,GB1,,7,Stoke City,512,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2872191,2017-10-15T15:00:00+00:00,True,GB1,,8,Southampton FC,180,Newcastle United,762,2-2,none,none,RegularlyTerminated,,,,True,1
+2872200,2017-10-21T16:30:00+00:00,True,GB1,,9,Southampton FC,180,West Bromwich Albion,984,1-0,none,none,RegularlyTerminated,,,,True,1
+2872207,2017-10-29T13:30:00+00:00,True,GB1,,10,Brighton & Hove Albion,1237,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,,True,1
+2872220,2017-11-04T15:00:00+00:00,True,GB1,,11,Southampton FC,180,Burnley FC,1132,0-1,none,none,RegularlyTerminated,,,,True,1
+2872231,2017-11-18T15:00:00+00:00,True,GB1,,12,Liverpool FC,31,Southampton FC,180,3-0,none,none,RegularlyTerminated,,,,True,1
+2872241,2017-11-26T13:30:00+00:00,True,GB1,,13,Southampton FC,180,Everton FC,29,4-1,none,none,RegularlyTerminated,,,,True,1
+2872253,2017-11-29T20:00:00+00:00,True,GB1,,14,Manchester City,281,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,,True,1
+2872255,2017-12-03T13:30:00+00:00,True,GB1,,15,AFC Bournemouth,989,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,,True,1
+2872271,2017-12-10T12:00:00+00:00,True,GB1,,16,Southampton FC,180,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,,True,1
+2872283,2017-12-13T19:45:00+00:00,True,GB1,,17,Southampton FC,180,Leicester City,1003,1-4,none,none,RegularlyTerminated,,,,True,1
+2984198,2018-01-05T19:55:00+00:00,True,FAC,Third Round,5,Liverpool FC,31,Everton FC,29,2-1,none,none,RegularlyTerminated,,,,True,1
+2872353,2018-01-22T20:00:00+00:00,True,GB1,,24,Swansea City,2288,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+2988364,2018-01-27T19:45:00+00:00,True,FAC,Fourth Round,7,Liverpool FC,31,West Bromwich Albion,984,2-3,none,none,RegularlyTerminated,,,,True,1
+2872371,2018-02-04T16:30:00+00:00,True,GB1,,26,Liverpool FC,31,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,,True,1
+2872380,2018-02-11T16:30:00+00:00,True,GB1,,27,Southampton FC,180,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+2981995,2018-02-14T19:45:00+00:00,True,CL,Last 16 1st Leg,7,FC Porto,720,Liverpool FC,31,0-5,none,none,RegularlyTerminated,2nd,2982003,0-0,True,1
+2872391,2018-02-24T15:00:00+00:00,True,GB1,,28,Liverpool FC,31,West Ham United,379,4-1,none,none,RegularlyTerminated,,,,True,1
+2872399,2018-03-03T17:30:00+00:00,True,GB1,,29,Liverpool FC,31,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,,True,1
+2982003,2018-03-06T19:45:00+00:00,True,CL,Last 16 2nd Leg,8,Liverpool FC,31,FC Porto,720,0-0,none,none,RegularlyTerminated,1st,2981995,0-5,True,1
+2872410,2018-03-10T12:30:00+00:00,True,GB1,,30,Manchester United,985,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+2872419,2018-03-17T17:30:00+00:00,True,GB1,,31,Liverpool FC,31,Watford FC,1010,5-0,none,none,RegularlyTerminated,,,,True,1
+2872428,2018-03-31T11:30:00+00:00,True,GB1,,32,Crystal Palace,873,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3018932,2018-04-04T18:45:00+00:00,True,CL,Quarter-Finals 1st Leg,9,Liverpool FC,31,Manchester City,281,3-0,none,none,RegularlyTerminated,2nd,3018936,1-2,True,1
+2872439,2018-04-07T11:30:00+00:00,True,GB1,,33,Everton FC,29,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+3018936,2018-04-10T18:45:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Manchester City,281,Liverpool FC,31,1-2,none,none,RegularlyTerminated,1st,3018932,3-0,True,1
+2872448,2018-04-14T16:30:00+00:00,True,GB1,,34,Liverpool FC,31,AFC Bournemouth,989,3-0,none,none,RegularlyTerminated,,,,True,1
+2872464,2018-04-21T11:30:00+00:00,True,GB1,,35,West Bromwich Albion,984,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+3030593,2018-04-24T18:45:00+00:00,True,CL,Semi-Finals 1st Leg,11,Liverpool FC,31,AS Roma,12,5-2,none,none,RegularlyTerminated,2nd,3030595,4-2,True,1
+2872468,2018-04-28T11:30:00+00:00,True,GB1,,36,Liverpool FC,31,Stoke City,512,0-0,none,none,RegularlyTerminated,,,,True,1
+3030595,2018-05-02T18:45:00+00:00,True,CL,Semi-Finals 2nd Leg,12,AS Roma,12,Liverpool FC,31,4-2,none,none,RegularlyTerminated,1st,3030593,5-2,True,1
+2872478,2018-05-06T15:30:00+00:00,True,GB1,,37,Chelsea FC,631,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+2872488,2018-05-13T14:00:00+00:00,True,GB1,,38,Liverpool FC,31,Brighton & Hove Albion,1237,4-0,none,none,RegularlyTerminated,,,,True,1
+3038747,2018-05-26T18:45:00+00:00,True,CL,Final,13,Real Madrid,418,Liverpool FC,31,3-1,none,none,RegularlyTerminated,,,,True,1
+3050171,2018-08-12T12:30:00+00:00,True,GB1,,1,Liverpool FC,31,West Ham United,379,4-0,none,none,RegularlyTerminated,,,,True,1
+3050181,2018-08-20T19:00:00+00:00,True,GB1,,2,Crystal Palace,873,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3050191,2018-08-25T16:30:00+00:00,True,GB1,,3,Liverpool FC,31,Brighton & Hove Albion,1237,1-0,none,none,RegularlyTerminated,,,,True,1
+3050203,2018-09-01T11:30:00+00:00,True,GB1,,4,Leicester City,1003,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3050214,2018-09-15T11:30:00+00:00,True,GB1,,5,Tottenham Hotspur,148,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3097960,2018-09-18T19:00:00+00:00,True,CL,Group C,1,Liverpool FC,31,Paris Saint-Germain,583,3-2,none,none,RegularlyTerminated,,,,True,1
+3050224,2018-09-22T14:00:00+00:00,True,GB1,,6,Liverpool FC,31,Southampton FC,180,3-0,none,none,RegularlyTerminated,,,,True,1
+3050230,2018-09-29T16:30:00+00:00,True,GB1,,7,Chelsea FC,631,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+3097984,2018-10-03T19:00:00+00:00,True,CL,Group C,2,SSC Napoli,6195,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+3050242,2018-10-07T15:30:00+00:00,True,GB1,,8,Liverpool FC,31,Manchester City,281,0-0,none,none,RegularlyTerminated,,,,True,1
+3050252,2018-10-20T16:30:00+00:00,True,GB1,,9,Huddersfield Town,1110,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3098000,2018-10-24T19:00:00+00:00,True,CL,Group C,3,Liverpool FC,31,Red Star Belgrade,159,4-0,none,none,RegularlyTerminated,,,,True,1
+3050262,2018-10-27T14:00:00+00:00,True,GB1,,10,Liverpool FC,31,Cardiff City,603,4-1,none,none,RegularlyTerminated,,,,True,1
+3050267,2018-11-03T17:30:00+00:00,True,GB1,,11,Arsenal FC,11,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+3098015,2018-11-06T17:55:00+00:00,True,CL,Group C,4,Red Star Belgrade,159,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+3050283,2018-11-11T12:00:00+00:00,True,GB1,,12,Liverpool FC,31,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+3050294,2018-11-24T15:00:00+00:00,True,GB1,,13,Watford FC,1010,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+3098031,2018-11-28T20:00:00+00:00,True,CL,Group C,5,Paris Saint-Germain,583,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+3050303,2018-12-02T16:15:00+00:00,True,GB1,,14,Liverpool FC,31,Everton FC,29,1-0,none,none,RegularlyTerminated,,,,True,1
+3050309,2018-12-05T19:45:00+00:00,True,GB1,,15,Burnley FC,1132,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+3050318,2018-12-08T12:30:00+00:00,True,GB1,,16,AFC Bournemouth,989,Liverpool FC,31,0-4,none,none,RegularlyTerminated,,,,True,1
+3098048,2018-12-11T20:00:00+00:00,True,CL,Group C,6,Liverpool FC,31,SSC Napoli,6195,1-0,none,none,RegularlyTerminated,,,,True,1
+3050331,2018-12-16T16:00:00+00:00,True,GB1,,17,Liverpool FC,31,Manchester United,985,3-1,none,none,RegularlyTerminated,,,,True,1
+3050346,2018-12-21T20:00:00+00:00,True,GB1,,18,Wolverhampton Wanderers,543,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3050422,2018-12-26T15:00:00+00:00,True,GB1,,19,Liverpool FC,31,Newcastle United,762,4-0,none,none,RegularlyTerminated,,,,True,1
+3050352,2018-12-29T17:30:00+00:00,True,GB1,,20,Liverpool FC,31,Arsenal FC,11,5-1,none,none,RegularlyTerminated,,,,True,1
+3050363,2019-01-03T20:00:00+00:00,True,GB1,,21,Manchester City,281,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+3050367,2019-01-12T15:00:00+00:00,True,GB1,,22,Brighton & Hove Albion,1237,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3050381,2019-01-19T15:00:00+00:00,True,GB1,,23,Liverpool FC,31,Crystal Palace,873,4-3,none,none,RegularlyTerminated,,,,True,1
+3050395,2019-01-30T20:00:00+00:00,True,GB1,,24,Liverpool FC,31,Leicester City,1003,1-1,none,none,RegularlyTerminated,,,,True,1
+3050406,2019-02-04T20:00:00+00:00,True,GB1,,25,West Ham United,379,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+3050411,2019-02-09T15:00:00+00:00,True,GB1,,26,Liverpool FC,31,AFC Bournemouth,989,3-0,none,none,RegularlyTerminated,,,,True,1
+3135804,2019-02-19T20:00:00+00:00,True,CL,Last 16 1st Leg,7,Liverpool FC,31,FC Bayern Munich,27,0-0,none,none,RegularlyTerminated,2nd,3135813,1-3,True,0
+3050434,2019-02-24T14:05:00+00:00,True,GB1,,27,Manchester United,985,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+3050445,2019-02-27T20:00:00+00:00,True,GB1,,28,Liverpool FC,31,Watford FC,1010,5-0,none,none,RegularlyTerminated,,,,True,1
+3050450,2019-03-03T16:15:00+00:00,True,GB1,,29,Everton FC,29,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+3050463,2019-03-10T12:00:00+00:00,True,GB1,,30,Liverpool FC,31,Burnley FC,1132,4-2,none,none,RegularlyTerminated,,,,True,1
+3135813,2019-03-13T20:00:00+00:00,True,CL,Last 16 2nd Leg,8,FC Bayern Munich,27,Liverpool FC,31,1-3,none,none,RegularlyTerminated,1st,3135804,0-0,True,1
+3050479,2019-03-17T14:15:00+00:00,True,GB1,,31,Fulham FC,931,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3050492,2019-03-31T15:30:00+00:00,True,GB1,,32,Liverpool FC,31,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+3050501,2019-04-05T19:00:00+00:00,True,GB1,,33,Southampton FC,180,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+3167763,2019-04-09T19:00:00+00:00,True,CL,Quarter-Finals 1st Leg,9,Liverpool FC,31,FC Porto,720,2-0,none,none,RegularlyTerminated,2nd,3167764,1-4,True,1
+3050518,2019-04-14T15:30:00+00:00,True,GB1,,34,Liverpool FC,31,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,,True,1
+3167764,2019-04-17T19:00:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,FC Porto,720,Liverpool FC,31,1-4,none,none,RegularlyTerminated,1st,3167763,2-0,True,1
+3050525,2019-04-21T15:00:00+00:00,True,GB1,,35,Cardiff City,603,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3050538,2019-04-26T19:00:00+00:00,True,GB1,,36,Liverpool FC,31,Huddersfield Town,1110,5-0,none,none,RegularlyTerminated,,,,True,1
+3177022,2019-05-01T19:00:00+00:00,True,CL,Semi-Finals 1st Leg,11,FC Barcelona,131,Liverpool FC,31,3-0,none,none,RegularlyTerminated,2nd,3177025,4-0,True,1
+3050558,2019-05-04T18:45:00+00:00,True,GB1,,37,Newcastle United,762,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+3177025,2019-05-07T19:00:00+00:00,True,CL,Semi-Finals 2nd Leg,12,Liverpool FC,31,FC Barcelona,131,4-0,none,none,RegularlyTerminated,1st,3177022,3-0,True,1
+3050566,2019-05-12T14:00:00+00:00,True,GB1,,38,Liverpool FC,31,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3183105,2019-06-01T19:00:00+00:00,True,CL,Final,13,Tottenham Hotspur,148,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3233287,2019-08-04T14:00:00+00:00,True,GBCS,Final,1,Liverpool FC,31,Manchester City,281,5-6,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3194817,2019-08-09T19:00:00+00:00,True,GB1,,1,Liverpool FC,31,Norwich City,1123,4-1,none,none,RegularlyTerminated,,,,True,1
+3192360,2019-08-14T19:00:00+00:00,True,USC,Final,1,Liverpool FC,31,Chelsea FC,631,7-6,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3219431,2019-08-17T14:00:00+00:00,True,GB1,,2,Southampton FC,180,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3219086,2019-08-24T16:30:00+00:00,True,GB1,,3,Liverpool FC,31,Arsenal FC,11,3-1,none,none,RegularlyTerminated,,,,True,1
+3219085,2019-08-31T16:30:00+00:00,True,GB1,,4,Burnley FC,1132,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+3219082,2019-09-14T11:30:00+00:00,True,GB1,,5,Liverpool FC,31,Newcastle United,762,3-1,none,none,RegularlyTerminated,,,,True,1
+3252155,2019-09-17T19:00:00+00:00,True,CL,Group E,1,SSC Napoli,6195,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+3219071,2019-09-22T15:30:00+00:00,True,GB1,,6,Chelsea FC,631,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3219070,2019-09-28T11:30:00+00:00,True,GB1,,7,Sheffield United,350,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3252171,2019-10-02T19:00:00+00:00,True,CL,Group E,2,Liverpool FC,31,Red Bull Salzburg,409,4-3,none,none,RegularlyTerminated,,,,True,1
+3219405,2019-10-05T14:00:00+00:00,True,GB1,,8,Liverpool FC,31,Leicester City,1003,2-1,none,none,RegularlyTerminated,,,,True,1
+3219384,2019-10-20T15:30:00+00:00,True,GB1,,9,Manchester United,985,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+3252195,2019-10-23T19:00:00+00:00,True,CL,Group E,3,KRC Genk,1184,Liverpool FC,31,1-4,none,none,RegularlyTerminated,,,,True,1
+3219389,2019-10-27T16:30:00+00:00,True,GB1,,10,Liverpool FC,31,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,,True,1
+3219372,2019-11-02T15:00:00+00:00,True,GB1,,11,Aston Villa,405,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3252202,2019-11-05T20:00:00+00:00,True,CL,Group E,4,Liverpool FC,31,KRC Genk,1184,2-1,none,none,RegularlyTerminated,,,,True,1
+3219364,2019-11-10T16:30:00+00:00,True,GB1,,12,Liverpool FC,31,Manchester City,281,3-1,none,none,RegularlyTerminated,,,,True,1
+3219354,2019-11-23T15:00:00+00:00,True,GB1,,13,Crystal Palace,873,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3252227,2019-11-27T20:00:00+00:00,True,CL,Group E,5,Liverpool FC,31,SSC Napoli,6195,1-1,none,none,RegularlyTerminated,,,,True,1
+3219342,2019-11-30T15:00:00+00:00,True,GB1,,14,Liverpool FC,31,Brighton & Hove Albion,1237,2-1,none,none,RegularlyTerminated,,,,True,1
+3219320,2019-12-04T20:15:00+00:00,True,GB1,,15,Liverpool FC,31,Everton FC,29,5-2,none,none,RegularlyTerminated,,,,True,1
+3219321,2019-12-07T15:00:00+00:00,True,GB1,,16,AFC Bournemouth,989,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+3252234,2019-12-10T17:55:00+00:00,True,CL,Group E,6,Red Bull Salzburg,409,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3219316,2019-12-14T12:30:00+00:00,True,GB1,,17,Liverpool FC,31,Watford FC,1010,2-0,none,none,RegularlyTerminated,,,,True,1
+3293376,2019-12-21T17:30:00+00:00,True,KLUB,Final,4,Liverpool FC,31,CR Flamengo,614,1-0,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+3219290,2019-12-26T20:00:00+00:00,True,GB1,,19,Leicester City,1003,Liverpool FC,31,0-4,none,none,RegularlyTerminated,,,,True,1
+3219294,2019-12-29T16:30:00+00:00,True,GB1,,20,Liverpool FC,31,Wolverhampton Wanderers,543,1-0,none,none,RegularlyTerminated,,,,True,1
+3219270,2020-01-02T20:00:00+00:00,True,GB1,,21,Liverpool FC,31,Sheffield United,350,2-0,none,none,RegularlyTerminated,,,,True,1
+3219255,2020-01-11T17:30:00+00:00,True,GB1,,22,Tottenham Hotspur,148,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3219251,2020-01-19T16:30:00+00:00,True,GB1,,23,Liverpool FC,31,Manchester United,985,2-0,none,none,RegularlyTerminated,,,,True,1
+3219248,2020-01-23T20:00:00+00:00,True,GB1,,24,Wolverhampton Wanderers,543,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3219288,2020-01-29T19:45:00+00:00,True,GB1,,18,West Ham United,379,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3219222,2020-02-01T15:00:00+00:00,True,GB1,,25,Liverpool FC,31,Southampton FC,180,4-0,none,none,RegularlyTerminated,,,,True,1
+3219230,2020-02-15T17:30:00+00:00,True,GB1,,26,Norwich City,1123,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3291930,2020-02-18T20:00:00+00:00,True,CL,Last 16 1st Leg,7,Atlético de Madrid,13,Liverpool FC,31,1-0,none,none,RegularlyTerminated,2nd,3291938,2-3,True,1
+3219192,2020-02-24T20:00:00+00:00,True,GB1,,27,Liverpool FC,31,West Ham United,379,3-2,none,none,RegularlyTerminated,,,,True,1
+3219210,2020-02-29T17:30:00+00:00,True,GB1,,28,Watford FC,1010,Liverpool FC,31,3-0,none,none,RegularlyTerminated,,,,True,1
+3322354,2020-03-03T19:45:00+00:00,True,FAC,Fifth Round,9,Chelsea FC,631,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+3219128,2020-03-07T12:30:00+00:00,True,GB1,,29,Liverpool FC,31,AFC Bournemouth,989,2-1,none,none,RegularlyTerminated,,,,True,1
+3291938,2020-03-11T20:00:00+00:00,True,CL,Last 16 2nd Leg,8,Liverpool FC,31,Atlético de Madrid,13,2-3,n.V.,after_extra_time,RegularlyTerminated,1st,3291930,1-0,True,1
+3219142,2020-06-21T18:00:00+00:00,True,GB1,,30,Everton FC,29,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+3219161,2020-06-24T19:15:00+00:00,True,GB1,,31,Liverpool FC,31,Crystal Palace,873,4-0,none,none,RegularlyTerminated,,,,True,1
+3219180,2020-07-02T19:15:00+00:00,True,GB1,,32,Manchester City,281,Liverpool FC,31,4-0,none,none,RegularlyTerminated,,,,True,1
+3219189,2020-07-05T15:30:00+00:00,True,GB1,,33,Liverpool FC,31,Aston Villa,405,2-0,none,none,RegularlyTerminated,,,,True,1
+3219206,2020-07-08T19:15:00+00:00,True,GB1,,34,Brighton & Hove Albion,1237,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+3219124,2020-07-11T14:00:00+00:00,True,GB1,,35,Liverpool FC,31,Burnley FC,1132,1-1,none,none,RegularlyTerminated,,,,True,1
+3219152,2020-07-15T19:15:00+00:00,True,GB1,,36,Arsenal FC,11,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+3219163,2020-07-22T19:15:00+00:00,True,GB1,,37,Liverpool FC,31,Chelsea FC,631,5-3,none,none,RegularlyTerminated,,,,True,1
+3219102,2020-07-26T15:00:00+00:00,True,GB1,,38,Newcastle United,762,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+3430487,2020-08-29T15:30:00+00:00,True,GBCS,Final,1,Arsenal FC,11,Liverpool FC,31,6-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3420822,2020-09-12T16:30:00+00:00,True,GB1,,1,Liverpool FC,31,Leeds United,399,4-3,none,none,RegularlyTerminated,,,,True,1
+3420840,2020-09-20T15:30:00+00:00,True,GB1,,2,Chelsea FC,631,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3451695,2020-09-24T18:45:00+00:00,True,CGB,Third Round,3,Lincoln City,1198,Liverpool FC,31,2-7,none,none,RegularlyTerminated,,,,True,1
+3421697,2020-09-28T19:00:00+00:00,True,GB1,,3,Liverpool FC,31,Arsenal FC,11,3-1,none,none,RegularlyTerminated,,,,True,1
+3459703,2020-10-01T18:45:00+00:00,True,CGB,Fourth Round,4,Liverpool FC,31,Arsenal FC,11,4-5,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3421704,2020-10-04T18:15:00+00:00,True,GB1,,4,Aston Villa,405,Liverpool FC,31,7-2,none,none,RegularlyTerminated,,,,True,1
+3421715,2020-10-17T11:30:00+00:00,True,GB1,,5,Everton FC,29,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+3583483,2021-08-14T16:30:00+00:00,True,GB1,,1,Norwich City,1123,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+3583524,2021-08-21T11:30:00+00:00,True,GB1,,2,Liverpool FC,31,Burnley FC,1132,2-0,none,none,RegularlyTerminated,,,,True,1
+3591994,2021-08-28T16:30:00+00:00,True,GB1,,3,Liverpool FC,31,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,,True,1
+3592026,2021-09-12T15:30:00+00:00,True,GB1,,4,Leeds United,399,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+3591964,2021-09-18T14:00:00+00:00,True,GB1,,5,Liverpool FC,31,Crystal Palace,873,3-0,none,none,RegularlyTerminated,,,,True,1
+3591982,2021-09-25T16:30:00+00:00,True,GB1,,6,Brentford FC,1148,Liverpool FC,31,3-3,none,none,RegularlyTerminated,,,,True,1
+3651064,2021-09-28T19:00:00+00:00,True,CL,Group B,2,FC Porto,720,Liverpool FC,31,1-5,none,none,RegularlyTerminated,,,,True,1
+3592006,2021-10-03T15:30:00+00:00,True,GB1,,7,Liverpool FC,31,Manchester City,281,2-2,none,none,RegularlyTerminated,,,,True,1
+3592020,2021-10-16T11:30:00+00:00,True,GB1,,8,Watford FC,1010,Liverpool FC,31,0-5,none,none,RegularlyTerminated,,,,True,1
+3651079,2021-10-19T19:00:00+00:00,True,CL,Group B,3,Atlético de Madrid,13,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+3592048,2021-10-24T15:30:00+00:00,True,GB1,,9,Manchester United,985,Liverpool FC,31,0-5,none,none,RegularlyTerminated,,,,True,1
+3591974,2021-10-30T14:00:00+00:00,True,GB1,,10,Liverpool FC,31,Brighton & Hove Albion,1237,2-2,none,none,RegularlyTerminated,,,,True,1
+3651104,2021-11-03T20:00:00+00:00,True,CL,Group B,4,Liverpool FC,31,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,,True,1
+3591960,2021-11-07T16:30:00+00:00,True,GB1,,11,West Ham United,379,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+3592034,2021-11-20T17:30:00+00:00,True,GB1,,12,Liverpool FC,31,Arsenal FC,11,4-0,none,none,RegularlyTerminated,,,,True,1
+3592098,2021-11-27T15:00:00+00:00,True,GB1,,13,Liverpool FC,31,Southampton FC,180,4-0,none,none,RegularlyTerminated,,,,True,1
+3592132,2021-12-01T20:15:00+00:00,True,GB1,,14,Everton FC,29,Liverpool FC,31,1-4,none,none,RegularlyTerminated,,,,True,1
+3592070,2021-12-04T15:00:00+00:00,True,GB1,,15,Wolverhampton Wanderers,543,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3592078,2021-12-11T15:00:00+00:00,True,GB1,,16,Liverpool FC,31,Aston Villa,405,1-0,none,none,RegularlyTerminated,,,,True,1
+3592297,2021-12-28T20:00:00+00:00,True,GB1,,20,Leicester City,1003,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+3592303,2022-01-02T16:30:00+00:00,True,GB1,,21,Chelsea FC,631,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+3710338,2022-01-09T14:00:00+00:00,True,FAC,Third Round,5,Liverpool FC,31,Shrewsbury Town,3054,4-1,none,none,RegularlyTerminated,,,,True,1
+3719012,2022-01-13T19:45:00+00:00,True,CGB,Semi-Finals 1st Leg,6,Liverpool FC,31,Arsenal FC,11,0-0,none,none,RegularlyTerminated,2nd,3719010,0-2,True,1
+3592114,2022-01-16T14:00:00+00:00,True,GB1,,22,Liverpool FC,31,Brentford FC,1148,3-0,none,none,RegularlyTerminated,,,,True,1
+3719010,2022-01-20T19:45:00+00:00,True,CGB,Semi-Finals 2nd Leg,7,Arsenal FC,11,Liverpool FC,31,0-2,none,none,RegularlyTerminated,1st,3719012,0-0,True,1
+3592124,2022-01-23T14:00:00+00:00,True,GB1,,23,Crystal Palace,873,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+3729278,2022-02-06T12:00:00+00:00,True,FAC,Fourth Round,6,Liverpool FC,31,Cardiff City,603,3-1,none,none,RegularlyTerminated,,,,True,1
+3592244,2022-02-10T19:45:00+00:00,True,GB1,,24,Liverpool FC,31,Leicester City,1003,2-0,none,none,RegularlyTerminated,,,,True,1
+3592162,2022-02-13T14:00:00+00:00,True,GB1,,25,Burnley FC,1132,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3714220,2022-02-16T20:00:00+00:00,True,CL,Last 16 1st Leg,7,Inter Milan,46,Liverpool FC,31,0-2,none,none,RegularlyTerminated,2nd,3714228,0-1,True,1
+3592106,2022-02-19T15:00:00+00:00,True,GB1,,26,Liverpool FC,31,Norwich City,1123,3-1,none,none,RegularlyTerminated,,,,True,1
+3592191,2022-02-23T19:45:00+00:00,True,GB1,,19,Liverpool FC,31,Leeds United,399,6-0,none,none,RegularlyTerminated,,,,True,1
+3736905,2022-02-27T16:30:00+00:00,True,CGB,Final,8,Chelsea FC,631,Liverpool FC,31,10-11,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3592144,2022-03-05T17:30:00+00:00,True,GB1,,28,Liverpool FC,31,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+3714228,2022-03-08T20:00:00+00:00,True,CL,Last 16 2nd Leg,8,Liverpool FC,31,Inter Milan,46,0-1,none,none,RegularlyTerminated,1st,3714220,0-2,True,1
+3592176,2022-03-12T12:30:00+00:00,True,GB1,,29,Brighton & Hove Albion,1237,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3592284,2022-03-16T20:15:00+00:00,True,GB1,,27,Arsenal FC,11,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3774691,2022-03-20T18:00:00+00:00,True,FAC,Quarter-Finals,8,Nottingham Forest,703,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3592222,2022-04-02T11:30:00+00:00,True,GB1,,31,Liverpool FC,31,Watford FC,1010,2-0,none,none,RegularlyTerminated,,,,True,1
+3773447,2022-04-05T19:00:00+00:00,True,CL,Quarter-Finals 1st Leg,9,SL Benfica,294,Liverpool FC,31,1-3,none,none,RegularlyTerminated,2nd,3773451,3-3,True,1
+3592215,2022-04-10T15:30:00+00:00,True,GB1,,32,Manchester City,281,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+3773451,2022-04-13T19:00:00+00:00,True,CL,Quarter-Finals 2nd Leg,10,Liverpool FC,31,SL Benfica,294,3-3,none,none,RegularlyTerminated,1st,3773447,1-3,True,1
+3775361,2022-04-16T14:30:00+00:00,True,FAC,Semi-Finals,9,Manchester City,281,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+3592203,2022-04-19T19:00:00+00:00,True,GB1,,30,Liverpool FC,31,Manchester United,985,4-0,none,none,RegularlyTerminated,,,,True,1
+3592264,2022-04-24T15:30:00+00:00,True,GB1,,34,Liverpool FC,31,Everton FC,29,2-0,none,none,RegularlyTerminated,,,,True,1
+3796967,2022-04-27T19:00:00+00:00,True,CL,Semi-Finals 1st Leg,11,Liverpool FC,31,Villarreal CF,1050,2-0,none,none,RegularlyTerminated,2nd,3796969,2-3,True,1
+3592232,2022-04-30T11:30:00+00:00,True,GB1,,35,Newcastle United,762,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+3796969,2022-05-03T19:00:00+00:00,True,CL,Semi-Finals 2nd Leg,12,Villarreal CF,1050,Liverpool FC,31,2-3,none,none,RegularlyTerminated,1st,3796967,2-0,True,1
+3592247,2022-05-07T18:45:00+00:00,True,GB1,,36,Liverpool FC,31,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+3592178,2022-05-10T19:00:00+00:00,True,GB1,,33,Aston Villa,405,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3813442,2022-05-14T15:45:00+00:00,True,FAC,Final,10,Chelsea FC,631,Liverpool FC,31,5-6,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+3812391,2022-05-28T19:37:00+00:00,True,CL,Final,13,Liverpool FC,31,Real Madrid,418,0-1,none,none,RegularlyTerminated,,,,True,1
+3889181,2022-07-30T16:00:00+00:00,True,GBCS,Final,1,Liverpool FC,31,Manchester City,281,3-1,none,none,RegularlyTerminated,,,,True,1
+3837815,2022-08-06T11:30:00+00:00,True,GB1,,1,Fulham FC,931,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+3837828,2022-08-15T19:00:00+00:00,True,GB1,,2,Liverpool FC,31,Crystal Palace,873,1-1,none,none,RegularlyTerminated,,,,True,1
+3837840,2022-08-22T19:00:00+00:00,True,GB1,,3,Manchester United,985,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+3837849,2022-08-27T14:00:00+00:00,True,GB1,,4,Liverpool FC,31,AFC Bournemouth,989,9-0,none,none,RegularlyTerminated,,,,True,1
+3837862,2022-08-31T19:00:00+00:00,True,GB1,,5,Liverpool FC,31,Newcastle United,762,2-1,none,none,RegularlyTerminated,,,,True,1
+3837976,2022-09-03T11:30:00+00:00,True,GB1,,6,Everton FC,29,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+3911727,2022-09-07T19:00:00+00:00,True,CL,Group A,1,SSC Napoli,6195,Liverpool FC,31,4-1,none,none,RegularlyTerminated,,,,True,1
+3913722,2022-09-13T19:00:00+00:00,True,CL,Group A,2,Liverpool FC,31,Ajax Amsterdam,610,2-1,none,none,RegularlyTerminated,,,,True,1
+3838014,2022-10-01T14:00:00+00:00,True,GB1,,9,Liverpool FC,31,Brighton & Hove Albion,1237,3-3,none,none,RegularlyTerminated,,,,True,1
+3911725,2022-10-04T19:00:00+00:00,True,CL,Group A,3,Liverpool FC,31,Rangers FC,124,2-0,none,none,RegularlyTerminated,,,,True,1
+3838019,2022-10-09T15:30:00+00:00,True,GB1,,10,Arsenal FC,11,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+3911730,2022-10-12T19:00:00+00:00,True,CL,Group A,4,Rangers FC,124,Liverpool FC,31,1-7,none,none,RegularlyTerminated,,,,True,1
+3838033,2022-10-16T15:30:00+00:00,True,GB1,,11,Liverpool FC,31,Manchester City,281,1-0,none,none,RegularlyTerminated,,,,True,1
+3838058,2022-10-19T18:30:00+00:00,True,GB1,,12,Liverpool FC,31,West Ham United,379,1-0,none,none,RegularlyTerminated,,,,True,1
+3838193,2022-10-22T11:30:00+00:00,True,GB1,,13,Nottingham Forest,703,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+3911720,2022-10-26T19:00:00+00:00,True,CL,Group A,5,Ajax Amsterdam,610,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+3838211,2022-10-29T18:45:00+00:00,True,GB1,,14,Liverpool FC,31,Leeds United,399,1-2,none,none,RegularlyTerminated,,,,True,1
+3911724,2022-11-01T20:00:00+00:00,True,CL,Group A,6,Liverpool FC,31,SSC Napoli,6195,2-0,none,none,RegularlyTerminated,,,,True,1
+3838233,2022-11-06T16:30:00+00:00,True,GB1,,15,Tottenham Hotspur,148,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3838239,2022-11-12T15:00:00+00:00,True,GB1,,16,Liverpool FC,31,Southampton FC,180,3-1,none,none,RegularlyTerminated,,,,True,1
+3838253,2022-12-26T17:30:00+00:00,True,GB1,,17,Aston Villa,405,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+3838265,2022-12-30T20:00:00+00:00,True,GB1,,18,Liverpool FC,31,Leicester City,1003,2-1,none,none,RegularlyTerminated,,,,True,1
+3838274,2023-01-02T17:30:00+00:00,True,GB1,,19,Brentford FC,1148,Liverpool FC,31,3-1,none,none,RegularlyTerminated,,,,True,1
+3838757,2023-02-18T17:30:00+00:00,True,GB1,,24,Newcastle United,762,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+3956694,2023-02-21T20:00:00+00:00,True,CL,Last 16 1st Leg,7,Liverpool FC,31,Real Madrid,418,2-5,none,none,RegularlyTerminated,2nd,3956686,1-0,True,1
+3838742,2023-02-25T19:45:00+00:00,True,GB1,,25,Crystal Palace,873,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+3837994,2023-03-01T20:00:00+00:00,True,GB1,,7,Liverpool FC,31,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+3838735,2023-03-05T16:30:00+00:00,True,GB1,,26,Liverpool FC,31,Manchester United,985,7-0,none,none,RegularlyTerminated,,,,True,1
+3838721,2023-03-11T12:30:00+00:00,True,GB1,,27,AFC Bournemouth,989,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+3956686,2023-03-15T20:00:00+00:00,True,CL,Last 16 2nd Leg,8,Real Madrid,418,Liverpool FC,31,1-0,none,none,RegularlyTerminated,1st,3956694,2-5,True,1
+3838704,2023-04-01T11:30:00+00:00,True,GB1,,29,Manchester City,281,Liverpool FC,31,4-1,none,none,RegularlyTerminated,,,,True,1
+3838695,2023-04-09T15:30:00+00:00,True,GB1,,30,Liverpool FC,31,Arsenal FC,11,2-2,none,none,RegularlyTerminated,,,,True,1
+3838682,2023-04-17T19:00:00+00:00,True,GB1,,31,Leeds United,399,Liverpool FC,31,1-6,none,none,RegularlyTerminated,,,,True,1
+3838667,2023-04-22T14:00:00+00:00,True,GB1,,32,Liverpool FC,31,Nottingham Forest,703,3-2,none,none,RegularlyTerminated,,,,True,1
+3838655,2023-04-26T18:45:00+00:00,True,GB1,,33,West Ham United,379,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+3838641,2023-04-30T15:30:00+00:00,True,GB1,,34,Liverpool FC,31,Tottenham Hotspur,148,4-3,none,none,RegularlyTerminated,,,,True,1
+3838716,2023-05-03T19:00:00+00:00,True,GB1,,28,Liverpool FC,31,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,,True,1
+3838626,2023-05-06T16:30:00+00:00,True,GB1,,35,Liverpool FC,31,Brentford FC,1148,1-0,none,none,RegularlyTerminated,,,,True,1
+3838620,2023-05-15T19:00:00+00:00,True,GB1,,36,Leicester City,1003,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+3838606,2023-05-20T14:00:00+00:00,True,GB1,,37,Liverpool FC,31,Aston Villa,405,1-1,none,none,RegularlyTerminated,,,,True,1
+4087932,2023-08-13T15:30:00+00:00,True,GB1,,1,Chelsea FC,631,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+4087937,2023-08-19T14:00:00+00:00,True,GB1,,2,Liverpool FC,31,AFC Bournemouth,989,3-1,none,none,RegularlyTerminated,,,,True,1
+4087952,2023-08-27T15:30:00+00:00,True,GB1,,3,Newcastle United,762,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+4172113,2023-09-21T16:45:00+00:00,True,EL,Group E,1,LASK,413,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+4095068,2023-09-24T13:00:00+00:00,True,GB1,,6,Liverpool FC,31,West Ham United,379,3-1,none,none,RegularlyTerminated,,,,True,1
+4095143,2023-09-30T16:30:00+00:00,True,GB1,,7,Tottenham Hotspur,148,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+4095147,2023-10-08T13:00:00+00:00,True,GB1,,8,Brighton & Hove Albion,1237,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4095160,2023-10-21T11:30:00+00:00,True,GB1,,9,Liverpool FC,31,Everton FC,29,2-0,none,none,RegularlyTerminated,,,,True,1
+4095172,2023-10-29T14:00:00+00:00,True,GB1,,10,Liverpool FC,31,Nottingham Forest,703,3-0,none,none,RegularlyTerminated,,,,True,1
+4095180,2023-11-05T16:30:00+00:00,True,GB1,,11,Luton Town,1031,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+4095192,2023-11-12T14:00:00+00:00,True,GB1,,12,Liverpool FC,31,Brentford FC,1148,3-0,none,none,RegularlyTerminated,,,,True,1
+4095201,2023-11-25T12:30:00+00:00,True,GB1,,13,Manchester City,281,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+4095211,2023-12-03T14:00:00+00:00,True,GB1,,14,Liverpool FC,31,Fulham FC,931,4-3,none,none,RegularlyTerminated,,,,True,1
+4095221,2023-12-06T19:30:00+00:00,True,GB1,,15,Sheffield United,350,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+4095228,2023-12-09T12:30:00+00:00,True,GB1,,16,Crystal Palace,873,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+4095241,2023-12-17T16:30:00+00:00,True,GB1,,17,Liverpool FC,31,Manchester United,985,0-0,none,none,RegularlyTerminated,,,,True,1
+4221837,2023-12-20T20:00:00+00:00,True,CGB,Quarter-Finals,5,Liverpool FC,31,West Ham United,379,5-1,none,none,RegularlyTerminated,,,,True,1
+4095249,2023-12-23T17:30:00+00:00,True,GB1,,18,Liverpool FC,31,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,,True,1
+4095260,2023-12-26T17:30:00+00:00,True,GB1,,19,Burnley FC,1132,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+4095269,2024-01-01T20:00:00+00:00,True,GB1,,20,Liverpool FC,31,Newcastle United,762,4-2,none,none,RegularlyTerminated,,,,True,1
+4246516,2024-01-10T20:00:00+00:00,True,CGB,Semi-Finals 1st Leg,6,Liverpool FC,31,Fulham FC,931,2-1,none,none,RegularlyTerminated,2nd,4246518,1-1,True,1
+4095276,2024-01-21T16:30:00+00:00,True,GB1,,21,AFC Bournemouth,989,Liverpool FC,31,0-4,none,none,RegularlyTerminated,,,,True,1
+4246518,2024-01-24T20:00:00+00:00,True,CGB,Semi-Finals 2nd Leg,7,Fulham FC,931,Liverpool FC,31,1-1,none,none,RegularlyTerminated,1st,4246516,2-1,True,1
+4269001,2024-01-28T14:30:00+00:00,True,FAC,Fourth Round,7,Liverpool FC,31,Norwich City,1123,5-2,none,none,RegularlyTerminated,,,,True,1
+4095294,2024-01-31T20:15:00+00:00,True,GB1,,22,Liverpool FC,31,Chelsea FC,631,4-1,none,none,RegularlyTerminated,,,,True,1
+4095297,2024-02-04T16:30:00+00:00,True,GB1,,23,Arsenal FC,11,Liverpool FC,31,3-1,none,none,RegularlyTerminated,,,,True,1
+4095313,2024-02-10T15:00:00+00:00,True,GB1,,24,Liverpool FC,31,Burnley FC,1132,3-1,none,none,RegularlyTerminated,,,,True,1
+4095320,2024-02-17T12:30:00+00:00,True,GB1,,25,Brentford FC,1148,Liverpool FC,31,1-4,none,none,RegularlyTerminated,,,,True,1
+4095336,2024-02-21T19:30:00+00:00,True,GB1,,26,Liverpool FC,31,Luton Town,1031,4-1,none,none,RegularlyTerminated,,,,True,1
+4273822,2024-02-25T15:00:00+00:00,True,CGB,Final,8,Chelsea FC,631,Liverpool FC,31,0-1,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+4285025,2024-02-28T20:00:00+00:00,True,FAC,Fifth Round,9,Liverpool FC,31,Southampton FC,180,3-0,none,none,RegularlyTerminated,,,,True,1
+4095347,2024-03-02T15:00:00+00:00,True,GB1,,27,Nottingham Forest,703,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4295483,2024-03-07T17:45:00+00:00,True,EL,Last 16 1st Leg,9,AC Sparta Praha,197,Liverpool FC,31,1-5,none,none,RegularlyTerminated,2nd,4295490,6-1,True,1
+4095356,2024-03-10T15:45:00+00:00,True,GB1,,28,Liverpool FC,31,Manchester City,281,1-1,none,none,RegularlyTerminated,,,,True,1
+4295490,2024-03-14T20:00:00+00:00,True,EL,Last 16 2nd Leg,10,Liverpool FC,31,AC Sparta Praha,197,6-1,none,none,RegularlyTerminated,1st,4295483,1-5,True,1
+4300788,2024-03-17T15:30:00+00:00,True,FAC,Quarter-Finals,10,Manchester United,985,Liverpool FC,31,4-3,n.V.,after_extra_time,RegularlyTerminated,,,,True,1
+4095374,2024-03-31T13:00:00+00:00,True,GB1,,30,Liverpool FC,31,Brighton & Hove Albion,1237,2-1,none,none,RegularlyTerminated,,,,True,1
+4095388,2024-04-04T18:30:00+00:00,True,GB1,,31,Liverpool FC,31,Sheffield United,350,3-1,none,none,RegularlyTerminated,,,,True,1
+4095396,2024-04-07T14:30:00+00:00,True,GB1,,32,Manchester United,985,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4312040,2024-04-11T19:00:00+00:00,True,EL,Quarter-Finals 1st Leg,11,Liverpool FC,31,Atalanta BC,800,0-3,none,none,RegularlyTerminated,2nd,4312044,0-1,True,1
+4095405,2024-04-14T13:00:00+00:00,True,GB1,,33,Liverpool FC,31,Crystal Palace,873,0-1,none,none,RegularlyTerminated,,,,True,1
+4312044,2024-04-18T19:00:00+00:00,True,EL,Quarter-Finals 2nd Leg,12,Atalanta BC,800,Liverpool FC,31,0-1,none,none,RegularlyTerminated,1st,4312040,0-3,True,1
+4095414,2024-04-21T15:30:00+00:00,True,GB1,,34,Fulham FC,931,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+4095364,2024-04-24T19:00:00+00:00,True,GB1,,29,Everton FC,29,Liverpool FC,31,2-0,none,none,RegularlyTerminated,,,,True,1
+4095428,2024-04-27T11:30:00+00:00,True,GB1,,35,West Ham United,379,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4095436,2024-05-05T15:30:00+00:00,True,GB1,,36,Liverpool FC,31,Tottenham Hotspur,148,4-2,none,none,RegularlyTerminated,,,,True,1
+4095442,2024-05-13T19:00:00+00:00,True,GB1,,37,Aston Villa,405,Liverpool FC,31,3-3,none,none,RegularlyTerminated,,,,True,1
+4095458,2024-05-19T15:00:00+00:00,True,GB1,,38,Liverpool FC,31,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,,True,1
+4361262,2024-08-17T11:30:00+00:00,True,GB1,,1,Ipswich Town,677,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+4361276,2024-08-25T15:30:00+00:00,True,GB1,,2,Liverpool FC,31,Brentford FC,1148,2-0,none,none,RegularlyTerminated,,,,True,1
+4361296,2024-09-01T15:00:00+00:00,True,GB1,,3,Manchester United,985,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+4361355,2024-09-14T14:00:00+00:00,True,GB1,,4,Liverpool FC,31,Nottingham Forest,703,0-1,none,none,RegularlyTerminated,,,,True,1
+4445100,2024-09-17T19:00:00+00:00,True,CL,Group Stage,1,AC Milan,5,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+4361365,2024-09-21T14:00:00+00:00,True,GB1,,5,Liverpool FC,31,AFC Bournemouth,989,3-0,none,none,RegularlyTerminated,,,,True,1
+4361379,2024-09-28T16:30:00+00:00,True,GB1,,6,Wolverhampton Wanderers,543,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+4445050,2024-10-02T19:00:00+00:00,True,CL,Group Stage,2,Liverpool FC,31,Bologna FC 1909,1025,2-0,none,none,RegularlyTerminated,,,,True,1
+4361385,2024-10-05T11:30:00+00:00,True,GB1,,7,Crystal Palace,873,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4361393,2024-10-20T15:30:00+00:00,True,GB1,,8,Liverpool FC,31,Chelsea FC,631,2-1,none,none,RegularlyTerminated,,,,True,1
+4445060,2024-10-23T19:00:00+00:00,True,CL,Group Stage,3,RB Leipzig,23826,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4361400,2024-10-27T16:30:00+00:00,True,GB1,,9,Arsenal FC,11,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4361413,2024-11-02T15:00:00+00:00,True,GB1,,10,Liverpool FC,31,Brighton & Hove Albion,1237,2-1,none,none,RegularlyTerminated,,,,True,1
+4445048,2024-11-05T20:00:00+00:00,True,CL,Group Stage,4,Liverpool FC,31,Bayer 04 Leverkusen,15,4-0,none,none,RegularlyTerminated,,,,True,1
+4361424,2024-11-09T20:00:00+00:00,True,GB1,,11,Liverpool FC,31,Aston Villa,405,2-0,none,none,RegularlyTerminated,,,,True,1
+4361439,2024-11-24T14:00:00+00:00,True,GB1,,12,Southampton FC,180,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+4445047,2024-11-27T20:00:00+00:00,True,CL,Group Stage,5,Liverpool FC,31,Real Madrid,418,2-0,none,none,RegularlyTerminated,,,,True,1
+4361444,2024-12-01T16:00:00+00:00,True,GB1,,13,Liverpool FC,31,Manchester City,281,2-0,none,none,RegularlyTerminated,,,,True,1
+4361458,2024-12-04T19:30:00+00:00,True,GB1,,14,Newcastle United,762,Liverpool FC,31,3-3,none,none,RegularlyTerminated,,,,True,1
+4445168,2024-12-10T17:45:00+00:00,True,CL,Group Stage,6,Girona FC,12321,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4361474,2024-12-14T15:00:00+00:00,True,GB1,,16,Liverpool FC,31,Fulham FC,931,2-2,none,none,RegularlyTerminated,,,,True,1
+4361488,2024-12-22T16:30:00+00:00,True,GB1,,17,Tottenham Hotspur,148,Liverpool FC,31,3-6,none,none,RegularlyTerminated,,,,True,1
+4361494,2024-12-26T20:00:00+00:00,True,GB1,,18,Liverpool FC,31,Leicester City,1003,3-1,none,none,RegularlyTerminated,,,,True,1
+4361509,2024-12-29T17:15:00+00:00,True,GB1,,19,West Ham United,379,Liverpool FC,31,0-5,none,none,RegularlyTerminated,,,,True,1
+4361514,2025-01-05T16:30:00+00:00,True,GB1,,20,Liverpool FC,31,Manchester United,985,2-2,none,none,RegularlyTerminated,,,,True,1
+4515928,2025-01-08T20:00:00+00:00,True,CGB,Semi-Finals 1st Leg,6,Tottenham Hotspur,148,Liverpool FC,31,1-0,none,none,RegularlyTerminated,2nd,4515930,4-0,True,1
+4361525,2025-01-14T20:00:00+00:00,True,GB1,,21,Nottingham Forest,703,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+4362729,2025-01-18T15:00:00+00:00,True,GB1,,22,Brentford FC,1148,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+4445049,2025-01-21T20:00:00+00:00,True,CL,Group Stage,7,Liverpool FC,31,LOSC Lille,1082,2-1,none,none,RegularlyTerminated,,,,True,1
+4362743,2025-01-25T15:00:00+00:00,True,GB1,,23,Liverpool FC,31,Ipswich Town,677,4-1,none,none,RegularlyTerminated,,,,True,1
+4362748,2025-02-01T15:00:00+00:00,True,GB1,,24,AFC Bournemouth,989,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+4515930,2025-02-06T20:00:00+00:00,True,CGB,Semi-Finals 2nd Leg,7,Liverpool FC,31,Tottenham Hotspur,148,4-0,none,none,RegularlyTerminated,1st,4515928,1-0,True,1
+4361463,2025-02-12T19:30:00+00:00,True,GB1,,15,Everton FC,29,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4362763,2025-02-16T14:00:00+00:00,True,GB1,,25,Liverpool FC,31,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+4362800,2025-02-19T19:30:00+00:00,True,GB1,,29,Aston Villa,405,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4362775,2025-02-23T16:30:00+00:00,True,GB1,,26,Manchester City,281,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+4362786,2025-02-26T20:15:00+00:00,True,GB1,,27,Liverpool FC,31,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,,True,1
+4547603,2025-03-05T20:00:00+00:00,True,CL,Last 16 1st Leg,11,Paris Saint-Germain,583,Liverpool FC,31,0-1,none,none,RegularlyTerminated,2nd,4547604,1-5,True,1
+4362792,2025-03-08T15:00:00+00:00,True,GB1,,28,Liverpool FC,31,Southampton FC,180,3-1,none,none,RegularlyTerminated,,,,True,1
+4547604,2025-03-11T20:00:00+00:00,True,CL,Last 16 2nd Leg,12,Liverpool FC,31,Paris Saint-Germain,583,1-5,n.E.,after_shootout,RegularlyTerminated,1st,4547603,0-1,True,1
+4560625,2025-03-16T16:30:00+00:00,True,CGB,Final,8,Liverpool FC,31,Newcastle United,762,1-2,none,none,RegularlyTerminated,,,,True,1
+4362817,2025-04-02T19:00:00+00:00,True,GB1,,30,Liverpool FC,31,Everton FC,29,1-0,none,none,RegularlyTerminated,,,,True,1
+4362822,2025-04-06T13:00:00+00:00,True,GB1,,31,Fulham FC,931,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+4362832,2025-04-13T13:00:00+00:00,True,GB1,,32,Liverpool FC,31,West Ham United,379,2-1,none,none,RegularlyTerminated,,,,True,1
+4362844,2025-04-20T15:30:00+00:00,True,GB1,,33,Leicester City,1003,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4362852,2025-04-27T15:30:00+00:00,True,GB1,,34,Liverpool FC,31,Tottenham Hotspur,148,5-1,none,none,RegularlyTerminated,,,,True,1
+4362862,2025-05-04T15:30:00+00:00,True,GB1,,35,Chelsea FC,631,Liverpool FC,31,3-1,none,none,RegularlyTerminated,,,,True,1
+4362871,2025-05-11T15:30:00+00:00,True,GB1,,36,Liverpool FC,31,Arsenal FC,11,2-2,none,none,RegularlyTerminated,,,,True,1
+4361533,2025-05-25T15:00:00+00:00,True,GB1,,38,Liverpool FC,31,Crystal Palace,873,1-1,none,none,RegularlyTerminated,,,,True,1
+4703996,2025-08-10T14:00:00+00:00,True,GBCS,Final,1,Crystal Palace,873,Liverpool FC,31,5-4,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+4625774,2025-08-15T19:00:00+00:00,True,GB1,,1,Liverpool FC,31,AFC Bournemouth,989,4-2,none,none,RegularlyTerminated,,,,True,1
+4625785,2025-08-25T19:00:00+00:00,True,GB1,,2,Newcastle United,762,Liverpool FC,31,2-3,none,none,RegularlyTerminated,,,,True,1
+4625798,2025-08-31T15:30:00+00:00,True,GB1,,3,Liverpool FC,31,Arsenal FC,11,1-0,none,none,RegularlyTerminated,,,,True,1
+4625807,2025-09-14T13:00:00+00:00,True,GB1,,4,Burnley FC,1132,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4717479,2025-09-17T19:00:00+00:00,True,CL,Group Stage,1,Liverpool FC,31,Atlético de Madrid,13,3-2,none,none,RegularlyTerminated,,,,True,1
+4625819,2025-09-20T11:30:00+00:00,True,GB1,,5,Liverpool FC,31,Everton FC,29,2-1,none,none,RegularlyTerminated,,,,True,1
+4625827,2025-09-27T14:00:00+00:00,True,GB1,,6,Crystal Palace,873,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+4715117,2025-09-30T19:00:00+00:00,True,CL,Group Stage,2,Galatasaray,141,Liverpool FC,31,1-0,none,none,RegularlyTerminated,,,,True,1
+4625838,2025-10-04T16:30:00+00:00,True,GB1,,7,Chelsea FC,631,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+4625848,2025-10-19T15:30:00+00:00,True,GB1,,8,Liverpool FC,31,Manchester United,985,1-2,none,none,RegularlyTerminated,,,,True,1
+4715006,2025-10-22T19:00:00+00:00,True,CL,Group Stage,3,Eintracht Frankfurt,24,Liverpool FC,31,1-5,none,none,RegularlyTerminated,,,,True,1
+4625857,2025-10-25T19:00:00+00:00,True,GB1,,9,Brentford FC,1148,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+4625868,2025-11-01T20:00:00+00:00,True,GB1,,10,Liverpool FC,31,Aston Villa,405,2-0,none,none,RegularlyTerminated,,,,True,1
+4714990,2025-11-04T20:00:00+00:00,True,CL,Group Stage,4,Liverpool FC,31,Real Madrid,418,1-0,none,none,RegularlyTerminated,,,,True,1
+4625879,2025-11-09T16:30:00+00:00,True,GB1,,11,Manchester City,281,Liverpool FC,31,3-0,none,none,RegularlyTerminated,,,,True,1
+4625890,2025-11-22T15:00:00+00:00,True,GB1,,12,Liverpool FC,31,Nottingham Forest,703,0-3,none,none,RegularlyTerminated,,,,True,1
+4715066,2025-11-26T20:00:00+00:00,True,CL,Group Stage,5,Liverpool FC,31,PSV Eindhoven,383,1-4,none,none,RegularlyTerminated,,,,True,1
+4625903,2025-11-30T14:05:00+00:00,True,GB1,,13,West Ham United,379,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+4625910,2025-12-03T20:00:00+00:00,True,GB1,,14,Liverpool FC,31,Sunderland AFC,289,1-1,none,none,RegularlyTerminated,,,,True,1
+4625919,2025-12-06T17:30:00+00:00,True,GB1,,15,Leeds United,399,Liverpool FC,31,3-3,none,none,RegularlyTerminated,,,,True,1
+4715058,2025-12-09T20:00:00+00:00,True,CL,Group Stage,6,Inter Milan,46,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4625929,2025-12-13T15:00:00+00:00,True,GB1,,16,Liverpool FC,31,Brighton & Hove Albion,1237,2-0,none,none,RegularlyTerminated,,,,True,1
+4625942,2025-12-20T17:30:00+00:00,True,GB1,,17,Tottenham Hotspur,148,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+4625949,2025-12-27T15:00:00+00:00,True,GB1,,18,Liverpool FC,31,Wolverhampton Wanderers,543,2-1,none,none,RegularlyTerminated,,,,True,1
+4625959,2026-01-01T17:30:00+00:00,True,GB1,,19,Liverpool FC,31,Leeds United,399,0-0,none,none,RegularlyTerminated,,,,True,1
+4625968,2026-01-04T15:00:00+00:00,True,GB1,,20,Fulham FC,931,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4625998,2026-01-08T20:00:00+00:00,True,GB1,,21,Arsenal FC,11,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,,True,1
+4788528,2026-01-12T19:45:00+00:00,True,FAC,Third Round,3,Liverpool FC,31,Barnsley FC,349,4-1,none,none,RegularlyTerminated,,,,True,1
+4626012,2026-01-17T15:00:00+00:00,True,GB1,,22,Liverpool FC,31,Burnley FC,1132,1-1,none,none,RegularlyTerminated,,,,True,1
+4715024,2026-01-21T20:00:00+00:00,True,CL,Group Stage,7,Olympique Marseille,244,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+4626019,2026-01-24T17:30:00+00:00,True,GB1,,23,AFC Bournemouth,989,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+4715104,2026-01-28T20:00:00+00:00,True,CL,Group Stage,8,Liverpool FC,31,Qarabağ FK,10625,6-0,none,none,RegularlyTerminated,,,,True,1
+4626032,2026-01-31T20:00:00+00:00,True,GB1,,24,Liverpool FC,31,Newcastle United,762,4-1,none,none,RegularlyTerminated,,,,True,1
+4626044,2026-02-08T16:30:00+00:00,True,GB1,,25,Liverpool FC,31,Manchester City,281,1-2,none,none,RegularlyTerminated,,,,True,1
+4626055,2026-02-11T20:15:00+00:00,True,GB1,,26,Sunderland AFC,289,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4808369,2026-02-14T20:00:00+00:00,True,FAC,Fourth Round,4,Liverpool FC,31,Brighton & Hove Albion,1237,3-0,none,none,RegularlyTerminated,,,,True,1
+4626064,2026-02-22T14:00:00+00:00,True,GB1,,27,Nottingham Forest,703,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4626074,2026-02-28T15:00:00+00:00,True,GB1,,28,Liverpool FC,31,West Ham United,379,5-2,none,none,RegularlyTerminated,,,,True,1
+4626087,2026-03-03T20:15:00+00:00,True,GB1,,29,Wolverhampton Wanderers,543,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+4827502,2026-03-06T20:00:00+00:00,True,FAC,Round of 16,5,Wolverhampton Wanderers,543,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+4814355,2026-03-10T17:45:00+00:00,True,CL,Last 16 1st Leg,11,Galatasaray,141,Liverpool FC,31,1-0,none,none,RegularlyTerminated,2nd,4814363,4-0,True,1
+4626093,2026-03-15T16:30:00+00:00,True,GB1,,30,Liverpool FC,31,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,,True,1
+4814363,2026-03-18T20:00:00+00:00,True,CL,Last 16 2nd Leg,12,Liverpool FC,31,Galatasaray,141,4-0,none,none,RegularlyTerminated,1st,4814355,1-0,True,1
+4626100,2026-03-21T12:30:00+00:00,True,GB1,,31,Brighton & Hove Albion,1237,Liverpool FC,31,2-1,none,none,RegularlyTerminated,,,,True,1
+4844306,2026-04-04T11:45:00+00:00,True,FAC,Quarter-Finals,6,Manchester City,281,Liverpool FC,31,4-0,none,none,RegularlyTerminated,,,,True,1
+4814370,2026-04-08T19:00:00+00:00,True,CL,Quarter-Finals 1st Leg,13,Paris Saint-Germain,583,Liverpool FC,31,2-0,none,none,RegularlyTerminated,2nd,4814374,0-2,True,1
+4626113,2026-04-11T16:30:00+00:00,True,GB1,,32,Liverpool FC,31,Fulham FC,931,2-0,none,none,RegularlyTerminated,,,,True,1
+4814374,2026-04-14T19:00:00+00:00,True,CL,Quarter-Finals 2nd Leg,14,Liverpool FC,31,Paris Saint-Germain,583,0-2,none,none,RegularlyTerminated,1st,4814370,2-0,True,1
+4626122,2026-04-19T13:00:00+00:00,True,GB1,,33,Everton FC,29,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+4626133,2026-04-25T14:00:00+00:00,True,GB1,,34,Liverpool FC,31,Crystal Palace,873,3-1,none,none,RegularlyTerminated,,,,True,1
+4626145,2026-05-03T14:30:00+00:00,True,GB1,,35,Manchester United,985,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+4626152,2026-05-09T11:30:00+00:00,True,GB1,,36,Liverpool FC,31,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,,True,1
+4626159,2026-05-15T19:00:00+00:00,True,GB1,,37,Aston Villa,405,Liverpool FC,31,4-2,none,none,RegularlyTerminated,,,,True,1
+4626172,2026-05-24T15:00:00+00:00,True,GB1,,38,Liverpool FC,31,Brentford FC,1148,1-1,none,none,RegularlyTerminated,,,,True,1
+4899190,2026-08-23T15:30:00+00:00,True,GB1,,1,Newcastle United,762,Liverpool FC,31,2-2,none,none,RegularlyTerminated,,,,True,1
+4899198,2026-08-29T11:30:00+00:00,True,GB1,,2,Liverpool FC,31,Nottingham Forest,703,2-2,none,none,RegularlyTerminated,,,,True,1
+4899273,2026-09-04T19:00:00+00:00,True,GB1,,3,Ipswich Town,677,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,,True,1
+5035868,2026-09-09T19:00:00+00:00,True,CL,Group Stage,1,Liverpool FC,31,Atlético de Madrid,13,2-1,none,none,RegularlyTerminated,,,,True,1
+4899283,2026-09-12T14:00:00+00:00,True,GB1,,4,Liverpool FC,31,Fulham FC,931,0-0,none,none,RegularlyTerminated,,,,True,1
+4899287,2026-09-20T13:00:00+00:00,True,GB1,,5,AFC Bournemouth,989,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,,True,1
+4899304,2026-10-11T15:30:00+00:00,True,GB1,,6,Liverpool FC,31,Manchester City,281,0-3,none,none,RegularlyTerminated,,,,True,1
+5035979,2026-10-14T16:45:00+00:00,True,CL,Group Stage,2,LASK,413,Liverpool FC,31,3-6,none,none,RegularlyTerminated,,,,True,1
+4899308,2026-10-17T14:00:00+00:00,True,GB1,,7,Brentford FC,1148,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,,True,1
+5035870,2026-10-20T19:00:00+00:00,True,CL,Group Stage,3,Liverpool FC,31,Villarreal CF,1050,4-3,none,none,RegularlyTerminated,,,,True,1
+4899332,2026-10-25T14:00:00+00:00,True,GB1,,8,Liverpool FC,31,Brighton & Hove Albion,1237,2-0,none,none,RegularlyTerminated,,,,True,1
+5056518,2026-10-28T20:00:00+00:00,True,CGB,Round of 16,5,Liverpool FC,31,Chelsea FC,631,7-6,n.E.,after_shootout,RegularlyTerminated,,,,True,1
+4899341,2026-11-01T16:30:00+00:00,True,GB1,,9,Liverpool FC,31,Arsenal FC,11,0-1,none,none,RegularlyTerminated,,,,True,1
+5035951,2026-11-04T17:45:00+00:00,True,CL,Group Stage,4,Fenerbahce,36,Liverpool FC,31,3-2,none,none,RegularlyTerminated,,,,True,1
+4899347,2026-11-08T14:00:00+00:00,True,GB1,,10,Crystal Palace,873,Liverpool FC,31,1-3,none,none,RegularlyTerminated,,,,True,1
+4899361,2026-11-22T16:30:00+00:00,True,GB1,,11,Liverpool FC,31,Manchester United,985,4-0,none,none,RegularlyTerminated,,,,True,1
+5035916,2026-11-25T20:00:00+00:00,True,CL,Group Stage,5,Club Brugge KV,2282,Liverpool FC,31,0-3,none,none,RegularlyTerminated,,,,True,1
+4899368,2026-11-29T12:00:00+00:00,True,GB1,,12,Everton FC,29,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,,True,1
+4899389,2026-12-02T19:30:00+00:00,True,GB1,,13,Liverpool FC,31,Sunderland AFC,289,2-1,none,none,RegularlyTerminated,,,,True,1

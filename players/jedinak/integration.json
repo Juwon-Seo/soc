@@ -1,0 +1,32 @@
+{
+ "preset": "jedinak",
+ "name": "마일 예디낙",
+ "prefix": "JED",
+ "clubs": [
+  {"key": "sutjed", "name": "시드니 유나이티드", "short": "시드니 유나이티드", "years": "2001~2003", "until": "2004-07-01"},
+  {"key": "ccmjed", "name": "센트럴 코스트 매리너스", "short": "센트럴 코스트", "years": "2006~2009", "until": "2009-01-20"},
+  {"key": "gbajed", "name": "겐츨레르비를리이", "short": "겐츨레르비를리이", "years": "2009", "until": "2009-08-20"},
+  {"key": "antjed", "name": "안탈리아스포르 (임대)", "short": "안탈리아스포르", "years": "2009~2010", "until": "2010-07-01"},
+  {"key": "gbajed", "name": "겐츨레르비를리이", "short": "겐츨레르비를리이", "years": "2010~2011", "until": "2011-07-01"},
+  {"key": "cpfjed", "name": "크리스털 팰리스", "short": "팰리스", "years": "2011~2016", "until": "2016-08-17"},
+  {"key": "avljed", "name": "애스턴 빌라", "short": "빌라", "years": "2016~2019", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "DM",
+ "pos_sub": ["CM"],
+ "flag": "AU",
+ "retired": true,
+ "colors": {
+  "sutjed": ["#FF0000", "#FFFFFF", "#0000FF"],
+  "ccmjed": ["#FFD700", "#002B5C"],
+  "gbajed": ["#ED1C24", "#000000"],
+  "antjed": ["#E30A17", "#FFFFFF"],
+  "cpfjed": ["#1B458F", "#C4122E", "#FFFFFF"],
+  "avljed": ["#670E36", "#95BFE5"]
+ },
+ "hon": {
+  "t": {"LG": ["07/08 센트럴 코스트 매리너스(정규시즌)"]},
+  "o": [],
+  "a": {"EPOY": ["2014 AFC 올해의 해외파 선수 · AFC"], "FOY": ["2014 호주 (호주축구협회 선정, 크리스털 팰리스)", "13/14 호주 (선수협회 PFA 선정, 크리스털 팰리스)", "2013 호주 (호주축구협회 선정, 크리스털 팰리스)", "12/13 크리스털 팰리스", "07/08 센트럴 코스트 매리너스"], "XI": ["08/09 A리그 · PFA(선수협회)"]}
+ }
+}

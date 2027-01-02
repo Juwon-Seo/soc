@@ -1,0 +1,41 @@
+{
+ "preset": "sturridge",
+ "name": "다니엘 스터리지",
+ "prefix": "DST",
+ "clubs": [
+  {"key": "mcidst", "name": "맨체스터 시티", "short": "맨시티", "years": "2007~2009", "until": "2009-07-01"},
+  {"key": "chedst", "name": "첼시", "short": "첼시", "years": "2009~2013", "until": "2011-01-31"},
+  {"key": "boldst", "name": "볼턴 원더러스 (임대)", "short": "볼턴", "years": "2011", "until": "2011-07-01"},
+  {"key": "chedst", "name": "첼시", "short": "첼시", "years": "2009~2013", "until": "2013-01-02"},
+  {"key": "livdst", "name": "리버풀", "short": "리버풀", "years": "2013~2019", "until": "2018-01-29"},
+  {"key": "wbadst", "name": "웨스트 브로미치 앨비언 (임대)", "short": "웨스트 브로미치", "years": "2018", "until": "2018-07-01"},
+  {"key": "livdst", "name": "리버풀", "short": "리버풀", "years": "2013~2019", "until": "2019-07-01"},
+  {"key": "tradst", "name": "트라브존스포르", "short": "트라브존스포르", "years": "2019~2020", "until": "2020-07-01"},
+  {"key": "perdst", "name": "퍼스 글로리", "short": "퍼스", "years": "2021~2022", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["mcidst"], "jul1": []},
+ "pos": "CF",
+ "pos_sub": ["RW"],
+ "flag": "ENG",
+ "retired": true,
+ "colors": {
+  "mcidst": ["#6CADDE", "#FFFFFF", "#001B40"],
+  "chedst": ["#034694", "#FFFFFF", "#DBA111"],
+  "boldst": ["#FFFFFF", "#263C7E", "#CE1126"],
+  "livdst": ["#C8102E", "#FFFFFF"],
+  "wbadst": ["#122F67", "#FFFFFF"],
+  "tradst": ["#5A1129", "#00AEEF"],
+  "perdst": ["#582C83", "#F47920"]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "UCL": ["18/19 리버풀", "11/12 첼시"],
+   "LG": ["09/10 첼시"],
+   "DC": ["2012 첼시", "2010 첼시"]
+  },
+  "o": [],
+  "a": {"XI": ["13/14 프리미어리그 · PFA(선수협회)"]}
+ }
+}

@@ -1,0 +1,636 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_alder,stadium,city,home_coach,away_coach
+922187,2009-01-18T13:30:00+00:00,True,NL1,18,NEC Nijmegen,467,Ajax Amsterdam,610,2-4,none,none,RegularlyTerminated,,,True,bench,Goffertstadion,Nijmegen,2285,2148
+933670,2009-02-26T19:45:00+00:00,True,UEFA,9,Ajax Amsterdam,610,ACF Fiorentina,430,1-1,none,none,RegularlyTerminated,,,True,bench,Johan Cruijff ArenA,Amsterdam,2148,521
+937706,2009-03-12T19:45:00+00:00,True,UEFA,10,Olympique Marseille,244,Ajax Amsterdam,610,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""937714"", ""home"": 2, ""away"": 2, ""homeClubId"": ""610"", ""awayClubId"": ""244"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,CEPAC Vélodrome,Marseille,301,2148
+922268,2009-03-15T13:30:00+00:00,True,NL1,27,Ajax Amsterdam,610,De Graafschap Doetinchem,642,3-0,none,none,RegularlyTerminated,,,True,bench,Johan Cruijff ArenA,Amsterdam,2148,9382
+937714,2009-03-18T19:45:00+00:00,True,UEFA,11,Ajax Amsterdam,610,Olympique Marseille,244,2-2,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""937706"", ""home"": 2, ""away"": 1, ""homeClubId"": ""244"", ""awayClubId"": ""610"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Johan Cruijff ArenA,Amsterdam,2148,301
+922296,2009-04-12T14:30:00+00:00,True,NL1,30,Ajax Amsterdam,610,Willem II Tilburg,403,7-0,none,none,RegularlyTerminated,,,True,bench,Johan Cruijff ArenA,Amsterdam,2148,2234
+922314,2009-04-26T12:30:00+00:00,True,NL1,32,Ajax Amsterdam,610,AZ Alkmaar,1090,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,2148,2029
+922325,2009-05-10T12:30:00+00:00,True,NL1,34,Ajax Amsterdam,610,FC Twente Enschede,317,1-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,6210,458
+957477,2009-08-02T12:30:00+00:00,True,NL1,1,FC Groningen,202,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,512,500
+957480,2009-08-08T16:45:00+00:00,True,NL1,2,Ajax Amsterdam,610,RKC Waalwijk,235,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1270
+957492,2009-08-16T10:30:00+00:00,True,NL1,3,PSV Eindhoven,383,Ajax Amsterdam,610,4-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,1883,500
+966525,2009-08-20T18:45:00+00:00,True,ELQ,7,Ajax Amsterdam,610,Slovan Bratislava,540,5-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1222
+957512,2009-08-23T12:30:00+00:00,True,NL1,4,Ajax Amsterdam,610,Sparta Rotterdam,468,0-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1479
+957524,2009-08-30T14:30:00+00:00,True,NL1,5,Heracles Almelo,1304,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,1288,500
+958227,2009-09-13T12:30:00+00:00,True,NL1,6,Ajax Amsterdam,610,NAC Breda,132,6-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,505
+971861,2009-09-17T17:00:00+00:00,True,EL,1,Ajax Amsterdam,610,Politehnica Timisoara (- 2012),7074,0-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,4797
+958235,2009-09-20T12:30:00+00:00,True,NL1,7,VVV-Venlo,1426,Ajax Amsterdam,610,0-4,none,none,RegularlyTerminated,,,True,start,Seacon Stadion - De Koel ,Venlo,1478,500
+972565,2009-09-24T18:45:00+00:00,True,NLP,2,AGOVV Apeldoorn (- 2013),1389,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,"Sportpark ""Berg en Bos""",Apeldoorn,1886,500
+958242,2009-09-27T10:30:00+00:00,True,NL1,8,Ajax Amsterdam,610,ADO Den Haag,1268,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,31717
+971863,2009-10-01T19:05:00+00:00,True,EL,2,RSC Anderlecht,58,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),714,500
+959031,2009-10-04T10:30:00+00:00,True,NL1,9,Roda JC Kerkrade,192,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,1119,500
+959035,2009-10-17T16:45:00+00:00,True,NL1,10,Ajax Amsterdam,610,Willem II Tilburg,403,4-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,2234
+971866,2009-10-22T19:05:00+00:00,True,EL,3,Ajax Amsterdam,610,GNK Dinamo Zagreb,419,2-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,4756
+960451,2009-10-25T13:30:00+00:00,True,NL1,11,AZ Alkmaar,1090,Ajax Amsterdam,610,2-4,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Alkmaar,439,500
+960460,2009-11-01T11:30:00+00:00,True,NL1,12,Ajax Amsterdam,610,Feyenoord Rotterdam,234,5-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,2285
+971868,2009-11-05T18:00:00+00:00,True,EL,4,GNK Dinamo Zagreb,419,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Maksimir,Zagreb,4756,500
+960472,2009-11-08T15:30:00+00:00,True,NL1,13,FC Twente Enschede,317,Ajax Amsterdam,610,1-0,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,458,500
+960478,2009-11-22T13:30:00+00:00,True,NL1,14,Ajax Amsterdam,610,SC Heerenveen,306,5-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1873
+960488,2009-11-29T11:30:00+00:00,True,NL1,15,Vitesse Arnhem,499,Ajax Amsterdam,610,1-5,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,2334,500
+971869,2009-12-02T20:05:00+00:00,True,EL,5,Politehnica Timisoara (- 2012),7074,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,Dan Păltinişanu,Timişoara,4797,500
+960630,2009-12-06T11:30:00+00:00,True,NL1,16,FC Utrecht,200,Ajax Amsterdam,610,2-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,8165,500
+960636,2009-12-11T19:45:00+00:00,True,NL1,17,Ajax Amsterdam,610,NEC Nijmegen,467,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,499
+981836,2009-12-23T17:30:00+00:00,True,NLP,4,WHC Wezep,13391,Ajax Amsterdam,610,1-14,none,none,RegularlyTerminated,,,True,start,IJsseldelta Stadion,Zwolle,11803,500
+960651,2010-01-17T13:30:00+00:00,True,NL1,18,NAC Breda,132,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,505,500
+960659,2010-01-24T11:30:00+00:00,True,NL1,19,Ajax Amsterdam,610,AZ Alkmaar,1090,1-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,3
+989988,2010-01-27T17:30:00+00:00,True,NLP,5,Ajax Amsterdam,610,NEC Nijmegen,467,3-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,499
+960668,2010-01-31T11:30:00+00:00,True,NL1,20,Feyenoord Rotterdam,234,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,2285,500
+960692,2010-02-13T18:45:00+00:00,True,NL1,23,SC Heerenveen,306,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,3786,500
+988824,2010-02-18T18:00:00+00:00,True,EL,7,Ajax Amsterdam,610,Juventus FC,506,1-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,628
+960707,2010-02-21T13:30:00+00:00,True,NL1,24,Ajax Amsterdam,610,Vitesse Arnhem,499,4-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,2334
+988835,2010-02-25T20:05:00+00:00,True,EL,8,Juventus FC,506,Ajax Amsterdam,610,0-0,none,none,RegularlyTerminated,,,True,start,Olimpico Grande Torino,Torino,628,500
+960713,2010-02-28T11:30:00+00:00,True,NL1,25,Ajax Amsterdam,610,FC Utrecht,200,4-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,8165
+960721,2010-03-07T11:30:00+00:00,True,NL1,26,Sparta Rotterdam,468,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,True,start,Spartastadion Het Kasteel,Rotterdam,1479,500
+960734,2010-03-14T15:30:00+00:00,True,NL1,27,Ajax Amsterdam,610,PSV Eindhoven,383,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1883
+995196,2010-03-25T19:45:00+00:00,True,NLP,6,Go Ahead Eagles,1435,Ajax Amsterdam,610,0-6,none,none,RegularlyTerminated,,,True,start,De Adelaarshorst,Deventer,1430,500
+960752,2010-03-28T12:30:00+00:00,True,NL1,29,Ajax Amsterdam,610,FC Groningen,202,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,512
+960759,2010-04-04T10:30:00+00:00,True,NL1,30,ADO Den Haag,1268,Ajax Amsterdam,610,0-1,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,31717,500
+960769,2010-04-11T12:30:00+00:00,True,NL1,31,Ajax Amsterdam,610,VVV-Venlo,1426,7-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1478
+960774,2010-04-14T17:00:00+00:00,True,NL1,32,Willem II Tilburg,403,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,3697,500
+960780,2010-04-18T12:30:00+00:00,True,NL1,33,Ajax Amsterdam,610,Heracles Almelo,1304,4-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1288
+1009399,2010-04-25T12:00:00+00:00,True,NLP,7,Ajax Amsterdam,610,Feyenoord Rotterdam,234,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""1008054"", ""home"": 1, ""away"": 4, ""homeClubId"": ""234"", ""awayClubId"": ""610"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Johan Cruijff ArenA,Amsterdam,500,2285
+960794,2010-05-02T12:30:00+00:00,True,NL1,34,NEC Nijmegen,467,Ajax Amsterdam,610,1-4,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,499,500
+1008054,2010-05-06T16:00:00+00:00,True,NLP,8,Feyenoord Rotterdam,234,Ajax Amsterdam,610,1-4,none,none,RegularlyTerminated,"{""gameId"": ""1009399"", ""home"": 2, ""away"": 0, ""homeClubId"": ""610"", ""awayClubId"": ""234"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,2285,500
+1032672,2010-07-28T18:45:00+00:00,True,CLQ,5,Ajax Amsterdam,610,PAOK Thessaloniki,1091,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,8805
+1028820,2010-07-31T18:00:00+00:00,True,NLSC,1,Ajax Amsterdam,610,FC Twente Enschede,317,0-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,3729
+1032677,2010-08-04T18:45:00+00:00,True,CLQ,6,PAOK Thessaloniki,1091,Ajax Amsterdam,610,3-3,none,none,RegularlyTerminated,,,True,start,Toumba Stadium,Thessaloniki,8805,500
+1039092,2010-08-08T12:30:00+00:00,True,NL1,1,FC Groningen,202,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,2435,500
+1039095,2010-08-14T16:45:00+00:00,True,NL1,2,Ajax Amsterdam,610,Vitesse Arnhem,499,4-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,2334
+1039108,2010-08-21T18:45:00+00:00,True,NL1,3,Ajax Amsterdam,610,Roda JC Kerkrade,192,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1119
+1042736,2010-08-25T18:45:00+00:00,True,CLQ,8,Ajax Amsterdam,610,Dynamo Kyiv,338,2-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1581
+1039117,2010-08-29T10:30:00+00:00,True,NL1,4,De Graafschap Doetinchem,642,Ajax Amsterdam,610,0-5,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,9382,500
+1039127,2010-09-11T16:45:00+00:00,True,NL1,5,Ajax Amsterdam,610,Willem II Tilburg,403,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,5692
+1050080,2010-09-15T18:45:00+00:00,True,CL,1,Real Madrid,418,Ajax Amsterdam,610,2-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,781,500
+1039135,2010-09-19T10:30:00+00:00,True,NL1,6,Feyenoord Rotterdam,234,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,2285,500
+1039144,2010-09-25T18:45:00+00:00,True,NL1,7,FC Twente Enschede,317,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,3729,500
+1050088,2010-09-28T18:45:00+00:00,True,CL,2,Ajax Amsterdam,610,AC Milan,5,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,7671
+1039152,2010-10-03T10:30:00+00:00,True,NL1,8,Ajax Amsterdam,610,FC Utrecht,200,1-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,8165
+1050130,2010-11-03T19:45:00+00:00,True,CL,4,AJ Auxerre,290,Ajax Amsterdam,610,2-1,none,none,RegularlyTerminated,,,True,start,Stade de l'Abbé-Deschamps,Auxerre,1230,500
+1062325,2010-11-11T17:45:00+00:00,True,NLP,4,Ajax Amsterdam,610,SC Veendam (- 2013),1284,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,2144
+1039220,2010-11-20T19:45:00+00:00,True,NL1,15,Ajax Amsterdam,610,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,1883
+1050138,2010-11-23T19:45:00+00:00,True,CL,5,Ajax Amsterdam,610,Real Madrid,418,0-4,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,781
+1039227,2010-11-28T13:30:00+00:00,True,NL1,16,VVV-Venlo,1426,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Seacon Stadion - De Koel ,Venlo,1478,500
+1039237,2010-12-04T17:45:00+00:00,True,NL1,17,Ajax Amsterdam,610,NEC Nijmegen,467,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,500,499
+1050161,2010-12-08T19:45:00+00:00,True,CL,6,AC Milan,5,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Giuseppe Meazza,Milano,7671,8371
+1039244,2010-12-12T11:30:00+00:00,True,NL1,18,Vitesse Arnhem,499,Ajax Amsterdam,610,0-1,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,16562,8371
+1063135,2010-12-23T19:45:00+00:00,True,NLP,5,Ajax Amsterdam,610,AZ Alkmaar,1090,1-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1288
+1039253,2011-01-19T19:45:00+00:00,True,NL1,19,Ajax Amsterdam,610,Feyenoord Rotterdam,234,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,2285
+1039262,2011-01-23T11:30:00+00:00,True,NL1,20,FC Utrecht,200,Ajax Amsterdam,610,3-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,8165,8371
+1074096,2011-01-27T19:45:00+00:00,True,NLP,6,Ajax Amsterdam,610,NAC Breda,132,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3200
+1039276,2011-01-30T13:30:00+00:00,True,NL1,21,NAC Breda,132,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,3200,8371
+1039277,2011-02-04T19:45:00+00:00,True,NL1,22,Ajax Amsterdam,610,De Graafschap Doetinchem,642,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,9382
+1039292,2011-02-13T13:30:00+00:00,True,NL1,23,Roda JC Kerkrade,192,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,1119,8371
+1069768,2011-02-17T18:00:00+00:00,True,EL,7,RSC Anderlecht,58,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),714,8371
+1039323,2011-02-20T13:30:00+00:00,True,NL1,24,Ajax Amsterdam,610,VVV-Venlo,1426,1-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,2199
+1069791,2011-02-24T20:05:00+00:00,True,EL,8,Ajax Amsterdam,610,RSC Anderlecht,58,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,714
+1039332,2011-02-27T13:30:00+00:00,True,NL1,25,PSV Eindhoven,383,Ajax Amsterdam,610,0-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,1883,8371
+1039343,2011-03-06T15:30:00+00:00,True,NL1,26,Ajax Amsterdam,610,AZ Alkmaar,1090,4-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1288
+1081198,2011-03-10T20:05:00+00:00,True,EL,9,Ajax Amsterdam,610,Spartak Moscow,232,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""1081206"", ""home"": 3, ""away"": 0, ""homeClubId"": ""232"", ""awayClubId"": ""610"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Johan Cruijff ArenA,Amsterdam,8371,9879
+1039350,2011-03-13T13:30:00+00:00,True,NL1,27,Willem II Tilburg,403,Ajax Amsterdam,610,1-3,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,5692,8371
+1081206,2011-03-17T18:00:00+00:00,True,EL,10,Spartak Moscow,232,Ajax Amsterdam,610,3-0,none,none,RegularlyTerminated,"{""gameId"": ""1081198"", ""home"": 0, ""away"": 1, ""homeClubId"": ""610"", ""awayClubId"": ""232"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Luzhniki Stadium,Moscow,9879,8371
+1039359,2011-03-20T11:30:00+00:00,True,NL1,28,ADO Den Haag,1268,Ajax Amsterdam,610,3-2,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,1886,8371
+1039410,2011-04-17T12:30:00+00:00,True,NL1,31,NEC Nijmegen,467,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,499,8371
+1039431,2011-04-24T12:30:00+00:00,True,NL1,32,Ajax Amsterdam,610,Excelsior Rotterdam,798,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3801
+1039452,2011-05-01T12:30:00+00:00,True,NL1,33,SC Heerenveen,306,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,512,8371
+1082921,2011-05-08T16:00:00+00:00,True,NLP,8,FC Twente Enschede,317,Ajax Amsterdam,610,3-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,3729,8371
+1039465,2011-05-15T12:30:00+00:00,True,NL1,34,Ajax Amsterdam,610,FC Twente Enschede,317,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3729
+1124137,2011-07-30T18:00:00+00:00,True,NLSC,1,Ajax Amsterdam,610,FC Twente Enschede,317,1-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,501
+1124550,2011-08-07T12:30:00+00:00,True,NL1,1,De Graafschap Doetinchem,642,Ajax Amsterdam,610,1-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,1430,8371
+1124561,2011-08-14T12:30:00+00:00,True,NL1,2,Ajax Amsterdam,610,SC Heerenveen,306,5-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,512
+1124569,2011-08-21T12:30:00+00:00,True,NL1,3,VVV-Venlo,1426,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Seacon Stadion - De Koel ,Venlo,2929,8371
+1124572,2011-08-26T18:00:00+00:00,True,NL1,4,Ajax Amsterdam,610,Vitesse Arnhem,499,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1886
+1124585,2011-09-10T18:45:00+00:00,True,NL1,5,Heracles Almelo,1304,Ajax Amsterdam,610,2-3,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,1269,8371
+1141855,2011-09-14T18:45:00+00:00,True,CL,1,Ajax Amsterdam,610,Olympique Lyon,1041,0-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3736
+1124598,2011-09-18T10:30:00+00:00,True,NL1,6,PSV Eindhoven,383,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,1883,8371
+1141818,2011-09-21T16:45:00+00:00,True,NLP,2,VV Noordwijk,7474,Ajax Amsterdam,610,1-3,none,none,RegularlyTerminated,,,True,start,"Sportpark ""Duinwetering""",Noordwijk,35046,8371
+1124601,2011-09-24T18:45:00+00:00,True,NL1,7,Ajax Amsterdam,610,FC Twente Enschede,317,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,501
+1141863,2011-09-27T18:45:00+00:00,True,CL,2,Real Madrid,418,Ajax Amsterdam,610,3-0,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,781,8371
+1124615,2011-10-02T12:30:00+00:00,True,NL1,8,FC Groningen,202,Ajax Amsterdam,610,1-0,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,2435,8371
+1124617,2011-10-15T16:45:00+00:00,True,NL1,9,Ajax Amsterdam,610,AZ Alkmaar,1090,2-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1288
+1141879,2011-10-18T18:45:00+00:00,True,CL,3,GNK Dinamo Zagreb,419,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Maksimir,Zagreb,4756,8371
+1124634,2011-10-23T10:30:00+00:00,True,NL1,10,Ajax Amsterdam,610,Feyenoord Rotterdam,234,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,439
+1152193,2011-10-26T18:45:00+00:00,True,NLP,3,Roda JC Kerkrade,192,Ajax Amsterdam,610,2-4,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,1119,8371
+1124637,2011-10-29T16:45:00+00:00,True,NL1,11,Roda JC Kerkrade,192,Ajax Amsterdam,610,0-4,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,1119,8371
+1141903,2011-11-02T19:45:00+00:00,True,CL,4,Ajax Amsterdam,610,GNK Dinamo Zagreb,419,4-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,4756
+1124649,2011-11-06T11:30:00+00:00,True,NL1,12,FC Utrecht,200,Ajax Amsterdam,610,6-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,3193,8371
+1124653,2011-11-19T19:45:00+00:00,True,NL1,13,Ajax Amsterdam,610,NAC Breda,132,2-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3200
+1141917,2011-11-22T19:45:00+00:00,True,CL,5,Olympique Lyon,1041,Ajax Amsterdam,610,0-0,none,none,RegularlyTerminated,,,True,start,Stade de Gerland,Lyon,3736,8371
+1124670,2011-11-27T13:30:00+00:00,True,NL1,14,NEC Nijmegen,467,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,3801,8371
+1124675,2011-12-03T19:45:00+00:00,True,NL1,15,Ajax Amsterdam,610,Excelsior Rotterdam,798,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,19477
+1160902,2012-01-19T13:30:00+00:00,True,NLP,4,Ajax Amsterdam,610,AZ Alkmaar,1090,2-3,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1288
+1124706,2012-01-22T13:30:00+00:00,True,NL1,18,AZ Alkmaar,1090,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Alkmaar,1288,8371
+1124728,2012-02-11T19:45:00+00:00,True,NL1,21,NAC Breda,132,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,3200,8371
+1182342,2012-02-16T18:00:00+00:00,True,EL,9,Ajax Amsterdam,610,Manchester United,985,0-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,4
+1124740,2012-02-19T13:30:00+00:00,True,NL1,22,Ajax Amsterdam,610,NEC Nijmegen,467,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3801
+1182355,2012-02-23T20:05:00+00:00,True,EL,10,Manchester United,985,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,8371
+1124748,2012-02-26T11:30:00+00:00,True,NL1,23,Excelsior Rotterdam,798,Ajax Amsterdam,610,1-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""Woudestein""",Rotterdam,19477,8371
+1124757,2012-03-04T13:30:00+00:00,True,NL1,24,Ajax Amsterdam,610,Roda JC Kerkrade,192,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1119
+1124768,2012-03-11T13:30:00+00:00,True,NL1,25,Ajax Amsterdam,610,RKC Waalwijk,235,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1270
+1124778,2012-03-18T11:30:00+00:00,True,NL1,26,ADO Den Haag,1268,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,13405,8371
+1124787,2012-03-25T14:30:00+00:00,True,NL1,27,Ajax Amsterdam,610,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,6405
+1124794,2012-04-01T12:30:00+00:00,True,NL1,28,Ajax Amsterdam,610,Heracles Almelo,1304,6-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1269
+1124798,2012-04-11T19:00:00+00:00,True,NL1,29,SC Heerenveen,306,Ajax Amsterdam,610,0-5,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,512,8371
+1124814,2012-04-15T12:30:00+00:00,True,NL1,30,Ajax Amsterdam,610,De Graafschap Doetinchem,642,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,6554
+1124822,2012-04-22T14:30:00+00:00,True,NL1,31,Ajax Amsterdam,610,FC Groningen,202,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,2435
+1124831,2012-04-29T12:30:00+00:00,True,NL1,32,FC Twente Enschede,317,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,458,8371
+1124839,2012-05-02T18:00:00+00:00,True,NL1,33,Ajax Amsterdam,610,VVV-Venlo,1426,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1280
+2211607,2012-08-05T16:00:00+00:00,True,NLSC,1,PSV Eindhoven,383,Ajax Amsterdam,610,4-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,3,8371
+2250176,2012-08-12T14:30:00+00:00,True,NL1,1,Ajax Amsterdam,610,AZ Alkmaar,1090,2-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1288
+2250185,2012-08-19T14:30:00+00:00,True,NL1,2,NEC Nijmegen,467,Ajax Amsterdam,610,1-6,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,3801,8371
+2250190,2012-08-25T18:45:00+00:00,True,NL1,3,Ajax Amsterdam,610,NAC Breda,132,5-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3200
+2250203,2012-09-02T14:45:00+00:00,True,NL1,4,SC Heerenveen,306,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,2148,8371
+2250204,2012-09-15T16:45:00+00:00,True,NL1,5,Ajax Amsterdam,610,RKC Waalwijk,235,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1275
+2262154,2012-09-18T18:45:00+00:00,True,CL,1,Borussia Dortmund,16,Ajax Amsterdam,610,1-0,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,8371
+2250217,2012-09-23T10:30:00+00:00,True,NL1,6,ADO Den Haag,1268,Ajax Amsterdam,610,1-1,none,none,RegularlyTerminated,,,True,start,WerkTalent Stadion,Den Haag,13405,8371
+2240553,2012-09-26T18:45:00+00:00,True,NLP,2,FC Utrecht,200,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,3193,8371
+2250226,2012-09-29T18:45:00+00:00,True,NL1,7,Ajax Amsterdam,610,FC Twente Enschede,317,1-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,458
+2262177,2012-10-03T18:45:00+00:00,True,CL,2,Ajax Amsterdam,610,Real Madrid,418,1-4,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,781
+2250235,2012-10-07T10:30:00+00:00,True,NL1,8,Ajax Amsterdam,610,FC Utrecht,200,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3193
+2250240,2012-10-20T16:45:00+00:00,True,NL1,9,Heracles Almelo,1304,Ajax Amsterdam,610,3-3,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,1269,8371
+2262194,2012-10-24T18:45:00+00:00,True,CL,3,Ajax Amsterdam,610,Manchester City,281,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,524
+2250253,2012-10-28T11:30:00+00:00,True,NL1,10,Feyenoord Rotterdam,234,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,439,8371
+2250259,2012-11-03T17:45:00+00:00,True,NL1,11,Ajax Amsterdam,610,Vitesse Arnhem,499,0-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1883
+2262201,2012-11-06T19:45:00+00:00,True,CL,4,Manchester City,281,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,524,8371
+2250274,2012-11-11T13:30:00+00:00,True,NL1,12,PEC Zwolle,1269,Ajax Amsterdam,610,2-4,none,none,RegularlyTerminated,,,True,start,MAC³PARK stadion,Zwolle,12386,8371
+2262226,2012-11-21T19:45:00+00:00,True,CL,5,Ajax Amsterdam,610,Borussia Dortmund,16,1-4,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,118
+2250289,2012-11-25T11:30:00+00:00,True,NL1,14,Roda JC Kerkrade,192,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,1270,8371
+2250298,2012-12-01T19:45:00+00:00,True,NL1,15,Ajax Amsterdam,610,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3
+2262234,2012-12-04T19:45:00+00:00,True,CL,6,Real Madrid,418,Ajax Amsterdam,610,4-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,781,8371
+2250306,2012-12-08T19:45:00+00:00,True,NL1,16,Ajax Amsterdam,610,FC Groningen,202,2-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,505
+2250320,2012-12-16T15:30:00+00:00,True,NL1,17,Willem II Tilburg,403,Ajax Amsterdam,610,2-4,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,7032,8371
+2250327,2012-12-23T11:30:00+00:00,True,NL1,18,FC Utrecht,200,Ajax Amsterdam,610,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,3193,8371
+2250337,2013-01-20T13:30:00+00:00,True,NL1,19,Ajax Amsterdam,610,Feyenoord Rotterdam,234,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,439
+2250344,2013-01-27T11:30:00+00:00,True,NL1,20,Vitesse Arnhem,499,Ajax Amsterdam,610,3-2,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,1883,8371
+2284521,2013-01-31T19:45:00+00:00,True,NLP,5,Vitesse Arnhem,499,Ajax Amsterdam,610,0-4,none,none,RegularlyTerminated,,,True,start,De Oude Meerdijk,Emmen,1883,8371
+2250353,2013-02-03T13:30:00+00:00,True,NL1,21,VVV-Venlo,1426,Ajax Amsterdam,610,0-3,none,none,RegularlyTerminated,,,True,start,Seacon Stadion - De Koel ,Venlo,1280,8371
+2250362,2013-02-10T13:30:00+00:00,True,NL1,22,Ajax Amsterdam,610,Roda JC Kerkrade,192,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1270
+2284485,2013-02-14T18:00:00+00:00,True,EL,9,Ajax Amsterdam,610,FCSB,301,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""2284486"", ""home"": 3, ""away"": 0, ""homeClubId"": ""301"", ""awayClubId"": ""610"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Johan Cruijff ArenA,Amsterdam,8371,14563
+2250374,2013-02-17T15:30:00+00:00,True,NL1,23,RKC Waalwijk,235,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,1275,8371
+2284486,2013-02-21T20:05:00+00:00,True,EL,10,FCSB,301,Ajax Amsterdam,610,3-0,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""2284485"", ""home"": 2, ""away"": 0, ""homeClubId"": ""610"", ""awayClubId"": ""301"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Arena Națională,Bucharest,14563,8371
+2250383,2013-02-24T13:30:00+00:00,True,NL1,24,Ajax Amsterdam,610,ADO Den Haag,1268,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,13405
+2289088,2013-02-27T19:45:00+00:00,True,NLP,6,Ajax Amsterdam,610,AZ Alkmaar,1090,0-3,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1288
+2250387,2013-03-02T19:45:00+00:00,True,NL1,25,FC Twente Enschede,317,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,10267,8371
+2250399,2013-03-10T13:30:00+00:00,True,NL1,26,Ajax Amsterdam,610,PEC Zwolle,1269,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,12386
+2250410,2013-03-17T13:30:00+00:00,True,NL1,27,AZ Alkmaar,1090,Ajax Amsterdam,610,2-3,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Alkmaar,1288,8371
+2250418,2013-03-31T14:30:00+00:00,True,NL1,28,Ajax Amsterdam,610,NEC Nijmegen,467,4-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,3801
+2250425,2013-04-07T14:30:00+00:00,True,NL1,29,Ajax Amsterdam,610,Heracles Almelo,1304,4-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1269
+2250435,2013-04-14T14:30:00+00:00,True,NL1,30,PSV Eindhoven,383,Ajax Amsterdam,610,2-3,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,3,8371
+2250438,2013-04-19T18:00:00+00:00,True,NL1,31,Ajax Amsterdam,610,SC Heerenveen,306,1-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,2148
+2250449,2013-04-27T18:45:00+00:00,True,NL1,32,NAC Breda,132,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,19179,8371
+2250456,2013-05-05T10:30:00+00:00,True,NL1,33,Ajax Amsterdam,610,Willem II Tilburg,403,5-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,7032
+2250470,2013-05-12T12:30:00+00:00,True,NL1,34,FC Groningen,202,Ajax Amsterdam,610,0-2,none,none,RegularlyTerminated,,,True,start,Euroborg,Groningen,505,8371
+2317258,2013-07-27T18:00:00+00:00,True,NLSC,1,AZ Alkmaar,1090,Ajax Amsterdam,610,2-3,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,1288,8371
+2342571,2013-08-02T18:00:00+00:00,True,NL1,1,Ajax Amsterdam,610,Roda JC Kerkrade,192,3-0,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,1270
+2342586,2013-08-11T12:30:00+00:00,True,NL1,2,AZ Alkmaar,1090,Ajax Amsterdam,610,3-2,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Alkmaar,1288,8371
+2342301,2013-08-18T10:30:00+00:00,True,NL1,3,Ajax Amsterdam,610,Feyenoord Rotterdam,234,2-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,8371,439
+2342298,2013-08-23T18:00:00+00:00,True,NL1,4,SC Heerenveen,306,Ajax Amsterdam,610,3-3,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,2148,8371
+2341152,2013-10-19T20:00:00+00:00,True,ES1,9,RCD Espanyol Barcelona,714,Atlético de Madrid,13,1-0,none,none,RegularlyTerminated,,,True,start,RCDE Stadium,Cornellà de Llobregat,1548,2868
+2367039,2013-10-22T18:45:00+00:00,True,CL,3,Austria Vienna,14,Atlético de Madrid,13,0-3,none,none,RegularlyTerminated,,,True,start,Ernst-Happel-Stadion,Wien,5197,2868
+2341334,2013-11-10T18:00:00+00:00,True,ES1,13,Villarreal CF,1050,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,La Cerámica,Villarreal,5095,2868
+2341227,2013-11-23T21:00:00+00:00,True,ES1,14,Atlético de Madrid,13,Getafe CF,3709,7-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,6444
+2368461,2013-11-26T17:00:00+00:00,True,CL,5,Zenit St. Petersburg,964,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,,True,start,Petrovskiy,,517,2868
+2382241,2013-12-07T15:00:00+00:00,True,CDR,4,UE Sant Andreu,12697,Atlético de Madrid,13,0-4,none,none,RegularlyTerminated,,,True,start,Narcís Sala,Barcelona,29135,2868
+2368488,2013-12-11T19:45:00+00:00,True,CL,6,Atlético de Madrid,13,FC Porto,720,2-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,19944
+2382257,2013-12-18T18:30:00+00:00,True,CDR,5,Atlético de Madrid,13,UE Sant Andreu,12697,2-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,29135
+2341201,2014-01-04T15:00:00+00:00,True,ES1,18,Málaga CF,1084,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,La Rosaleda,Málaga,555,2868
+2388760,2014-01-07T21:00:00+00:00,True,CDR,6,Valencia CF,1049,Atlético de Madrid,13,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2396425"", ""home"": 2, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""1049"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Mestalla,Valencia,10838,2868
+2421863,2014-01-23T20:00:00+00:00,True,CDR,8,Atlético de Madrid,13,Athletic Bilbao,621,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2421869"", ""home"": 1, ""away"": 2, ""homeClubId"": ""621"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Vicente Calderón,Madrid,2868,1559
+2421869,2014-01-29T19:00:00+00:00,True,CDR,8,Athletic Bilbao,621,Atlético de Madrid,13,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2421863"", ""home"": 1, ""away"": 0, ""homeClubId"": ""13"", ""awayClubId"": ""621"", ""addition"": ""none"", ""additionType"": ""none""}",,True,bench,San Mamés,Bilbao,1559,2868
+2423575,2014-02-11T20:00:00+00:00,True,CDR,9,Atlético de Madrid,13,Real Madrid,418,0-2,none,none,RegularlyTerminated,"{""gameId"": ""2423573"", ""home"": 3, ""away"": 0, ""homeClubId"": ""418"", ""awayClubId"": ""13"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Vicente Calderón,Madrid,2868,523
+2341017,2014-02-15T15:00:00+00:00,True,ES1,24,Atlético de Madrid,13,Real Valladolid CF,366,3-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5178
+2341126,2014-02-23T20:00:00+00:00,True,ES1,25,CA Osasuna,331,Atlético de Madrid,13,3-0,none,none,RegularlyTerminated,,,True,start,El Sadar,Pamplona,10254,2868
+2341106,2014-03-08T19:00:00+00:00,True,ES1,27,Celta de Vigo,940,Atlético de Madrid,13,0-2,none,none,RegularlyTerminated,,,True,start,Abanca Balaídos,Vigo,6499,2868
+2341357,2014-03-15T21:00:00+00:00,True,ES1,28,Atlético de Madrid,13,RCD Espanyol Barcelona,714,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,1548
+2341280,2014-04-05T14:00:00+00:00,True,ES1,32,Atlético de Madrid,13,Villarreal CF,1050,1-0,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,5095
+2341354,2014-04-27T15:00:00+00:00,True,ES1,35,Valencia CF,1049,Atlético de Madrid,13,0-1,none,none,RegularlyTerminated,,,True,bench,Mestalla,Valencia,10838,2868
+2341364,2014-05-04T15:00:00+00:00,True,ES1,36,Levante UD,3368,Atlético de Madrid,13,2-0,none,none,RegularlyTerminated,,,True,start,Ciutat de València,València,1550,2868
+2341341,2014-05-11T17:00:00+00:00,True,ES1,37,Atlético de Madrid,13,Málaga CF,1084,1-1,none,none,RegularlyTerminated,,,True,start,Vicente Calderón,Madrid,2868,555
+2456475,2014-05-24T18:45:00+00:00,True,CL,13,Real Madrid,418,Atlético de Madrid,13,4-1,n.V.,after_extra_time,RegularlyTerminated,,,True,bench,Estádio da Luz,Lisboa,523,2868
+2486502,2014-09-13T14:00:00+00:00,True,GB1,4,Southampton FC,180,Newcastle United,762,4-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,1988
+2486524,2014-09-27T14:00:00+00:00,True,GB1,6,Southampton FC,180,Queens Park Rangers,1039,2-1,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,448
+2486534,2014-10-05T13:05:00+00:00,True,GB1,7,Tottenham Hotspur,148,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,439
+2486545,2014-10-18T14:00:00+00:00,True,GB1,8,Southampton FC,180,Sunderland AFC,289,8-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,4078
+2486551,2014-10-25T14:00:00+00:00,True,GB1,9,Southampton FC,180,Stoke City,512,1-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,1646
+2500664,2014-10-29T19:45:00+00:00,True,CGB,4,Stoke City,512,Southampton FC,180,2-3,none,none,RegularlyTerminated,,,True,bench,bet365 Stadium,Stoke-on-Trent,1646,439
+2486563,2014-11-01T15:00:00+00:00,True,GB1,10,Hull City,3008,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,True,start,MKM Stadium,Hull,447,439
+2486573,2014-11-08T15:00:00+00:00,True,GB1,11,Southampton FC,180,Leicester City,1003,2-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,2676
+2486588,2014-11-24T20:00:00+00:00,True,GB1,12,Aston Villa,405,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,2460,439
+2486597,2014-11-30T13:30:00+00:00,True,GB1,13,Southampton FC,180,Manchester City,281,0-3,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,1558
+2486599,2014-12-03T19:45:00+00:00,True,GB1,14,Arsenal FC,11,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,439
+2486620,2014-12-13T15:00:00+00:00,True,GB1,16,Burnley FC,1132,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,15856,439
+2508620,2014-12-16T19:45:00+00:00,True,CGB,5,Sheffield United,350,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,True,bench,Bramall Lane,Sheffield,4374,439
+2486635,2014-12-20T15:00:00+00:00,True,GB1,17,Southampton FC,180,Everton FC,29,3-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,4328
+2486642,2014-12-26T15:00:00+00:00,True,GB1,18,Crystal Palace,873,Southampton FC,180,1-3,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1527,439
+2486655,2014-12-28T14:05:00+00:00,True,GB1,19,Southampton FC,180,Chelsea FC,631,1-1,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,781
+2486665,2015-01-01T15:00:00+00:00,True,GB1,20,Southampton FC,180,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,280
+2486675,2015-01-11T16:00:00+00:00,True,GB1,21,Manchester United,985,Southampton FC,180,0-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,2029,439
+2486751,2015-03-15T13:30:00+00:00,True,GB1,29,Chelsea FC,631,Southampton FC,180,1-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,439
+2486765,2015-03-21T15:00:00+00:00,True,GB1,30,Southampton FC,180,Burnley FC,1132,2-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,15856
+2486773,2015-04-04T14:00:00+00:00,True,GB1,31,Everton FC,29,Southampton FC,180,1-0,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,4328,439
+2486783,2015-04-11T14:00:00+00:00,True,GB1,32,Southampton FC,180,Hull City,3008,2-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,447
+2486798,2015-04-18T14:00:00+00:00,True,GB1,33,Stoke City,512,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,True,start,bet365 Stadium,Stoke-on-Trent,1646,439
+2486806,2015-04-25T11:45:00+00:00,True,GB1,34,Southampton FC,180,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,9044
+2486815,2015-05-02T14:00:00+00:00,True,GB1,35,Sunderland AFC,289,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,3,439
+2486825,2015-05-09T14:00:00+00:00,True,GB1,36,Leicester City,1003,Southampton FC,180,2-0,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,2676,439
+2486833,2015-05-16T11:45:00+00:00,True,GB1,37,Southampton FC,180,Aston Villa,405,6-1,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,8259
+2486846,2015-05-24T14:00:00+00:00,True,GB1,38,Manchester City,281,Southampton FC,180,2-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1558,439
+2577860,2015-08-08T11:45:00+00:00,True,GB1,1,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,2029,9044
+2577890,2015-08-15T14:00:00+00:00,True,GB1,2,Tottenham Hotspur,148,Stoke City,512,2-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1646
+2577902,2015-08-22T14:00:00+00:00,True,GB1,3,Leicester City,1003,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,456,9044
+2577949,2015-08-29T16:30:00+00:00,True,GB1,4,Tottenham Hotspur,148,Everton FC,29,0-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,4328
+2577951,2015-09-13T12:30:00+00:00,True,GB1,5,Sunderland AFC,289,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,3,9044
+2618740,2015-09-17T19:05:00+00:00,True,EL,1,Tottenham Hotspur,148,Qarabağ FK,10625,3-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,10554
+2577972,2015-09-20T12:30:00+00:00,True,GB1,6,Tottenham Hotspur,148,Crystal Palace,873,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1988
+2577969,2015-09-26T11:45:00+00:00,True,GB1,7,Tottenham Hotspur,148,Manchester City,281,4-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1558
+2618764,2015-10-01T17:00:00+00:00,True,EL,2,AS Monaco,162,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,10682,9044
+2578001,2015-10-04T15:00:00+00:00,True,GB1,8,Swansea City,2288,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,33665,9044
+2577993,2015-10-17T11:45:00+00:00,True,GB1,9,Tottenham Hotspur,148,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,118
+2618958,2015-10-22T17:00:00+00:00,True,EL,3,RSC Anderlecht,58,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),6408,9044
+2577996,2015-10-25T14:05:00+00:00,True,GB1,10,AFC Bournemouth,989,Tottenham Hotspur,148,1-5,none,none,RegularlyTerminated,,,True,start,Vitality Stadium,Bournemouth,10976,9044
+2578011,2015-11-02T20:00:00+00:00,True,GB1,11,Tottenham Hotspur,148,Aston Villa,405,3-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,11697
+2618968,2015-11-05T20:05:00+00:00,True,EL,4,Tottenham Hotspur,148,RSC Anderlecht,58,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,6408
+2578018,2015-11-08T16:00:00+00:00,True,GB1,12,Arsenal FC,11,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,9044
+2578045,2015-11-22T16:00:00+00:00,True,GB1,13,Tottenham Hotspur,148,West Ham United,379,4-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,3598
+2618978,2015-11-26T18:00:00+00:00,True,EL,5,Qarabağ FK,10625,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Tofiq Bahramov Republican Stadium,Baku,10554,9044
+2578044,2015-11-29T12:00:00+00:00,True,GB1,14,Tottenham Hotspur,148,Chelsea FC,631,0-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,781
+2578058,2015-12-05T15:00:00+00:00,True,GB1,15,West Bromwich Albion,984,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,617,9044
+2618992,2015-12-10T20:05:00+00:00,True,EL,6,Tottenham Hotspur,148,AS Monaco,162,4-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,10682
+2578074,2015-12-13T16:00:00+00:00,True,GB1,16,Tottenham Hotspur,148,Newcastle United,762,1-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,458
+2578082,2015-12-19T15:00:00+00:00,True,GB1,17,Southampton FC,180,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,439,9044
+2578087,2015-12-26T15:00:00+00:00,True,GB1,18,Tottenham Hotspur,148,Norwich City,1123,3-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,24018
+2578275,2015-12-28T15:00:00+00:00,True,GB1,19,Watford FC,1010,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,1553,9044
+2578229,2016-01-03T16:00:00+00:00,True,GB1,20,Everton FC,29,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,4328,9044
+2646150,2016-01-10T16:00:00+00:00,True,FAC,5,Tottenham Hotspur,148,Leicester City,1003,2-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,456
+2578102,2016-01-13T20:00:00+00:00,True,GB1,21,Tottenham Hotspur,148,Leicester City,1003,0-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,456
+2578109,2016-01-16T12:45:00+00:00,True,GB1,22,Tottenham Hotspur,148,Sunderland AFC,289,4-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,445
+2578114,2016-01-23T15:00:00+00:00,True,GB1,23,Crystal Palace,873,Tottenham Hotspur,148,1-3,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1988,9044
+2578120,2016-02-02T19:45:00+00:00,True,GB1,24,Norwich City,1123,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,True,start,Carrow Road,Norwich,24018,9044
+2578133,2016-02-06T15:00:00+00:00,True,GB1,25,Tottenham Hotspur,148,Watford FC,1010,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1553
+2578147,2016-02-14T16:15:00+00:00,True,GB1,26,Manchester City,281,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1558,9044
+2646003,2016-02-18T18:00:00+00:00,True,EL,7,ACF Fiorentina,430,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2646019"", ""home"": 3, ""away"": 0, ""homeClubId"": ""148"", ""awayClubId"": ""430"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Artemio Franchi,Firenze,8369,9044
+2646019,2016-02-25T20:05:00+00:00,True,EL,8,Tottenham Hotspur,148,ACF Fiorentina,430,3-0,none,none,RegularlyTerminated,"{""gameId"": ""2646003"", ""home"": 1, ""away"": 1, ""homeClubId"": ""430"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,White Hart Lane,London,9044,8369
+2578153,2016-02-28T14:05:00+00:00,True,GB1,27,Tottenham Hotspur,148,Swansea City,2288,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,530
+2578165,2016-03-02T19:45:00+00:00,True,GB1,28,West Ham United,379,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,3598,9044
+2578174,2016-03-05T12:45:00+00:00,True,GB1,29,Tottenham Hotspur,148,Arsenal FC,11,2-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,280
+2668341,2016-03-10T18:00:00+00:00,True,EL,9,Borussia Dortmund,16,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""2668349"", ""home"": 1, ""away"": 2, ""homeClubId"": ""148"", ""awayClubId"": ""16"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,SIGNAL IDUNA PARK,Dortmund,7471,9044
+2578187,2016-03-13T16:00:00+00:00,True,GB1,30,Aston Villa,405,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,3736,9044
+2668349,2016-03-17T20:05:00+00:00,True,EL,10,Tottenham Hotspur,148,Borussia Dortmund,16,1-2,none,none,RegularlyTerminated,"{""gameId"": ""2668341"", ""home"": 3, ""away"": 0, ""homeClubId"": ""16"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,White Hart Lane,London,9044,7471
+2578184,2016-03-20T16:00:00+00:00,True,GB1,31,Tottenham Hotspur,148,AFC Bournemouth,989,3-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,10976
+2578199,2016-04-02T16:30:00+00:00,True,GB1,32,Liverpool FC,31,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,118,9044
+2578218,2016-04-10T15:30:00+00:00,True,GB1,33,Tottenham Hotspur,148,Manchester United,985,3-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,2029
+2578258,2016-04-18T19:00:00+00:00,True,GB1,34,Stoke City,512,Tottenham Hotspur,148,0-4,none,none,RegularlyTerminated,,,True,start,bet365 Stadium,Stoke-on-Trent,1646,9044
+2578253,2016-04-25T19:00:00+00:00,True,GB1,35,Tottenham Hotspur,148,West Bromwich Albion,984,1-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,617
+2578262,2016-05-02T19:00:00+00:00,True,GB1,36,Chelsea FC,631,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,506,9044
+2578286,2016-05-08T12:30:00+00:00,True,GB1,37,Tottenham Hotspur,148,Southampton FC,180,1-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,439
+2578274,2016-05-15T14:00:00+00:00,True,GB1,38,Newcastle United,762,Tottenham Hotspur,148,5-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1522,9044
+2697991,2016-08-13T14:00:00+00:00,True,GB1,1,Everton FC,29,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,439,9044
+2698002,2016-08-20T14:00:00+00:00,True,GB1,2,Tottenham Hotspur,148,Crystal Palace,873,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1988
+2698013,2016-08-27T11:30:00+00:00,True,GB1,3,Tottenham Hotspur,148,Liverpool FC,31,1-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,118
+2698087,2016-09-10T14:00:00+00:00,True,GB1,4,Stoke City,512,Tottenham Hotspur,148,0-4,none,none,RegularlyTerminated,,,True,start,bet365 Stadium,Stoke-on-Trent,1646,9044
+2754185,2016-09-14T18:45:00+00:00,True,CL,1,Tottenham Hotspur,148,AS Monaco,162,1-2,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,10682
+2698100,2016-09-18T15:30:00+00:00,True,GB1,5,Tottenham Hotspur,148,Sunderland AFC,289,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,450
+2698113,2016-09-24T14:00:00+00:00,True,GB1,6,Middlesbrough FC,641,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,7616,9044
+2754899,2016-09-27T18:45:00+00:00,True,CL,2,CSKA Moscow,2410,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,VEB Arena,Moscow,2763,9044
+2698116,2016-10-02T13:15:00+00:00,True,GB1,7,Tottenham Hotspur,148,Manchester City,281,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,5672
+2698126,2016-10-15T14:00:00+00:00,True,GB1,8,West Bromwich Albion,984,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,617,9044
+2755742,2016-12-07T19:45:00+00:00,True,CL,6,Tottenham Hotspur,148,CSKA Moscow,2410,3-1,none,none,RegularlyTerminated,,,True,bench,Wembley Stadium,London,9044,2763
+2698220,2016-12-11T14:15:00+00:00,True,GB1,15,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,781,9044
+2698224,2016-12-14T20:00:00+00:00,True,GB1,16,Tottenham Hotspur,148,Hull City,3008,3-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,7278
+2698210,2017-01-01T13:30:00+00:00,True,GB1,19,Watford FC,1010,Tottenham Hotspur,148,1-4,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,1933,9044
+2698265,2017-01-04T20:00:00+00:00,True,GB1,20,Tottenham Hotspur,148,Chelsea FC,631,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,3517
+2808916,2017-01-08T16:00:00+00:00,True,FAC,5,Tottenham Hotspur,148,Aston Villa,405,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,447
+2698258,2017-01-14T12:30:00+00:00,True,GB1,21,Tottenham Hotspur,148,West Bromwich Albion,984,4-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,617
+2698294,2017-01-21T17:30:00+00:00,True,GB1,22,Manchester City,281,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,5672,9044
+2698253,2017-01-31T19:45:00+00:00,True,GB1,23,Sunderland AFC,289,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,450,9044
+2698273,2017-02-04T17:30:00+00:00,True,GB1,24,Tottenham Hotspur,148,Middlesbrough FC,641,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,7616
+2698285,2017-02-11T17:30:00+00:00,True,GB1,25,Liverpool FC,31,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,118,9044
+2805662,2017-02-16T18:00:00+00:00,True,EL,7,KAA Gent,157,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""2805678"", ""home"": 2, ""away"": 2, ""homeClubId"": ""148"", ""awayClubId"": ""157"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Ghelamco Arena,Gent,14472,9044
+2819145,2017-02-19T14:00:00+00:00,True,FAC,9,Fulham FC,931,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,5627,9044
+2805678,2017-02-23T20:05:00+00:00,True,EL,8,Tottenham Hotspur,148,KAA Gent,157,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2805662"", ""home"": 1, ""away"": 0, ""homeClubId"": ""157"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Wembley Stadium,London,9044,14472
+2698266,2017-02-26T13:30:00+00:00,True,GB1,26,Tottenham Hotspur,148,Stoke City,512,4-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1646
+2698334,2017-03-05T13:30:00+00:00,True,GB1,27,Tottenham Hotspur,148,Everton FC,29,3-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,439
+2827656,2017-03-12T14:00:00+00:00,True,FAC,11,Tottenham Hotspur,148,Millwall FC,1028,6-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,32718
+2698305,2017-03-19T14:15:00+00:00,True,GB1,29,Tottenham Hotspur,148,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1240
+2698300,2017-04-01T14:00:00+00:00,True,GB1,30,Burnley FC,1132,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,15856,9044
+2698383,2017-04-05T18:45:00+00:00,True,GB1,31,Swansea City,2288,Tottenham Hotspur,148,1-3,none,none,RegularlyTerminated,,,True,start,Swansea.com Stadium,Swansea,7269,9044
+2698345,2017-04-08T11:30:00+00:00,True,GB1,32,Tottenham Hotspur,148,Watford FC,1010,4-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,1933
+2698342,2017-04-15T11:30:00+00:00,True,GB1,33,Tottenham Hotspur,148,AFC Bournemouth,989,4-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,10976
+2839903,2017-04-22T16:15:00+00:00,True,FAC,12,Chelsea FC,631,Tottenham Hotspur,148,4-2,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,3517,9044
+2698346,2017-04-26T19:00:00+00:00,True,GB1,28,Crystal Palace,873,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,445,9044
+2698379,2017-04-30T15:30:00+00:00,True,GB1,35,Tottenham Hotspur,148,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,280
+2698389,2017-05-05T19:00:00+00:00,True,GB1,36,West Ham United,379,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,London Stadium,London,3598,9044
+2698364,2017-05-14T15:30:00+00:00,True,GB1,37,Tottenham Hotspur,148,Manchester United,985,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,9044,781
+2698396,2017-05-18T18:45:00+00:00,True,GB1,34,Leicester City,1003,Tottenham Hotspur,148,1-6,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,5993,9044
+2698391,2017-05-21T14:00:00+00:00,True,GB1,38,Hull City,3008,Tottenham Hotspur,148,1-7,none,none,RegularlyTerminated,,,True,start,MKM Stadium,Hull,19631,9044
+2872121,2017-08-13T12:30:00+00:00,True,GB1,1,Newcastle United,762,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,1522,9044
+2872133,2017-08-20T15:00:00+00:00,True,GB1,2,Tottenham Hotspur,148,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,3517
+2872142,2017-08-27T15:00:00+00:00,True,GB1,3,Tottenham Hotspur,148,Burnley FC,1132,1-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,15856
+2872148,2017-09-09T14:00:00+00:00,True,GB1,4,Everton FC,29,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,439,9044
+2917372,2017-09-13T18:45:00+00:00,True,CL,1,Tottenham Hotspur,148,Borussia Dortmund,16,3-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,1269
+2872162,2017-09-16T16:30:00+00:00,True,GB1,5,Tottenham Hotspur,148,Swansea City,2288,0-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,7269
+2872174,2017-09-23T11:30:00+00:00,True,GB1,6,West Ham United,379,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,True,start,London Stadium,London,3598,9044
+2917380,2017-09-26T18:45:00+00:00,True,CL,2,APOEL Nicosia,2784,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,True,start,GSP Stadium,Nikosia,2455,9044
+2872179,2017-09-30T11:30:00+00:00,True,GB1,7,Huddersfield Town,1110,Tottenham Hotspur,148,0-4,none,none,RegularlyTerminated,,,True,start,Accu Stadium,Huddersfield,6092,9044
+2872193,2017-10-14T14:00:00+00:00,True,GB1,8,Tottenham Hotspur,148,AFC Bournemouth,989,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,10976
+2917404,2017-10-17T18:45:00+00:00,True,CL,3,Real Madrid,418,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Santiago Bernabéu,Madrid,21284,9044
+2872203,2017-10-22T15:00:00+00:00,True,GB1,9,Tottenham Hotspur,148,Liverpool FC,31,4-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,118
+2929866,2017-10-25T19:00:00+00:00,True,CGB,4,Tottenham Hotspur,148,West Ham United,379,2-3,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,3598
+2872212,2017-10-28T11:30:00+00:00,True,GB1,10,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,781,9044
+2917420,2017-11-01T19:45:00+00:00,True,CL,4,Tottenham Hotspur,148,Real Madrid,418,3-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,21284
+2994515,2018-02-07T19:45:00+00:00,True,FAC,8,Tottenham Hotspur,148,Newport County,3716,2-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,52276
+3000030,2018-02-18T16:00:00+00:00,True,FAC,9,Rochdale AFC,1088,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Crown Oil Arena,Rochdale,4129,9044
+2872457,2018-04-17T18:45:00+00:00,True,GB1,35,Brighton & Hove Albion,1237,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,American Express Stadium,Brighton,2654,9044
+2872484,2018-05-05T14:00:00+00:00,True,GB1,37,West Bromwich Albion,984,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,59847,9044
+2872423,2018-05-09T19:00:00+00:00,True,GB1,31,Tottenham Hotspur,148,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,bench,Wembley Stadium,London,9044,1522
+2872493,2018-05-13T14:00:00+00:00,True,GB1,38,Tottenham Hotspur,148,Leicester City,1003,5-4,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,1240
+3050185,2018-08-18T14:00:00+00:00,True,GB1,2,Tottenham Hotspur,148,Fulham FC,931,3-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,5627
+3050192,2018-08-27T19:00:00+00:00,True,GB1,3,Manchester United,985,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,781,9044
+3050205,2018-09-02T15:00:00+00:00,True,GB1,4,Watford FC,1010,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,10254,9044
+3050214,2018-09-15T11:30:00+00:00,True,GB1,5,Tottenham Hotspur,148,Liverpool FC,31,1-2,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,118
+3050218,2018-09-22T16:30:00+00:00,True,GB1,6,Brighton & Hove Albion,1237,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,American Express Stadium,Brighton,2654,9044
+3098078,2018-09-26T19:00:00+00:00,True,CGB,3,Tottenham Hotspur,148,Watford FC,1010,6-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Stadium mk,Milton Keynes,9044,10254
+3050232,2018-09-29T14:00:00+00:00,True,GB1,7,Huddersfield Town,1110,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,Accu Stadium,Huddersfield,6092,9044
+3097981,2018-10-03T19:00:00+00:00,True,CL,2,Tottenham Hotspur,148,FC Barcelona,131,2-4,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,1559
+3050245,2018-10-06T14:00:00+00:00,True,GB1,8,Tottenham Hotspur,148,Cardiff City,603,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,1527
+3050255,2018-10-20T14:00:00+00:00,True,GB1,9,West Ham United,379,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,London Stadium,London,1558,9044
+3097997,2018-10-24T16:55:00+00:00,True,CL,3,PSV Eindhoven,383,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,33479,9044
+3050265,2018-10-29T20:00:00+00:00,True,GB1,10,Tottenham Hotspur,148,Manchester City,281,0-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,5672
+3050276,2018-11-03T19:45:00+00:00,True,GB1,11,Wolverhampton Wanderers,543,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,True,start,Molineux Stadium,Wolverhampton,16520,9044
+3098013,2018-11-06T20:00:00+00:00,True,CL,4,Tottenham Hotspur,148,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,33479
+3050280,2018-11-10T17:30:00+00:00,True,GB1,12,Crystal Palace,873,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1775,9044
+3050293,2018-11-24T17:30:00+00:00,True,GB1,13,Tottenham Hotspur,148,Chelsea FC,631,3-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,10073
+3098030,2018-11-28T20:00:00+00:00,True,CL,5,Tottenham Hotspur,148,Inter Milan,46,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,517
+3050316,2018-12-05T20:00:00+00:00,True,GB1,15,Tottenham Hotspur,148,Southampton FC,180,3-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,58223
+3050323,2018-12-08T19:45:00+00:00,True,GB1,16,Leicester City,1003,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,1240,9044
+3098045,2018-12-11T20:00:00+00:00,True,CL,6,FC Barcelona,131,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Spotify Camp Nou,Barcelona,1559,9044
+3050334,2018-12-15T15:00:00+00:00,True,GB1,17,Tottenham Hotspur,148,Burnley FC,1132,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,15856
+3122931,2018-12-19T19:45:00+00:00,True,CGB,5,Arsenal FC,11,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,5075,9044
+3050341,2018-12-23T16:00:00+00:00,True,GB1,18,Everton FC,29,Tottenham Hotspur,148,2-6,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,19631,9044
+3050425,2018-12-26T15:00:00+00:00,True,GB1,19,Tottenham Hotspur,148,AFC Bournemouth,989,5-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,10976
+3050355,2018-12-29T15:00:00+00:00,True,GB1,20,Tottenham Hotspur,148,Wolverhampton Wanderers,543,1-3,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,16520
+3050359,2019-01-01T17:30:00+00:00,True,GB1,21,Cardiff City,603,Tottenham Hotspur,148,0-3,none,none,RegularlyTerminated,,,True,start,Cardiff City Stadium,Cardiff,1527,9044
+3136576,2019-01-08T20:00:00+00:00,True,CGB,6,Tottenham Hotspur,148,Chelsea FC,631,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3136578"", ""home"": 6, ""away"": 3, ""homeClubId"": ""631"", ""awayClubId"": ""148"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Wembley Stadium,London,9044,10073
+3050375,2019-01-13T16:30:00+00:00,True,GB1,22,Tottenham Hotspur,148,Manchester United,985,0-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,7286
+3050379,2019-01-20T16:00:00+00:00,True,GB1,23,Fulham FC,931,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,456,9044
+3136578,2019-01-24T19:45:00+00:00,True,CGB,7,Chelsea FC,631,Tottenham Hotspur,148,6-3,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""3136576"", ""home"": 1, ""away"": 0, ""homeClubId"": ""148"", ""awayClubId"": ""631"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stamford Bridge,London,10073,9044
+3050396,2019-01-30T20:00:00+00:00,True,GB1,24,Tottenham Hotspur,148,Watford FC,1010,2-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,10254
+3050405,2019-02-02T12:30:00+00:00,True,GB1,25,Tottenham Hotspur,148,Newcastle United,762,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,1522
+3050414,2019-02-10T13:30:00+00:00,True,GB1,26,Tottenham Hotspur,148,Leicester City,1003,3-1,none,none,RegularlyTerminated,,,True,bench,Wembley Stadium,London,9044,1240
+3135803,2019-02-13T20:00:00+00:00,True,CL,7,Tottenham Hotspur,148,Borussia Dortmund,16,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""3135809"", ""home"": 0, ""away"": 1, ""homeClubId"": ""16"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Wembley Stadium,London,9044,535
+3050429,2019-02-23T12:30:00+00:00,True,GB1,27,Burnley FC,1132,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,15856,9044
+3050442,2019-02-27T20:00:00+00:00,True,GB1,28,Chelsea FC,631,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,10073,9044
+3050453,2019-03-02T12:30:00+00:00,True,GB1,29,Tottenham Hotspur,148,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,9044,5075
+3135809,2019-03-05T20:00:00+00:00,True,CL,8,Borussia Dortmund,16,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,"{""gameId"": ""3135803"", ""home"": 3, ""away"": 0, ""homeClubId"": ""148"", ""awayClubId"": ""16"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,SIGNAL IDUNA PARK,Dortmund,535,9044
+3050492,2019-03-31T15:30:00+00:00,True,GB1,32,Liverpool FC,31,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,118,9044
+3050481,2019-04-03T18:45:00+00:00,True,GB1,31,Tottenham Hotspur,148,Crystal Palace,873,2-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,1775
+3167765,2019-04-09T19:00:00+00:00,True,CL,9,Tottenham Hotspur,148,Manchester City,281,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""3167766"", ""home"": 4, ""away"": 3, ""homeClubId"": ""281"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Tottenham Hotspur Stadium,London,9044,5672
+3167766,2019-04-17T19:00:00+00:00,True,CL,10,Manchester City,281,Tottenham Hotspur,148,4-3,none,none,RegularlyTerminated,"{""gameId"": ""3167765"", ""home"": 1, ""away"": 0, ""homeClubId"": ""148"", ""awayClubId"": ""281"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Etihad Stadium,Manchester,5672,9044
+3050529,2019-04-20T11:30:00+00:00,True,GB1,35,Manchester City,281,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,5672,9044
+3050502,2019-04-23T18:45:00+00:00,True,GB1,33,Tottenham Hotspur,148,Brighton & Hove Albion,1237,1-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,2654
+3050541,2019-04-27T11:30:00+00:00,True,GB1,36,Tottenham Hotspur,148,West Ham United,379,0-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,1558
+3177023,2019-04-30T19:00:00+00:00,True,CL,11,Tottenham Hotspur,148,Ajax Amsterdam,610,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""3177024"", ""home"": 2, ""away"": 3, ""homeClubId"": ""610"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Tottenham Hotspur Stadium,London,9044,3816
+3050552,2019-05-04T11:30:00+00:00,True,GB1,37,AFC Bournemouth,989,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Vitality Stadium,Bournemouth,10976,9044
+3177024,2019-05-08T19:00:00+00:00,True,CL,12,Ajax Amsterdam,610,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,"{""gameId"": ""3177023"", ""home"": 0, ""away"": 1, ""homeClubId"": ""148"", ""awayClubId"": ""610"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Johan Cruijff ArenA,Amsterdam,3816,9044
+3050569,2019-05-12T14:00:00+00:00,True,GB1,38,Tottenham Hotspur,148,Everton FC,29,2-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,19631
+3183105,2019-06-01T19:00:00+00:00,True,CL,13,Tottenham Hotspur,148,Liverpool FC,31,0-2,none,none,RegularlyTerminated,,,True,start,Riyadh Air Metropolitano,Madrid,9044,118
+3194823,2019-08-10T16:30:00+00:00,True,GB1,1,Tottenham Hotspur,148,Aston Villa,405,3-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,15315
+3219093,2019-08-17T16:30:00+00:00,True,GB1,2,Manchester City,281,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,5672,9044
+3219088,2019-08-25T15:30:00+00:00,True,GB1,3,Tottenham Hotspur,148,Newcastle United,762,0-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,447
+3219081,2019-09-01T15:30:00+00:00,True,GB1,4,Arsenal FC,11,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,5075,9044
+3219414,2019-09-14T14:00:00+00:00,True,GB1,5,Tottenham Hotspur,148,Crystal Palace,873,4-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,1775
+3252148,2019-09-18T16:55:00+00:00,True,CL,1,Olympiacos Piraeus,683,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Stadio Georgios Karaiskakis,Piraeus,16027,9044
+3219075,2019-09-21T11:30:00+00:00,True,GB1,6,Leicester City,1003,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,1366,9044
+3219404,2019-09-28T14:00:00+00:00,True,GB1,7,Tottenham Hotspur,148,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,2300
+3252165,2019-10-01T19:00:00+00:00,True,CL,2,Tottenham Hotspur,148,FC Bayern Munich,27,2-7,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,10463
+3219402,2019-10-05T11:30:00+00:00,True,GB1,8,Brighton & Hove Albion,1237,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,True,start,American Express Stadium,Brighton,23954,9044
+3219383,2019-10-19T14:00:00+00:00,True,GB1,9,Tottenham Hotspur,148,Watford FC,1010,1-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,9044,1553
+3219389,2019-10-27T16:30:00+00:00,True,GB1,10,Liverpool FC,31,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,118,9044
+3219375,2019-11-03T16:30:00+00:00,True,GB1,11,Everton FC,29,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,19631,9044
+3219340,2019-11-23T12:30:00+00:00,True,GB1,13,West Ham United,379,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,True,start,London Stadium,London,1558,781
+3252221,2019-11-26T20:00:00+00:00,True,CL,5,Tottenham Hotspur,148,Olympiacos Piraeus,683,4-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,16027
+3219333,2019-11-30T15:00:00+00:00,True,GB1,14,Tottenham Hotspur,148,AFC Bournemouth,989,3-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,10976
+3219335,2019-12-04T19:30:00+00:00,True,GB1,15,Manchester United,985,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,7286,781
+3219319,2019-12-07T15:00:00+00:00,True,GB1,16,Tottenham Hotspur,148,Burnley FC,1132,5-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,15856
+3252244,2019-12-11T20:00:00+00:00,True,CL,6,FC Bayern Munich,27,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,67,781
+3219300,2019-12-15T14:00:00+00:00,True,GB1,17,Wolverhampton Wanderers,543,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Molineux Stadium,Wolverhampton,16520,781
+3219306,2019-12-22T16:30:00+00:00,True,GB1,18,Tottenham Hotspur,148,Chelsea FC,631,0-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,60805
+3219278,2019-12-26T12:30:00+00:00,True,GB1,19,Tottenham Hotspur,148,Brighton & Hove Albion,1237,2-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,23954
+3219271,2019-12-28T17:30:00+00:00,True,GB1,20,Norwich City,1123,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Carrow Road,Norwich,10939,781
+3219262,2020-01-01T15:00:00+00:00,True,GB1,21,Southampton FC,180,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,2300,781
+3300788,2020-01-05T14:01:00+00:00,True,FAC,5,Middlesbrough FC,641,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,48568,781
+3219255,2020-01-11T17:30:00+00:00,True,GB1,22,Tottenham Hotspur,148,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,118
+3219245,2020-01-18T12:30:00+00:00,True,GB1,23,Watford FC,1010,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,True,start,Vicarage Road,Watford,2676,781
+3219240,2020-01-22T19:30:00+00:00,True,GB1,24,Tottenham Hotspur,148,Norwich City,1123,2-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,10939
+3306911,2020-01-25T15:00:00+00:00,True,FAC,7,Southampton FC,180,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,St Mary's Stadium,Southampton,2300,781
+3219228,2020-02-02T16:30:00+00:00,True,GB1,25,Tottenham Hotspur,148,Manchester City,281,2-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,5672
+3314033,2020-02-05T19:45:00+00:00,True,FAC,8,Tottenham Hotspur,148,Southampton FC,180,3-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,2300
+3219219,2020-02-16T14:00:00+00:00,True,GB1,26,Aston Villa,405,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,15315,781
+3291933,2020-02-19T20:00:00+00:00,True,CL,7,Tottenham Hotspur,148,RB Leipzig,23826,0-1,none,none,RegularlyTerminated,,"{""gameId"": ""3291941"", ""home"": 3, ""away"": 0, ""homeClubId"": ""23826"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Tottenham Hotspur Stadium,London,781,8402
+3219186,2020-02-22T12:30:00+00:00,True,GB1,27,Chelsea FC,631,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,60805,781
+3219133,2020-03-07T17:30:00+00:00,True,GB1,29,Burnley FC,1132,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,15856,781
+3291941,2020-03-10T20:00:00+00:00,True,CL,8,RB Leipzig,23826,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,"{""gameId"": ""3291933"", ""home"": 0, ""away"": 1, ""homeClubId"": ""148"", ""awayClubId"": ""23826"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Red Bull Arena,Leipzig,8402,781
+3219190,2020-07-06T19:00:00+00:00,True,GB1,33,Tottenham Hotspur,148,Everton FC,29,1-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,523
+3219197,2020-07-09T17:00:00+00:00,True,GB1,34,AFC Bournemouth,989,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,True,start,Vitality Stadium,Bournemouth,10976,781
+3219110,2020-07-12T15:30:00+00:00,True,GB1,35,Tottenham Hotspur,148,Arsenal FC,11,2-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,47620
+3219136,2020-07-15T17:00:00+00:00,True,GB1,36,Newcastle United,762,Tottenham Hotspur,148,1-3,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,447,781
+3219156,2020-07-19T15:00:00+00:00,True,GB1,37,Tottenham Hotspur,148,Leicester City,1003,3-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,1366
+3219104,2020-07-26T15:00:00+00:00,True,GB1,38,Crystal Palace,873,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1775,781
+3420823,2020-09-13T15:30:00+00:00,True,GB1,1,Tottenham Hotspur,148,Everton FC,29,0-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,523
+3451627,2020-09-24T18:00:00+00:00,True,ELQ,4,Shkendija Tetovo,1167,Tottenham Hotspur,148,1-3,none,none,RegularlyTerminated,,,True,start,Ecolog Arena,Tetovo,14657,781
+3459696,2020-09-29T18:45:00+00:00,True,CGB,4,Tottenham Hotspur,148,Chelsea FC,631,6-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,60805
+3459015,2020-10-01T19:00:00+00:00,True,ELQ,5,Tottenham Hotspur,148,Maccabi Haifa,1064,7-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,26280
+3421721,2020-10-18T15:30:00+00:00,True,GB1,5,Tottenham Hotspur,148,West Ham United,379,3-3,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,450
+3421726,2020-10-26T20:00:00+00:00,True,GB1,6,Burnley FC,1132,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Turf Moor,Burnley,15856,781
+3421741,2020-11-01T19:15:00+00:00,True,GB1,7,Tottenham Hotspur,148,Brighton & Hove Albion,1237,2-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,23954
+3462314,2020-11-05T17:55:00+00:00,True,EL,3,Ludogorets Razgrad,31614,Tottenham Hotspur,148,1-3,none,none,RegularlyTerminated,,,True,start,Huvepharma Arena,Razgrad,56528,781
+3421751,2020-11-08T12:00:00+00:00,True,GB1,8,West Bromwich Albion,984,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,3598,781
+3421761,2020-11-21T17:30:00+00:00,True,GB1,9,Tottenham Hotspur,148,Manchester City,281,2-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,5672
+3421780,2020-12-06T16:30:00+00:00,True,GB1,11,Tottenham Hotspur,148,Arsenal FC,11,2-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,47620
+3421784,2020-12-13T14:15:00+00:00,True,GB1,12,Crystal Palace,873,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Selhurst Park,London,1775,781
+3421801,2020-12-16T20:00:00+00:00,True,GB1,13,Liverpool FC,31,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,118,781
+3421811,2020-12-20T14:15:00+00:00,True,GB1,14,Tottenham Hotspur,148,Leicester City,1003,0-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,1366
+3421841,2021-01-02T12:30:00+00:00,True,GB1,17,Tottenham Hotspur,148,Leeds United,399,3-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,2553
+3491241,2021-01-10T17:00:00+00:00,True,FAC,3,Marine FC,23010,Tottenham Hotspur,148,0-5,none,none,RegularlyTerminated,,,True,start,The Marine Travel Arena,Crosby,29002,781
+3508021,2021-01-25T19:45:00+00:00,True,FAC,4,Wycombe Wanderers,2805,Tottenham Hotspur,148,1-4,none,none,RegularlyTerminated,,,True,start,Adams Park,"High Wycombe,  Buckinghamshire ",8037,781
+3429694,2021-01-31T19:15:00+00:00,True,GB1,21,Brighton & Hove Albion,1237,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,American Express Stadium,Brighton,23954,781
+3429712,2021-02-04T20:00:00+00:00,True,GB1,22,Tottenham Hotspur,148,Chelsea FC,631,0-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,7471
+3429721,2021-02-07T12:00:00+00:00,True,GB1,23,Tottenham Hotspur,148,West Bromwich Albion,984,2-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,445
+3517368,2021-02-10T20:15:00+00:00,True,FAC,5,Everton FC,29,Tottenham Hotspur,148,5-4,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,523,781
+3496467,2021-02-18T17:55:00+00:00,True,EL,7,Wolfsberger AC,4441,Tottenham Hotspur,148,1-4,none,none,RegularlyTerminated,,"{""gameId"": ""3496483"", ""home"": 4, ""away"": 0, ""homeClubId"": ""148"", ""awayClubId"": ""4441"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Puskás Aréna,Budapest,42889,781
+3496483,2021-02-24T17:00:00+00:00,True,EL,8,Tottenham Hotspur,148,Wolfsberger AC,4441,4-0,none,none,RegularlyTerminated,"{""gameId"": ""3496467"", ""home"": 1, ""away"": 4, ""homeClubId"": ""4441"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Tottenham Hotspur Stadium,London,781,42889
+3429751,2021-02-28T14:00:00+00:00,True,GB1,26,Tottenham Hotspur,148,Burnley FC,1132,4-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,15856
+3429815,2021-03-04T18:00:00+00:00,True,GB1,33,Fulham FC,931,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,54455,781
+3429760,2021-03-07T19:15:00+00:00,True,GB1,27,Tottenham Hotspur,148,Crystal Palace,873,4-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,781,1775
+3429763,2021-03-14T16:30:00+00:00,True,GB1,28,Arsenal FC,11,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,47620,781
+3429806,2021-04-16T19:00:00+00:00,True,GB1,32,Everton FC,29,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,523,781
+3429780,2021-04-21T17:00:00+00:00,True,GB1,29,Tottenham Hotspur,148,Southampton FC,180,2-1,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,91699,2300
+3549005,2021-04-25T15:30:00+00:00,True,CGB,7,Manchester City,281,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Wembley Stadium,London,5672,91699
+3429831,2021-05-02T18:15:00+00:00,True,GB1,34,Tottenham Hotspur,148,Sheffield United,350,4-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,91699,45358
+3429836,2021-05-08T11:30:00+00:00,True,GB1,35,Leeds United,399,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,Elland Road,Leeds,2553,91699
+3429852,2021-05-16T13:05:00+00:00,True,GB1,36,Tottenham Hotspur,148,Wolverhampton Wanderers,543,2-0,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,91699,16520
+3429861,2021-05-19T17:00:00+00:00,True,GB1,37,Tottenham Hotspur,148,Aston Villa,405,1-2,none,none,RegularlyTerminated,,,True,start,Tottenham Hotspur Stadium,London,91699,15315
+3429867,2021-05-23T15:00:00+00:00,True,GB1,38,Leicester City,1003,Tottenham Hotspur,148,2-4,none,none,RegularlyTerminated,,,True,start,King Power Stadium,Leicester,1366,91699
+3639970,2021-09-12T15:05:00+00:00,True,QSL,1,Al-Khor SC,5381,Al-Duhail SC,26091,1-4,none,none,RegularlyTerminated,,,True,start,Al-Khor Stadium,Al-Khor,689,2063
+3639979,2021-09-16T16:30:00+00:00,True,QSL,2,Al-Arabi SC,1230,Al-Duhail SC,26091,1-2,none,none,RegularlyTerminated,,,True,start,Grand Hamad Stadium,Doha,84584,2063
+3639985,2021-09-22T13:45:00+00:00,True,QSL,3,Al-Duhail SC,26091,Al-Gharafa SC,6297,3-1,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,19857
+3640003,2021-10-17T17:10:00+00:00,True,QSL,6,Al-Duhail SC,26091,Al-Rayyan SC,3229,3-0,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,4589
+3639992,2021-10-21T16:30:00+00:00,True,QSL,5,Al-Wakrah SC,13509,Al-Duhail SC,26091,4-1,none,none,RegularlyTerminated,,,True,start,Al-Janoub Stadium,Al-Wakrah,5365,2063
+3640004,2021-10-25T14:20:00+00:00,True,QSL,7,Al-Shamal SC,10775,Al-Duhail SC,26091,0-1,none,none,RegularlyTerminated,,,True,start,Fort Stadium,Madinat ash-Shamal,95015,2063
+3640010,2021-10-30T14:15:00+00:00,True,QSL,8,Al-Duhail SC,26091,Qatar SC,965,2-1,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,60347
+3640018,2021-11-03T16:55:00+00:00,True,QSL,9,Al-Duhail SC,26091,Al-Sadd SC,656,3-3,none,none,RegularlyTerminated,,,True,start,Thani Bin Jassim Stadium,Doha,2063,59876
+3640023,2021-12-25T13:05:00+00:00,True,QSL,10,Umm Salal SC,10920,Al-Duhail SC,26091,2-1,none,none,RegularlyTerminated,,,True,start,Grand Hamad Stadium,ad-Dōha,74987,2063
+3640029,2021-12-29T15:20:00+00:00,True,QSL,11,Al-Ahli SC,3612,Al-Duhail SC,26091,0-6,none,none,RegularlyTerminated,,,True,start,Hamad bin Khalifa Stadium,Doha,39188,2063
+3640039,2022-01-04T13:10:00+00:00,True,QSL,12,Al-Duhail SC,26091,Al-Khor SC,5381,1-1,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,98104
+3640042,2022-01-08T13:15:00+00:00,True,QSL,13,Al-Duhail SC,26091,Al-Arabi SC,1230,2-0,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,84584
+3640050,2022-01-13T13:20:00+00:00,True,QSL,14,Al-Gharafa SC,6297,Al-Duhail SC,26091,2-4,none,none,RegularlyTerminated,,,True,start,Thani Bin Jassim Stadium,Doha,19857,2063
+3640057,2022-01-17T15:30:00+00:00,True,QSL,15,Al-Sailiya SC,4630,Al-Duhail SC,26091,1-1,none,none,RegularlyTerminated,,,True,start,Al-Gharafa Stadium,Doha,17529,2063
+3640060,2022-01-22T13:30:00+00:00,True,QSL,16,Al-Duhail SC,26091,Al-Wakrah SC,13509,0-4,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,5365
+3640067,2022-02-05T16:05:00+00:00,True,QSL,17,Al-Rayyan SC,3229,Al-Duhail SC,26091,0-4,none,none,RegularlyTerminated,,,True,start,Ahmad bin Ali Stadium,Al-Rayyan,4589,2063
+3640071,2022-02-09T15:50:00+00:00,True,QSL,18,Al-Duhail SC,26091,Al-Shamal SC,10775,4-1,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,95015
+3756261,2022-02-15T13:00:00+00:00,False,QEC1,2,Al-Duhail SC,26091,Al-Khor SC,5381,4-2,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,98104
+3640076,2022-02-21T15:55:00+00:00,True,QSL,19,Qatar SC,965,Al-Duhail SC,26091,0-5,none,none,RegularlyTerminated,,,True,start,Suhaim bin Hamad Stadium,Doha,60347,2063
+3640084,2022-02-25T16:00:00+00:00,True,QSL,20,Al-Sadd SC,656,Al-Duhail SC,26091,1-1,none,none,RegularlyTerminated,,,True,start,Jassim Bin Hamad Stadium,Doha,10254,2063
+3640093,2022-03-02T13:50:00+00:00,True,QSL,21,Al-Duhail SC,26091,Umm Salal SC,10920,6-1,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,74987
+3756267,2022-03-06T13:50:00+00:00,True,QEC1,3,Al-Duhail SC,26091,Al-Sailiya SC,4630,4-1,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,17529
+3765350,2022-03-14T16:45:00+00:00,True,QEC1,4,Al-Sadd SC,656,Al-Duhail SC,26091,2-3,none,none,RegularlyTerminated,,,True,start,Jassim Bin Hamad Stadium,Doha,10254,2063
+3772429,2022-03-18T16:00:00+00:00,True,QEC1,5,Al-Duhail SC,26091,Al-Gharafa SC,6297,5-1,none,none,RegularlyTerminated,,,True,start,Abdullah bin Khalifa Stadium,Doha,2063,19857
+3766265,2022-04-07T17:15:00+00:00,True,AFCL,1,Al-Duhail SC,26091,Al-Taawoun FC,28844,1-2,none,none,RegularlyTerminated,,,True,start,King Abdullah Sports City,Jeddah,35676,1886
+3766288,2022-04-10T17:15:00+00:00,True,AFCL,2,Sepahan FC,4947,Al-Duhail SC,26091,0-1,none,none,RegularlyTerminated,,,True,start,King Abdullah Sports City,Jeddah,46815,35676
+3766311,2022-04-14T17:15:00+00:00,True,AFCL,3,Al-Duhail SC,26091,Pakhtakor Tashkent,3718,3-2,none,none,RegularlyTerminated,,,True,start,King Abdullah Sports City,Jeddah,35676,69457
+3766391,2022-04-18T17:15:00+00:00,True,AFCL,4,Pakhtakor Tashkent,3718,Al-Duhail SC,26091,0-3,none,none,RegularlyTerminated,,,True,start,King Abdullah Sports City,Jeddah,69457,35676
+3772135,2022-04-22T20:15:00+00:00,True,AFCL,5,Al-Taawoun FC,28844,Al-Duhail SC,26091,3-4,none,none,RegularlyTerminated,,,True,start,King Abdullah Sport City Stadium,Buraidah,1886,35676
+3872569,2022-07-21T17:00:00+00:00,True,ECLQ,3,Royal Antwerp FC,1096,FC Drita,33741,0-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,50381
+3848874,2022-07-24T14:00:00+00:00,True,BE1,1,KV Mechelen,354,Royal Antwerp FC,1096,0-2,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Mechelen,37630,33479
+3872613,2022-07-28T18:00:00+00:00,True,ECLQ,4,FC Drita,33741,Royal Antwerp FC,1096,0-2,none,none,RegularlyTerminated,,,True,start,"Stadiumi ""Fadil Vokrri""",Prishtina,50381,33479
+3851091,2022-07-31T19:00:00+00:00,True,BE1,2,Royal Antwerp FC,1096,Zulte Waregem,3508,1-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,70135
+3851073,2022-08-07T19:00:00+00:00,True,BE1,3,Royal Antwerp FC,1096,Oud-Heverlee Leuven,2727,4-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,1010
+3889801,2022-08-11T17:30:00+00:00,True,ECLQ,6,Royal Antwerp FC,1096,Lillestrøm SK,353,2-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,22844
+3851080,2022-08-14T14:00:00+00:00,True,BE1,4,KAS Eupen,1245,Royal Antwerp FC,1096,0-1,none,none,RegularlyTerminated,,,True,start,Kehrweg-Stadion,Eupen,694,33479
+3901608,2022-08-18T17:45:00+00:00,True,ECLQ,7,Basaksehir FK,6890,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,,True,start,Başakşehir Fatih Terim,Istanbul,82796,33479
+3901636,2022-08-25T18:45:00+00:00,True,ECLQ,8,Royal Antwerp FC,1096,Basaksehir FK,6890,1-3,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,82796
+3851205,2022-08-28T11:30:00+00:00,True,BE1,6,KAA Gent,157,Royal Antwerp FC,1096,1-2,none,none,RegularlyTerminated,,,True,start,Ghelamco Arena,Gent,14472,33479
+3851131,2022-08-31T18:30:00+00:00,True,BE1,5,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,4-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,54653
+3851222,2022-09-04T14:00:00+00:00,True,BE1,7,Royal Antwerp FC,1096,KVC Westerlo,968,3-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,53051
+3851267,2022-09-11T14:00:00+00:00,True,BE1,8,Cercle Brugge ,520,Royal Antwerp FC,1096,0-2,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,1089,33479
+3851095,2022-09-16T18:45:00+00:00,True,BE1,9,Royal Antwerp FC,1096,RFC Seraing,2715,2-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,24006
+3851259,2022-10-02T16:30:00+00:00,True,BE1,10,KV Kortrijk,601,Royal Antwerp FC,1096,2-1,none,none,RegularlyTerminated,,,True,start,Guldensporenstadion,Kortrijk,52196,33479
+3851148,2022-10-07T18:45:00+00:00,True,BE1,11,Royal Antwerp FC,1096,Sint-Truidense VV,475,2-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,3272
+3851138,2022-10-16T11:30:00+00:00,True,BE1,12,Standard Liège,3057,Royal Antwerp FC,1096,3-0,none,none,RegularlyTerminated,,,True,start,Maurice Dufrasne Stadion,Liège,7537,33479
+3851166,2022-10-20T16:30:00+00:00,True,BE1,13,Royal Antwerp FC,1096,KV Oostende (-2024),2861,3-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,6744
+3851184,2022-10-23T11:30:00+00:00,True,BE1,14,Royal Antwerp FC,1096,KRC Genk,1184,1-3,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,49546
+3851289,2022-10-30T20:00:00+00:00,True,BE1,15,Royal Charleroi SC,172,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Stade du Pays de Charleroi,Charleroi,31048,33479
+3851193,2022-11-06T17:30:00+00:00,True,BE1,16,Royal Antwerp FC,1096,RSC Anderlecht,58,0-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,77172
+3945656,2022-11-10T19:00:00+00:00,True,CCB,2,SK Beveren,28643,Royal Antwerp FC,1096,4-6,n.E.,after_shootout,RegularlyTerminated,,,True,start,Freethielstadion,Beveren,49610,33479
+3851236,2022-11-13T12:30:00+00:00,True,BE1,17,Club Brugge KV,2282,Royal Antwerp FC,1096,2-2,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,58865,33479
+3966807,2022-12-20T19:45:00+00:00,True,CCB,3,Royal Antwerp FC,1096,Standard Liège,3057,4-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,7537
+3851297,2022-12-27T19:00:00+00:00,True,BE1,18,KVC Westerlo,968,Royal Antwerp FC,1096,3-3,none,none,RegularlyTerminated,,,True,start,'t Kuipje,Westerlo,53051,33479
+3851113,2023-01-07T19:45:00+00:00,True,BE1,19,Royal Antwerp FC,1096,KAA Gent,157,2-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,14472
+3990122,2023-01-11T19:45:00+00:00,True,CCB,4,KRC Genk,1184,Royal Antwerp FC,1096,0-3,none,none,RegularlyTerminated,,,True,start,Cegeka Arena,Genk,49546,33479
+3851276,2023-01-15T17:30:00+00:00,True,BE1,20,Union Saint-Gilloise,3948,Royal Antwerp FC,1096,2-0,none,none,RegularlyTerminated,,,True,start,Stade Joseph Mariën,Forest / Brüssel (Bruxelles),54653,33479
+3851325,2023-01-18T17:30:00+00:00,True,BE1,21,KV Oostende (-2024),2861,Royal Antwerp FC,1096,0-3,none,none,RegularlyTerminated,,,True,start,Diaz Arena,Oostende,1089,33479
+3851246,2023-01-22T12:30:00+00:00,True,BE1,22,Royal Antwerp FC,1096,Standard Liège,3057,4-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,7537
+3851155,2023-01-29T12:30:00+00:00,True,BE1,23,RSC Anderlecht,58,Royal Antwerp FC,1096,0-0,none,none,RegularlyTerminated,,,True,start,Lotto Park,Anderlecht,8264,33479
+4001311,2023-02-01T19:45:00+00:00,True,CCB,5,Union Saint-Gilloise,3948,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""4001325"", ""home"": 5, ""away"": 3, ""homeClubId"": ""1096"", ""awayClubId"": ""3948"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Stade Joseph Mariën,Forest / Brüssel (Bruxelles),54653,33479
+3851102,2023-02-05T12:30:00+00:00,True,BE1,24,Royal Antwerp FC,1096,Club Brugge KV,2282,0-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,54455
+3851176,2023-02-12T12:30:00+00:00,True,BE1,25,KRC Genk,1184,Royal Antwerp FC,1096,0-1,none,none,RegularlyTerminated,,,True,start,Cegeka Arena,Genk,49546,33479
+3851210,2023-02-18T15:00:00+00:00,True,BE1,26,Royal Antwerp FC,1096,KAS Eupen,1245,2-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,54039
+4001325,2023-03-02T19:45:00+00:00,True,CCB,6,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,5-3,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""4001311"", ""home"": 1, ""away"": 0, ""homeClubId"": ""3948"", ""awayClubId"": ""1096"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Bosuilstadion,Antwerpen (Deurne),33479,54653
+3851330,2023-03-31T18:45:00+00:00,True,BE1,31,Zulte Waregem,3508,Royal Antwerp FC,1096,0-2,none,none,RegularlyTerminated,,,True,start,Elindus Arena,Waregem,104376,33479
+3851348,2023-04-09T14:00:00+00:00,True,BE1,32,Royal Antwerp FC,1096,Cercle Brugge ,520,2-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,55100
+3851355,2023-04-16T16:30:00+00:00,True,BE1,33,Royal Antwerp FC,1096,KV Kortrijk,601,1-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,694
+3851342,2023-04-23T11:30:00+00:00,True,BE1,34,Sint-Truidense VV,475,Royal Antwerp FC,1096,0-1,none,none,RegularlyTerminated,,,True,start,Staaien,,3272,33479
+4052717,2023-04-30T12:30:00+00:00,True,CCB,7,KV Mechelen,354,Royal Antwerp FC,1096,0-2,none,none,RegularlyTerminated,,,True,start,Koning Boudewijnstadion,Brussel,94448,33479
+4066122,2023-05-03T18:30:00+00:00,True,EJPL,1,Union Saint-Gilloise,3948,Royal Antwerp FC,1096,0-2,none,none,RegularlyTerminated,,,True,start,Stade Joseph Mariën,Forest / Brüssel (Bruxelles),54653,33479
+4066147,2023-05-07T16:30:00+00:00,True,EJPL,2,Royal Antwerp FC,1096,KRC Genk,1184,2-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,49546
+4066148,2023-05-14T11:30:00+00:00,True,EJPL,3,Royal Antwerp FC,1096,Club Brugge KV,2282,3-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,59108
+4066150,2023-05-21T11:30:00+00:00,True,EJPL,4,Club Brugge KV,2282,Royal Antwerp FC,1096,2-0,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,59108,33479
+4066152,2023-05-28T11:30:00+00:00,True,EJPL,5,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,1-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,54653
+4066154,2023-06-04T16:30:00+00:00,True,EJPL,6,KRC Genk,1184,Royal Antwerp FC,1096,2-2,none,none,RegularlyTerminated,,,True,start,Cegeka Arena,Genk,49546,33479
+4087236,2023-07-23T16:00:00+00:00,True,BESC,1,Royal Antwerp FC,1096,KV Mechelen,354,6-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,94448
+4093109,2023-07-30T11:30:00+00:00,True,BE1,1,Royal Antwerp FC,1096,Cercle Brugge ,520,1-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,55100
+4098767,2023-08-06T11:30:00+00:00,True,BE1,2,RSC Anderlecht,58,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Lotto Park,Anderlecht,8264,33479
+4098795,2023-08-11T18:45:00+00:00,True,BE1,3,Royal Antwerp FC,1096,KV Kortrijk,601,6-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,54039
+4098771,2023-08-18T18:45:00+00:00,True,BE1,4,Oud-Heverlee Leuven,2727,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,,True,start,King Power at Den Dreef Stadion,Heverlee,1010,33479
+4164175,2023-08-22T19:00:00+00:00,True,CLQ,9,Royal Antwerp FC,1096,AEK Athens,2441,1-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,19768
+4164176,2023-08-30T19:00:00+00:00,True,CLQ,10,AEK Athens,2441,Royal Antwerp FC,1096,1-2,none,none,RegularlyTerminated,,,True,start,Allwyn Arena,"Nea Filadelfia, Athens",19768,33479
+4098955,2023-09-15T18:45:00+00:00,True,BE1,7,KVC Westerlo,968,Royal Antwerp FC,1096,0-3,none,none,RegularlyTerminated,,,True,start,'t Kuipje,Westerlo,53051,33479
+4174054,2023-09-19T19:00:00+00:00,True,CL,1,FC Barcelona,131,Royal Antwerp FC,1096,5-0,none,none,RegularlyTerminated,,,True,start,Olímpic Lluís Companys,Barcelona,59876,33479
+4098975,2023-09-23T18:45:00+00:00,True,BE1,8,Royal Antwerp FC,1096,RWDM Brussels,54189,0-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,53806
+4098787,2023-09-27T18:45:00+00:00,True,BE1,5,Royal Antwerp FC,1096,KAA Gent,157,0-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,14472
+4098889,2023-09-30T18:45:00+00:00,True,BE1,9,KV Mechelen,354,Royal Antwerp FC,1096,0-0,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Mechelen,94448,33479
+4171327,2023-10-04T16:45:00+00:00,True,CL,2,Royal Antwerp FC,1096,Shakhtar Donetsk,660,2-3,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,10027
+4098918,2023-10-08T14:00:00+00:00,True,BE1,10,Royal Antwerp FC,1096,KAS Eupen,1245,4-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,16013
+4098898,2023-10-21T18:45:00+00:00,True,BE1,11,Royal Charleroi SC,172,Royal Antwerp FC,1096,3-2,none,none,RegularlyTerminated,,,True,start,Stade du Pays de Charleroi,Charleroi,7843,33479
+4174066,2023-10-25T19:00:00+00:00,True,CL,3,Royal Antwerp FC,1096,FC Porto,720,1-4,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,22532
+4098939,2023-10-29T12:30:00+00:00,True,BE1,12,Club Brugge KV,2282,Royal Antwerp FC,1096,2-1,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,7537,33479
+4194716,2023-11-01T14:45:00+00:00,True,CCB,3,K Lierse SK,28107,Royal Antwerp FC,1096,1-4,none,none,RegularlyTerminated,,,True,start,Herman Vanderpoortenstadion,,77478,33479
+4098868,2023-11-04T19:45:00+00:00,True,BE1,13,Royal Antwerp FC,1096,KRC Genk,1184,3-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,49546
+4098822,2023-11-11T15:00:00+00:00,True,BE1,14,Royal Antwerp FC,1096,Standard Liège,3057,6-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,58865
+4098881,2023-11-24T19:45:00+00:00,True,BE1,15,Sint-Truidense VV,475,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,,True,start,Daio Wasabi Stayen Stadium,Sint-Truiden,3770,33479
+4174069,2023-11-28T17:45:00+00:00,True,CL,5,Shakhtar Donetsk,660,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Volksparkstadion,Hamburg,28942,33479
+4098933,2023-12-02T19:45:00+00:00,True,BE1,16,Royal Antwerp FC,1096,Oud-Heverlee Leuven,2727,1-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,16362
+4221995,2023-12-06T19:30:00+00:00,True,CCB,4,Royal Antwerp FC,1096,Royal Charleroi SC,172,5-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,7843
+4098950,2023-12-09T15:00:00+00:00,True,BE1,17,Cercle Brugge ,520,Royal Antwerp FC,1096,1-3,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,55100,33479
+4174084,2023-12-13T20:00:00+00:00,True,CL,6,Royal Antwerp FC,1096,FC Barcelona,131,3-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,59876
+4098910,2023-12-17T17:30:00+00:00,True,BE1,18,Royal Antwerp FC,1096,RSC Anderlecht,58,1-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,8264
+4098813,2023-12-23T17:15:00+00:00,True,BE1,19,Royal Antwerp FC,1096,KVC Westerlo,968,2-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,59108
+4098902,2023-12-26T12:30:00+00:00,True,BE1,20,KRC Genk,1184,Royal Antwerp FC,1096,3-0,none,none,RegularlyTerminated,,,True,start,Cegeka Arena,Genk,49546,33479
+4098967,2024-01-21T12:30:00+00:00,True,BE1,21,Royal Antwerp FC,1096,Royal Charleroi SC,172,4-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,7843
+4242891,2024-01-24T19:30:00+00:00,True,CCB,5,Oud-Heverlee Leuven,2727,Royal Antwerp FC,1096,2-3,none,none,RegularlyTerminated,,,True,start,King Power at Den Dreef Stadion,Heverlee,16362,33479
+4098834,2024-01-28T15:00:00+00:00,True,BE1,22,KAS Eupen,1245,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Kehrweg-Stadion,Eupen,16013,33479
+4098852,2024-01-31T20:00:00+00:00,True,BE1,23,Standard Liège,3057,Royal Antwerp FC,1096,0-1,none,none,RegularlyTerminated,,,True,start,Maurice Dufrasne Stadion,Liège,34157,33479
+4098925,2024-02-04T12:30:00+00:00,True,BE1,24,Royal Antwerp FC,1096,Club Brugge KV,2282,2-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,7537
+4274762,2024-02-08T19:00:00+00:00,True,CCB,6,KV Oostende (-2024),2861,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""4274764"", ""home"": 3, ""away"": 0, ""homeClubId"": ""1096"", ""awayClubId"": ""2861"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Diaz Arena,Oostende,47170,33479
+4098990,2024-02-11T12:30:00+00:00,True,BE1,25,RWDM Brussels,54189,Royal Antwerp FC,1096,0-4,none,none,RegularlyTerminated,,,True,start,Edmond Machtensstadion,St-Jan-Molenbeek,53806,33479
+4098861,2024-02-17T19:45:00+00:00,True,BE1,26,Royal Antwerp FC,1096,KV Mechelen,354,0-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,6408
+4098980,2024-02-25T15:00:00+00:00,True,BE1,27,KAA Gent,157,Royal Antwerp FC,1096,2-2,none,none,RegularlyTerminated,,,True,start,KAA Gent Arena,Gent,14472,33479
+4274764,2024-02-29T19:45:00+00:00,True,CCB,7,Royal Antwerp FC,1096,KV Oostende (-2024),2861,3-0,none,none,RegularlyTerminated,"{""gameId"": ""4274762"", ""home"": 1, ""away"": 1, ""homeClubId"": ""2861"", ""awayClubId"": ""1096"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Bosuilstadion,Antwerpen (Deurne),33479,47170
+4098806,2024-03-03T15:00:00+00:00,True,BE1,28,Royal Antwerp FC,1096,Sint-Truidense VV,475,3-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,3770
+4098837,2024-03-09T15:00:00+00:00,True,BE1,29,KV Kortrijk,601,Royal Antwerp FC,1096,0-1,none,none,RegularlyTerminated,,,True,start,Guldensporenstadion,Kortrijk,62436,33479
+4098846,2024-03-17T15:00:00+00:00,True,BE1,30,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,1-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,26099
+4314766,2024-03-30T19:45:00+00:00,True,EJPL,1,RSC Anderlecht,58,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Lotto Park,Anderlecht,8264,33479
+4314775,2024-04-06T18:45:00+00:00,True,EJPL,2,Royal Antwerp FC,1096,KRC Genk,1184,0-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,49546
+4314779,2024-04-14T11:30:00+00:00,True,EJPL,3,Club Brugge KV,2282,Royal Antwerp FC,1096,3-0,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,32138,33479
+4314770,2024-04-21T11:30:00+00:00,True,EJPL,4,Cercle Brugge ,520,Royal Antwerp FC,1096,0-1,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,55100,33479
+4314774,2024-04-25T18:30:00+00:00,True,EJPL,5,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,0-3,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,26099
+4314792,2024-04-28T16:30:00+00:00,True,EJPL,6,Union Saint-Gilloise,3948,Royal Antwerp FC,1096,4-1,none,none,RegularlyTerminated,,,True,start,Stade Joseph Mariën,Forest / Brüssel (Bruxelles),26099,33479
+4314788,2024-05-05T11:30:00+00:00,True,EJPL,7,Royal Antwerp FC,1096,Club Brugge KV,2282,1-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,32138
+4314765,2024-05-09T13:30:00+00:00,True,CCB,8,Union Saint-Gilloise,3948,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Koning Boudewijnstadion,Brussel,26099,33479
+4314785,2024-05-12T16:30:00+00:00,True,EJPL,8,Royal Antwerp FC,1096,Cercle Brugge ,520,1-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,55100
+4314783,2024-05-20T16:30:00+00:00,True,EJPL,9,KRC Genk,1184,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Cegeka Arena,Genk,1905,33479
+4314794,2024-05-26T16:30:00+00:00,True,EJPL,10,Royal Antwerp FC,1096,RSC Anderlecht,58,3-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),33479,8264
+4364931,2024-07-28T16:30:00+00:00,True,BE1,1,Royal Charleroi SC,172,Royal Antwerp FC,1096,0-1,none,none,RegularlyTerminated,,,True,start,Stade du Pays de Charleroi,Charleroi,59108,53051
+4364937,2024-08-04T11:30:00+00:00,True,BE1,2,Royal Antwerp FC,1096,RSC Anderlecht,58,1-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,8264
+4370066,2024-08-11T14:00:00+00:00,True,BE1,3,Royal Antwerp FC,1096,Sint-Truidense VV,475,6-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,17435
+4370169,2024-08-18T11:30:00+00:00,True,BE1,4,Club Brugge KV,2282,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,32138,53051
+4370176,2024-08-24T18:45:00+00:00,True,BE1,5,Royal Antwerp FC,1096,KV Mechelen,354,0-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,6408
+4370186,2024-09-01T14:00:00+00:00,True,BE1,6,KAA Gent,157,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,,True,start,Planet Group arena,Gent,49546,53051
+4370232,2024-09-15T11:30:00+00:00,True,BE1,7,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,2-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,94759
+4370212,2024-09-21T16:15:00+00:00,True,BE1,8,KVC Westerlo,968,Royal Antwerp FC,1096,1-2,none,none,RegularlyTerminated,,,True,start,'t Kuipje,Westerlo,60821,53051
+4370192,2024-09-29T11:30:00+00:00,True,BE1,9,Royal Antwerp FC,1096,Beerschot VA,41274,5-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,58167
+4370199,2024-10-06T14:00:00+00:00,True,BE1,10,Royal Antwerp FC,1096,Cercle Brugge ,520,3-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,55100
+4370218,2024-10-20T14:00:00+00:00,True,BE1,11,Oud-Heverlee Leuven,2727,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,,True,start,King Power at Den Dreef Stadion,Heverlee,16362,53051
+4370224,2024-10-27T15:00:00+00:00,True,BE1,12,Royal Antwerp FC,1096,Standard Liège,3057,3-0,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,34157
+4453652,2024-10-31T19:45:00+00:00,True,CCB,3,Royal Antwerp FC,1096,KMSK Deinze (-2024),2321,6-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,59692
+4370246,2024-11-03T12:30:00+00:00,True,BE1,13,KRC Genk,1184,Royal Antwerp FC,1096,2-0,none,none,RegularlyTerminated,,,True,start,Cegeka Arena,Genk,3770,53051
+4370262,2024-12-01T17:30:00+00:00,True,BE1,16,Union Saint-Gilloise,3948,Royal Antwerp FC,1096,2-1,none,none,RegularlyTerminated,,,True,start,Stade Joseph Mariën,Forest / Brüssel (Bruxelles),94759,53051
+4487257,2024-12-04T19:30:00+00:00,True,CCB,4,KV Kortrijk,601,Royal Antwerp FC,1096,3-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Guldensporenstadion,Kortrijk,62436,53051
+4370272,2024-12-08T12:30:00+00:00,True,BE1,17,Royal Antwerp FC,1096,Royal Charleroi SC,172,1-3,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,59108
+4370283,2024-12-13T19:45:00+00:00,True,BE1,18,KV Mechelen,354,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,,True,start,AFAS Stadion,Mechelen,6408,53051
+4370076,2024-12-21T17:15:00+00:00,True,BE1,19,FCV Dender EH,9010,Royal Antwerp FC,1096,1-3,none,none,RegularlyTerminated,,,True,start,Dender Football Complex,Denderleeuw,44033,53051
+4370080,2024-12-26T12:30:00+00:00,True,BE1,20,Royal Antwerp FC,1096,KRC Genk,1184,2-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,3770
+4505665,2025-01-08T19:45:00+00:00,True,CCB,5,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,5-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,94759
+4370088,2025-01-12T12:30:00+00:00,True,BE1,21,Beerschot VA,41274,Royal Antwerp FC,1096,1-1,none,none,RegularlyTerminated,,,True,start,Olympisch Stadion,Antwerpen,58167,53051
+4529622,2025-01-16T19:45:00+00:00,True,CCB,6,RSC Anderlecht,58,Royal Antwerp FC,1096,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""4529623"", ""home"": 2, ""away"": 2, ""homeClubId"": ""1096"", ""awayClubId"": ""58"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Lotto Park,Anderlecht,134366,53051
+4370096,2025-01-19T18:15:00+00:00,True,BE1,22,Royal Antwerp FC,1096,KVC Westerlo,968,3-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,60821
+4370112,2025-02-02T12:30:00+00:00,True,BE1,24,Royal Antwerp FC,1096,Club Brugge KV,2282,2-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,32138
+4529623,2025-02-06T19:45:00+00:00,True,CCB,7,Royal Antwerp FC,1096,RSC Anderlecht,58,2-2,none,none,RegularlyTerminated,"{""gameId"": ""4529622"", ""home"": 1, ""away"": 0, ""homeClubId"": ""58"", ""awayClubId"": ""1096"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Bosuilstadion,Antwerpen (Deurne),53051,134366
+4370118,2025-02-09T12:30:00+00:00,True,BE1,25,RSC Anderlecht,58,Royal Antwerp FC,1096,2-0,none,none,RegularlyTerminated,,,True,start,Lotto Park,Anderlecht,134366,53051
+4370127,2025-02-15T17:15:00+00:00,True,BE1,26,Royal Antwerp FC,1096,KV Kortrijk,601,2-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,6744
+4370136,2025-02-22T19:45:00+00:00,True,BE1,27,Royal Antwerp FC,1096,Oud-Heverlee Leuven,2727,2-2,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),53051,451
+4370145,2025-03-01T15:00:00+00:00,True,BE1,28,Cercle Brugge ,520,Royal Antwerp FC,1096,0-0,none,none,RegularlyTerminated,,,True,start,Jan Breydelstadion,Brugge,42889,53051
+4370150,2025-03-09T17:30:00+00:00,True,BE1,29,Royal Antwerp FC,1096,KAA Gent,157,0-1,none,none,RegularlyTerminated,,,True,start,Bosuilstadion,Antwerpen (Deurne),1430,93296
+4370161,2025-03-16T12:30:00+00:00,True,BE1,30,Standard Liège,3057,Royal Antwerp FC,1096,0-0,none,none,RegularlyTerminated,,,True,start,Maurice Dufrasne Stadion,Liège,34157,1430
+4578618,2025-05-17T18:45:00+00:00,True,EJPL,9,Royal Antwerp FC,1096,Union Saint-Gilloise,3948,0-4,none,none,RegularlyTerminated,,,True,bench,Bosuilstadion,Antwerpen (Deurne),1430,94759
+4613543,2025-05-29T16:30:00+00:00,True,ESJP,1,Royal Antwerp FC,1096,Royal Charleroi SC,172,1-2,none,none,RegularlyTerminated,,,True,bench,Bosuilstadion,Antwerpen (Deurne),1430,59108

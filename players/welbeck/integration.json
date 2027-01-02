@@ -1,0 +1,16 @@
+{
+ "preset": "welbeck", "name": "대니 웰벡", "prefix": "DWB",
+ "clubs": [
+  {"key": "mundwb", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2008~2014", "until": "2010-01-25"},
+  {"key": "pnedwb", "name": "프레스턴 노스 엔드(임대)", "short": "프레스턴", "years": "2010", "until": "2010-07-01"},
+  {"key": "sundwb", "name": "선덜랜드(임대)", "short": "선덜랜드", "years": "2010~2011", "until": "2011-07-01"},
+  {"key": "mundwb", "name": "맨체스터 유나이티드", "short": "맨유", "years": "2008~2014", "until": "2014-09-02"},
+  {"key": "arsdwb", "name": "아스널", "short": "아스널", "years": "2014~2019", "until": "2019-07-01"},
+  {"key": "watdwb", "name": "왓퍼드", "short": "왓퍼드", "years": "2019~2020", "until": "2020-10-06"},
+  {"key": "bhadwb", "name": "브라이턴 앤드 호브 앨비언", "short": "브라이턴", "years": "2020~2026", "until": "2026-08-01"},
+  {"key": "chedwb", "name": "첼시", "short": "첼시", "years": "2026~", "until": null}],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CF", "pos_sub": ["LW", "RW"], "flag": "ENG", "retired": false,
+ "colors": {"mundwb": ["#DA020E", "#FFFFFF", "#000000"], "pnedwb": ["#FFFFFF", "#000040"], "sundwb": ["#EB172B", "#FFFFFF", "#000000"], "arsdwb": ["#EF0107", "#FFFFFF"], "watdwb": ["#FBEE23", "#11210C", "#ED2127"], "bhadwb": ["#0057B8", "#FFFFFF"], "chedwb": ["#034694", "#FFFFFF", "#DBA111"]},
+ "hon": {"t": {"LG": ["12/13 맨유"], "DC": ["2017 아스널", "2015 아스널"], "LC": ["2010 맨유", "2009 맨유"], "SC": ["17/18 아스널", "13/14 맨유", "11/12 맨유"]}, "o": [], "a": {}}
+}

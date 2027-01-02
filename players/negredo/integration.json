@@ -1,0 +1,142 @@
+{
+ "preset": "negredo",
+ "name": "알바로 네그레도",
+ "prefix": "NEG",
+ "clubs": [
+  {
+   "key": "negalm",
+   "name": "알메리아",
+   "short": "알메리아",
+   "years": "2007~2009",
+   "until": "2009-07-01"
+  },
+  {
+   "key": "negsev",
+   "name": "세비야",
+   "short": "세비야",
+   "years": "2009~2013",
+   "until": "2013-07-01"
+  },
+  {
+   "key": "negmci",
+   "name": "맨체스터 시티",
+   "short": "맨시티",
+   "years": "2013~2014",
+   "until": "2014-09-01"
+  },
+  {
+   "key": "negval",
+   "name": "발렌시아",
+   "short": "발렌시아",
+   "years": "2014~2016",
+   "until": "2016-07-01"
+  },
+  {
+   "key": "negmbo",
+   "name": "미들즈브러",
+   "short": "미들즈브러",
+   "years": "2016~2017",
+   "until": "2017-07-01"
+  },
+  {
+   "key": "negbes",
+   "name": "베식타시",
+   "short": "베식타시",
+   "years": "2017~2018",
+   "until": "2018-09-17"
+  },
+  {
+   "key": "negnas",
+   "name": "알나스르(두바이)",
+   "short": "알나스르(두바이)",
+   "years": "2018~2020",
+   "until": "2020-07-01"
+  },
+  {
+   "key": "negcad",
+   "name": "카디스",
+   "short": "카디스",
+   "years": "2020~2024",
+   "until": "2024-02-01"
+  },
+  {
+   "key": "negvll",
+   "name": "레알 바야돌리드",
+   "short": "바야돌리드",
+   "years": "2024",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "ES",
+ "retired": true,
+ "colors": {
+  "negalm": [
+   "#FF0000",
+   "#FFFFFF"
+  ],
+  "negsev": [
+   "#FFFFFF",
+   "#E20000"
+  ],
+  "negmci": [
+   "#6CADDE",
+   "#FFFFFF",
+   "#001B40"
+  ],
+  "negval": [
+   "#FFFFFF",
+   "#000000",
+   "#EE3524"
+  ],
+  "negmbo": [
+   "#FF0000",
+   "#FFFFFF"
+  ],
+  "negbes": [
+   "#000000",
+   "#FFFFFF"
+  ],
+  "negnas": [
+   "#0000FF",
+   "#FFFFFF"
+  ],
+  "negcad": [
+   "#FFEE00",
+   "#0000FF"
+  ],
+  "negvll": [
+   "#5E2B7E",
+   "#FFFFFF"
+  ]
+ },
+ "color_light": "",
+ "color_dark": "",
+ "hon": {
+  "t": {
+   "LG": [
+    "13/14 맨시티"
+   ],
+   "DC": [
+    "09/10 세비야"
+   ],
+   "LC": [
+    "19/20 알나스르(두바이)",
+    "13/14 맨시티"
+   ]
+  },
+  "o": [],
+  "a": {
+   "TOP": [
+    "15/16 코파 델 레이 5골",
+    "13/14 리그컵 6골"
+   ]
+  }
+ }
+}

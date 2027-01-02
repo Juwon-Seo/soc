@@ -1,0 +1,16 @@
+{
+ "preset": "dilorenzo", "name": "조반니 디로렌초", "prefix": "GDL",
+ "clubs": [
+  {"key": "reggdl", "name": "레지나", "short": "레지나", "years": "2010~2015", "until": "2012-08-01"},
+  {"key": "cungdl", "name": "쿠네오 (임대)", "short": "쿠네오", "years": "2012~2013", "until": "2013-07-01"},
+  {"key": "reggdl", "name": "레지나", "short": "레지나", "years": "2010~2015", "until": "2015-07-15"},
+  {"key": "matgdl", "name": "마테라", "short": "마테라", "years": "2015~2017", "until": "2017-09-01"},
+  {"key": "empgdl", "name": "엠폴리", "short": "엠폴리", "years": "2017~2019", "until": "2019-07-01"},
+  {"key": "napgdl", "name": "나폴리", "short": "나폴리", "years": "2019~", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": ["matgdl"], "jul1": []},
+ "pos": "RB", "pos_sub": ["RM", "CB"], "flag": "IT", "retired": false,
+ "colors": {"reggdl": ["#8D0000", "#FFFFFF"], "cungdl": ["#FF0000", "#FFFFFF"], "matgdl": ["#FFFFFF", "#0055A4"], "empgdl": ["#0055FF", "#FFFFFF"], "napgdl": ["#1E8EC9", "#FFFFFF"]},
+ "hon": {"t": {"LG": ["24/25 나폴리", "22/23 나폴리"], "DC": ["19/20 나폴리"], "SC": ["25/26 나폴리"]}, "o": [["세리에B 우승", "17/18 엠폴리"]],
+  "a": {"XI": ["24/25 세리에A · 사무국", "22/23 세리에A · 사무국", "22/23 세리에A · AIC(선수협회)", "21/22 세리에A · AIC(선수협회)"]}}
+}

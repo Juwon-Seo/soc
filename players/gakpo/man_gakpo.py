@@ -1,0 +1,18 @@
+# 직접 정한 상대 라벨(build_gakpo.py가 읽음). 순위 출처는 judgments.md 4절.
+# 네덜란드 3부(Tweede Divisie): en.wiki 2018–19 / 2019–20 Tweede Divisie 순위표(raw/tables/)
+man("Excelsior Maassluis", "2018-08-01", "네덜란드 3부 2018-19 2위/18팀 (Tweede Divisie, 리그 수준 추정)", "2019-07-31")
+man("GVVV Veenendaal", "2019-08-01", "네덜란드 3부 2019-20 13위/18팀 (Tweede Divisie, 코로나로 중단된 시즌의 중단 시점 순위, 리그 수준 추정)", "2020-07-31")
+# 에이르스터 디비시: TM 표 NL2 2018 (raw/tables/tm_NL2_2018.html.gz) 정규 리그 8위(승격 플레이오프 우승은 순위와 별개)
+man("RKC Waalwijk", "2018-08-01", "에이르스터 디비시(네덜란드 2부) 2018-19 8위/20팀 (Eerste Divisie)", "2019-07-31")
+# 에레디비시: TM 표 NL1 2019(중단 시점)·2021·2022
+man("Willem II Tilburg", "2019-08-01", "에레디비시 2019-20 5위 (시즌 중단·우승 팀 없음, 중단 시점 순위)", "2020-07-31")
+man("Go Ahead Eagles", "2021-08-01", "에레디비시 2021-22 13위", "2022-07-31")
+man("Willem II Tilburg", "2021-08-01", "에레디비시 2021-22 17위", "2022-07-31")
+man("RKC Waalwijk", "2022-08-01", "에레디비시 2022-23 9위", "2023-07-31")
+man("FC Utrecht", "2022-08-01", "에레디비시 2022-23 7위", "2023-07-31")
+# 유럽 대회 상대(en.wiki 시즌 순위표)
+man("Apollon Limassol", "2019-08-01", "키프로스 1부 2019-20 4위/12팀 (Cypriot First Division, 코로나로 1단계 22라운드 뒤 중단·우승 없음)", "2020-07-31")
+man("NS Mura", "2020-08-01", "슬로베니아 1부 2020-21 1위/10팀 (Slovenian PrvaLiga)", "2021-07-31")
+man("Rosenborg BK", "2020-01-01", "노르웨이 1부 2020 4위/16팀 (Eliteserien)", "2020-12-31")
+man("Maccabi Tel Aviv", "2021-08-01", "이스라엘 1부 2021-22 3위/14팀 (Israeli Premier League)", "2022-07-31")
+man("FC Zürich", "2022-08-01", "스위스 1부 2022-23 8위/10팀 (Swiss Super League)", "2023-07-31")

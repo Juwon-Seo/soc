@@ -1,0 +1,38 @@
+"# en.wikipedia https://en.wikipedia.org/wiki/Bryan_Mbeumo career statistics (apps/goals, no assists). National cup [a]=Coupe de France/FA Cup; League cup [b]=Coupe de la Ligue/EFL Cup; Europe=UEFA Champions League; Other [c]=Ligue 2 play-offs (2018-19), [d]=EFL Championship play-offs. Fetched 2026-11-20 (plain article HTML). Rows copied verbatim; club cell filled down."
+source,club,season,division,lg_apps,lg_goals,cup_apps,cup_goals,lcup_apps,lcup_goals,eur_apps,eur_goals,oth_apps,oth_goals,tot_apps,tot_goals,raw_cells
+en.wikipedia,Troyes II,2016–17,CFA 2,12,5,―,―,―,—,12,5,Troyes II|2016–17[6]|CFA 2|12|5|―|―|―|—|12|5
+en.wikipedia,Troyes II,2017–18,Championnat National 3,21,9,―,―,―,—,21,9,2017–18[6]|Championnat National 3|21|9|―|―|―|—|21|9
+en.wikipedia,Total,33,14,―,―,―,—,33,14,Total|33|14|―|―|―|—|33|14
+en.wikipedia,Troyes,2017–18,Ligue 1,4,0,0,0,0,0,―,—,4,0,Troyes|2017–18[6]|Ligue 1|4|0|0|0|0|0|―|—|4|0
+en.wikipedia,Troyes,2018–19,Ligue 2,35,10,1,0,3,1,—,1,0,40,11,2018–19[6]|Ligue 2|35|10|1|0|3|1|—|1[c]|0|40|11
+en.wikipedia,Troyes,2019–20,Ligue 2,2,1,―,―,―,—,2,1,2019–20[6]|Ligue 2|2|1|―|―|―|—|2|1
+en.wikipedia,Total,41,11,1,0,3,1,—,1,0,46,12,Total|41|11|1|0|3|1|—|1|0|46|12
+en.wikipedia,Brentford,2019–20,Championship,42,15,1,0,1,0,—,3,1,47,16,Brentford|2019–20[10]|Championship|42|15|1|0|1|0|—|3[d]|1|47|16
+en.wikipedia,Brentford,2020–21,Championship,44,8,0,0,2,0,—,3,0,49,8,2020–21[15]|Championship|44|8|0|0|2|0|—|3[d]|0|49|8
+en.wikipedia,Brentford,2021–22,Premier League,35,4,1,3,2,1,―,—,38,8,2021–22[19]|Premier League|35|4|1|3|2|1|―|—|38|8
+en.wikipedia,Brentford,2022–23,Premier League,38,9,0,0,1,0,―,—,39,9,2022–23[25]|Premier League|38|9|0|0|1|0|―|—|39|9
+en.wikipedia,Brentford,2023–24,Premier League,25,9,0,0,2,0,―,—,27,9,2023–24[31]|Premier League|25|9|0|0|2|0|―|—|27|9
+en.wikipedia,Brentford,2024–25,Premier League,38,20,1,0,3,0,―,—,42,20,2024–25[62]|Premier League|38|20|1|0|3|0|―|—|42|20
+en.wikipedia,Total,222,65,3,3,11,1,—,6,1,242,70,Total|222|65|3|3|11|1|—|6|1|242|70
+en.wikipedia,Manchester United,2025–26,Premier League,33,11,0,0,1,1,—,—,34,12,Manchester United|2025–26[63]|Premier League|33|11|0|0|1|1|—|—|34|12
+en.wikipedia,Manchester United,2026–27,Premier League,10,4,0,0,1,0,4,0,—,15,4,2026–27[64]|Premier League|10|4|0|0|1|0|4[e]|0|—|15|4
+en.wikipedia,Total,43,15,0,0,2,1,4,0,—,49,16,Total|43|15|0|0|2|1|4|0|—|49|16
+en.wikipedia,Career total,339,105,4,3,16,3,4,0,7,1,370,112,Career total|339|105|4|3|16|3|4|0|7|1|370|112
+
+"# fr.wikipedia https://fr.wikipedia.org/wiki/Bryan_Mbeumo Statistiques (M. matches, B. buts, P.d. passes decisives). Columns: season, club, division, league M/B/Pd | coupe nationale M/B/Pd | coupe de la Ligue M/B/Pd | continental comp, M/B/Pd | total M/B/Pd. Troyes II not in this table. Play-off games not shown separately (league M includes them: Brentford 2019-20 45 = 42+3, 2020-21 47 = 44+3; Troyes 2018-19 36 = 35+1). Fetched 2026-11-20. Club cell filled down."
+source,season,club,division,lg_M,lg_B,lg_Pd,cup_M,cup_B,cup_Pd,lcup_M,lcup_B,lcup_Pd,cont_comp,cont_M,cont_B,cont_Pd,tot_M,tot_B,tot_Pd
+fr.wikipedia,2017-2018,ESTAC Troyes,Ligue 1,4,0,0,-,-,-,-,-,-,-,-,-,-,4,0,0
+fr.wikipedia,2018-2019,ESTAC Troyes,Ligue 2,36,10,3,1,0,0,3,1,1,-,-,-,-,40,11,4
+fr.wikipedia,2019-2020,ESTAC Troyes,Ligue 2,2,1,0,-,-,-,-,-,-,-,-,-,-,2,1,0
+fr.wikipedia,Sous-total,,42,11,3,1,0,0,3,1,1,-,-,-,-,46,12,4
+fr.wikipedia,2019-2020,Brentford FC,Championship,45,16,7,1,0,0,1,0,0,-,-,-,-,47,16,7
+fr.wikipedia,2020-2021,Brentford FC,Championship,47,8,12,-,-,-,2,0,1,-,-,-,-,49,8,13
+fr.wikipedia,2021-2022,Brentford FC,Premier League,35,4,7,1,3,0,2,1,0,-,-,-,-,38,8,7
+fr.wikipedia,2022-2023,Brentford FC,Premier League,38,9,8,-,-,-,1,0,0,-,-,-,-,39,9,8
+fr.wikipedia,2023-2024,Brentford FC,Premier League,25,9,7,-,-,-,2,0,0,-,-,-,-,27,9,7
+fr.wikipedia,2024-2025,Brentford FC,Premier League,38,20,8,1,0,0,3,0,1,-,-,-,-,42,20,9
+fr.wikipedia,Sous-total,,228,66,49,3,3,0,11,1,2,-,-,-,-,242,70,51
+fr.wikipedia,2025-2026,Manchester United,Premier League,33,11,3,-,-,-,1,1,0,-,-,-,-,34,12,3
+fr.wikipedia,2026-2027,Manchester United,Premier League,10,4,0,0,0,0,1,0,0,C1,4,0,1,15,4,1
+fr.wikipedia,Sous-total,,43,15,3,0,0,0,2,1,0,-,4,0,1,49,16,4
+fr.wikipedia,Total sur la carrière,,313,92,55,4,3,0,16,3,3,-,4,0,1,337,98,59

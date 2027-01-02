@@ -1,0 +1,126 @@
+{
+ "preset": "glenjohnson",
+ "name": "글렌 존슨",
+ "prefix": "GJN",
+ "clubs": [
+  {
+   "key": "mwlgjn",
+   "name": "밀월 (임대)",
+   "short": "밀월",
+   "years": "2002",
+   "until": "2003-01-01"
+  },
+  {
+   "key": "whugjn",
+   "name": "웨스트햄 유나이티드",
+   "short": "웨스트햄",
+   "years": "2003",
+   "until": "2003-07-15"
+  },
+  {
+   "key": "chegjn",
+   "name": "첼시",
+   "short": "첼시",
+   "years": "2003~2006",
+   "until": "2006-07-12"
+  },
+  {
+   "key": "porgjn",
+   "name": "포츠머스 (임대)",
+   "short": "포츠머스",
+   "years": "2006~2007",
+   "until": "2007-07-01"
+  },
+  {
+   "key": "chegjn",
+   "name": "첼시",
+   "short": "첼시",
+   "years": "2007",
+   "until": "2007-08-31"
+  },
+  {
+   "key": "porgjn",
+   "name": "포츠머스",
+   "short": "포츠머스",
+   "years": "2007~2009",
+   "until": "2009-06-26"
+  },
+  {
+   "key": "livgjn",
+   "name": "리버풀",
+   "short": "리버풀",
+   "years": "2009~2015",
+   "until": "2015-07-12"
+  },
+  {
+   "key": "stkgjn",
+   "name": "스토크 시티",
+   "short": "스토크",
+   "years": "2015~2018",
+   "until": null
+  }
+ ],
+ "season": {
+  "calendar": [],
+  "jul10": [],
+  "jul1": []
+ },
+ "pos": "RB",
+ "pos_sub": [
+  "LB"
+ ],
+ "flag": "ENG",
+ "retired": true,
+ "colors": {
+  "mwlgjn": [
+   "#002060",
+   "#FFFFFF"
+  ],
+  "whugjn": [
+   "#7A263A",
+   "#1BB1E7"
+  ],
+  "chegjn": [
+   "#034694",
+   "#FFFFFF",
+   "#DBA111"
+  ],
+  "porgjn": [
+   "#001489",
+   "#FFFFFF",
+   "#C8102E"
+  ],
+  "livgjn": [
+   "#C8102E",
+   "#FFFFFF"
+  ],
+  "stkgjn": [
+   "#E03A3E",
+   "#FFFFFF"
+  ]
+ },
+ "hon": {
+  "t": {
+   "LG": [
+    "05/06 첼시",
+    "04/05 첼시"
+   ],
+   "DC": [
+    "2008 포츠머스"
+   ],
+   "LC": [
+    "2012 리버풀",
+    "2005 첼시"
+   ]
+  },
+  "o": [],
+  "a": {
+   "XI": [
+    "08/09 프리미어리그 · PFA(선수협회)"
+   ],
+   "FOY": [
+    "08/09 포츠머스"
+   ]
+  }
+ }
+}

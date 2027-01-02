@@ -1,0 +1,454 @@
+gameId,date_utc,time_defined,comp,gameDay,home,home_id,away,away_id,final,addition,additionType,endType,firstLegScore,secondLegScore,isGameReport,lineup_vert,stadium,city,home_coach,away_coach
+3383104,1998-11-18T10:00:00+00:00,True,RKPO,5,Konkuk University,26242,Ulsan HD FC,3535,1-2,none,none,RegularlyTerminated,,,True,start,Ulsan Stadium,Ulsan,97449,65461
+3250128,2000-05-14T10:00:00+00:00,True,RSK1,1,Seongnam FC,3610,FC Seoul,6500,0-1,none,none,RegularlyTerminated,,,True,start,Seongnam Sports Complex,,65460,15120
+3250133,2000-05-17T10:00:00+00:00,True,RSK1,2,Jeonnam Dragons,6503,FC Seoul,6500,6-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,Gwangyang Football Stadium,"Gwangyang-si, Jeollanam-do",27698,15120
+3250137,2000-05-21T05:00:00+00:00,True,RSK1,3,FC Seoul,6500,Suwon Samsung Bluewings,3301,2-1,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,9220
+3250140,2000-05-24T10:00:00+00:00,True,RSK1,4,Daejeon Hana Citizen,6499,FC Seoul,6500,6-4,n.E.,after_shootout,RegularlyTerminated,,,True,start,Daejeon Hanbat Sports Complex,Daejeon,69273,15120
+3250178,2000-06-25T09:00:00+00:00,True,RSK1,11,Suwon Samsung Bluewings,3301,FC Seoul,6500,0-1,none,none,RegularlyTerminated,,,True,start,Suwon Sports Complex,"Suwon, Gyeonggi",9220,15120
+3250179,2000-07-01T10:00:00+00:00,True,RSK1,12,FC Seoul,6500,Jeonnam Dragons,6503,1-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,27698
+3250187,2000-07-05T10:00:00+00:00,True,RSK1,13,Daejeon Hana Citizen,6499,FC Seoul,6500,1-2,none,none,RegularlyTerminated,,,True,start,Daejeon Hanbat Sports Complex,Daejeon,69273,15120
+3250190,2000-07-08T10:00:00+00:00,True,RSK1,14,FC Seoul,6500,Pohang Steelers,311,4-2,n.E.,after_shootout,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,22487
+3250196,2000-07-12T10:00:00+00:00,True,RSK1,15,Jeju SK,19684,FC Seoul,6500,0-1,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,69140,15120
+3250201,2000-07-15T10:00:00+00:00,True,RSK1,16,FC Seoul,6500,Ulsan HD FC,3535,1-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,
+3250213,2000-08-02T10:00:00+00:00,True,RSK1,17,Jeonbuk Hyundai Motors,6502,FC Seoul,6500,3-2,none,none,RegularlyTerminated,,,True,start,Jeonju Stadium,,17641,15120
+3250214,2000-08-05T10:00:00+00:00,True,RSK1,19,Busan IPark,2582,FC Seoul,6500,1-2,none,none,RegularlyTerminated,,,True,start,Busan Gudeok Stadium (IPARK),Busan,17609,15120
+3250243,2000-09-30T09:00:00+00:00,True,RSK1,25,FC Seoul,6500,Suwon Samsung Bluewings,3301,3-2,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,9220
+4690909,2000-11-12T07:00:00+00:00,True,KREL,4,Jeju SK,19684,FC Seoul,6500,1-4,none,none,RegularlyTerminated,,"{""gameId"": ""4690910"", ""home"": 5, ""away"": 3, ""homeClubId"": ""6500"", ""awayClubId"": ""19684"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Seoul Mokdong Stadium,,69140,15120
+4690910,2000-11-15T10:30:00+00:00,True,KREL,5,FC Seoul,6500,Jeju SK,19684,5-3,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""4690909"", ""home"": 1, ""away"": 4, ""homeClubId"": ""19684"", ""awayClubId"": ""6500"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,69140
+3233960,2001-03-25T06:00:00+00:00,True,KLCP,1,Pohang Steelers,311,FC Seoul,6500,1-0,none,none,RegularlyTerminated,,,True,start,Pohang Steelyard,"Pohang-si, Gyeongsangbuk-do",17605,15120
+3233963,2001-03-28T09:00:00+00:00,True,KLCP,2,FC Seoul,6500,Jeonnam Dragons,6503,2-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,27698
+3233992,2001-04-08T05:00:00+00:00,True,KLCP,5,FC Seoul,6500,Suwon Samsung Bluewings,3301,1-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,9220
+3233988,2001-04-11T10:00:00+00:00,True,KLCP,6,FC Seoul,6500,Pohang Steelers,311,1-0,n.GG.,golden_goal,GoldenGoal,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,17605
+3233983,2001-04-14T06:00:00+00:00,True,KLCP,7,Jeonnam Dragons,6503,FC Seoul,6500,5-2,n.E.,after_shootout,RegularlyTerminated,,,True,start,Gwangyang Football Stadium,"Gwangyang-si, Jeollanam-do",27698,15120
+3233980,2001-04-18T10:00:00+00:00,True,KLCP,8,FC Seoul,6500,Seongnam FC,3610,0-2,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,65460
+3233967,2001-05-02T09:00:00+00:00,True,KLCP,10,Suwon Samsung Bluewings,3301,FC Seoul,6500,1-0,none,none,RegularlyTerminated,,,True,start,Suwon Sports Complex,"Suwon, Gyeonggi",9220,15120
+3249961,2001-06-17T05:00:00+00:00,True,RSK1,1,FC Seoul,6500,Suwon Samsung Bluewings,3301,1-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,9220
+3249975,2001-06-20T10:00:00+00:00,True,RSK1,2,Daejeon Hana Citizen,6499,FC Seoul,6500,2-0,none,none,RegularlyTerminated,,,True,start,Daejeon Hanbat Sports Complex,Daejeon,69089,15120
+3249992,2001-06-27T10:00:00+00:00,True,RSK1,4,FC Seoul,6500,Jeju SK,19684,0-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,69140
+3249997,2001-06-30T06:00:00+00:00,True,RSK1,5,Pohang Steelers,311,FC Seoul,6500,1-1,none,none,RegularlyTerminated,,,True,start,Pohang Steelyard,"Pohang-si, Gyeongsangbuk-do",17605,15120
+3250115,2001-07-04T10:00:00+00:00,True,RSK1,3,Jeonnam Dragons,6503,FC Seoul,6500,1-0,none,none,RegularlyTerminated,,,True,start,Gwangyang Football Stadium,"Gwangyang-si, Jeollanam-do",27698,15120
+3250002,2001-07-07T10:00:00+00:00,True,RSK1,6,FC Seoul,6500,Ulsan HD FC,3535,0-4,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,8197
+3250007,2001-07-11T10:00:00+00:00,True,RSK1,7,FC Seoul,6500,Busan IPark,2582,2-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,17609
+3250014,2001-07-15T06:00:00+00:00,True,RSK1,8,Jeonbuk Hyundai Motors,6502,FC Seoul,6500,1-3,none,none,RegularlyTerminated,,,True,start,Jeonju Stadium,,17641,15120
+3250021,2001-07-22T10:00:00+00:00,True,RSK1,9,Seongnam FC,3610,FC Seoul,6500,0-0,none,none,RegularlyTerminated,,,True,start,Seongnam Sports Complex,,65460,15120
+3250026,2001-07-25T09:00:00+00:00,True,RSK1,10,FC Seoul,6500,Suwon Samsung Bluewings,3301,1-0,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,15120,9220
+3250030,2001-07-28T10:00:00+00:00,True,RSK1,11,FC Seoul,6500,Jeonnam Dragons,6503,0-0,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,15120,27698
+3250036,2001-08-01T10:00:00+00:00,True,RSK1,12,Daejeon Hana Citizen,6499,FC Seoul,6500,0-0,none,none,RegularlyTerminated,,,True,start,Daejeon Hanbat Sports Complex,Daejeon,69089,15120
+3250046,2001-08-22T10:00:00+00:00,True,RSK1,14,Pohang Steelers,311,FC Seoul,6500,0-1,none,none,RegularlyTerminated,,,True,start,Pohang Steelyard,"Pohang-si, Gyeongsangbuk-do",17605,15120
+3250049,2001-08-25T10:00:00+00:00,True,RSK1,15,Busan IPark,2582,FC Seoul,6500,1-1,none,none,RegularlyTerminated,,,True,start,Busan Gudeok Stadium (IPARK),Busan,17609,15120
+3250056,2001-08-29T10:00:00+00:00,True,RSK1,16,FC Seoul,6500,Ulsan HD FC,3535,4-0,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,15120,8197
+3250061,2001-09-02T06:00:00+00:00,True,RSK1,17,FC Seoul,6500,Jeonbuk Hyundai Motors,6502,2-1,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,15120,75651
+3250066,2001-09-05T10:00:00+00:00,True,RSK1,18,Seongnam FC,3610,FC Seoul,6500,1-3,none,none,RegularlyTerminated,,,True,start,Seongnam Sports Complex,,65460,15120
+3250091,2001-10-14T06:00:00+00:00,True,RSK1,23,FC Seoul,6500,Pohang Steelers,311,1-2,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,15120,17605
+3250096,2001-10-17T09:00:00+00:00,True,RSK1,24,Suwon Samsung Bluewings,3301,FC Seoul,6500,0-1,none,none,RegularlyTerminated,,,True,start,Suwon World Cup Stadium,"Suwon-si, Gyeonggi-do",9220,15120
+3250099,2001-10-20T06:00:00+00:00,True,RSK1,25,Jeonnam Dragons,6503,FC Seoul,6500,2-3,none,none,RegularlyTerminated,,,True,start,Gwangyang Football Stadium,"Gwangyang-si, Jeollanam-do",27698,15120
+3250106,2001-10-24T10:00:00+00:00,True,RSK1,26,FC Seoul,6500,Daejeon Hana Citizen,6499,0-0,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,15120,69089
+3250111,2001-10-28T07:00:00+00:00,True,RSK1,27,Jeju SK,19684,FC Seoul,6500,0-0,none,none,RegularlyTerminated,,,True,start,Bucheon Sports Complex,"Bucheon, Gyeonggi",53514,15120
+3383005,2001-11-15T06:30:00+00:00,True,RKPO,6,FC Seoul,6500,Daejeon Hana Citizen,6499,1-2,none,none,RegularlyTerminated,,,True,start,Seoul Mokdong Stadium,,15120,69089
+3532932,2002-02-17T08:35:00+00:00,True,ACCS,5,Suwon Samsung Bluewings,3301,FC Seoul,6500,0-0,none,none,RegularlyTerminated,,,True,bench,Jeju World Cup Stadium,"Seogwipo-si, Jeju-do",9220,15120
+3532934,2002-02-19T08:35:00+00:00,True,ACCS,6,FC Seoul,6500,Dalian Shide (1992 - 2012),3178,1-1,none,none,RegularlyTerminated,,,True,bench,Jeju World Cup Stadium,"Seogwipo-si, Jeju-do",15120,4890
+3532936,2002-02-21T07:35:00+00:00,True,ACCS,7,FC Seoul,6500,Kashima Antlers,2241,1-1,none,none,RegularlyTerminated,,,True,start,Jeju World Cup Stadium,"Seogwipo-si, Jeju-do",15120,14068
+3532938,2002-04-03T14:15:00+00:00,True,ACCS,8,Esteghlal FC,1076,FC Seoul,6500,1-2,none,none,RegularlyTerminated,,,True,start,Azadi Sport Complex,Tehran,32018,15120
+3532940,2002-04-05T12:00:00+00:00,False,ACCS,10,Suwon Samsung Bluewings,3301,FC Seoul,6500,4-2,n.E.,after_shootout,RegularlyTerminated,,,True,start,Azadi Sport Complex,Tehran,9220,15120
+3249808,2002-07-10T10:00:00+00:00,True,RSK1,2,Jeonnam Dragons,6503,FC Seoul,6500,0-0,none,none,RegularlyTerminated,,,True,start,Gwangyang Football Stadium,"Gwangyang-si, Jeollanam-do",27698,15120
+3249814,2002-07-14T09:00:00+00:00,True,RSK1,3,FC Seoul,6500,Suwon Samsung Bluewings,3301,3-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,9220
+3249816,2002-07-17T10:00:00+00:00,True,RSK1,4,FC Seoul,6500,Daejeon Hana Citizen,6499,1-1,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,69089
+3249824,2002-07-21T10:00:00+00:00,True,RSK1,5,Jeju SK,19684,FC Seoul,6500,1-3,none,none,RegularlyTerminated,,,True,start,Bucheon Sports Complex,"Bucheon, Gyeonggi",53514,15120
+3249825,2002-07-24T10:30:00+00:00,True,RSK1,6,Seongnam FC,3610,FC Seoul,6500,1-1,none,none,RegularlyTerminated,,,True,start,Seongnam Sports Complex,,65460,15120
+3249834,2002-07-28T10:00:00+00:00,True,RSK1,7,FC Seoul,6500,Ulsan HD FC,3535,1-1,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,8197
+3249836,2002-07-31T10:30:00+00:00,True,RSK1,8,FC Seoul,6500,Pohang Steelers,311,3-1,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,17605
+3249841,2002-08-03T10:00:00+00:00,True,RSK1,9,Busan IPark,2582,FC Seoul,6500,2-1,none,none,RegularlyTerminated,,,True,start,Busan Gudeok Stadium,Busan,17609,15120
+3249847,2002-08-11T10:00:00+00:00,True,RSK1,10,FC Seoul,6500,Jeonbuk Hyundai Motors,6502,0-1,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,69140
+3249852,2002-08-18T09:00:00+00:00,True,RSK1,11,Suwon Samsung Bluewings,3301,FC Seoul,6500,1-2,none,none,RegularlyTerminated,,,True,start,Suwon World Cup Stadium,"Suwon-si, Gyeonggi-do",9220,15120
+3249859,2002-08-25T10:00:00+00:00,True,RSK1,12,FC Seoul,6500,Jeonnam Dragons,6503,1-1,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,27698
+3249863,2002-08-28T10:30:00+00:00,True,RSK1,13,FC Seoul,6500,Daejeon Hana Citizen,6499,2-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,69089
+3249865,2002-09-01T10:00:00+00:00,True,RSK1,14,Jeju SK,19684,FC Seoul,6500,2-1,none,none,RegularlyTerminated,,,True,start,Bucheon Sports Complex,"Bucheon, Gyeonggi",53514,15120
+3249873,2002-09-04T10:30:00+00:00,True,RSK1,15,Seongnam FC,3610,FC Seoul,6500,1-0,none,none,RegularlyTerminated,,,True,start,Seongnam Sports Complex,,65460,15120
+3249874,2002-09-11T10:30:00+00:00,True,RSK1,16,FC Seoul,6500,Ulsan HD FC,3535,3-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,8197
+3249881,2002-09-14T06:00:00+00:00,True,RSK1,17,Pohang Steelers,311,FC Seoul,6500,1-2,none,none,RegularlyTerminated,,,True,start,Pohang Steelyard,"Pohang-si, Gyeongsangbuk-do",17605,15120
+3249895,2002-10-19T06:00:00+00:00,True,RSK1,20,Pohang Steelers,311,FC Seoul,6500,1-0,none,none,RegularlyTerminated,,,True,start,Pohang Steelyard,"Pohang-si, Gyeongsangbuk-do",17605,15120
+3249900,2002-10-23T10:30:00+00:00,True,RSK1,21,Ulsan HD FC,3535,FC Seoul,6500,2-1,none,none,RegularlyTerminated,,,True,start,Ulsan Munsu Football Stadium,Ulsan,8197,15120
+3249908,2002-10-27T07:00:00+00:00,True,RSK1,22,FC Seoul,6500,Seongnam FC,3610,1-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,65460
+3249915,2002-11-03T07:00:00+00:00,True,RSK1,23,FC Seoul,6500,Jeju SK,19684,2-2,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,25611
+3249919,2002-11-06T11:30:00+00:00,True,RSK1,24,Daejeon Hana Citizen,6499,FC Seoul,6500,2-3,none,none,RegularlyTerminated,,,True,start,Daejeon World Cup Stadium ,Daejeon,69089,15120
+3249924,2002-11-10T07:00:00+00:00,True,RSK1,25,FC Seoul,6500,Jeonnam Dragons,6503,1-0,none,none,RegularlyTerminated,,,True,start,Anyang Sports Complex Stadium,"Anyang, Gyeonggi",15120,27698
+3249928,2002-11-13T10:30:00+00:00,True,RSK1,26,Suwon Samsung Bluewings,3301,FC Seoul,6500,4-1,none,none,RegularlyTerminated,,,True,start,Suwon World Cup Stadium,"Suwon-si, Gyeonggi-do",9220,15120
+3382994,2002-11-30T05:00:00+00:00,True,RKPO,4,FC Seoul,6500,Ulsan Hyundai Mipo Dolphin (- 2016),30028,0-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,Namhae Stadium,,15120,28145
+1012518,2003-02-15T18:30:00+00:00,True,NL1,20,PSV Eindhoven,383,PEC Zwolle,1269,6-0,none,none,RegularlyTerminated,,,True,bench,Philips Stadion,Eindhoven,506,508
+1012923,2003-02-22T18:30:00+00:00,True,NL1,21,PSV Eindhoven,383,NAC Breda,132,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,573
+1012933,2003-03-01T18:30:00+00:00,True,NL1,22,SC Heerenveen,306,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,506
+1154031,2003-03-05T18:30:00+00:00,True,NLP,7,PSV Eindhoven,383,SC Heerenveen,306,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,498
+1013149,2003-03-08T18:30:00+00:00,True,NL1,23,PSV Eindhoven,383,NEC Nijmegen,467,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,507
+1013160,2003-03-15T18:30:00+00:00,True,NL1,24,Vitesse Arnhem,499,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,497,506
+1013171,2003-03-23T12:00:00+00:00,True,NL1,25,PSV Eindhoven,383,Ajax Amsterdam,610,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,439
+1013181,2003-04-06T12:30:00+00:00,True,NL1,26,Willem II Tilburg,403,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,496,506
+1013184,2003-04-11T18:00:00+00:00,True,NL1,27,Roda JC Kerkrade,192,PSV Eindhoven,383,2-3,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,499,506
+1154034,2003-04-15T17:30:00+00:00,True,NLP,8,FC Utrecht,200,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,510,506
+1013193,2003-04-19T17:30:00+00:00,True,NL1,28,PSV Eindhoven,383,FC Twente Enschede,317,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1439
+1013202,2003-04-26T17:30:00+00:00,True,NL1,29,De Graafschap Doetinchem,642,PSV Eindhoven,383,1-6,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,1269,506
+1013211,2003-05-03T17:30:00+00:00,True,NL1,30,PSV Eindhoven,383,AZ Alkmaar,1090,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,501
+1013222,2003-05-10T17:30:00+00:00,True,NL1,31,PSV Eindhoven,383,Excelsior Rotterdam,798,7-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,2200
+1013235,2003-05-18T11:00:00+00:00,True,NL1,32,Feyenoord Rotterdam,234,PSV Eindhoven,383,3-1,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,502,506
+1013242,2003-05-25T12:30:00+00:00,True,NL1,33,PSV Eindhoven,383,FC Utrecht,200,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,510
+1013248,2003-05-29T12:30:00+00:00,True,NL1,34,FC Groningen,202,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,512,506
+1026946,2003-08-10T16:00:00+00:00,True,NLSC,1,PSV Eindhoven,383,FC Utrecht,200,3-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,506,510
+447,2003-08-15T18:00:00+00:00,True,NL1,1,Roda JC Kerkrade,192,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,499,506
+669,2003-08-23T17:30:00+00:00,True,NL1,2,PSV Eindhoven,383,Willem II Tilburg,403,6-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,496
+874,2003-08-30T17:30:00+00:00,True,NL1,3,FC Twente Enschede,317,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,1439,506
+1094,2003-09-12T22:00:00+00:00,True,NL1,4,PSV Eindhoven,383,FC Utrecht,200,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,510
+6,2003-09-17T18:45:00+00:00,True,CL,1,PSV Eindhoven,383,AS Monaco,162,1-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1229
+1295,2003-09-20T22:00:00+00:00,True,NL1,5,Feyenoord Rotterdam,234,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,502,506
+1489,2003-09-26T22:00:00+00:00,True,NL1,6,PSV Eindhoven,383,AZ Alkmaar,1090,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,501
+161,2003-09-30T18:45:00+00:00,True,CL,2,Deportivo A Coruña,897,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,,True,start,Abanca Riazor,A Coruña,1556,506
+1689,2003-10-03T22:00:00+00:00,True,NL1,7,ADO Den Haag,1268,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Zuiderparkstadion,Den Haag,5409,506
+1887,2003-10-17T22:00:00+00:00,True,NL1,8,PSV Eindhoven,383,SC Heerenveen,306,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,498
+163,2003-10-21T18:45:00+00:00,True,CL,3,AEK Athens,2441,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,1154,506
+2092,2003-10-25T22:00:00+00:00,True,NL1,9,PSV Eindhoven,383,Ajax Amsterdam,610,2-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,439
+2290,2003-10-31T23:00:00+00:00,True,NL1,10,NAC Breda,132,PSV Eindhoven,383,1-3,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,1280,506
+165,2003-11-05T19:45:00+00:00,True,CL,4,PSV Eindhoven,383,AEK Athens,2441,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1154
+2491,2003-11-07T23:00:00+00:00,True,NL1,11,PSV Eindhoven,383,RBC Roosendaal,1227,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,505
+2689,2003-11-21T23:00:00+00:00,True,NL1,12,NEC Nijmegen,467,PSV Eindhoven,383,2-3,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,507,506
+166,2003-11-25T19:45:00+00:00,True,CL,5,AS Monaco,162,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Stade Louis-II,Monaco,1229,506
+2889,2003-11-28T23:00:00+00:00,True,NL1,13,PEC Zwolle,1269,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,,,1285,506
+3095,2003-12-05T23:00:00+00:00,True,NL1,14,PSV Eindhoven,383,FC Volendam,724,7-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,509
+168,2003-12-10T19:45:00+00:00,True,CL,6,PSV Eindhoven,383,Deportivo A Coruña,897,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1556
+3292,2003-12-12T23:00:00+00:00,True,NL1,15,PSV Eindhoven,383,RKC Waalwijk,235,3-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,500
+1153719,2003-12-16T19:30:00+00:00,True,NLP,5,PSV Eindhoven,383,Willem II Tilburg,403,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,496
+3489,2003-12-19T23:00:00+00:00,True,NL1,16,Vitesse Arnhem,499,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,597,506
+3704,2004-01-24T23:00:00+00:00,True,NL1,17,FC Groningen,202,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,512,506
+3859,2004-01-27T23:00:00+00:00,True,NL1,18,PSV Eindhoven,383,PEC Zwolle,1269,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1285
+4012,2004-01-30T23:00:00+00:00,True,NL1,19,PSV Eindhoven,383,Vitesse Arnhem,499,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,597
+1153730,2004-02-04T18:30:00+00:00,True,NLP,6,PSV Eindhoven,383,NAC Breda,132,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1280
+4208,2004-02-07T23:00:00+00:00,True,NL1,20,Ajax Amsterdam,610,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,439,506
+4390,2004-02-13T23:00:00+00:00,True,NL1,21,PSV Eindhoven,383,FC Twente Enschede,317,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1439
+4563,2004-02-20T23:00:00+00:00,True,NL1,22,SC Heerenveen,306,PSV Eindhoven,383,3-2,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,498,506
+986217,2004-02-26T18:30:00+00:00,True,UEFA,5,AC Perugia Calcio,839,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Renato Curi,Perugia,520,506
+4764,2004-02-27T23:00:00+00:00,True,NL1,23,PSV Eindhoven,383,Roda JC Kerkrade,192,1-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,499
+986233,2004-03-03T19:30:00+00:00,True,UEFA,6,PSV Eindhoven,383,AC Perugia Calcio,839,3-1,none,none,RegularlyTerminated,,,True,bench,Philips Stadion,Eindhoven,506,520
+4990,2004-03-06T23:00:00+00:00,True,NL1,24,FC Utrecht,200,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,510,506
+986245,2004-03-11T19:30:00+00:00,True,UEFA,7,AJ Auxerre,290,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""986253"", ""home"": 3, ""away"": 0, ""homeClubId"": ""383"", ""awayClubId"": ""290"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Stade de l'Abbé-Deschamps,Auxerre,213,506
+5185,2004-03-13T23:00:00+00:00,True,NL1,25,PSV Eindhoven,383,Feyenoord Rotterdam,234,0-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,502
+5370,2004-03-19T23:00:00+00:00,True,NL1,26,PSV Eindhoven,383,NAC Breda,132,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1280
+986253,2004-03-25T19:30:00+00:00,True,UEFA,8,PSV Eindhoven,383,AJ Auxerre,290,3-0,none,none,RegularlyTerminated,"{""gameId"": ""986245"", ""home"": 1, ""away"": 1, ""homeClubId"": ""290"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,506,213
+5780,2004-04-02T22:00:00+00:00,True,NL1,28,RKC Waalwijk,235,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Mandemakers Stadion,Waalwijk,500,506
+986260,2004-04-08T18:45:00+00:00,True,UEFA,9,PSV Eindhoven,383,Newcastle United,762,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""986264"", ""home"": 2, ""away"": 1, ""homeClubId"": ""762"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Philips Stadion,Eindhoven,506,461
+5993,2004-04-09T22:00:00+00:00,True,NL1,29,PSV Eindhoven,383,FC Groningen,202,5-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,512
+986264,2004-04-14T18:45:00+00:00,True,UEFA,10,Newcastle United,762,PSV Eindhoven,383,2-1,none,none,RegularlyTerminated,"{""gameId"": ""986260"", ""home"": 1, ""away"": 1, ""homeClubId"": ""383"", ""awayClubId"": ""762"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,St James' Park,Newcastle upon Tyne,461,506
+6198,2004-04-16T22:00:00+00:00,True,NL1,30,PSV Eindhoven,383,NEC Nijmegen,467,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,507
+6406,2004-04-23T22:00:00+00:00,True,NL1,31,RBC Roosendaal,1227,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Atik Stadion,Roosendaal,505,506
+6631,2004-05-01T22:00:00+00:00,True,NL1,32,FC Volendam,724,PSV Eindhoven,383,0-5,none,none,RegularlyTerminated,,,True,start,Kras Stadion,Volendam,2205,506
+6836,2004-05-08T22:00:00+00:00,True,NL1,33,PSV Eindhoven,383,ADO Den Haag,1268,3-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,503
+1003920,2004-08-11T18:30:00+00:00,True,CLQ,5,Red Star Belgrade,159,PSV Eindhoven,383,3-2,none,none,RegularlyTerminated,,,True,start,Rajko Mitić,Belgrade ,2078,506
+26687,2004-08-14T17:30:00+00:00,True,NL1,1,RBC Roosendaal,1227,PSV Eindhoven,383,2-5,none,none,RegularlyTerminated,,,True,start,Atik Stadion,Roosendaal,1478,506
+26698,2004-08-21T17:30:00+00:00,True,NL1,2,PSV Eindhoven,383,AZ Alkmaar,1090,5-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,501
+1003934,2004-08-25T18:30:00+00:00,True,CLQ,6,PSV Eindhoven,383,Red Star Belgrade,159,5-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,2077
+26706,2004-08-28T17:30:00+00:00,True,NL1,3,NAC Breda,132,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,Rat Verlegh Stadion,Breda,1280,506
+26716,2004-09-11T17:30:00+00:00,True,NL1,4,PSV Eindhoven,383,RKC Waalwijk,235,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1275
+27442,2004-09-14T18:45:00+00:00,True,CL,1,Arsenal FC,11,PSV Eindhoven,383,1-0,none,none,RegularlyTerminated,,,True,start,Highbury,London,280,506
+26725,2004-09-18T16:30:00+00:00,True,NL1,5,NEC Nijmegen,467,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Goffertstadion,Nijmegen,507,506
+26731,2004-09-25T17:30:00+00:00,True,NL1,6,PSV Eindhoven,383,SC Heerenveen,306,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1288
+27444,2004-09-29T18:45:00+00:00,True,CL,2,PSV Eindhoven,383,Panathinaikos,265,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,629
+26742,2004-10-02T17:30:00+00:00,True,NL1,7,PSV Eindhoven,383,FC Groningen,202,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,512
+26752,2004-10-16T17:30:00+00:00,True,NL1,8,ADO Den Haag,1268,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,Zuiderparkstadion,Den Haag,1479,506
+27447,2004-10-20T18:45:00+00:00,True,CL,3,Rosenborg BK,195,PSV Eindhoven,383,1-2,none,none,RegularlyTerminated,,,True,start,Lerkendal Stadion,Trondheim,1762,506
+26764,2004-10-24T10:30:00+00:00,True,NL1,9,PSV Eindhoven,383,Ajax Amsterdam,610,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,439
+26769,2004-10-29T18:00:00+00:00,True,NL1,10,FC Utrecht,200,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,"Stadion ""Galgenwaard""",Utrecht,510,506
+27449,2004-11-02T19:45:00+00:00,True,CL,4,PSV Eindhoven,383,Rosenborg BK,195,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1762
+26779,2004-11-07T13:30:00+00:00,True,NL1,11,FC Den Bosch,404,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vliert""",’s-Hertogenbosch,509,506
+26788,2004-11-13T18:30:00+00:00,True,NL1,12,PSV Eindhoven,383,Willem II Tilburg,403,1-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,505
+26800,2004-11-21T11:30:00+00:00,True,NL1,13,Vitesse Arnhem,499,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,,,True,start,GelreDome,Arnhem,597,506
+27450,2004-11-24T19:45:00+00:00,True,CL,5,PSV Eindhoven,383,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,280
+26804,2004-11-27T18:30:00+00:00,True,NL1,14,PSV Eindhoven,383,FC Twente Enschede,317,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1477
+26813,2004-12-04T18:30:00+00:00,True,NL1,15,De Graafschap Doetinchem,642,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,"Stadion ""De Vijverberg""",Doetinchem,1428,506
+27453,2004-12-07T19:45:00+00:00,True,CL,6,Panathinaikos,265,PSV Eindhoven,383,4-1,none,none,RegularlyTerminated,,,True,start,"Olympiako Stadio Athinon ""Spyros Louis""",Athen,1636,506
+26826,2004-12-12T11:30:00+00:00,True,NL1,16,Feyenoord Rotterdam,234,PSV Eindhoven,383,3-3,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,1273,506
+26831,2004-12-18T18:30:00+00:00,True,NL1,17,PSV Eindhoven,383,Roda JC Kerkrade,192,0-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,499
+26842,2005-01-22T18:30:00+00:00,True,NL1,18,PSV Eindhoven,383,NAC Breda,132,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1280
+1153157,2005-01-25T19:00:00+00:00,True,NLP,4,PSV Eindhoven,383,FC Volendam,724,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,7865
+26857,2005-02-02T19:00:00+00:00,True,NL1,20,PSV Eindhoven,383,RBC Roosendaal,1227,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1478
+26870,2005-02-12T18:30:00+00:00,True,NL1,21,AZ Alkmaar,1090,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Alkmaarderhout,Alkmaar,501,506
+26878,2005-02-19T18:30:00+00:00,True,NL1,22,PSV Eindhoven,383,NEC Nijmegen,467,4-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,2008
+30835,2005-02-22T19:45:00+00:00,True,CL,7,PSV Eindhoven,383,AS Monaco,162,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""30851"", ""home"": 0, ""away"": 2, ""homeClubId"": ""162"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Philips Stadion,Eindhoven,506,1229
+26888,2005-02-27T13:30:00+00:00,True,NL1,23,SC Heerenveen,306,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Abe Lenstra Stadion,Heerenveen,1288,506
+1153168,2005-03-03T18:45:00+00:00,True,NLP,5,PSV Eindhoven,383,TOP Oss,1228,6-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,2064
+30851,2005-03-09T19:45:00+00:00,True,CL,8,AS Monaco,162,PSV Eindhoven,383,0-2,none,none,RegularlyTerminated,"{""gameId"": ""30835"", ""home"": 1, ""away"": 0, ""homeClubId"": ""383"", ""awayClubId"": ""162"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Stade Louis-II,Monaco,1229,506
+26909,2005-03-13T11:30:00+00:00,True,NL1,25,PSV Eindhoven,383,ADO Den Haag,1268,4-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1479
+26895,2005-03-17T18:30:00+00:00,True,NL1,24,FC Groningen,202,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Stadion Oosterpark,Groningen,512,506
+26916,2005-03-20T11:30:00+00:00,True,NL1,26,Ajax Amsterdam,610,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,Johan Cruijff ArenA,Amsterdam,1870,506
+26924,2005-04-02T17:30:00+00:00,True,NL1,27,PSV Eindhoven,383,FC Utrecht,200,2-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,510
+31088,2005-04-05T18:45:00+00:00,True,CL,9,Olympique Lyon,1041,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""31092"", ""home"": 4, ""away"": 2, ""homeClubId"": ""383"", ""awayClubId"": ""1041"", ""addition"": ""n.E."", ""additionType"": ""after_shootout""}",True,start,Stade de Gerland,Lyon,1234,506
+26931,2005-04-09T17:30:00+00:00,True,NL1,28,PSV Eindhoven,383,FC Den Bosch,404,3-0,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,3836
+31092,2005-04-13T18:45:00+00:00,True,CL,10,PSV Eindhoven,383,Olympique Lyon,1041,4-2,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""31088"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1041"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,506,1234
+26943,2005-04-17T12:30:00+00:00,True,NL1,29,Willem II Tilburg,403,PSV Eindhoven,383,0-1,none,none,RegularlyTerminated,,,True,start,Koning Willem II Stadion,Tilburg,505,506
+1153169,2005-04-20T18:45:00+00:00,True,NLP,6,Feyenoord Rotterdam,234,PSV Eindhoven,383,3-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,1273,506
+31188,2005-04-26T18:45:00+00:00,True,CL,11,AC Milan,5,PSV Eindhoven,383,2-0,none,none,RegularlyTerminated,,"{""gameId"": ""31189"", ""home"": 3, ""away"": 1, ""homeClubId"": ""383"", ""awayClubId"": ""5"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Giuseppe Meazza,Milano,523,506
+26959,2005-04-29T17:00:00+00:00,True,NL1,31,FC Twente Enschede,317,PSV Eindhoven,383,2-2,none,none,RegularlyTerminated,,,True,start,De Grolsch Veste,Enschede,1477,506
+31189,2005-05-04T18:45:00+00:00,True,CL,12,PSV Eindhoven,383,AC Milan,5,3-1,none,none,RegularlyTerminated,"{""gameId"": ""31188"", ""home"": 2, ""away"": 0, ""homeClubId"": ""5"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,506,523
+26982,2005-05-15T12:30:00+00:00,True,NL1,33,PSV Eindhoven,383,Feyenoord Rotterdam,234,4-2,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,1273
+26986,2005-05-22T12:30:00+00:00,True,NL1,34,Roda JC Kerkrade,192,PSV Eindhoven,383,0-0,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,499,506
+1153171,2005-05-29T16:00:00+00:00,True,NLP,7,Willem II Tilburg,403,PSV Eindhoven,383,0-4,none,none,RegularlyTerminated,,,True,start,"Stadion Feijenoord ""De Kuip""",Rotterdam,505,506
+1026813,2005-08-05T18:30:00+00:00,True,NLSC,1,PSV Eindhoven,383,Ajax Amsterdam,610,1-2,none,none,RegularlyTerminated,,,True,start,Johan Cruijff Arena,Amsterdam Zuid-Oost,506,1870
+35130,2005-08-13T17:30:00+00:00,True,NL1,1,Heracles Almelo,1304,PSV Eindhoven,383,1-1,none,none,RegularlyTerminated,,,True,start,Asito Stadion,Almelo,1269,506
+35144,2005-08-21T12:30:00+00:00,True,NL1,2,PSV Eindhoven,383,Vitesse Arnhem,499,2-1,none,none,RegularlyTerminated,,,True,start,Philips Stadion,Eindhoven,506,597
+35517,2005-08-28T14:30:00+00:00,True,NL1,3,Roda JC Kerkrade,192,PSV Eindhoven,383,0-3,none,none,RegularlyTerminated,,,True,start,Parkstad Limburg Stadion,Kerkrade,300,506
+35835,2005-09-10T14:00:00+00:00,True,GB1,5,Tottenham Hotspur,148,Liverpool FC,31,0-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,1522
+35845,2005-09-17T16:15:00+00:00,True,GB1,6,Aston Villa,405,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,446,500
+2524602,2005-09-20T18:45:00+00:00,True,CGB,2,Grimsby Town,1034,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Blundell Park,Cleethorpes,3299,500
+35865,2005-09-26T19:00:00+00:00,True,GB1,7,Tottenham Hotspur,148,Fulham FC,931,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,451
+37822,2005-10-15T14:00:00+00:00,True,GB1,9,Tottenham Hotspur,148,Everton FC,29,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,450
+37832,2005-10-22T14:00:00+00:00,True,GB1,10,Manchester United,985,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,500
+37842,2005-10-29T12:00:00+00:00,True,GB1,11,Tottenham Hotspur,148,Arsenal FC,11,1-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,280
+37856,2005-11-07T21:00:00+00:00,True,GB1,12,Bolton Wanderers,355,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Toughsheet Community Stadium,Bolton,445,500
+37864,2005-11-20T14:00:00+00:00,True,GB1,13,Tottenham Hotspur,148,West Ham United,379,1-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,1988
+37875,2005-11-26T16:00:00+00:00,True,GB1,14,Wigan Athletic,1071,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Brick Community Stadium ,Wigan,608,500
+37884,2005-12-03T16:00:00+00:00,True,GB1,15,Tottenham Hotspur,148,Sunderland AFC,289,3-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,599
+37894,2005-12-12T21:00:00+00:00,True,GB1,16,Tottenham Hotspur,148,Portsmouth FC,1020,3-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,448
+37902,2005-12-18T14:30:00+00:00,True,GB1,17,Middlesbrough FC,641,Tottenham Hotspur,148,3-3,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,458,500
+37915,2005-12-26T14:00:00+00:00,True,GB1,18,Tottenham Hotspur,148,Birmingham City,337,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,447
+37925,2005-12-28T20:45:00+00:00,True,GB1,19,West Bromwich Albion,984,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,True,start,The Hawthorns,West Bromwich,208,500
+37935,2005-12-31T14:00:00+00:00,True,GB1,20,Tottenham Hotspur,148,Newcastle United,762,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,449
+37944,2006-01-04T21:00:00+00:00,True,GB1,21,Manchester City,281,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,2090,500
+37951,2006-01-14T16:00:00+00:00,True,GB1,22,Liverpool FC,31,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1522,500
+37964,2006-01-21T16:00:00+00:00,True,GB1,23,Tottenham Hotspur,148,Aston Villa,405,0-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,446
+37993,2006-02-12T14:30:00+00:00,True,GB1,26,Sunderland AFC,289,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Stadium of Light,Sunderland,599,500
+38004,2006-02-19T14:15:00+00:00,True,GB1,27,Tottenham Hotspur,148,Wigan Athletic,1071,2-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,608
+38012,2006-03-05T17:00:00+00:00,True,GB1,28,Tottenham Hotspur,148,Blackburn Rovers,164,3-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,1646
+38021,2006-03-11T13:45:00+00:00,True,GB1,29,Chelsea FC,631,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,500
+38027,2006-03-18T18:15:00+00:00,True,GB1,30,Birmingham City,337,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,St. Andrew’s @ Knighthead Park,Birmingham,447,500
+38044,2006-03-27T19:00:00+00:00,True,GB1,31,Tottenham Hotspur,148,West Bromwich Albion,984,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,208
+38053,2006-04-01T14:00:00+00:00,True,GB1,32,Newcastle United,762,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,500
+38064,2006-04-08T11:45:00+00:00,True,GB1,33,Tottenham Hotspur,148,Manchester City,281,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,2090
+38070,2006-04-15T14:00:00+00:00,True,GB1,34,Everton FC,29,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,500
+38083,2006-04-17T14:00:00+00:00,True,GB1,35,Tottenham Hotspur,148,Manchester United,985,1-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,4
+38086,2006-04-22T14:00:00+00:00,True,GB1,36,Arsenal FC,11,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,500
+38103,2006-04-29T14:00:00+00:00,True,GB1,37,Tottenham Hotspur,148,Bolton Wanderers,355,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,445
+38115,2006-05-07T14:00:00+00:00,True,GB1,38,West Ham United,379,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,1988,500
+55444,2006-08-19T16:15:00+00:00,True,GB1,1,Bolton Wanderers,355,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,True,start,Toughsheet Community Stadium,Bolton,445,500
+55448,2006-08-22T19:00:00+00:00,True,GB1,2,Tottenham Hotspur,148,Sheffield United,350,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,1527
+55456,2006-08-26T14:00:00+00:00,True,GB1,3,Tottenham Hotspur,148,Everton FC,29,0-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,450
+66074,2006-09-28T19:00:00+00:00,True,UEFA,2,Tottenham Hotspur,148,SK Slavia Prague,62,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,2867
+1161368,2006-11-08T20:00:00+00:00,True,CGB,4,Tottenham Hotspur,148,Port Vale FC,1211,3-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,White Hart Lane,London,500,4154
+55554,2006-11-12T13:30:00+00:00,True,GB1,12,Reading FC,1032,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,Select Car Leasing Stadium,Reading,676,500
+55565,2006-11-19T16:00:00+00:00,True,GB1,13,Blackburn Rovers,164,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Ewood Park,Blackburn,1646,500
+55582,2006-12-02T16:00:00+00:00,True,GB1,15,Arsenal FC,11,Tottenham Hotspur,148,3-0,none,none,RegularlyTerminated,,,True,bench,Emirates Stadium,London,280,500
+55593,2006-12-05T20:45:00+00:00,True,GB1,16,Tottenham Hotspur,148,Middlesbrough FC,641,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,3358
+55602,2006-12-09T16:00:00+00:00,True,GB1,17,Tottenham Hotspur,148,Charlton Athletic,358,5-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,3753
+55610,2006-12-16T16:00:00+00:00,True,GB1,18,Manchester City,281,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,2090,500
+55622,2006-12-23T16:00:00+00:00,True,GB1,19,Newcastle United,762,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,2853,500
+55632,2006-12-26T16:00:00+00:00,True,GB1,20,Tottenham Hotspur,148,Aston Villa,405,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,176
+55643,2006-12-30T16:00:00+00:00,True,GB1,21,Tottenham Hotspur,148,Liverpool FC,31,0-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,1522
+55653,2007-01-01T16:00:00+00:00,True,GB1,22,Portsmouth FC,1020,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Fratton Park,Portsmouth,448,500
+66771,2007-01-07T16:00:00+00:00,True,FAC,5,Cardiff City,603,Tottenham Hotspur,148,0-0,none,none,RegularlyTerminated,,,True,start,Ninian Park,Cardiff,462,500
+55663,2007-01-13T16:00:00+00:00,True,GB1,23,Tottenham Hotspur,148,Newcastle United,762,2-3,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,2853
+55668,2007-01-20T16:00:00+00:00,True,GB1,24,Fulham FC,931,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,451,500
+66824,2007-01-27T15:00:00+00:00,True,FAC,7,Tottenham Hotspur,148,Southend United,2793,3-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,3218
+55693,2007-02-03T16:00:00+00:00,True,GB1,26,Tottenham Hotspur,148,Manchester United,985,0-4,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,4
+66841,2007-02-18T16:00:00+00:00,True,FAC,9,Fulham FC,931,Tottenham Hotspur,148,0-4,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,451,500
+55682,2007-02-21T20:00:00+00:00,True,GB1,25,Everton FC,29,Tottenham Hotspur,148,1-2,none,none,RegularlyTerminated,,,True,start,Goodison Park,Liverpool,450,500
+55713,2007-02-25T15:00:00+00:00,True,GB1,28,Tottenham Hotspur,148,Bolton Wanderers,355,4-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,445
+55725,2007-03-04T16:00:00+00:00,True,GB1,29,West Ham United,379,Tottenham Hotspur,148,3-4,none,none,RegularlyTerminated,,,True,start,Boleyn Ground,London,998,500
+66658,2007-03-08T21:35:00+00:00,True,UEFA,10,SC Braga,1075,Tottenham Hotspur,148,2-3,none,none,RegularlyTerminated,,"{""gameId"": ""67380"", ""home"": 3, ""away"": 2, ""homeClubId"": ""148"", ""awayClubId"": ""1075"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Estádio Municipal de Braga,Braga,4284,500
+67382,2007-03-11T12:45:00+00:00,True,FAC,11,Chelsea FC,631,Tottenham Hotspur,148,3-3,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,781,500
+67380,2007-03-14T20:15:00+00:00,True,UEFA,11,Tottenham Hotspur,148,SC Braga,1075,3-2,none,none,RegularlyTerminated,"{""gameId"": ""66658"", ""home"": 2, ""away"": 3, ""homeClubId"": ""1075"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,White Hart Lane,London,500,4284
+55734,2007-03-17T15:00:00+00:00,True,GB1,30,Tottenham Hotspur,148,Watford FC,1010,3-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,3245
+67531,2007-03-19T20:05:00+00:00,True,FAC,12,Tottenham Hotspur,148,Chelsea FC,631,1-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,781
+55743,2007-04-01T15:00:00+00:00,True,GB1,31,Tottenham Hotspur,148,Reading FC,1032,1-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,676
+67669,2007-04-05T18:45:00+00:00,True,UEFA,12,Sevilla FC,368,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""67673"", ""home"": 2, ""away"": 2, ""homeClubId"": ""148"", ""awayClubId"": ""368"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Ramón Sánchez-Pizjuán,Sevilla,2317,500
+81506,2007-08-18T14:00:00+00:00,True,GB1,3,Tottenham Hotspur,148,Derby County,22,4-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,1718
+81520,2007-08-26T15:00:00+00:00,True,GB1,4,Manchester United,985,Tottenham Hotspur,148,1-0,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,500
+81523,2007-09-01T14:00:00+00:00,True,GB1,5,Fulham FC,931,Tottenham Hotspur,148,3-3,none,none,RegularlyTerminated,,,True,start,Craven Cottage,London,2701,500
+81533,2007-09-15T12:30:00+00:00,True,GB1,6,Tottenham Hotspur,148,Arsenal FC,11,1-3,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,280
+84504,2007-10-04T13:45:00+00:00,True,UEFA,2,Anorthosis Famagusta,3899,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,GSP Stadium,Nicosia,4994,500
+81566,2007-10-07T13:00:00+00:00,True,GB1,9,Liverpool FC,31,Tottenham Hotspur,148,2-2,none,none,RegularlyTerminated,,,True,start,Anfield,Liverpool,1522,500
+81578,2007-10-22T19:00:00+00:00,True,GB1,10,Newcastle United,762,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,St James' Park,Newcastle upon Tyne,445,500
+85469,2007-10-25T19:00:00+00:00,True,UEFA,3,Tottenham Hotspur,148,Getafe CF,3709,1-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,500,554
+81590,2007-10-28T16:00:00+00:00,True,GB1,11,Tottenham Hotspur,148,Blackburn Rovers,164,1-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,1646
+947048,2007-10-31T20:00:00+00:00,True,CGB,4,Tottenham Hotspur,148,Blackpool FC,1181,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,4140
+81596,2007-11-03T15:00:00+00:00,True,GB1,12,Middlesbrough FC,641,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Riverside Stadium,Middlesbrough,3358,2317
+85485,2007-11-08T16:00:00+00:00,True,UEFA,4,Hapoel Tel Aviv,1017,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,Bloomfield,Tel Aviv Jaffa,10912,2317
+81610,2007-11-11T15:00:00+00:00,True,GB1,13,Tottenham Hotspur,148,Wigan Athletic,1071,4-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,3194
+87755,2007-11-29T19:45:00+00:00,True,UEFA,5,Tottenham Hotspur,148,Aalborg BK,1053,3-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,2886
+81629,2007-12-02T16:00:00+00:00,True,GB1,15,Tottenham Hotspur,148,Birmingham City,337,2-3,none,none,RegularlyTerminated,,,True,bench,White Hart Lane,London,2317,645
+88161,2007-12-06T19:45:00+00:00,True,UEFA,6,RSC Anderlecht,58,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,,True,start,Constant Vanden Stock Stadion,Anderlecht (Region Brüssel-Hauptstadt),714,2317
+81650,2007-12-09T15:00:00+00:00,True,GB1,16,Tottenham Hotspur,148,Manchester City,281,2-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,1100
+81637,2007-12-15T15:00:00+00:00,True,GB1,17,Portsmouth FC,1020,Tottenham Hotspur,148,0-1,none,none,RegularlyTerminated,,,True,start,Fratton Park,Portsmouth,448,2317
+947050,2007-12-18T19:45:00+00:00,True,CGB,5,Manchester City,281,Tottenham Hotspur,148,0-2,none,none,RegularlyTerminated,,,True,start,Etihad Stadium,Manchester,1100,2317
+81651,2007-12-22T12:45:00+00:00,True,GB1,18,Arsenal FC,11,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Emirates Stadium,London,280,2317
+81668,2007-12-26T13:00:00+00:00,True,GB1,19,Tottenham Hotspur,148,Fulham FC,931,5-1,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,5605
+81678,2007-12-29T15:00:00+00:00,True,GB1,20,Tottenham Hotspur,148,Reading FC,1032,6-4,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,676
+81682,2008-01-01T17:20:00+00:00,True,GB1,21,Aston Villa,405,Tottenham Hotspur,148,2-1,none,none,RegularlyTerminated,,,True,start,Villa Park,Birmingham,176,2317
+88452,2008-01-05T15:00:00+00:00,True,FAC,5,Tottenham Hotspur,148,Reading FC,1032,2-2,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,676
+947054,2008-01-09T19:45:00+00:00,True,CGB,6,Arsenal FC,11,Tottenham Hotspur,148,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""947055"", ""home"": 5, ""away"": 1, ""homeClubId"": ""148"", ""awayClubId"": ""11"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Emirates Stadium,London,280,2317
+81694,2008-01-12T15:00:00+00:00,True,GB1,22,Chelsea FC,631,Tottenham Hotspur,148,2-0,none,none,RegularlyTerminated,,,True,start,Stamford Bridge,London,5232,2317
+81709,2008-01-19T15:00:00+00:00,True,GB1,23,Tottenham Hotspur,148,Sunderland AFC,289,2-0,none,none,RegularlyTerminated,,,True,start,White Hart Lane,London,2317,3721
+947055,2008-01-22T20:00:00+00:00,True,CGB,7,Tottenham Hotspur,148,Arsenal FC,11,5-1,none,none,RegularlyTerminated,"{""gameId"": ""947054"", ""home"": 1, ""away"": 1, ""homeClubId"": ""11"", ""awayClubId"": ""148"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,White Hart Lane,London,2317,280
+88672,2008-01-27T14:00:00+00:00,True,FAC,7,Manchester United,985,Tottenham Hotspur,148,3-1,none,none,RegularlyTerminated,,,True,start,Old Trafford,Manchester,4,2317
+89586,2008-03-12T19:45:00+00:00,True,UEFA,11,PSV Eindhoven,383,Tottenham Hotspur,148,6-5,n.E.,after_shootout,RegularlyTerminated,"{""gameId"": ""89578"", ""home"": 0, ""away"": 1, ""homeClubId"": ""148"", ""awayClubId"": ""383"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Philips Stadion,Eindhoven,718,2317
+912464,2008-09-13T12:30:00+00:00,True,L1,4,Borussia Dortmund,16,FC Schalke 04,33,3-3,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,1883
+923759,2008-09-18T18:45:00+00:00,True,UEFA,1,Borussia Dortmund,16,Udinese Calcio,410,0-2,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,3776
+923318,2008-09-24T17:00:00+00:00,True,DFB,2,Borussia Dortmund,16,Hertha BSC,44,2-1,n.V.,after_extra_time,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,535
+912482,2008-09-27T12:30:00+00:00,True,L1,6,Borussia Dortmund,16,VfB Stuttgart,79,3-0,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,269
+926463,2008-10-02T18:45:00+00:00,True,UEFA,2,Udinese Calcio,410,Borussia Dortmund,16,4-3,n.E.,after_shootout,RegularlyTerminated,,,True,start,Bluenergy Stadium,Udine,3776,118
+912489,2008-10-05T14:00:00+00:00,True,L1,7,Borussia Dortmund,16,Hannover 96,42,1-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,306
+912495,2008-10-18T12:30:00+00:00,True,L1,8,SV Werder Bremen,86,Borussia Dortmund,16,3-3,none,none,RegularlyTerminated,,,True,start,Weserstadion,Bremen,224,118
+912512,2008-10-26T16:00:00+00:00,True,L1,9,Borussia Dortmund,16,Hertha BSC,44,1-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,535
+912519,2008-10-29T19:00:00+00:00,True,L1,10,1.FC Köln,3,Borussia Dortmund,16,0-1,none,none,RegularlyTerminated,,,True,start,RheinEnergieSTADION,Köln,38,118
+912526,2008-11-02T16:00:00+00:00,True,L1,11,Borussia Dortmund,16,VfL Bochum,80,1-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,531
+912532,2008-11-08T14:30:00+00:00,True,L1,12,Hamburger SV,41,Borussia Dortmund,16,2-1,none,none,RegularlyTerminated,,,True,start,Volksparkstadion,Hamburg,500,118
+912544,2008-11-15T14:30:00+00:00,True,L1,13,Borussia Dortmund,16,Eintracht Frankfurt,24,4-0,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,72
+912554,2008-11-21T19:30:00+00:00,True,L1,14,Karlsruher SC,48,Borussia Dortmund,16,0-1,none,none,RegularlyTerminated,,,True,start,BBBank Wildpark,Karlsruhe,745,118
+912563,2008-11-30T16:00:00+00:00,True,L1,15,Borussia Dortmund,16,VfL Wolfsburg,82,0-0,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,149
+912571,2008-12-06T14:30:00+00:00,True,L1,16,Arminia Bielefeld,10,Borussia Dortmund,16,0-0,none,none,RegularlyTerminated,,,True,start,SchücoArena,Bielefeld,1266,118
+912582,2008-12-12T19:30:00+00:00,True,L1,17,Borussia Dortmund,16,Borussia Mönchengladbach,18,2-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,302
+926612,2009-01-28T18:00:00+00:00,True,DFB,3,Borussia Dortmund,16,SV Werder Bremen,86,1-2,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,224
+912588,2009-01-31T14:30:00+00:00,True,L1,18,Borussia Dortmund,16,Bayer 04 Leverkusen,15,1-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,588
+912599,2009-02-08T16:00:00+00:00,True,L1,19,FC Bayern Munich,27,Borussia Dortmund,16,3-1,none,none,RegularlyTerminated,,,True,start,Allianz Arena,München,1427,118
+912607,2009-02-15T16:00:00+00:00,True,L1,20,Borussia Dortmund,16,FC Energie Cottbus,25,1-1,none,none,RegularlyTerminated,,,True,start,SIGNAL IDUNA PARK,Dortmund,118,5261
+912635,2009-03-07T14:30:00+00:00,True,L1,23,VfB Stuttgart,79,Borussia Dortmund,16,2-1,none,none,RegularlyTerminated,,,True,start,MHPArena Stuttgart,Stuttgart,4487,118
+912665,2009-04-04T13:30:00+00:00,True,L1,26,Hertha BSC,44,Borussia Dortmund,16,1-3,none,none,RegularlyTerminated,,,True,bench,Olympiastadion Berlin,Berlin,535,118
+1026567,2009-08-19T18:45:00+00:00,True,SA1,1,Al-Qadsiah FC,26069,Al-Hilal SFC,1114,1-2,none,none,RegularlyTerminated,,,True,start,Prince Saud bin Jalawi Stadium,Khobar,46255,301
+1026572,2009-08-26T19:15:00+00:00,True,SA1,2,Al-Hilal SFC,1114,Najran SC,26586,5-0,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,7636
+1026817,2009-09-24T17:10:00+00:00,True,SA1,3,Al-Wehda FC,17209,Al-Hilal SFC,1114,1-2,none,none,RegularlyTerminated,,,True,start,King Abdul Aziz Stadium,Mekka,8807,301
+1026828,2009-09-29T17:05:00+00:00,True,SA1,4,Al-Hilal SFC,1114,Al-Nassr FC,18544,2-2,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,7633
+1026839,2009-10-18T16:50:00+00:00,True,SA1,5,Al-Ahli SFC,18487,Al-Hilal SFC,1114,1-2,none,none,RegularlyTerminated,,,True,start,Prince Abdullah al-Faisal Stadium ,Jeddah,4871,301
+1026843,2009-10-23T16:45:00+00:00,True,SA1,6,Al-Hilal SFC,1114,Al-Fateh SC,27221,5-1,none,none,RegularlyTerminated,,,True,start,Prince Abdullah bin Jalawi Stadium,Al Hasa,301,14447
+1026849,2009-10-28T16:45:00+00:00,True,SA1,7,Al-Raed SFC,22381,Al-Hilal SFC,1114,0-2,none,none,RegularlyTerminated,,,True,start,King Abdullah Sport City Stadium,Buraidah,81830,301
+1026854,2009-11-02T16:40:00+00:00,True,SA1,8,Al-Hilal SFC,1114,Al-Hazem SC,9131,4-0,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,10277
+1026878,2009-11-21T16:35:00+00:00,True,SA1,9,Al-Ettifaq FC,7732,Al-Hilal SFC,1114,0-2,none,none,RegularlyTerminated,,,True,start,Prince Mohamed bin Fahd Stadium,Dammam,2961,301
+1026866,2009-12-03T16:35:00+00:00,True,SA1,10,Al-Hilal SFC,1114,Al-Shabab FC,9840,2-2,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,1037
+1026875,2009-12-10T16:35:00+00:00,True,SA1,11,Al-Hilal SFC,1114,Al-Ittihad Club,8023,5-0,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,2546
+1026879,2009-12-15T16:40:00+00:00,True,SA1,12,Al-Hilal SFC,1114,Al-Qadsiah FC,26069,2-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,156771
+1026890,2009-12-20T16:40:00+00:00,True,SA1,13,Najran SC,26586,Al-Hilal SFC,1114,1-2,none,none,RegularlyTerminated,,,True,start,Al-Okhdood Club Stadium,Najran,17780,301
+1026891,2009-12-24T12:15:00+00:00,True,SA1,14,Al-Hilal SFC,1114,Al-Wehda FC,17209,3-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,8807
+1026900,2009-12-31T12:15:00+00:00,True,SA1,15,Al-Nassr FC,18544,Al-Hilal SFC,1114,2-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,7633,301
+1026906,2010-01-07T16:50:00+00:00,True,SA1,16,Al-Hilal SFC,1114,Al-Ahli SFC,18487,3-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,156775
+1026911,2010-01-13T16:55:00+00:00,True,SA1,17,Al-Fateh SC,27221,Al-Hilal SFC,1114,0-4,none,none,RegularlyTerminated,,,True,start,Prince Abdullah bin Jalawi Stadium,Al Hasa,14447,301
+1026918,2010-01-19T17:00:00+00:00,True,SA1,18,Al-Hilal SFC,1114,Al-Raed SFC,22381,2-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,81830
+1026925,2010-01-24T17:00:00+00:00,True,SA1,19,Al-Hazem SC,9131,Al-Hilal SFC,1114,0-2,none,none,RegularlyTerminated,,,True,start,Al-Hazem Club Stadium,Ar Rass,6639,301
+1026927,2010-01-28T17:10:00+00:00,True,SA1,20,Al-Hilal SFC,1114,Al-Ettifaq FC,7732,1-0,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,2961
+2573606,2010-02-04T17:10:00+00:00,True,SAUP,1,Al-Hilal SFC,1114,Al-Faisaly FC,28848,2-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,156233
+2573615,2010-02-09T19:00:00+00:00,True,SAUP,2,Al-Nassr FC,18544,Al-Hilal SFC,1114,1-2,n.V.,after_extra_time,RegularlyTerminated,,,True,start,King Fahd International Stadium,,7633,301
+2573618,2010-02-15T19:00:00+00:00,True,SAUP,3,Al-Hilal SFC,1114,Najran SC,26586,2-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,19321
+2573619,2010-02-19T17:15:00+00:00,True,SAUP,4,Al-Hilal SFC,1114,Al-Ahli SFC,18487,2-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,7996
+1016840,2010-02-24T14:55:00+00:00,True,AFCL,1,Al-Sadd SC,656,Al-Hilal SFC,1114,0-3,none,none,RegularlyTerminated,,,True,start,Jassim Bin Hamad Stadium,Doha,1623,301
+1017717,2010-03-10T17:25:00+00:00,True,AFCL,2,Al-Hilal SFC,1114,Mes Kerman,19628,3-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,2924
+1026938,2010-03-14T17:30:00+00:00,True,SA1,21,Al-Shabab FC,9840,Al-Hilal SFC,1114,1-2,none,none,RegularlyTerminated,,,True,bench,King Fahd International Stadium,,1037,301
+1026944,2010-03-18T17:30:00+00:00,True,SA1,22,Al-Ittihad Club,8023,Al-Hilal SFC,1114,2-1,none,none,RegularlyTerminated,,,True,start,Prince Abdullah al-Faisal Stadium ,Jeddah,12105,301
+1017729,2010-03-24T17:30:00+00:00,True,AFCL,3,Al-Hilal SFC,1114,Al-Ahli Dubai Club (- 2017),15541,1-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,17325
+1017741,2010-03-30T15:25:00+00:00,True,AFCL,4,Al-Ahli Dubai Club (- 2017),15541,Al-Hilal SFC,1114,2-3,none,none,RegularlyTerminated,,,True,start,Al-Rashid Stadium,Dubai,17325,301
+2577822,2010-04-08T17:35:00+00:00,True,SAKC,2,Al-Fateh SC,27221,Al-Hilal SFC,1114,0-5,none,none,RegularlyTerminated,"{""gameId"": ""2577818"", ""home"": 3, ""away"": 1, ""homeClubId"": ""1114"", ""awayClubId"": ""27221"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Prince Abdullah bin Jalawi Stadium,Al Hasa,14447,301
+1017813,2010-04-13T17:35:00+00:00,True,AFCL,5,Al-Hilal SFC,1114,Al-Sadd SC,656,0-0,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,1623
+2577826,2010-04-20T18:00:00+00:00,True,SAKC,3,Al-Nassr FC,18544,Al-Hilal SFC,1114,3-5,none,none,RegularlyTerminated,,"{""gameId"": ""2577828"", ""home"": 1, ""away"": 1, ""homeClubId"": ""1114"", ""awayClubId"": ""18544"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,King Fahd International Stadium,,7633,301
+2577828,2010-05-02T18:00:00+00:00,True,SAKC,4,Al-Hilal SFC,1114,Al-Nassr FC,18544,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2577826"", ""home"": 3, ""away"": 5, ""homeClubId"": ""18544"", ""awayClubId"": ""1114"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,King Fahd International Stadium,,301,7633
+2577830,2010-05-07T18:00:00+00:00,True,SAKC,6,Al-Hilal SFC,1114,Al-Ittihad Club,8023,4-5,n.E.,after_shootout,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,12105
+1017423,2010-05-12T17:45:00+00:00,True,AFCL,7,Al-Hilal SFC,1114,Bunyodkor Tashkent,19401,3-0,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,1068
+1028891,2010-08-15T19:00:00+00:00,True,SA1,1,Al-Hilal SFC,1114,Al-Taawoun FC,28844,1-0,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,5429
+1049665,2010-08-20T19:15:00+00:00,True,SA1,2,Al-Hazem SC,9131,Al-Hilal SFC,1114,0-2,none,none,RegularlyTerminated,,,True,start,Al-Hazem Club Stadium,Ar Rass,10249,301
+1049102,2010-08-25T19:00:00+00:00,True,SA1,3,Al-Hilal SFC,1114,Al-Faisaly FC,28848,5-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,301,2711
+1049110,2010-08-29T19:15:00+00:00,True,SA1,4,Al-Wehda FC,17209,Al-Hilal SFC,1114,1-3,none,none,RegularlyTerminated,,,True,start,King Abdul Aziz Stadium,Mekka,15688,301
+1024941,2010-09-15T17:35:00+00:00,True,AFCL,8,Al-Hilal SFC,1114,Al-Gharafa SC,6297,3-0,none,none,RegularlyTerminated,,"{""gameId"": ""1028767"", ""home"": 4, ""away"": 2, ""homeClubId"": ""6297"", ""awayClubId"": ""1114"", ""addition"": ""n.V."", ""additionType"": ""after_extra_time""}",True,start,King Fahd International Stadium,,301,4731
+1028767,2010-09-22T15:30:00+00:00,True,AFCL,9,Al-Gharafa SC,6297,Al-Hilal SFC,1114,4-2,n.V.,after_extra_time,RegularlyTerminated,"{""gameId"": ""1024941"", ""home"": 3, ""away"": 0, ""homeClubId"": ""1114"", ""awayClubId"": ""6297"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Thani Bin Jassim Stadium,Doha,4731,301
+1055598,2010-10-01T17:05:00+00:00,True,SA1,8,Al-Hilal SFC,1114,Al-Ettifaq FC,7732,1-0,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,2961
+1055309,2010-10-06T14:00:00+00:00,True,AFCL,10,Zob Ahan Esfahan,6081,Al-Hilal SFC,1114,1-0,none,none,RegularlyTerminated,,"{""gameId"": ""1055311"", ""home"": 0, ""away"": 1, ""homeClubId"": ""1114"", ""awayClubId"": ""6081"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Foolad Shahr Stadium,Foolad Shahr,9613,301
+1055311,2010-10-20T17:00:00+00:00,True,AFCL,11,Al-Hilal SFC,1114,Zob Ahan Esfahan,6081,0-1,none,none,RegularlyTerminated,"{""gameId"": ""1055309"", ""home"": 1, ""away"": 0, ""homeClubId"": ""6081"", ""awayClubId"": ""1114"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,King Fahd International Stadium,,301,9613
+1059293,2010-10-24T16:50:00+00:00,True,SA1,10,Al-Hilal SFC,1114,Al-Nassr FC,18544,1-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,301,1799
+1059296,2010-10-28T16:45:00+00:00,True,SA1,11,Al-Raed SFC,22381,Al-Hilal SFC,1114,0-4,none,none,RegularlyTerminated,,,True,start,King Abdullah Sport City Stadium,Buraidah,11762,377
+1059302,2010-11-02T16:40:00+00:00,True,SA1,12,Al-Hilal SFC,1114,Al-Qadsiah FC,26069,0-0,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,377,7676
+1055294,2010-11-07T16:45:00+00:00,True,SA1,6,Al-Hilal SFC,1114,Al-Ahli SFC,18487,3-3,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,377,4192
+1061258,2010-11-11T16:35:00+00:00,True,SA1,13,Najran SC,26586,Al-Hilal SFC,1114,0-3,none,none,RegularlyTerminated,,,True,start,Al-Okhdood Club Stadium,Najran,2053,2546
+1064242,2010-12-10T16:35:00+00:00,True,SA1,14,Al-Taawoun FC,28844,Al-Hilal SFC,1114,2-2,none,none,RegularlyTerminated,,,True,start,King Abdullah Sport City Stadium,Buraidah,5429,2546
+1064386,2010-12-15T16:40:00+00:00,True,SA1,15,Al-Hilal SFC,1114,Al-Hazem SC,9131,3-0,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,2546,18194
+1056137,2010-12-19T16:40:00+00:00,True,SA1,5,Al-Hilal SFC,1114,Al-Fateh SC,27221,2-0,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,2546,14447
+1069764,2010-12-23T16:40:00+00:00,True,SA1,16,Al-Faisaly FC,28848,Al-Hilal SFC,1114,2-3,none,none,RegularlyTerminated,,,True,start,Al-Majma'ah Sports City Stadium,Harmah,2711,2546
+1055593,2011-02-06T17:15:00+00:00,True,SA1,7,Al-Ittihad Club,8023,Al-Hilal SFC,1114,0-0,none,none,RegularlyTerminated,,,True,start,Prince Abdullah al-Faisal Stadium ,Jeddah,11585,2546
+1064394,2011-02-12T17:15:00+00:00,True,SA1,17,Al-Hilal SFC,1114,Al-Wehda FC,17209,2-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,2546,10676
+1092118,2011-02-16T17:15:00+00:00,True,SAUP,2,Al-Hilal SFC,1114,Al-Ahli SFC,18487,6-5,n.E.,after_shootout,RegularlyTerminated,,,True,bench,King Fahd International Stadium,,2546,4192
+1055606,2011-02-21T17:15:00+00:00,True,SA1,9,Al-Shabab FC,9840,Al-Hilal SFC,1114,0-2,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,12105,2546
+1074535,2011-03-06T17:25:00+00:00,True,SA1,19,Al-Ahli SFC,18487,Al-Hilal SFC,1114,1-1,none,none,RegularlyTerminated,,,True,start,Prince Abdullah al-Faisal Stadium ,Jeddah,23939,2546
+1092122,2011-03-10T17:35:00+00:00,True,SAUP,3,Al-Nassr FC,18544,Al-Hilal SFC,1114,0-2,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,2719,2546
+1074544,2011-03-20T17:30:00+00:00,True,SA1,20,Al-Hilal SFC,1114,Al-Ittihad Club,8023,0-0,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,2546,11585
+1074547,2011-04-01T17:35:00+00:00,True,SA1,21,Al-Ettifaq FC,7732,Al-Hilal SFC,1114,2-3,none,none,RegularlyTerminated,,,True,start,Prince Mohamed bin Fahd Stadium,Dammam,15852,2546
+1091993,2011-04-05T17:45:00+00:00,True,AFCL,3,Al-Hilal SFC,1114,Al-Jazira Club,2524,3-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,2546,5016
+1074558,2011-04-10T17:35:00+00:00,True,SA1,22,Al-Hilal SFC,1114,Al-Shabab FC,9840,2-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,2546,12105
+1092124,2011-04-15T17:45:00+00:00,True,SAUP,4,Al-Hilal SFC,1114,Al-Wehda FC,17209,5-0,none,none,RegularlyTerminated,,,True,start,King Abdul Aziz Stadium,Mekka,2546,10676
+1091995,2011-04-20T15:50:00+00:00,True,AFCL,4,Al-Jazira Club,2524,Al-Hilal SFC,1114,2-3,none,none,RegularlyTerminated,,,True,start,Mohammed Bin Zayed Stadium,Abu Dhabi,5016,2546
+1074565,2011-04-24T17:40:00+00:00,True,SA1,23,Al-Nassr FC,18544,Al-Hilal SFC,1114,0-1,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,2719,2546
+1074568,2011-04-29T17:40:00+00:00,True,SA1,24,Al-Hilal SFC,1114,Al-Raed SFC,22381,2-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,2546,8807
+1091996,2011-05-04T15:30:00+00:00,True,AFCL,5,Sepahan FC,4947,Al-Hilal SFC,1114,1-1,none,none,RegularlyTerminated,,,True,start,Naghsh-e-Jahan Stadium,Isfahan,9610,2546
+1091999,2011-05-11T17:25:00+00:00,True,AFCL,6,Al-Hilal SFC,1114,Al-Gharafa SC,6297,2-0,none,none,RegularlyTerminated,,,True,start,King Fahd International Stadium,,2546,3310
+1074582,2011-05-20T17:55:00+00:00,True,SA1,26,Al-Hilal SFC,1114,Najran SC,26586,2-1,none,none,RegularlyTerminated,,,True,start,Prince Faisal bin Fahad Stadium,Riad,2546,2053
+1101730,2011-05-24T18:05:00+00:00,True,AFCL,7,Al-Ittihad Club,8023,Al-Hilal SFC,1114,3-1,none,none,RegularlyTerminated,,,True,start,Prince Abdullah al-Faisal Stadium ,Jeddah,6782,2546
+2577831,2011-05-28T18:00:00+00:00,True,SAKC,1,Al-Hilal SFC,1114,Al-Faisaly FC,28848,2-1,none,none,RegularlyTerminated,,"{""gameId"": ""2577835"", ""home"": 0, ""away"": 3, ""homeClubId"": ""28848"", ""awayClubId"": ""1114"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Prince Faisal bin Fahad Stadium,Riad,2546,2711
+2577835,2011-06-10T18:00:00+00:00,True,SAKC,2,Al-Faisaly FC,28848,Al-Hilal SFC,1114,0-3,none,none,RegularlyTerminated,"{""gameId"": ""2577831"", ""home"": 2, ""away"": 1, ""homeClubId"": ""1114"", ""awayClubId"": ""28848"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Al-Majma'ah Sports City Stadium,Harmah,2711,2546
+2577839,2011-06-15T18:00:00+00:00,True,SAKC,3,Al-Hilal SFC,1114,Al-Ittihad Club,8023,0-3,none,none,RegularlyTerminated,,"{""gameId"": ""2577841"", ""home"": 1, ""away"": 1, ""homeClubId"": ""8023"", ""awayClubId"": ""1114"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,Prince Faisal bin Fahad Stadium,Riad,2546,6782
+2577841,2011-06-19T18:00:00+00:00,True,SAKC,4,Al-Ittihad Club,8023,Al-Hilal SFC,1114,1-1,none,none,RegularlyTerminated,"{""gameId"": ""2577839"", ""home"": 0, ""away"": 3, ""homeClubId"": ""1114"", ""awayClubId"": ""8023"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,Prince Abdullah al-Faisal Stadium ,Jeddah,6782,25124
+4034168,2011-06-23T12:00:00+00:00,False,SAKC,5,Al-Hilal SFC,1114,Al-Wehda FC,17209,6-3,none,none,RegularlyTerminated,,,True,bench,Prince Faisal bin Fahad Stadium,Riad,25124,28056
+1169349,2012-03-10T23:00:00+00:00,True,MLS1,1,Vancouver Whitecaps FC,6321,CF Montréal,4078,2-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,17275
+1177926,2012-03-18T02:30:00+00:00,True,MLS1,2,CD Chivas USA (2004 - 2014),6642,Vancouver Whitecaps FC,6321,0-1,none,none,RegularlyTerminated,,,True,start,StubHub Center,"Carson, Kalifornien",17473,13551
+1188238,2012-03-25T02:00:00+00:00,True,MLS1,3,Vancouver Whitecaps FC,6321,D.C. United,2440,0-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,15012
+1188244,2012-03-31T20:00:00+00:00,True,MLS1,4,Philadelphia Union,25467,Vancouver Whitecaps FC,6321,0-0,none,none,RegularlyTerminated,,,True,start,Subaru Park,"Chester, Pennsylvania",3214,13551
+1188255,2012-04-07T23:00:00+00:00,True,MLS1,5,San Jose Earthquakes,218,Vancouver Whitecaps FC,6321,3-1,none,none,RegularlyTerminated,,,True,start,Buck Shaw Stadium,"Santa Clara, CA",3248,13551
+2193215,2012-04-19T02:00:00+00:00,True,MLS1,7,Vancouver Whitecaps FC,6321,Sporting Kansas City,4284,1-3,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,6341
+2193219,2012-04-22T02:00:00+00:00,True,MLS1,7,Vancouver Whitecaps FC,6321,FC Dallas,8816,1-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,7929
+2193229,2012-04-28T23:30:00+00:00,True,MLS1,8,Columbus Crew,813,Vancouver Whitecaps FC,6321,0-1,none,none,RegularlyTerminated,,,True,start,Historic Crew Stadium,"Columbus, Ohio",8838,13551
+2208040,2012-05-05T23:00:00+00:00,True,MLS1,9,Vancouver Whitecaps FC,6321,San Jose Earthquakes,218,2-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,3248
+2208056,2012-05-12T23:30:00+00:00,True,MLS1,10,New England Revolution,626,Vancouver Whitecaps FC,6321,4-1,none,none,RegularlyTerminated,,,True,start,Gillette Stadium,"Foxborough, Massachusetts",21776,13551
+2210968,2012-05-17T03:00:00+00:00,True,CAN,3,Vancouver Whitecaps FC,6321,Toronto FC,11141,1-1,none,none,RegularlyTerminated,,"{""gameId"": ""2210969"", ""home"": 1, ""away"": 0, ""homeClubId"": ""11141"", ""awayClubId"": ""6321"", ""addition"": ""none"", ""additionType"": ""none""}",True,start,BC Place,"Vancouver, British Columbia",13551,771
+2210883,2012-05-19T21:00:00+00:00,True,MLS1,11,Vancouver Whitecaps FC,6321,Seattle Sounders FC,9636,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,3238
+2210969,2012-05-25T22:00:00+00:00,True,CAN,4,Toronto FC,11141,Vancouver Whitecaps FC,6321,1-0,none,none,RegularlyTerminated,"{""gameId"": ""2210968"", ""home"": 1, ""away"": 1, ""homeClubId"": ""6321"", ""awayClubId"": ""11141"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,BMO Field,Toronto ,771,13551
+2210902,2012-05-27T02:00:00+00:00,True,MLS1,12,Portland Timbers,4291,Vancouver Whitecaps FC,6321,1-1,none,none,RegularlyTerminated,,,True,start,Providence Park,Portland,6333,13551
+2214171,2012-06-10T23:00:00+00:00,True,MLS1,13,Vancouver Whitecaps FC,6321,Houston Dynamo FC,9168,3-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,3237
+2214174,2012-06-16T23:00:00+00:00,True,MLS1,13,Vancouver Whitecaps FC,6321,Colorado Rapids,1247,1-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,22583
+2214186,2012-06-21T03:00:00+00:00,True,MLS1,14,Vancouver Whitecaps FC,6321,Red Bull New York,623,1-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,2878
+2214193,2012-06-24T02:30:00+00:00,True,MLS1,15,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,3-0,none,none,RegularlyTerminated,,,True,start,Dignity Health Sports Park,"Carson, California",2544,13551
+2219382,2012-07-05T01:30:00+00:00,True,MLS1,17,Colorado Rapids,1247,Vancouver Whitecaps FC,6321,0-1,none,none,RegularlyTerminated,,,True,start,DICK'S Sporting Goods Park,"Commerce City, Colorado",22583,13551
+2219388,2012-07-08T02:30:00+00:00,True,MLS1,18,CD Chivas USA (2004 - 2014),6642,Vancouver Whitecaps FC,6321,0-0,none,none,RegularlyTerminated,,,True,start,StubHub Center,"Carson, Kalifornien",17473,13551
+2219394,2012-07-11T23:00:00+00:00,True,MLS1,18,Toronto FC,11141,Vancouver Whitecaps FC,6321,3-2,none,none,RegularlyTerminated,,,True,start,BMO Field,Toronto ,4624,13551
+2219398,2012-07-15T00:30:00+00:00,True,MLS1,19,Chicago Fire FC,432,Vancouver Whitecaps FC,6321,1-0,none,none,RegularlyTerminated,,,True,start,SeatGeek Stadium,"Bridgeview, Illinois",19465,13551
+2219409,2012-07-19T02:00:00+00:00,True,MLS1,20,Vancouver Whitecaps FC,6321,Los Angeles Galaxy,1061,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,2544
+2221824,2012-07-22T23:00:00+00:00,True,MLS1,21,Vancouver Whitecaps FC,6321,San Jose Earthquakes,218,2-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,3248
+2221825,2012-07-28T01:00:00+00:00,True,MLS1,22,Real Salt Lake City,6643,Vancouver Whitecaps FC,6321,2-1,none,none,RegularlyTerminated,,,True,start,America First Field,"Sandy, Utah",6357,13551
+2247825,2012-08-11T23:00:00+00:00,True,MLS1,24,Vancouver Whitecaps FC,6321,Real Salt Lake City,6643,2-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,6357
+2247840,2012-08-16T02:00:00+00:00,True,MLS1,25,Vancouver Whitecaps FC,6321,FC Dallas,8816,0-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,7929
+2247841,2012-08-18T20:00:00+00:00,True,MLS1,25,Seattle Sounders FC,9636,Vancouver Whitecaps FC,6321,2-0,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,13551
+2247868,2012-08-26T02:30:00+00:00,True,MLS1,26,Portland Timbers,4291,Vancouver Whitecaps FC,6321,2-1,none,none,RegularlyTerminated,,,True,start,Providence Park,Portland,10635,13551
+2256723,2012-09-16T00:30:00+00:00,True,MLS1,29,FC Dallas,8816,Vancouver Whitecaps FC,6321,1-0,none,none,RegularlyTerminated,,,True,start,Toyota Stadium,"Frisco, Texas",7929,13551
+2256738,2012-09-23T23:30:00+00:00,True,MLS1,30,Vancouver Whitecaps FC,6321,Colorado Rapids,1247,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,22583
+2256751,2012-09-30T01:00:00+00:00,True,MLS1,31,Vancouver Whitecaps FC,6321,Seattle Sounders FC,9636,0-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,3238
+2256804,2012-10-04T02:00:00+00:00,True,MLS1,32,Vancouver Whitecaps FC,6321,CD Chivas USA (2004 - 2014),6642,4-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,17473
+2256822,2012-10-21T23:00:00+00:00,True,MLS1,33,Vancouver Whitecaps FC,6321,Portland Timbers,4291,0-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,10635
+2256829,2012-10-28T01:00:00+00:00,True,MLS1,34,Real Salt Lake City,6643,Vancouver Whitecaps FC,6321,0-0,none,none,RegularlyTerminated,,,True,start,America First Field,"Sandy, Utah",6357,13551
+2270534,2012-11-02T02:30:00+00:00,True,POUS,1,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,2-1,none,none,RegularlyTerminated,,,True,start,Dignity Health Sports Park,"Carson, California",2544,13551
+2285613,2013-03-02T23:30:00+00:00,True,MLS1,1,Vancouver Whitecaps FC,6321,Toronto FC,11141,1-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,27394
+2286408,2013-03-10T00:30:00+00:00,True,MLS1,2,Vancouver Whitecaps FC,6321,Columbus Crew,813,2-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,8838
+2286428,2013-03-24T00:30:00+00:00,True,MLS1,4,Houston Dynamo FC,9168,Vancouver Whitecaps FC,6321,2-1,none,none,RegularlyTerminated,,,True,start,Shell Energy Stadium,"Houston, Texas",3237,13551
+2286440,2013-03-31T02:30:00+00:00,True,MLS1,5,CD Chivas USA (2004 - 2014),6642,Vancouver Whitecaps FC,6321,2-1,none,none,RegularlyTerminated,,,True,start,StubHub Center,"Carson, Kalifornien",5103,13551
+2292869,2013-04-07T02:30:00+00:00,True,MLS1,6,San Jose Earthquakes,218,Vancouver Whitecaps FC,6321,1-1,none,none,RegularlyTerminated,,,True,start,Buck Shaw Stadium,"Santa Clara, CA",3248,13551
+2309057,2013-04-13T20:00:00+00:00,True,MLS1,7,Vancouver Whitecaps FC,6321,Real Salt Lake City,6643,1-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,6357
+2310088,2013-04-21T00:30:00+00:00,True,MLS1,8,FC Dallas,8816,Vancouver Whitecaps FC,6321,2-0,none,none,RegularlyTerminated,,,True,start,Toyota Stadium,"Frisco, Texas",7929,13551
+2312499,2013-04-27T22:00:00+00:00,True,MLS1,9,Vancouver Whitecaps FC,6321,FC Dallas,8816,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,7929
+2314600,2013-05-05T01:00:00+00:00,True,MLS1,10,Real Salt Lake City,6643,Vancouver Whitecaps FC,6321,2-0,none,none,RegularlyTerminated,,,True,start,America First Field,"Sandy, Utah",6357,13551
+2315417,2013-05-11T23:00:00+00:00,True,MLS1,12,Vancouver Whitecaps FC,6321,Los Angeles Galaxy,1061,3-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,2544
+2315425,2013-05-18T23:00:00+00:00,True,MLS1,13,Vancouver Whitecaps FC,6321,Portland Timbers,4291,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,23208
+2314844,2013-05-30T03:00:00+00:00,True,CAN,4,Vancouver Whitecaps FC,6321,CF Montréal,4078,2-2,none,none,RegularlyTerminated,"{""gameId"": ""2314843"", ""home"": 0, ""away"": 0, ""homeClubId"": ""4078"", ""awayClubId"": ""6321"", ""addition"": ""none"", ""additionType"": ""none""}",,True,start,BC Place,"Vancouver, British Columbia",13551,536
+2318702,2013-06-01T23:00:00+00:00,True,MLS1,15,Red Bull New York,623,Vancouver Whitecaps FC,6321,1-2,none,none,RegularlyTerminated,,,True,bench,Sports Illustrated Stadium,"Harrison, New Jersey",18695,13551
+2318965,2013-06-09T02:30:00+00:00,True,MLS1,16,Seattle Sounders FC,9636,Vancouver Whitecaps FC,6321,3-2,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,13551
+2318970,2013-06-16T02:00:00+00:00,True,MLS1,17,Vancouver Whitecaps FC,6321,New England Revolution,626,4-3,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,21776
+2320217,2013-06-20T02:00:00+00:00,True,MLS1,18,Vancouver Whitecaps FC,6321,CD Chivas USA (2004 - 2014),6642,3-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,12066
+2323344,2013-07-07T03:00:00+00:00,True,MLS1,21,Vancouver Whitecaps FC,6321,Seattle Sounders FC,9636,2-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,3238
+2328010,2013-07-14T23:00:00+00:00,True,MLS1,22,Vancouver Whitecaps FC,6321,Chicago Fire FC,432,3-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,19465
+2328029,2013-07-21T02:30:00+00:00,True,MLS1,23,Los Angeles Galaxy,1061,Vancouver Whitecaps FC,6321,2-1,none,none,RegularlyTerminated,,,True,start,Dignity Health Sports Park,"Carson, California",2544,13551
+2328034,2013-07-27T23:00:00+00:00,True,MLS1,24,Vancouver Whitecaps FC,6321,Philadelphia Union,25467,0-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,24421
+2349625,2013-08-04T03:00:00+00:00,True,MLS1,25,Portland Timbers,4291,Vancouver Whitecaps FC,6321,1-1,none,none,RegularlyTerminated,,,True,start,Providence Park,Portland,23208,13551
+2349629,2013-08-10T23:30:00+00:00,True,MLS1,26,Vancouver Whitecaps FC,6321,San Jose Earthquakes,218,2-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,29189
+2361132,2013-08-18T01:30:00+00:00,True,MLS1,27,Colorado Rapids,1247,Vancouver Whitecaps FC,6321,2-0,none,none,RegularlyTerminated,,,True,start,DICK'S Sporting Goods Park,"Commerce City, Colorado",22583,13551
+2361161,2013-08-25T01:00:00+00:00,True,MLS1,28,Vancouver Whitecaps FC,6321,Los Angeles Galaxy,1061,0-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,2544
+2366334,2013-09-01T23:00:00+00:00,True,MLS1,29,Vancouver Whitecaps FC,6321,CD Chivas USA (2004 - 2014),6642,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,12066
+2366337,2013-09-08T00:30:00+00:00,True,MLS1,30,FC Dallas,8816,Vancouver Whitecaps FC,6321,3-1,none,none,RegularlyTerminated,,,True,bench,Toyota Stadium,"Frisco, Texas",7929,13551
+2367620,2013-09-15T02:30:00+00:00,True,MLS1,31,San Jose Earthquakes,218,Vancouver Whitecaps FC,6321,0-0,none,none,RegularlyTerminated,,,True,start,Buck Shaw Stadium,"Santa Clara, CA",29189,13551
+2368292,2013-09-21T18:00:00+00:00,True,MLS1,32,CF Montréal,4078,Vancouver Whitecaps FC,6321,0-3,none,none,RegularlyTerminated,,,True,start,Stade Saputo,"Montréal, Québec",536,13551
+2368302,2013-09-28T23:00:00+00:00,True,MLS1,33,Vancouver Whitecaps FC,6321,Real Salt Lake City,6643,0-1,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,6357
+2368317,2013-10-07T00:00:00+00:00,True,MLS1,34,Vancouver Whitecaps FC,6321,Portland Timbers,4291,2-2,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,23208
+2368319,2013-10-10T02:00:00+00:00,True,MLS1,35,Seattle Sounders FC,9636,Vancouver Whitecaps FC,6321,1-4,none,none,RegularlyTerminated,,,True,start,Lumen Field,"Seattle, Washington",3238,13551
+2368328,2013-10-19T22:00:00+00:00,True,MLS1,36,Colorado Rapids,1247,Vancouver Whitecaps FC,6321,3-2,none,none,RegularlyTerminated,,,True,start,DICK'S Sporting Goods Park,"Commerce City, Colorado",22583,13551
+2368342,2013-10-28T00:00:00+00:00,True,MLS1,37,Vancouver Whitecaps FC,6321,Colorado Rapids,1247,3-0,none,none,RegularlyTerminated,,,True,start,BC Place,"Vancouver, British Columbia",13551,22583

@@ -1,0 +1,427 @@
+{
+"설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌 표, map은 기존 시즌에 팀 추가",
+"seasons": {
+"잉글랜드 3부 1996-97": {
+"src": "https://www.rsssf.org/tablese/eng97.html",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"Bury",
+46,
+24,
+12,
+10,
+62,
+38
+],
+[
+"Stockport County",
+46,
+23,
+13,
+10,
+59,
+41
+],
+[
+"Luton Town",
+46,
+21,
+15,
+10,
+71,
+45
+],
+[
+"Brentford",
+46,
+20,
+14,
+12,
+56,
+43
+],
+[
+"Bristol City",
+46,
+21,
+10,
+15,
+69,
+51
+],
+[
+"Crewe Alexandra",
+46,
+22,
+7,
+17,
+56,
+47
+],
+[
+"Blackpool",
+46,
+18,
+15,
+13,
+60,
+47
+],
+[
+"Wrexham",
+46,
+17,
+18,
+11,
+54,
+50
+],
+[
+"Burnley",
+46,
+19,
+11,
+16,
+71,
+55
+],
+[
+"Chesterfield",
+46,
+18,
+14,
+14,
+42,
+39
+],
+[
+"Gillingham",
+46,
+19,
+10,
+17,
+60,
+59
+],
+[
+"Walsall",
+46,
+19,
+10,
+17,
+54,
+53
+],
+[
+"Watford",
+46,
+16,
+19,
+11,
+45,
+38
+],
+[
+"Millwall",
+46,
+16,
+13,
+17,
+50,
+55
+],
+[
+"Preston North End",
+46,
+18,
+7,
+21,
+49,
+55
+],
+[
+"AFC Bournemouth",
+46,
+15,
+15,
+16,
+43,
+45
+],
+[
+"Bristol Rovers",
+46,
+15,
+11,
+20,
+47,
+50
+],
+[
+"Wycombe Wanderers",
+46,
+15,
+10,
+21,
+51,
+56
+],
+[
+"Plymouth Argyle",
+46,
+12,
+18,
+16,
+47,
+58
+],
+[
+"York City",
+46,
+13,
+13,
+20,
+47,
+68
+],
+[
+"Peterborough United",
+46,
+11,
+14,
+21,
+55,
+73
+],
+[
+"Shrewsbury Town",
+46,
+11,
+13,
+22,
+49,
+74
+],
+[
+"Rotherham United",
+46,
+7,
+14,
+25,
+39,
+70
+],
+[
+"Notts County",
+46,
+7,
+14,
+25,
+33,
+59
+]
+]
+}
+],
+"map": {
+"Burnley FC": [
+0,
+8
+],
+"Chesterfield FC": [
+0,
+9
+],
+"Notts County": [
+0,
+23
+],
+"Peterborough United": [
+0,
+20
+]
+},
+"note": "",
+"check": "ok",
+"league": "England|3"
+},
+"우즈베키스탄 1부 2012": {
+"src": "https://en.wikipedia.org/wiki/2012_Uzbek_League",
+"tables": [
+{
+"name": "",
+"rows": [
+[
+"Pakhtakor Tashkent",
+26,
+18,
+5,
+3,
+51,
+16
+],
+[
+"Bunyodkor",
+26,
+17,
+6,
+3,
+42,
+16
+],
+[
+"Lokomotiv Tashkent",
+26,
+14,
+7,
+5,
+43,
+22
+],
+[
+"Nasaf Qarshi",
+26,
+14,
+7,
+5,
+37,
+20
+],
+[
+"Shurtan Guzar",
+26,
+12,
+4,
+10,
+38,
+33
+],
+[
+"Neftchi Farg'ona",
+26,
+10,
+7,
+9,
+36,
+29
+],
+[
+"FK Buxoro",
+26,
+10,
+5,
+11,
+24,
+31
+],
+[
+"Olmaliq FK",
+26,
+9,
+4,
+13,
+39,
+46
+],
+[
+"FK Samarqand-Dinamo",
+26,
+9,
+2,
+15,
+27,
+29
+],
+[
+"Metallurg Bekabad",
+26,
+8,
+5,
+13,
+32,
+46
+],
+[
+"Qizilqum Zarafshon",
+26,
+6,
+9,
+11,
+22,
+41
+],
+[
+"Navbahor Namangan",
+26,
+6,
+8,
+12,
+19,
+34
+],
+[
+"Mash'al Mubarek",
+26,
+6,
+5,
+15,
+20,
+43
+],
+[
+"FK Andijan",
+26,
+4,
+4,
+18,
+28,
+52
+]
+]
+}
+],
+"map": {
+"Nasaf Qarshi": [
+0,
+3
+]
+},
+"note": "",
+"check": "ok",
+"league": "UZB|1"
+}
+},
+"map": {
+"잉글랜드 3부 1998-99": {
+"Lincoln City": [
+0,
+22
+],
+"Notts County": [
+0,
+15
+],
+"York City": [
+0,
+20
+],
+"Reading FC": [
+0,
+10
+],
+"Luton Town": [
+0,
+11
+]
+},
+"잉글랜드 3부 2000-01": {
+"Bristol City": [
+0,
+8
+]
+}
+}
+}
