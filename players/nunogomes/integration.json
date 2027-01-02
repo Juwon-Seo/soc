@@ -1,0 +1,35 @@
+{
+ "preset": "nunogomes",
+ "name": "누누 고메스",
+ "prefix": "NUG",
+ "clubs": [
+  {"key": "boanug", "name": "보아비스타", "short": "보아비스타", "years": "1994~1997", "until": "1997-07-01"},
+  {"key": "bennug", "name": "벤피카", "short": "벤피카", "years": "1997~2000, 2002~2011", "until": "2000-07-01"},
+  {"key": "fionug", "name": "피오렌티나", "short": "피오렌티나", "years": "2000~2002", "until": "2002-07-01"},
+  {"key": "bennug", "name": "벤피카", "short": "벤피카", "years": "1997~2000, 2002~2011", "until": "2011-07-01"},
+  {"key": "branug", "name": "SC 브라가", "short": "브라가", "years": "2011~2012", "until": "2012-07-01"},
+  {"key": "blbnug", "name": "블랙번 로버스", "short": "블랙번", "years": "2012~2013", "until": null}
+ ],
+ "season": {"calendar": [], "jul10": [], "jul1": []},
+ "pos": "CF",
+ "pos_sub": [],
+ "flag": "PT",
+ "retired": true,
+ "colors": {
+  "boanug": ["#000000", "#FFFFFF"],
+  "bennug": ["#FE0000", "#FFFFFF"],
+  "fionug": ["#552A79", "#FFFFFF"],
+  "branug": ["#FF0000", "#FFFFFF"],
+  "blbnug": ["#009EE0", "#FFFFFF"]
+ },
+ "hon": {
+  "t": {
+   "LG": ["09/10 벤피카", "04/05 벤피카"],
+   "DC": ["03/04 벤피카", "00/01 피오렌티나", "96/97 보아비스타"],
+   "LC": ["10/11 벤피카", "09/10 벤피카", "08/09 벤피카"],
+   "SC": ["05/06 벤피카"]
+  },
+  "o": [],
+  "a": {}
+ }
+}
