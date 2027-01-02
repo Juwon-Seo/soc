@@ -83,7 +83,7 @@ function norm(s) {
 const RAW_KEY = { 'KRC Mechelen': 'racing mechelen', 'Boavista SC': 'boavista (brasil)', 'Racing Club': 'racing club', 'Portland Timbers 2': 'portland timbers 2',
   'Gazélec Football Club Olympique Ajaccio': 'gazelec ajaccio', 'Inter Milan': 'inter', 'Inter': 'inter',
   'Granada 74 CF': 'granada 74 cf',
-  'Paysandú FC': 'paysandu fc (uruguay)', 'Al-Faisaly SC': 'al-faisaly sc (jordan)' };  // v1.387: 요르단 알파이살리(암만)는 사우디 Al-Faisaly FC와 다른 팀  // v1.365: 우루과이 파이산두 FC는 브라질 Paysandu SC와 다른 팀  // v1.364: 그라나다 74는 그라나다 CF와 다른 팀(모트릴 연고)
+  'Paysandú FC': 'paysandu fc (uruguay)', 'Club Guaraní': 'guarani (paraguay)', 'Al-Faisaly SC': 'al-faisaly sc (jordan)' };  // v1.387: 요르단 알파이살리(암만)는 사우디 Al-Faisaly FC와 다른 팀  // v1.365: 우루과이 파이산두 FC는 브라질 Paysandu SC와 다른 팀  // v1.364: 그라나다 74는 그라나다 CF와 다른 팀(모트릴 연고)
 // 근거(같은 날짜·같은 값)가 없어 자동으로 못 묶지만 같은 팀인 표기(직접 확인: lv의 리그·나라가 같음) → 대표 표기
 const SAME = {
   'FC Sheriff': 'FC Sheriff Tiraspol', 'Sheriff Tiraspol': 'FC Sheriff Tiraspol',
@@ -100,6 +100,7 @@ const SAME = {
   'CA Bragantino': 'Red Bull Bragantino', 'SC Veendam (- 2013)': 'BV Veendam' };
 // v1.362: 같은 팀의 다른 표기·개명·연고 이전(직접 확인) → 대표 표기
 const SAME_V1362 = {
+  "Zirka Kropyvnytskyi": "Zirka Kirovograd", "Stal Kamyanske": "Stal Dniprodzerzhynsk", "FK Sartid Smederevo": "FK Smederevo 1924",
   "LR Ahlen": "Rot Weiss Ahlen", // 2006년 개명한 같은 팀(v1.448)
   "SP Ars et Labor": "SPAL", "Virtus Ciserano Bergamo 1909": "Alzano Virescit",
 "Portogruaro Calcio": "Calcio Portogruaro Summaga",

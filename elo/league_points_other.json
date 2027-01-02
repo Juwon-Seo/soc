@@ -60023,12 +60023,183 @@
 59
 ]
 ]
+},
+{
+"name": "Groupe B",
+"rows": [
+[
+"Hyères",
+34,
+19,
+9,
+6,
+37,
+24
+],
+[
+"Fréjusienne",
+34,
+16,
+10,
+8,
+50,
+29
+],
+[
+"Villefranche",
+34,
+16,
+8,
+10,
+59,
+44
+],
+[
+"Andrézieux",
+34,
+13,
+14,
+7,
+43,
+29
+],
+[
+"Martigues",
+34,
+14,
+11,
+9,
+51,
+39
+],
+[
+"Toulon",
+34,
+14,
+11,
+9,
+42,
+40
+],
+[
+"Lyon B",
+34,
+14,
+10,
+10,
+52,
+36
+],
+[
+"Montpellier B",
+34,
+14,
+7,
+13,
+64,
+46
+],
+[
+"GFC Ajaccio",
+34,
+12,
+10,
+12,
+40,
+41
+],
+[
+"CA Bastiais",
+34,
+11,
+12,
+11,
+55,
+64
+],
+[
+"Agathois",
+34,
+10,
+13,
+11,
+39,
+49
+],
+[
+"Jura Sud",
+34,
+12,
+6,
+16,
+36,
+47
+],
+[
+"Marignane",
+34,
+9,
+13,
+12,
+27,
+31
+],
+[
+"Lyon-Duchère",
+34,
+11,
+7,
+16,
+36,
+50
+],
+[
+"Gap",
+34,
+10,
+8,
+16,
+42,
+54
+],
+[
+"Saint-Étienne B",
+34,
+7,
+14,
+13,
+40,
+45
+],
+[
+"Saint-Priest",
+34,
+8,
+6,
+20,
+36,
+58
+],
+[
+"Monaco B",
+34,
+7,
+9,
+18,
+34,
+57
+]
+]
 }
 ],
 "map": {
 "USL Dunkerque": [
 0,
 6
+],
+"Gazélec Football Club Olympique Ajaccio": [
+1,
+8
 ]
 },
 "note": "RSSSF 표와 숫자가 다른데 대응 행을 확정하지 못한 팀(이름 표기 차이·예비팀 등, 위키 값 그대로): FC Metz.",
@@ -94239,6 +94410,10 @@
 "Standard Liège": [
 0,
 2
+],
+"KSK Beveren": [
+0,
+17
 ]
 },
 "note": "합침: 벨기에 2006-07",
@@ -94480,6 +94655,18 @@
 "FC Molenbeek Brüssel": [
 0,
 17
+],
+"Club Brugge KV": [
+0,
+2
+],
+"Sint-Truidense VV": [
+0,
+16
+],
+"FCV Dender EH": [
+0,
+14
 ]
 },
 "note": "",
@@ -96706,6 +96893,10 @@
 "Royal Charleroi SC": [
 0,
 8
+],
+"SK Beveren": [
+0,
+14
 ]
 },
 "note": "정규 단계+스플릿/플레이오프 그룹 합산(Championship play-offs / League table:6팀), 순서는 정규 단계 순위 구간을 그대로 차지하는 그룹(챔피언·유럽·강등 그룹 등)은 그 그룹 최종 순위, 섞인 그룹(예: 플레이오프 II A/B조)은 정규 단계 순",
@@ -96933,6 +97124,18 @@
 "KVRS Waasland - SK Beveren": [
 0,
 15
+],
+"SK Beveren": [
+0,
+15
+],
+"Royal Charleroi SC": [
+0,
+2
+],
+"KV Oostende": [
+0,
+14
 ]
 },
 "note": "Sint-Truiden: 위키 9-6-14 36:53 → 9-6-14 33:50 (세 번째 출처도 RSSSF와 같음)",
@@ -97126,6 +97329,46 @@
 "KAA Gent": [
 0,
 4
+],
+"Royal Excel Mouscron (-2022)": [
+0,
+17
+],
+"KAS Eupen": [
+0,
+11
+],
+"KV Kortrijk": [
+0,
+13
+],
+"KV Mechelen": [
+0,
+5
+],
+"Beerschot VA": [
+0,
+8
+],
+"Oud-Heverlee Leuven": [
+0,
+10
+],
+"KRC Genk": [
+0,
+1
+],
+"SK Beveren": [
+0,
+16
+],
+"Royal Charleroi SC": [
+0,
+12
+],
+"RSC Anderlecht": [
+0,
+3
 ]
 },
 "note": "정규 단계+스플릿/플레이오프 그룹 합산(Play-offs / Play-Off I:4팀; Play-Off I / Play-Off II:4팀), 순서는 정규 단계 순위 구간을 그대로 차지하는 그룹(챔피언·유럽·강등 그룹 등)은 그 그룹 최종 순위, 섞인 그룹(예: 플레이오프 II A/B조)은 정규 단계 순",
@@ -97633,6 +97876,10 @@
 "RFC Seraing": [
 0,
 17
+],
+"Royal Antwerp FC": [
+0,
+0
 ]
 },
 "note": "정규 단계+스플릿/플레이오프 그룹 합산(Play-offs / Play-off I:4팀; Play-off I / Play-off II:4팀), 순서는 정규 단계 순위 구간을 그대로 차지하는 그룹(챔피언·유럽·강등 그룹 등)은 그 그룹 최종 순위, 섞인 그룹(예: 플레이오프 II A/B조)은 정규 단계 순 | 합침: 벨기에 2022-23",
@@ -99340,6 +99587,10 @@
 "KVC Westerlo": [
 0,
 3
+],
+"KV Mechelen": [
+0,
+0
 ]
 },
 "note": "정규 단계+스플릿/플레이오프 그룹 합산(Promotion play-offs / Relegation play-offs:4팀), 순서는 정규 단계 순위 구간을 그대로 차지하는 그룹(챔피언·유럽·강등 그룹 등)은 그 그룹 최종 순위, 섞인 그룹(예: 플레이오프 II A/B조)은 정규 단계 순",
@@ -102608,6 +102859,10 @@
 "Grasshopper Club Zurich": [
 0,
 8
+],
+"BSC Young Boys": [
+0,
+0
 ]
 },
 "note": "",
@@ -120668,6 +120923,10 @@
 "Grazer AK 1902": [
 0,
 2
+],
+"FC Tirol Innsbruck": [
+0,
+0
 ]
 },
 "note": "",
@@ -125552,6 +125811,10 @@
 "SV Ried": [
 0,
 5
+],
+"SK Sturm Graz": [
+0,
+4
 ]
 },
 "note": "",
@@ -127649,6 +127912,10 @@
 "Aris Thessaloniki": [
 0,
 6
+],
+"PAOK Thessaloniki": [
+0,
+4
 ]
 },
 "note": "AEK Athens: RSSSF (해당 행 해석 불가/경기 수 불일치)와 다르나 현지어 위키(el:Α΄ Εθνική ποδοσφαίρου ανδρών 1999-00, el:Α΄ Εθνική ποδοσφαίρου ανδρών 1999-2000)가 위키 34경기 20승 6무 8패 69-39와 일치해 위키 유지; Skoda Xanthi: RSSSF (해당 행 해석 불가/경기 수 불일치)와 다르나 현지어 위키(el:Α΄ Εθνική ποδοσφαίρου ανδρών 1999-00, el:Α΄ Εθνική ποδοσφαίρου ανδρών 1999-2000)가 위키 34경기 11승 8무 15패 36-43와 일치해 위키 유지",
@@ -132781,6 +133048,10 @@
 "Asteras Tripolis": [
 0,
 4
+],
+"Aris Thessaloniki": [
+0,
+17
 ]
 },
 "note": "합침: 그리스 2013-14",
@@ -146262,6 +146533,14 @@
 "Getafe CF": [
 0,
 20
+],
+"Sporting Gijón": [
+0,
+6
+],
+"Recreativo Huelva": [
+0,
+5
 ]
 },
 "note": "Extremadura: RSSSF 42경기 16승 10무 16패 41-45와 다르나 현지어 위키(es:Segunda División de España 2000-01)가 위키 42경기 16승 10무 16패 42-46와 일치해 위키 유지",
@@ -161294,6 +161573,191 @@
 70
 ]
 ]
+},
+{
+"name": "Group IV > League table",
+"rows": [
+[
+"UD Lanzarote",
+38,
+19,
+9,
+10,
+59,
+29
+],
+[
+"UD Pájara Playas de Jandía",
+38,
+19,
+8,
+11,
+48,
+41
+],
+[
+"Sevilla FC B",
+38,
+19,
+7,
+12,
+44,
+29
+],
+[
+"CD Badajoz",
+38,
+18,
+10,
+10,
+54,
+45
+],
+[
+"UD Vecindario",
+38,
+15,
+18,
+5,
+41,
+20
+],
+[
+"AD Ceuta",
+38,
+15,
+14,
+9,
+40,
+31
+],
+[
+"UD Melilla",
+38,
+14,
+17,
+7,
+42,
+32
+],
+[
+"Jerez CF",
+38,
+15,
+13,
+10,
+35,
+29
+],
+[
+"Écija Balompié",
+38,
+15,
+13,
+10,
+45,
+33
+],
+[
+"Universidad de Las Palmas GCCF",
+38,
+16,
+9,
+13,
+39,
+27
+],
+[
+"CD Linares",
+38,
+13,
+13,
+12,
+31,
+32
+],
+[
+"Real Jaén CF",
+38,
+14,
+9,
+15,
+39,
+36
+],
+[
+"CF Extremadura",
+38,
+13,
+10,
+15,
+45,
+44
+],
+[
+"CD Corralejo",
+38,
+12,
+12,
+14,
+37,
+43
+],
+[
+"UD Marbella",
+38,
+12,
+11,
+15,
+42,
+48
+],
+[
+"Real Betis Balompié B",
+38,
+11,
+8,
+19,
+43,
+55
+],
+[
+"CP Cacereño",
+38,
+10,
+8,
+20,
+32,
+51
+],
+[
+"UD Mérida",
+38,
+8,
+11,
+19,
+21,
+48
+],
+[
+"CF Villanovense",
+38,
+8,
+9,
+21,
+35,
+69
+],
+[
+"UD Los Palacios",
+38,
+4,
+11,
+23,
+21,
+51
+]
+]
 }
 ],
 "map": {
@@ -161312,6 +161776,14 @@
 "SD Compostela": [
 0,
 18
+],
+"CD Badajoz": [
+2,
+3
+],
+"CD Badajoz (- 2012)": [
+2,
+3
 ]
 },
 "note": "",
@@ -161897,6 +162369,191 @@
 66
 ]
 ]
+},
+{
+"name": "Group 1 > League table",
+"rows": [
+[
+"Univ. Las Palmas",
+38,
+21,
+12,
+5,
+53,
+22
+],
+[
+"Pontevedra",
+38,
+21,
+7,
+10,
+70,
+30
+],
+[
+"Las Palmas",
+38,
+18,
+13,
+7,
+45,
+24
+],
+[
+"Vecindario",
+38,
+19,
+9,
+10,
+53,
+36
+],
+[
+"Rayo Vallecano",
+38,
+16,
+14,
+8,
+48,
+34
+],
+[
+"Fuenlabrada",
+38,
+16,
+13,
+9,
+42,
+39
+],
+[
+"Alcorcón",
+38,
+14,
+10,
+14,
+40,
+45
+],
+[
+"Melilla",
+38,
+14,
+8,
+16,
+37,
+44
+],
+[
+"Atlético Madrid B",
+38,
+13,
+11,
+14,
+40,
+40
+],
+[
+"S. Sebastian Reyes",
+38,
+11,
+17,
+10,
+39,
+35
+],
+[
+"Lanzarote",
+38,
+12,
+11,
+15,
+44,
+44
+],
+[
+"Playas Jandía",
+38,
+10,
+16,
+12,
+34,
+34
+],
+[
+"Ourense",
+38,
+12,
+10,
+16,
+37,
+48
+],
+[
+"Leganés",
+38,
+12,
+10,
+16,
+40,
+48
+],
+[
+"Celta B",
+38,
+12,
+9,
+17,
+44,
+59
+],
+[
+"Castillo",
+38,
+10,
+15,
+13,
+26,
+38
+],
+[
+"Alcalá",
+38,
+9,
+12,
+17,
+32,
+50
+],
+[
+"San Isidro",
+38,
+9,
+12,
+17,
+35,
+49
+],
+[
+"Mostoles",
+38,
+7,
+13,
+18,
+34,
+50
+],
+[
+"Negreira",
+38,
+8,
+10,
+20,
+30,
+54
+]
+]
 }
 ],
 "map": {
@@ -161911,6 +162568,10 @@
 "CD Alcoyano": [
 0,
 4
+],
+"UD Las Palmas": [
+2,
+2
 ]
 },
 "note": "CE L'Hospitalet: 표 순위 12, 라벨 13 — 라벨에 같은 순위 팀이 여럿(동순위); Ponferradina: RSSSF 38경기 16승 13무 9패 46-32와 다르나 현지어 위키(es:Segunda División B de España 2005-06)가 위키 38경기 16승 14무 8패 47-32와 일치해 위키 유지; Palencia: RSSSF 38경기 13승 12무 13패 35-33와 다르나 현지어 위키(es:Segunda División B de España 2005-06)가 위키 38경기 12승 13무 13패 36-34와 일치해 위키 유지; Zamora: RSSSF 38경기 13승 12무 13패 47-41와 다르나 현지어 위키(es:Segunda División B de España 2005-06)가 위키 38경기 12승 12무 14패 45-43와 일치해 위키 유지; Cultural de Durango: RSSSF 38경기 11승 5무 22패 34-61와 다르나 현지어 위키(es:Segunda División B de España 2005-06)가 위키 38경기 12승 5무 21패 36-59와 일치해 위키 유지; Zalla: RSSSF 38경기 8승 11무 19패 36-65와 다르나 현지어 위키(es:Segunda División B de España 2005-06)가 위키 38경기 8승 11무 19패 36-66와 일치해 위키 유지",
@@ -190580,6 +191241,10 @@
 "Vitória Setúbal FC": [
 0,
 17
+],
+"CF União Madeira (-2021)": [
+0,
+15
 ]
 },
 "note": "Sporting CP: 위키 34경기 23승 9무 2패 59-21 → RSSSF 34경기 22승 9무 3패 57-22, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소 (현지어 위키는 원래 위키와 같음); Benfica: 위키 34경기 21승 5무 8패 61-28 → RSSSF 34경기 22승 5무 7패 61-28, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소",
@@ -190801,6 +191466,14 @@
 "SC Salgueiros": [
 0,
 11
+],
+"SC Braga": [
+0,
+7
+],
+"SC Campomaiorense": [
+0,
+16
 ]
 },
 "note": "Benfica: 위키 34경기 22승 7무 5패 56-25 → RSSSF 34경기 22승 7무 5패 57-27, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소",
@@ -191287,6 +191960,14 @@
 "CS Marítimo": [
 0,
 4
+],
+"Varzim SC": [
+0,
+16
+],
+"Rio Ave FC": [
+0,
+8
 ]
 },
 "note": "",
@@ -191781,6 +192462,10 @@
 "Vitória Guimarães SC": [
 0,
 6
+],
+"FC Alverca": [
+0,
+10
 ]
 },
 "note": "",
@@ -193255,6 +193940,10 @@
 "Associação Naval 1893": [
 0,
 13
+],
+"Clube Futebol Estrela da Amadora": [
+0,
+8
 ]
 },
 "note": "",
@@ -199840,6 +200529,10 @@
 "Gil Vicente FC": [
 0,
 0
+],
+"CD Aves": [
+0,
+7
 ]
 },
 "note": "Varzim: 위키 30경기 6승 13무 11패 38-48 → RSSSF 30경기 6승 13무 11패 38-47, 근거 위키 내부 합계 불일치가 RSSSF 값으로 해소 (현지어 위키도 RSSSF와 일치)",
@@ -214569,6 +215262,14 @@
 "BATE Borisov": [
 0,
 0
+],
+"Belshina Bobruisk": [
+0,
+4
+],
+"FC Minsk": [
+0,
+8
 ]
 },
 "note": "",
@@ -217673,6 +218374,10 @@
 "MKE Ankaragücü": [
 0,
 12
+],
+"Bursaspor": [
+0,
+9
 ]
 },
 "note": "",
@@ -218081,6 +218786,10 @@
 "Kayserispor": [
 0,
 4
+],
+"Kasimpasa": [
+0,
+17
 ]
 },
 "note": "라벨 순위와 표 행이 다름(동률 처리·출처 차이): Genclerbirligi Oftasspor 라벨 11위→표 15번째 | 합침: 튀르키예 1부 2007-08",
@@ -233321,6 +234030,10 @@
 "Dnipro Dnipropetrovsk (- 2020)": [
 1,
 1
+],
+"SC Tavriya Simferopol": [
+0,
+14
 ]
 },
 "note": "아스날 키이우는 시즌 중 기권(경기 기록 무효, 표에 0경기)이라 제외. 감점 시즌이라 감점 전 승점 순으로 정렬 | 합침: 우크라이나 2013-14",
@@ -234312,6 +235025,30 @@
 "Zorya Lugansk": [
 0,
 3
+],
+"Karpaty Lviv": [
+0,
+7
+],
+"Zirka Kropyvnytskyi": [
+0,
+9
+],
+"FC Oleksandriya": [
+0,
+6
+],
+"Stal Kamyanske": [
+0,
+11
+],
+"FC Mariupol": [
+0,
+4
+],
+"Vorskla Poltava": [
+0,
+2
 ]
 },
 "note": "정규 단계+스플릿(상·하위 그룹) 합계, 순서는 최종 순위(위키 스플릿 표가 누적)",
@@ -249626,6 +250363,14 @@
 "Vålerenga Fotball Elite": [
 0,
 11
+],
+"Molde FK": [
+0,
+8
+],
+"Rosenborg BK": [
+0,
+0
 ]
 },
 "note": "",
@@ -251731,6 +252476,10 @@
 "Odense Boldklub": [
 0,
 3
+],
+"Randers FC": [
+0,
+7
 ]
 },
 "note": "OB: 위키 득점 45 → RSSSF 46, 노르셸란: 위키 68:40 → RSSSF 67:39 (득점=실점 합계로 확인)",
@@ -275741,6 +276490,18 @@
 "FK Vojvodina Novi Sad": [
 0,
 3
+],
+"FK Radnicki 1923 Kragujevac": [
+0,
+9
+],
+"FK Zeleznik": [
+0,
+12
+],
+"FK Spartak Subotica": [
+0,
+17
 ]
 },
 "note": "",
@@ -275950,6 +276711,58 @@
 "FK Partizan Belgrade": [
 0,
 1
+],
+"FK Milicionar": [
+0,
+14
+],
+"Red Star Belgrade": [
+0,
+0
+],
+"FK Zemun": [
+0,
+8
+],
+"Buducnost Podgorica": [
+0,
+11
+],
+"FK Spartak Subotica": [
+0,
+19
+],
+"OFK Beograd": [
+0,
+6
+],
+"FK Sutjeska Niksic": [
+0,
+4
+],
+"FK Vojvodina Novi Sad": [
+0,
+9
+],
+"FK Hajduk Kula": [
+0,
+13
+],
+"FK Sartid Smederevo": [
+0,
+15
+],
+"FK Borac 1926 Cacak": [
+0,
+20
+],
+"FK Rad": [
+0,
+3
+],
+"FK Radnicki 1923 Kragujevac": [
+0,
+12
 ]
 },
 "note": "RSSSF Milicionar 행 14-9-19(경기 수 40과 맞지 않는 오기) — 위키 14-9-17 유지(득실·승패 합 일치)",
@@ -287392,6 +288205,10 @@
 "Laçi": [
 0,
 3
+],
+"KF Skënderbeu": [
+0,
+0
 ]
 },
 "note": "",
@@ -299863,6 +300680,10 @@
 "NK Osijek": [
 1,
 2
+],
+"HNK Rijeka": [
+0,
+3
 ]
 },
 "note": "합침: 크로아티아 1부 1999-00",
@@ -326838,6 +327659,14 @@
 "Sport Club do Recife": [
 0,
 6
+],
+"Sociedade Esportiva Palmeiras": [
+0,
+4
+],
+"Sport Club Corinthians Paulista": [
+0,
+0
 ]
 },
 "note": "순위 차이(동률 순서·출처 차이 가능): Portuguesa: 라벨 5위, 표 4위 / 표0 팀별 경기 수가 다름 / 최종 순위표(Final standings/Classificação geral): 경기 수·승무패·득실은 결승 토너먼트·후속 단계 경기까지 포함한 대회 전체 합계, 순서는 단계 진출을 우선한 공식 최종 순위",
@@ -329510,6 +330339,18 @@
 "Esporte Clube Vitória": [
 0,
 9
+],
+"São Paulo Futebol Clube": [
+0,
+0
+],
+"Clube Náutico Capibaribe": [
+0,
+15
+],
+"Clube Atlético Mineiro": [
+0,
+11
 ]
 },
 "note": "표0: 위키 표 내부 점검 실패(sumGF1035!=sumGA1033) → RSSSF tablesb/braz08.html 값으로 고치면 내부 점검 통과: Figueirense: 위키 11-11-16 49:72 → RSSSF 11-11-16 49:73; Ipatinga: 위키 9-8-21 37:66 → RSSSF 9-8-21 37:67",
@@ -409260,6 +410101,10 @@
 "Al-Wehdat SC": [
 0,
 1
+],
+"Al-Salt SC": [
+0,
+2
 ]
 },
 "note": "",
@@ -448757,6 +449602,277 @@
 "note": "RSSSF 표는 아레초·베네벤토의 마지막 경기 골이 빠져 있어 두 팀 득실은 quellidellangolo.it 1999-00 순위표(48-36, 29-33)로 채움. 나머지 16팀은 두 표가 같음",
 "check": "ok",
 "league": "Italy|3"
+},
+"덴마크 1부 1996-97": {
+"src": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Danish_Superliga",
+"tables": [
+{
+"name": "League table",
+"rows": [
+[
+"Brøndby IF",
+33,
+20,
+8,
+5,
+64,
+39
+],
+[
+"Vejle BK",
+33,
+14,
+12,
+7,
+57,
+38
+],
+[
+"Aarhus GF",
+33,
+14,
+10,
+9,
+75,
+51
+],
+[
+"Herfølge BK",
+33,
+15,
+7,
+11,
+46,
+42
+],
+[
+"Aalborg BK",
+33,
+12,
+11,
+10,
+46,
+40
+],
+[
+"Silkeborg IF",
+33,
+10,
+15,
+8,
+51,
+55
+],
+[
+"Odense BK",
+33,
+11,
+8,
+14,
+59,
+61
+],
+[
+"FC København",
+33,
+10,
+11,
+12,
+35,
+43
+],
+[
+"Lyngby FC",
+33,
+10,
+10,
+13,
+50,
+61
+],
+[
+"AB Copenhagen",
+33,
+8,
+12,
+13,
+56,
+62
+],
+[
+"Viborg FF",
+33,
+6,
+11,
+16,
+31,
+58
+],
+[
+"Hvidovre IF",
+33,
+5,
+11,
+17,
+39,
+59
+]
+]
+}
+],
+"map": {
+"Odense Boldklub": [
+0,
+6
+]
+},
+"check": "rsssf_none",
+"league": "Denmark|1"
+},
+"베트남 1부 2009": {
+"src": "https://www.rsssf.org/tablesv/viet09.html",
+"tables": [
+{
+"name": "V.League 1 2009 Final Table",
+"rows": [
+[
+"Saigon Hanoi Bank.Da Nang",
+26,
+15,
+5,
+6,
+48,
+30
+],
+[
+"Becamex Binh Duong",
+26,
+12,
+7,
+7,
+49,
+35
+],
+[
+"Song Lam Nghe An",
+26,
+11,
+10,
+5,
+39,
+28
+],
+[
+"T&T Ha Noi",
+26,
+11,
+6,
+9,
+44,
+35
+],
+[
+"TD Cao Su Dong Thap",
+26,
+10,
+8,
+8,
+43,
+30
+],
+[
+"Hoang Anh Gia Lai",
+26,
+11,
+4,
+11,
+44,
+45
+],
+[
+"Xi Mang Hai Phong",
+26,
+11,
+3,
+12,
+29,
+35
+],
+[
+"Khatoco Khanh Hoa",
+26,
+9,
+8,
+9,
+36,
+35
+],
+[
+"The Cong",
+26,
+10,
+5,
+11,
+40,
+46
+],
+[
+"Dong Tam Long An",
+26,
+7,
+13,
+6,
+43,
+37
+],
+[
+"Quan khu 4",
+26,
+10,
+3,
+13,
+35,
+44
+],
+[
+"GM M.Nam Dinh",
+26,
+8,
+7,
+11,
+32,
+36
+],
+[
+"CLB TP.HCM",
+26,
+8,
+5,
+13,
+34,
+44
+],
+[
+"XMCT.Thanh Hoa",
+26,
+5,
+4,
+17,
+32,
+68
+]
+]
+}
+],
+"map": {
+"Hoàng Anh Gia Lai": [
+0,
+5
+]
+},
+"note": "",
+"check": "rsssf_only",
+"league": "Vietnam|1"
 }
 }
 }
