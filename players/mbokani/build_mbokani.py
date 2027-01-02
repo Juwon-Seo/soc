@@ -110,7 +110,7 @@ MIN_TOT = sum(m[3] for m in M)
 ST = [(n, sum(club_of(m[0])[0] == k for m in M), sum(r[0] == "g" and club_of(r[9])[0] == k for r in E), sum(r[0] == "a" and club_of(r[9])[0] == k for r in E)) for k, n in dict((c[0], c[1]) for c in CLUBS).items()]
 for g in GAMES:
     if sum(r[0] == "g" and r[9] == g["date"] for r in E) != int(g["goals"] or 0): problems.append(("골 수", g["date"], g["goals"]))
-NOTE_LINES = [""]
+LAST_OPP = {"2023-12-04": "반"}.get(M[-1][0], M[-1][1])
 exec(open(os.path.join(HERE, "note_mbokani.py"), encoding="utf-8").read())
 NOTE = "\n".join(NOTE_LINES)
 J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
