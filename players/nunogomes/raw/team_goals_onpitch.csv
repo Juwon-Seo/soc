@@ -71,7 +71,7 @@ date,team,match,score_change,minute,scorer,result
 1997-01-12,Boavista FC,SC Salgueiros(원정) 2-3,1-1→2-1,57,Nuno Gomes,누누 고메스 골 (도움 미확인)
 1997-01-18,Boavista FC,CF Estrela da Amadora(홈) 2-2,0-0→1-0,17,Jimmy Floyd Hasselbaink,도움자 미확인
 1997-01-18,Boavista FC,CF Estrela da Amadora(홈) 2-2,1-1→2-1,26,Nuno Gomes,누누 고메스 골 (도움 미확인)
-1997-01-25,Boavista FC,Sporting CP(원정) 1-3,0-3→1-3,80,Jimmy Floyd Hasselbaink,도움자 미확인
+1997-01-25,Boavista FC,Sporting CP(원정) 1-3,0-3→1-3,80,Jimmy Floyd Hasselbaink,도움 없음
 1997-02-02,Boavista FC,CF Os Belenenses(홈) 1-1,0-1→1-1,72,Jimmy Floyd Hasselbaink,누누 고메스 도움
 1997-02-16,Boavista FC,SC Farense(홈) 1-1,0-1→1-1,12,Litos,도움자 미확인
 1997-03-02,Boavista FC,CS Marítimo(홈) 3-1,0-0→1-0,24,Jimmy Floyd Hasselbaink,도움자 미확인
@@ -115,10 +115,10 @@ date,team,match,score_change,minute,scorer,result
 1997-08-24,SL Benfica,SC Campomaiorense(홈) 4-0,2-0→3-0,58,Paulo Nunes,도움자 미확인
 1997-09-20,SL Benfica,Rio Ave FC(원정) 1-3,0-3→1-3,89,João Pinto (pen.),PK
 1997-10-04,SL Benfica,SC Braga(원정) 1-1,0-0→1-0,3,Nuno Gomes,누누 고메스 골 (도움 미확인)
-1997-10-16,SL Benfica,SC Farense(홈) 4-2,0-0→1-0,2,Tahar El Khalej,도움자 미확인
-1997-10-16,SL Benfica,SC Farense(홈) 4-2,1-0→2-0,40,João Pinto,도움자 미확인
-1997-10-16,SL Benfica,SC Farense(홈) 4-2,2-0→3-0,46,Nuno Gomes,누누 고메스 골 (도움 미확인)
-1997-10-16,SL Benfica,SC Farense(홈) 4-2,3-0→4-0,71,Nuno Gomes,누누 고메스 골 (도움 미확인)
+1997-10-26,SL Benfica,SC Farense(홈) 4-2,0-0→1-0,2,Tahar El Khalej,도움자 미확인
+1997-10-26,SL Benfica,SC Farense(홈) 4-2,1-0→2-0,40,João Pinto,도움자 미확인
+1997-10-26,SL Benfica,SC Farense(홈) 4-2,2-0→3-0,46,Nuno Gomes,누누 고메스 골 (도움 미확인)
+1997-10-26,SL Benfica,SC Farense(홈) 4-2,3-0→4-0,71,Nuno Gomes,누누 고메스 골 (도움 미확인)
 1997-10-19,SL Benfica,SC Farense(홈) 3-1,0-0→1-0,7,Erwin Sánchez,도움자 미확인
 1997-10-19,SL Benfica,SC Farense(홈) 3-1,1-0→2-0,60,Nuno Gomes,누누 고메스 골 (도움 미확인)
 1997-10-19,SL Benfica,SC Farense(홈) 3-1,2-1→3-1,77,Nică Panduru,도움자 미확인
@@ -147,7 +147,7 @@ date,team,match,score_change,minute,scorer,result
 1998-02-21,SL Benfica,Sporting CP(원정) 4-1,0-0→1-0,44,Karel Poborský,도움자 미확인
 1998-02-24,SL Benfica,SC Braga(원정) 1-2,0-0→1-0,15,Nică Panduru Penalty,PK
 1998-03-15,SL Benfica,GD Chaves(홈) 3-1,0-0→1-0,2,Karel Poborský,도움자 미확인
-1998-03-15,SL Benfica,GD Chaves(홈) 3-1,1-0→2-0,24,Nuno Gomes,누누 고메스 골 (도움 미확인)
+1998-03-15,SL Benfica,GD Chaves(홈) 3-1,1-0→2-0,24,Nuno Gomes,누누 고메스 골 (도움 PK)
 1998-03-15,SL Benfica,GD Chaves(홈) 3-1,2-0→3-0,75,Nuno Gomes,누누 고메스 골 (도움 미확인)
 1998-04-05,SL Benfica,CF Os Belenenses(홈) 2-1,0-1→1-1,70,Nuno Gomes,누누 고메스 골 (도움 미확인)
 1998-04-05,SL Benfica,CF Os Belenenses(홈) 2-1,1-1→2-1,75,Nuno Gomes,누누 고메스 골 (도움 미확인)
@@ -206,10 +206,10 @@ date,team,match,score_change,minute,scorer,result
 1998-12-20,SL Benfica,Académica Coimbra(홈) 3-0,1-0→2-0,55,Nuno Gomes,누누 고메스 골 (도움 미확인)
 1998-12-20,SL Benfica,Académica Coimbra(홈) 3-0,2-0→3-0,61,Nuno Gomes Penalty,누누 고메스 골 (도움 PK)
 1999-01-03,SL Benfica,Sporting CP(원정) 2-1,0-0→1-0,27,Beto na própria baliza,자책골
-1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,0-0→1-0 (상대 골 시각 일부 모름),2,Nuno Gomes,누누 고메스 골 (도움 미확인)
-1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,1-0→2-0 (상대 골 시각 일부 모름),14,Nuno Gomes,누누 고메스 골 (도움 미확인)
-1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,2-0→3-0 (상대 골 시각 일부 모름),50,Nuno Gomes,누누 고메스 골 (도움 미확인)
-1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,3-0→4-0 (상대 골 시각 일부 모름),52,José Calado,도움자 미확인
+1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,0-0→1-0,2,Nuno Gomes,누누 고메스 골 (도움 미확인)
+1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,1-0→2-0,14,Nuno Gomes,누누 고메스 골 (도움 미확인)
+1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,2-0→3-0,50,Nuno Gomes,누누 고메스 골 (도움 미확인)
+1999-01-10,SL Benfica,Académica Coimbra(홈) 4-1,3-0→4-0,52,José Calado,도움자 미확인
 1999-01-23,SL Benfica,Rio Ave FC(홈) 3-1,0-0→1-0,48,Nuno Gomes,누누 고메스 골 (도움 미확인)
 1999-01-23,SL Benfica,Rio Ave FC(홈) 3-1,1-1→2-1,81,Jorge Cadete,도움자 미확인
 1999-01-29,SL Benfica,SC Beira-Mar(원정) 1-1,0-1→1-1,57,Tahar El Khalej,도움자 미확인
@@ -333,7 +333,7 @@ date,team,match,score_change,minute,scorer,result
 2000-12-23,ACF Fiorentina,Hellas Verona(홈) 2-0,1-0→2-0,50,Enrico Chiesa,도움 Rui Costa
 2001-01-06,ACF Fiorentina,Juventus FC(원정) 3-3,0-0→1-0,5,Enrico Chiesa,누누 고메스 도움
 2001-01-06,ACF Fiorentina,Juventus FC(원정) 3-3,1-0→2-0,18,Nuno Gomes,누누 고메스 골 (도움 Paolo Vanoli)
-2001-01-06,ACF Fiorentina,Juventus FC(원정) 3-3,2-3→3-3,63,Enrico Chiesa,도움자 미확인
+2001-01-06,ACF Fiorentina,Juventus FC(원정) 3-3,2-3→3-3,63,Enrico Chiesa,도움 없음
 2001-01-13,ACF Fiorentina,AC Milan(홈) 4-0,0-0→1-0,15,Nuno Gomes,누누 고메스 골 (도움 Rui Costa)
 2001-01-13,ACF Fiorentina,AC Milan(홈) 4-0,1-0→2-0,47,Sandro Cois,도움 Moreno Torricelli
 2001-01-13,ACF Fiorentina,AC Milan(홈) 4-0,2-0→3-0,72,Enrico Chiesa,도움 Rui Costa
@@ -349,7 +349,7 @@ date,team,match,score_change,minute,scorer,result
 2001-04-21,ACF Fiorentina,Inter Milan(원정) 2-4,0-4→1-4,64,Mauro Bressan,누누 고메스 도움
 2001-04-29,ACF Fiorentina,Udinese Calcio(홈) 2-1,0-1→1-1,52,Enrico Chiesa,도움자 미확인
 2001-04-29,ACF Fiorentina,Udinese Calcio(홈) 2-1,1-1→2-1,56,Enrico Chiesa,도움자 미확인
-2001-05-06,ACF Fiorentina,Hellas Verona(원정) 1-2,0-2→1-2,90,Enrico Chiesa,도움자 미확인
+2001-05-06,ACF Fiorentina,Hellas Verona(원정) 1-2,0-2→1-2,90,Enrico Chiesa,도움 없음
 2001-05-27,ACF Fiorentina,Atalanta BC(홈) 1-1,0-0→1-0,13,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2001-06-13,ACF Fiorentina,Parma(홈) 1-1,0-1→1-1,65,Nuno Gomes,누누 고메스 골 (도움 Enrico Chiesa)
 2001-06-17,ACF Fiorentina,SSC Napoli(홈) 1-2,0-1→1-1,83,Nuno Gomes,누누 고메스 골 (도움 미확인)
@@ -379,7 +379,7 @@ date,team,match,score_change,minute,scorer,result
 2002-01-06,ACF Fiorentina,Perugia Calcio(홈) 1-3,0-0→1-0,8,Daniele Adani,도움자 미확인
 2002-01-13,ACF Fiorentina,Chievo Verona(원정) 2-2,0-0→1-0,12,Nuno Gomes,누누 고메스 골 (도움 Adriano)
 2002-02-03,ACF Fiorentina,AS Roma(홈) 2-2,0-0→1-0,16,Domenico Morfeo,도움 Christian Amoroso
-2002-02-03,ACF Fiorentina,AS Roma(홈) 2-2,1-0→2-0,18,Adriano,도움자 미확인
+2002-02-03,ACF Fiorentina,AS Roma(홈) 2-2,1-0→2-0,18,Adriano,도움 없음
 2002-02-24,ACF Fiorentina,US Lecce(홈) 1-2,0-0→1-0,42,Angelo Di Livio,도움자 미확인
 2002-08-24,SL Benfica,CS Marítimo(홈) 3-0,0-0→1-0,36,Zlatko Zahovic,도움 Simão
 2002-08-24,SL Benfica,CS Marítimo(홈) 3-0,1-0→2-0,43,Tiago,도움 Zlatko Zahovic
@@ -390,7 +390,7 @@ date,team,match,score_change,minute,scorer,result
 2002-09-14,SL Benfica,Moreirense FC(원정) 3-2,2-2→3-2,78,Miklós Fehér,도움 Ricardo Rocha
 2002-09-21,SL Benfica,UD Leiria(홈) 3-1,0-0→1-0,23,Nuno Gomes,누누 고메스 골 (도움 Zlatko Zahovic)
 2002-09-21,SL Benfica,UD Leiria(홈) 3-1,1-1→2-1,55,Simão,PK
-2002-09-21,SL Benfica,UD Leiria(홈) 3-1,2-1→3-1,88,Simão,도움자 미확인
+2002-09-21,SL Benfica,UD Leiria(홈) 3-1,2-1→3-1,88,Simão,도움 없음
 2002-10-05,SL Benfica,Vitória Setúbal(홈) 1-1,0-0→1-0,71,Petit,도움자 미확인
 2002-11-10,SL Benfica,FC Paços de Ferreira(홈) 7-0,0-0→1-0,18,Tiago,도움자 미확인
 2002-11-10,SL Benfica,FC Paços de Ferreira(홈) 7-0,1-0→2-0,30,Roger,도움자 미확인
@@ -417,7 +417,7 @@ date,team,match,score_change,minute,scorer,result
 2003-02-08,SL Benfica,UD Leiria(원정) 3-0,0-0→1-0,15,Nuno Gomes,누누 고메스 골 (도움 Zlatko Zahovic)
 2003-02-08,SL Benfica,UD Leiria(원정) 3-0,1-0→2-0,45,Tiago,도움 Ricardo Rocha
 2003-02-08,SL Benfica,UD Leiria(원정) 3-0,2-0→3-0,54,Tiago,도움 Simão
-2003-02-22,SL Benfica,Vitória Setúbal(원정) 6-2,0-2→1-2,44,Simão,도움자 미확인
+2003-02-22,SL Benfica,Vitória Setúbal(원정) 6-2,0-2→1-2,44,Simão,도움 없음
 2003-02-22,SL Benfica,Vitória Setúbal(원정) 6-2,1-2→2-2,61,Carlos,자책골
 2003-02-22,SL Benfica,Vitória Setúbal(원정) 6-2,2-2→3-2,63,Tiago,도움 Tomislav Sokota
 2003-02-22,SL Benfica,Vitória Setúbal(원정) 6-2,3-2→4-2,70,Simão,PK
@@ -447,8 +447,8 @@ date,team,match,score_change,minute,scorer,result
 2003-11-06,SL Benfica,Molde FK(홈) 3-1,0-0→1-0,18,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2003-11-06,SL Benfica,Molde FK(홈) 3-1,1-0→2-0,51,Geovanni,누누 고메스 도움
 2003-11-06,SL Benfica,Molde FK(홈) 3-1,2-0→3-0,54,Nuno Gomes,누누 고메스 골 (도움 미확인)
-2003-11-09,SL Benfica,FC Alverca(원정) 3-0,0-0→1-0,13,Tiago,도움자 미확인
-2003-11-09,SL Benfica,FC Alverca(원정) 3-0,1-0→2-0,73,Geovanni,도움자 미확인
+2003-11-09,SL Benfica,FC Alverca(원정) 3-0,0-0→1-0,13,Tiago,도움 Geovanni
+2003-11-09,SL Benfica,FC Alverca(원정) 3-0,1-0→2-0,73,Geovanni,도움 없음
 2003-11-09,SL Benfica,FC Alverca(원정) 3-0,2-0→3-0,82,Tiago,도움자 미확인
 2003-12-21,SL Benfica,CF Estrela da Amadora(원정) 3-0,0-0→1-0,2,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2003-12-21,SL Benfica,CF Estrela da Amadora(원정) 3-0,1-0→2-0,10,Tiago,도움자 미확인
@@ -484,8 +484,8 @@ date,team,match,score_change,minute,scorer,result
 2004-04-17,SL Benfica,SC Braga(원정) 3-0,1-0→2-0,23,Tomislav Sokota,도움자 미확인
 2004-04-17,SL Benfica,SC Braga(원정) 3-0,2-0→3-0,31,Simão,도움자 미확인
 2004-04-24,SL Benfica,CF Estrela da Amadora(홈) 3-1,0-0→1-0,14,Nuno Gomes,누누 고메스 골 (도움 PK)
-2004-04-24,SL Benfica,CF Estrela da Amadora(홈) 3-1,1-0→2-0,45,Sokota,도움자 미확인
-2004-04-24,SL Benfica,CF Estrela da Amadora(홈) 3-1,2-1→3-1,90+3,Miguel,도움자 미확인
+2004-04-24,SL Benfica,CF Estrela da Amadora(홈) 3-1,1-0→2-0,45,Sokota,도움 Miguel
+2004-04-24,SL Benfica,CF Estrela da Amadora(홈) 3-1,2-1→3-1,90+3,Miguel,도움 없음
 2004-05-16,SL Benfica,FC Porto(홈) 2-1,0-1→1-1,58,Takis Fyssas,도움자 미확인
 2004-05-16,SL Benfica,FC Porto(홈) 2-1,1-1→2-1,103,Simão,도움자 미확인
 2004-09-16,SL Benfica,Dukla Banská Bystrica(원정) 3-0,0-0→1-0,38,Simão,도움 Tomislav Sokota
@@ -531,16 +531,16 @@ date,team,match,score_change,minute,scorer,result
 2005-05-22,SL Benfica,Boavista FC(원정) 1-1,0-0→1-0,38,Simão,PK
 2005-05-29,SL Benfica,Vitória Setúbal(홈) 1-2,0-0→1-0,4,Simão,PK
 2005-08-13,SL Benfica,Vitória Setúbal(홈) 1-0,0-0→1-0,51,Nuno Gomes,누누 고메스 골 (도움 Beto)
-2005-09-10,SL Benfica,Sporting CP(원정) 1-2,0-1→1-1,65,Simão,도움자 미확인
+2005-09-10,SL Benfica,Sporting CP(원정) 1-2,0-1→1-1,65,Simão,도움 없음
 2005-09-14,SL Benfica,LOSC Lille(홈) 1-0,0-0→1-0,90+2,Fabrizio Miccoli,도움 Mantorras
 2005-09-18,SL Benfica,UD Leiria(홈) 4-0,0-0→1-0,3,João Paulo,자책골
 2005-09-18,SL Benfica,UD Leiria(홈) 4-0,1-0→2-0,45,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2005-09-18,SL Benfica,UD Leiria(홈) 4-0,2-0→3-0,62,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2005-09-18,SL Benfica,UD Leiria(홈) 4-0,3-0→4-0,85,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2005-09-23,SL Benfica,FC Penafiel(원정) 3-1,0-0→1-0,5,Nuno Gomes,누누 고메스 골 (도움 미확인)
-2005-09-23,SL Benfica,FC Penafiel(원정) 3-1,1-0→2-0,12,Simão,도움자 미확인
+2005-09-23,SL Benfica,FC Penafiel(원정) 3-1,1-0→2-0,12,Simão,도움 없음
 2005-09-23,SL Benfica,FC Penafiel(원정) 3-1,2-1→3-1,84,Nuno Gomes,누누 고메스 골 (도움 Petit)
-2005-09-27,SL Benfica,Manchester United(원정) 1-2,0-1→1-1,58,Simão,도움자 미확인
+2005-09-27,SL Benfica,Manchester United(원정) 1-2,0-1→1-1,58,Simão,도움 없음
 2005-10-03,SL Benfica,Vitória Guimarães(홈) 2-1,0-0→1-0,20,Fabrizio Miccoli,누누 고메스 도움
 2005-10-03,SL Benfica,Vitória Guimarães(홈) 2-1,1-1→2-1,69,Simão,도움자 미확인
 2005-10-15,SL Benfica,FC Porto(원정) 2-0,0-0→1-0,56,Nuno Gomes,누누 고메스 골 (도움 미확인)
@@ -552,11 +552,11 @@ date,team,match,score_change,minute,scorer,result
 2005-10-29,SL Benfica,Naval 1º de Maio(원정) 1-1,0-1→1-1,81,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2005-11-06,SL Benfica,Rio Ave FC(홈) 2-2,0-1→1-1,32,Petit,도움자 미확인
 2005-11-06,SL Benfica,Rio Ave FC(홈) 2-2,1-2→2-2,86,Petit,도움자 미확인
-2005-11-19,SL Benfica,SC Braga(원정) 2-3,0-0→1-0,20,Anderson,도움자 미확인
+2005-11-19,SL Benfica,SC Braga(원정) 2-3,0-0→1-0,20,Anderson,도움 Petit
 2005-11-19,SL Benfica,SC Braga(원정) 2-3,1-2→2-2,90+4,Nuno Gomes,누누 고메스 골 (도움 PK)
 2005-12-03,SL Benfica,CS Marítimo(원정) 1-0,0-0→1-0,66,Mantorras,도움자 미확인
 2005-12-07,SL Benfica,Manchester United(홈) 2-1,0-1→1-1,16,Geovanni,도움 Nélson
-2005-12-07,SL Benfica,Manchester United(홈) 2-1,1-1→2-1,34,Beto,도움자 미확인
+2005-12-07,SL Benfica,Manchester United(홈) 2-1,1-1→2-1,34,Beto,도움 없음
 2005-12-11,SL Benfica,Boavista FC(홈) 1-0,0-0→1-0,45,Anderson,도움자 미확인
 2005-12-17,SL Benfica,CD Nacional(홈) 1-0,0-0→1-0,72,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2005-12-21,SL Benfica,Vitória Setúbal(원정) 1-0,0-0→1-0,90,Nuno Gomes,누누 고메스 골 (도움 미확인)
@@ -576,7 +576,7 @@ date,team,match,score_change,minute,scorer,result
 2006-02-12,SL Benfica,FC Penafiel(홈) 4-0,2-0→3-0,78,Nuno Gomes,누누 고메스 골 (도움 Léo)
 2006-02-12,SL Benfica,FC Penafiel(홈) 4-0,3-0→4-0,90+3,Simão,도움 Manuel Fernandes
 2006-02-21,SL Benfica,Liverpool FC(홈) 1-0,0-0→1-0,84,Luisão,도움 Petit
-2006-02-26,SL Benfica,FC Porto(홈) 1-0,0-0→1-0,40,Laurent Robert,도움자 미확인
+2006-02-26,SL Benfica,FC Porto(홈) 1-0,0-0→1-0,40,Laurent Robert,도움 없음
 2006-03-04,SL Benfica,CF Estrela da Amadora(원정) 2-1,0-1→1-1,51,Robert,도움자 미확인
 2006-03-04,SL Benfica,CF Estrela da Amadora(원정) 2-1,1-1→2-1,90+1,Miccoli,도움자 미확인
 2006-03-08,SL Benfica,Liverpool FC(원정) 2-0,0-0→1-0,36,Simão,누누 고메스 도움
@@ -589,7 +589,7 @@ date,team,match,score_change,minute,scorer,result
 2006-10-01,SL Benfica,CD Aves(홈) 4-1,0-0→1-0,19,Paulo Jorge,도움 Miguelito
 2006-10-01,SL Benfica,CD Aves(홈) 4-1,1-1→2-1,51,Nuno Gomes,누누 고메스 골 (도움 Simão)
 2006-10-01,SL Benfica,CD Aves(홈) 4-1,2-1→3-1,63,Simão,도움 William
-2006-10-01,SL Benfica,CD Aves(홈) 4-1,3-1→4-1,89,Georgios Karagounis,도움자 미확인
+2006-10-01,SL Benfica,CD Aves(홈) 4-1,3-1→4-1,89,Georgios Karagounis,도움 없음
 2006-10-14,SL Benfica,UD Leiria(원정) 4-0,0-0→1-0,31,Fabrizio Miccoli,도움 Konstantinos Katsouranis
 2006-10-14,SL Benfica,UD Leiria(원정) 4-0,1-0→2-0,44,Fabrizio Miccoli,누누 고메스 도움
 2006-10-14,SL Benfica,UD Leiria(원정) 4-0,2-0→3-0,62,Nuno Gomes,누누 고메스 골 (도움 Nélson)
@@ -608,17 +608,17 @@ date,team,match,score_change,minute,scorer,result
 2006-11-18,SL Benfica,SC Braga(원정) 1-3,0-1→1-1,31,Ricardo Rocha,도움자 미확인
 2006-11-21,SL Benfica,FC Copenhagen(홈) 3-1,0-0→1-0,14,Léo,도움 Konstantinos Katsouranis
 2006-11-21,SL Benfica,FC Copenhagen(홈) 3-1,1-0→2-0,16,Fabrizio Miccoli,누누 고메스 도움
-2006-11-21,SL Benfica,FC Copenhagen(홈) 3-1,2-0→3-0,37,Fabrizio Miccoli,도움자 미확인
+2006-11-21,SL Benfica,FC Copenhagen(홈) 3-1,2-0→3-0,37,Fabrizio Miccoli,도움 없음
 2006-11-25,SL Benfica,CS Marítimo(홈) 2-1,0-0→1-0,33,Álex von Schwedler,자책골
 2006-11-25,SL Benfica,CS Marítimo(홈) 2-1,1-1→2-1,65,Konstantinos Katsouranis,도움 Simão
-2006-12-01,SL Benfica,Sporting CP(원정) 2-0,0-0→1-0,2,Ricardo Rocha,도움자 미확인
+2006-12-01,SL Benfica,Sporting CP(원정) 2-0,0-0→1-0,2,Ricardo Rocha,도움 Simão
 2006-12-01,SL Benfica,Sporting CP(원정) 2-0,1-0→2-0,35,Simão,도움자 미확인
 2006-12-06,SL Benfica,Manchester United(원정) 1-3,0-0→1-0,27,Nélson,도움 Simão
 2006-12-16,SL Benfica,Vitória Setúbal(홈) 3-0,0-0→1-0,13,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2006-12-16,SL Benfica,Vitória Setúbal(홈) 3-0,1-0→2-0,63,Simão,도움 Luisão
 2006-12-16,SL Benfica,Vitória Setúbal(홈) 3-0,2-0→3-0,85,Nuno Assis,도움 Manú
 2006-12-21,SL Benfica,CF Os Belenenses(홈) 4-0,0-0→1-0,20,Simão,도움 Gaspar
-2006-12-21,SL Benfica,CF Os Belenenses(홈) 4-0,1-0→2-0,43,Georgios Karagounis,도움자 미확인
+2006-12-21,SL Benfica,CF Os Belenenses(홈) 4-0,1-0→2-0,43,Georgios Karagounis,도움 없음
 2006-12-21,SL Benfica,CF Os Belenenses(홈) 4-0,2-0→3-0,53,Francisco Fonseca,누누 고메스 도움
 2006-12-21,SL Benfica,CF Os Belenenses(홈) 4-0,3-0→4-0,78,Konstantinos Katsouranis,도움 Simão
 2007-01-06,SL Benfica,Oliveira do Bairro SC(홈) 5-0,0-0→1-0,5,Konstantinos Katsouranis,도움자 미확인
@@ -635,7 +635,7 @@ date,team,match,score_change,minute,scorer,result
 2007-02-10,SL Benfica,Varzim SC(원정) 1-2,0-1→1-1,30,Simão,도움 Rui Costa
 2007-02-18,SL Benfica,CD Nacional(원정) 2-0,0-0→1-0,61,Miccoli,도움자 미확인
 2007-02-18,SL Benfica,CD Nacional(원정) 2-0,1-0→2-0,71,Miccoli,도움자 미확인
-2007-02-25,SL Benfica,FC Paços de Ferreira(홈) 3-1,0-0→1-0,8,Simão,도움자 미확인
+2007-02-25,SL Benfica,FC Paços de Ferreira(홈) 3-1,0-0→1-0,8,Simão,도움 없음
 2007-02-25,SL Benfica,FC Paços de Ferreira(홈) 3-1,1-0→2-0,33,Nuno Gomes,누누 고메스 골 (도움 Georgios Karagounis)
 2007-02-25,SL Benfica,FC Paços de Ferreira(홈) 3-1,2-1→3-1,64,Simão,도움 Fabrizio Miccoli
 2007-03-03,SL Benfica,CD Aves(원정) 1-0,0-0→1-0,59,Nuno Gomes,누누 고메스 골 (도움 미확인)
@@ -652,49 +652,49 @@ date,team,match,score_change,minute,scorer,result
 2007-08-14,SL Benfica,FC Copenhagen(홈) 2-1,1-1→2-1,86,Rui Costa,도움 Óscar Cardozo
 2007-08-18,SL Benfica,Leixões SC(원정) 1-1,0-0→1-0,89,Petit,도움 Konstantinos Katsouranis
 2007-08-29,SL Benfica,FC Copenhagen(원정) 1-0,0-0→1-0,17,Konstantinos Katsouranis,누누 고메스 도움
-2007-09-02,SL Benfica,CD Nacional(원정) 3-0,0-0→1-0,18,Óscar Cardozo,도움자 미확인
+2007-09-02,SL Benfica,CD Nacional(원정) 3-0,0-0→1-0,18,Óscar Cardozo,도움 없음
 2007-09-15,SL Benfica,Naval 1º de Maio(홈) 3-0,0-0→1-0,23,Cristian Rodríguez,도움 Ángel Di María
 2007-09-15,SL Benfica,Naval 1º de Maio(홈) 3-0,1-0→2-0,35,Rui Costa,도움 Luís Filipe
 2007-09-15,SL Benfica,Naval 1º de Maio(홈) 3-0,2-0→3-0,52,Nuno Gomes,누누 고메스 골 (도움 Cristian Rodríguez)
 2007-09-18,SL Benfica,AC Milan(원정) 1-2,0-2→1-2,90+2,Nuno Gomes,누누 고메스 골 (도움 Konstantinos Katsouranis)
 2007-10-07,SL Benfica,UD Leiria(원정) 2-1,0-1→1-1,16,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2007-10-07,SL Benfica,UD Leiria(원정) 2-1,1-1→2-1,64,Nuno Gomes,누누 고메스 골 (도움 Konstantinos Katsouranis)
-2007-11-04,SL Benfica,FC Paços de Ferreira(원정) 2-1,1-1→2-1,86,Konstantinos Katsouranis,도움자 미확인
+2007-11-04,SL Benfica,FC Paços de Ferreira(원정) 2-1,1-1→2-1,86,Konstantinos Katsouranis,도움 없음
 2007-11-11,SL Benfica,Boavista FC(홈) 6-1,0-0→1-0,18,Óscar Cardozo,도움 Rui Costa
 2007-11-11,SL Benfica,Boavista FC(홈) 6-1,1-1→2-1,62,Maxi Pereira,도움 Léo
-2007-11-11,SL Benfica,Boavista FC(홈) 6-1,2-1→3-1,66,Cristian Rodríguez,도움자 미확인
+2007-11-11,SL Benfica,Boavista FC(홈) 6-1,2-1→3-1,66,Cristian Rodríguez,도움 없음
 2007-11-11,SL Benfica,Boavista FC(홈) 6-1,3-1→4-1,80,Ricardo Silva,자책골
 2007-11-11,SL Benfica,Boavista FC(홈) 6-1,4-1→5-1,85,Nuno Gomes,누누 고메스 골 (도움 Nuno Gomes)
 2007-11-11,SL Benfica,Boavista FC(홈) 6-1,5-1→6-1,90,Nuno Gomes,누누 고메스 골 (도움 Cristian Rodríguez)
 2007-11-24,SL Benfica,Académica Coimbra(원정) 3-1,0-1→1-1,33,Rui Costa,도움 Léo
 2007-11-28,SL Benfica,AC Milan(홈) 1-1,0-1→1-1,20,Maxi Pereira,도움자 미확인
 2007-12-08,SL Benfica,Académica Coimbra(홈) 3-1,0-0→1-0,40,Luisão,도움자 미확인
-2007-12-08,SL Benfica,Académica Coimbra(홈) 3-1,1-0→2-0,45,Óscar Cardozo,도움자 미확인
-2007-12-08,SL Benfica,Académica Coimbra(홈) 3-1,2-1→3-1,85,Óscar Cardozo,도움자 미확인
+2007-12-08,SL Benfica,Académica Coimbra(홈) 3-1,1-0→2-0,45,Óscar Cardozo,도움 Léo
+2007-12-08,SL Benfica,Académica Coimbra(홈) 3-1,2-1→3-1,85,Óscar Cardozo,누누 고메스 도움
 2007-12-20,SL Benfica,CF Estrela da Amadora(홈) 3-0,0-0→1-0,52,Cristian Rodríguez,도움 Gilles Binya
 2007-12-20,SL Benfica,CF Estrela da Amadora(홈) 3-0,1-0→2-0,70,Óscar Cardozo,도움 David Luiz
 2007-12-20,SL Benfica,CF Estrela da Amadora(홈) 3-0,2-0→3-0,90,Nuno Gomes,누누 고메스 골 (도움 Ángel Di María)
-2008-01-19,SL Benfica,CD Feirense(홈) 1-0,0-0→1-0,51,Óscar Cardozo,도움자 미확인
-2008-01-26,SL Benfica,Vitória Guimarães(원정) 3-1,2-1→3-1,90+2,Óscar Cardozo,도움자 미확인
-2008-03-09,SL Benfica,UD Leiria(홈) 2-2,0-1→1-1,52,Marco Zoro,도움자 미확인
-2008-03-09,SL Benfica,UD Leiria(홈) 2-2,1-1→2-1,56,Óscar Cardozo,도움자 미확인
+2008-01-19,SL Benfica,CD Feirense(홈) 1-0,0-0→1-0,51,Óscar Cardozo,도움 없음
+2008-01-26,SL Benfica,Vitória Guimarães(원정) 3-1,2-1→3-1,90+2,Óscar Cardozo,도움 없음
+2008-03-09,SL Benfica,UD Leiria(홈) 2-2,0-1→1-1,52,Marco Zoro,도움 Rui Costa
+2008-03-09,SL Benfica,UD Leiria(홈) 2-2,1-1→2-1,56,Óscar Cardozo,도움 없음
 2008-03-30,SL Benfica,FC Paços de Ferreira(홈) 4-1,0-0→1-0,24,Cristian Rodríguez,도움 Petit
 2008-03-30,SL Benfica,FC Paços de Ferreira(홈) 4-1,1-1→2-1,69,Óscar Cardozo,도움 Léo
-2008-03-30,SL Benfica,FC Paços de Ferreira(홈) 4-1,2-1→3-1,75,Rui Costa,도움자 미확인
+2008-03-30,SL Benfica,FC Paços de Ferreira(홈) 4-1,2-1→3-1,75,Rui Costa,도움 없음
 2008-04-16,SL Benfica,Sporting CP(원정) 3-5,0-0→1-0,19,Rui Costa,도움 Ángel Di María
 2008-04-16,SL Benfica,Sporting CP(원정) 3-5,1-0→2-0,31,Nuno Gomes,누누 고메스 골 (도움 Léo)
-2008-04-26,SL Benfica,CF Os Belenenses(홈) 2-0,0-0→1-0,41,Luisão,도움자 미확인
+2008-04-26,SL Benfica,CF Os Belenenses(홈) 2-0,0-0→1-0,41,Luisão,도움 없음
 2008-05-11,SL Benfica,Vitória Setúbal(홈) 3-0,0-0→1-0,25,Konstantinos Katsouranis,도움 Rui Costa
-2008-05-11,SL Benfica,Vitória Setúbal(홈) 3-0,1-0→2-0,39,Óscar Cardozo,도움자 미확인
+2008-05-11,SL Benfica,Vitória Setúbal(홈) 3-0,1-0→2-0,39,Óscar Cardozo,도움 Rui Costa
 2008-05-11,SL Benfica,Vitória Setúbal(홈) 3-0,2-0→3-0,88,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2008-08-24,SL Benfica,Rio Ave FC(원정) 1-1,0-1→1-1,57,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2008-08-30,SL Benfica,FC Porto(홈) 1-1,0-1→1-1,56,Óscar Cardozo,도움자 미확인
 2008-09-22,SL Benfica,FC Paços de Ferreira(원정) 4-3,0-0→1-0,7,Nuno Gomes,누누 고메스 골 (도움 José Antonio Reyes)
-2008-09-22,SL Benfica,FC Paços de Ferreira(원정) 4-3,1-1→2-1,31,Maxi Pereira,도움자 미확인
+2008-09-22,SL Benfica,FC Paços de Ferreira(원정) 4-3,1-1→2-1,31,Maxi Pereira,도움 없음
 2008-09-22,SL Benfica,FC Paços de Ferreira(원정) 4-3,2-1→3-1,44,Óscar Cardozo,도움 Tiago Valente
 2008-10-02,SL Benfica,SSC Napoli(홈) 2-0,0-0→1-0,57,José Antonio Reyes,도움 Konstantinos Katsouranis
 2008-10-02,SL Benfica,SSC Napoli(홈) 2-0,1-0→2-0,84,Nuno Gomes,누누 고메스 골 (도움 Carlos Martins)
-2008-10-06,SL Benfica,Leixões SC(원정) 1-1,0-0→1-0,33,Cardozo,도움자 미확인
+2008-10-06,SL Benfica,Leixões SC(원정) 1-1,0-0→1-0,33,Cardozo,도움 Konstantinos Katsouranis
 2008-10-23,SL Benfica,Hertha BSC(원정) 1-1,0-0→1-0,51,Ángel Di María,누누 고메스 도움
 2008-10-26,SL Benfica,Naval 1º de Maio(홈) 2-1,0-0→1-0,71,Luisão,도움 José Antonio Reyes
 2008-10-26,SL Benfica,Naval 1º de Maio(홈) 2-1,1-1→2-1,86,Óscar Cardozo,도움 Jorge Ribeiro
@@ -706,7 +706,7 @@ date,team,match,score_change,minute,scorer,result
 2008-12-07,SL Benfica,CS Marítimo(원정) 6-0,4-0→5-0,87,Nuno Gomes,누누 고메스 골 (도움 Javier Balboa)
 2008-12-07,SL Benfica,CS Marítimo(원정) 6-0,5-0→6-0,90+3,Nuno Gomes,누누 고메스 골 (도움 David Luiz)
 2009-01-14,SL Benfica,SC Olhanense(홈) 4-1,0-1→1-1,25,Nuno Gomes,누누 고메스 골 (도움 Carlos Martins)
-2009-01-14,SL Benfica,SC Olhanense(홈) 4-1,1-1→2-1,29,Jorge Ribeiro,도움자 미확인
+2009-01-14,SL Benfica,SC Olhanense(홈) 4-1,1-1→2-1,29,Jorge Ribeiro,도움 없음
 2009-01-14,SL Benfica,SC Olhanense(홈) 4-1,2-1→3-1,67,Sidnei,도움 Konstantinos Katsouranis
 2009-01-14,SL Benfica,SC Olhanense(홈) 4-1,3-1→4-1,87,Ángel Di María,도움자 미확인
 2009-02-15,SL Benfica,FC Paços de Ferreira(홈) 3-2,2-1→3-1,86,Ángel Di María,도움 David Luiz
@@ -731,13 +731,13 @@ date,team,match,score_change,minute,scorer,result
 2009-09-26,SL Benfica,Leixões SC(홈) 5-0,2-0→3-0,74,Ramires,도움 César Peixoto
 2009-09-26,SL Benfica,Leixões SC(홈) 5-0,3-0→4-0,81,Maxi Pereira,도움 Ramires
 2009-09-26,SL Benfica,Leixões SC(홈) 5-0,4-0→5-0,88,Óscar Cardozo,도움 Fábio Coentrão
-2009-10-17,SL Benfica,GDR Monsanto(원정) 6-0,0-0→1-0,29,Felipe Menezes,도움자 미확인
+2009-10-17,SL Benfica,GDR Monsanto(원정) 6-0,0-0→1-0,29,Felipe Menezes,도움 없음
 2009-10-17,SL Benfica,GDR Monsanto(원정) 6-0,1-0→2-0,47,Carlos Martins,누누 고메스 도움
 2009-10-17,SL Benfica,GDR Monsanto(원정) 6-0,2-0→3-0,59,Carlos Martins,도움 Felipe Menezes
 2009-10-26,SL Benfica,CD Nacional(홈) 6-1,4-1→5-1,85,Nuno Gomes,누누 고메스 골 (도움 David Luiz)
 2009-10-26,SL Benfica,CD Nacional(홈) 6-1,5-1→6-1,90+1,Óscar Cardozo,도움 Ramires
 2009-12-12,SL Benfica,SC Olhanense(원정) 2-2,1-2→2-2,90+2,Nuno Gomes,누누 고메스 골 (도움 Luisão)
-2009-12-17,SL Benfica,AEK Athens(홈) 2-1,0-0→1-0,45,Ángel Di María,도움자 미확인
+2009-12-17,SL Benfica,AEK Athens(홈) 2-1,0-0→1-0,45,Ángel Di María,도움 없음
 2010-01-03,SL Benfica,CD Nacional(홈) 1-0,0-0→1-0,78,Javier Saviola,누누 고메스 도움
 2010-04-01,SL Benfica,Liverpool FC(홈) 2-1,1-1→2-1,79,Óscar Cardozo,도움 Jamie Carragher
 2010-08-21,SL Benfica,CD Nacional(원정) 1-2,0-2→1-2,90+5,Carlos Martins,도움 Javier Saviola
@@ -769,18 +769,17 @@ date,team,match,score_change,minute,scorer,result
 2012-03-31,SC Braga,SL Benfica(원정) 1-2,0-1→1-1,82,Elderson,도움 Hugo Viana
 2012-04-20,SC Braga,FC Paços de Ferreira(원정) 1-1,0-1→1-1,80,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2012-05-12,SC Braga,Sporting CP(원정) 2-3,1-3→2-3,88,Rodrigo Lima,PK
-2012-08-18,Blackburn Rovers,Ipswich Town(원정) 1-1,0-0→1-0,21,Colin Kazim-Richards,도움자 미확인
+2012-08-18,Blackburn Rovers,Ipswich Town(원정) 1-1,0-0→1-0,21,Colin Kazim-Richards,도움 Scott Dann
 2012-08-22,Blackburn Rovers,Hull City(홈) 1-0,0-0→1-0,77,Colin Kazim-Richards,도움자 미확인
 2012-08-25,Blackburn Rovers,Leicester City(홈) 2-1,0-0→1-0,33,Nuno Gomes,누누 고메스 골 (도움 Jason Lowe)
-2012-08-25,Blackburn Rovers,Leicester City(홈) 2-1,1-1→2-1,79,Morten Gamst Pedersen,도움 Rubén Rochina
-2012-09-01,Blackburn Rovers,Leeds United(원정) 3-3,0-0→1-0,19,Marcus Olsson,도움자 미확인
+2012-09-01,Blackburn Rovers,Leeds United(원정) 3-3,0-0→1-0,19,Marcus Olsson,도움 Morten Gamst Pedersen
 2012-09-01,Blackburn Rovers,Leeds United(원정) 3-3,1-0→2-0,27,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2012-09-15,Blackburn Rovers,Bristol City(원정) 5-3,0-1→1-1,28,Jordan Rhodes,도움자 미확인
 2012-09-15,Blackburn Rovers,Bristol City(원정) 5-3,1-1→2-1,55,Nuno Gomes,누누 고메스 골 (도움 미확인)
 2012-09-18,Blackburn Rovers,Barnsley FC(홈) 2-1,1-1→2-1,85,Nuno Gomes,누누 고메스 골 (도움 미확인)
-2012-09-21,Blackburn Rovers,Middlesbrough FC(홈) 1-2,0-2→1-2,89,Grant Hanley,도움자 미확인
+2012-09-21,Blackburn Rovers,Middlesbrough FC(홈) 1-2,0-2→1-2,89,Grant Hanley,도움 Fábio Nunes
 2012-09-29,Blackburn Rovers,Charlton Athletic(원정) 1-1,0-0→1-0,16,Dickson Etuhu,도움자 미확인
 2012-10-27,Blackburn Rovers,Watford FC(홈) 1-0,0-0→1-0,90,Jordan Rhodes,도움자 미확인
 2012-12-29,Blackburn Rovers,Barnsley FC(원정) 3-1,2-1→3-1,90,Jordan Rhodes,도움자 미확인
 2013-03-17,Blackburn Rovers,Burnley FC(홈) 1-1,0-1→1-1,90,David Dunn,도움 Jason Lowe
-2013-04-27,Blackburn Rovers,Crystal Palace(홈) 1-1,0-1→1-1,42,Jordan Rhodes,도움자 미확인
+2013-04-27,Blackburn Rovers,Crystal Palace(홈) 1-1,0-1→1-1,42,Jordan Rhodes,도움 Joshua King
