@@ -1,0 +1,385 @@
+{
+ "설명": "elo/league_points_other.json에 더할 것: seasons는 새 시즌, append_tables는 기존 시즌의 tables 뒤에 붙일 표, map은 팀 [표 번호, 행 번호]",
+ "seasons": {
+  "베트남 1부 2009": {
+   "src": "https://www.rsssf.org/tablesv/viet09.html",
+   "tables": [
+    {
+     "name": "V.League 1 2009 Final Table",
+     "rows": [
+      [
+       "Saigon Hanoi Bank.Da Nang",
+       26,
+       15,
+       5,
+       6,
+       48,
+       30
+      ],
+      [
+       "Becamex Binh Duong",
+       26,
+       12,
+       7,
+       7,
+       49,
+       35
+      ],
+      [
+       "Song Lam Nghe An",
+       26,
+       11,
+       10,
+       5,
+       39,
+       28
+      ],
+      [
+       "T&T Ha Noi",
+       26,
+       11,
+       6,
+       9,
+       44,
+       35
+      ],
+      [
+       "TD Cao Su Dong Thap",
+       26,
+       10,
+       8,
+       8,
+       43,
+       30
+      ],
+      [
+       "Hoang Anh Gia Lai",
+       26,
+       11,
+       4,
+       11,
+       44,
+       45
+      ],
+      [
+       "Xi Mang Hai Phong",
+       26,
+       11,
+       3,
+       12,
+       29,
+       35
+      ],
+      [
+       "Khatoco Khanh Hoa",
+       26,
+       9,
+       8,
+       9,
+       36,
+       35
+      ],
+      [
+       "The Cong",
+       26,
+       10,
+       5,
+       11,
+       40,
+       46
+      ],
+      [
+       "Dong Tam Long An",
+       26,
+       7,
+       13,
+       6,
+       43,
+       37
+      ],
+      [
+       "Quan khu 4",
+       26,
+       10,
+       3,
+       13,
+       35,
+       44
+      ],
+      [
+       "GM M.Nam Dinh",
+       26,
+       8,
+       7,
+       11,
+       32,
+       36
+      ],
+      [
+       "CLB TP.HCM",
+       26,
+       8,
+       5,
+       13,
+       34,
+       44
+      ],
+      [
+       "XMCT.Thanh Hoa",
+       26,
+       5,
+       4,
+       17,
+       32,
+       68
+      ]
+     ]
+    }
+   ],
+   "map": {
+    "Hoàng Anh Gia Lai": [
+     0,
+     5
+    ]
+   },
+   "note": "",
+   "check": "rsssf_only",
+   "league": "Vietnam|1"
+  }
+ },
+ "append_tables": {
+  "스페인 3부 2003-04": [
+   {
+    "name": "Group IV > League table",
+    "rows": [
+     [
+      "UD Lanzarote",
+      38,
+      19,
+      9,
+      10,
+      59,
+      29
+     ],
+     [
+      "UD Pájara Playas de Jandía",
+      38,
+      19,
+      8,
+      11,
+      48,
+      41
+     ],
+     [
+      "Sevilla FC B",
+      38,
+      19,
+      7,
+      12,
+      44,
+      29
+     ],
+     [
+      "CD Badajoz",
+      38,
+      18,
+      10,
+      10,
+      54,
+      45
+     ],
+     [
+      "UD Vecindario",
+      38,
+      15,
+      18,
+      5,
+      41,
+      20
+     ],
+     [
+      "AD Ceuta",
+      38,
+      15,
+      14,
+      9,
+      40,
+      31
+     ],
+     [
+      "UD Melilla",
+      38,
+      14,
+      17,
+      7,
+      42,
+      32
+     ],
+     [
+      "Jerez CF",
+      38,
+      15,
+      13,
+      10,
+      35,
+      29
+     ],
+     [
+      "Écija Balompié",
+      38,
+      15,
+      13,
+      10,
+      45,
+      33
+     ],
+     [
+      "Universidad de Las Palmas GCCF",
+      38,
+      16,
+      9,
+      13,
+      39,
+      27
+     ],
+     [
+      "CD Linares",
+      38,
+      13,
+      13,
+      12,
+      31,
+      32
+     ],
+     [
+      "Real Jaén CF",
+      38,
+      14,
+      9,
+      15,
+      39,
+      36
+     ],
+     [
+      "CF Extremadura",
+      38,
+      13,
+      10,
+      15,
+      45,
+      44
+     ],
+     [
+      "CD Corralejo",
+      38,
+      12,
+      12,
+      14,
+      37,
+      43
+     ],
+     [
+      "UD Marbella",
+      38,
+      12,
+      11,
+      15,
+      42,
+      48
+     ],
+     [
+      "Real Betis Balompié B",
+      38,
+      11,
+      8,
+      19,
+      43,
+      55
+     ],
+     [
+      "CP Cacereño",
+      38,
+      10,
+      8,
+      20,
+      32,
+      51
+     ],
+     [
+      "UD Mérida",
+      38,
+      8,
+      11,
+      19,
+      21,
+      48
+     ],
+     [
+      "CF Villanovense",
+      38,
+      8,
+      9,
+      21,
+      35,
+      69
+     ],
+     [
+      "UD Los Palacios",
+      38,
+      4,
+      11,
+      23,
+      21,
+      51
+     ]
+    ]
+   }
+  ]
+ },
+ "map": {
+  "스페인 3부 2003-04": {
+   "CD Badajoz": [
+    2,
+    3
+   ],
+   "CD Badajoz (- 2012)": [
+    2,
+    3
+   ]
+  },
+  "브라질 세리에 A 1998": {
+   "Sociedade Esportiva Palmeiras": [
+    0,
+    4
+   ],
+   "Sport Club Corinthians Paulista": [
+    0,
+    0
+   ]
+  },
+  "세군다 2000-01": {
+   "Sporting Gijón": [
+    0,
+    6
+   ],
+   "Recreativo Huelva": [
+    0,
+    5
+   ]
+  },
+  "브라질 세리에 A 2008": {
+   "São Paulo Futebol Clube": [
+    0,
+    0
+   ],
+   "Clube Náutico Capibaribe": [
+    0,
+    15
+   ],
+   "Clube Atlético Mineiro": [
+    0,
+    11
+   ]
+  }
+ }
+}
