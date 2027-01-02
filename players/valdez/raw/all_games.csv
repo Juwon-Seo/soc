@@ -265,7 +265,7 @@ date,season,comp,round,ha,team,opp,gf,ga,aggregate,min,lineup,position,sub_in,su
 2011-09-10,2011,RU1,23,A,Rubin Kazan,FC Krasnodar,1,3,,90,starting_lineup,,,,0,0,0,1140578,,TM 저장본(obafemimartins),,1-3
 2011-09-15,2011,EL,3,A,Rubin Kazan,Shamrock Rovers,3,0,,64,starting_lineup,,,64,0,0,0,1144850,,TM 저장본(obafemimartins),,3-0
 2011-09-25,2011,RU1,,A,Rubin Kazan,Lokomotiv Moscow,1,1,,90,starting_lineup,,,90,0,0,0,gsa143705,,GSA https://globalsportsarchive.com/en/soccer/match/2011-09-25/fk-lokomotiv-moskva-vs-fk-rubin-kazan/143705,,1-1
-2011-09-29,2011,EL,Group A,H,Rubin Kazan,PAOK Thessaloniki,2,2,,90,starting_lineup,,,,0,0,0,1145820,,business-gazeta.ru 경기 글(교체 아웃 시각 없음) https://www.business-gazeta.ru/article/47180,"선발 뒤 교체됨(랴잔체프 투입)은 확인, 교체 시각 미확인이라 90분으로 적음. 52분 골은 공식 득점자 나트호(발데스 발에 맞고 들어갔다는 경기 글)",2-2
+2011-09-29,2011,EL,Group A,H,Rubin Kazan,PAOK Thessaloniki,2,2,,77,starting_lineup,,,77,0,0,0,1145820,,business-gazeta.ru 경기 글 + sportbox.ru 기록(교체 아웃 77분) https://www.business-gazeta.ru/article/47180,"교체 아웃 77분(76:51, sportbox). 52분 골은 공식(UEFA·TM) 득점자 나트호, sportbox는 발데스 골·나트호 도움",2-2
 2011-10-16,2011,RU1,,H,Rubin Kazan,Spartak Moscow,3,0,,66,starting_lineup,,,66,0,0,0,gsa143738,,GSA https://globalsportsarchive.com/en/soccer/match/2011-10-16/fk-rubin-kazan-vs-fk-spartak-moskva/143738,,3-0
 2011-10-20,2011,EL,5,A,Rubin Kazan,Tottenham Hotspur,0,1,,90,starting_lineup,,,,0,0,0,1145842,,TM 저장본(kwalker),,0-1
 2011-10-24,2011,RU1,,A,Rubin Kazan,Dynamo Moscow,2,0,,90,starting_lineup,,,,0,0,0,gsa143724,,GSA https://globalsportsarchive.com/en/soccer/match/2011-10-24/fk-dinamo-moskva-vs-fk-rubin-kazan/143724,,2-0
@@ -313,7 +313,7 @@ date,season,comp,round,ha,team,opp,gf,ga,aggregate,min,lineup,position,sub_in,su
 2012-11-28,2012,CDR,4th round 2nd leg,H,Valencia CF,UE Llagostera,3,1,,61,starting_lineup,,,61,1,0,0,2269548,,데이터셋,,3-1
 2012-12-01,2012,ES1,14. Matchday,H,Valencia CF,Real Sociedad,2,5,,15,substitutes,,75,,0,0,0,2243023,9,데이터셋,,2-5
 2012-12-05,2012,CL,Group F,A,Valencia CF,LOSC Lille,1,0,,90,starting_lineup,,,,0,0,0,2262237,,데이터셋,,1-0
-2012-12-21,2012,ES1,17. Matchday,H,Valencia CF,Getafe CF,4,2,,1,substitutes,,89,,1,0,0,2243070,10,데이터셋,,4-2
+2012-12-21,2012,ES1,17. Matchday,H,Valencia CF,Getafe CF,4,2,,1,substitutes,,89,,1,0,0,2243070,10,데이터셋,데이터셋은 투입·골 모두 89분. ciberche는 90분 투입·94분 골,4-2
 2013-01-05,2012,ES1,18. Matchday,A,Valencia CF,Granada CF,2,1,,36,substitutes,,54,,0,0,0,2243057,17,데이터셋,,2-1
 2013-01-08,2012,CDR,last 16 2nd leg,H,Valencia CF,CA Osasuna,2,1,,66,starting_lineup,,,66,0,0,0,2282719,,데이터셋,,2-1
 2013-01-12,2012,ES1,19. Matchday,H,Valencia CF,Sevilla FC,2,0,,9,substitutes,,81,,0,0,0,2243063,12,데이터셋,,2-0
@@ -321,7 +321,7 @@ date,season,comp,round,ha,team,opp,gf,ga,aggregate,min,lineup,position,sub_in,su
 2013-01-20,2012,ES1,20. Matchday,H,Valencia CF,Real Madrid,0,5,,26,substitutes,,64,,0,0,0,2243082,3,데이터셋,,0-5
 2013-01-23,2012,CDR,Quarter-Finals 2nd leg,H,Valencia CF,Real Madrid,1,1,,90,starting_lineup,,,,0,0,0,2286544,,데이터셋,,1-1
 2013-01-26,2012,ES1,21. Matchday,A,Valencia CF,Deportivo de La Coruña,3,2,,90,starting_lineup,,,,1,0,0,2243103,20,데이터셋,,3-2
-2013-02-09,2012,ES1,23. Matchday,A,Valencia CF,Celta de Vigo,1,0,,2,substitutes,,88,,1,0,0,2243112,18,데이터셋,,1-0
+2013-02-09,2012,ES1,23. Matchday,A,Valencia CF,Celta de Vigo,1,0,,2,substitutes,,88,,1,0,0,2243112,18,데이터셋,"골은 데이터셋 89분, ciberche 93분(투입 88분은 같음)",1-0
 2013-02-12,2012,CL,last 16 1st leg,H,Valencia CF,Paris Saint-Germain,1,2,,45,substitutes,,46,,0,0,0,2284452,,데이터셋,,1-2
 2013-02-23,2012,ES1,25. Matchday,A,Valencia CF,Real Zaragoza,2,2,,10,substitutes,,80,,0,0,0,2243134,17,데이터셋,,2-2
 2013-03-02,2012,ES1,26. Matchday,H,Valencia CF,Levante UD,2,2,,12,substitutes,,78,,0,0,0,2243150,11,데이터셋,,2-2
@@ -379,7 +379,7 @@ date,season,comp,round,ha,team,opp,gf,ga,aggregate,min,lineup,position,sub_in,su
 2015-09-05,2015,MLS1,27,H,Seattle Sounders FC,Toronto FC,2,1,,29,substitutes,,61,,0,0,0,2558284,,TM 저장본(mbradley),,2-1
 2015-09-12,2015,MLS1,28,A,Seattle Sounders FC,San Jose Earthquakes,1,1,,59,starting_lineup,,,59,0,0,0,2558295,,TM 저장본(obafemimartins),,1-1
 2015-09-19,2015,MLS1,29,A,Seattle Sounders FC,Vancouver Whitecaps FC,3,0,,25,substitutes,,65,,0,0,0,2558305,,TM 저장본(obafemimartins),,3-0
-2015-09-23,2015,CCL,,H,Seattle Sounders FC,Vancouver Whitecaps FC,3,0,,73,starting_lineup,,,73,0,0,0,gsa524433,,GSA https://globalsportsarchive.com/en/soccer/match/2015-09-24/seattle-sounders-fc-vs-vancouver-whitecaps-fc/524433,,3-0
+2015-09-23,2015,CCL,,H,Seattle Sounders FC,Vancouver Whitecaps FC,3,0,,73,starting_lineup,,,73,1,0,0,gsa524433,,GSA https://globalsportsarchive.com/en/soccer/match/2015-09-24/seattle-sounders-fc-vs-vancouver-whitecaps-fc/524433,39분 골은 GSA가 배럿 골로 적으나 구단·MLS 글은 발데스 골. 교체 아웃은 구단 기록 74분(GSA 73분),3-0
 2015-09-27,2015,MLS1,30,A,Seattle Sounders FC,Sporting Kansas City,1,1,,84,starting_lineup,,,84,0,0,0,2558321,,TM 저장본(obafemimartins),,1-1
 2015-10-28,2015,POUS,1,H,Seattle Sounders FC,Los Angeles Galaxy,3,2,,75,starting_lineup,,,75,1,0,0,2639185,,TM 저장본(obafemimartins),,3-2
 2015-11-01,2015,POUS,2,H,Seattle Sounders FC,FC Dallas,2,1,,28,substitutes,,62,,0,0,0,2639191,,TM 저장본(obafemimartins),,2-1
@@ -466,7 +466,7 @@ date,season,comp,round,ha,team,opp,gf,ga,aggregate,min,lineup,position,sub_in,su
 2018-09-03,2018,PR1,,H,Cerro Porteño,CD Santaní,1,1,,17,substitutes,,73,,1,0,0,gsa1368985,,GSA https://globalsportsarchive.com/en/soccer/match/2018-09-04/club-cerro-porteno-vs-cd-santani/1368985,,1-1
 2018-09-08,2018,PR1,,A,Cerro Porteño,CS Luqueño,2,1,,16,substitutes,,74,,1,0,0,gsa1368995,,GSA https://globalsportsarchive.com/en/soccer/match/2018-09-08/cs-luqueno-vs-club-cerro-porteno/1368995,,2-1
 2018-09-16,2018,PR1,,H,Cerro Porteño,CD Capiatá,1,0,,63,starting_lineup,,,63,0,0,0,gsa1368996,,GSA https://globalsportsarchive.com/en/soccer/match/2018-09-17/club-cerro-porteno-vs-cd-capiata/1368996,,1-0
-2018-09-23,2018,PR1,,A,Cerro Porteño,Club Nacional,3,0,,90,starting_lineup,,,,0,0,0,gsa1369005,,GSA https://globalsportsarchive.com/en/soccer/match/2018-09-23/club-nacional-vs-club-cerro-porteno/1369005,,3-0
+2018-09-23,2018,PR1,,A,Cerro Porteño,Club Nacional,3,0,,90,starting_lineup,,,,0,1,0,gsa1369005,,GSA https://globalsportsarchive.com/en/soccer/match/2018-09-23/club-nacional-vs-club-cerro-porteno/1369005,,3-0
 2018-09-29,2018,PR1,,H,Cerro Porteño,Independiente FBC,2,0,,65,starting_lineup,,,65,0,0,0,gsa1369009,,GSA https://globalsportsarchive.com/en/soccer/match/2018-09-30/club-cerro-porteno-vs-independiente-fbc/1369009,,2-0
 2018-10-06,2018,PR1,,A,Cerro Porteño,Club Guaraní,1,0,,65,starting_lineup,,,65,0,0,0,gsa1369014,,GSA https://globalsportsarchive.com/en/soccer/match/2018-10-07/club-guarani-vs-club-cerro-porteno/1369014,,1-0
 2018-10-16,2018,PR1,,H,Cerro Porteño,Club Libertad,0,1,,27,starting_lineup,,,27,0,0,0,gsa1369021,,GSA https://globalsportsarchive.com/en/soccer/match/2018-10-17/club-cerro-porteno-vs-club-libertad/1369021,,0-1
